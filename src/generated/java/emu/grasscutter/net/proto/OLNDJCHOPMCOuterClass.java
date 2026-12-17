@@ -31,43 +31,43 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 20000;</code>
      * @return Whether the rot field is set.
      */
     boolean hasRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 20000;</code>
      * @return The rot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 20000;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
 
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 20001;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 20001;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 20001;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 point_id = 9;</code>
+     * <code>uint32 point_id = 20002;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 card_id = 2;</code>
+     * <code>uint32 card_id = 20003;</code>
      * @return The cardId.
      */
     int getCardId();
@@ -115,10 +115,10 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int ROT_FIELD_NUMBER = 13;
+    public static final int ROT_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 20000;</code>
      * @return Whether the rot field is set.
      */
     @java.lang.Override
@@ -126,7 +126,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 20000;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -134,17 +134,17 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
 
-    public static final int POS_FIELD_NUMBER = 10;
+    public static final int POS_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 20001;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -152,7 +152,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 20001;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -160,17 +160,17 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 9;
+    public static final int POINT_ID_FIELD_NUMBER = 20002;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 9;</code>
+     * <code>uint32 point_id = 20002;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       return pointId_;
     }
 
-    public static final int CARD_ID_FIELD_NUMBER = 2;
+    public static final int CARD_ID_FIELD_NUMBER = 20003;
     private int cardId_ = 0;
     /**
-     * <code>uint32 card_id = 2;</code>
+     * <code>uint32 card_id = 20003;</code>
      * @return The cardId.
      */
     @java.lang.Override
@@ -203,37 +203,37 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cardId_ != 0) {
-        output.writeUInt32(2, cardId_);
-      }
-      if (pointId_ != 0) {
-        output.writeUInt32(9, pointId_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getRot());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(10, getPos());
+        output.writeMessage(20001, getPos());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getRot());
+      if (pointId_ != 0) {
+        output.writeUInt32(20002, pointId_);
+      }
+      if (cardId_ != 0) {
+        output.writeUInt32(20003, cardId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cardId_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, cardId_);
-      }
-      if (pointId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, pointId_);
+          .computeMessageSize(20000, getRot());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getPos());
+          .computeMessageSize(20001, getPos());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getRot());
+          .computeUInt32Size(20002, pointId_);
+      }
+      if (cardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, cardId_);
       }
       return size;
     }
@@ -549,30 +549,30 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                cardId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 72: {
-                pointId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 82: {
-                input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 82
-              case 106: {
+              case 160002: {
                 input.readMessage(
                     internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
+              case 160016: {
+                pointId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                cardId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -594,14 +594,14 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -612,7 +612,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -626,7 +626,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -640,7 +640,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -661,7 +661,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        */
       public Builder clearRot() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -674,7 +674,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
         bitField0_ |= 0x00000001;
@@ -682,7 +682,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -693,7 +693,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -713,14 +713,14 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -731,7 +731,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -745,7 +745,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -759,7 +759,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -780,7 +780,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -793,7 +793,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000002;
@@ -801,7 +801,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -812,7 +812,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -830,7 +830,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 9;</code>
+       * <code>uint32 point_id = 20002;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -838,7 +838,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 9;</code>
+       * <code>uint32 point_id = 20002;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -850,7 +850,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 point_id = 9;</code>
+       * <code>uint32 point_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -862,7 +862,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cardId_ ;
       /**
-       * <code>uint32 card_id = 2;</code>
+       * <code>uint32 card_id = 20003;</code>
        * @return The cardId.
        */
       @java.lang.Override
@@ -870,7 +870,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return cardId_;
       }
       /**
-       * <code>uint32 card_id = 2;</code>
+       * <code>uint32 card_id = 20003;</code>
        * @param value The cardId to set.
        * @return This builder for chaining.
        */
@@ -882,7 +882,7 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 card_id = 2;</code>
+       * <code>uint32 card_id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardId() {
@@ -957,11 +957,11 @@ public final class OLNDJCHOPMCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021OLNDJCHOPMC.proto\032\014Vector.proto\"\\\n\013OLN" +
-      "DJCHOPMC\022\024\n\003rot\030\r \001(\0132\007.Vector\022\024\n\003pos\030\n " +
-      "\001(\0132\007.Vector\022\020\n\010point_id\030\t \001(\r\022\017\n\007card_i" +
-      "d\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n\021OLNDJCHOPMC.proto\032\014Vector.proto\"d\n\013OLN" +
+      "DJCHOPMC\022\026\n\003rot\030\240\234\001 \001(\0132\007.Vector\022\026\n\003pos\030" +
+      "\241\234\001 \001(\0132\007.Vector\022\022\n\010point_id\030\242\234\001 \001(\r\022\021\n\007" +
+      "card_id\030\243\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

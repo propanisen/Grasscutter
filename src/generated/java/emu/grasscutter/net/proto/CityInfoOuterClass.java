@@ -31,19 +31,19 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 crystal_num = 12;</code>
+     * <code>uint32 crystal_num = 11;</code>
      * @return The crystalNum.
      */
     int getCrystalNum();
 
     /**
-     * <code>uint32 city_id = 14;</code>
+     * <code>uint32 city_id = 3;</code>
      * @return The cityId.
      */
     int getCityId();
 
     /**
-     * <code>uint32 level = 7;</code>
+     * <code>uint32 level = 6;</code>
      * @return The level.
      */
     int getLevel();
@@ -90,10 +90,10 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class, emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.Builder.class);
     }
 
-    public static final int CRYSTAL_NUM_FIELD_NUMBER = 12;
+    public static final int CRYSTAL_NUM_FIELD_NUMBER = 11;
     private int crystalNum_ = 0;
     /**
-     * <code>uint32 crystal_num = 12;</code>
+     * <code>uint32 crystal_num = 11;</code>
      * @return The crystalNum.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return crystalNum_;
     }
 
-    public static final int CITY_ID_FIELD_NUMBER = 14;
+    public static final int CITY_ID_FIELD_NUMBER = 3;
     private int cityId_ = 0;
     /**
-     * <code>uint32 city_id = 14;</code>
+     * <code>uint32 city_id = 3;</code>
      * @return The cityId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return cityId_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 7;
+    public static final int LEVEL_FIELD_NUMBER = 6;
     private int level_ = 0;
     /**
-     * <code>uint32 level = 7;</code>
+     * <code>uint32 level = 6;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (cityId_ != 0) {
+        output.writeUInt32(3, cityId_);
+      }
       if (level_ != 0) {
-        output.writeUInt32(7, level_);
+        output.writeUInt32(6, level_);
       }
       if (crystalNum_ != 0) {
-        output.writeUInt32(12, crystalNum_);
-      }
-      if (cityId_ != 0) {
-        output.writeUInt32(14, cityId_);
+        output.writeUInt32(11, crystalNum_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, cityId_);
+      }
       if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, level_);
+          .computeUInt32Size(6, level_);
       }
       if (crystalNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, crystalNum_);
-      }
-      if (cityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, cityId_);
+          .computeUInt32Size(11, crystalNum_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 56: {
-                level_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 96: {
-                crystalNum_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 96
-              case 112: {
+              case 24: {
                 cityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 24
+              case 48: {
+                level_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 88: {
+                crystalNum_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int crystalNum_ ;
       /**
-       * <code>uint32 crystal_num = 12;</code>
+       * <code>uint32 crystal_num = 11;</code>
        * @return The crystalNum.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return crystalNum_;
       }
       /**
-       * <code>uint32 crystal_num = 12;</code>
+       * <code>uint32 crystal_num = 11;</code>
        * @param value The crystalNum to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 crystal_num = 12;</code>
+       * <code>uint32 crystal_num = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCrystalNum() {
@@ -498,7 +498,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int cityId_ ;
       /**
-       * <code>uint32 city_id = 14;</code>
+       * <code>uint32 city_id = 3;</code>
        * @return The cityId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return cityId_;
       }
       /**
-       * <code>uint32 city_id = 14;</code>
+       * <code>uint32 city_id = 3;</code>
        * @param value The cityId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 city_id = 14;</code>
+       * <code>uint32 city_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityId() {
@@ -530,7 +530,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int level_ ;
       /**
-       * <code>uint32 level = 7;</code>
+       * <code>uint32 level = 6;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return level_;
       }
       /**
-       * <code>uint32 level = 7;</code>
+       * <code>uint32 level = 6;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 level = 7;</code>
+       * <code>uint32 level = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -626,7 +626,7 @@ public final class CityInfoOuterClass extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\016CityInfo.proto\"?\n\010CityInfo\022\023\n\013crystal_" +
-      "num\030\014 \001(\r\022\017\n\007city_id\030\016 \001(\r\022\r\n\005level\030\007 \001(" +
+      "num\030\013 \001(\r\022\017\n\007city_id\030\003 \001(\r\022\r\n\005level\030\006 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

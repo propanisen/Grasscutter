@@ -31,60 +31,60 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+     * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
      * @return A list containing the cNIPLLIJAFD.
      */
     java.util.List<java.lang.Integer> getCNIPLLIJAFDList();
     /**
-     * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+     * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
      * @return The count of cNIPLLIJAFD.
      */
     int getCNIPLLIJAFDCount();
     /**
-     * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+     * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
      * @param index The index of the element to return.
      * @return The cNIPLLIJAFD at the given index.
      */
     int getCNIPLLIJAFD(int index);
 
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     java.util.List<emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM> 
         getLevelInfoListList();
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM getLevelInfoList(int index);
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAMOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAMOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 HMJDEIANCKN = 12;</code>
+     * <code>uint32 HMJDEIANCKN = 20002;</code>
      * @return The hMJDEIANCKN.
      */
     int getHMJDEIANCKN();
 
     /**
-     * <code>uint32 _win_count = 14;</code>
+     * <code>uint32 _win_count = 20003;</code>
      * @return The winCount.
      */
     int getWinCount();
 
     /**
-     * <code>uint32 IAMHNPDGKNA = 15;</code>
+     * <code>uint32 IAMHNPDGKNA = 20004;</code>
      * @return The iAMHNPDGKNA.
      */
     int getIAMHNPDGKNA();
@@ -133,12 +133,12 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.OPOHILFOCHPOuterClass.OPOHILFOCHP.class, emu.grasscutter.net.proto.OPOHILFOCHPOuterClass.OPOHILFOCHP.Builder.class);
     }
 
-    public static final int CNIPLLIJAFD_FIELD_NUMBER = 8;
+    public static final int CNIPLLIJAFD_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList cNIPLLIJAFD_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+     * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
      * @return A list containing the cNIPLLIJAFD.
      */
     @java.lang.Override
@@ -147,14 +147,14 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
       return cNIPLLIJAFD_;
     }
     /**
-     * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+     * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
      * @return The count of cNIPLLIJAFD.
      */
     public int getCNIPLLIJAFDCount() {
       return cNIPLLIJAFD_.size();
     }
     /**
-     * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+     * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
      * @param index The index of the element to return.
      * @return The cNIPLLIJAFD at the given index.
      */
@@ -163,18 +163,18 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int cNIPLLIJAFDMemoizedSerializedSize = -1;
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 6;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM> levelInfoList_;
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAMOrBuilder> 
@@ -182,21 +182,21 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_;
     }
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+     * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAMOrBuilder getLevelInfoListOrBuilder(
@@ -204,10 +204,10 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_.get(index);
     }
 
-    public static final int HMJDEIANCKN_FIELD_NUMBER = 12;
+    public static final int HMJDEIANCKN_FIELD_NUMBER = 20002;
     private int hMJDEIANCKN_ = 0;
     /**
-     * <code>uint32 HMJDEIANCKN = 12;</code>
+     * <code>uint32 HMJDEIANCKN = 20002;</code>
      * @return The hMJDEIANCKN.
      */
     @java.lang.Override
@@ -215,10 +215,10 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
       return hMJDEIANCKN_;
     }
 
-    public static final int _WIN_COUNT_FIELD_NUMBER = 14;
+    public static final int _WIN_COUNT_FIELD_NUMBER = 20003;
     private int WinCount_ = 0;
     /**
-     * <code>uint32 _win_count = 14;</code>
+     * <code>uint32 _win_count = 20003;</code>
      * @return The winCount.
      */
     @java.lang.Override
@@ -226,10 +226,10 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
       return WinCount_;
     }
 
-    public static final int IAMHNPDGKNA_FIELD_NUMBER = 15;
+    public static final int IAMHNPDGKNA_FIELD_NUMBER = 20004;
     private int iAMHNPDGKNA_ = 0;
     /**
-     * <code>uint32 IAMHNPDGKNA = 15;</code>
+     * <code>uint32 IAMHNPDGKNA = 20004;</code>
      * @return The iAMHNPDGKNA.
      */
     @java.lang.Override
@@ -252,38 +252,29 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(6, levelInfoList_.get(i));
-      }
       if (getCNIPLLIJAFDList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(cNIPLLIJAFDMemoizedSerializedSize);
       }
       for (int i = 0; i < cNIPLLIJAFD_.size(); i++) {
         output.writeUInt32NoTag(cNIPLLIJAFD_.getInt(i));
       }
+      for (int i = 0; i < levelInfoList_.size(); i++) {
+        output.writeMessage(20001, levelInfoList_.get(i));
+      }
       if (hMJDEIANCKN_ != 0) {
-        output.writeUInt32(12, hMJDEIANCKN_);
+        output.writeUInt32(20002, hMJDEIANCKN_);
       }
       if (WinCount_ != 0) {
-        output.writeUInt32(14, WinCount_);
+        output.writeUInt32(20003, WinCount_);
       }
       if (iAMHNPDGKNA_ != 0) {
-        output.writeUInt32(15, iAMHNPDGKNA_);
+        output.writeUInt32(20004, iAMHNPDGKNA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = levelInfoList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(levelInfoList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < cNIPLLIJAFD_.size(); i++) {
@@ -292,23 +283,32 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getCNIPLLIJAFDList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         cNIPLLIJAFDMemoizedSerializedSize = dataSize;
       }
+
+          {
+            final int count = levelInfoList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(levelInfoList_.get(i));
+            }
+            size += 3 * count;
+          }
       if (hMJDEIANCKN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, hMJDEIANCKN_);
+          .computeUInt32Size(20002, hMJDEIANCKN_);
       }
       if (WinCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, WinCount_);
+          .computeUInt32Size(20003, WinCount_);
       }
       if (iAMHNPDGKNA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, iAMHNPDGKNA_);
+          .computeUInt32Size(20004, iAMHNPDGKNA_);
       }
       return size;
     }
@@ -654,7 +654,23 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 160000: {
+                int v = input.readUInt32();
+                ensureCNIPLLIJAFDIsMutable();
+                cNIPLLIJAFD_.addInt(v);
+                break;
+              } // case 160000
+              case 160002: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureCNIPLLIJAFDIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  cNIPLLIJAFD_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160002
+              case 160010: {
                 emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM m =
                     input.readMessage(
                         emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.parser(),
@@ -666,38 +682,22 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 64: {
-                int v = input.readUInt32();
-                ensureCNIPLLIJAFDIsMutable();
-                cNIPLLIJAFD_.addInt(v);
-                break;
-              } // case 64
-              case 66: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureCNIPLLIJAFDIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  cNIPLLIJAFD_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 66
-              case 96: {
+              } // case 160010
+              case 160016: {
                 hMJDEIANCKN_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
-              case 112: {
+              } // case 160016
+              case 160024: {
                 WinCount_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 112
-              case 120: {
+              } // case 160024
+              case 160032: {
                 iAMHNPDGKNA_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 120
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -723,7 +723,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+       * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
        * @return A list containing the cNIPLLIJAFD.
        */
       public java.util.List<java.lang.Integer>
@@ -732,14 +732,14 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return cNIPLLIJAFD_;
       }
       /**
-       * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+       * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
        * @return The count of cNIPLLIJAFD.
        */
       public int getCNIPLLIJAFDCount() {
         return cNIPLLIJAFD_.size();
       }
       /**
-       * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+       * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
        * @param index The index of the element to return.
        * @return The cNIPLLIJAFD at the given index.
        */
@@ -747,7 +747,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return cNIPLLIJAFD_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+       * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
        * @param index The index to set the value at.
        * @param value The cNIPLLIJAFD to set.
        * @return This builder for chaining.
@@ -762,7 +762,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+       * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
        * @param value The cNIPLLIJAFD to add.
        * @return This builder for chaining.
        */
@@ -775,7 +775,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+       * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
        * @param values The cNIPLLIJAFD to add.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CNIPLLIJAFD = 8;</code>
+       * <code>repeated uint32 CNIPLLIJAFD = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearCNIPLLIJAFD() {
@@ -812,7 +812,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM, emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder, emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAMOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -822,7 +822,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -832,7 +832,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -842,7 +842,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM value) {
@@ -857,7 +857,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder builderForValue) {
@@ -871,7 +871,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM value) {
         if (levelInfoListBuilder_ == null) {
@@ -885,7 +885,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM value) {
@@ -900,7 +900,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder builderForValue) {
@@ -914,7 +914,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder builderForValue) {
@@ -928,7 +928,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM> values) {
@@ -943,7 +943,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -956,7 +956,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -969,14 +969,14 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAMOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -986,7 +986,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAMOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -997,14 +997,14 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.getDefaultInstance());
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder addLevelInfoListBuilder(
           int index) {
@@ -1012,7 +1012,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.getDefaultInstance());
       }
       /**
-       * <code>repeated .OJMLCFIPPAM level_info_list = 6;</code>
+       * <code>repeated .OJMLCFIPPAM level_info_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OJMLCFIPPAMOuterClass.OJMLCFIPPAM.Builder> 
            getLevelInfoListBuilderList() {
@@ -1035,7 +1035,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hMJDEIANCKN_ ;
       /**
-       * <code>uint32 HMJDEIANCKN = 12;</code>
+       * <code>uint32 HMJDEIANCKN = 20002;</code>
        * @return The hMJDEIANCKN.
        */
       @java.lang.Override
@@ -1043,7 +1043,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return hMJDEIANCKN_;
       }
       /**
-       * <code>uint32 HMJDEIANCKN = 12;</code>
+       * <code>uint32 HMJDEIANCKN = 20002;</code>
        * @param value The hMJDEIANCKN to set.
        * @return This builder for chaining.
        */
@@ -1055,7 +1055,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HMJDEIANCKN = 12;</code>
+       * <code>uint32 HMJDEIANCKN = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearHMJDEIANCKN() {
@@ -1067,7 +1067,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int WinCount_ ;
       /**
-       * <code>uint32 _win_count = 14;</code>
+       * <code>uint32 _win_count = 20003;</code>
        * @return The winCount.
        */
       @java.lang.Override
@@ -1075,7 +1075,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return WinCount_;
       }
       /**
-       * <code>uint32 _win_count = 14;</code>
+       * <code>uint32 _win_count = 20003;</code>
        * @param value The winCount to set.
        * @return This builder for chaining.
        */
@@ -1087,7 +1087,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _win_count = 14;</code>
+       * <code>uint32 _win_count = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearWinCount() {
@@ -1099,7 +1099,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iAMHNPDGKNA_ ;
       /**
-       * <code>uint32 IAMHNPDGKNA = 15;</code>
+       * <code>uint32 IAMHNPDGKNA = 20004;</code>
        * @return The iAMHNPDGKNA.
        */
       @java.lang.Override
@@ -1107,7 +1107,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return iAMHNPDGKNA_;
       }
       /**
-       * <code>uint32 IAMHNPDGKNA = 15;</code>
+       * <code>uint32 IAMHNPDGKNA = 20004;</code>
        * @param value The iAMHNPDGKNA to set.
        * @return This builder for chaining.
        */
@@ -1119,7 +1119,7 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IAMHNPDGKNA = 15;</code>
+       * <code>uint32 IAMHNPDGKNA = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIAMHNPDGKNA() {
@@ -1194,12 +1194,12 @@ public final class OPOHILFOCHPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021OPOHILFOCHP.proto\032\021OJMLCFIPPAM.proto\"\207" +
-      "\001\n\013OPOHILFOCHP\022\023\n\013CNIPLLIJAFD\030\010 \003(\r\022%\n\017l" +
-      "evel_info_list\030\006 \003(\0132\014.OJMLCFIPPAM\022\023\n\013HM" +
-      "JDEIANCKN\030\014 \001(\r\022\022\n\n_win_count\030\016 \001(\r\022\023\n\013I" +
-      "AMHNPDGKNA\030\017 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\021OPOHILFOCHP.proto\032\021OJMLCFIPPAM.proto\"\221" +
+      "\001\n\013OPOHILFOCHP\022\025\n\013CNIPLLIJAFD\030\240\234\001 \003(\r\022\'\n" +
+      "\017level_info_list\030\241\234\001 \003(\0132\014.OJMLCFIPPAM\022\025" +
+      "\n\013HMJDEIANCKN\030\242\234\001 \001(\r\022\024\n\n_win_count\030\243\234\001 " +
+      "\001(\r\022\025\n\013IAMHNPDGKNA\030\244\234\001 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

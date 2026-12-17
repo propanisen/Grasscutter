@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _ShowLoadingScreenNotify {
-  float OCPDAMPEMIA = 1;
-  float duration = 5;
-  uint32 _template_loading_id = 14;
-  float OCPLMKIMGDI = 8;
+  float OCPDAMPEMIA = 20000;
+  float duration = 12;
+  uint32 _template_loading_id = 3;
+  float OCPLMKIMGDI = 20003;
 }

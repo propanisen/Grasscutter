@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 // Pinned author 7.2 reference; unresolved field names retained.
 message LMELNGMLHEH {
-  Vector pos = 3;
-  uint32 uid = 15;
+  Vector pos = 5;
+  uint32 uid = 13;
 }

@@ -48,46 +48,46 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     int getSeenModuleIdList(int index);
 
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return A list containing the levelupRewardGotLevelList.
      */
     java.util.List<java.lang.Integer> getLevelupRewardGotLevelListList();
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return The count of levelupRewardGotLevelList.
      */
     int getLevelupRewardGotLevelListCount();
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @param index The index of the element to return.
      * @return The levelupRewardGotLevelList at the given index.
      */
     int getLevelupRewardGotLevelList(int index);
 
     /**
-     * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+     * <code>repeated uint32 unlocked_module_id_list = 15;</code>
      * @return A list containing the unlockedModuleIdList.
      */
     java.util.List<java.lang.Integer> getUnlockedModuleIdListList();
     /**
-     * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+     * <code>repeated uint32 unlocked_module_id_list = 15;</code>
      * @return The count of unlockedModuleIdList.
      */
     int getUnlockedModuleIdListCount();
     /**
-     * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+     * <code>repeated uint32 unlocked_module_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The unlockedModuleIdList at the given index.
      */
     int getUnlockedModuleIdList(int index);
 
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The enum numeric value on the wire for friendEnterHomeOption.
      */
     int getFriendEnterHomeOptionValue();
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The friendEnterHomeOption.
      */
     emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption();
@@ -168,12 +168,12 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     }
     private int seenModuleIdListMemoizedSerializedSize = -1;
 
-    public static final int LEVELUP_REWARD_GOT_LEVEL_LIST_FIELD_NUMBER = 15;
+    public static final int LEVELUP_REWARD_GOT_LEVEL_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList levelupRewardGotLevelList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return A list containing the levelupRewardGotLevelList.
      */
     @java.lang.Override
@@ -182,14 +182,14 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
       return levelupRewardGotLevelList_;
     }
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return The count of levelupRewardGotLevelList.
      */
     public int getLevelupRewardGotLevelListCount() {
       return levelupRewardGotLevelList_.size();
     }
     /**
-     * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+     * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @param index The index of the element to return.
      * @return The levelupRewardGotLevelList at the given index.
      */
@@ -198,12 +198,12 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     }
     private int levelupRewardGotLevelListMemoizedSerializedSize = -1;
 
-    public static final int UNLOCKED_MODULE_ID_LIST_FIELD_NUMBER = 2;
+    public static final int UNLOCKED_MODULE_ID_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList unlockedModuleIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+     * <code>repeated uint32 unlocked_module_id_list = 15;</code>
      * @return A list containing the unlockedModuleIdList.
      */
     @java.lang.Override
@@ -212,14 +212,14 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
       return unlockedModuleIdList_;
     }
     /**
-     * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+     * <code>repeated uint32 unlocked_module_id_list = 15;</code>
      * @return The count of unlockedModuleIdList.
      */
     public int getUnlockedModuleIdListCount() {
       return unlockedModuleIdList_.size();
     }
     /**
-     * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+     * <code>repeated uint32 unlocked_module_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The unlockedModuleIdList at the given index.
      */
@@ -228,17 +228,17 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     }
     private int unlockedModuleIdListMemoizedSerializedSize = -1;
 
-    public static final int FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER = 14;
+    public static final int FRIEND_ENTER_HOME_OPTION_FIELD_NUMBER = 9;
     private int friendEnterHomeOption_ = 0;
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The enum numeric value on the wire for friendEnterHomeOption.
      */
     @java.lang.Override public int getFriendEnterHomeOptionValue() {
       return friendEnterHomeOption_;
     }
     /**
-     * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+     * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
      * @return The friendEnterHomeOption.
      */
     @java.lang.Override public emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getFriendEnterHomeOption() {
@@ -261,12 +261,15 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getUnlockedModuleIdListList().size() > 0) {
-        output.writeUInt32NoTag(18);
-        output.writeUInt32NoTag(unlockedModuleIdListMemoizedSerializedSize);
+      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
+        output.writeEnum(9, friendEnterHomeOption_);
       }
-      for (int i = 0; i < unlockedModuleIdList_.size(); i++) {
-        output.writeUInt32NoTag(unlockedModuleIdList_.getInt(i));
+      if (getLevelupRewardGotLevelListList().size() > 0) {
+        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(levelupRewardGotLevelListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < levelupRewardGotLevelList_.size(); i++) {
+        output.writeUInt32NoTag(levelupRewardGotLevelList_.getInt(i));
       }
       if (getSeenModuleIdListList().size() > 0) {
         output.writeUInt32NoTag(106);
@@ -275,33 +278,34 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
       for (int i = 0; i < seenModuleIdList_.size(); i++) {
         output.writeUInt32NoTag(seenModuleIdList_.getInt(i));
       }
-      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
-        output.writeEnum(14, friendEnterHomeOption_);
-      }
-      if (getLevelupRewardGotLevelListList().size() > 0) {
+      if (getUnlockedModuleIdListList().size() > 0) {
         output.writeUInt32NoTag(122);
-        output.writeUInt32NoTag(levelupRewardGotLevelListMemoizedSerializedSize);
+        output.writeUInt32NoTag(unlockedModuleIdListMemoizedSerializedSize);
       }
-      for (int i = 0; i < levelupRewardGotLevelList_.size(); i++) {
-        output.writeUInt32NoTag(levelupRewardGotLevelList_.getInt(i));
+      for (int i = 0; i < unlockedModuleIdList_.size(); i++) {
+        output.writeUInt32NoTag(unlockedModuleIdList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, friendEnterHomeOption_);
+      }
       {
         int dataSize = 0;
-        for (int i = 0; i < unlockedModuleIdList_.size(); i++) {
+        for (int i = 0; i < levelupRewardGotLevelList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(unlockedModuleIdList_.getInt(i));
+            .computeUInt32SizeNoTag(levelupRewardGotLevelList_.getInt(i));
         }
         size += dataSize;
-        if (!getUnlockedModuleIdListList().isEmpty()) {
+        if (!getLevelupRewardGotLevelListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        unlockedModuleIdListMemoizedSerializedSize = dataSize;
+        levelupRewardGotLevelListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -317,23 +321,19 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         }
         seenModuleIdListMemoizedSerializedSize = dataSize;
       }
-      if (friendEnterHomeOption_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, friendEnterHomeOption_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < levelupRewardGotLevelList_.size(); i++) {
+        for (int i = 0; i < unlockedModuleIdList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(levelupRewardGotLevelList_.getInt(i));
+            .computeUInt32SizeNoTag(unlockedModuleIdList_.getInt(i));
         }
         size += dataSize;
-        if (!getLevelupRewardGotLevelListList().isEmpty()) {
+        if (!getUnlockedModuleIdListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        levelupRewardGotLevelListMemoizedSerializedSize = dataSize;
+        unlockedModuleIdListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -648,22 +648,27 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                int v = input.readUInt32();
-                ensureUnlockedModuleIdListIsMutable();
-                unlockedModuleIdList_.addInt(v);
+              case 72: {
+                friendEnterHomeOption_ = input.readEnum();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 16
-              case 18: {
+              } // case 72
+              case 80: {
+                int v = input.readUInt32();
+                ensureLevelupRewardGotLevelListIsMutable();
+                levelupRewardGotLevelList_.addInt(v);
+                break;
+              } // case 80
+              case 82: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureUnlockedModuleIdListIsMutable();
+                ensureLevelupRewardGotLevelListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  unlockedModuleIdList_.addInt(input.readUInt32());
+                  levelupRewardGotLevelList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
+              } // case 82
               case 104: {
                 int v = input.readUInt32();
                 ensureSeenModuleIdListIsMutable();
@@ -680,23 +685,18 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
                 input.popLimit(limit);
                 break;
               } // case 106
-              case 112: {
-                friendEnterHomeOption_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
               case 120: {
                 int v = input.readUInt32();
-                ensureLevelupRewardGotLevelListIsMutable();
-                levelupRewardGotLevelList_.addInt(v);
+                ensureUnlockedModuleIdListIsMutable();
+                unlockedModuleIdList_.addInt(v);
                 break;
               } // case 120
               case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureLevelupRewardGotLevelListIsMutable();
+                ensureUnlockedModuleIdListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  levelupRewardGotLevelList_.addInt(input.readUInt32());
+                  unlockedModuleIdList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -810,7 +810,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @return A list containing the levelupRewardGotLevelList.
        */
       public java.util.List<java.lang.Integer>
@@ -819,14 +819,14 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return levelupRewardGotLevelList_;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @return The count of levelupRewardGotLevelList.
        */
       public int getLevelupRewardGotLevelListCount() {
         return levelupRewardGotLevelList_.size();
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param index The index of the element to return.
        * @return The levelupRewardGotLevelList at the given index.
        */
@@ -834,7 +834,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return levelupRewardGotLevelList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The levelupRewardGotLevelList to set.
        * @return This builder for chaining.
@@ -849,7 +849,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param value The levelupRewardGotLevelList to add.
        * @return This builder for chaining.
        */
@@ -862,7 +862,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @param values The levelupRewardGotLevelList to add.
        * @return This builder for chaining.
        */
@@ -876,7 +876,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 levelup_reward_got_level_list = 15;</code>
+       * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelupRewardGotLevelList() {
@@ -894,7 +894,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+       * <code>repeated uint32 unlocked_module_id_list = 15;</code>
        * @return A list containing the unlockedModuleIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -903,14 +903,14 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return unlockedModuleIdList_;
       }
       /**
-       * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+       * <code>repeated uint32 unlocked_module_id_list = 15;</code>
        * @return The count of unlockedModuleIdList.
        */
       public int getUnlockedModuleIdListCount() {
         return unlockedModuleIdList_.size();
       }
       /**
-       * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+       * <code>repeated uint32 unlocked_module_id_list = 15;</code>
        * @param index The index of the element to return.
        * @return The unlockedModuleIdList at the given index.
        */
@@ -918,7 +918,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return unlockedModuleIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+       * <code>repeated uint32 unlocked_module_id_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The unlockedModuleIdList to set.
        * @return This builder for chaining.
@@ -933,7 +933,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+       * <code>repeated uint32 unlocked_module_id_list = 15;</code>
        * @param value The unlockedModuleIdList to add.
        * @return This builder for chaining.
        */
@@ -946,7 +946,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+       * <code>repeated uint32 unlocked_module_id_list = 15;</code>
        * @param values The unlockedModuleIdList to add.
        * @return This builder for chaining.
        */
@@ -960,7 +960,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 unlocked_module_id_list = 2;</code>
+       * <code>repeated uint32 unlocked_module_id_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockedModuleIdList() {
@@ -972,14 +972,14 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
 
       private int friendEnterHomeOption_ = 0;
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @return The enum numeric value on the wire for friendEnterHomeOption.
        */
       @java.lang.Override public int getFriendEnterHomeOptionValue() {
         return friendEnterHomeOption_;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @param value The enum numeric value on the wire for friendEnterHomeOption to set.
        * @return This builder for chaining.
        */
@@ -990,7 +990,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @return The friendEnterHomeOption.
        */
       @java.lang.Override
@@ -999,7 +999,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @param value The friendEnterHomeOption to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1012,7 +1012,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FriendEnterHomeOption friend_enter_home_option = 14;</code>
+       * <code>.FriendEnterHomeOption friend_enter_home_option = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFriendEnterHomeOption() {
@@ -1090,9 +1090,9 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
       "\n\030PlayerHomeCompInfo.proto\032\033FriendEnterH" +
       "omeOption.proto\"\263\001\n\022PlayerHomeCompInfo\022\033" +
       "\n\023seen_module_id_list\030\r \003(\r\022%\n\035levelup_r" +
-      "eward_got_level_list\030\017 \003(\r\022\037\n\027unlocked_m" +
-      "odule_id_list\030\002 \003(\r\0228\n\030friend_enter_home" +
-      "_option\030\016 \001(\0162\026.FriendEnterHomeOptionB\033\n" +
+      "eward_got_level_list\030\n \003(\r\022\037\n\027unlocked_m" +
+      "odule_id_list\030\017 \003(\r\0228\n\030friend_enter_home" +
+      "_option\030\t \001(\0162\026.FriendEnterHomeOptionB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

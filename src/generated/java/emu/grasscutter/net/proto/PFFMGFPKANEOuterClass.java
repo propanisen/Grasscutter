@@ -31,70 +31,70 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string _xbox_gamertag = 1;</code>
+     * <code>string _xbox_gamertag = 13;</code>
      * @return The xboxGamertag.
      */
     java.lang.String getXboxGamertag();
     /**
-     * <code>string _xbox_gamertag = 1;</code>
+     * <code>string _xbox_gamertag = 13;</code>
      * @return The bytes for xboxGamertag.
      */
     com.google.protobuf.ByteString
         getXboxGamertagBytes();
 
     /**
-     * <code>string online_id = 3;</code>
+     * <code>string online_id = 14;</code>
      * @return The onlineId.
      */
     java.lang.String getOnlineId();
     /**
-     * <code>string online_id = 3;</code>
+     * <code>string online_id = 14;</code>
      * @return The bytes for onlineId.
      */
     com.google.protobuf.ByteString
         getOnlineIdBytes();
 
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 3;</code>
      * @return Whether the profilePicture field is set.
      */
     boolean hasProfilePicture();
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 3;</code>
      * @return The profilePicture.
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture();
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 3;</code>
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
 
     /**
-     * <code>string nickname = 11;</code>
+     * <code>string nickname = 2;</code>
      * @return The nickname.
      */
     java.lang.String getNickname();
     /**
-     * <code>string nickname = 11;</code>
+     * <code>string nickname = 2;</code>
      * @return The bytes for nickname.
      */
     com.google.protobuf.ByteString
         getNicknameBytes();
 
     /**
-     * <code>bool NDJCMBBPOKH = 12;</code>
+     * <code>bool NDJCMBBPOKH = 7;</code>
      * @return The nDJCMBBPOKH.
      */
     boolean getNDJCMBBPOKH();
 
     /**
-     * <code>uint32 uid = 13;</code>
+     * <code>uint32 uid = 6;</code>
      * @return The uid.
      */
     int getUid();
 
     /**
-     * <code>uint32 HLDCINAFEAJ = 14;</code>
+     * <code>uint32 HLDCINAFEAJ = 5;</code>
      * @return The hLDCINAFEAJ.
      */
     int getHLDCINAFEAJ();
@@ -145,11 +145,11 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 1;
+    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private volatile java.lang.Object XboxGamertag_ = "";
     /**
-     * <code>string _xbox_gamertag = 1;</code>
+     * <code>string _xbox_gamertag = 13;</code>
      * @return The xboxGamertag.
      */
     @java.lang.Override
@@ -166,7 +166,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string _xbox_gamertag = 1;</code>
+     * <code>string _xbox_gamertag = 13;</code>
      * @return The bytes for xboxGamertag.
      */
     @java.lang.Override
@@ -184,11 +184,11 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int ONLINE_ID_FIELD_NUMBER = 3;
+    public static final int ONLINE_ID_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object onlineId_ = "";
     /**
-     * <code>string online_id = 3;</code>
+     * <code>string online_id = 14;</code>
      * @return The onlineId.
      */
     @java.lang.Override
@@ -205,7 +205,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string online_id = 3;</code>
+     * <code>string online_id = 14;</code>
      * @return The bytes for onlineId.
      */
     @java.lang.Override
@@ -223,10 +223,10 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int PROFILE_PICTURE_FIELD_NUMBER = 5;
+    public static final int PROFILE_PICTURE_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 3;</code>
      * @return Whether the profilePicture field is set.
      */
     @java.lang.Override
@@ -234,7 +234,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 3;</code>
      * @return The profilePicture.
      */
     @java.lang.Override
@@ -242,18 +242,18 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
 
-    public static final int NICKNAME_FIELD_NUMBER = 11;
+    public static final int NICKNAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickname_ = "";
     /**
-     * <code>string nickname = 11;</code>
+     * <code>string nickname = 2;</code>
      * @return The nickname.
      */
     @java.lang.Override
@@ -270,7 +270,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string nickname = 11;</code>
+     * <code>string nickname = 2;</code>
      * @return The bytes for nickname.
      */
     @java.lang.Override
@@ -288,10 +288,10 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int NDJCMBBPOKH_FIELD_NUMBER = 12;
+    public static final int NDJCMBBPOKH_FIELD_NUMBER = 7;
     private boolean nDJCMBBPOKH_ = false;
     /**
-     * <code>bool NDJCMBBPOKH = 12;</code>
+     * <code>bool NDJCMBBPOKH = 7;</code>
      * @return The nDJCMBBPOKH.
      */
     @java.lang.Override
@@ -299,10 +299,10 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       return nDJCMBBPOKH_;
     }
 
-    public static final int UID_FIELD_NUMBER = 13;
+    public static final int UID_FIELD_NUMBER = 6;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 13;</code>
+     * <code>uint32 uid = 6;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -310,10 +310,10 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       return uid_;
     }
 
-    public static final int HLDCINAFEAJ_FIELD_NUMBER = 14;
+    public static final int HLDCINAFEAJ_FIELD_NUMBER = 5;
     private int hLDCINAFEAJ_ = 0;
     /**
-     * <code>uint32 HLDCINAFEAJ = 14;</code>
+     * <code>uint32 HLDCINAFEAJ = 5;</code>
      * @return The hLDCINAFEAJ.
      */
     @java.lang.Override
@@ -335,55 +335,55 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1, XboxGamertag_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, onlineId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, nickname_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getProfilePicture());
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 11, nickname_);
-      }
-      if (nDJCMBBPOKH_ != false) {
-        output.writeBool(12, nDJCMBBPOKH_);
-      }
-      if (uid_ != 0) {
-        output.writeUInt32(13, uid_);
+        output.writeMessage(3, getProfilePicture());
       }
       if (hLDCINAFEAJ_ != 0) {
-        output.writeUInt32(14, hLDCINAFEAJ_);
+        output.writeUInt32(5, hLDCINAFEAJ_);
+      }
+      if (uid_ != 0) {
+        output.writeUInt32(6, uid_);
+      }
+      if (nDJCMBBPOKH_ != false) {
+        output.writeBool(7, nDJCMBBPOKH_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 13, XboxGamertag_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 14, onlineId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, XboxGamertag_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, onlineId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, nickname_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getProfilePicture());
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, nickname_);
-      }
-      if (nDJCMBBPOKH_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, nDJCMBBPOKH_);
-      }
-      if (uid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, uid_);
+          .computeMessageSize(3, getProfilePicture());
       }
       if (hLDCINAFEAJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, hLDCINAFEAJ_);
+          .computeUInt32Size(5, hLDCINAFEAJ_);
+      }
+      if (uid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, uid_);
+      }
+      if (nDJCMBBPOKH_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, nDJCMBBPOKH_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, XboxGamertag_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, onlineId_);
       }
       return size;
     }
@@ -726,43 +726,43 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
-                XboxGamertag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+              case 18: {
+                nickname_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 10
+              } // case 18
               case 26: {
-                onlineId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 42: {
                 input.readMessage(
                     internalGetProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 42
-              case 90: {
-                nickname_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 90
-              case 96: {
-                nDJCMBBPOKH_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 104: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 104
-              case 112: {
+              } // case 26
+              case 40: {
                 hLDCINAFEAJ_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 112
+              } // case 40
+              case 48: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                nDJCMBBPOKH_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 56
+              case 106: {
+                XboxGamertag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 106
+              case 114: {
+                onlineId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -782,7 +782,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object XboxGamertag_ = "";
       /**
-       * <code>string _xbox_gamertag = 1;</code>
+       * <code>string _xbox_gamertag = 13;</code>
        * @return The xboxGamertag.
        */
       public java.lang.String getXboxGamertag() {
@@ -798,7 +798,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _xbox_gamertag = 1;</code>
+       * <code>string _xbox_gamertag = 13;</code>
        * @return The bytes for xboxGamertag.
        */
       public com.google.protobuf.ByteString
@@ -815,7 +815,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _xbox_gamertag = 1;</code>
+       * <code>string _xbox_gamertag = 13;</code>
        * @param value The xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -828,7 +828,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 1;</code>
+       * <code>string _xbox_gamertag = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearXboxGamertag() {
@@ -838,7 +838,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 1;</code>
+       * <code>string _xbox_gamertag = 13;</code>
        * @param value The bytes for xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -854,7 +854,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object onlineId_ = "";
       /**
-       * <code>string online_id = 3;</code>
+       * <code>string online_id = 14;</code>
        * @return The onlineId.
        */
       public java.lang.String getOnlineId() {
@@ -870,7 +870,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string online_id = 3;</code>
+       * <code>string online_id = 14;</code>
        * @return The bytes for onlineId.
        */
       public com.google.protobuf.ByteString
@@ -887,7 +887,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string online_id = 3;</code>
+       * <code>string online_id = 14;</code>
        * @param value The onlineId to set.
        * @return This builder for chaining.
        */
@@ -900,7 +900,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string online_id = 3;</code>
+       * <code>string online_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearOnlineId() {
@@ -910,7 +910,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string online_id = 3;</code>
+       * <code>string online_id = 14;</code>
        * @param value The bytes for onlineId to set.
        * @return This builder for chaining.
        */
@@ -928,14 +928,14 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> profilePictureBuilder_;
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        * @return Whether the profilePicture field is set.
        */
       public boolean hasProfilePicture() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        * @return The profilePicture.
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
@@ -946,7 +946,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        */
       public Builder setProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
@@ -960,7 +960,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        */
       public Builder setProfilePicture(
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder builderForValue) {
@@ -974,7 +974,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        */
       public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
@@ -995,7 +995,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        */
       public Builder clearProfilePicture() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1008,7 +1008,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
         bitField0_ |= 0x00000004;
@@ -1016,7 +1016,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetProfilePictureFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
         if (profilePictureBuilder_ != null) {
@@ -1027,7 +1027,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> 
@@ -1045,7 +1045,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object nickname_ = "";
       /**
-       * <code>string nickname = 11;</code>
+       * <code>string nickname = 2;</code>
        * @return The nickname.
        */
       public java.lang.String getNickname() {
@@ -1061,7 +1061,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string nickname = 11;</code>
+       * <code>string nickname = 2;</code>
        * @return The bytes for nickname.
        */
       public com.google.protobuf.ByteString
@@ -1078,7 +1078,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string nickname = 11;</code>
+       * <code>string nickname = 2;</code>
        * @param value The nickname to set.
        * @return This builder for chaining.
        */
@@ -1091,7 +1091,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string nickname = 11;</code>
+       * <code>string nickname = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickname() {
@@ -1101,7 +1101,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string nickname = 11;</code>
+       * <code>string nickname = 2;</code>
        * @param value The bytes for nickname to set.
        * @return This builder for chaining.
        */
@@ -1117,7 +1117,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean nDJCMBBPOKH_ ;
       /**
-       * <code>bool NDJCMBBPOKH = 12;</code>
+       * <code>bool NDJCMBBPOKH = 7;</code>
        * @return The nDJCMBBPOKH.
        */
       @java.lang.Override
@@ -1125,7 +1125,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return nDJCMBBPOKH_;
       }
       /**
-       * <code>bool NDJCMBBPOKH = 12;</code>
+       * <code>bool NDJCMBBPOKH = 7;</code>
        * @param value The nDJCMBBPOKH to set.
        * @return This builder for chaining.
        */
@@ -1137,7 +1137,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool NDJCMBBPOKH = 12;</code>
+       * <code>bool NDJCMBBPOKH = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearNDJCMBBPOKH() {
@@ -1149,7 +1149,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 13;</code>
+       * <code>uint32 uid = 6;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -1157,7 +1157,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return uid_;
       }
       /**
-       * <code>uint32 uid = 13;</code>
+       * <code>uint32 uid = 6;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -1169,7 +1169,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 uid = 13;</code>
+       * <code>uint32 uid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -1181,7 +1181,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hLDCINAFEAJ_ ;
       /**
-       * <code>uint32 HLDCINAFEAJ = 14;</code>
+       * <code>uint32 HLDCINAFEAJ = 5;</code>
        * @return The hLDCINAFEAJ.
        */
       @java.lang.Override
@@ -1189,7 +1189,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return hLDCINAFEAJ_;
       }
       /**
-       * <code>uint32 HLDCINAFEAJ = 14;</code>
+       * <code>uint32 HLDCINAFEAJ = 5;</code>
        * @param value The hLDCINAFEAJ to set.
        * @return This builder for chaining.
        */
@@ -1201,7 +1201,7 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HLDCINAFEAJ = 14;</code>
+       * <code>uint32 HLDCINAFEAJ = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearHLDCINAFEAJ() {
@@ -1277,11 +1277,11 @@ public final class PFFMGFPKANEOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021PFFMGFPKANE.proto\032\024ProfilePicture.prot" +
-      "o\"\253\001\n\013PFFMGFPKANE\022\026\n\016_xbox_gamertag\030\001 \001(" +
-      "\t\022\021\n\tonline_id\030\003 \001(\t\022(\n\017profile_picture\030" +
-      "\005 \001(\0132\017.ProfilePicture\022\020\n\010nickname\030\013 \001(\t" +
-      "\022\023\n\013NDJCMBBPOKH\030\014 \001(\010\022\013\n\003uid\030\r \001(\r\022\023\n\013HL" +
-      "DCINAFEAJ\030\016 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "o\"\253\001\n\013PFFMGFPKANE\022\026\n\016_xbox_gamertag\030\r \001(" +
+      "\t\022\021\n\tonline_id\030\016 \001(\t\022(\n\017profile_picture\030" +
+      "\003 \001(\0132\017.ProfilePicture\022\020\n\010nickname\030\002 \001(\t" +
+      "\022\023\n\013NDJCMBBPOKH\030\007 \001(\010\022\013\n\003uid\030\006 \001(\r\022\023\n\013HL" +
+      "DCINAFEAJ\030\005 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

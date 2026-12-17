@@ -31,54 +31,54 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC> 
         getMarkListList();
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC getMarkList(int index);
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     int getMarkListCount();
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELCOrBuilder> 
         getMarkListOrBuilderList();
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELCOrBuilder getMarkListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
      * @return A list containing the jLGIAAGNLCO.
      */
     java.util.List<java.lang.Integer> getJLGIAAGNLCOList();
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
      * @return The count of jLGIAAGNLCO.
      */
     int getJLGIAAGNLCOCount();
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
      * @param index The index of the element to return.
      * @return The jLGIAAGNLCO at the given index.
      */
     int getJLGIAAGNLCO(int index);
 
     /**
-     * <code>bool LAOJFDMECIB = 1;</code>
+     * <code>bool LAOJFDMECIB = 20002;</code>
      * @return The lAOJFDMECIB.
      */
     boolean getLAOJFDMECIB();
 
     /**
-     * <code>bool NNBCNODJNBG = 14;</code>
+     * <code>bool NNBCNODJNBG = 20003;</code>
      * @return The nNBCNODJNBG.
      */
     boolean getNNBCNODJNBG();
@@ -127,18 +127,18 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.class, emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.Builder.class);
     }
 
-    public static final int MARK_LIST_FIELD_NUMBER = 15;
+    public static final int MARK_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC> markList_;
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC> getMarkListList() {
       return markList_;
     }
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELCOrBuilder> 
@@ -146,21 +146,21 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
       return markList_;
     }
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     @java.lang.Override
     public int getMarkListCount() {
       return markList_.size();
     }
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC getMarkList(int index) {
       return markList_.get(index);
     }
     /**
-     * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+     * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELCOrBuilder getMarkListOrBuilder(
@@ -168,12 +168,12 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
       return markList_.get(index);
     }
 
-    public static final int JLGIAAGNLCO_FIELD_NUMBER = 12;
+    public static final int JLGIAAGNLCO_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jLGIAAGNLCO_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
      * @return A list containing the jLGIAAGNLCO.
      */
     @java.lang.Override
@@ -182,14 +182,14 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
       return jLGIAAGNLCO_;
     }
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
      * @return The count of jLGIAAGNLCO.
      */
     public int getJLGIAAGNLCOCount() {
       return jLGIAAGNLCO_.size();
     }
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
      * @param index The index of the element to return.
      * @return The jLGIAAGNLCO at the given index.
      */
@@ -198,10 +198,10 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int jLGIAAGNLCOMemoizedSerializedSize = -1;
 
-    public static final int LAOJFDMECIB_FIELD_NUMBER = 1;
+    public static final int LAOJFDMECIB_FIELD_NUMBER = 20002;
     private boolean lAOJFDMECIB_ = false;
     /**
-     * <code>bool LAOJFDMECIB = 1;</code>
+     * <code>bool LAOJFDMECIB = 20002;</code>
      * @return The lAOJFDMECIB.
      */
     @java.lang.Override
@@ -209,10 +209,10 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
       return lAOJFDMECIB_;
     }
 
-    public static final int NNBCNODJNBG_FIELD_NUMBER = 14;
+    public static final int NNBCNODJNBG_FIELD_NUMBER = 20003;
     private boolean nNBCNODJNBG_ = false;
     /**
-     * <code>bool NNBCNODJNBG = 14;</code>
+     * <code>bool NNBCNODJNBG = 20003;</code>
      * @return The nNBCNODJNBG.
      */
     @java.lang.Override
@@ -235,30 +235,35 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (lAOJFDMECIB_ != false) {
-        output.writeBool(1, lAOJFDMECIB_);
+      for (int i = 0; i < markList_.size(); i++) {
+        output.writeMessage(20000, markList_.get(i));
       }
       if (getJLGIAAGNLCOList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(jLGIAAGNLCOMemoizedSerializedSize);
       }
       for (int i = 0; i < jLGIAAGNLCO_.size(); i++) {
         output.writeUInt32NoTag(jLGIAAGNLCO_.getInt(i));
       }
-      if (nNBCNODJNBG_ != false) {
-        output.writeBool(14, nNBCNODJNBG_);
+      if (lAOJFDMECIB_ != false) {
+        output.writeBool(20002, lAOJFDMECIB_);
       }
-      for (int i = 0; i < markList_.size(); i++) {
-        output.writeMessage(15, markList_.get(i));
+      if (nNBCNODJNBG_ != false) {
+        output.writeBool(20003, nNBCNODJNBG_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lAOJFDMECIB_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, lAOJFDMECIB_);
-      }
+
+          {
+            final int count = markList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(markList_.get(i));
+            }
+            size += 3 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < jLGIAAGNLCO_.size(); i++) {
@@ -267,25 +272,20 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getJLGIAAGNLCOList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         jLGIAAGNLCOMemoizedSerializedSize = dataSize;
       }
+      if (lAOJFDMECIB_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, lAOJFDMECIB_);
+      }
       if (nNBCNODJNBG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, nNBCNODJNBG_);
+          .computeBoolSize(20003, nNBCNODJNBG_);
       }
-
-          {
-            final int count = markList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(markList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -621,33 +621,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                lAOJFDMECIB_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 96: {
-                int v = input.readUInt32();
-                ensureJLGIAAGNLCOIsMutable();
-                jLGIAAGNLCO_.addInt(v);
-                break;
-              } // case 96
-              case 98: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureJLGIAAGNLCOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  jLGIAAGNLCO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 98
-              case 112: {
-                nNBCNODJNBG_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
-              case 122: {
+              case 160002: {
                 emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.parser(),
@@ -659,7 +633,33 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
                   markListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureJLGIAAGNLCOIsMutable();
+                jLGIAAGNLCO_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureJLGIAAGNLCOIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  jLGIAAGNLCO_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                lAOJFDMECIB_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                nNBCNODJNBG_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -690,7 +690,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC, emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder, emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELCOrBuilder> markListBuilder_;
 
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC> getMarkListList() {
         if (markListBuilder_ == null) {
@@ -700,7 +700,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public int getMarkListCount() {
         if (markListBuilder_ == null) {
@@ -710,7 +710,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC getMarkList(int index) {
         if (markListBuilder_ == null) {
@@ -720,7 +720,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder setMarkList(
           int index, emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC value) {
@@ -735,7 +735,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder setMarkList(
           int index, emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder builderForValue) {
@@ -749,7 +749,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder addMarkList(emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC value) {
         if (markListBuilder_ == null) {
@@ -763,7 +763,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder addMarkList(
           int index, emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC value) {
@@ -778,7 +778,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder addMarkList(
           emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder builderForValue) {
@@ -792,7 +792,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder addMarkList(
           int index, emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder builderForValue) {
@@ -806,7 +806,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder addAllMarkList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC> values) {
@@ -821,7 +821,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder clearMarkList() {
         if (markListBuilder_ == null) {
@@ -834,7 +834,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public Builder removeMarkList(int index) {
         if (markListBuilder_ == null) {
@@ -847,14 +847,14 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder getMarkListBuilder(
           int index) {
         return internalGetMarkListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELCOrBuilder getMarkListOrBuilder(
           int index) {
@@ -864,7 +864,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELCOrBuilder> 
            getMarkListOrBuilderList() {
@@ -875,14 +875,14 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder addMarkListBuilder() {
         return internalGetMarkListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.getDefaultInstance());
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder addMarkListBuilder(
           int index) {
@@ -890,7 +890,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.getDefaultInstance());
       }
       /**
-       * <code>repeated .BNJGIMAFELC mark_list = 15;</code>
+       * <code>repeated .BNJGIMAFELC mark_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BNJGIMAFELCOuterClass.BNJGIMAFELC.Builder> 
            getMarkListBuilderList() {
@@ -919,7 +919,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
        * @return A list containing the jLGIAAGNLCO.
        */
       public java.util.List<java.lang.Integer>
@@ -928,14 +928,14 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return jLGIAAGNLCO_;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
        * @return The count of jLGIAAGNLCO.
        */
       public int getJLGIAAGNLCOCount() {
         return jLGIAAGNLCO_.size();
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
        * @param index The index of the element to return.
        * @return The jLGIAAGNLCO at the given index.
        */
@@ -943,7 +943,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return jLGIAAGNLCO_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
        * @param index The index to set the value at.
        * @param value The jLGIAAGNLCO to set.
        * @return This builder for chaining.
@@ -958,7 +958,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
        * @param value The jLGIAAGNLCO to add.
        * @return This builder for chaining.
        */
@@ -971,7 +971,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
        * @param values The jLGIAAGNLCO to add.
        * @return This builder for chaining.
        */
@@ -985,7 +985,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 12;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJLGIAAGNLCO() {
@@ -997,7 +997,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean lAOJFDMECIB_ ;
       /**
-       * <code>bool LAOJFDMECIB = 1;</code>
+       * <code>bool LAOJFDMECIB = 20002;</code>
        * @return The lAOJFDMECIB.
        */
       @java.lang.Override
@@ -1005,7 +1005,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return lAOJFDMECIB_;
       }
       /**
-       * <code>bool LAOJFDMECIB = 1;</code>
+       * <code>bool LAOJFDMECIB = 20002;</code>
        * @param value The lAOJFDMECIB to set.
        * @return This builder for chaining.
        */
@@ -1017,7 +1017,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool LAOJFDMECIB = 1;</code>
+       * <code>bool LAOJFDMECIB = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLAOJFDMECIB() {
@@ -1029,7 +1029,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean nNBCNODJNBG_ ;
       /**
-       * <code>bool NNBCNODJNBG = 14;</code>
+       * <code>bool NNBCNODJNBG = 20003;</code>
        * @return The nNBCNODJNBG.
        */
       @java.lang.Override
@@ -1037,7 +1037,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return nNBCNODJNBG_;
       }
       /**
-       * <code>bool NNBCNODJNBG = 14;</code>
+       * <code>bool NNBCNODJNBG = 20003;</code>
        * @param value The nNBCNODJNBG to set.
        * @return This builder for chaining.
        */
@@ -1049,7 +1049,7 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool NNBCNODJNBG = 14;</code>
+       * <code>bool NNBCNODJNBG = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearNNBCNODJNBG() {
@@ -1124,11 +1124,11 @@ public final class GBAOLFCECGMOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021GBAOLFCECGM.proto\032\021BNJGIMAFELC.proto\"m" +
-      "\n\013GBAOLFCECGM\022\037\n\tmark_list\030\017 \003(\0132\014.BNJGI" +
-      "MAFELC\022\023\n\013JLGIAAGNLCO\030\014 \003(\r\022\023\n\013LAOJFDMEC" +
-      "IB\030\001 \001(\010\022\023\n\013NNBCNODJNBG\030\016 \001(\010B\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\021GBAOLFCECGM.proto\032\021BNJGIMAFELC.proto\"u" +
+      "\n\013GBAOLFCECGM\022!\n\tmark_list\030\240\234\001 \003(\0132\014.BNJ" +
+      "GIMAFELC\022\025\n\013JLGIAAGNLCO\030\241\234\001 \003(\r\022\025\n\013LAOJF" +
+      "DMECIB\030\242\234\001 \001(\010\022\025\n\013NNBCNODJNBG\030\243\234\001 \001(\010B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

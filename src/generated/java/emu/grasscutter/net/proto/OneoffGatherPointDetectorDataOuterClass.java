@@ -31,70 +31,70 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector hint_center_pos = 12;</code>
+     * <code>.Vector hint_center_pos = 3;</code>
      * @return Whether the hintCenterPos field is set.
      */
     boolean hasHintCenterPos();
     /**
-     * <code>.Vector hint_center_pos = 12;</code>
+     * <code>.Vector hint_center_pos = 3;</code>
      * @return The hintCenterPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getHintCenterPos();
     /**
-     * <code>.Vector hint_center_pos = 12;</code>
+     * <code>.Vector hint_center_pos = 3;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder();
 
     /**
-     * <code>uint32 material_id = 9;</code>
+     * <code>uint32 material_id = 15;</code>
      * @return The materialId.
      */
     int getMaterialId();
 
     /**
-     * <code>uint32 scene_id = 4;</code>
+     * <code>uint32 scene_id = 14;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 CBENILCDDCB = 1;</code>
+     * <code>uint32 CBENILCDDCB = 11;</code>
      * @return The cBENILCDDCB.
      */
     int getCBENILCDDCB();
 
     /**
-     * <code>uint32 config_id = 8;</code>
+     * <code>uint32 config_id = 13;</code>
      * @return The configId.
      */
     int getConfigId();
 
     /**
-     * <code>uint32 _map_layer_id = 7;</code>
+     * <code>uint32 _map_layer_id = 6;</code>
      * @return The mapLayerId.
      */
     int getMapLayerId();
 
     /**
-     * <code>uint32 group_id = 5;</code>
+     * <code>uint32 group_id = 7;</code>
      * @return The groupId.
      */
     int getGroupId();
 
     /**
-     * <code>uint32 hint_radius = 11;</code>
+     * <code>uint32 hint_radius = 5;</code>
      * @return The hintRadius.
      */
     int getHintRadius();
 
     /**
-     * <code>bool is_all_collected = 15;</code>
+     * <code>bool is_all_collected = 8;</code>
      * @return The isAllCollected.
      */
     boolean getIsAllCollected();
 
     /**
-     * <code>bool is_hint_valid = 3;</code>
+     * <code>bool is_hint_valid = 1;</code>
      * @return The isHintValid.
      */
     boolean getIsHintValid();
@@ -142,10 +142,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
     }
 
     private int bitField0_;
-    public static final int HINT_CENTER_POS_FIELD_NUMBER = 12;
+    public static final int HINT_CENTER_POS_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector hintCenterPos_;
     /**
-     * <code>.Vector hint_center_pos = 12;</code>
+     * <code>.Vector hint_center_pos = 3;</code>
      * @return Whether the hintCenterPos field is set.
      */
     @java.lang.Override
@@ -153,7 +153,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector hint_center_pos = 12;</code>
+     * <code>.Vector hint_center_pos = 3;</code>
      * @return The hintCenterPos.
      */
     @java.lang.Override
@@ -161,17 +161,17 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return hintCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hintCenterPos_;
     }
     /**
-     * <code>.Vector hint_center_pos = 12;</code>
+     * <code>.Vector hint_center_pos = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder() {
       return hintCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hintCenterPos_;
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 9;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 15;
     private int materialId_ = 0;
     /**
-     * <code>uint32 material_id = 9;</code>
+     * <code>uint32 material_id = 15;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -179,10 +179,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return materialId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 4;
+    public static final int SCENE_ID_FIELD_NUMBER = 14;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 4;</code>
+     * <code>uint32 scene_id = 14;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -190,10 +190,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return sceneId_;
     }
 
-    public static final int CBENILCDDCB_FIELD_NUMBER = 1;
+    public static final int CBENILCDDCB_FIELD_NUMBER = 11;
     private int cBENILCDDCB_ = 0;
     /**
-     * <code>uint32 CBENILCDDCB = 1;</code>
+     * <code>uint32 CBENILCDDCB = 11;</code>
      * @return The cBENILCDDCB.
      */
     @java.lang.Override
@@ -201,10 +201,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return cBENILCDDCB_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 8;
+    public static final int CONFIG_ID_FIELD_NUMBER = 13;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 8;</code>
+     * <code>uint32 config_id = 13;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -212,10 +212,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return configId_;
     }
 
-    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 7;
+    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 6;
     private int MapLayerId_ = 0;
     /**
-     * <code>uint32 _map_layer_id = 7;</code>
+     * <code>uint32 _map_layer_id = 6;</code>
      * @return The mapLayerId.
      */
     @java.lang.Override
@@ -223,10 +223,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return MapLayerId_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 5;
+    public static final int GROUP_ID_FIELD_NUMBER = 7;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 5;</code>
+     * <code>uint32 group_id = 7;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -234,10 +234,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return groupId_;
     }
 
-    public static final int HINT_RADIUS_FIELD_NUMBER = 11;
+    public static final int HINT_RADIUS_FIELD_NUMBER = 5;
     private int hintRadius_ = 0;
     /**
-     * <code>uint32 hint_radius = 11;</code>
+     * <code>uint32 hint_radius = 5;</code>
      * @return The hintRadius.
      */
     @java.lang.Override
@@ -245,10 +245,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return hintRadius_;
     }
 
-    public static final int IS_ALL_COLLECTED_FIELD_NUMBER = 15;
+    public static final int IS_ALL_COLLECTED_FIELD_NUMBER = 8;
     private boolean isAllCollected_ = false;
     /**
-     * <code>bool is_all_collected = 15;</code>
+     * <code>bool is_all_collected = 8;</code>
      * @return The isAllCollected.
      */
     @java.lang.Override
@@ -256,10 +256,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return isAllCollected_;
     }
 
-    public static final int IS_HINT_VALID_FIELD_NUMBER = 3;
+    public static final int IS_HINT_VALID_FIELD_NUMBER = 1;
     private boolean isHintValid_ = false;
     /**
-     * <code>bool is_hint_valid = 3;</code>
+     * <code>bool is_hint_valid = 1;</code>
      * @return The isHintValid.
      */
     @java.lang.Override
@@ -281,79 +281,79 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cBENILCDDCB_ != 0) {
-        output.writeUInt32(1, cBENILCDDCB_);
-      }
       if (isHintValid_ != false) {
-        output.writeBool(3, isHintValid_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(4, sceneId_);
-      }
-      if (groupId_ != 0) {
-        output.writeUInt32(5, groupId_);
-      }
-      if (MapLayerId_ != 0) {
-        output.writeUInt32(7, MapLayerId_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(8, configId_);
-      }
-      if (materialId_ != 0) {
-        output.writeUInt32(9, materialId_);
-      }
-      if (hintRadius_ != 0) {
-        output.writeUInt32(11, hintRadius_);
+        output.writeBool(1, isHintValid_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getHintCenterPos());
+        output.writeMessage(3, getHintCenterPos());
+      }
+      if (hintRadius_ != 0) {
+        output.writeUInt32(5, hintRadius_);
+      }
+      if (MapLayerId_ != 0) {
+        output.writeUInt32(6, MapLayerId_);
+      }
+      if (groupId_ != 0) {
+        output.writeUInt32(7, groupId_);
       }
       if (isAllCollected_ != false) {
-        output.writeBool(15, isAllCollected_);
+        output.writeBool(8, isAllCollected_);
+      }
+      if (cBENILCDDCB_ != 0) {
+        output.writeUInt32(11, cBENILCDDCB_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(13, configId_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(14, sceneId_);
+      }
+      if (materialId_ != 0) {
+        output.writeUInt32(15, materialId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cBENILCDDCB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, cBENILCDDCB_);
-      }
       if (isHintValid_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isHintValid_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sceneId_);
-      }
-      if (groupId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, groupId_);
-      }
-      if (MapLayerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, MapLayerId_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, configId_);
-      }
-      if (materialId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, materialId_);
-      }
-      if (hintRadius_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, hintRadius_);
+          .computeBoolSize(1, isHintValid_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getHintCenterPos());
+          .computeMessageSize(3, getHintCenterPos());
+      }
+      if (hintRadius_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, hintRadius_);
+      }
+      if (MapLayerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, MapLayerId_);
+      }
+      if (groupId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, groupId_);
       }
       if (isAllCollected_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isAllCollected_);
+          .computeBoolSize(8, isAllCollected_);
+      }
+      if (cBENILCDDCB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, cBENILCDDCB_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, configId_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, sceneId_);
+      }
+      if (materialId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, materialId_);
       }
       return size;
     }
@@ -725,55 +725,55 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
                 done = true;
                 break;
               case 8: {
-                cBENILCDDCB_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 24: {
                 isHintValid_ = input.readBool();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 24
-              case 32: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 40: {
-                groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 40
-              case 56: {
-                MapLayerId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 56
-              case 64: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 64
-              case 72: {
-                materialId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 88: {
-                hintRadius_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 88
-              case 98: {
+              } // case 8
+              case 26: {
                 input.readMessage(
                     internalGetHintCenterPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
-              case 120: {
+              } // case 26
+              case 40: {
+                hintRadius_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 40
+              case 48: {
+                MapLayerId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                groupId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 64: {
                 isAllCollected_ = input.readBool();
                 bitField0_ |= 0x00000100;
+                break;
+              } // case 64
+              case 88: {
+                cBENILCDDCB_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
+              case 104: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 104
+              case 112: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
+              case 120: {
+                materialId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 120
               default: {
@@ -797,14 +797,14 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> hintCenterPosBuilder_;
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        * @return Whether the hintCenterPos field is set.
        */
       public boolean hasHintCenterPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        * @return The hintCenterPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getHintCenterPos() {
@@ -815,7 +815,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        */
       public Builder setHintCenterPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hintCenterPosBuilder_ == null) {
@@ -829,7 +829,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        */
       public Builder setHintCenterPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -843,7 +843,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        */
       public Builder mergeHintCenterPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hintCenterPosBuilder_ == null) {
@@ -864,7 +864,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        */
       public Builder clearHintCenterPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -877,7 +877,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getHintCenterPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -885,7 +885,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return internalGetHintCenterPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder() {
         if (hintCenterPosBuilder_ != null) {
@@ -896,7 +896,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.Vector hint_center_pos = 12;</code>
+       * <code>.Vector hint_center_pos = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -914,7 +914,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 9;</code>
+       * <code>uint32 material_id = 15;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -922,7 +922,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 9;</code>
+       * <code>uint32 material_id = 15;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -934,7 +934,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 material_id = 9;</code>
+       * <code>uint32 material_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -946,7 +946,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -954,7 +954,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -966,7 +966,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -978,7 +978,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int cBENILCDDCB_ ;
       /**
-       * <code>uint32 CBENILCDDCB = 1;</code>
+       * <code>uint32 CBENILCDDCB = 11;</code>
        * @return The cBENILCDDCB.
        */
       @java.lang.Override
@@ -986,7 +986,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return cBENILCDDCB_;
       }
       /**
-       * <code>uint32 CBENILCDDCB = 1;</code>
+       * <code>uint32 CBENILCDDCB = 11;</code>
        * @param value The cBENILCDDCB to set.
        * @return This builder for chaining.
        */
@@ -998,7 +998,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 CBENILCDDCB = 1;</code>
+       * <code>uint32 CBENILCDDCB = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCBENILCDDCB() {
@@ -1010,7 +1010,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 8;</code>
+       * <code>uint32 config_id = 13;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -1018,7 +1018,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 8;</code>
+       * <code>uint32 config_id = 13;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -1030,7 +1030,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 config_id = 8;</code>
+       * <code>uint32 config_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -1042,7 +1042,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int MapLayerId_ ;
       /**
-       * <code>uint32 _map_layer_id = 7;</code>
+       * <code>uint32 _map_layer_id = 6;</code>
        * @return The mapLayerId.
        */
       @java.lang.Override
@@ -1050,7 +1050,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return MapLayerId_;
       }
       /**
-       * <code>uint32 _map_layer_id = 7;</code>
+       * <code>uint32 _map_layer_id = 6;</code>
        * @param value The mapLayerId to set.
        * @return This builder for chaining.
        */
@@ -1062,7 +1062,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 _map_layer_id = 7;</code>
+       * <code>uint32 _map_layer_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearMapLayerId() {
@@ -1074,7 +1074,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 5;</code>
+       * <code>uint32 group_id = 7;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -1082,7 +1082,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 5;</code>
+       * <code>uint32 group_id = 7;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -1094,7 +1094,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 group_id = 5;</code>
+       * <code>uint32 group_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -1106,7 +1106,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int hintRadius_ ;
       /**
-       * <code>uint32 hint_radius = 11;</code>
+       * <code>uint32 hint_radius = 5;</code>
        * @return The hintRadius.
        */
       @java.lang.Override
@@ -1114,7 +1114,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return hintRadius_;
       }
       /**
-       * <code>uint32 hint_radius = 11;</code>
+       * <code>uint32 hint_radius = 5;</code>
        * @param value The hintRadius to set.
        * @return This builder for chaining.
        */
@@ -1126,7 +1126,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 hint_radius = 11;</code>
+       * <code>uint32 hint_radius = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearHintRadius() {
@@ -1138,7 +1138,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private boolean isAllCollected_ ;
       /**
-       * <code>bool is_all_collected = 15;</code>
+       * <code>bool is_all_collected = 8;</code>
        * @return The isAllCollected.
        */
       @java.lang.Override
@@ -1146,7 +1146,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return isAllCollected_;
       }
       /**
-       * <code>bool is_all_collected = 15;</code>
+       * <code>bool is_all_collected = 8;</code>
        * @param value The isAllCollected to set.
        * @return This builder for chaining.
        */
@@ -1158,7 +1158,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>bool is_all_collected = 15;</code>
+       * <code>bool is_all_collected = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAllCollected() {
@@ -1170,7 +1170,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private boolean isHintValid_ ;
       /**
-       * <code>bool is_hint_valid = 3;</code>
+       * <code>bool is_hint_valid = 1;</code>
        * @return The isHintValid.
        */
       @java.lang.Override
@@ -1178,7 +1178,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return isHintValid_;
       }
       /**
-       * <code>bool is_hint_valid = 3;</code>
+       * <code>bool is_hint_valid = 1;</code>
        * @param value The isHintValid to set.
        * @return This builder for chaining.
        */
@@ -1190,7 +1190,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>bool is_hint_valid = 3;</code>
+       * <code>bool is_hint_valid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsHintValid() {
@@ -1267,12 +1267,12 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#OneoffGatherPointDetectorData.proto\032\014V" +
       "ector.proto\"\377\001\n\035OneoffGatherPointDetecto" +
-      "rData\022 \n\017hint_center_pos\030\014 \001(\0132\007.Vector\022" +
-      "\023\n\013material_id\030\t \001(\r\022\020\n\010scene_id\030\004 \001(\r\022\023" +
-      "\n\013CBENILCDDCB\030\001 \001(\r\022\021\n\tconfig_id\030\010 \001(\r\022\025" +
-      "\n\r_map_layer_id\030\007 \001(\r\022\020\n\010group_id\030\005 \001(\r\022" +
-      "\023\n\013hint_radius\030\013 \001(\r\022\030\n\020is_all_collected" +
-      "\030\017 \001(\010\022\025\n\ris_hint_valid\030\003 \001(\010B\033\n\031emu.gra" +
+      "rData\022 \n\017hint_center_pos\030\003 \001(\0132\007.Vector\022" +
+      "\023\n\013material_id\030\017 \001(\r\022\020\n\010scene_id\030\016 \001(\r\022\023" +
+      "\n\013CBENILCDDCB\030\013 \001(\r\022\021\n\tconfig_id\030\r \001(\r\022\025" +
+      "\n\r_map_layer_id\030\006 \001(\r\022\020\n\010group_id\030\007 \001(\r\022" +
+      "\023\n\013hint_radius\030\005 \001(\r\022\030\n\020is_all_collected" +
+      "\030\010 \001(\010\022\025\n\ris_hint_valid\030\001 \001(\010B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

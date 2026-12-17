@@ -103,13 +103,13 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
     float getSpeed();
 
     /**
-     * <code>uint32 LGIDIOIEGCI = 10;</code>
+     * <code>uint32 LGIDIOIEGCI = 20000;</code>
      * @return The lGIDIOIEGCI.
      */
     int getLGIDIOIEGCI();
 
     /**
-     * <code>uint32 AKEMOJAMLEK = 9;</code>
+     * <code>uint32 AKEMOJAMLEK = 20001;</code>
      * @return The aKEMOJAMLEK.
      */
     int getAKEMOJAMLEK();
@@ -286,10 +286,10 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
       return speed_;
     }
 
-    public static final int LGIDIOIEGCI_FIELD_NUMBER = 10;
+    public static final int LGIDIOIEGCI_FIELD_NUMBER = 20000;
     private int lGIDIOIEGCI_ = 0;
     /**
-     * <code>uint32 LGIDIOIEGCI = 10;</code>
+     * <code>uint32 LGIDIOIEGCI = 20000;</code>
      * @return The lGIDIOIEGCI.
      */
     @java.lang.Override
@@ -297,10 +297,10 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
       return lGIDIOIEGCI_;
     }
 
-    public static final int AKEMOJAMLEK_FIELD_NUMBER = 9;
+    public static final int AKEMOJAMLEK_FIELD_NUMBER = 20001;
     private int aKEMOJAMLEK_ = 0;
     /**
-     * <code>uint32 AKEMOJAMLEK = 9;</code>
+     * <code>uint32 AKEMOJAMLEK = 20001;</code>
      * @return The aKEMOJAMLEK.
      */
     @java.lang.Override
@@ -346,14 +346,14 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
       if (oOPEGAGEENC_ != false) {
         output.writeBool(8, oOPEGAGEENC_);
       }
-      if (aKEMOJAMLEK_ != 0) {
-        output.writeUInt32(9, aKEMOJAMLEK_);
-      }
-      if (lGIDIOIEGCI_ != 0) {
-        output.writeUInt32(10, lGIDIOIEGCI_);
-      }
       if (startIndex_ != 0) {
         output.writeUInt32(11, startIndex_);
+      }
+      if (lGIDIOIEGCI_ != 0) {
+        output.writeUInt32(20000, lGIDIOIEGCI_);
+      }
+      if (aKEMOJAMLEK_ != 0) {
+        output.writeUInt32(20001, aKEMOJAMLEK_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -396,17 +396,17 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(8, oOPEGAGEENC_);
       }
-      if (aKEMOJAMLEK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, aKEMOJAMLEK_);
-      }
-      if (lGIDIOIEGCI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, lGIDIOIEGCI_);
-      }
       if (startIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(11, startIndex_);
+      }
+      if (lGIDIOIEGCI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, lGIDIOIEGCI_);
+      }
+      if (aKEMOJAMLEK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, aKEMOJAMLEK_);
       }
       return size;
     }
@@ -862,21 +862,21 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000010;
                 break;
               } // case 64
-              case 72: {
-                aKEMOJAMLEK_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 72
-              case 80: {
-                lGIDIOIEGCI_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 80
               case 88: {
                 startIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 88
+              case 160000: {
+                lGIDIOIEGCI_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 160000
+              case 160008: {
+                aKEMOJAMLEK_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1386,7 +1386,7 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lGIDIOIEGCI_ ;
       /**
-       * <code>uint32 LGIDIOIEGCI = 10;</code>
+       * <code>uint32 LGIDIOIEGCI = 20000;</code>
        * @return The lGIDIOIEGCI.
        */
       @java.lang.Override
@@ -1394,7 +1394,7 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
         return lGIDIOIEGCI_;
       }
       /**
-       * <code>uint32 LGIDIOIEGCI = 10;</code>
+       * <code>uint32 LGIDIOIEGCI = 20000;</code>
        * @param value The lGIDIOIEGCI to set.
        * @return This builder for chaining.
        */
@@ -1406,7 +1406,7 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LGIDIOIEGCI = 10;</code>
+       * <code>uint32 LGIDIOIEGCI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLGIDIOIEGCI() {
@@ -1418,7 +1418,7 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aKEMOJAMLEK_ ;
       /**
-       * <code>uint32 AKEMOJAMLEK = 9;</code>
+       * <code>uint32 AKEMOJAMLEK = 20001;</code>
        * @return The aKEMOJAMLEK.
        */
       @java.lang.Override
@@ -1426,7 +1426,7 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
         return aKEMOJAMLEK_;
       }
       /**
-       * <code>uint32 AKEMOJAMLEK = 9;</code>
+       * <code>uint32 AKEMOJAMLEK = 20001;</code>
        * @param value The aKEMOJAMLEK to set.
        * @return This builder for chaining.
        */
@@ -1438,7 +1438,7 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 AKEMOJAMLEK = 9;</code>
+       * <code>uint32 AKEMOJAMLEK = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearAKEMOJAMLEK() {
@@ -1513,15 +1513,15 @@ public final class BMJNJLKCODGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BMJNJLKCODG.proto\032\021AONPAENJADL.proto\"\372" +
+      "\n\021BMJNJLKCODG.proto\032\021AONPAENJADL.proto\"\376" +
       "\001\n\013BMJNJLKCODG\022!\n\013BCOFNPNHJCI\030\007 \003(\0132\014.AO" +
       "NPAENJADL\022\022\n\nstart_time\030\001 \001(\004\022\023\n\013EEFABND" +
       "BKCO\030\002 \001(\r\022\022\n\nis_started\030\006 \001(\010\022\023\n\013OOPEGA" +
       "GEENC\030\010 \001(\010\022\023\n\013DEEKKONIOPE\030\004 \001(\002\022\023\n\013HMHC" +
       "GLCNBMK\030\003 \001(\r\022\023\n\013start_index\030\013 \001(\r\022\r\n\005sp" +
-      "eed\030\005 \001(\002\022\023\n\013LGIDIOIEGCI\030\n \001(\r\022\023\n\013AKEMOJ" +
-      "AMLEK\030\t \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "eed\030\005 \001(\002\022\025\n\013LGIDIOIEGCI\030\240\234\001 \001(\r\022\025\n\013AKEM" +
+      "OJAMLEK\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

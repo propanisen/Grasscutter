@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "FMDFIKLPPGO.proto";
 
 message BEGGDNFNJJP {
-  repeated FMDFIKLPPGO BBJHGNFMGLA = 8;
-  uint32 level_id = 13;
-  bool is_open = 7;
-  bool is_finish = 12;
+  repeated FMDFIKLPPGO BBJHGNFMGLA = 20000;
+  uint32 level_id = 20001;
+  bool is_open = 20002;
+  bool is_finish = 20003;
 }

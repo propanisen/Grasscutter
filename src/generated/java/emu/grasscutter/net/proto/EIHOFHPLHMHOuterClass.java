@@ -31,13 +31,13 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 15;</code>
+     * <code>uint32 avatar_id = 20000;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>bool is_trial = 12;</code>
+     * <code>bool is_trial = 20001;</code>
      * @return The isTrial.
      */
     boolean getIsTrial();
@@ -84,10 +84,10 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.EIHOFHPLHMHOuterClass.EIHOFHPLHMH.class, emu.grasscutter.net.proto.EIHOFHPLHMHOuterClass.EIHOFHPLHMH.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 15;
+    public static final int AVATAR_ID_FIELD_NUMBER = 20000;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 15;</code>
+     * <code>uint32 avatar_id = 20000;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
       return avatarId_;
     }
 
-    public static final int IS_TRIAL_FIELD_NUMBER = 12;
+    public static final int IS_TRIAL_FIELD_NUMBER = 20001;
     private boolean isTrial_ = false;
     /**
-     * <code>bool is_trial = 12;</code>
+     * <code>bool is_trial = 20001;</code>
      * @return The isTrial.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isTrial_ != false) {
-        output.writeBool(12, isTrial_);
-      }
       if (avatarId_ != 0) {
-        output.writeUInt32(15, avatarId_);
+        output.writeUInt32(20000, avatarId_);
+      }
+      if (isTrial_ != false) {
+        output.writeBool(20001, isTrial_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isTrial_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isTrial_);
-      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, avatarId_);
+          .computeUInt32Size(20000, avatarId_);
+      }
+      if (isTrial_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, isTrial_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 96: {
-                isTrial_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 120: {
+              case 160000: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 160000
+              case 160008: {
+                isTrial_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 15;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 15;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 15;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -459,7 +459,7 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isTrial_ ;
       /**
-       * <code>bool is_trial = 12;</code>
+       * <code>bool is_trial = 20001;</code>
        * @return The isTrial.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
         return isTrial_;
       }
       /**
-       * <code>bool is_trial = 12;</code>
+       * <code>bool is_trial = 20001;</code>
        * @param value The isTrial to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_trial = 12;</code>
+       * <code>bool is_trial = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTrial() {
@@ -554,9 +554,9 @@ public final class EIHOFHPLHMHOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021EIHOFHPLHMH.proto\"2\n\013EIHOFHPLHMH\022\021\n\tav" +
-      "atar_id\030\017 \001(\r\022\020\n\010is_trial\030\014 \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\021EIHOFHPLHMH.proto\"6\n\013EIHOFHPLHMH\022\023\n\tav" +
+      "atar_id\030\240\234\001 \001(\r\022\022\n\010is_trial\030\241\234\001 \001(\010B\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,25 +31,25 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo> 
         getLevelInfoListList();
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo getLevelInfoList(int index);
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfoOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfoOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.class, emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 11;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo> levelInfoList_;
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
       return levelInfoList_;
     }
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+     * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfoOrBuilder getLevelInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(11, levelInfoList_.get(i));
+        output.writeMessage(20000, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(levelInfoList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 160002: {
                 emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.parser(),
@@ -469,7 +469,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfoOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo value) {
@@ -545,7 +545,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo value) {
         if (levelInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo value) {
@@ -588,7 +588,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo> values) {
@@ -631,7 +631,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfoOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfoOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder addLevelInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 11;</code>
+       * <code>repeated .AkaFesAstrolabeLevelInfo level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder> 
            getLevelInfoListBuilderList() {
@@ -787,10 +787,10 @@ public final class AkaFesAstrolabeInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031AkaFesAstrolabeInfo.proto\032\036AkaFesAstro" +
-      "labeLevelInfo.proto\"I\n\023AkaFesAstrolabeIn" +
-      "fo\0222\n\017level_info_list\030\013 \003(\0132\031.AkaFesAstr" +
-      "olabeLevelInfoB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "labeLevelInfo.proto\"K\n\023AkaFesAstrolabeIn" +
+      "fo\0224\n\017level_info_list\030\240\234\001 \003(\0132\031.AkaFesAs" +
+      "trolabeLevelInfoB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

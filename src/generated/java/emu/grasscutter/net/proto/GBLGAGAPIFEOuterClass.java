@@ -31,25 +31,25 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC> 
         getAvatarListList();
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC getAvatarList(int index);
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     int getAvatarListCount();
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFCOrBuilder> 
         getAvatarListOrBuilderList();
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFCOrBuilder getAvatarListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.class, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder.class);
     }
 
-    public static final int AVATAR_LIST_FIELD_NUMBER = 4;
+    public static final int AVATAR_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC> avatarList_;
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC> getAvatarListList() {
       return avatarList_;
     }
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFCOrBuilder> 
@@ -116,21 +116,21 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
       return avatarList_;
     }
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     @java.lang.Override
     public int getAvatarListCount() {
       return avatarList_.size();
     }
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC getAvatarList(int index) {
       return avatarList_.get(index);
     }
     /**
-     * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+     * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFCOrBuilder getAvatarListOrBuilder(
@@ -153,7 +153,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < avatarList_.size(); i++) {
-        output.writeMessage(4, avatarList_.get(i));
+        output.writeMessage(20000, avatarList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(avatarList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 160002: {
                 emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.parser(),
@@ -469,7 +469,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
                   avatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFCOrBuilder> avatarListBuilder_;
 
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC> getAvatarListList() {
         if (avatarListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public int getAvatarListCount() {
         if (avatarListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC getAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC value) {
@@ -545,7 +545,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder addAvatarList(emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC value) {
         if (avatarListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC value) {
@@ -588,7 +588,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder addAvatarList(
           emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC> values) {
@@ -631,7 +631,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public Builder removeAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder getAvatarListBuilder(
           int index) {
         return internalGetAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFCOrBuilder getAvatarListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFCOrBuilder> 
            getAvatarListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder addAvatarListBuilder() {
         return internalGetAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.getDefaultInstance());
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder addAvatarListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.getDefaultInstance());
       }
       /**
-       * <code>repeated .ILMONMILAFC avatar_list = 4;</code>
+       * <code>repeated .ILMONMILAFC avatar_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder> 
            getAvatarListBuilderList() {
@@ -786,10 +786,10 @@ public final class GBLGAGAPIFEOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021GBLGAGAPIFE.proto\032\021ILMONMILAFC.proto\"0" +
-      "\n\013GBLGAGAPIFE\022!\n\013avatar_list\030\004 \003(\0132\014.ILM" +
-      "ONMILAFCB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021GBLGAGAPIFE.proto\032\021ILMONMILAFC.proto\"2" +
+      "\n\013GBLGAGAPIFE\022#\n\013avatar_list\030\240\234\001 \003(\0132\014.I" +
+      "LMONMILAFCB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

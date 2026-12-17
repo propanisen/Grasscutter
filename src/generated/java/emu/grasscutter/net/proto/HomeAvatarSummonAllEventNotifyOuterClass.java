@@ -31,25 +31,25 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> 
         getSummonEventListList();
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo getSummonEventList(int index);
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     int getSummonEventListCount();
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfoOrBuilder> 
         getSummonEventListOrBuilderList();
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfoOrBuilder getSummonEventListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
               emu.grasscutter.net.proto.HomeAvatarSummonAllEventNotifyOuterClass.HomeAvatarSummonAllEventNotify.class, emu.grasscutter.net.proto.HomeAvatarSummonAllEventNotifyOuterClass.HomeAvatarSummonAllEventNotify.Builder.class);
     }
 
-    public static final int SUMMON_EVENT_LIST_FIELD_NUMBER = 9;
+    public static final int SUMMON_EVENT_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> summonEventList_;
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> getSummonEventListList() {
       return summonEventList_;
     }
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
       return summonEventList_;
     }
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     @java.lang.Override
     public int getSummonEventListCount() {
       return summonEventList_.size();
     }
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo getSummonEventList(int index) {
       return summonEventList_.get(index);
     }
     /**
-     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+     * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfoOrBuilder getSummonEventListOrBuilder(
@@ -153,7 +153,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < summonEventList_.size(); i++) {
-        output.writeMessage(9, summonEventList_.get(i));
+        output.writeMessage(2, summonEventList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 18: {
                 emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.parser(),
@@ -469,7 +469,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
                   summonEventListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
           emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfoOrBuilder> summonEventListBuilder_;
 
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> getSummonEventListList() {
         if (summonEventListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public int getSummonEventListCount() {
         if (summonEventListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo getSummonEventList(int index) {
         if (summonEventListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder setSummonEventList(
           int index, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo value) {
@@ -545,7 +545,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder setSummonEventList(
           int index, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder addSummonEventList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo value) {
         if (summonEventListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder addSummonEventList(
           int index, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo value) {
@@ -588,7 +588,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder addSummonEventList(
           emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder addSummonEventList(
           int index, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder addAllSummonEventList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> values) {
@@ -631,7 +631,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder clearSummonEventList() {
         if (summonEventListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public Builder removeSummonEventList(int index) {
         if (summonEventListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder getSummonEventListBuilder(
           int index) {
         return internalGetSummonEventListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfoOrBuilder getSummonEventListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfoOrBuilder> 
            getSummonEventListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder addSummonEventListBuilder() {
         return internalGetSummonEventListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder addSummonEventListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
             index, emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 9;</code>
+       * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.Builder> 
            getSummonEventListBuilderList() {
@@ -789,7 +789,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
       "\n$HomeAvatarSummonAllEventNotify.proto\032\037" +
       "HomeAvatarSummonEventInfo.proto\"W\n\036HomeA" +
       "vatarSummonAllEventNotify\0225\n\021summon_even" +
-      "t_list\030\t \003(\0132\032.HomeAvatarSummonEventInfo" +
+      "t_list\030\002 \003(\0132\032.HomeAvatarSummonEventInfo" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -76,13 +76,13 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
     long getCardGuid();
 
     /**
-     * <code>uint32 _background_id = 2;</code>
+     * <code>uint32 _background_id = 20000;</code>
      * @return The backgroundId.
      */
     int getBackgroundId();
 
     /**
-     * <code>uint32 _card_index = 5;</code>
+     * <code>uint32 _card_index = 20001;</code>
      * @return The cardIndex.
      */
     int getCardIndex();
@@ -209,10 +209,10 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
       return cardGuid_;
     }
 
-    public static final int _BACKGROUND_ID_FIELD_NUMBER = 2;
+    public static final int _BACKGROUND_ID_FIELD_NUMBER = 20000;
     private int BackgroundId_ = 0;
     /**
-     * <code>uint32 _background_id = 2;</code>
+     * <code>uint32 _background_id = 20000;</code>
      * @return The backgroundId.
      */
     @java.lang.Override
@@ -220,10 +220,10 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
       return BackgroundId_;
     }
 
-    public static final int _CARD_INDEX_FIELD_NUMBER = 5;
+    public static final int _CARD_INDEX_FIELD_NUMBER = 20001;
     private int CardIndex_ = 0;
     /**
-     * <code>uint32 _card_index = 5;</code>
+     * <code>uint32 _card_index = 20001;</code>
      * @return The cardIndex.
      */
     @java.lang.Override
@@ -248,17 +248,17 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
       if (cardGuid_ != 0L) {
         output.writeFixed64(1, cardGuid_);
       }
-      if (BackgroundId_ != 0) {
-        output.writeUInt32(2, BackgroundId_);
-      }
       for (int i = 0; i < CardSticker_.size(); i++) {
         output.writeMessage(3, CardSticker_.get(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(4, getCardTextInfo());
       }
+      if (BackgroundId_ != 0) {
+        output.writeUInt32(20000, BackgroundId_);
+      }
       if (CardIndex_ != 0) {
-        output.writeUInt32(5, CardIndex_);
+        output.writeUInt32(20001, CardIndex_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -267,10 +267,6 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
       if (cardGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeFixed64Size(1, cardGuid_);
-      }
-      if (BackgroundId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, BackgroundId_);
       }
 
           {
@@ -285,9 +281,13 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getCardTextInfo());
       }
+      if (BackgroundId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, BackgroundId_);
+      }
       if (CardIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, CardIndex_);
+          .computeUInt32Size(20001, CardIndex_);
       }
       return size;
     }
@@ -649,11 +649,6 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 9
-              case 16: {
-                BackgroundId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
               case 26: {
                 emu.grasscutter.net.proto.LanV6CardSticker._LanV6CardSticker m =
                     input.readMessage(
@@ -674,11 +669,16 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 34
-              case 40: {
+              case 160000: {
+                BackgroundId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160000
+              case 160008: {
                 CardIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1083,7 +1083,7 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
 
       private int BackgroundId_ ;
       /**
-       * <code>uint32 _background_id = 2;</code>
+       * <code>uint32 _background_id = 20000;</code>
        * @return The backgroundId.
        */
       @java.lang.Override
@@ -1091,7 +1091,7 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
         return BackgroundId_;
       }
       /**
-       * <code>uint32 _background_id = 2;</code>
+       * <code>uint32 _background_id = 20000;</code>
        * @param value The backgroundId to set.
        * @return This builder for chaining.
        */
@@ -1103,7 +1103,7 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _background_id = 2;</code>
+       * <code>uint32 _background_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBackgroundId() {
@@ -1115,7 +1115,7 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
 
       private int CardIndex_ ;
       /**
-       * <code>uint32 _card_index = 5;</code>
+       * <code>uint32 _card_index = 20001;</code>
        * @return The cardIndex.
        */
       @java.lang.Override
@@ -1123,7 +1123,7 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
         return CardIndex_;
       }
       /**
-       * <code>uint32 _card_index = 5;</code>
+       * <code>uint32 _card_index = 20001;</code>
        * @param value The cardIndex to set.
        * @return This builder for chaining.
        */
@@ -1135,7 +1135,7 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _card_index = 5;</code>
+       * <code>uint32 _card_index = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardIndex() {
@@ -1211,13 +1211,13 @@ public final class LanV6CardDetail extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_LanV6CardDetail.proto\032\027_LanV6CardStic" +
-      "ker.proto\032\030_LanV6CardTextInfo.proto\"\253\001\n\020" +
+      "ker.proto\032\030_LanV6CardTextInfo.proto\"\257\001\n\020" +
       "_LanV6CardDetail\022)\n\r_card_sticker\030\003 \003(\0132" +
       "\022._LanV6CardSticker\022,\n\017_card_text_info\030\004" +
       " \001(\0132\023._LanV6CardTextInfo\022\021\n\tcard_guid\030\001" +
-      " \001(\006\022\026\n\016_background_id\030\002 \001(\r\022\023\n\013_card_in" +
-      "dex\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      " \001(\006\022\030\n\016_background_id\030\240\234\001 \001(\r\022\025\n\013_card_" +
+      "index\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

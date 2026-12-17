@@ -4,5 +4,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 message ShortAbilityHashPair {
   sfixed32 ability_name_hash = 15;
-  sfixed32 ability_config_hash = 13;
+  sfixed32 ability_config_hash = 5;
 }

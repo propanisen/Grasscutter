@@ -31,37 +31,37 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> 
         getInvokesList();
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry getInvokes(int index);
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     int getInvokesCount();
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> 
         getInvokesOrBuilderList();
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder getInvokesOrBuilder(
         int index);
 
     /**
-     * <code>bool is_init_hash = 8;</code>
+     * <code>bool is_init_hash = 11;</code>
      * @return The isInitHash.
      */
     boolean getIsInitHash();
 
     /**
-     * <code>uint32 entity_id = 2;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -109,18 +109,18 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.ClientAbilityChangeNotifyOuterClass.ClientAbilityChangeNotify.class, emu.grasscutter.net.proto.ClientAbilityChangeNotifyOuterClass.ClientAbilityChangeNotify.Builder.class);
     }
 
-    public static final int INVOKES_FIELD_NUMBER = 12;
+    public static final int INVOKES_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> invokes_;
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> getInvokesList() {
       return invokes_;
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> 
@@ -128,21 +128,21 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
       return invokes_;
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     @java.lang.Override
     public int getInvokesCount() {
       return invokes_.size();
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry getInvokes(int index) {
       return invokes_.get(index);
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder getInvokesOrBuilder(
@@ -150,10 +150,10 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
       return invokes_.get(index);
     }
 
-    public static final int IS_INIT_HASH_FIELD_NUMBER = 8;
+    public static final int IS_INIT_HASH_FIELD_NUMBER = 11;
     private boolean isInitHash_ = false;
     /**
-     * <code>bool is_init_hash = 8;</code>
+     * <code>bool is_init_hash = 11;</code>
      * @return The isInitHash.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
       return isInitHash_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 2;
+    public static final int ENTITY_ID_FIELD_NUMBER = 6;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 2;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -186,27 +186,19 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      for (int i = 0; i < invokes_.size(); i++) {
+        output.writeMessage(1, invokes_.get(i));
+      }
       if (entityId_ != 0) {
-        output.writeUInt32(2, entityId_);
+        output.writeUInt32(6, entityId_);
       }
       if (isInitHash_ != false) {
-        output.writeBool(8, isInitHash_);
-      }
-      for (int i = 0; i < invokes_.size(); i++) {
-        output.writeMessage(12, invokes_.get(i));
+        output.writeBool(11, isInitHash_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, entityId_);
-      }
-      if (isInitHash_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isInitHash_);
-      }
 
           {
             final int count = invokes_.size();
@@ -216,6 +208,14 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
             }
             size += 1 * count;
           }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, entityId_);
+      }
+      if (isInitHash_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isInitHash_);
+      }
       return size;
     }
     @java.lang.Override
@@ -528,17 +528,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 16: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 64: {
-                isInitHash_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 98: {
+              case 10: {
                 emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.parser(),
@@ -550,7 +540,17 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
                   invokesBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 10
+              case 48: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 88: {
+                isInitHash_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -581,7 +581,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
           emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> invokesBuilder_;
 
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> getInvokesList() {
         if (invokesBuilder_ == null) {
@@ -591,7 +591,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public int getInvokesCount() {
         if (invokesBuilder_ == null) {
@@ -601,7 +601,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry getInvokes(int index) {
         if (invokesBuilder_ == null) {
@@ -611,7 +611,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder setInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry value) {
@@ -626,7 +626,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder setInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder builderForValue) {
@@ -640,7 +640,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder addInvokes(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry value) {
         if (invokesBuilder_ == null) {
@@ -654,7 +654,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder addInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry value) {
@@ -669,7 +669,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder addInvokes(
           emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder builderForValue) {
@@ -683,7 +683,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder addInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder builderForValue) {
@@ -697,7 +697,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder addAllInvokes(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> values) {
@@ -712,7 +712,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder clearInvokes() {
         if (invokesBuilder_ == null) {
@@ -725,7 +725,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public Builder removeInvokes(int index) {
         if (invokesBuilder_ == null) {
@@ -738,14 +738,14 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder getInvokesBuilder(
           int index) {
         return internalGetInvokesFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder getInvokesOrBuilder(
           int index) {
@@ -755,7 +755,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> 
            getInvokesOrBuilderList() {
@@ -766,14 +766,14 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder addInvokesBuilder() {
         return internalGetInvokesFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder addInvokesBuilder(
           int index) {
@@ -781,7 +781,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 12;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder> 
            getInvokesBuilderList() {
@@ -804,7 +804,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
 
       private boolean isInitHash_ ;
       /**
-       * <code>bool is_init_hash = 8;</code>
+       * <code>bool is_init_hash = 11;</code>
        * @return The isInitHash.
        */
       @java.lang.Override
@@ -812,7 +812,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return isInitHash_;
       }
       /**
-       * <code>bool is_init_hash = 8;</code>
+       * <code>bool is_init_hash = 11;</code>
        * @param value The isInitHash to set.
        * @return This builder for chaining.
        */
@@ -824,7 +824,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>bool is_init_hash = 8;</code>
+       * <code>bool is_init_hash = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsInitHash() {
@@ -836,7 +836,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 2;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -844,7 +844,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 2;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -856,7 +856,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 entity_id = 2;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -933,9 +933,9 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037ClientAbilityChangeNotify.proto\032\030Abili" +
       "tyInvokeEntry.proto\"j\n\031ClientAbilityChan" +
-      "geNotify\022$\n\007invokes\030\014 \003(\0132\023.AbilityInvok" +
-      "eEntry\022\024\n\014is_init_hash\030\010 \001(\010\022\021\n\tentity_i" +
-      "d\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "geNotify\022$\n\007invokes\030\001 \003(\0132\023.AbilityInvok" +
+      "eEntry\022\024\n\014is_init_hash\030\013 \001(\010\022\021\n\tentity_i" +
+      "d\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

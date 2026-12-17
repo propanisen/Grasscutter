@@ -61,24 +61,24 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getLCLFPBMNJHFOrBuilder();
 
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @return A list containing the replayConfigNameList.
      */
     java.util.List<java.lang.String>
         getReplayConfigNameListList();
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @return The count of replayConfigNameList.
      */
     int getReplayConfigNameListCount();
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @param index The index of the element to return.
      * @return The replayConfigNameList at the given index.
      */
     java.lang.String getReplayConfigNameList(int index);
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @param index The index of the value to return.
      * @return The bytes of the replayConfigNameList at the given index.
      */
@@ -110,7 +110,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
     boolean getFOJNJFAHNBH();
 
     /**
-     * <code>uint32 _camera_config_id = 8;</code>
+     * <code>uint32 _camera_config_id = 5;</code>
      * @return The cameraConfigId.
      */
     int getCameraConfigId();
@@ -212,12 +212,12 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
       return lCLFPBMNJHF_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : lCLFPBMNJHF_;
     }
 
-    public static final int _REPLAY_CONFIG_NAME_LIST_FIELD_NUMBER = 15;
+    public static final int _REPLAY_CONFIG_NAME_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList ReplayConfigNameList_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @return A list containing the replayConfigNameList.
      */
     public com.google.protobuf.ProtocolStringList
@@ -225,14 +225,14 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
       return ReplayConfigNameList_;
     }
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @return The count of replayConfigNameList.
      */
     public int getReplayConfigNameListCount() {
       return ReplayConfigNameList_.size();
     }
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @param index The index of the element to return.
      * @return The replayConfigNameList at the given index.
      */
@@ -240,7 +240,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
       return ReplayConfigNameList_.get(index);
     }
     /**
-     * <code>repeated string _replay_config_name_list = 15;</code>
+     * <code>repeated string _replay_config_name_list = 1;</code>
      * @param index The index of the value to return.
      * @return The bytes of the replayConfigNameList at the given index.
      */
@@ -293,10 +293,10 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
       return fOJNJFAHNBH_;
     }
 
-    public static final int _CAMERA_CONFIG_ID_FIELD_NUMBER = 8;
+    public static final int _CAMERA_CONFIG_ID_FIELD_NUMBER = 5;
     private int CameraConfigId_ = 0;
     /**
-     * <code>uint32 _camera_config_id = 8;</code>
+     * <code>uint32 _camera_config_id = 5;</code>
      * @return The cameraConfigId.
      */
     @java.lang.Override
@@ -318,11 +318,11 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (CameraConfigId_ != 0) {
-        output.writeUInt32(8, CameraConfigId_);
-      }
       for (int i = 0; i < ReplayConfigNameList_.size(); i++) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 15, ReplayConfigNameList_.getRaw(i));
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, ReplayConfigNameList_.getRaw(i));
+      }
+      if (CameraConfigId_ != 0) {
+        output.writeUInt32(5, CameraConfigId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getFKEJGKDKMNF());
@@ -346,10 +346,6 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (CameraConfigId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, CameraConfigId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < ReplayConfigNameList_.size(); i++) {
@@ -357,6 +353,10 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         }
         size += dataSize;
         size += 1 * getReplayConfigNameListList().size();
+      }
+      if (CameraConfigId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, CameraConfigId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -757,16 +757,16 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 64: {
-                CameraConfigId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 64
-              case 122: {
+              case 10: {
                 ensureReplayConfigNameListIsMutable();
                 ReplayConfigNameList_.add(input.readStringRequireUtf8());
                 break;
-              } // case 122
+              } // case 10
+              case 40: {
+                CameraConfigId_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 40
               case 160002: {
                 input.readMessage(
                     internalGetFKEJGKDKMNFFieldBuilder().getBuilder(),
@@ -1065,7 +1065,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @return A list containing the replayConfigNameList.
        */
       public com.google.protobuf.ProtocolStringList
@@ -1074,14 +1074,14 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return ReplayConfigNameList_;
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @return The count of replayConfigNameList.
        */
       public int getReplayConfigNameListCount() {
         return ReplayConfigNameList_.size();
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @param index The index of the element to return.
        * @return The replayConfigNameList at the given index.
        */
@@ -1089,7 +1089,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return ReplayConfigNameList_.get(index);
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @param index The index of the value to return.
        * @return The bytes of the replayConfigNameList at the given index.
        */
@@ -1098,7 +1098,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return ReplayConfigNameList_.getByteString(index);
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The replayConfigNameList to set.
        * @return This builder for chaining.
@@ -1113,7 +1113,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @param value The replayConfigNameList to add.
        * @return This builder for chaining.
        */
@@ -1127,7 +1127,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @param values The replayConfigNameList to add.
        * @return This builder for chaining.
        */
@@ -1141,7 +1141,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearReplayConfigNameList() {
@@ -1152,7 +1152,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated string _replay_config_name_list = 15;</code>
+       * <code>repeated string _replay_config_name_list = 1;</code>
        * @param value The bytes of the replayConfigNameList to add.
        * @return This builder for chaining.
        */
@@ -1297,7 +1297,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
 
       private int CameraConfigId_ ;
       /**
-       * <code>uint32 _camera_config_id = 8;</code>
+       * <code>uint32 _camera_config_id = 5;</code>
        * @return The cameraConfigId.
        */
       @java.lang.Override
@@ -1305,7 +1305,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return CameraConfigId_;
       }
       /**
-       * <code>uint32 _camera_config_id = 8;</code>
+       * <code>uint32 _camera_config_id = 5;</code>
        * @param value The cameraConfigId to set.
        * @return This builder for chaining.
        */
@@ -1317,7 +1317,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 _camera_config_id = 8;</code>
+       * <code>uint32 _camera_config_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCameraConfigId() {
@@ -1396,9 +1396,9 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
       "to\"\357\001\n\024_UgcShortVideoRecord\022\036\n\013FKEJGKDKM" +
       "NF\030\240\234\001 \001(\0132\007.Vector\022\036\n\013LCLFPBMNJHF\030\241\234\001 \001" +
       "(\0132\007.Vector\022 \n\030_replay_config_name_list\030" +
-      "\017 \003(\t\022\025\n\013KKHKIILOLLN\030\242\234\001 \001(\002\022\025\n\013COKFPGMK" +
+      "\001 \003(\t\022\025\n\013KKHKIILOLLN\030\242\234\001 \001(\002\022\025\n\013COKFPGMK" +
       "CHI\030\243\234\001 \001(\002\022\025\n\013HIMEMDELPIO\030\244\234\001 \001(\010\022\025\n\013FO" +
-      "JNJFAHNBH\030\245\234\001 \001(\010\022\031\n\021_camera_config_id\030\010" +
+      "JNJFAHNBH\030\245\234\001 \001(\010\022\031\n\021_camera_config_id\030\005" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

@@ -31,42 +31,42 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+     * <code>repeated uint32 _affected_tier_id_list = 1;</code>
      * @return A list containing the affectedTierIdList.
      */
     java.util.List<java.lang.Integer> getAffectedTierIdListList();
     /**
-     * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+     * <code>repeated uint32 _affected_tier_id_list = 1;</code>
      * @return The count of affectedTierIdList.
      */
     int getAffectedTierIdListCount();
     /**
-     * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+     * <code>repeated uint32 _affected_tier_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The affectedTierIdList at the given index.
      */
     int getAffectedTierIdList(int index);
 
     /**
-     * <code>bool HBHFBAGFADF = 12;</code>
+     * <code>bool HBHFBAGFADF = 14;</code>
      * @return The hBHFBAGFADF.
      */
     boolean getHBHFBAGFADF();
 
     /**
-     * <code>bool FEEHKLNIONE = 15;</code>
+     * <code>bool FEEHKLNIONE = 6;</code>
      * @return The fEEHKLNIONE.
      */
     boolean getFEEHKLNIONE();
 
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 _battle_pass_plan = 3;</code>
+     * <code>uint32 _battle_pass_plan = 5;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
@@ -114,12 +114,12 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.BattlePassSetRewardPlanRsp._BattlePassSetRewardPlanRsp.class, emu.grasscutter.net.proto.BattlePassSetRewardPlanRsp._BattlePassSetRewardPlanRsp.Builder.class);
     }
 
-    public static final int _AFFECTED_TIER_ID_LIST_FIELD_NUMBER = 5;
+    public static final int _AFFECTED_TIER_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList AffectedTierIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+     * <code>repeated uint32 _affected_tier_id_list = 1;</code>
      * @return A list containing the affectedTierIdList.
      */
     @java.lang.Override
@@ -128,14 +128,14 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
       return AffectedTierIdList_;
     }
     /**
-     * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+     * <code>repeated uint32 _affected_tier_id_list = 1;</code>
      * @return The count of affectedTierIdList.
      */
     public int getAffectedTierIdListCount() {
       return AffectedTierIdList_.size();
     }
     /**
-     * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+     * <code>repeated uint32 _affected_tier_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The affectedTierIdList at the given index.
      */
@@ -144,10 +144,10 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
     }
     private int AffectedTierIdListMemoizedSerializedSize = -1;
 
-    public static final int HBHFBAGFADF_FIELD_NUMBER = 12;
+    public static final int HBHFBAGFADF_FIELD_NUMBER = 14;
     private boolean hBHFBAGFADF_ = false;
     /**
-     * <code>bool HBHFBAGFADF = 12;</code>
+     * <code>bool HBHFBAGFADF = 14;</code>
      * @return The hBHFBAGFADF.
      */
     @java.lang.Override
@@ -155,10 +155,10 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
       return hBHFBAGFADF_;
     }
 
-    public static final int FEEHKLNIONE_FIELD_NUMBER = 15;
+    public static final int FEEHKLNIONE_FIELD_NUMBER = 6;
     private boolean fEEHKLNIONE_ = false;
     /**
-     * <code>bool FEEHKLNIONE = 15;</code>
+     * <code>bool FEEHKLNIONE = 6;</code>
      * @return The fEEHKLNIONE.
      */
     @java.lang.Override
@@ -166,10 +166,10 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
       return fEEHKLNIONE_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -177,10 +177,10 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
       return retcode_;
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 3;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 5;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 3;</code>
+     * <code>uint32 _battle_pass_plan = 5;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
@@ -203,33 +203,29 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (BattlePassPlan_ != 0) {
-        output.writeUInt32(3, BattlePassPlan_);
-      }
       if (getAffectedTierIdListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(AffectedTierIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < AffectedTierIdList_.size(); i++) {
         output.writeUInt32NoTag(AffectedTierIdList_.getInt(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
-      }
-      if (hBHFBAGFADF_ != false) {
-        output.writeBool(12, hBHFBAGFADF_);
+      if (BattlePassPlan_ != 0) {
+        output.writeUInt32(5, BattlePassPlan_);
       }
       if (fEEHKLNIONE_ != false) {
-        output.writeBool(15, fEEHKLNIONE_);
+        output.writeBool(6, fEEHKLNIONE_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
+      }
+      if (hBHFBAGFADF_ != false) {
+        output.writeBool(14, hBHFBAGFADF_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (BattlePassPlan_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, BattlePassPlan_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < AffectedTierIdList_.size(); i++) {
@@ -244,17 +240,21 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         }
         AffectedTierIdListMemoizedSerializedSize = dataSize;
       }
-      if (retcode_ != 0) {
+      if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
-      }
-      if (hBHFBAGFADF_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, hBHFBAGFADF_);
+          .computeUInt32Size(5, BattlePassPlan_);
       }
       if (fEEHKLNIONE_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, fEEHKLNIONE_);
+          .computeBoolSize(6, fEEHKLNIONE_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, retcode_);
+      }
+      if (hBHFBAGFADF_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, hBHFBAGFADF_);
       }
       return size;
     }
@@ -561,18 +561,13 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 24: {
-                BattlePassPlan_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 40: {
+              case 8: {
                 int v = input.readUInt32();
                 ensureAffectedTierIdListIsMutable();
                 AffectedTierIdList_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAffectedTierIdListIsMutable();
@@ -581,22 +576,27 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 72: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+              } // case 10
+              case 40: {
+                BattlePassPlan_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 72
-              case 96: {
-                hBHFBAGFADF_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 120: {
+              } // case 40
+              case 48: {
                 fEEHKLNIONE_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 48
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
+              case 112: {
+                hBHFBAGFADF_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -622,7 +622,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+       * <code>repeated uint32 _affected_tier_id_list = 1;</code>
        * @return A list containing the affectedTierIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -631,14 +631,14 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return AffectedTierIdList_;
       }
       /**
-       * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+       * <code>repeated uint32 _affected_tier_id_list = 1;</code>
        * @return The count of affectedTierIdList.
        */
       public int getAffectedTierIdListCount() {
         return AffectedTierIdList_.size();
       }
       /**
-       * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+       * <code>repeated uint32 _affected_tier_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The affectedTierIdList at the given index.
        */
@@ -646,7 +646,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return AffectedTierIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+       * <code>repeated uint32 _affected_tier_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The affectedTierIdList to set.
        * @return This builder for chaining.
@@ -661,7 +661,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+       * <code>repeated uint32 _affected_tier_id_list = 1;</code>
        * @param value The affectedTierIdList to add.
        * @return This builder for chaining.
        */
@@ -674,7 +674,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+       * <code>repeated uint32 _affected_tier_id_list = 1;</code>
        * @param values The affectedTierIdList to add.
        * @return This builder for chaining.
        */
@@ -688,7 +688,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 _affected_tier_id_list = 5;</code>
+       * <code>repeated uint32 _affected_tier_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAffectedTierIdList() {
@@ -700,7 +700,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
 
       private boolean hBHFBAGFADF_ ;
       /**
-       * <code>bool HBHFBAGFADF = 12;</code>
+       * <code>bool HBHFBAGFADF = 14;</code>
        * @return The hBHFBAGFADF.
        */
       @java.lang.Override
@@ -708,7 +708,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return hBHFBAGFADF_;
       }
       /**
-       * <code>bool HBHFBAGFADF = 12;</code>
+       * <code>bool HBHFBAGFADF = 14;</code>
        * @param value The hBHFBAGFADF to set.
        * @return This builder for chaining.
        */
@@ -720,7 +720,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool HBHFBAGFADF = 12;</code>
+       * <code>bool HBHFBAGFADF = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearHBHFBAGFADF() {
@@ -732,7 +732,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
 
       private boolean fEEHKLNIONE_ ;
       /**
-       * <code>bool FEEHKLNIONE = 15;</code>
+       * <code>bool FEEHKLNIONE = 6;</code>
        * @return The fEEHKLNIONE.
        */
       @java.lang.Override
@@ -740,7 +740,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return fEEHKLNIONE_;
       }
       /**
-       * <code>bool FEEHKLNIONE = 15;</code>
+       * <code>bool FEEHKLNIONE = 6;</code>
        * @param value The fEEHKLNIONE to set.
        * @return This builder for chaining.
        */
@@ -752,7 +752,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool FEEHKLNIONE = 15;</code>
+       * <code>bool FEEHKLNIONE = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearFEEHKLNIONE() {
@@ -764,7 +764,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -772,7 +772,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -796,7 +796,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 3;</code>
+       * <code>uint32 _battle_pass_plan = 5;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -804,7 +804,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 3;</code>
+       * <code>uint32 _battle_pass_plan = 5;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
@@ -816,7 +816,7 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 3;</code>
+       * <code>uint32 _battle_pass_plan = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassPlan() {
@@ -893,9 +893,9 @@ public final class BattlePassSetRewardPlanRsp extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_BattlePassSetRewardPlanRsp.proto\"\223\001\n\033" +
       "_BattlePassSetRewardPlanRsp\022\036\n\026_affected" +
-      "_tier_id_list\030\005 \003(\r\022\023\n\013HBHFBAGFADF\030\014 \001(\010" +
-      "\022\023\n\013FEEHKLNIONE\030\017 \001(\010\022\017\n\007retcode\030\t \001(\005\022\031" +
-      "\n\021_battle_pass_plan\030\003 \001(\rB\033\n\031emu.grasscu" +
+      "_tier_id_list\030\001 \003(\r\022\023\n\013HBHFBAGFADF\030\016 \001(\010" +
+      "\022\023\n\013FEEHKLNIONE\030\006 \001(\010\022\017\n\007retcode\030\013 \001(\005\022\031" +
+      "\n\021_battle_pass_plan\030\005 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

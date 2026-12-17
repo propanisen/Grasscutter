@@ -31,25 +31,25 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM> 
         getOGDLCAIMFHDList();
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM getOGDLCAIMFHD(int index);
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     int getOGDLCAIMFHDCount();
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMMOrBuilder> 
         getOGDLCAIMFHDOrBuilderList();
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMMOrBuilder getOGDLCAIMFHDOrBuilder(
         int index);
@@ -113,18 +113,18 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int OGDLCAIMFHD_FIELD_NUMBER = 7;
+    public static final int OGDLCAIMFHD_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM> oGDLCAIMFHD_;
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM> getOGDLCAIMFHDList() {
       return oGDLCAIMFHD_;
     }
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMMOrBuilder> 
@@ -132,21 +132,21 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
       return oGDLCAIMFHD_;
     }
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     @java.lang.Override
     public int getOGDLCAIMFHDCount() {
       return oGDLCAIMFHD_.size();
     }
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM getOGDLCAIMFHD(int index) {
       return oGDLCAIMFHD_.get(index);
     }
     /**
-     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+     * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMMOrBuilder getOGDLCAIMFHDOrBuilder(
@@ -198,7 +198,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         output.writeMessage(3, getPNBPGDLCHNC());
       }
       for (int i = 0; i < oGDLCAIMFHD_.size(); i++) {
-        output.writeMessage(7, oGDLCAIMFHD_.get(i));
+        output.writeMessage(9, oGDLCAIMFHD_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -545,7 +545,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 26
-              case 58: {
+              case 74: {
                 emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM m =
                     input.readMessage(
                         emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.parser(),
@@ -557,7 +557,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
                   oGDLCAIMFHDBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -588,7 +588,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM, emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder, emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMMOrBuilder> oGDLCAIMFHDBuilder_;
 
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM> getOGDLCAIMFHDList() {
         if (oGDLCAIMFHDBuilder_ == null) {
@@ -598,7 +598,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public int getOGDLCAIMFHDCount() {
         if (oGDLCAIMFHDBuilder_ == null) {
@@ -608,7 +608,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM getOGDLCAIMFHD(int index) {
         if (oGDLCAIMFHDBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder setOGDLCAIMFHD(
           int index, emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM value) {
@@ -633,7 +633,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder setOGDLCAIMFHD(
           int index, emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder builderForValue) {
@@ -647,7 +647,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder addOGDLCAIMFHD(emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM value) {
         if (oGDLCAIMFHDBuilder_ == null) {
@@ -661,7 +661,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder addOGDLCAIMFHD(
           int index, emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM value) {
@@ -676,7 +676,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder addOGDLCAIMFHD(
           emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder builderForValue) {
@@ -690,7 +690,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder addOGDLCAIMFHD(
           int index, emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder builderForValue) {
@@ -704,7 +704,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder addAllOGDLCAIMFHD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM> values) {
@@ -719,7 +719,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder clearOGDLCAIMFHD() {
         if (oGDLCAIMFHDBuilder_ == null) {
@@ -732,7 +732,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public Builder removeOGDLCAIMFHD(int index) {
         if (oGDLCAIMFHDBuilder_ == null) {
@@ -745,14 +745,14 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder getOGDLCAIMFHDBuilder(
           int index) {
         return internalGetOGDLCAIMFHDFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMMOrBuilder getOGDLCAIMFHDOrBuilder(
           int index) {
@@ -762,7 +762,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMMOrBuilder> 
            getOGDLCAIMFHDOrBuilderList() {
@@ -773,14 +773,14 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder addOGDLCAIMFHDBuilder() {
         return internalGetOGDLCAIMFHDFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.getDefaultInstance());
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder addOGDLCAIMFHDBuilder(
           int index) {
@@ -788,7 +788,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.getDefaultInstance());
       }
       /**
-       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 7;</code>
+       * <code>repeated .CGPKHBGAFMM OGDLCAIMFHD = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CGPKHBGAFMMOuterClass.CGPKHBGAFMM.Builder> 
            getOGDLCAIMFHDBuilderList() {
@@ -995,7 +995,7 @@ public final class Mvm2DetailInfo extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\025_Mvm2DetailInfo.proto\032\021CGPKHBGAFMM.pro" +
       "to\032\021OMNMAIIHHDJ.proto\"W\n\017_Mvm2DetailInfo" +
-      "\022!\n\013OGDLCAIMFHD\030\007 \003(\0132\014.CGPKHBGAFMM\022!\n\013P" +
+      "\022!\n\013OGDLCAIMFHD\030\t \003(\0132\014.CGPKHBGAFMM\022!\n\013P" +
       "NBPGDLCHNC\030\003 \001(\0132\014.OMNMAIIHHDJB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };

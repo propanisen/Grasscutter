@@ -31,12 +31,12 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string ENOPBNNPDFB = 1;</code>
+     * <code>string ENOPBNNPDFB = 20000;</code>
      * @return The eNOPBNNPDFB.
      */
     java.lang.String getENOPBNNPDFB();
     /**
-     * <code>string ENOPBNNPDFB = 1;</code>
+     * <code>string ENOPBNNPDFB = 20000;</code>
      * @return The bytes for eNOPBNNPDFB.
      */
     com.google.protobuf.ByteString
@@ -58,25 +58,25 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
     emu.grasscutter.net.proto.FJFKBKCECBCOuterClass.FJFKBKCECBCOrBuilder getMNNMOFNEFEKOrBuilder();
 
     /**
-     * <code>string PECGECKPLMF = 5;</code>
+     * <code>string PECGECKPLMF = 20001;</code>
      * @return The pECGECKPLMF.
      */
     java.lang.String getPECGECKPLMF();
     /**
-     * <code>string PECGECKPLMF = 5;</code>
+     * <code>string PECGECKPLMF = 20001;</code>
      * @return The bytes for pECGECKPLMF.
      */
     com.google.protobuf.ByteString
         getPECGECKPLMFBytes();
 
     /**
-     * <code>uint32 JNLJNHALBOC = 3;</code>
+     * <code>uint32 JNLJNHALBOC = 20002;</code>
      * @return The jNLJNHALBOC.
      */
     int getJNLJNHALBOC();
 
     /**
-     * <code>uint32 KKHKMDNENCL = 2;</code>
+     * <code>uint32 KKHKMDNENCL = 20003;</code>
      * @return The kKHKMDNENCL.
      */
     int getKKHKMDNENCL();
@@ -126,11 +126,11 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int ENOPBNNPDFB_FIELD_NUMBER = 1;
+    public static final int ENOPBNNPDFB_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object eNOPBNNPDFB_ = "";
     /**
-     * <code>string ENOPBNNPDFB = 1;</code>
+     * <code>string ENOPBNNPDFB = 20000;</code>
      * @return The eNOPBNNPDFB.
      */
     @java.lang.Override
@@ -147,7 +147,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string ENOPBNNPDFB = 1;</code>
+     * <code>string ENOPBNNPDFB = 20000;</code>
      * @return The bytes for eNOPBNNPDFB.
      */
     @java.lang.Override
@@ -191,11 +191,11 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
       return mNNMOFNEFEK_ == null ? emu.grasscutter.net.proto.FJFKBKCECBCOuterClass.FJFKBKCECBC.getDefaultInstance() : mNNMOFNEFEK_;
     }
 
-    public static final int PECGECKPLMF_FIELD_NUMBER = 5;
+    public static final int PECGECKPLMF_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private volatile java.lang.Object pECGECKPLMF_ = "";
     /**
-     * <code>string PECGECKPLMF = 5;</code>
+     * <code>string PECGECKPLMF = 20001;</code>
      * @return The pECGECKPLMF.
      */
     @java.lang.Override
@@ -212,7 +212,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string PECGECKPLMF = 5;</code>
+     * <code>string PECGECKPLMF = 20001;</code>
      * @return The bytes for pECGECKPLMF.
      */
     @java.lang.Override
@@ -230,10 +230,10 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int JNLJNHALBOC_FIELD_NUMBER = 3;
+    public static final int JNLJNHALBOC_FIELD_NUMBER = 20002;
     private int jNLJNHALBOC_ = 0;
     /**
-     * <code>uint32 JNLJNHALBOC = 3;</code>
+     * <code>uint32 JNLJNHALBOC = 20002;</code>
      * @return The jNLJNHALBOC.
      */
     @java.lang.Override
@@ -241,10 +241,10 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
       return jNLJNHALBOC_;
     }
 
-    public static final int KKHKMDNENCL_FIELD_NUMBER = 2;
+    public static final int KKHKMDNENCL_FIELD_NUMBER = 20003;
     private int kKHKMDNENCL_ = 0;
     /**
-     * <code>uint32 KKHKMDNENCL = 2;</code>
+     * <code>uint32 KKHKMDNENCL = 20003;</code>
      * @return The kKHKMDNENCL.
      */
     @java.lang.Override
@@ -266,42 +266,42 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eNOPBNNPDFB_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1, eNOPBNNPDFB_);
-      }
-      if (kKHKMDNENCL_ != 0) {
-        output.writeUInt32(2, kKHKMDNENCL_);
-      }
-      if (jNLJNHALBOC_ != 0) {
-        output.writeUInt32(3, jNLJNHALBOC_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(4, getMNNMOFNEFEK());
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eNOPBNNPDFB_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, eNOPBNNPDFB_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pECGECKPLMF_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 5, pECGECKPLMF_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20001, pECGECKPLMF_);
+      }
+      if (jNLJNHALBOC_ != 0) {
+        output.writeUInt32(20002, jNLJNHALBOC_);
+      }
+      if (kKHKMDNENCL_ != 0) {
+        output.writeUInt32(20003, kKHKMDNENCL_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eNOPBNNPDFB_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, eNOPBNNPDFB_);
-      }
-      if (kKHKMDNENCL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, kKHKMDNENCL_);
-      }
-      if (jNLJNHALBOC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, jNLJNHALBOC_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getMNNMOFNEFEK());
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eNOPBNNPDFB_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, eNOPBNNPDFB_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pECGECKPLMF_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, pECGECKPLMF_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20001, pECGECKPLMF_);
+      }
+      if (jNLJNHALBOC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, jNLJNHALBOC_);
+      }
+      if (kKHKMDNENCL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, kKHKMDNENCL_);
       }
       return size;
     }
@@ -619,21 +619,6 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
-                eNOPBNNPDFB_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              case 16: {
-                kKHKMDNENCL_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 24: {
-                jNLJNHALBOC_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
               case 34: {
                 input.readMessage(
                     internalGetMNNMOFNEFEKFieldBuilder().getBuilder(),
@@ -641,11 +626,26 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000002;
                 break;
               } // case 34
-              case 42: {
+              case 160002: {
+                eNOPBNNPDFB_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160002
+              case 160010: {
                 pECGECKPLMF_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 42
+              } // case 160010
+              case 160016: {
+                jNLJNHALBOC_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160016
+              case 160024: {
+                kKHKMDNENCL_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -665,7 +665,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object eNOPBNNPDFB_ = "";
       /**
-       * <code>string ENOPBNNPDFB = 1;</code>
+       * <code>string ENOPBNNPDFB = 20000;</code>
        * @return The eNOPBNNPDFB.
        */
       public java.lang.String getENOPBNNPDFB() {
@@ -681,7 +681,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string ENOPBNNPDFB = 1;</code>
+       * <code>string ENOPBNNPDFB = 20000;</code>
        * @return The bytes for eNOPBNNPDFB.
        */
       public com.google.protobuf.ByteString
@@ -698,7 +698,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string ENOPBNNPDFB = 1;</code>
+       * <code>string ENOPBNNPDFB = 20000;</code>
        * @param value The eNOPBNNPDFB to set.
        * @return This builder for chaining.
        */
@@ -711,7 +711,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string ENOPBNNPDFB = 1;</code>
+       * <code>string ENOPBNNPDFB = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearENOPBNNPDFB() {
@@ -721,7 +721,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string ENOPBNNPDFB = 1;</code>
+       * <code>string ENOPBNNPDFB = 20000;</code>
        * @param value The bytes for eNOPBNNPDFB to set.
        * @return This builder for chaining.
        */
@@ -856,7 +856,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object pECGECKPLMF_ = "";
       /**
-       * <code>string PECGECKPLMF = 5;</code>
+       * <code>string PECGECKPLMF = 20001;</code>
        * @return The pECGECKPLMF.
        */
       public java.lang.String getPECGECKPLMF() {
@@ -872,7 +872,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PECGECKPLMF = 5;</code>
+       * <code>string PECGECKPLMF = 20001;</code>
        * @return The bytes for pECGECKPLMF.
        */
       public com.google.protobuf.ByteString
@@ -889,7 +889,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PECGECKPLMF = 5;</code>
+       * <code>string PECGECKPLMF = 20001;</code>
        * @param value The pECGECKPLMF to set.
        * @return This builder for chaining.
        */
@@ -902,7 +902,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PECGECKPLMF = 5;</code>
+       * <code>string PECGECKPLMF = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPECGECKPLMF() {
@@ -912,7 +912,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PECGECKPLMF = 5;</code>
+       * <code>string PECGECKPLMF = 20001;</code>
        * @param value The bytes for pECGECKPLMF to set.
        * @return This builder for chaining.
        */
@@ -928,7 +928,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int jNLJNHALBOC_ ;
       /**
-       * <code>uint32 JNLJNHALBOC = 3;</code>
+       * <code>uint32 JNLJNHALBOC = 20002;</code>
        * @return The jNLJNHALBOC.
        */
       @java.lang.Override
@@ -936,7 +936,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return jNLJNHALBOC_;
       }
       /**
-       * <code>uint32 JNLJNHALBOC = 3;</code>
+       * <code>uint32 JNLJNHALBOC = 20002;</code>
        * @param value The jNLJNHALBOC to set.
        * @return This builder for chaining.
        */
@@ -948,7 +948,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 JNLJNHALBOC = 3;</code>
+       * <code>uint32 JNLJNHALBOC = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearJNLJNHALBOC() {
@@ -960,7 +960,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kKHKMDNENCL_ ;
       /**
-       * <code>uint32 KKHKMDNENCL = 2;</code>
+       * <code>uint32 KKHKMDNENCL = 20003;</code>
        * @return The kKHKMDNENCL.
        */
       @java.lang.Override
@@ -968,7 +968,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return kKHKMDNENCL_;
       }
       /**
-       * <code>uint32 KKHKMDNENCL = 2;</code>
+       * <code>uint32 KKHKMDNENCL = 20003;</code>
        * @param value The kKHKMDNENCL to set.
        * @return This builder for chaining.
        */
@@ -980,7 +980,7 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 KKHKMDNENCL = 2;</code>
+       * <code>uint32 KKHKMDNENCL = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearKKHKMDNENCL() {
@@ -1055,12 +1055,12 @@ public final class PDOHMBLHDAKOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PDOHMBLHDAK.proto\032\021FJFKBKCECBC.proto\"\204" +
-      "\001\n\013PDOHMBLHDAK\022\023\n\013ENOPBNNPDFB\030\001 \001(\t\022!\n\013M" +
-      "NNMOFNEFEK\030\004 \001(\0132\014.FJFKBKCECBC\022\023\n\013PECGEC" +
-      "KPLMF\030\005 \001(\t\022\023\n\013JNLJNHALBOC\030\003 \001(\r\022\023\n\013KKHK" +
-      "MDNENCL\030\002 \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\021PDOHMBLHDAK.proto\032\021FJFKBKCECBC.proto\"\214" +
+      "\001\n\013PDOHMBLHDAK\022\025\n\013ENOPBNNPDFB\030\240\234\001 \001(\t\022!\n" +
+      "\013MNNMOFNEFEK\030\004 \001(\0132\014.FJFKBKCECBC\022\025\n\013PECG" +
+      "ECKPLMF\030\241\234\001 \001(\t\022\025\n\013JNLJNHALBOC\030\242\234\001 \001(\r\022\025" +
+      "\n\013KKHKMDNENCL\030\243\234\001 \001(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,13 +31,13 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CBELIAIPJAN = 7;</code>
+     * <code>uint32 CBELIAIPJAN = 12;</code>
      * @return The cBELIAIPJAN.
      */
     int getCBELIAIPJAN();
 
     /**
-     * <code>uint32 HAGPHFNDOEH = 12;</code>
+     * <code>uint32 HAGPHFNDOEH = 8;</code>
      * @return The hAGPHFNDOEH.
      */
     int getHAGPHFNDOEH();
@@ -84,10 +84,10 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.class, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder.class);
     }
 
-    public static final int CBELIAIPJAN_FIELD_NUMBER = 7;
+    public static final int CBELIAIPJAN_FIELD_NUMBER = 12;
     private int cBELIAIPJAN_ = 0;
     /**
-     * <code>uint32 CBELIAIPJAN = 7;</code>
+     * <code>uint32 CBELIAIPJAN = 12;</code>
      * @return The cBELIAIPJAN.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
       return cBELIAIPJAN_;
     }
 
-    public static final int HAGPHFNDOEH_FIELD_NUMBER = 12;
+    public static final int HAGPHFNDOEH_FIELD_NUMBER = 8;
     private int hAGPHFNDOEH_ = 0;
     /**
-     * <code>uint32 HAGPHFNDOEH = 12;</code>
+     * <code>uint32 HAGPHFNDOEH = 8;</code>
      * @return The hAGPHFNDOEH.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cBELIAIPJAN_ != 0) {
-        output.writeUInt32(7, cBELIAIPJAN_);
-      }
       if (hAGPHFNDOEH_ != 0) {
-        output.writeUInt32(12, hAGPHFNDOEH_);
+        output.writeUInt32(8, hAGPHFNDOEH_);
+      }
+      if (cBELIAIPJAN_ != 0) {
+        output.writeUInt32(12, cBELIAIPJAN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cBELIAIPJAN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, cBELIAIPJAN_);
-      }
       if (hAGPHFNDOEH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, hAGPHFNDOEH_);
+          .computeUInt32Size(8, hAGPHFNDOEH_);
+      }
+      if (cBELIAIPJAN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, cBELIAIPJAN_);
       }
       return size;
     }
@@ -397,14 +397,14 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 56: {
-                cBELIAIPJAN_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 56
-              case 96: {
+              case 64: {
                 hAGPHFNDOEH_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              case 96: {
+                cBELIAIPJAN_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 96
               default: {
@@ -426,7 +426,7 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cBELIAIPJAN_ ;
       /**
-       * <code>uint32 CBELIAIPJAN = 7;</code>
+       * <code>uint32 CBELIAIPJAN = 12;</code>
        * @return The cBELIAIPJAN.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
         return cBELIAIPJAN_;
       }
       /**
-       * <code>uint32 CBELIAIPJAN = 7;</code>
+       * <code>uint32 CBELIAIPJAN = 12;</code>
        * @param value The cBELIAIPJAN to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CBELIAIPJAN = 7;</code>
+       * <code>uint32 CBELIAIPJAN = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCBELIAIPJAN() {
@@ -458,7 +458,7 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hAGPHFNDOEH_ ;
       /**
-       * <code>uint32 HAGPHFNDOEH = 12;</code>
+       * <code>uint32 HAGPHFNDOEH = 8;</code>
        * @return The hAGPHFNDOEH.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
         return hAGPHFNDOEH_;
       }
       /**
-       * <code>uint32 HAGPHFNDOEH = 12;</code>
+       * <code>uint32 HAGPHFNDOEH = 8;</code>
        * @param value The hAGPHFNDOEH to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HAGPHFNDOEH = 12;</code>
+       * <code>uint32 HAGPHFNDOEH = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearHAGPHFNDOEH() {
@@ -554,7 +554,7 @@ public final class IEKIAKEBONHOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021IEKIAKEBONH.proto\"7\n\013IEKIAKEBONH\022\023\n\013CB" +
-      "ELIAIPJAN\030\007 \001(\r\022\023\n\013HAGPHFNDOEH\030\014 \001(\rB\033\n\031" +
+      "ELIAIPJAN\030\014 \001(\r\022\023\n\013HAGPHFNDOEH\030\010 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,31 +31,31 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo> 
         getDailyDungeonInfoListList();
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo getDailyDungeonInfoList(int index);
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     int getDailyDungeonInfoListCount();
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfoOrBuilder> 
         getDailyDungeonInfoListOrBuilderList();
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfoOrBuilder getDailyDungeonInfoListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -103,18 +103,18 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
               emu.grasscutter.net.proto.GetDailyDungeonEntryInfoRspOuterClass.GetDailyDungeonEntryInfoRsp.class, emu.grasscutter.net.proto.GetDailyDungeonEntryInfoRspOuterClass.GetDailyDungeonEntryInfoRsp.Builder.class);
     }
 
-    public static final int DAILY_DUNGEON_INFO_LIST_FIELD_NUMBER = 7;
+    public static final int DAILY_DUNGEON_INFO_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo> dailyDungeonInfoList_;
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo> getDailyDungeonInfoListList() {
       return dailyDungeonInfoList_;
     }
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfoOrBuilder> 
@@ -122,21 +122,21 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
       return dailyDungeonInfoList_;
     }
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     @java.lang.Override
     public int getDailyDungeonInfoListCount() {
       return dailyDungeonInfoList_.size();
     }
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo getDailyDungeonInfoList(int index) {
       return dailyDungeonInfoList_.get(index);
     }
     /**
-     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+     * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfoOrBuilder getDailyDungeonInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
       return dailyDungeonInfoList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -169,16 +169,20 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < dailyDungeonInfoList_.size(); i++) {
-        output.writeMessage(7, dailyDungeonInfoList_.get(i));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeInt32(4, retcode_);
+      }
+      for (int i = 0; i < dailyDungeonInfoList_.size(); i++) {
+        output.writeMessage(8, dailyDungeonInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, retcode_);
+      }
 
           {
             final int count = dailyDungeonInfoList_.size();
@@ -188,10 +192,6 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
             }
             size += 1 * count;
           }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
-      }
       return size;
     }
     @java.lang.Override
@@ -492,7 +492,12 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 58: {
+              case 32: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 66: {
                 emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.parser(),
@@ -504,12 +509,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
                   dailyDungeonInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
           emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo, emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder, emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfoOrBuilder> dailyDungeonInfoListBuilder_;
 
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo> getDailyDungeonInfoListList() {
         if (dailyDungeonInfoListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public int getDailyDungeonInfoListCount() {
         if (dailyDungeonInfoListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo getDailyDungeonInfoList(int index) {
         if (dailyDungeonInfoListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder setDailyDungeonInfoList(
           int index, emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo value) {
@@ -585,7 +585,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder setDailyDungeonInfoList(
           int index, emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder addDailyDungeonInfoList(emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo value) {
         if (dailyDungeonInfoListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder addDailyDungeonInfoList(
           int index, emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo value) {
@@ -628,7 +628,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder addDailyDungeonInfoList(
           emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder addDailyDungeonInfoList(
           int index, emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder addAllDailyDungeonInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo> values) {
@@ -671,7 +671,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder clearDailyDungeonInfoList() {
         if (dailyDungeonInfoListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public Builder removeDailyDungeonInfoList(int index) {
         if (dailyDungeonInfoListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder getDailyDungeonInfoListBuilder(
           int index) {
         return internalGetDailyDungeonInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfoOrBuilder getDailyDungeonInfoListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfoOrBuilder> 
            getDailyDungeonInfoListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder addDailyDungeonInfoListBuilder() {
         return internalGetDailyDungeonInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder addDailyDungeonInfoListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
             index, emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 7;</code>
+       * <code>repeated .DailyDungeonEntryInfo daily_dungeon_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DailyDungeonEntryInfoOuterClass.DailyDungeonEntryInfo.Builder> 
            getDailyDungeonInfoListBuilderList() {
@@ -763,7 +763,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -861,8 +861,8 @@ public final class GetDailyDungeonEntryInfoRspOuterClass extends com.google.prot
       "\n!GetDailyDungeonEntryInfoRsp.proto\032\033Dai" +
       "lyDungeonEntryInfo.proto\"g\n\033GetDailyDung" +
       "eonEntryInfoRsp\0227\n\027daily_dungeon_info_li" +
-      "st\030\007 \003(\0132\026.DailyDungeonEntryInfo\022\017\n\007retc" +
-      "ode\030\014 \001(\005B\033\n\031emu.grasscutter.net.protob\006" +
+      "st\030\010 \003(\0132\026.DailyDungeonEntryInfo\022\017\n\007retc" +
+      "ode\030\004 \001(\005B\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,24 +31,24 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+     * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
      * @return A list containing the fHKCCHJCGBA.
      */
     java.util.List<java.lang.Integer> getFHKCCHJCGBAList();
     /**
-     * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+     * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
      * @return The count of fHKCCHJCGBA.
      */
     int getFHKCCHJCGBACount();
     /**
-     * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+     * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
      * @param index The index of the element to return.
      * @return The fHKCCHJCGBA at the given index.
      */
     int getFHKCCHJCGBA(int index);
 
     /**
-     * <code>uint32 CIDAIGANDEI = 1;</code>
+     * <code>uint32 CIDAIGANDEI = 20001;</code>
      * @return The cIDAIGANDEI.
      */
     int getCIDAIGANDEI();
@@ -96,12 +96,12 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.class, emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.Builder.class);
     }
 
-    public static final int FHKCCHJCGBA_FIELD_NUMBER = 2;
+    public static final int FHKCCHJCGBA_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList fHKCCHJCGBA_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+     * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
      * @return A list containing the fHKCCHJCGBA.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
       return fHKCCHJCGBA_;
     }
     /**
-     * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+     * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
      * @return The count of fHKCCHJCGBA.
      */
     public int getFHKCCHJCGBACount() {
       return fHKCCHJCGBA_.size();
     }
     /**
-     * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+     * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
      * @param index The index of the element to return.
      * @return The fHKCCHJCGBA at the given index.
      */
@@ -126,10 +126,10 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int fHKCCHJCGBAMemoizedSerializedSize = -1;
 
-    public static final int CIDAIGANDEI_FIELD_NUMBER = 1;
+    public static final int CIDAIGANDEI_FIELD_NUMBER = 20001;
     private int cIDAIGANDEI_ = 0;
     /**
-     * <code>uint32 CIDAIGANDEI = 1;</code>
+     * <code>uint32 CIDAIGANDEI = 20001;</code>
      * @return The cIDAIGANDEI.
      */
     @java.lang.Override
@@ -152,24 +152,20 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (cIDAIGANDEI_ != 0) {
-        output.writeUInt32(1, cIDAIGANDEI_);
-      }
       if (getFHKCCHJCGBAList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(fHKCCHJCGBAMemoizedSerializedSize);
       }
       for (int i = 0; i < fHKCCHJCGBA_.size(); i++) {
         output.writeUInt32NoTag(fHKCCHJCGBA_.getInt(i));
       }
+      if (cIDAIGANDEI_ != 0) {
+        output.writeUInt32(20001, cIDAIGANDEI_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cIDAIGANDEI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, cIDAIGANDEI_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < fHKCCHJCGBA_.size(); i++) {
@@ -178,11 +174,15 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getFHKCCHJCGBAList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         fHKCCHJCGBAMemoizedSerializedSize = dataSize;
+      }
+      if (cIDAIGANDEI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, cIDAIGANDEI_);
       }
       return size;
     }
@@ -454,18 +454,13 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                cIDAIGANDEI_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureFHKCCHJCGBAIsMutable();
                 fHKCCHJCGBA_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureFHKCCHJCGBAIsMutable();
@@ -474,7 +469,12 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
+              } // case 160002
+              case 160008: {
+                cIDAIGANDEI_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+       * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
        * @return A list containing the fHKCCHJCGBA.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         return fHKCCHJCGBA_;
       }
       /**
-       * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+       * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
        * @return The count of fHKCCHJCGBA.
        */
       public int getFHKCCHJCGBACount() {
         return fHKCCHJCGBA_.size();
       }
       /**
-       * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+       * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
        * @param index The index of the element to return.
        * @return The fHKCCHJCGBA at the given index.
        */
@@ -524,7 +524,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         return fHKCCHJCGBA_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+       * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
        * @param index The index to set the value at.
        * @param value The fHKCCHJCGBA to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+       * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
        * @param value The fHKCCHJCGBA to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+       * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
        * @param values The fHKCCHJCGBA to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FHKCCHJCGBA = 2;</code>
+       * <code>repeated uint32 FHKCCHJCGBA = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearFHKCCHJCGBA() {
@@ -578,7 +578,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cIDAIGANDEI_ ;
       /**
-       * <code>uint32 CIDAIGANDEI = 1;</code>
+       * <code>uint32 CIDAIGANDEI = 20001;</code>
        * @return The cIDAIGANDEI.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         return cIDAIGANDEI_;
       }
       /**
-       * <code>uint32 CIDAIGANDEI = 1;</code>
+       * <code>uint32 CIDAIGANDEI = 20001;</code>
        * @param value The cIDAIGANDEI to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CIDAIGANDEI = 1;</code>
+       * <code>uint32 CIDAIGANDEI = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCIDAIGANDEI() {
@@ -673,9 +673,9 @@ public final class VehicleCompOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021VehicleComp.proto\"7\n\013VehicleComp\022\023\n\013FH" +
-      "KCCHJCGBA\030\002 \003(\r\022\023\n\013CIDAIGANDEI\030\001 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021VehicleComp.proto\";\n\013VehicleComp\022\025\n\013FH" +
+      "KCCHJCGBA\030\240\234\001 \003(\r\022\025\n\013CIDAIGANDEI\030\241\234\001 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,13 +31,13 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 5;</code>
+     * <code>uint32 avatar_id = 4;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 _avatar_element_type = 10;</code>
+     * <code>uint32 _avatar_element_type = 15;</code>
      * @return The avatarElementType.
      */
     int getAvatarElementType();
@@ -84,10 +84,10 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
               emu.grasscutter.net.proto.GetReliquaryWearCustomDataReqOuterClass.GetReliquaryWearCustomDataReq.class, emu.grasscutter.net.proto.GetReliquaryWearCustomDataReqOuterClass.GetReliquaryWearCustomDataReq.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 5;
+    public static final int AVATAR_ID_FIELD_NUMBER = 4;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 5;</code>
+     * <code>uint32 avatar_id = 4;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
       return avatarId_;
     }
 
-    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 10;
+    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 15;
     private int AvatarElementType_ = 0;
     /**
-     * <code>uint32 _avatar_element_type = 10;</code>
+     * <code>uint32 _avatar_element_type = 15;</code>
      * @return The avatarElementType.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarId_ != 0) {
-        output.writeUInt32(5, avatarId_);
+        output.writeUInt32(4, avatarId_);
       }
       if (AvatarElementType_ != 0) {
-        output.writeUInt32(10, AvatarElementType_);
+        output.writeUInt32(15, AvatarElementType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
       int size = 0;
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, avatarId_);
+          .computeUInt32Size(4, avatarId_);
       }
       if (AvatarElementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, AvatarElementType_);
+          .computeUInt32Size(15, AvatarElementType_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 32: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 80: {
+              } // case 32
+              case 120: {
                 AvatarElementType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -458,7 +458,7 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
 
       private int AvatarElementType_ ;
       /**
-       * <code>uint32 _avatar_element_type = 10;</code>
+       * <code>uint32 _avatar_element_type = 15;</code>
        * @return The avatarElementType.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
         return AvatarElementType_;
       }
       /**
-       * <code>uint32 _avatar_element_type = 10;</code>
+       * <code>uint32 _avatar_element_type = 15;</code>
        * @param value The avatarElementType to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 _avatar_element_type = 10;</code>
+       * <code>uint32 _avatar_element_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarElementType() {
@@ -555,7 +555,7 @@ public final class GetReliquaryWearCustomDataReqOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#GetReliquaryWearCustomDataReq.proto\"P\n" +
       "\035GetReliquaryWearCustomDataReq\022\021\n\tavatar" +
-      "_id\030\005 \001(\r\022\034\n\024_avatar_element_type\030\n \001(\rB" +
+      "_id\030\004 \001(\r\022\034\n\024_avatar_element_type\030\017 \001(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

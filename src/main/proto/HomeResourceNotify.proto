@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "HomeResource.proto";
 
 message HomeResourceNotify {
-  HomeResource fetter_exp = 2;
-  HomeResource home_coin = 6;
+  HomeResource fetter_exp = 1;
+  HomeResource home_coin = 11;
 }

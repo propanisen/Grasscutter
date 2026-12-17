@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "HFLHAECFNGC.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message OPIACMKDFKA {
-  uint32 IOIFAGAEECL = 7;
-  repeated HFLHAECFNGC LPIOHBJPBCE = 15;
+  uint32 IOIFAGAEECL = 15;
+  repeated HFLHAECFNGC LPIOHBJPBCE = 14;
 }

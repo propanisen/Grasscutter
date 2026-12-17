@@ -31,25 +31,25 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> 
         getStageDataListList();
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData getStageDataList(int index);
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     int getStageDataListCount();
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> 
         getStageDataListOrBuilderList();
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder getStageDataListOrBuilder(
         int index);
@@ -103,18 +103,18 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.class, emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.Builder.class);
     }
 
-    public static final int STAGE_DATA_LIST_FIELD_NUMBER = 13;
+    public static final int STAGE_DATA_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> stageDataList_;
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> getStageDataListList() {
       return stageDataList_;
     }
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> 
@@ -122,21 +122,21 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       return stageDataList_;
     }
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     @java.lang.Override
     public int getStageDataListCount() {
       return stageDataList_.size();
     }
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData getStageDataList(int index) {
       return stageDataList_.get(index);
     }
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder getStageDataListOrBuilder(
@@ -173,7 +173,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         output.writeUInt32(2, mapRotateType_);
       }
       for (int i = 0; i < stageDataList_.size(); i++) {
-        output.writeMessage(13, stageDataList_.get(i));
+        output.writeMessage(20000, stageDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +190,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(stageDataList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -497,7 +497,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 106: {
+              case 160002: {
                 emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.parser(),
@@ -509,7 +509,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
                   stageDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> stageDataListBuilder_;
 
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> getStageDataListList() {
         if (stageDataListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public int getStageDataListCount() {
         if (stageDataListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData getStageDataList(int index) {
         if (stageDataListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder setStageDataList(
           int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData value) {
@@ -585,7 +585,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder setStageDataList(
           int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder addStageDataList(emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData value) {
         if (stageDataListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder addStageDataList(
           int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData value) {
@@ -628,7 +628,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder addStageDataList(
           emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder addStageDataList(
           int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder addAllStageDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> values) {
@@ -671,7 +671,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder clearStageDataList() {
         if (stageDataListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public Builder removeStageDataList(int index) {
         if (stageDataListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder getStageDataListBuilder(
           int index) {
         return internalGetStageDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder getStageDataListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> 
            getStageDataListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder addStageDataListBuilder() {
         return internalGetStageDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder addStageDataListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+       * <code>repeated .PacmanStageData stage_data_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder> 
            getStageDataListBuilderList() {
@@ -859,10 +859,10 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033FleurFairV2PacmanInfo.proto\032\025PacmanSta" +
-      "geData.proto\"[\n\025FleurFairV2PacmanInfo\022)\n" +
-      "\017stage_data_list\030\r \003(\0132\020.PacmanStageData" +
-      "\022\027\n\017map_rotate_type\030\002 \001(\rB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "geData.proto\"]\n\025FleurFairV2PacmanInfo\022+\n" +
+      "\017stage_data_list\030\240\234\001 \003(\0132\020.PacmanStageDa" +
+      "ta\022\027\n\017map_rotate_type\030\002 \001(\rB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

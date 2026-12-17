@@ -7,13 +7,13 @@ import "_BeyondCostumeSetInfo.proto";
 import "_BeyondExpressionInfo.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message BeyondAvatarCostumeData {
-  uint32 OBNGHILBAGG = 1;
-  uint64 avatar_guid = 2;
-  repeated BeyondCostumePlanName plan_name_list = 3;
-  uint32 BCBABNKEGGF = 4;
-  BeyondCostumeDisplayInfo display_info = 6;
-  repeated _BeyondExpressionInfo EOCDEFCJCME = 7;
-  uint32 JLHJEOJBCCM = 10;
-  repeated Uint32Pair style_order_list = 11;
-  repeated _BeyondCostumeSetInfo costume_set_list = 12;
+  uint32 OBNGHILBAGG = 20000;
+  uint64 avatar_guid = 11;
+  repeated BeyondCostumePlanName plan_name_list = 14;
+  uint32 BCBABNKEGGF = 20002;
+  BeyondCostumeDisplayInfo display_info = 8;
+  repeated _BeyondExpressionInfo EOCDEFCJCME = 20003;
+  uint32 JLHJEOJBCCM = 20004;
+  repeated Uint32Pair style_order_list = 9;
+  repeated _BeyondCostumeSetInfo costume_set_list = 1;
 }

@@ -31,19 +31,19 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 7;</code>
+     * <code>uint32 scene_id = 1;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 area_id = 1;</code>
+     * <code>uint32 area_id = 10;</code>
      * @return The areaId.
      */
     int getAreaId();
 
     /**
-     * <code>uint32 item_num = 15;</code>
+     * <code>uint32 item_num = 5;</code>
      * @return The itemNum.
      */
     int getItemNum();
@@ -90,10 +90,10 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.LevelupCityReqOuterClass.LevelupCityReq.class, emu.grasscutter.net.proto.LevelupCityReqOuterClass.LevelupCityReq.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 7;
+    public static final int SCENE_ID_FIELD_NUMBER = 1;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 7;</code>
+     * <code>uint32 scene_id = 1;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
       return sceneId_;
     }
 
-    public static final int AREA_ID_FIELD_NUMBER = 1;
+    public static final int AREA_ID_FIELD_NUMBER = 10;
     private int areaId_ = 0;
     /**
-     * <code>uint32 area_id = 1;</code>
+     * <code>uint32 area_id = 10;</code>
      * @return The areaId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
       return areaId_;
     }
 
-    public static final int ITEM_NUM_FIELD_NUMBER = 15;
+    public static final int ITEM_NUM_FIELD_NUMBER = 5;
     private int itemNum_ = 0;
     /**
-     * <code>uint32 item_num = 15;</code>
+     * <code>uint32 item_num = 5;</code>
      * @return The itemNum.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (areaId_ != 0) {
-        output.writeUInt32(1, areaId_);
-      }
       if (sceneId_ != 0) {
-        output.writeUInt32(7, sceneId_);
+        output.writeUInt32(1, sceneId_);
       }
       if (itemNum_ != 0) {
-        output.writeUInt32(15, itemNum_);
+        output.writeUInt32(5, itemNum_);
+      }
+      if (areaId_ != 0) {
+        output.writeUInt32(10, areaId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (areaId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, areaId_);
-      }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, sceneId_);
+          .computeUInt32Size(1, sceneId_);
       }
       if (itemNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, itemNum_);
+          .computeUInt32Size(5, itemNum_);
+      }
+      if (areaId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, areaId_);
       }
       return size;
     }
@@ -433,20 +433,20 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
                 done = true;
                 break;
               case 8: {
-                areaId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 56: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 120: {
+              } // case 8
+              case 40: {
                 itemNum_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 40
+              case 80: {
+                areaId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 1;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 1;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -498,7 +498,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
 
       private int areaId_ ;
       /**
-       * <code>uint32 area_id = 1;</code>
+       * <code>uint32 area_id = 10;</code>
        * @return The areaId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
         return areaId_;
       }
       /**
-       * <code>uint32 area_id = 1;</code>
+       * <code>uint32 area_id = 10;</code>
        * @param value The areaId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 area_id = 1;</code>
+       * <code>uint32 area_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaId() {
@@ -530,7 +530,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
 
       private int itemNum_ ;
       /**
-       * <code>uint32 item_num = 15;</code>
+       * <code>uint32 item_num = 5;</code>
        * @return The itemNum.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
         return itemNum_;
       }
       /**
-       * <code>uint32 item_num = 15;</code>
+       * <code>uint32 item_num = 5;</code>
        * @param value The itemNum to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 item_num = 15;</code>
+       * <code>uint32 item_num = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemNum() {
@@ -626,8 +626,8 @@ public final class LevelupCityReqOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024LevelupCityReq.proto\"E\n\016LevelupCityReq" +
-      "\022\020\n\010scene_id\030\007 \001(\r\022\017\n\007area_id\030\001 \001(\r\022\020\n\010i" +
-      "tem_num\030\017 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "\022\020\n\010scene_id\030\001 \001(\r\022\017\n\007area_id\030\n \001(\r\022\020\n\010i" +
+      "tem_num\030\005 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

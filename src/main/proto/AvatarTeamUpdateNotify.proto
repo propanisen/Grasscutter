@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "AvatarTeam.proto";
 
 message AvatarTeamUpdateNotify {
-  repeated uint64 temp_avatar_guid_list = 13;
-  map<uint32, AvatarTeam> avatar_team_map = 15;
+  repeated uint64 temp_avatar_guid_list = 8;
+  map<uint32, AvatarTeam> avatar_team_map = 9;
 }

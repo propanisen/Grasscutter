@@ -31,17 +31,17 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ChatInfo chat_info = 4;</code>
+     * <code>.ChatInfo chat_info = 3;</code>
      * @return Whether the chatInfo field is set.
      */
     boolean hasChatInfo();
     /**
-     * <code>.ChatInfo chat_info = 4;</code>
+     * <code>.ChatInfo chat_info = 3;</code>
      * @return The chatInfo.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo getChatInfo();
     /**
-     * <code>.ChatInfo chat_info = 4;</code>
+     * <code>.ChatInfo chat_info = 3;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfoOrBuilder getChatInfoOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int CHAT_INFO_FIELD_NUMBER = 4;
+    public static final int CHAT_INFO_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo chatInfo_;
     /**
-     * <code>.ChatInfo chat_info = 4;</code>
+     * <code>.ChatInfo chat_info = 3;</code>
      * @return Whether the chatInfo field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ChatInfo chat_info = 4;</code>
+     * <code>.ChatInfo chat_info = 3;</code>
      * @return The chatInfo.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
       return chatInfo_ == null ? emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.getDefaultInstance() : chatInfo_;
     }
     /**
-     * <code>.ChatInfo chat_info = 4;</code>
+     * <code>.ChatInfo chat_info = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfoOrBuilder getChatInfoOrBuilder() {
@@ -129,7 +129,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getChatInfo());
+        output.writeMessage(3, getChatInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getChatInfo());
+          .computeMessageSize(3, getChatInfo());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 26: {
                 input.readMessage(
                     internalGetChatInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 34
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfoOrBuilder> chatInfoBuilder_;
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        * @return Whether the chatInfo field is set.
        */
       public boolean hasChatInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        * @return The chatInfo.
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo getChatInfo() {
@@ -453,7 +453,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        */
       public Builder setChatInfo(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo value) {
         if (chatInfoBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        */
       public Builder setChatInfo(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        */
       public Builder mergeChatInfo(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo value) {
         if (chatInfoBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        */
       public Builder clearChatInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.Builder getChatInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
         return internalGetChatInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfoOrBuilder getChatInfoOrBuilder() {
         if (chatInfoBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.ChatInfo chat_info = 4;</code>
+       * <code>.ChatInfo chat_info = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfoOrBuilder> 
@@ -616,7 +616,7 @@ public final class PrivateChatNotifyOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027PrivateChatNotify.proto\032\016ChatInfo.prot" +
-      "o\"1\n\021PrivateChatNotify\022\034\n\tchat_info\030\004 \001(" +
+      "o\"1\n\021PrivateChatNotify\022\034\n\tchat_info\030\003 \001(" +
       "\0132\t.ChatInfoB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };

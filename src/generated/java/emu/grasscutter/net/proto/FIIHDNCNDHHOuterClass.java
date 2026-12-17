@@ -55,36 +55,36 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>repeated uint32 winner_uid_list = 3;</code>
+     * <code>repeated uint32 winner_uid_list = 20001;</code>
      * @return A list containing the winnerUidList.
      */
     java.util.List<java.lang.Integer> getWinnerUidListList();
     /**
-     * <code>repeated uint32 winner_uid_list = 3;</code>
+     * <code>repeated uint32 winner_uid_list = 20001;</code>
      * @return The count of winnerUidList.
      */
     int getWinnerUidListCount();
     /**
-     * <code>repeated uint32 winner_uid_list = 3;</code>
+     * <code>repeated uint32 winner_uid_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The winnerUidList at the given index.
      */
     int getWinnerUidList(int index);
 
     /**
-     * <code>uint32 start_time = 15;</code>
+     * <code>uint32 start_time = 20002;</code>
      * @return The startTime.
      */
     int getStartTime();
 
     /**
-     * <code>uint32 finish_time = 14;</code>
+     * <code>uint32 finish_time = 20003;</code>
      * @return The finishTime.
      */
     int getFinishTime();
 
     /**
-     * <code>uint64 guid = 1;</code>
+     * <code>uint64 guid = 20004;</code>
      * @return The guid.
      */
     long getGuid();
@@ -174,12 +174,12 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
       return cOKFKPJNKHC_.get(index);
     }
 
-    public static final int WINNER_UID_LIST_FIELD_NUMBER = 3;
+    public static final int WINNER_UID_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList winnerUidList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 winner_uid_list = 3;</code>
+     * <code>repeated uint32 winner_uid_list = 20001;</code>
      * @return A list containing the winnerUidList.
      */
     @java.lang.Override
@@ -188,14 +188,14 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
       return winnerUidList_;
     }
     /**
-     * <code>repeated uint32 winner_uid_list = 3;</code>
+     * <code>repeated uint32 winner_uid_list = 20001;</code>
      * @return The count of winnerUidList.
      */
     public int getWinnerUidListCount() {
       return winnerUidList_.size();
     }
     /**
-     * <code>repeated uint32 winner_uid_list = 3;</code>
+     * <code>repeated uint32 winner_uid_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The winnerUidList at the given index.
      */
@@ -204,10 +204,10 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int winnerUidListMemoizedSerializedSize = -1;
 
-    public static final int START_TIME_FIELD_NUMBER = 15;
+    public static final int START_TIME_FIELD_NUMBER = 20002;
     private int startTime_ = 0;
     /**
-     * <code>uint32 start_time = 15;</code>
+     * <code>uint32 start_time = 20002;</code>
      * @return The startTime.
      */
     @java.lang.Override
@@ -215,10 +215,10 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
       return startTime_;
     }
 
-    public static final int FINISH_TIME_FIELD_NUMBER = 14;
+    public static final int FINISH_TIME_FIELD_NUMBER = 20003;
     private int finishTime_ = 0;
     /**
-     * <code>uint32 finish_time = 14;</code>
+     * <code>uint32 finish_time = 20003;</code>
      * @return The finishTime.
      */
     @java.lang.Override
@@ -226,10 +226,10 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
       return finishTime_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 1;
+    public static final int GUID_FIELD_NUMBER = 20004;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 1;</code>
+     * <code>uint64 guid = 20004;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -252,55 +252,29 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (guid_ != 0L) {
-        output.writeUInt64(1, guid_);
+      for (int i = 0; i < cOKFKPJNKHC_.size(); i++) {
+        output.writeMessage(20000, cOKFKPJNKHC_.get(i));
       }
       if (getWinnerUidListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(winnerUidListMemoizedSerializedSize);
       }
       for (int i = 0; i < winnerUidList_.size(); i++) {
         output.writeUInt32NoTag(winnerUidList_.getInt(i));
       }
-      if (finishTime_ != 0) {
-        output.writeUInt32(14, finishTime_);
-      }
       if (startTime_ != 0) {
-        output.writeUInt32(15, startTime_);
+        output.writeUInt32(20002, startTime_);
       }
-      for (int i = 0; i < cOKFKPJNKHC_.size(); i++) {
-        output.writeMessage(20000, cOKFKPJNKHC_.get(i));
+      if (finishTime_ != 0) {
+        output.writeUInt32(20003, finishTime_);
+      }
+      if (guid_ != 0L) {
+        output.writeUInt64(20004, guid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (guid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, guid_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < winnerUidList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(winnerUidList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getWinnerUidListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        winnerUidListMemoizedSerializedSize = dataSize;
-      }
-      if (finishTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, finishTime_);
-      }
-      if (startTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, startTime_);
-      }
 
           {
             final int count = cOKFKPJNKHC_.size();
@@ -310,6 +284,32 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 3 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < winnerUidList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(winnerUidList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getWinnerUidListList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        winnerUidListMemoizedSerializedSize = dataSize;
+      }
+      if (startTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, startTime_);
+      }
+      if (finishTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, finishTime_);
+      }
+      if (guid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20004, guid_);
+      }
       return size;
     }
     @java.lang.Override
@@ -655,37 +655,6 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                guid_ = input.readUInt64();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 24: {
-                int v = input.readUInt32();
-                ensureWinnerUidListIsMutable();
-                winnerUidList_.addInt(v);
-                break;
-              } // case 24
-              case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureWinnerUidListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  winnerUidList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 26
-              case 112: {
-                finishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
-              case 120: {
-                startTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 120
               case 160002: {
                 emu.grasscutter.net.proto.FHDOGFCDKDKOuterClass.FHDOGFCDKDK m =
                     input.readMessage(
@@ -699,6 +668,37 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureWinnerUidListIsMutable();
+                winnerUidList_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureWinnerUidListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  winnerUidList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                startTime_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                finishTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                guid_ = input.readUInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -958,7 +958,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 winner_uid_list = 3;</code>
+       * <code>repeated uint32 winner_uid_list = 20001;</code>
        * @return A list containing the winnerUidList.
        */
       public java.util.List<java.lang.Integer>
@@ -967,14 +967,14 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return winnerUidList_;
       }
       /**
-       * <code>repeated uint32 winner_uid_list = 3;</code>
+       * <code>repeated uint32 winner_uid_list = 20001;</code>
        * @return The count of winnerUidList.
        */
       public int getWinnerUidListCount() {
         return winnerUidList_.size();
       }
       /**
-       * <code>repeated uint32 winner_uid_list = 3;</code>
+       * <code>repeated uint32 winner_uid_list = 20001;</code>
        * @param index The index of the element to return.
        * @return The winnerUidList at the given index.
        */
@@ -982,7 +982,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return winnerUidList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 winner_uid_list = 3;</code>
+       * <code>repeated uint32 winner_uid_list = 20001;</code>
        * @param index The index to set the value at.
        * @param value The winnerUidList to set.
        * @return This builder for chaining.
@@ -997,7 +997,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 winner_uid_list = 3;</code>
+       * <code>repeated uint32 winner_uid_list = 20001;</code>
        * @param value The winnerUidList to add.
        * @return This builder for chaining.
        */
@@ -1010,7 +1010,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 winner_uid_list = 3;</code>
+       * <code>repeated uint32 winner_uid_list = 20001;</code>
        * @param values The winnerUidList to add.
        * @return This builder for chaining.
        */
@@ -1024,7 +1024,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 winner_uid_list = 3;</code>
+       * <code>repeated uint32 winner_uid_list = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearWinnerUidList() {
@@ -1036,7 +1036,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int startTime_ ;
       /**
-       * <code>uint32 start_time = 15;</code>
+       * <code>uint32 start_time = 20002;</code>
        * @return The startTime.
        */
       @java.lang.Override
@@ -1044,7 +1044,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return startTime_;
       }
       /**
-       * <code>uint32 start_time = 15;</code>
+       * <code>uint32 start_time = 20002;</code>
        * @param value The startTime to set.
        * @return This builder for chaining.
        */
@@ -1056,7 +1056,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 start_time = 15;</code>
+       * <code>uint32 start_time = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearStartTime() {
@@ -1068,7 +1068,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int finishTime_ ;
       /**
-       * <code>uint32 finish_time = 14;</code>
+       * <code>uint32 finish_time = 20003;</code>
        * @return The finishTime.
        */
       @java.lang.Override
@@ -1076,7 +1076,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return finishTime_;
       }
       /**
-       * <code>uint32 finish_time = 14;</code>
+       * <code>uint32 finish_time = 20003;</code>
        * @param value The finishTime to set.
        * @return This builder for chaining.
        */
@@ -1088,7 +1088,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 finish_time = 14;</code>
+       * <code>uint32 finish_time = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishTime() {
@@ -1100,7 +1100,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 1;</code>
+       * <code>uint64 guid = 20004;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -1108,7 +1108,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return guid_;
       }
       /**
-       * <code>uint64 guid = 1;</code>
+       * <code>uint64 guid = 20004;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -1120,7 +1120,7 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 guid = 1;</code>
+       * <code>uint64 guid = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -1195,12 +1195,12 @@ public final class FIIHDNCNDHHOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FIIHDNCNDHH.proto\032\021FHDOGFCDKDK.proto\"\202" +
+      "\n\021FIIHDNCNDHH.proto\032\021FHDOGFCDKDK.proto\"\212" +
       "\001\n\013FIIHDNCNDHH\022#\n\013COKFKPJNKHC\030\240\234\001 \003(\0132\014." +
-      "FHDOGFCDKDK\022\027\n\017winner_uid_list\030\003 \003(\r\022\022\n\n" +
-      "start_time\030\017 \001(\r\022\023\n\013finish_time\030\016 \001(\r\022\014\n" +
-      "\004guid\030\001 \001(\004B\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "FHDOGFCDKDK\022\031\n\017winner_uid_list\030\241\234\001 \003(\r\022\024" +
+      "\n\nstart_time\030\242\234\001 \001(\r\022\025\n\013finish_time\030\243\234\001 " +
+      "\001(\r\022\016\n\004guid\030\244\234\001 \001(\004B\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

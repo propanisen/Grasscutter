@@ -31,42 +31,42 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+     * <code>repeated uint32 unlocked_area_id_list = 744;</code>
      * @return A list containing the unlockedAreaIdList.
      */
     java.util.List<java.lang.Integer> getUnlockedAreaIdListList();
     /**
-     * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+     * <code>repeated uint32 unlocked_area_id_list = 744;</code>
      * @return The count of unlockedAreaIdList.
      */
     int getUnlockedAreaIdListCount();
     /**
-     * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+     * <code>repeated uint32 unlocked_area_id_list = 744;</code>
      * @param index The index of the element to return.
      * @return The unlockedAreaIdList at the given index.
      */
     int getUnlockedAreaIdList(int index);
 
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> 
         getInfoListList();
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo getInfoList(int index);
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     int getInfoListCount();
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfoOrBuilder> 
         getInfoListOrBuilderList();
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfoOrBuilder getInfoListOrBuilder(
         int index);
@@ -115,12 +115,12 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
               emu.grasscutter.net.proto.PlayerWorldSceneInfoListNotifyOuterClass.PlayerWorldSceneInfoListNotify.class, emu.grasscutter.net.proto.PlayerWorldSceneInfoListNotifyOuterClass.PlayerWorldSceneInfoListNotify.Builder.class);
     }
 
-    public static final int UNLOCKED_AREA_ID_LIST_FIELD_NUMBER = 693;
+    public static final int UNLOCKED_AREA_ID_LIST_FIELD_NUMBER = 744;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList unlockedAreaIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+     * <code>repeated uint32 unlocked_area_id_list = 744;</code>
      * @return A list containing the unlockedAreaIdList.
      */
     @java.lang.Override
@@ -129,14 +129,14 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
       return unlockedAreaIdList_;
     }
     /**
-     * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+     * <code>repeated uint32 unlocked_area_id_list = 744;</code>
      * @return The count of unlockedAreaIdList.
      */
     public int getUnlockedAreaIdListCount() {
       return unlockedAreaIdList_.size();
     }
     /**
-     * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+     * <code>repeated uint32 unlocked_area_id_list = 744;</code>
      * @param index The index of the element to return.
      * @return The unlockedAreaIdList at the given index.
      */
@@ -145,18 +145,18 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
     }
     private int unlockedAreaIdListMemoizedSerializedSize = -1;
 
-    public static final int INFO_LIST_FIELD_NUMBER = 6;
+    public static final int INFO_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> infoList_;
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> getInfoListList() {
       return infoList_;
     }
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfoOrBuilder> 
@@ -164,21 +164,21 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
       return infoList_;
     }
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     @java.lang.Override
     public int getInfoListCount() {
       return infoList_.size();
     }
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo getInfoList(int index) {
       return infoList_.get(index);
     }
     /**
-     * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+     * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfoOrBuilder getInfoListOrBuilder(
@@ -202,10 +202,10 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
                         throws java.io.IOException {
       getSerializedSize();
       for (int i = 0; i < infoList_.size(); i++) {
-        output.writeMessage(6, infoList_.get(i));
+        output.writeMessage(15, infoList_.get(i));
       }
       if (getUnlockedAreaIdListList().size() > 0) {
-        output.writeUInt32NoTag(5546);
+        output.writeUInt32NoTag(5954);
         output.writeUInt32NoTag(unlockedAreaIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < unlockedAreaIdList_.size(); i++) {
@@ -549,7 +549,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 122: {
                 emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.parser(),
@@ -561,14 +561,14 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
                   infoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 5544: {
+              } // case 122
+              case 5952: {
                 int v = input.readUInt32();
                 ensureUnlockedAreaIdListIsMutable();
                 unlockedAreaIdList_.addInt(v);
                 break;
-              } // case 5544
-              case 5546: {
+              } // case 5952
+              case 5954: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureUnlockedAreaIdListIsMutable();
@@ -577,7 +577,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
                 }
                 input.popLimit(limit);
                 break;
-              } // case 5546
+              } // case 5954
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -603,7 +603,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+       * <code>repeated uint32 unlocked_area_id_list = 744;</code>
        * @return A list containing the unlockedAreaIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -612,14 +612,14 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return unlockedAreaIdList_;
       }
       /**
-       * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+       * <code>repeated uint32 unlocked_area_id_list = 744;</code>
        * @return The count of unlockedAreaIdList.
        */
       public int getUnlockedAreaIdListCount() {
         return unlockedAreaIdList_.size();
       }
       /**
-       * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+       * <code>repeated uint32 unlocked_area_id_list = 744;</code>
        * @param index The index of the element to return.
        * @return The unlockedAreaIdList at the given index.
        */
@@ -627,7 +627,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return unlockedAreaIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+       * <code>repeated uint32 unlocked_area_id_list = 744;</code>
        * @param index The index to set the value at.
        * @param value The unlockedAreaIdList to set.
        * @return This builder for chaining.
@@ -642,7 +642,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+       * <code>repeated uint32 unlocked_area_id_list = 744;</code>
        * @param value The unlockedAreaIdList to add.
        * @return This builder for chaining.
        */
@@ -655,7 +655,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+       * <code>repeated uint32 unlocked_area_id_list = 744;</code>
        * @param values The unlockedAreaIdList to add.
        * @return This builder for chaining.
        */
@@ -669,7 +669,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated uint32 unlocked_area_id_list = 693;</code>
+       * <code>repeated uint32 unlocked_area_id_list = 744;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockedAreaIdList() {
@@ -692,7 +692,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
           emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo, emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder, emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfoOrBuilder> infoListBuilder_;
 
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> getInfoListList() {
         if (infoListBuilder_ == null) {
@@ -702,7 +702,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public int getInfoListCount() {
         if (infoListBuilder_ == null) {
@@ -712,7 +712,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo getInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -722,7 +722,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo value) {
@@ -737,7 +737,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder builderForValue) {
@@ -751,7 +751,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder addInfoList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo value) {
         if (infoListBuilder_ == null) {
@@ -765,7 +765,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo value) {
@@ -780,7 +780,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder addInfoList(
           emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder builderForValue) {
@@ -794,7 +794,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder builderForValue) {
@@ -808,7 +808,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> values) {
@@ -823,7 +823,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
@@ -836,7 +836,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public Builder removeInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -849,14 +849,14 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder getInfoListBuilder(
           int index) {
         return internalGetInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfoOrBuilder getInfoListOrBuilder(
           int index) {
@@ -866,7 +866,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfoOrBuilder> 
            getInfoListOrBuilderList() {
@@ -877,14 +877,14 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder addInfoListBuilder() {
         return internalGetInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder addInfoListBuilder(
           int index) {
@@ -892,7 +892,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
             index, emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerWorldSceneInfo info_list = 6;</code>
+       * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.Builder> 
            getInfoListBuilderList() {
@@ -981,7 +981,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
       "\n$PlayerWorldSceneInfoListNotify.proto\032\032" +
       "PlayerWorldSceneInfo.proto\"j\n\036PlayerWorl" +
       "dSceneInfoListNotify\022\036\n\025unlocked_area_id" +
-      "_list\030\265\005 \003(\r\022(\n\tinfo_list\030\006 \003(\0132\025.Player" +
+      "_list\030\350\005 \003(\r\022(\n\tinfo_list\030\017 \003(\0132\025.Player" +
       "WorldSceneInfoB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };

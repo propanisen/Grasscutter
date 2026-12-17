@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HOBFDAJFJLP {
-  float GCAKHHICBBD = 1;
+  float GCAKHHICBBD = 20000;
 }

@@ -31,7 +31,7 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 battle_pass_product_play_type = 12;</code>
+     * <code>uint32 battle_pass_product_play_type = 3;</code>
      * @return The battlePassProductPlayType.
      */
     int getBattlePassProductPlayType();
@@ -78,10 +78,10 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GetBattlePassProductReqOuterClass.GetBattlePassProductReq.class, emu.grasscutter.net.proto.GetBattlePassProductReqOuterClass.GetBattlePassProductReq.Builder.class);
     }
 
-    public static final int BATTLE_PASS_PRODUCT_PLAY_TYPE_FIELD_NUMBER = 12;
+    public static final int BATTLE_PASS_PRODUCT_PLAY_TYPE_FIELD_NUMBER = 3;
     private int battlePassProductPlayType_ = 0;
     /**
-     * <code>uint32 battle_pass_product_play_type = 12;</code>
+     * <code>uint32 battle_pass_product_play_type = 3;</code>
      * @return The battlePassProductPlayType.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (battlePassProductPlayType_ != 0) {
-        output.writeUInt32(12, battlePassProductPlayType_);
+        output.writeUInt32(3, battlePassProductPlayType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
       int size = 0;
       if (battlePassProductPlayType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, battlePassProductPlayType_);
+          .computeUInt32Size(3, battlePassProductPlayType_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 24: {
                 battlePassProductPlayType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
 
       private int battlePassProductPlayType_ ;
       /**
-       * <code>uint32 battle_pass_product_play_type = 12;</code>
+       * <code>uint32 battle_pass_product_play_type = 3;</code>
        * @return The battlePassProductPlayType.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
         return battlePassProductPlayType_;
       }
       /**
-       * <code>uint32 battle_pass_product_play_type = 12;</code>
+       * <code>uint32 battle_pass_product_play_type = 3;</code>
        * @param value The battlePassProductPlayType to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 battle_pass_product_play_type = 12;</code>
+       * <code>uint32 battle_pass_product_play_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassProductPlayType() {
@@ -483,7 +483,7 @@ public final class GetBattlePassProductReqOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035GetBattlePassProductReq.proto\"@\n\027GetBa" +
       "ttlePassProductReq\022%\n\035battle_pass_produc" +
-      "t_play_type\030\014 \001(\rB\033\n\031emu.grasscutter.net" +
+      "t_play_type\030\003 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

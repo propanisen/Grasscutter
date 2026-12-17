@@ -31,19 +31,19 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 15;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 score = 3;</code>
+     * <code>uint32 score = 5;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 use_time = 6;</code>
+     * <code>uint32 use_time = 1;</code>
      * @return The useTime.
      */
     int getUseTime();
@@ -55,7 +55,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
     int getDifficulty();
 
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -102,10 +102,10 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.LanternRiteV6BattleSettleInfo._LanternRiteV6BattleSettleInfo.class, emu.grasscutter.net.proto.LanternRiteV6BattleSettleInfo._LanternRiteV6BattleSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 15;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 15;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -113,10 +113,10 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
       return isNewRecord_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 3;
+    public static final int SCORE_FIELD_NUMBER = 5;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 3;</code>
+     * <code>uint32 score = 5;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
       return score_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 6;
+    public static final int USE_TIME_FIELD_NUMBER = 1;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 6;</code>
+     * <code>uint32 use_time = 1;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
       return difficulty_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 4;
+    public static final int LEVEL_ID_FIELD_NUMBER = 2;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -171,44 +171,44 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (score_ != 0) {
-        output.writeUInt32(3, score_);
+      if (useTime_ != 0) {
+        output.writeUInt32(1, useTime_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
+        output.writeUInt32(2, levelId_);
       }
-      if (useTime_ != 0) {
-        output.writeUInt32(6, useTime_);
+      if (score_ != 0) {
+        output.writeUInt32(5, score_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(8, isNewRecord_);
       }
       if (difficulty_ != 0) {
         output.writeUInt32(12, difficulty_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(15, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (score_ != 0) {
+      if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, score_);
+          .computeUInt32Size(1, useTime_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
+          .computeUInt32Size(2, levelId_);
       }
-      if (useTime_ != 0) {
+      if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, useTime_);
+          .computeUInt32Size(5, score_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, isNewRecord_);
       }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, difficulty_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isNewRecord_);
       }
       return size;
     }
@@ -503,31 +503,31 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 24: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 32: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
-              case 48: {
+              case 8: {
                 useTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
+              } // case 8
+              case 16: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 16
+              case 40: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 64: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 64
               case 96: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 96
-              case 120: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -547,7 +547,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 15;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -555,7 +555,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 15;</code>
+       * <code>bool is_new_record = 8;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -567,7 +567,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool is_new_record = 15;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -579,7 +579,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
 
       private int score_ ;
       /**
-       * <code>uint32 score = 3;</code>
+       * <code>uint32 score = 5;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -587,7 +587,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return score_;
       }
       /**
-       * <code>uint32 score = 3;</code>
+       * <code>uint32 score = 5;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -599,7 +599,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 score = 3;</code>
+       * <code>uint32 score = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -611,7 +611,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 6;</code>
+       * <code>uint32 use_time = 1;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -619,7 +619,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 6;</code>
+       * <code>uint32 use_time = 1;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -631,7 +631,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 use_time = 6;</code>
+       * <code>uint32 use_time = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -675,7 +675,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 2;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -683,7 +683,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 2;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -695,7 +695,7 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -772,9 +772,9 @@ public final class LanternRiteV6BattleSettleInfo extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n$_LanternRiteV6BattleSettleInfo.proto\"~" +
       "\n\036_LanternRiteV6BattleSettleInfo\022\025\n\ris_n" +
-      "ew_record\030\017 \001(\010\022\r\n\005score\030\003 \001(\r\022\020\n\010use_ti" +
-      "me\030\006 \001(\r\022\022\n\ndifficulty\030\014 \001(\r\022\020\n\010level_id" +
-      "\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "ew_record\030\010 \001(\010\022\r\n\005score\030\005 \001(\r\022\020\n\010use_ti" +
+      "me\030\001 \001(\r\022\022\n\ndifficulty\030\014 \001(\r\022\020\n\010level_id" +
+      "\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

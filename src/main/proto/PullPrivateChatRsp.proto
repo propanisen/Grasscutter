@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "ChatInfo.proto";
 
 message PullPrivateChatRsp {
-  repeated ChatInfo chat_info = 15;
-  int32 retcode = 12;
+  repeated ChatInfo chat_info = 6;
+  int32 retcode = 8;
 }

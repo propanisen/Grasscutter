@@ -31,13 +31,13 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 value = 2;</code>
+     * <code>int32 value = 20000;</code>
      * @return The value.
      */
     int getValue();
 
     /**
-     * <code>int32 key = 1;</code>
+     * <code>int32 key = 20001;</code>
      * @return The key.
      */
     int getKey();
@@ -84,10 +84,10 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.class, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder.class);
     }
 
-    public static final int VALUE_FIELD_NUMBER = 2;
+    public static final int VALUE_FIELD_NUMBER = 20000;
     private int value_ = 0;
     /**
-     * <code>int32 value = 2;</code>
+     * <code>int32 value = 20000;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
       return value_;
     }
 
-    public static final int KEY_FIELD_NUMBER = 1;
+    public static final int KEY_FIELD_NUMBER = 20001;
     private int key_ = 0;
     /**
-     * <code>int32 key = 1;</code>
+     * <code>int32 key = 20001;</code>
      * @return The key.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (key_ != 0) {
-        output.writeInt32(1, key_);
-      }
       if (value_ != 0) {
-        output.writeInt32(2, value_);
+        output.writeInt32(20000, value_);
+      }
+      if (key_ != 0) {
+        output.writeInt32(20001, key_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (key_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, key_);
-      }
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, value_);
+          .computeInt32Size(20000, value_);
+      }
+      if (key_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20001, key_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                key_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 value_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
+              } // case 160000
+              case 160008: {
+                key_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int value_ ;
       /**
-       * <code>int32 value = 2;</code>
+       * <code>int32 value = 20000;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
         return value_;
       }
       /**
-       * <code>int32 value = 2;</code>
+       * <code>int32 value = 20000;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 value = 2;</code>
+       * <code>int32 value = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -458,7 +458,7 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int key_ ;
       /**
-       * <code>int32 key = 1;</code>
+       * <code>int32 key = 20001;</code>
        * @return The key.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
         return key_;
       }
       /**
-       * <code>int32 key = 1;</code>
+       * <code>int32 key = 20001;</code>
        * @param value The key to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 key = 1;</code>
+       * <code>int32 key = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearKey() {
@@ -553,9 +553,9 @@ public final class DJNNMCLAEBLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021DJNNMCLAEBL.proto\")\n\013DJNNMCLAEBL\022\r\n\005va" +
-      "lue\030\002 \001(\005\022\013\n\003key\030\001 \001(\005B\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\n\021DJNNMCLAEBL.proto\"-\n\013DJNNMCLAEBL\022\017\n\005va" +
+      "lue\030\240\234\001 \001(\005\022\r\n\003key\030\241\234\001 \001(\005B\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

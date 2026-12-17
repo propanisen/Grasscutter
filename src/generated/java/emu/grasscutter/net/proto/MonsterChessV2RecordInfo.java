@@ -31,77 +31,77 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo> 
         getTeamInfoListList();
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo getTeamInfoList(int index);
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     int getTeamInfoListCount();
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfoOrBuilder> 
         getTeamInfoListOrBuilderList();
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfoOrBuilder getTeamInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 _artifact_id_list = 4;</code>
+     * <code>repeated uint32 _artifact_id_list = 12;</code>
      * @return A list containing the artifactIdList.
      */
     java.util.List<java.lang.Integer> getArtifactIdListList();
     /**
-     * <code>repeated uint32 _artifact_id_list = 4;</code>
+     * <code>repeated uint32 _artifact_id_list = 12;</code>
      * @return The count of artifactIdList.
      */
     int getArtifactIdListCount();
     /**
-     * <code>repeated uint32 _artifact_id_list = 4;</code>
+     * <code>repeated uint32 _artifact_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The artifactIdList at the given index.
      */
     int getArtifactIdList(int index);
 
     /**
-     * <code>repeated uint32 _win_round_list = 3;</code>
+     * <code>repeated uint32 _win_round_list = 5;</code>
      * @return A list containing the winRoundList.
      */
     java.util.List<java.lang.Integer> getWinRoundListList();
     /**
-     * <code>repeated uint32 _win_round_list = 3;</code>
+     * <code>repeated uint32 _win_round_list = 5;</code>
      * @return The count of winRoundList.
      */
     int getWinRoundListCount();
     /**
-     * <code>repeated uint32 _win_round_list = 3;</code>
+     * <code>repeated uint32 _win_round_list = 5;</code>
      * @param index The index of the element to return.
      * @return The winRoundList at the given index.
      */
     int getWinRoundList(int index);
 
     /**
-     * <code>uint32 timestamp = 12;</code>
+     * <code>uint32 timestamp = 10;</code>
      * @return The timestamp.
      */
     int getTimestamp();
 
     /**
-     * <code>uint32 _infinite_win_num = 5;</code>
+     * <code>uint32 _infinite_win_num = 1;</code>
      * @return The infiniteWinNum.
      */
     int getInfiniteWinNum();
 
     /**
-     * <code>bool _is_infinite = 9;</code>
+     * <code>bool _is_infinite = 13;</code>
      * @return The isInfinite.
      */
     boolean getIsInfinite();
@@ -151,18 +151,18 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.MonsterChessV2RecordInfo._MonsterChessV2RecordInfo.class, emu.grasscutter.net.proto.MonsterChessV2RecordInfo._MonsterChessV2RecordInfo.Builder.class);
     }
 
-    public static final int TEAM_INFO_LIST_FIELD_NUMBER = 14;
+    public static final int TEAM_INFO_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo> teamInfoList_;
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo> getTeamInfoListList() {
       return teamInfoList_;
     }
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfoOrBuilder> 
@@ -170,21 +170,21 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
       return teamInfoList_;
     }
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     @java.lang.Override
     public int getTeamInfoListCount() {
       return teamInfoList_.size();
     }
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo getTeamInfoList(int index) {
       return teamInfoList_.get(index);
     }
     /**
-     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+     * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfoOrBuilder getTeamInfoListOrBuilder(
@@ -192,12 +192,12 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
       return teamInfoList_.get(index);
     }
 
-    public static final int _ARTIFACT_ID_LIST_FIELD_NUMBER = 4;
+    public static final int _ARTIFACT_ID_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList ArtifactIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _artifact_id_list = 4;</code>
+     * <code>repeated uint32 _artifact_id_list = 12;</code>
      * @return A list containing the artifactIdList.
      */
     @java.lang.Override
@@ -206,14 +206,14 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
       return ArtifactIdList_;
     }
     /**
-     * <code>repeated uint32 _artifact_id_list = 4;</code>
+     * <code>repeated uint32 _artifact_id_list = 12;</code>
      * @return The count of artifactIdList.
      */
     public int getArtifactIdListCount() {
       return ArtifactIdList_.size();
     }
     /**
-     * <code>repeated uint32 _artifact_id_list = 4;</code>
+     * <code>repeated uint32 _artifact_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The artifactIdList at the given index.
      */
@@ -222,12 +222,12 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
     }
     private int ArtifactIdListMemoizedSerializedSize = -1;
 
-    public static final int _WIN_ROUND_LIST_FIELD_NUMBER = 3;
+    public static final int _WIN_ROUND_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList WinRoundList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _win_round_list = 3;</code>
+     * <code>repeated uint32 _win_round_list = 5;</code>
      * @return A list containing the winRoundList.
      */
     @java.lang.Override
@@ -236,14 +236,14 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
       return WinRoundList_;
     }
     /**
-     * <code>repeated uint32 _win_round_list = 3;</code>
+     * <code>repeated uint32 _win_round_list = 5;</code>
      * @return The count of winRoundList.
      */
     public int getWinRoundListCount() {
       return WinRoundList_.size();
     }
     /**
-     * <code>repeated uint32 _win_round_list = 3;</code>
+     * <code>repeated uint32 _win_round_list = 5;</code>
      * @param index The index of the element to return.
      * @return The winRoundList at the given index.
      */
@@ -252,10 +252,10 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
     }
     private int WinRoundListMemoizedSerializedSize = -1;
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 12;
+    public static final int TIMESTAMP_FIELD_NUMBER = 10;
     private int timestamp_ = 0;
     /**
-     * <code>uint32 timestamp = 12;</code>
+     * <code>uint32 timestamp = 10;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -263,10 +263,10 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
       return timestamp_;
     }
 
-    public static final int _INFINITE_WIN_NUM_FIELD_NUMBER = 5;
+    public static final int _INFINITE_WIN_NUM_FIELD_NUMBER = 1;
     private int InfiniteWinNum_ = 0;
     /**
-     * <code>uint32 _infinite_win_num = 5;</code>
+     * <code>uint32 _infinite_win_num = 1;</code>
      * @return The infiniteWinNum.
      */
     @java.lang.Override
@@ -274,10 +274,10 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
       return InfiniteWinNum_;
     }
 
-    public static final int _IS_INFINITE_FIELD_NUMBER = 9;
+    public static final int _IS_INFINITE_FIELD_NUMBER = 13;
     private boolean IsInfinite_ = false;
     /**
-     * <code>bool _is_infinite = 9;</code>
+     * <code>bool _is_infinite = 13;</code>
      * @return The isInfinite.
      */
     @java.lang.Override
@@ -300,36 +300,49 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (InfiniteWinNum_ != 0) {
+        output.writeUInt32(1, InfiniteWinNum_);
+      }
+      for (int i = 0; i < teamInfoList_.size(); i++) {
+        output.writeMessage(4, teamInfoList_.get(i));
+      }
       if (getWinRoundListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(WinRoundListMemoizedSerializedSize);
       }
       for (int i = 0; i < WinRoundList_.size(); i++) {
         output.writeUInt32NoTag(WinRoundList_.getInt(i));
       }
+      if (timestamp_ != 0) {
+        output.writeUInt32(10, timestamp_);
+      }
       if (getArtifactIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(ArtifactIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < ArtifactIdList_.size(); i++) {
         output.writeUInt32NoTag(ArtifactIdList_.getInt(i));
       }
-      if (InfiniteWinNum_ != 0) {
-        output.writeUInt32(5, InfiniteWinNum_);
-      }
       if (IsInfinite_ != false) {
-        output.writeBool(9, IsInfinite_);
-      }
-      if (timestamp_ != 0) {
-        output.writeUInt32(12, timestamp_);
-      }
-      for (int i = 0; i < teamInfoList_.size(); i++) {
-        output.writeMessage(14, teamInfoList_.get(i));
+        output.writeBool(13, IsInfinite_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (InfiniteWinNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, InfiniteWinNum_);
+      }
+
+          {
+            final int count = teamInfoList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(teamInfoList_.get(i));
+            }
+            size += 1 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < WinRoundList_.size(); i++) {
@@ -343,6 +356,10 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
               .computeInt32SizeNoTag(dataSize);
         }
         WinRoundListMemoizedSerializedSize = dataSize;
+      }
+      if (timestamp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, timestamp_);
       }
       {
         int dataSize = 0;
@@ -358,27 +375,10 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         }
         ArtifactIdListMemoizedSerializedSize = dataSize;
       }
-      if (InfiniteWinNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, InfiniteWinNum_);
-      }
       if (IsInfinite_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, IsInfinite_);
+          .computeBoolSize(13, IsInfinite_);
       }
-      if (timestamp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, timestamp_);
-      }
-
-          {
-            final int count = teamInfoList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(teamInfoList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -746,54 +746,12 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 24: {
-                int v = input.readUInt32();
-                ensureWinRoundListIsMutable();
-                WinRoundList_.addInt(v);
-                break;
-              } // case 24
-              case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureWinRoundListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  WinRoundList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 26
-              case 32: {
-                int v = input.readUInt32();
-                ensureArtifactIdListIsMutable();
-                ArtifactIdList_.addInt(v);
-                break;
-              } // case 32
-              case 34: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureArtifactIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  ArtifactIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 34
-              case 40: {
+              case 8: {
                 InfiniteWinNum_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
-              case 72: {
-                IsInfinite_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 72
-              case 96: {
-                timestamp_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 96
-              case 114: {
+              } // case 8
+              case 34: {
                 emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.parser(),
@@ -805,7 +763,49 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
                   teamInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 34
+              case 40: {
+                int v = input.readUInt32();
+                ensureWinRoundListIsMutable();
+                WinRoundList_.addInt(v);
+                break;
+              } // case 40
+              case 42: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureWinRoundListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  WinRoundList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 42
+              case 80: {
+                timestamp_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 80
+              case 96: {
+                int v = input.readUInt32();
+                ensureArtifactIdListIsMutable();
+                ArtifactIdList_.addInt(v);
+                break;
+              } // case 96
+              case 98: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureArtifactIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  ArtifactIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 98
+              case 104: {
+                IsInfinite_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -836,7 +836,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
           emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo, emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder, emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfoOrBuilder> teamInfoListBuilder_;
 
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo> getTeamInfoListList() {
         if (teamInfoListBuilder_ == null) {
@@ -846,7 +846,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public int getTeamInfoListCount() {
         if (teamInfoListBuilder_ == null) {
@@ -856,7 +856,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo getTeamInfoList(int index) {
         if (teamInfoListBuilder_ == null) {
@@ -866,7 +866,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder setTeamInfoList(
           int index, emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo value) {
@@ -881,7 +881,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder setTeamInfoList(
           int index, emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder builderForValue) {
@@ -895,7 +895,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder addTeamInfoList(emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo value) {
         if (teamInfoListBuilder_ == null) {
@@ -909,7 +909,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder addTeamInfoList(
           int index, emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo value) {
@@ -924,7 +924,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder addTeamInfoList(
           emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder builderForValue) {
@@ -938,7 +938,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder addTeamInfoList(
           int index, emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder builderForValue) {
@@ -952,7 +952,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder addAllTeamInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo> values) {
@@ -967,7 +967,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder clearTeamInfoList() {
         if (teamInfoListBuilder_ == null) {
@@ -980,7 +980,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public Builder removeTeamInfoList(int index) {
         if (teamInfoListBuilder_ == null) {
@@ -993,14 +993,14 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder getTeamInfoListBuilder(
           int index) {
         return internalGetTeamInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfoOrBuilder getTeamInfoListOrBuilder(
           int index) {
@@ -1010,7 +1010,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfoOrBuilder> 
            getTeamInfoListOrBuilderList() {
@@ -1021,14 +1021,14 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder addTeamInfoListBuilder() {
         return internalGetTeamInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder addTeamInfoListBuilder(
           int index) {
@@ -1036,7 +1036,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
             index, emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 14;</code>
+       * <code>repeated ._MonsterChessV2RecordTeamInfo team_info_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MonsterChessV2RecordTeamInfo._MonsterChessV2RecordTeamInfo.Builder> 
            getTeamInfoListBuilderList() {
@@ -1065,7 +1065,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 4;</code>
+       * <code>repeated uint32 _artifact_id_list = 12;</code>
        * @return A list containing the artifactIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1074,14 +1074,14 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return ArtifactIdList_;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 4;</code>
+       * <code>repeated uint32 _artifact_id_list = 12;</code>
        * @return The count of artifactIdList.
        */
       public int getArtifactIdListCount() {
         return ArtifactIdList_.size();
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 4;</code>
+       * <code>repeated uint32 _artifact_id_list = 12;</code>
        * @param index The index of the element to return.
        * @return The artifactIdList at the given index.
        */
@@ -1089,7 +1089,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return ArtifactIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 4;</code>
+       * <code>repeated uint32 _artifact_id_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The artifactIdList to set.
        * @return This builder for chaining.
@@ -1104,7 +1104,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 4;</code>
+       * <code>repeated uint32 _artifact_id_list = 12;</code>
        * @param value The artifactIdList to add.
        * @return This builder for chaining.
        */
@@ -1117,7 +1117,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 4;</code>
+       * <code>repeated uint32 _artifact_id_list = 12;</code>
        * @param values The artifactIdList to add.
        * @return This builder for chaining.
        */
@@ -1131,7 +1131,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 4;</code>
+       * <code>repeated uint32 _artifact_id_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearArtifactIdList() {
@@ -1149,7 +1149,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 _win_round_list = 3;</code>
+       * <code>repeated uint32 _win_round_list = 5;</code>
        * @return A list containing the winRoundList.
        */
       public java.util.List<java.lang.Integer>
@@ -1158,14 +1158,14 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return WinRoundList_;
       }
       /**
-       * <code>repeated uint32 _win_round_list = 3;</code>
+       * <code>repeated uint32 _win_round_list = 5;</code>
        * @return The count of winRoundList.
        */
       public int getWinRoundListCount() {
         return WinRoundList_.size();
       }
       /**
-       * <code>repeated uint32 _win_round_list = 3;</code>
+       * <code>repeated uint32 _win_round_list = 5;</code>
        * @param index The index of the element to return.
        * @return The winRoundList at the given index.
        */
@@ -1173,7 +1173,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return WinRoundList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _win_round_list = 3;</code>
+       * <code>repeated uint32 _win_round_list = 5;</code>
        * @param index The index to set the value at.
        * @param value The winRoundList to set.
        * @return This builder for chaining.
@@ -1188,7 +1188,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _win_round_list = 3;</code>
+       * <code>repeated uint32 _win_round_list = 5;</code>
        * @param value The winRoundList to add.
        * @return This builder for chaining.
        */
@@ -1201,7 +1201,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _win_round_list = 3;</code>
+       * <code>repeated uint32 _win_round_list = 5;</code>
        * @param values The winRoundList to add.
        * @return This builder for chaining.
        */
@@ -1215,7 +1215,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _win_round_list = 3;</code>
+       * <code>repeated uint32 _win_round_list = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearWinRoundList() {
@@ -1227,7 +1227,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
 
       private int timestamp_ ;
       /**
-       * <code>uint32 timestamp = 12;</code>
+       * <code>uint32 timestamp = 10;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -1235,7 +1235,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return timestamp_;
       }
       /**
-       * <code>uint32 timestamp = 12;</code>
+       * <code>uint32 timestamp = 10;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -1247,7 +1247,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 timestamp = 12;</code>
+       * <code>uint32 timestamp = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -1259,7 +1259,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
 
       private int InfiniteWinNum_ ;
       /**
-       * <code>uint32 _infinite_win_num = 5;</code>
+       * <code>uint32 _infinite_win_num = 1;</code>
        * @return The infiniteWinNum.
        */
       @java.lang.Override
@@ -1267,7 +1267,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return InfiniteWinNum_;
       }
       /**
-       * <code>uint32 _infinite_win_num = 5;</code>
+       * <code>uint32 _infinite_win_num = 1;</code>
        * @param value The infiniteWinNum to set.
        * @return This builder for chaining.
        */
@@ -1279,7 +1279,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 _infinite_win_num = 5;</code>
+       * <code>uint32 _infinite_win_num = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearInfiniteWinNum() {
@@ -1291,7 +1291,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
 
       private boolean IsInfinite_ ;
       /**
-       * <code>bool _is_infinite = 9;</code>
+       * <code>bool _is_infinite = 13;</code>
        * @return The isInfinite.
        */
       @java.lang.Override
@@ -1299,7 +1299,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return IsInfinite_;
       }
       /**
-       * <code>bool _is_infinite = 9;</code>
+       * <code>bool _is_infinite = 13;</code>
        * @param value The isInfinite to set.
        * @return This builder for chaining.
        */
@@ -1311,7 +1311,7 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool _is_infinite = 9;</code>
+       * <code>bool _is_infinite = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsInfinite() {
@@ -1388,11 +1388,11 @@ public final class MonsterChessV2RecordInfo extends com.google.protobuf.Generate
     java.lang.String[] descriptorData = {
       "\n\037_MonsterChessV2RecordInfo.proto\032#_Mons" +
       "terChessV2RecordTeamInfo.proto\"\313\001\n\031_Mons" +
-      "terChessV2RecordInfo\0226\n\016team_info_list\030\016" +
+      "terChessV2RecordInfo\0226\n\016team_info_list\030\004" +
       " \003(\0132\036._MonsterChessV2RecordTeamInfo\022\031\n\021" +
-      "_artifact_id_list\030\004 \003(\r\022\027\n\017_win_round_li" +
-      "st\030\003 \003(\r\022\021\n\ttimestamp\030\014 \001(\r\022\031\n\021_infinite" +
-      "_win_num\030\005 \001(\r\022\024\n\014_is_infinite\030\t \001(\010B\033\n\031" +
+      "_artifact_id_list\030\014 \003(\r\022\027\n\017_win_round_li" +
+      "st\030\005 \003(\r\022\021\n\ttimestamp\030\n \001(\r\022\031\n\021_infinite" +
+      "_win_num\030\001 \001(\r\022\024\n\014_is_infinite\030\r \001(\010B\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

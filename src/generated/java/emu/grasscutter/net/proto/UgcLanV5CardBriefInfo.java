@@ -31,100 +31,100 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._LanV5CardSocial social = 13;</code>
+     * <code>._LanV5CardSocial social = 5;</code>
      * @return Whether the social field is set.
      */
     boolean hasSocial();
     /**
-     * <code>._LanV5CardSocial social = 13;</code>
+     * <code>._LanV5CardSocial social = 5;</code>
      * @return The social.
      */
     emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial getSocial();
     /**
-     * <code>._LanV5CardSocial social = 13;</code>
+     * <code>._LanV5CardSocial social = 5;</code>
      */
     emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocialOrBuilder getSocialOrBuilder();
 
     /**
-     * <code>string creator_nickname = 3;</code>
+     * <code>string creator_nickname = 4;</code>
      * @return The creatorNickname.
      */
     java.lang.String getCreatorNickname();
     /**
-     * <code>string creator_nickname = 3;</code>
+     * <code>string creator_nickname = 4;</code>
      * @return The bytes for creatorNickname.
      */
     com.google.protobuf.ByteString
         getCreatorNicknameBytes();
 
     /**
-     * <code>string FOGGDOBPMJO = 15;</code>
+     * <code>string FOGGDOBPMJO = 11;</code>
      * @return The fOGGDOBPMJO.
      */
     java.lang.String getFOGGDOBPMJO();
     /**
-     * <code>string FOGGDOBPMJO = 15;</code>
+     * <code>string FOGGDOBPMJO = 11;</code>
      * @return The bytes for fOGGDOBPMJO.
      */
     com.google.protobuf.ByteString
         getFOGGDOBPMJOBytes();
 
     /**
-     * <code>uint64 ugc_guid = 5;</code>
+     * <code>uint64 ugc_guid = 1;</code>
      * @return The ugcGuid.
      */
     long getUgcGuid();
 
     /**
-     * <code>uint32 audit_state = 2;</code>
+     * <code>uint32 audit_state = 6;</code>
      * @return The auditState.
      */
     int getAuditState();
 
     /**
-     * <code>bool is_published = 4;</code>
+     * <code>bool is_published = 13;</code>
      * @return The isPublished.
      */
     boolean getIsPublished();
 
     /**
-     * <code>bool KPEEGKCFFBA = 9;</code>
+     * <code>bool KPEEGKCFFBA = 7;</code>
      * @return The kPEEGKCFFBA.
      */
     boolean getKPEEGKCFFBA();
 
     /**
-     * <code>bool is_liked = 8;</code>
+     * <code>bool is_liked = 10;</code>
      * @return The isLiked.
      */
     boolean getIsLiked();
 
     /**
-     * <code>bool is_stored = 11;</code>
+     * <code>bool is_stored = 2;</code>
      * @return The isStored.
      */
     boolean getIsStored();
 
     /**
-     * <code>uint32 save_time = 6;</code>
+     * <code>uint32 save_time = 14;</code>
      * @return The saveTime.
      */
     int getSaveTime();
 
     /**
-     * <code>uint32 BHBJOKCFMPN = 10;</code>
+     * <code>uint32 BHBJOKCFMPN = 20000;</code>
      * @return The bHBJOKCFMPN.
      */
     int getBHBJOKCFMPN();
 
     /**
-     * <code>uint32 slot_id = 1;</code>
+     * <code>uint32 slot_id = 15;</code>
      * @return The slotId.
      */
     int getSlotId();
 
     /**
-     * <code>uint32 PNLPELDJLFL = 7;</code>
+     * <code>uint32 PNLPELDJLFL = 20001;</code>
      * @return The pNLPELDJLFL.
      */
     int getPNLPELDJLFL();
@@ -174,10 +174,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int SOCIAL_FIELD_NUMBER = 13;
+    public static final int SOCIAL_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial social_;
     /**
-     * <code>._LanV5CardSocial social = 13;</code>
+     * <code>._LanV5CardSocial social = 5;</code>
      * @return Whether the social field is set.
      */
     @java.lang.Override
@@ -185,7 +185,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._LanV5CardSocial social = 13;</code>
+     * <code>._LanV5CardSocial social = 5;</code>
      * @return The social.
      */
     @java.lang.Override
@@ -193,18 +193,18 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return social_ == null ? emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.getDefaultInstance() : social_;
     }
     /**
-     * <code>._LanV5CardSocial social = 13;</code>
+     * <code>._LanV5CardSocial social = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocialOrBuilder getSocialOrBuilder() {
       return social_ == null ? emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.getDefaultInstance() : social_;
     }
 
-    public static final int CREATOR_NICKNAME_FIELD_NUMBER = 3;
+    public static final int CREATOR_NICKNAME_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object creatorNickname_ = "";
     /**
-     * <code>string creator_nickname = 3;</code>
+     * <code>string creator_nickname = 4;</code>
      * @return The creatorNickname.
      */
     @java.lang.Override
@@ -221,7 +221,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string creator_nickname = 3;</code>
+     * <code>string creator_nickname = 4;</code>
      * @return The bytes for creatorNickname.
      */
     @java.lang.Override
@@ -239,11 +239,11 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int FOGGDOBPMJO_FIELD_NUMBER = 15;
+    public static final int FOGGDOBPMJO_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object fOGGDOBPMJO_ = "";
     /**
-     * <code>string FOGGDOBPMJO = 15;</code>
+     * <code>string FOGGDOBPMJO = 11;</code>
      * @return The fOGGDOBPMJO.
      */
     @java.lang.Override
@@ -260,7 +260,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string FOGGDOBPMJO = 15;</code>
+     * <code>string FOGGDOBPMJO = 11;</code>
      * @return The bytes for fOGGDOBPMJO.
      */
     @java.lang.Override
@@ -278,10 +278,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int UGC_GUID_FIELD_NUMBER = 5;
+    public static final int UGC_GUID_FIELD_NUMBER = 1;
     private long ugcGuid_ = 0L;
     /**
-     * <code>uint64 ugc_guid = 5;</code>
+     * <code>uint64 ugc_guid = 1;</code>
      * @return The ugcGuid.
      */
     @java.lang.Override
@@ -289,10 +289,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return ugcGuid_;
     }
 
-    public static final int AUDIT_STATE_FIELD_NUMBER = 2;
+    public static final int AUDIT_STATE_FIELD_NUMBER = 6;
     private int auditState_ = 0;
     /**
-     * <code>uint32 audit_state = 2;</code>
+     * <code>uint32 audit_state = 6;</code>
      * @return The auditState.
      */
     @java.lang.Override
@@ -300,10 +300,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return auditState_;
     }
 
-    public static final int IS_PUBLISHED_FIELD_NUMBER = 4;
+    public static final int IS_PUBLISHED_FIELD_NUMBER = 13;
     private boolean isPublished_ = false;
     /**
-     * <code>bool is_published = 4;</code>
+     * <code>bool is_published = 13;</code>
      * @return The isPublished.
      */
     @java.lang.Override
@@ -311,10 +311,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return isPublished_;
     }
 
-    public static final int KPEEGKCFFBA_FIELD_NUMBER = 9;
+    public static final int KPEEGKCFFBA_FIELD_NUMBER = 7;
     private boolean kPEEGKCFFBA_ = false;
     /**
-     * <code>bool KPEEGKCFFBA = 9;</code>
+     * <code>bool KPEEGKCFFBA = 7;</code>
      * @return The kPEEGKCFFBA.
      */
     @java.lang.Override
@@ -322,10 +322,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return kPEEGKCFFBA_;
     }
 
-    public static final int IS_LIKED_FIELD_NUMBER = 8;
+    public static final int IS_LIKED_FIELD_NUMBER = 10;
     private boolean isLiked_ = false;
     /**
-     * <code>bool is_liked = 8;</code>
+     * <code>bool is_liked = 10;</code>
      * @return The isLiked.
      */
     @java.lang.Override
@@ -333,10 +333,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return isLiked_;
     }
 
-    public static final int IS_STORED_FIELD_NUMBER = 11;
+    public static final int IS_STORED_FIELD_NUMBER = 2;
     private boolean isStored_ = false;
     /**
-     * <code>bool is_stored = 11;</code>
+     * <code>bool is_stored = 2;</code>
      * @return The isStored.
      */
     @java.lang.Override
@@ -344,10 +344,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return isStored_;
     }
 
-    public static final int SAVE_TIME_FIELD_NUMBER = 6;
+    public static final int SAVE_TIME_FIELD_NUMBER = 14;
     private int saveTime_ = 0;
     /**
-     * <code>uint32 save_time = 6;</code>
+     * <code>uint32 save_time = 14;</code>
      * @return The saveTime.
      */
     @java.lang.Override
@@ -355,10 +355,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return saveTime_;
     }
 
-    public static final int BHBJOKCFMPN_FIELD_NUMBER = 10;
+    public static final int BHBJOKCFMPN_FIELD_NUMBER = 20000;
     private int bHBJOKCFMPN_ = 0;
     /**
-     * <code>uint32 BHBJOKCFMPN = 10;</code>
+     * <code>uint32 BHBJOKCFMPN = 20000;</code>
      * @return The bHBJOKCFMPN.
      */
     @java.lang.Override
@@ -366,10 +366,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return bHBJOKCFMPN_;
     }
 
-    public static final int SLOT_ID_FIELD_NUMBER = 1;
+    public static final int SLOT_ID_FIELD_NUMBER = 15;
     private int slotId_ = 0;
     /**
-     * <code>uint32 slot_id = 1;</code>
+     * <code>uint32 slot_id = 15;</code>
      * @return The slotId.
      */
     @java.lang.Override
@@ -377,10 +377,10 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       return slotId_;
     }
 
-    public static final int PNLPELDJLFL_FIELD_NUMBER = 7;
+    public static final int PNLPELDJLFL_FIELD_NUMBER = 20001;
     private int pNLPELDJLFL_ = 0;
     /**
-     * <code>uint32 PNLPELDJLFL = 7;</code>
+     * <code>uint32 PNLPELDJLFL = 20001;</code>
      * @return The pNLPELDJLFL.
      */
     @java.lang.Override
@@ -402,98 +402,98 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (slotId_ != 0) {
-        output.writeUInt32(1, slotId_);
-      }
-      if (auditState_ != 0) {
-        output.writeUInt32(2, auditState_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, creatorNickname_);
-      }
-      if (isPublished_ != false) {
-        output.writeBool(4, isPublished_);
-      }
       if (ugcGuid_ != 0L) {
-        output.writeUInt64(5, ugcGuid_);
-      }
-      if (saveTime_ != 0) {
-        output.writeUInt32(6, saveTime_);
-      }
-      if (pNLPELDJLFL_ != 0) {
-        output.writeUInt32(7, pNLPELDJLFL_);
-      }
-      if (isLiked_ != false) {
-        output.writeBool(8, isLiked_);
-      }
-      if (kPEEGKCFFBA_ != false) {
-        output.writeBool(9, kPEEGKCFFBA_);
-      }
-      if (bHBJOKCFMPN_ != 0) {
-        output.writeUInt32(10, bHBJOKCFMPN_);
+        output.writeUInt64(1, ugcGuid_);
       }
       if (isStored_ != false) {
-        output.writeBool(11, isStored_);
+        output.writeBool(2, isStored_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, creatorNickname_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getSocial());
+        output.writeMessage(5, getSocial());
+      }
+      if (auditState_ != 0) {
+        output.writeUInt32(6, auditState_);
+      }
+      if (kPEEGKCFFBA_ != false) {
+        output.writeBool(7, kPEEGKCFFBA_);
+      }
+      if (isLiked_ != false) {
+        output.writeBool(10, isLiked_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fOGGDOBPMJO_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 15, fOGGDOBPMJO_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 11, fOGGDOBPMJO_);
+      }
+      if (isPublished_ != false) {
+        output.writeBool(13, isPublished_);
+      }
+      if (saveTime_ != 0) {
+        output.writeUInt32(14, saveTime_);
+      }
+      if (slotId_ != 0) {
+        output.writeUInt32(15, slotId_);
+      }
+      if (bHBJOKCFMPN_ != 0) {
+        output.writeUInt32(20000, bHBJOKCFMPN_);
+      }
+      if (pNLPELDJLFL_ != 0) {
+        output.writeUInt32(20001, pNLPELDJLFL_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (slotId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, slotId_);
-      }
-      if (auditState_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, auditState_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, creatorNickname_);
-      }
-      if (isPublished_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isPublished_);
-      }
       if (ugcGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, ugcGuid_);
-      }
-      if (saveTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, saveTime_);
-      }
-      if (pNLPELDJLFL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, pNLPELDJLFL_);
-      }
-      if (isLiked_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isLiked_);
-      }
-      if (kPEEGKCFFBA_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, kPEEGKCFFBA_);
-      }
-      if (bHBJOKCFMPN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, bHBJOKCFMPN_);
+          .computeUInt64Size(1, ugcGuid_);
       }
       if (isStored_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isStored_);
+          .computeBoolSize(2, isStored_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, creatorNickname_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getSocial());
+          .computeMessageSize(5, getSocial());
+      }
+      if (auditState_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, auditState_);
+      }
+      if (kPEEGKCFFBA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, kPEEGKCFFBA_);
+      }
+      if (isLiked_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, isLiked_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fOGGDOBPMJO_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, fOGGDOBPMJO_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, fOGGDOBPMJO_);
+      }
+      if (isPublished_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, isPublished_);
+      }
+      if (saveTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, saveTime_);
+      }
+      if (slotId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, slotId_);
+      }
+      if (bHBJOKCFMPN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, bHBJOKCFMPN_);
+      }
+      if (pNLPELDJLFL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, pNLPELDJLFL_);
       }
       return size;
     }
@@ -905,72 +905,72 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
                 done = true;
                 break;
               case 8: {
-                slotId_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 8
-              case 16: {
-                auditState_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 26: {
-                creatorNickname_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 32: {
-                isPublished_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 32
-              case 40: {
                 ugcGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 40
-              case 48: {
-                saveTime_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 48
-              case 56: {
-                pNLPELDJLFL_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 56
-              case 64: {
-                isLiked_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 64
-              case 72: {
-                kPEEGKCFFBA_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 72
-              case 80: {
-                bHBJOKCFMPN_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 80
-              case 88: {
+              } // case 8
+              case 16: {
                 isStored_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 88
-              case 106: {
+              } // case 16
+              case 34: {
+                creatorNickname_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 34
+              case 42: {
                 input.readMessage(
                     internalGetSocialFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
-              case 122: {
+              } // case 42
+              case 48: {
+                auditState_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 48
+              case 56: {
+                kPEEGKCFFBA_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 80: {
+                isLiked_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 80
+              case 90: {
                 fOGGDOBPMJO_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 122
+              } // case 90
+              case 104: {
+                isPublished_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 104
+              case 112: {
+                saveTime_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 112
+              case 120: {
+                slotId_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 120
+              case 160000: {
+                bHBJOKCFMPN_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160000
+              case 160008: {
+                pNLPELDJLFL_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -992,14 +992,14 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial, emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.Builder, emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocialOrBuilder> socialBuilder_;
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        * @return Whether the social field is set.
        */
       public boolean hasSocial() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        * @return The social.
        */
       public emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial getSocial() {
@@ -1010,7 +1010,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        */
       public Builder setSocial(emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial value) {
         if (socialBuilder_ == null) {
@@ -1024,7 +1024,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        */
       public Builder setSocial(
           emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.Builder builderForValue) {
@@ -1038,7 +1038,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        */
       public Builder mergeSocial(emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial value) {
         if (socialBuilder_ == null) {
@@ -1059,7 +1059,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        */
       public Builder clearSocial() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1072,7 +1072,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.Builder getSocialBuilder() {
         bitField0_ |= 0x00000001;
@@ -1080,7 +1080,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return internalGetSocialFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocialOrBuilder getSocialOrBuilder() {
         if (socialBuilder_ != null) {
@@ -1091,7 +1091,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._LanV5CardSocial social = 13;</code>
+       * <code>._LanV5CardSocial social = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial, emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.Builder, emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocialOrBuilder> 
@@ -1109,7 +1109,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object creatorNickname_ = "";
       /**
-       * <code>string creator_nickname = 3;</code>
+       * <code>string creator_nickname = 4;</code>
        * @return The creatorNickname.
        */
       public java.lang.String getCreatorNickname() {
@@ -1125,7 +1125,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string creator_nickname = 3;</code>
+       * <code>string creator_nickname = 4;</code>
        * @return The bytes for creatorNickname.
        */
       public com.google.protobuf.ByteString
@@ -1142,7 +1142,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string creator_nickname = 3;</code>
+       * <code>string creator_nickname = 4;</code>
        * @param value The creatorNickname to set.
        * @return This builder for chaining.
        */
@@ -1155,7 +1155,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string creator_nickname = 3;</code>
+       * <code>string creator_nickname = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreatorNickname() {
@@ -1165,7 +1165,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string creator_nickname = 3;</code>
+       * <code>string creator_nickname = 4;</code>
        * @param value The bytes for creatorNickname to set.
        * @return This builder for chaining.
        */
@@ -1181,7 +1181,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object fOGGDOBPMJO_ = "";
       /**
-       * <code>string FOGGDOBPMJO = 15;</code>
+       * <code>string FOGGDOBPMJO = 11;</code>
        * @return The fOGGDOBPMJO.
        */
       public java.lang.String getFOGGDOBPMJO() {
@@ -1197,7 +1197,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string FOGGDOBPMJO = 15;</code>
+       * <code>string FOGGDOBPMJO = 11;</code>
        * @return The bytes for fOGGDOBPMJO.
        */
       public com.google.protobuf.ByteString
@@ -1214,7 +1214,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string FOGGDOBPMJO = 15;</code>
+       * <code>string FOGGDOBPMJO = 11;</code>
        * @param value The fOGGDOBPMJO to set.
        * @return This builder for chaining.
        */
@@ -1227,7 +1227,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string FOGGDOBPMJO = 15;</code>
+       * <code>string FOGGDOBPMJO = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearFOGGDOBPMJO() {
@@ -1237,7 +1237,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string FOGGDOBPMJO = 15;</code>
+       * <code>string FOGGDOBPMJO = 11;</code>
        * @param value The bytes for fOGGDOBPMJO to set.
        * @return This builder for chaining.
        */
@@ -1253,7 +1253,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private long ugcGuid_ ;
       /**
-       * <code>uint64 ugc_guid = 5;</code>
+       * <code>uint64 ugc_guid = 1;</code>
        * @return The ugcGuid.
        */
       @java.lang.Override
@@ -1261,7 +1261,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return ugcGuid_;
       }
       /**
-       * <code>uint64 ugc_guid = 5;</code>
+       * <code>uint64 ugc_guid = 1;</code>
        * @param value The ugcGuid to set.
        * @return This builder for chaining.
        */
@@ -1273,7 +1273,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 ugc_guid = 5;</code>
+       * <code>uint64 ugc_guid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcGuid() {
@@ -1285,7 +1285,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private int auditState_ ;
       /**
-       * <code>uint32 audit_state = 2;</code>
+       * <code>uint32 audit_state = 6;</code>
        * @return The auditState.
        */
       @java.lang.Override
@@ -1293,7 +1293,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return auditState_;
       }
       /**
-       * <code>uint32 audit_state = 2;</code>
+       * <code>uint32 audit_state = 6;</code>
        * @param value The auditState to set.
        * @return This builder for chaining.
        */
@@ -1305,7 +1305,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 audit_state = 2;</code>
+       * <code>uint32 audit_state = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuditState() {
@@ -1317,7 +1317,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private boolean isPublished_ ;
       /**
-       * <code>bool is_published = 4;</code>
+       * <code>bool is_published = 13;</code>
        * @return The isPublished.
        */
       @java.lang.Override
@@ -1325,7 +1325,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return isPublished_;
       }
       /**
-       * <code>bool is_published = 4;</code>
+       * <code>bool is_published = 13;</code>
        * @param value The isPublished to set.
        * @return This builder for chaining.
        */
@@ -1337,7 +1337,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_published = 4;</code>
+       * <code>bool is_published = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPublished() {
@@ -1349,7 +1349,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private boolean kPEEGKCFFBA_ ;
       /**
-       * <code>bool KPEEGKCFFBA = 9;</code>
+       * <code>bool KPEEGKCFFBA = 7;</code>
        * @return The kPEEGKCFFBA.
        */
       @java.lang.Override
@@ -1357,7 +1357,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return kPEEGKCFFBA_;
       }
       /**
-       * <code>bool KPEEGKCFFBA = 9;</code>
+       * <code>bool KPEEGKCFFBA = 7;</code>
        * @param value The kPEEGKCFFBA to set.
        * @return This builder for chaining.
        */
@@ -1369,7 +1369,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool KPEEGKCFFBA = 9;</code>
+       * <code>bool KPEEGKCFFBA = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearKPEEGKCFFBA() {
@@ -1381,7 +1381,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private boolean isLiked_ ;
       /**
-       * <code>bool is_liked = 8;</code>
+       * <code>bool is_liked = 10;</code>
        * @return The isLiked.
        */
       @java.lang.Override
@@ -1389,7 +1389,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return isLiked_;
       }
       /**
-       * <code>bool is_liked = 8;</code>
+       * <code>bool is_liked = 10;</code>
        * @param value The isLiked to set.
        * @return This builder for chaining.
        */
@@ -1401,7 +1401,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_liked = 8;</code>
+       * <code>bool is_liked = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLiked() {
@@ -1413,7 +1413,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private boolean isStored_ ;
       /**
-       * <code>bool is_stored = 11;</code>
+       * <code>bool is_stored = 2;</code>
        * @return The isStored.
        */
       @java.lang.Override
@@ -1421,7 +1421,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return isStored_;
       }
       /**
-       * <code>bool is_stored = 11;</code>
+       * <code>bool is_stored = 2;</code>
        * @param value The isStored to set.
        * @return This builder for chaining.
        */
@@ -1433,7 +1433,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_stored = 11;</code>
+       * <code>bool is_stored = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsStored() {
@@ -1445,7 +1445,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private int saveTime_ ;
       /**
-       * <code>uint32 save_time = 6;</code>
+       * <code>uint32 save_time = 14;</code>
        * @return The saveTime.
        */
       @java.lang.Override
@@ -1453,7 +1453,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return saveTime_;
       }
       /**
-       * <code>uint32 save_time = 6;</code>
+       * <code>uint32 save_time = 14;</code>
        * @param value The saveTime to set.
        * @return This builder for chaining.
        */
@@ -1465,7 +1465,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 save_time = 6;</code>
+       * <code>uint32 save_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSaveTime() {
@@ -1477,7 +1477,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private int bHBJOKCFMPN_ ;
       /**
-       * <code>uint32 BHBJOKCFMPN = 10;</code>
+       * <code>uint32 BHBJOKCFMPN = 20000;</code>
        * @return The bHBJOKCFMPN.
        */
       @java.lang.Override
@@ -1485,7 +1485,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return bHBJOKCFMPN_;
       }
       /**
-       * <code>uint32 BHBJOKCFMPN = 10;</code>
+       * <code>uint32 BHBJOKCFMPN = 20000;</code>
        * @param value The bHBJOKCFMPN to set.
        * @return This builder for chaining.
        */
@@ -1497,7 +1497,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BHBJOKCFMPN = 10;</code>
+       * <code>uint32 BHBJOKCFMPN = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBHBJOKCFMPN() {
@@ -1509,7 +1509,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private int slotId_ ;
       /**
-       * <code>uint32 slot_id = 1;</code>
+       * <code>uint32 slot_id = 15;</code>
        * @return The slotId.
        */
       @java.lang.Override
@@ -1517,7 +1517,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return slotId_;
       }
       /**
-       * <code>uint32 slot_id = 1;</code>
+       * <code>uint32 slot_id = 15;</code>
        * @param value The slotId to set.
        * @return This builder for chaining.
        */
@@ -1529,7 +1529,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 slot_id = 1;</code>
+       * <code>uint32 slot_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearSlotId() {
@@ -1541,7 +1541,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
 
       private int pNLPELDJLFL_ ;
       /**
-       * <code>uint32 PNLPELDJLFL = 7;</code>
+       * <code>uint32 PNLPELDJLFL = 20001;</code>
        * @return The pNLPELDJLFL.
        */
       @java.lang.Override
@@ -1549,7 +1549,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return pNLPELDJLFL_;
       }
       /**
-       * <code>uint32 PNLPELDJLFL = 7;</code>
+       * <code>uint32 PNLPELDJLFL = 20001;</code>
        * @param value The pNLPELDJLFL to set.
        * @return This builder for chaining.
        */
@@ -1561,7 +1561,7 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PNLPELDJLFL = 7;</code>
+       * <code>uint32 PNLPELDJLFL = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPNLPELDJLFL() {
@@ -1637,15 +1637,16 @@ public final class UgcLanV5CardBriefInfo extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\034_UgcLanV5CardBriefInfo.proto\032\026_LanV5Ca" +
-      "rdSocial.proto\"\257\002\n\026_UgcLanV5CardBriefInf" +
-      "o\022!\n\006social\030\r \001(\0132\021._LanV5CardSocial\022\030\n\020" +
-      "creator_nickname\030\003 \001(\t\022\023\n\013FOGGDOBPMJO\030\017 " +
-      "\001(\t\022\020\n\010ugc_guid\030\005 \001(\004\022\023\n\013audit_state\030\002 \001" +
-      "(\r\022\024\n\014is_published\030\004 \001(\010\022\023\n\013KPEEGKCFFBA\030" +
-      "\t \001(\010\022\020\n\010is_liked\030\010 \001(\010\022\021\n\tis_stored\030\013 \001" +
-      "(\010\022\021\n\tsave_time\030\006 \001(\r\022\023\n\013BHBJOKCFMPN\030\n \001" +
-      "(\r\022\017\n\007slot_id\030\001 \001(\r\022\023\n\013PNLPELDJLFL\030\007 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "rdSocial.proto\"\263\002\n\026_UgcLanV5CardBriefInf" +
+      "o\022!\n\006social\030\005 \001(\0132\021._LanV5CardSocial\022\030\n\020" +
+      "creator_nickname\030\004 \001(\t\022\023\n\013FOGGDOBPMJO\030\013 " +
+      "\001(\t\022\020\n\010ugc_guid\030\001 \001(\004\022\023\n\013audit_state\030\006 \001" +
+      "(\r\022\024\n\014is_published\030\r \001(\010\022\023\n\013KPEEGKCFFBA\030" +
+      "\007 \001(\010\022\020\n\010is_liked\030\n \001(\010\022\021\n\tis_stored\030\002 \001" +
+      "(\010\022\021\n\tsave_time\030\016 \001(\r\022\025\n\013BHBJOKCFMPN\030\240\234\001" +
+      " \001(\r\022\017\n\007slot_id\030\017 \001(\r\022\025\n\013PNLPELDJLFL\030\241\234\001" +
+      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

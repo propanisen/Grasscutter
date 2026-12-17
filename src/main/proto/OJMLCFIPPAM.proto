@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message OJMLCFIPPAM {
-  bool is_finish = 3;
-  bool is_open = 15;
-  uint32 level_id = 2;
+  bool is_finish = 20000;
+  bool is_open = 20001;
+  uint32 level_id = 20002;
 }

@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "EDDKANMEDNL.proto";
 
 message IHNALHEKDID {
-  EDDKANMEDNL source = 1;
-  uint32 avatar_id = 8;
-  uint32 NOMMHKJEGDK = 13;
+  EDDKANMEDNL source = 5;
+  uint32 avatar_id = 11;
+  uint32 NOMMHKJEGDK = 6;
 }

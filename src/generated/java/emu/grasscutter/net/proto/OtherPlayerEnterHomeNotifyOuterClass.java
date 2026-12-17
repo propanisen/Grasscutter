@@ -31,24 +31,24 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string nickname = 14;</code>
+     * <code>string nickname = 7;</code>
      * @return The nickname.
      */
     java.lang.String getNickname();
     /**
-     * <code>string nickname = 14;</code>
+     * <code>string nickname = 7;</code>
      * @return The bytes for nickname.
      */
     com.google.protobuf.ByteString
         getNicknameBytes();
 
     /**
-     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.OtherPlayerEnterHomeNotifyOuterClass.OtherPlayerEnterHomeNotify.Reason getReason();
@@ -223,11 +223,11 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
       // @@protoc_insertion_point(enum_scope:OtherPlayerEnterHomeNotify.Reason)
     }
 
-    public static final int NICKNAME_FIELD_NUMBER = 14;
+    public static final int NICKNAME_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickname_ = "";
     /**
-     * <code>string nickname = 14;</code>
+     * <code>string nickname = 7;</code>
      * @return The nickname.
      */
     @java.lang.Override
@@ -244,7 +244,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
       }
     }
     /**
-     * <code>string nickname = 14;</code>
+     * <code>string nickname = 7;</code>
      * @return The bytes for nickname.
      */
     @java.lang.Override
@@ -262,17 +262,17 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
       }
     }
 
-    public static final int REASON_FIELD_NUMBER = 6;
+    public static final int REASON_FIELD_NUMBER = 8;
     private int reason_ = 0;
     /**
-     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+     * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.OtherPlayerEnterHomeNotifyOuterClass.OtherPlayerEnterHomeNotify.Reason getReason() {
@@ -294,22 +294,22 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (reason_ != emu.grasscutter.net.proto.OtherPlayerEnterHomeNotifyOuterClass.OtherPlayerEnterHomeNotify.Reason.Reason_INVALID.getNumber()) {
-        output.writeEnum(6, reason_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 14, nickname_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 7, nickname_);
+      }
+      if (reason_ != emu.grasscutter.net.proto.OtherPlayerEnterHomeNotifyOuterClass.OtherPlayerEnterHomeNotify.Reason.Reason_INVALID.getNumber()) {
+        output.writeEnum(8, reason_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, nickname_);
+      }
       if (reason_ != emu.grasscutter.net.proto.OtherPlayerEnterHomeNotifyOuterClass.OtherPlayerEnterHomeNotify.Reason.Reason_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, reason_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, nickname_);
+          .computeEnumSize(8, reason_);
       }
       return size;
     }
@@ -571,16 +571,16 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 48: {
-                reason_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 114: {
+              case 58: {
                 nickname_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 58
+              case 64: {
+                reason_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -600,7 +600,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
 
       private java.lang.Object nickname_ = "";
       /**
-       * <code>string nickname = 14;</code>
+       * <code>string nickname = 7;</code>
        * @return The nickname.
        */
       public java.lang.String getNickname() {
@@ -616,7 +616,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>string nickname = 14;</code>
+       * <code>string nickname = 7;</code>
        * @return The bytes for nickname.
        */
       public com.google.protobuf.ByteString
@@ -633,7 +633,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>string nickname = 14;</code>
+       * <code>string nickname = 7;</code>
        * @param value The nickname to set.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>string nickname = 14;</code>
+       * <code>string nickname = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickname() {
@@ -656,7 +656,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>string nickname = 14;</code>
+       * <code>string nickname = 7;</code>
        * @param value The bytes for nickname to set.
        * @return This builder for chaining.
        */
@@ -672,14 +672,14 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
 
       private int reason_ = 0;
       /**
-       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -699,7 +699,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
         return result == null ? emu.grasscutter.net.proto.OtherPlayerEnterHomeNotifyOuterClass.OtherPlayerEnterHomeNotify.Reason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -712,7 +712,7 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 6;</code>
+       * <code>.OtherPlayerEnterHomeNotify.Reason reason = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -788,8 +788,8 @@ public final class OtherPlayerEnterHomeNotifyOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n OtherPlayerEnterHomeNotify.proto\"\244\001\n\032O" +
-      "therPlayerEnterHomeNotify\022\020\n\010nickname\030\016 " +
-      "\001(\t\0222\n\006reason\030\006 \001(\0162\".OtherPlayerEnterHo" +
+      "therPlayerEnterHomeNotify\022\020\n\010nickname\030\007 " +
+      "\001(\t\0222\n\006reason\030\010 \001(\0162\".OtherPlayerEnterHo" +
       "meNotify.Reason\"@\n\006Reason\022\022\n\016Reason_INVA" +
       "LID\020\000\022\020\n\014Reason_ENTER\020\001\022\020\n\014Reason_LEAVE\020" +
       "\002B\033\n\031emu.grasscutter.net.protob\006proto3"

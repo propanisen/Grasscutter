@@ -35,7 +35,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * MGKAKJNCIEI
      * </pre>
      *
-     * <code>string video_key_2 = 3;</code>
+     * <code>string video_key_2 = 15;</code>
      * @return The videoKey2.
      */
     java.lang.String getVideoKey2();
@@ -44,7 +44,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * MGKAKJNCIEI
      * </pre>
      *
-     * <code>string video_key_2 = 3;</code>
+     * <code>string video_key_2 = 15;</code>
      * @return The bytes for videoKey2.
      */
     com.google.protobuf.ByteString
@@ -55,7 +55,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * IGLPPIEKGMH
      * </pre>
      *
-     * <code>string video_key_1 = 4;</code>
+     * <code>string video_key_1 = 12;</code>
      * @return The videoKey1.
      */
     java.lang.String getVideoKey1();
@@ -64,20 +64,20 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * IGLPPIEKGMH
      * </pre>
      *
-     * <code>string video_key_1 = 4;</code>
+     * <code>string video_key_1 = 12;</code>
      * @return The bytes for videoKey1.
      */
     com.google.protobuf.ByteString
         getVideoKey1Bytes();
 
     /**
-     * <code>uint32 parent_quest_id = 5;</code>
+     * <code>uint32 parent_quest_id = 7;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -130,7 +130,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
               emu.grasscutter.net.proto.GetParentQuestVideoKeyRspOuterClass.GetParentQuestVideoKeyRsp.class, emu.grasscutter.net.proto.GetParentQuestVideoKeyRspOuterClass.GetParentQuestVideoKeyRsp.Builder.class);
     }
 
-    public static final int VIDEO_KEY_2_FIELD_NUMBER = 3;
+    public static final int VIDEO_KEY_2_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object videoKey2_ = "";
     /**
@@ -138,7 +138,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * MGKAKJNCIEI
      * </pre>
      *
-     * <code>string video_key_2 = 3;</code>
+     * <code>string video_key_2 = 15;</code>
      * @return The videoKey2.
      */
     @java.lang.Override
@@ -159,7 +159,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * MGKAKJNCIEI
      * </pre>
      *
-     * <code>string video_key_2 = 3;</code>
+     * <code>string video_key_2 = 15;</code>
      * @return The bytes for videoKey2.
      */
     @java.lang.Override
@@ -177,7 +177,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
       }
     }
 
-    public static final int VIDEO_KEY_1_FIELD_NUMBER = 4;
+    public static final int VIDEO_KEY_1_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object videoKey1_ = "";
     /**
@@ -185,7 +185,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * IGLPPIEKGMH
      * </pre>
      *
-     * <code>string video_key_1 = 4;</code>
+     * <code>string video_key_1 = 12;</code>
      * @return The videoKey1.
      */
     @java.lang.Override
@@ -206,7 +206,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
      * IGLPPIEKGMH
      * </pre>
      *
-     * <code>string video_key_1 = 4;</code>
+     * <code>string video_key_1 = 12;</code>
      * @return The bytes for videoKey1.
      */
     @java.lang.Override
@@ -224,10 +224,10 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
       }
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 5;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 7;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 5;</code>
+     * <code>uint32 parent_quest_id = 7;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -235,10 +235,10 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
       return parentQuestId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -260,35 +260,35 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, videoKey2_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey1_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 4, videoKey1_);
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
       }
       if (parentQuestId_ != 0) {
-        output.writeUInt32(5, parentQuestId_);
+        output.writeUInt32(7, parentQuestId_);
       }
-      if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey1_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 12, videoKey1_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 15, videoKey2_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, videoKey2_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey1_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, videoKey1_);
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
       }
       if (parentQuestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, parentQuestId_);
+          .computeUInt32Size(7, parentQuestId_);
       }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey1_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, videoKey1_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, videoKey2_);
       }
       return size;
     }
@@ -579,26 +579,26 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 26: {
-                videoKey2_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 26
-              case 34: {
-                videoKey1_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 34
-              case 40: {
-                parentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 112: {
+              case 48: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 112
+              } // case 48
+              case 56: {
+                parentQuestId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 98: {
+                videoKey1_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 98
+              case 122: {
+                videoKey2_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -622,7 +622,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * MGKAKJNCIEI
        * </pre>
        *
-       * <code>string video_key_2 = 3;</code>
+       * <code>string video_key_2 = 15;</code>
        * @return The videoKey2.
        */
       public java.lang.String getVideoKey2() {
@@ -642,7 +642,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * MGKAKJNCIEI
        * </pre>
        *
-       * <code>string video_key_2 = 3;</code>
+       * <code>string video_key_2 = 15;</code>
        * @return The bytes for videoKey2.
        */
       public com.google.protobuf.ByteString
@@ -663,7 +663,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * MGKAKJNCIEI
        * </pre>
        *
-       * <code>string video_key_2 = 3;</code>
+       * <code>string video_key_2 = 15;</code>
        * @param value The videoKey2 to set.
        * @return This builder for chaining.
        */
@@ -680,7 +680,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * MGKAKJNCIEI
        * </pre>
        *
-       * <code>string video_key_2 = 3;</code>
+       * <code>string video_key_2 = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearVideoKey2() {
@@ -694,7 +694,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * MGKAKJNCIEI
        * </pre>
        *
-       * <code>string video_key_2 = 3;</code>
+       * <code>string video_key_2 = 15;</code>
        * @param value The bytes for videoKey2 to set.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * IGLPPIEKGMH
        * </pre>
        *
-       * <code>string video_key_1 = 4;</code>
+       * <code>string video_key_1 = 12;</code>
        * @return The videoKey1.
        */
       public java.lang.String getVideoKey1() {
@@ -734,7 +734,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * IGLPPIEKGMH
        * </pre>
        *
-       * <code>string video_key_1 = 4;</code>
+       * <code>string video_key_1 = 12;</code>
        * @return The bytes for videoKey1.
        */
       public com.google.protobuf.ByteString
@@ -755,7 +755,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * IGLPPIEKGMH
        * </pre>
        *
-       * <code>string video_key_1 = 4;</code>
+       * <code>string video_key_1 = 12;</code>
        * @param value The videoKey1 to set.
        * @return This builder for chaining.
        */
@@ -772,7 +772,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * IGLPPIEKGMH
        * </pre>
        *
-       * <code>string video_key_1 = 4;</code>
+       * <code>string video_key_1 = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearVideoKey1() {
@@ -786,7 +786,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
        * IGLPPIEKGMH
        * </pre>
        *
-       * <code>string video_key_1 = 4;</code>
+       * <code>string video_key_1 = 12;</code>
        * @param value The bytes for videoKey1 to set.
        * @return This builder for chaining.
        */
@@ -802,7 +802,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 5;</code>
+       * <code>uint32 parent_quest_id = 7;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -810,7 +810,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 5;</code>
+       * <code>uint32 parent_quest_id = 7;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -822,7 +822,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 5;</code>
+       * <code>uint32 parent_quest_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -834,7 +834,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -842,7 +842,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -854,7 +854,7 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -930,9 +930,9 @@ public final class GetParentQuestVideoKeyRspOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037GetParentQuestVideoKeyRsp.proto\"o\n\031Get" +
-      "ParentQuestVideoKeyRsp\022\023\n\013video_key_2\030\003 " +
-      "\001(\t\022\023\n\013video_key_1\030\004 \001(\t\022\027\n\017parent_quest" +
-      "_id\030\005 \001(\r\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.grassc" +
+      "ParentQuestVideoKeyRsp\022\023\n\013video_key_2\030\017 " +
+      "\001(\t\022\023\n\013video_key_1\030\014 \001(\t\022\027\n\017parent_quest" +
+      "_id\030\007 \001(\r\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

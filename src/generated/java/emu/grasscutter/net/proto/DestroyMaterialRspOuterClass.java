@@ -31,41 +31,41 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 item_count_list = 9;</code>
+     * <code>repeated uint32 item_count_list = 13;</code>
      * @return A list containing the itemCountList.
      */
     java.util.List<java.lang.Integer> getItemCountListList();
     /**
-     * <code>repeated uint32 item_count_list = 9;</code>
+     * <code>repeated uint32 item_count_list = 13;</code>
      * @return The count of itemCountList.
      */
     int getItemCountListCount();
     /**
-     * <code>repeated uint32 item_count_list = 9;</code>
+     * <code>repeated uint32 item_count_list = 13;</code>
      * @param index The index of the element to return.
      * @return The itemCountList at the given index.
      */
     int getItemCountList(int index);
 
     /**
-     * <code>repeated uint32 item_id_list = 10;</code>
+     * <code>repeated uint32 item_id_list = 12;</code>
      * @return A list containing the itemIdList.
      */
     java.util.List<java.lang.Integer> getItemIdListList();
     /**
-     * <code>repeated uint32 item_id_list = 10;</code>
+     * <code>repeated uint32 item_id_list = 12;</code>
      * @return The count of itemIdList.
      */
     int getItemIdListCount();
     /**
-     * <code>repeated uint32 item_id_list = 10;</code>
+     * <code>repeated uint32 item_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
     int getItemIdList(int index);
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -114,12 +114,12 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.DestroyMaterialRspOuterClass.DestroyMaterialRsp.class, emu.grasscutter.net.proto.DestroyMaterialRspOuterClass.DestroyMaterialRsp.Builder.class);
     }
 
-    public static final int ITEM_COUNT_LIST_FIELD_NUMBER = 9;
+    public static final int ITEM_COUNT_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList itemCountList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 item_count_list = 9;</code>
+     * <code>repeated uint32 item_count_list = 13;</code>
      * @return A list containing the itemCountList.
      */
     @java.lang.Override
@@ -128,14 +128,14 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
       return itemCountList_;
     }
     /**
-     * <code>repeated uint32 item_count_list = 9;</code>
+     * <code>repeated uint32 item_count_list = 13;</code>
      * @return The count of itemCountList.
      */
     public int getItemCountListCount() {
       return itemCountList_.size();
     }
     /**
-     * <code>repeated uint32 item_count_list = 9;</code>
+     * <code>repeated uint32 item_count_list = 13;</code>
      * @param index The index of the element to return.
      * @return The itemCountList at the given index.
      */
@@ -144,12 +144,12 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
     }
     private int itemCountListMemoizedSerializedSize = -1;
 
-    public static final int ITEM_ID_LIST_FIELD_NUMBER = 10;
+    public static final int ITEM_ID_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList itemIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 item_id_list = 10;</code>
+     * <code>repeated uint32 item_id_list = 12;</code>
      * @return A list containing the itemIdList.
      */
     @java.lang.Override
@@ -158,14 +158,14 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
       return itemIdList_;
     }
     /**
-     * <code>repeated uint32 item_id_list = 10;</code>
+     * <code>repeated uint32 item_id_list = 12;</code>
      * @return The count of itemIdList.
      */
     public int getItemIdListCount() {
       return itemIdList_.size();
     }
     /**
-     * <code>repeated uint32 item_id_list = 10;</code>
+     * <code>repeated uint32 item_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
@@ -174,10 +174,10 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
     }
     private int itemIdListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -200,40 +200,30 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getItemCountListList().size() > 0) {
-        output.writeUInt32NoTag(74);
-        output.writeUInt32NoTag(itemCountListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < itemCountList_.size(); i++) {
-        output.writeUInt32NoTag(itemCountList_.getInt(i));
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
       }
       if (getItemIdListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(itemIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < itemIdList_.size(); i++) {
         output.writeUInt32NoTag(itemIdList_.getInt(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+      if (getItemCountListList().size() > 0) {
+        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(itemCountListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < itemCountList_.size(); i++) {
+        output.writeUInt32NoTag(itemCountList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < itemCountList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(itemCountList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getItemCountListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        itemCountListMemoizedSerializedSize = dataSize;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
       }
       {
         int dataSize = 0;
@@ -249,9 +239,19 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         }
         itemIdListMemoizedSerializedSize = dataSize;
       }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < itemCountList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(itemCountList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getItemCountListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        itemCountListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -545,29 +545,18 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 72: {
-                int v = input.readUInt32();
-                ensureItemCountListIsMutable();
-                itemCountList_.addInt(v);
+              case 48: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 72
-              case 74: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureItemCountListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  itemCountList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 74
-              case 80: {
+              } // case 48
+              case 96: {
                 int v = input.readUInt32();
                 ensureItemIdListIsMutable();
                 itemIdList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 96
+              case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureItemIdListIsMutable();
@@ -576,12 +565,23 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
+              } // case 98
+              case 104: {
+                int v = input.readUInt32();
+                ensureItemCountListIsMutable();
+                itemCountList_.addInt(v);
                 break;
-              } // case 96
+              } // case 104
+              case 106: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureItemCountListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  itemCountList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -607,7 +607,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 item_count_list = 9;</code>
+       * <code>repeated uint32 item_count_list = 13;</code>
        * @return A list containing the itemCountList.
        */
       public java.util.List<java.lang.Integer>
@@ -616,14 +616,14 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return itemCountList_;
       }
       /**
-       * <code>repeated uint32 item_count_list = 9;</code>
+       * <code>repeated uint32 item_count_list = 13;</code>
        * @return The count of itemCountList.
        */
       public int getItemCountListCount() {
         return itemCountList_.size();
       }
       /**
-       * <code>repeated uint32 item_count_list = 9;</code>
+       * <code>repeated uint32 item_count_list = 13;</code>
        * @param index The index of the element to return.
        * @return The itemCountList at the given index.
        */
@@ -631,7 +631,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return itemCountList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 item_count_list = 9;</code>
+       * <code>repeated uint32 item_count_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The itemCountList to set.
        * @return This builder for chaining.
@@ -646,7 +646,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 item_count_list = 9;</code>
+       * <code>repeated uint32 item_count_list = 13;</code>
        * @param value The itemCountList to add.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 item_count_list = 9;</code>
+       * <code>repeated uint32 item_count_list = 13;</code>
        * @param values The itemCountList to add.
        * @return This builder for chaining.
        */
@@ -673,7 +673,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 item_count_list = 9;</code>
+       * <code>repeated uint32 item_count_list = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemCountList() {
@@ -691,7 +691,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 item_id_list = 10;</code>
+       * <code>repeated uint32 item_id_list = 12;</code>
        * @return A list containing the itemIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -700,14 +700,14 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return itemIdList_;
       }
       /**
-       * <code>repeated uint32 item_id_list = 10;</code>
+       * <code>repeated uint32 item_id_list = 12;</code>
        * @return The count of itemIdList.
        */
       public int getItemIdListCount() {
         return itemIdList_.size();
       }
       /**
-       * <code>repeated uint32 item_id_list = 10;</code>
+       * <code>repeated uint32 item_id_list = 12;</code>
        * @param index The index of the element to return.
        * @return The itemIdList at the given index.
        */
@@ -715,7 +715,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return itemIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 item_id_list = 10;</code>
+       * <code>repeated uint32 item_id_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The itemIdList to set.
        * @return This builder for chaining.
@@ -730,7 +730,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 10;</code>
+       * <code>repeated uint32 item_id_list = 12;</code>
        * @param value The itemIdList to add.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 10;</code>
+       * <code>repeated uint32 item_id_list = 12;</code>
        * @param values The itemIdList to add.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 10;</code>
+       * <code>repeated uint32 item_id_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemIdList() {
@@ -769,7 +769,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -865,8 +865,8 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030DestroyMaterialRsp.proto\"T\n\022DestroyMat" +
-      "erialRsp\022\027\n\017item_count_list\030\t \003(\r\022\024\n\014ite" +
-      "m_id_list\030\n \003(\r\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu." +
+      "erialRsp\022\027\n\017item_count_list\030\r \003(\r\022\024\n\014ite" +
+      "m_id_list\030\014 \003(\r\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

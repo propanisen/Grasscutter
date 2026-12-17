@@ -31,13 +31,13 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 max_score = 10;</code>
+     * <code>uint32 max_score = 20001;</code>
      * @return The maxScore.
      */
     int getMaxScore();
@@ -84,10 +84,10 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.class, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 3;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20000;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 10;
+    public static final int MAX_SCORE_FIELD_NUMBER = 20001;
     private int maxScore_ = 0;
     /**
-     * <code>uint32 max_score = 10;</code>
+     * <code>uint32 max_score = 20001;</code>
      * @return The maxScore.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (levelId_ != 0) {
-        output.writeUInt32(3, levelId_);
+        output.writeUInt32(20000, levelId_);
       }
       if (maxScore_ != 0) {
-        output.writeUInt32(10, maxScore_);
+        output.writeUInt32(20001, maxScore_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, levelId_);
+          .computeUInt32Size(20000, levelId_);
       }
       if (maxScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, maxScore_);
+          .computeUInt32Size(20001, maxScore_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 160000: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 80: {
+              } // case 160000
+              case 160008: {
                 maxScore_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -458,7 +458,7 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int maxScore_ ;
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @return The maxScore.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
         return maxScore_;
       }
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @param value The maxScore to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
@@ -553,9 +553,9 @@ public final class LBGHHNDLACNOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LBGHHNDLACN.proto\"2\n\013LBGHHNDLACN\022\020\n\010le" +
-      "vel_id\030\003 \001(\r\022\021\n\tmax_score\030\n \001(\rB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\021LBGHHNDLACN.proto\"6\n\013LBGHHNDLACN\022\022\n\010le" +
+      "vel_id\030\240\234\001 \001(\r\022\023\n\tmax_score\030\241\234\001 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

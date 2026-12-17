@@ -6,19 +6,19 @@ import "ForwardType.proto";
 import "Vector.proto";
 
 message EvtAvatarEnterFocusNotify {
-  Vector focus_forward = 10;
-  ForwardType forward_type = 14;
-  bool MEBKKKCNDAK = 2;
-  bool PNELCGBOIFM = 4;
+  Vector focus_forward = 7;
+  ForwardType forward_type = 13;
+  bool MEBKKKCNDAK = 20000;
+  bool PNELCGBOIFM = 20001;
   bool KLNNOPGOMKN = 20002;
   int32 IMMFFEBPCJM = 1;
-  uint32 entity_id = 3;
-  bool CCDMIMGNCBM = 15;
+  uint32 entity_id = 10;
+  bool CCDMIMGNCBM = 20003;
   bool JLNKDGGPICE = 20005;
   bool ADMFCLBHILF = 20006;
-  bool KHOIOJCHLNL = 5;
-  bool FDCDPKDKNAL = 7;
-  bool HFFPEFBLBPC = 12;
-  bool JHJBHFINKDK = 11;
-  bool CFNHGMLGPHP = 13;
+  bool KHOIOJCHLNL = 20004;
+  bool FDCDPKDKNAL = 20007;
+  bool HFFPEFBLBPC = 20008;
+  bool JHJBHFINKDK = 20009;
+  bool CFNHGMLGPHP = 20010;
 }

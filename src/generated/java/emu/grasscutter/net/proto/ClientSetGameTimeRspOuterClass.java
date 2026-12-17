@@ -31,17 +31,17 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+     * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
      * @return A list containing the gameTimeLockedQuestList.
      */
     java.util.List<java.lang.Integer> getGameTimeLockedQuestListList();
     /**
-     * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+     * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
      * @return The count of gameTimeLockedQuestList.
      */
     int getGameTimeLockedQuestListCount();
     /**
-     * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+     * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
      * @param index The index of the element to return.
      * @return The gameTimeLockedQuestList at the given index.
      */
@@ -54,13 +54,13 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
     int getGameTime();
 
     /**
-     * <code>uint32 client_game_time = 15;</code>
+     * <code>uint32 client_game_time = 7;</code>
      * @return The clientGameTime.
      */
     int getClientGameTime();
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -108,12 +108,12 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.ClientSetGameTimeRspOuterClass.ClientSetGameTimeRsp.class, emu.grasscutter.net.proto.ClientSetGameTimeRspOuterClass.ClientSetGameTimeRsp.Builder.class);
     }
 
-    public static final int GAME_TIME_LOCKED_QUEST_LIST_FIELD_NUMBER = 5;
+    public static final int GAME_TIME_LOCKED_QUEST_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList gameTimeLockedQuestList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+     * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
      * @return A list containing the gameTimeLockedQuestList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
       return gameTimeLockedQuestList_;
     }
     /**
-     * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+     * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
      * @return The count of gameTimeLockedQuestList.
      */
     public int getGameTimeLockedQuestListCount() {
       return gameTimeLockedQuestList_.size();
     }
     /**
-     * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+     * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
      * @param index The index of the element to return.
      * @return The gameTimeLockedQuestList at the given index.
      */
@@ -149,10 +149,10 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
       return gameTime_;
     }
 
-    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 15;
+    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 7;
     private int clientGameTime_ = 0;
     /**
-     * <code>uint32 client_game_time = 15;</code>
+     * <code>uint32 client_game_time = 7;</code>
      * @return The clientGameTime.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
       return clientGameTime_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -186,26 +186,30 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (retcode_ != 0) {
+        output.writeInt32(1, retcode_);
+      }
       if (gameTime_ != 0) {
         output.writeUInt32(4, gameTime_);
       }
       if (getGameTimeLockedQuestListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(gameTimeLockedQuestListMemoizedSerializedSize);
       }
       for (int i = 0; i < gameTimeLockedQuestList_.size(); i++) {
         output.writeUInt32NoTag(gameTimeLockedQuestList_.getInt(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
-      }
       if (clientGameTime_ != 0) {
-        output.writeUInt32(15, clientGameTime_);
+        output.writeUInt32(7, clientGameTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, retcode_);
+      }
       if (gameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, gameTime_);
@@ -224,13 +228,9 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         }
         gameTimeLockedQuestListMemoizedSerializedSize = dataSize;
       }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
-      }
       if (clientGameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, clientGameTime_);
+          .computeUInt32Size(7, clientGameTime_);
       }
       return size;
     }
@@ -524,18 +524,23 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
+              case 8: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 8
               case 32: {
                 gameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 40: {
+              case 48: {
                 int v = input.readUInt32();
                 ensureGameTimeLockedQuestListIsMutable();
                 gameTimeLockedQuestList_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureGameTimeLockedQuestListIsMutable();
@@ -544,17 +549,12 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 64: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 120: {
+              } // case 50
+              case 56: {
                 clientGameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+       * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
        * @return A list containing the gameTimeLockedQuestList.
        */
       public java.util.List<java.lang.Integer>
@@ -589,14 +589,14 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return gameTimeLockedQuestList_;
       }
       /**
-       * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+       * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
        * @return The count of gameTimeLockedQuestList.
        */
       public int getGameTimeLockedQuestListCount() {
         return gameTimeLockedQuestList_.size();
       }
       /**
-       * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+       * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
        * @param index The index of the element to return.
        * @return The gameTimeLockedQuestList at the given index.
        */
@@ -604,7 +604,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return gameTimeLockedQuestList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+       * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The gameTimeLockedQuestList to set.
        * @return This builder for chaining.
@@ -619,7 +619,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+       * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
        * @param value The gameTimeLockedQuestList to add.
        * @return This builder for chaining.
        */
@@ -632,7 +632,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+       * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
        * @param values The gameTimeLockedQuestList to add.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 game_time_locked_quest_list = 5;</code>
+       * <code>repeated uint32 game_time_locked_quest_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameTimeLockedQuestList() {
@@ -690,7 +690,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
 
       private int clientGameTime_ ;
       /**
-       * <code>uint32 client_game_time = 15;</code>
+       * <code>uint32 client_game_time = 7;</code>
        * @return The clientGameTime.
        */
       @java.lang.Override
@@ -698,7 +698,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return clientGameTime_;
       }
       /**
-       * <code>uint32 client_game_time = 15;</code>
+       * <code>uint32 client_game_time = 7;</code>
        * @param value The clientGameTime to set.
        * @return This builder for chaining.
        */
@@ -710,7 +710,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 client_game_time = 15;</code>
+       * <code>uint32 client_game_time = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientGameTime() {
@@ -722,7 +722,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -730,7 +730,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -742,7 +742,7 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -819,8 +819,8 @@ public final class ClientSetGameTimeRspOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032ClientSetGameTimeRsp.proto\"y\n\024ClientSe" +
       "tGameTimeRsp\022#\n\033game_time_locked_quest_l" +
-      "ist\030\005 \003(\r\022\021\n\tgame_time\030\004 \001(\r\022\030\n\020client_g" +
-      "ame_time\030\017 \001(\r\022\017\n\007retcode\030\010 \001(\005B;\n\031emu.g" +
+      "ist\030\006 \003(\r\022\021\n\tgame_time\030\004 \001(\r\022\030\n\020client_g" +
+      "ame_time\030\007 \001(\r\022\017\n\007retcode\030\001 \001(\005B;\n\031emu.g" +
       "rasscutter.net.protoB\036ClientSetGameTimeR" +
       "spOuterClassb\006proto3"
     };

@@ -31,11 +31,11 @@ public final class PlayerDataNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     int getPropMapCount();
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     boolean containsPropMap(
         int key);
@@ -46,12 +46,12 @@ public final class PlayerDataNotifyOuterClass extends com.google.protobuf.Genera
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
     getPropMap();
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
     getPropMapMap();
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrDefault(
@@ -59,37 +59,37 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrDefault(
         /* nullable */
 emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrThrow(
         int key);
 
     /**
-     * <code>string nick_name = 8;</code>
+     * <code>string nick_name = 14;</code>
      * @return The nickName.
      */
     java.lang.String getNickName();
     /**
-     * <code>string nick_name = 8;</code>
+     * <code>string nick_name = 14;</code>
      * @return The bytes for nickName.
      */
     com.google.protobuf.ByteString
         getNickNameBytes();
 
     /**
-     * <code>uint64 server_time = 13;</code>
+     * <code>uint64 server_time = 7;</code>
      * @return The serverTime.
      */
     long getServerTime();
 
     /**
-     * <code>uint32 region_id = 5;</code>
+     * <code>uint32 region_id = 6;</code>
      * @return The regionId.
      */
     int getRegionId();
 
     /**
-     * <code>bool is_first_login_today = 7;</code>
+     * <code>bool is_first_login_today = 13;</code>
      * @return The isFirstLoginToday.
      */
     boolean getIsFirstLoginToday();
@@ -134,7 +134,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 6:
+        case 2:
           return internalGetPropMap();
         default:
           throw new RuntimeException(
@@ -149,7 +149,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
               emu.grasscutter.net.proto.PlayerDataNotifyOuterClass.PlayerDataNotify.class, emu.grasscutter.net.proto.PlayerDataNotifyOuterClass.PlayerDataNotify.Builder.class);
     }
 
-    public static final int PROP_MAP_FIELD_NUMBER = 6;
+    public static final int PROP_MAP_FIELD_NUMBER = 2;
     private static final class PropMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> defaultEntry =
@@ -176,7 +176,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
       return internalGetPropMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     @java.lang.Override
     public boolean containsPropMap(
@@ -193,14 +193,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
       return getPropMapMap();
     }
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMapMap() {
       return internalGetPropMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -214,7 +214,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrThrow(
@@ -228,11 +228,11 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return map.get(key);
     }
 
-    public static final int NICK_NAME_FIELD_NUMBER = 8;
+    public static final int NICK_NAME_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickName_ = "";
     /**
-     * <code>string nick_name = 8;</code>
+     * <code>string nick_name = 14;</code>
      * @return The nickName.
      */
     @java.lang.Override
@@ -249,7 +249,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       }
     }
     /**
-     * <code>string nick_name = 8;</code>
+     * <code>string nick_name = 14;</code>
      * @return The bytes for nickName.
      */
     @java.lang.Override
@@ -267,10 +267,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       }
     }
 
-    public static final int SERVER_TIME_FIELD_NUMBER = 13;
+    public static final int SERVER_TIME_FIELD_NUMBER = 7;
     private long serverTime_ = 0L;
     /**
-     * <code>uint64 server_time = 13;</code>
+     * <code>uint64 server_time = 7;</code>
      * @return The serverTime.
      */
     @java.lang.Override
@@ -278,10 +278,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return serverTime_;
     }
 
-    public static final int REGION_ID_FIELD_NUMBER = 5;
+    public static final int REGION_ID_FIELD_NUMBER = 6;
     private int regionId_ = 0;
     /**
-     * <code>uint32 region_id = 5;</code>
+     * <code>uint32 region_id = 6;</code>
      * @return The regionId.
      */
     @java.lang.Override
@@ -289,10 +289,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return regionId_;
     }
 
-    public static final int IS_FIRST_LOGIN_TODAY_FIELD_NUMBER = 7;
+    public static final int IS_FIRST_LOGIN_TODAY_FIELD_NUMBER = 13;
     private boolean isFirstLoginToday_ = false;
     /**
-     * <code>bool is_first_login_today = 7;</code>
+     * <code>bool is_first_login_today = 13;</code>
      * @return The isFirstLoginToday.
      */
     @java.lang.Override
@@ -314,32 +314,28 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (regionId_ != 0) {
-        output.writeUInt32(5, regionId_);
-      }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetPropMap(),
           PropMapDefaultEntryHolder.defaultEntry,
-          6);
-      if (isFirstLoginToday_ != false) {
-        output.writeBool(7, isFirstLoginToday_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, nickName_);
+          2);
+      if (regionId_ != 0) {
+        output.writeUInt32(6, regionId_);
       }
       if (serverTime_ != 0L) {
-        output.writeUInt64(13, serverTime_);
+        output.writeUInt64(7, serverTime_);
+      }
+      if (isFirstLoginToday_ != false) {
+        output.writeBool(13, isFirstLoginToday_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 14, nickName_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (regionId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, regionId_);
-      }
       for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> entry
            : internalGetPropMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
@@ -348,18 +344,22 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(6, propMap__);
+            .computeMessageSize(2, propMap__);
       }
-      if (isFirstLoginToday_ != false) {
+      if (regionId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isFirstLoginToday_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, nickName_);
+          .computeUInt32Size(6, regionId_);
       }
       if (serverTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, serverTime_);
+          .computeUInt64Size(7, serverTime_);
+      }
+      if (isFirstLoginToday_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, isFirstLoginToday_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, nickName_);
       }
       return size;
     }
@@ -533,7 +533,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 6:
+          case 2:
             return internalGetPropMap();
           default:
             throw new RuntimeException(
@@ -544,7 +544,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 6:
+          case 2:
             return internalGetMutablePropMap();
           default:
             throw new RuntimeException(
@@ -681,12 +681,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
               case 0:
                 done = true;
                 break;
-              case 40: {
-                regionId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 50: {
+              case 18: {
                 com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
                 propMap__ = input.readMessage(
                     PropMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -694,22 +689,27 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                     propMap__.getKey(), propMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
+              } // case 18
+              case 48: {
+                regionId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 48
               case 56: {
-                isFirstLoginToday_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 56
-              case 66: {
-                nickName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 66
-              case 104: {
                 serverTime_ = input.readUInt64();
                 bitField0_ |= 0x00000004;
                 break;
+              } // case 56
+              case 104: {
+                isFirstLoginToday_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
               } // case 104
+              case 114: {
+                nickName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -763,7 +763,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return internalGetPropMap().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       @java.lang.Override
       public boolean containsPropMap(
@@ -780,14 +780,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return getPropMapMap();
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMapMap() {
         return internalGetPropMap().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -800,7 +800,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return map.containsKey(key) ? propMapConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrThrow(
@@ -818,7 +818,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       public Builder removePropMap(
           int key) {
@@ -837,7 +837,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return internalGetMutablePropMap().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       public Builder putPropMap(
           int key,
@@ -850,7 +850,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       public Builder putAllPropMap(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> values) {
@@ -864,7 +864,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 6;</code>
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
        */
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder putPropMapBuilderIfAbsent(
           int key) {
@@ -883,7 +883,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       private java.lang.Object nickName_ = "";
       /**
-       * <code>string nick_name = 8;</code>
+       * <code>string nick_name = 14;</code>
        * @return The nickName.
        */
       public java.lang.String getNickName() {
@@ -899,7 +899,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
       }
       /**
-       * <code>string nick_name = 8;</code>
+       * <code>string nick_name = 14;</code>
        * @return The bytes for nickName.
        */
       public com.google.protobuf.ByteString
@@ -916,7 +916,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
       }
       /**
-       * <code>string nick_name = 8;</code>
+       * <code>string nick_name = 14;</code>
        * @param value The nickName to set.
        * @return This builder for chaining.
        */
@@ -929,7 +929,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>string nick_name = 8;</code>
+       * <code>string nick_name = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickName() {
@@ -939,7 +939,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>string nick_name = 8;</code>
+       * <code>string nick_name = 14;</code>
        * @param value The bytes for nickName to set.
        * @return This builder for chaining.
        */
@@ -955,7 +955,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       private long serverTime_ ;
       /**
-       * <code>uint64 server_time = 13;</code>
+       * <code>uint64 server_time = 7;</code>
        * @return The serverTime.
        */
       @java.lang.Override
@@ -963,7 +963,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return serverTime_;
       }
       /**
-       * <code>uint64 server_time = 13;</code>
+       * <code>uint64 server_time = 7;</code>
        * @param value The serverTime to set.
        * @return This builder for chaining.
        */
@@ -975,7 +975,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>uint64 server_time = 13;</code>
+       * <code>uint64 server_time = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearServerTime() {
@@ -987,7 +987,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       private int regionId_ ;
       /**
-       * <code>uint32 region_id = 5;</code>
+       * <code>uint32 region_id = 6;</code>
        * @return The regionId.
        */
       @java.lang.Override
@@ -995,7 +995,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return regionId_;
       }
       /**
-       * <code>uint32 region_id = 5;</code>
+       * <code>uint32 region_id = 6;</code>
        * @param value The regionId to set.
        * @return This builder for chaining.
        */
@@ -1007,7 +1007,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>uint32 region_id = 5;</code>
+       * <code>uint32 region_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRegionId() {
@@ -1019,7 +1019,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       private boolean isFirstLoginToday_ ;
       /**
-       * <code>bool is_first_login_today = 7;</code>
+       * <code>bool is_first_login_today = 13;</code>
        * @return The isFirstLoginToday.
        */
       @java.lang.Override
@@ -1027,7 +1027,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return isFirstLoginToday_;
       }
       /**
-       * <code>bool is_first_login_today = 7;</code>
+       * <code>bool is_first_login_today = 13;</code>
        * @param value The isFirstLoginToday to set.
        * @return This builder for chaining.
        */
@@ -1039,7 +1039,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>bool is_first_login_today = 7;</code>
+       * <code>bool is_first_login_today = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFirstLoginToday() {
@@ -1120,10 +1120,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
   static {
     java.lang.String[] descriptorData = {
       "\n\026PlayerDataNotify.proto\032\017PropValue.prot" +
-      "o\"\331\001\n\020PlayerDataNotify\0220\n\010prop_map\030\006 \003(\013" +
+      "o\"\331\001\n\020PlayerDataNotify\0220\n\010prop_map\030\002 \003(\013" +
       "2\036.PlayerDataNotify.PropMapEntry\022\021\n\tnick" +
-      "_name\030\010 \001(\t\022\023\n\013server_time\030\r \001(\004\022\021\n\tregi" +
-      "on_id\030\005 \001(\r\022\034\n\024is_first_login_today\030\007 \001(" +
+      "_name\030\016 \001(\t\022\023\n\013server_time\030\007 \001(\004\022\021\n\tregi" +
+      "on_id\030\006 \001(\r\022\034\n\024is_first_login_today\030\r \001(" +
       "\010\032:\n\014PropMapEntry\022\013\n\003key\030\001 \001(\r\022\031\n\005value\030" +
       "\002 \001(\0132\n.PropValue:\0028\001B\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"

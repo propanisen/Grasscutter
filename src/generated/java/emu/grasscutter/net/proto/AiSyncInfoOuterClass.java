@@ -31,7 +31,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -90,10 +90,10 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -138,7 +138,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
+        output.writeUInt32(1, entityId_);
       }
       if (cOFJBBPPANA_ != false) {
         output.writeBool(20000, cOFJBBPPANA_);
@@ -152,7 +152,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
+          .computeUInt32Size(1, entityId_);
       }
       if (cOFJBBPPANA_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -434,11 +434,11 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 8
               case 160000: {
                 cOFJBBPPANA_ = input.readBool();
                 bitField0_ |= 0x00000002;
@@ -468,7 +468,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -628,7 +628,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020AiSyncInfo.proto\"M\n\nAiSyncInfo\022\021\n\tenti" +
-      "ty_id\030\005 \001(\r\022\025\n\013COFJBBPPANA\030\240\234\001 \001(\010\022\025\n\013MB" +
+      "ty_id\030\001 \001(\r\022\025\n\013COFJBBPPANA\030\240\234\001 \001(\010\022\025\n\013MB" +
       "NNMNHEDAB\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };

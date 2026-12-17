@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "OMIHJKKBJGO.proto";
 
 message CountDownComp {
-  repeated OMIHJKKBJGO FAMFKPMEOCC = 1;
+  repeated OMIHJKKBJGO FAMFKPMEOCC = 20000;
 }

@@ -31,25 +31,25 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 DEAAPCPBBBF = 14;</code>
+     * <code>uint32 DEAAPCPBBBF = 20000;</code>
      * @return The dEAAPCPBBBF.
      */
     int getDEAAPCPBBBF();
 
     /**
-     * <code>uint32 OKKIAOILIMN = 6;</code>
+     * <code>uint32 OKKIAOILIMN = 20001;</code>
      * @return The oKKIAOILIMN.
      */
     int getOKKIAOILIMN();
 
     /**
-     * <code>bool is_success = 4;</code>
+     * <code>bool is_success = 7;</code>
      * @return The isSuccess.
      */
     boolean getIsSuccess();
 
     /**
-     * <code>uint32 IGMMOECLONN = 10;</code>
+     * <code>uint32 IGMMOECLONN = 20002;</code>
      * @return The iGMMOECLONN.
      */
     int getIGMMOECLONN();
@@ -96,10 +96,10 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.class, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder.class);
     }
 
-    public static final int DEAAPCPBBBF_FIELD_NUMBER = 14;
+    public static final int DEAAPCPBBBF_FIELD_NUMBER = 20000;
     private int dEAAPCPBBBF_ = 0;
     /**
-     * <code>uint32 DEAAPCPBBBF = 14;</code>
+     * <code>uint32 DEAAPCPBBBF = 20000;</code>
      * @return The dEAAPCPBBBF.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
       return dEAAPCPBBBF_;
     }
 
-    public static final int OKKIAOILIMN_FIELD_NUMBER = 6;
+    public static final int OKKIAOILIMN_FIELD_NUMBER = 20001;
     private int oKKIAOILIMN_ = 0;
     /**
-     * <code>uint32 OKKIAOILIMN = 6;</code>
+     * <code>uint32 OKKIAOILIMN = 20001;</code>
      * @return The oKKIAOILIMN.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
       return oKKIAOILIMN_;
     }
 
-    public static final int IS_SUCCESS_FIELD_NUMBER = 4;
+    public static final int IS_SUCCESS_FIELD_NUMBER = 7;
     private boolean isSuccess_ = false;
     /**
-     * <code>bool is_success = 4;</code>
+     * <code>bool is_success = 7;</code>
      * @return The isSuccess.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
       return isSuccess_;
     }
 
-    public static final int IGMMOECLONN_FIELD_NUMBER = 10;
+    public static final int IGMMOECLONN_FIELD_NUMBER = 20002;
     private int iGMMOECLONN_ = 0;
     /**
-     * <code>uint32 IGMMOECLONN = 10;</code>
+     * <code>uint32 IGMMOECLONN = 20002;</code>
      * @return The iGMMOECLONN.
      */
     @java.lang.Override
@@ -155,16 +155,16 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isSuccess_ != false) {
-        output.writeBool(4, isSuccess_);
-      }
-      if (oKKIAOILIMN_ != 0) {
-        output.writeUInt32(6, oKKIAOILIMN_);
-      }
-      if (iGMMOECLONN_ != 0) {
-        output.writeUInt32(10, iGMMOECLONN_);
+        output.writeBool(7, isSuccess_);
       }
       if (dEAAPCPBBBF_ != 0) {
-        output.writeUInt32(14, dEAAPCPBBBF_);
+        output.writeUInt32(20000, dEAAPCPBBBF_);
+      }
+      if (oKKIAOILIMN_ != 0) {
+        output.writeUInt32(20001, oKKIAOILIMN_);
+      }
+      if (iGMMOECLONN_ != 0) {
+        output.writeUInt32(20002, iGMMOECLONN_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -172,19 +172,19 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (isSuccess_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isSuccess_);
-      }
-      if (oKKIAOILIMN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, oKKIAOILIMN_);
-      }
-      if (iGMMOECLONN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, iGMMOECLONN_);
+          .computeBoolSize(7, isSuccess_);
       }
       if (dEAAPCPBBBF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, dEAAPCPBBBF_);
+          .computeUInt32Size(20000, dEAAPCPBBBF_);
+      }
+      if (oKKIAOILIMN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, oKKIAOILIMN_);
+      }
+      if (iGMMOECLONN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, iGMMOECLONN_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 56: {
                 isSuccess_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 48: {
-                oKKIAOILIMN_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 80: {
-                iGMMOECLONN_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 112: {
+              } // case 56
+              case 160000: {
                 dEAAPCPBBBF_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 160000
+              case 160008: {
+                oKKIAOILIMN_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                iGMMOECLONN_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dEAAPCPBBBF_ ;
       /**
-       * <code>uint32 DEAAPCPBBBF = 14;</code>
+       * <code>uint32 DEAAPCPBBBF = 20000;</code>
        * @return The dEAAPCPBBBF.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return dEAAPCPBBBF_;
       }
       /**
-       * <code>uint32 DEAAPCPBBBF = 14;</code>
+       * <code>uint32 DEAAPCPBBBF = 20000;</code>
        * @param value The dEAAPCPBBBF to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DEAAPCPBBBF = 14;</code>
+       * <code>uint32 DEAAPCPBBBF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDEAAPCPBBBF() {
@@ -539,7 +539,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int oKKIAOILIMN_ ;
       /**
-       * <code>uint32 OKKIAOILIMN = 6;</code>
+       * <code>uint32 OKKIAOILIMN = 20001;</code>
        * @return The oKKIAOILIMN.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return oKKIAOILIMN_;
       }
       /**
-       * <code>uint32 OKKIAOILIMN = 6;</code>
+       * <code>uint32 OKKIAOILIMN = 20001;</code>
        * @param value The oKKIAOILIMN to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 OKKIAOILIMN = 6;</code>
+       * <code>uint32 OKKIAOILIMN = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearOKKIAOILIMN() {
@@ -571,7 +571,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isSuccess_ ;
       /**
-       * <code>bool is_success = 4;</code>
+       * <code>bool is_success = 7;</code>
        * @return The isSuccess.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return isSuccess_;
       }
       /**
-       * <code>bool is_success = 4;</code>
+       * <code>bool is_success = 7;</code>
        * @param value The isSuccess to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_success = 4;</code>
+       * <code>bool is_success = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSuccess() {
@@ -603,7 +603,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iGMMOECLONN_ ;
       /**
-       * <code>uint32 IGMMOECLONN = 10;</code>
+       * <code>uint32 IGMMOECLONN = 20002;</code>
        * @return The iGMMOECLONN.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return iGMMOECLONN_;
       }
       /**
-       * <code>uint32 IGMMOECLONN = 10;</code>
+       * <code>uint32 IGMMOECLONN = 20002;</code>
        * @param value The iGMMOECLONN to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IGMMOECLONN = 10;</code>
+       * <code>uint32 IGMMOECLONN = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIGMMOECLONN() {
@@ -698,10 +698,10 @@ public final class CAHLGJBEIIJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CAHLGJBEIIJ.proto\"`\n\013CAHLGJBEIIJ\022\023\n\013DE" +
-      "AAPCPBBBF\030\016 \001(\r\022\023\n\013OKKIAOILIMN\030\006 \001(\r\022\022\n\n" +
-      "is_success\030\004 \001(\010\022\023\n\013IGMMOECLONN\030\n \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\021CAHLGJBEIIJ.proto\"f\n\013CAHLGJBEIIJ\022\025\n\013DE" +
+      "AAPCPBBBF\030\240\234\001 \001(\r\022\025\n\013OKKIAOILIMN\030\241\234\001 \001(\r" +
+      "\022\022\n\nis_success\030\007 \001(\010\022\025\n\013IGMMOECLONN\030\242\234\001 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

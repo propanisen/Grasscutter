@@ -31,25 +31,25 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> 
         getOptionListList();
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ getOptionList(int index);
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     int getOptionListCount();
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> 
         getOptionListOrBuilderList();
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder getOptionListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.class, emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.Builder.class);
     }
 
-    public static final int OPTION_LIST_FIELD_NUMBER = 1;
+    public static final int OPTION_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> optionList_;
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> getOptionListList() {
       return optionList_;
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> 
@@ -116,21 +116,21 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       return optionList_;
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     @java.lang.Override
     public int getOptionListCount() {
       return optionList_.size();
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ getOptionList(int index) {
       return optionList_.get(index);
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder getOptionListOrBuilder(
@@ -153,7 +153,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < optionList_.size(); i++) {
-        output.writeMessage(1, optionList_.get(i));
+        output.writeMessage(2, optionList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 18: {
                 emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.parser(),
@@ -469,7 +469,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
                   optionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> optionListBuilder_;
 
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> getOptionListList() {
         if (optionListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public int getOptionListCount() {
         if (optionListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ getOptionList(int index) {
         if (optionListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder setOptionList(
           int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ value) {
@@ -545,7 +545,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder setOptionList(
           int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder addOptionList(emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ value) {
         if (optionListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder addOptionList(
           int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ value) {
@@ -588,7 +588,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder addOptionList(
           emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder addOptionList(
           int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder addAllOptionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> values) {
@@ -631,7 +631,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder clearOptionList() {
         if (optionListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public Builder removeOptionList(int index) {
         if (optionListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder getOptionListBuilder(
           int index) {
         return internalGetOptionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder getOptionListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> 
            getOptionListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder addOptionListBuilder() {
         return internalGetOptionListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder addOptionListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .ICCPPEPMDEJ option_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder> 
            getOptionListBuilderList() {
@@ -787,7 +787,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020OptionComp.proto\032\021ICCPPEPMDEJ.proto\"/\n" +
-      "\nOptionComp\022!\n\013option_list\030\001 \003(\0132\014.ICCPP" +
+      "\nOptionComp\022!\n\013option_list\030\002 \003(\0132\014.ICCPP" +
       "EPMDEJB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };

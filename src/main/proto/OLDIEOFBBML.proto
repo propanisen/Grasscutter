@@ -13,12 +13,12 @@ import "_VectorMoverInfo.proto";
 message OLDIEOFBBML {
   string name = 2;
   FJFKBKCECBC FFHNLIMFNEG = 8;
-  uint64 OBNGABCMBPB = 3;
+  uint64 OBNGABCMBPB = 20000;
   uint64 start_scene_time_ms = 4;
-  uint64 ENEDFBGGNOG = 6;
-  DBLIIMFBJKK EKKALFHAEHH = 7;
-  uint64 DJHMPDJCLGI = 5;
-  HOKPFMBPOMB MNMMABEPJBH = 1;
+  uint64 ENEDFBGGNOG = 20001;
+  DBLIIMFBJKK EKKALFHAEHH = 20002;
+  uint64 DJHMPDJCLGI = 20003;
+  HOKPFMBPOMB MNMMABEPJBH = 20004;
   oneof detail {
     _VectorMoverInfo vector_mover_info = 11;
     _RotateMoverInfo rotate_mover_info = 12;

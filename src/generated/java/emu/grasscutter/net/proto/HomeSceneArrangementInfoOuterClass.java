@@ -31,17 +31,17 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector born_rot = 7;</code>
+     * <code>.Vector born_rot = 10;</code>
      * @return Whether the bornRot field is set.
      */
     boolean hasBornRot();
     /**
-     * <code>.Vector born_rot = 7;</code>
+     * <code>.Vector born_rot = 10;</code>
      * @return The bornRot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot();
     /**
-     * <code>.Vector born_rot = 7;</code>
+     * <code>.Vector born_rot = 10;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder();
 
@@ -70,17 +70,17 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         int index);
 
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return Whether the mainHouse field is set.
      */
     boolean hasMainHouse();
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return The mainHouse.
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getMainHouse();
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      */
     emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getMainHouseOrBuilder();
 
@@ -139,55 +139,55 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         int index);
 
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return Whether the bornPos field is set.
      */
     boolean hasBornPos();
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return The bornPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos();
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder();
 
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return Whether the djinnPos field is set.
      */
     boolean hasDjinnPos();
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return The djinnPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos();
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder();
 
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> 
         getBlockPlacePosListList();
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo getBlockPlacePosList(int index);
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     int getBlockPlacePosListCount();
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfoOrBuilder> 
         getBlockPlacePosListOrBuilderList();
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfoOrBuilder getBlockPlacePosListOrBuilder(
         int index);
@@ -217,13 +217,13 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         int index);
 
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 bgm_id = 13;</code>
+     * <code>uint32 bgm_id = 14;</code>
      * @return The bgmId.
      */
     int getBgmId();
@@ -299,10 +299,10 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     }
 
     private int bitField0_;
-    public static final int BORN_ROT_FIELD_NUMBER = 7;
+    public static final int BORN_ROT_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector bornRot_;
     /**
-     * <code>.Vector born_rot = 7;</code>
+     * <code>.Vector born_rot = 10;</code>
      * @return Whether the bornRot field is set.
      */
     @java.lang.Override
@@ -310,7 +310,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector born_rot = 7;</code>
+     * <code>.Vector born_rot = 10;</code>
      * @return The bornRot.
      */
     @java.lang.Override
@@ -318,7 +318,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
     }
     /**
-     * <code>.Vector born_rot = 7;</code>
+     * <code>.Vector born_rot = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder() {
@@ -366,10 +366,10 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return stairList_.get(index);
     }
 
-    public static final int MAIN_HOUSE_FIELD_NUMBER = 6;
+    public static final int MAIN_HOUSE_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData mainHouse_;
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return Whether the mainHouse field is set.
      */
     @java.lang.Override
@@ -377,7 +377,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      * @return The mainHouse.
      */
     @java.lang.Override
@@ -385,7 +385,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return mainHouse_ == null ? emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.getDefaultInstance() : mainHouse_;
     }
     /**
-     * <code>.HomeFurnitureData main_house = 6;</code>
+     * <code>.HomeFurnitureData main_house = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getMainHouseOrBuilder() {
@@ -485,10 +485,10 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return doorList_.get(index);
     }
 
-    public static final int BORN_POS_FIELD_NUMBER = 5;
+    public static final int BORN_POS_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return Whether the bornPos field is set.
      */
     @java.lang.Override
@@ -496,7 +496,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000010) != 0);
     }
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      * @return The bornPos.
      */
     @java.lang.Override
@@ -504,17 +504,17 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
     }
     /**
-     * <code>.Vector born_pos = 5;</code>
+     * <code>.Vector born_pos = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
       return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
     }
 
-    public static final int DJINN_POS_FIELD_NUMBER = 14;
+    public static final int DJINN_POS_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnPos_;
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return Whether the djinnPos field is set.
      */
     @java.lang.Override
@@ -522,7 +522,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000020) != 0);
     }
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      * @return The djinnPos.
      */
     @java.lang.Override
@@ -530,25 +530,25 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
     }
     /**
-     * <code>.Vector djinn_pos = 14;</code>
+     * <code>.Vector djinn_pos = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
       return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
     }
 
-    public static final int BLOCK_PLACE_POS_LIST_FIELD_NUMBER = 1093;
+    public static final int BLOCK_PLACE_POS_LIST_FIELD_NUMBER = 624;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> blockPlacePosList_;
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> getBlockPlacePosListList() {
       return blockPlacePosList_;
     }
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfoOrBuilder> 
@@ -556,21 +556,21 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return blockPlacePosList_;
     }
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     @java.lang.Override
     public int getBlockPlacePosListCount() {
       return blockPlacePosList_.size();
     }
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo getBlockPlacePosList(int index) {
       return blockPlacePosList_.get(index);
     }
     /**
-     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+     * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfoOrBuilder getBlockPlacePosListOrBuilder(
@@ -619,10 +619,10 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return blockArrangementInfoList_.get(index);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 1;
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -630,10 +630,10 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       return sceneId_;
     }
 
-    public static final int BGM_ID_FIELD_NUMBER = 13;
+    public static final int BGM_ID_FIELD_NUMBER = 14;
     private int bgmId_ = 0;
     /**
-     * <code>uint32 bgm_id = 13;</code>
+     * <code>uint32 bgm_id = 14;</code>
      * @return The bgmId.
      */
     @java.lang.Override
@@ -699,35 +699,35 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (sceneId_ != 0) {
-        output.writeUInt32(1, sceneId_);
-      }
       if (comfortValue_ != 0) {
         output.writeUInt32(2, comfortValue_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
-        output.writeMessage(5, getBornPos());
+        output.writeMessage(3, getBornPos());
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(6, getMainHouse());
+      if (sceneId_ != 0) {
+        output.writeUInt32(4, sceneId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(7, getBornRot());
+        output.writeMessage(10, getBornRot());
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(11, getDjinnPos());
       }
       if (tmpVersion_ != 0) {
         output.writeUInt32(12, tmpVersion_);
       }
-      if (bgmId_ != 0) {
-        output.writeUInt32(13, bgmId_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(13, getMainHouse());
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(14, getDjinnPos());
+      if (bgmId_ != 0) {
+        output.writeUInt32(14, bgmId_);
       }
       for (int i = 0; i < blockArrangementInfoList_.size(); i++) {
         output.writeMessage(15, blockArrangementInfoList_.get(i));
       }
       for (int i = 0; i < blockPlacePosList_.size(); i++) {
-        output.writeMessage(1093, blockPlacePosList_.get(i));
+        output.writeMessage(624, blockPlacePosList_.get(i));
       }
       for (int i = 0; i < stairList_.size(); i++) {
         output.writeMessage(20000, stairList_.get(i));
@@ -751,37 +751,37 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sceneId_);
-      }
       if (comfortValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, comfortValue_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getBornPos());
+          .computeMessageSize(3, getBornPos());
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getMainHouse());
+          .computeUInt32Size(4, sceneId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getBornRot());
+          .computeMessageSize(10, getBornRot());
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getDjinnPos());
       }
       if (tmpVersion_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, tmpVersion_);
       }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getMainHouse());
+      }
       if (bgmId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, bgmId_);
-      }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getDjinnPos());
+          .computeUInt32Size(14, bgmId_);
       }
 
           {
@@ -1491,54 +1491,54 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 8: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 8
               case 16: {
                 comfortValue_ = input.readUInt32();
                 bitField0_ |= 0x00001000;
                 break;
               } // case 16
-              case 42: {
+              case 26: {
                 input.readMessage(
                     internalGetBornPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 42
-              case 50: {
-                input.readMessage(
-                    internalGetMainHouseFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
+              } // case 26
+              case 32: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
                 break;
-              } // case 50
-              case 58: {
+              } // case 32
+              case 82: {
                 input.readMessage(
                     internalGetBornRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 58
-              case 96: {
-                tmpVersion_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
-                break;
-              } // case 96
-              case 104: {
-                bgmId_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 104
-              case 114: {
+              } // case 82
+              case 90: {
                 input.readMessage(
                     internalGetDjinnPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 114
+              } // case 90
+              case 96: {
+                tmpVersion_ = input.readUInt32();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 96
+              case 106: {
+                input.readMessage(
+                    internalGetMainHouseFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 106
+              case 112: {
+                bgmId_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 112
               case 122: {
                 emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo m =
                     input.readMessage(
@@ -1552,7 +1552,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
                 }
                 break;
               } // case 122
-              case 8746: {
+              case 4994: {
                 emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.parser(),
@@ -1564,7 +1564,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
                   blockPlacePosListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 8746
+              } // case 4994
               case 160002: {
                 emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData m =
                     input.readMessage(
@@ -1636,14 +1636,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornRotBuilder_;
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        * @return Whether the bornRot field is set.
        */
       public boolean hasBornRot() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        * @return The bornRot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot() {
@@ -1654,7 +1654,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        */
       public Builder setBornRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (bornRotBuilder_ == null) {
@@ -1668,7 +1668,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        */
       public Builder setBornRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1682,7 +1682,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        */
       public Builder mergeBornRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (bornRotBuilder_ == null) {
@@ -1703,7 +1703,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        */
       public Builder clearBornRot() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1716,7 +1716,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornRotBuilder() {
         bitField0_ |= 0x00000001;
@@ -1724,7 +1724,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return internalGetBornRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder() {
         if (bornRotBuilder_ != null) {
@@ -1735,7 +1735,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector born_rot = 7;</code>
+       * <code>.Vector born_rot = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1989,14 +1989,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> mainHouseBuilder_;
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        * @return Whether the mainHouse field is set.
        */
       public boolean hasMainHouse() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        * @return The mainHouse.
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData getMainHouse() {
@@ -2007,7 +2007,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder setMainHouse(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
         if (mainHouseBuilder_ == null) {
@@ -2021,7 +2021,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder setMainHouse(
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder builderForValue) {
@@ -2035,7 +2035,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder mergeMainHouse(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData value) {
         if (mainHouseBuilder_ == null) {
@@ -2056,7 +2056,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public Builder clearMainHouse() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -2069,7 +2069,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder getMainHouseBuilder() {
         bitField0_ |= 0x00000004;
@@ -2077,7 +2077,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return internalGetMainHouseFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       public emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder getMainHouseOrBuilder() {
         if (mainHouseBuilder_ != null) {
@@ -2088,7 +2088,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.HomeFurnitureData main_house = 6;</code>
+       * <code>.HomeFurnitureData main_house = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.Builder, emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureDataOrBuilder> 
@@ -2580,14 +2580,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornPosBuilder_;
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        * @return Whether the bornPos field is set.
        */
       public boolean hasBornPos() {
         return ((bitField0_ & 0x00000040) != 0);
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        * @return The bornPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
@@ -2598,7 +2598,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder setBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (bornPosBuilder_ == null) {
@@ -2612,7 +2612,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder setBornPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -2626,7 +2626,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder mergeBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (bornPosBuilder_ == null) {
@@ -2647,7 +2647,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public Builder clearBornPos() {
         bitField0_ = (bitField0_ & ~0x00000040);
@@ -2660,7 +2660,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornPosBuilder() {
         bitField0_ |= 0x00000040;
@@ -2668,7 +2668,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return internalGetBornPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
         if (bornPosBuilder_ != null) {
@@ -2679,7 +2679,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector born_pos = 5;</code>
+       * <code>.Vector born_pos = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -2699,14 +2699,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> djinnPosBuilder_;
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        * @return Whether the djinnPos field is set.
        */
       public boolean hasDjinnPos() {
         return ((bitField0_ & 0x00000080) != 0);
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        * @return The djinnPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos() {
@@ -2717,7 +2717,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder setDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (djinnPosBuilder_ == null) {
@@ -2731,7 +2731,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder setDjinnPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -2745,7 +2745,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder mergeDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (djinnPosBuilder_ == null) {
@@ -2766,7 +2766,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public Builder clearDjinnPos() {
         bitField0_ = (bitField0_ & ~0x00000080);
@@ -2779,7 +2779,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDjinnPosBuilder() {
         bitField0_ |= 0x00000080;
@@ -2787,7 +2787,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return internalGetDjinnPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
         if (djinnPosBuilder_ != null) {
@@ -2798,7 +2798,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.Vector djinn_pos = 14;</code>
+       * <code>.Vector djinn_pos = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -2827,7 +2827,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo, emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder, emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfoOrBuilder> blockPlacePosListBuilder_;
 
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> getBlockPlacePosListList() {
         if (blockPlacePosListBuilder_ == null) {
@@ -2837,7 +2837,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public int getBlockPlacePosListCount() {
         if (blockPlacePosListBuilder_ == null) {
@@ -2847,7 +2847,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo getBlockPlacePosList(int index) {
         if (blockPlacePosListBuilder_ == null) {
@@ -2857,7 +2857,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder setBlockPlacePosList(
           int index, emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo value) {
@@ -2872,7 +2872,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder setBlockPlacePosList(
           int index, emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder builderForValue) {
@@ -2886,7 +2886,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder addBlockPlacePosList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo value) {
         if (blockPlacePosListBuilder_ == null) {
@@ -2900,7 +2900,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder addBlockPlacePosList(
           int index, emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo value) {
@@ -2915,7 +2915,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder addBlockPlacePosList(
           emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder builderForValue) {
@@ -2929,7 +2929,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder addBlockPlacePosList(
           int index, emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder builderForValue) {
@@ -2943,7 +2943,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder addAllBlockPlacePosList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> values) {
@@ -2958,7 +2958,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder clearBlockPlacePosList() {
         if (blockPlacePosListBuilder_ == null) {
@@ -2971,7 +2971,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public Builder removeBlockPlacePosList(int index) {
         if (blockPlacePosListBuilder_ == null) {
@@ -2984,14 +2984,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder getBlockPlacePosListBuilder(
           int index) {
         return internalGetBlockPlacePosListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfoOrBuilder getBlockPlacePosListOrBuilder(
           int index) {
@@ -3001,7 +3001,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfoOrBuilder> 
            getBlockPlacePosListOrBuilderList() {
@@ -3012,14 +3012,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder addBlockPlacePosListBuilder() {
         return internalGetBlockPlacePosListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder addBlockPlacePosListBuilder(
           int index) {
@@ -3027,7 +3027,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 1093;</code>
+       * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.Builder> 
            getBlockPlacePosListBuilderList() {
@@ -3284,7 +3284,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -3292,7 +3292,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -3304,7 +3304,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -3316,7 +3316,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
 
       private int bgmId_ ;
       /**
-       * <code>uint32 bgm_id = 13;</code>
+       * <code>uint32 bgm_id = 14;</code>
        * @return The bgmId.
        */
       @java.lang.Override
@@ -3324,7 +3324,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return bgmId_;
       }
       /**
-       * <code>uint32 bgm_id = 13;</code>
+       * <code>uint32 bgm_id = 14;</code>
        * @param value The bgmId to set.
        * @return This builder for chaining.
        */
@@ -3336,7 +3336,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 bgm_id = 13;</code>
+       * <code>uint32 bgm_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearBgmId() {
@@ -3543,17 +3543,17 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       "ockArrangementInfo.proto\032\030HomeBlockPlace" +
       "Info.proto\032\027HomeFurnitureData.proto\032\014Vec" +
       "tor.proto\"\227\004\n\030HomeSceneArrangementInfo\022\031" +
-      "\n\010born_rot\030\007 \001(\0132\007.Vector\022(\n\nstair_list\030" +
+      "\n\010born_rot\030\n \001(\0132\007.Vector\022(\n\nstair_list\030" +
       "\240\234\001 \003(\0132\022.HomeFurnitureData\022&\n\nmain_hous" +
-      "e\030\006 \001(\0132\022.HomeFurnitureData\022\036\n\013MEEACPBAE" +
+      "e\030\r \001(\0132\022.HomeFurnitureData\022\036\n\013MEEACPBAE" +
       "JN\030\241\234\001 \001(\0132\007.Vector\022\036\n\013IILKHACKPAI\030\242\234\001 \001" +
       "(\0132\007.Vector\022\'\n\tdoor_list\030\243\234\001 \003(\0132\022.HomeF" +
-      "urnitureData\022\031\n\010born_pos\030\005 \001(\0132\007.Vector\022" +
-      "\032\n\tdjinn_pos\030\016 \001(\0132\007.Vector\0222\n\024block_pla" +
-      "ce_pos_list\030\305\010 \003(\0132\023.HomeBlockPlaceInfo\022" +
+      "urnitureData\022\031\n\010born_pos\030\003 \001(\0132\007.Vector\022" +
+      "\032\n\tdjinn_pos\030\013 \001(\0132\007.Vector\0222\n\024block_pla" +
+      "ce_pos_list\030\360\004 \003(\0132\023.HomeBlockPlaceInfo\022" +
       ">\n\033block_arrangement_info_list\030\017 \003(\0132\031.H" +
-      "omeBlockArrangementInfo\022\020\n\010scene_id\030\001 \001(" +
-      "\r\022\016\n\006bgm_id\030\r \001(\r\022\025\n\rcomfort_value\030\002 \001(\r" +
+      "omeBlockArrangementInfo\022\020\n\010scene_id\030\004 \001(" +
+      "\r\022\016\n\006bgm_id\030\016 \001(\r\022\025\n\rcomfort_value\030\002 \001(\r" +
       "\022\025\n\013OADJEMPMKIF\030\245\234\001 \001(\010\022\025\n\013KGGKIAHPDGO\030\246" +
       "\234\001 \001(\010\022\023\n\013tmp_version\030\014 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"

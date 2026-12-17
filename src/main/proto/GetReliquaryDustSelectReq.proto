@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message GetReliquaryDustSelectReq {
-  bool is_use_new = 4;
-  uint64 guid = 8;
+  bool is_use_new = 8;
+  uint64 guid = 12;
 }

@@ -31,13 +31,13 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 furniture_id = 6;</code>
+     * <code>uint32 furniture_id = 20000;</code>
      * @return The furnitureId.
      */
     int getFurnitureId();
 
     /**
-     * <code>uint32 APGDMMNLIGP = 15;</code>
+     * <code>uint32 APGDMMNLIGP = 20001;</code>
      * @return The aPGDMMNLIGP.
      */
     int getAPGDMMNLIGP();
@@ -84,10 +84,10 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.class, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder.class);
     }
 
-    public static final int FURNITURE_ID_FIELD_NUMBER = 6;
+    public static final int FURNITURE_ID_FIELD_NUMBER = 20000;
     private int furnitureId_ = 0;
     /**
-     * <code>uint32 furniture_id = 6;</code>
+     * <code>uint32 furniture_id = 20000;</code>
      * @return The furnitureId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
       return furnitureId_;
     }
 
-    public static final int APGDMMNLIGP_FIELD_NUMBER = 15;
+    public static final int APGDMMNLIGP_FIELD_NUMBER = 20001;
     private int aPGDMMNLIGP_ = 0;
     /**
-     * <code>uint32 APGDMMNLIGP = 15;</code>
+     * <code>uint32 APGDMMNLIGP = 20001;</code>
      * @return The aPGDMMNLIGP.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (furnitureId_ != 0) {
-        output.writeUInt32(6, furnitureId_);
+        output.writeUInt32(20000, furnitureId_);
       }
       if (aPGDMMNLIGP_ != 0) {
-        output.writeUInt32(15, aPGDMMNLIGP_);
+        output.writeUInt32(20001, aPGDMMNLIGP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (furnitureId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, furnitureId_);
+          .computeUInt32Size(20000, furnitureId_);
       }
       if (aPGDMMNLIGP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, aPGDMMNLIGP_);
+          .computeUInt32Size(20001, aPGDMMNLIGP_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 160000: {
                 furnitureId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 120: {
+              } // case 160000
+              case 160008: {
                 aPGDMMNLIGP_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int furnitureId_ ;
       /**
-       * <code>uint32 furniture_id = 6;</code>
+       * <code>uint32 furniture_id = 20000;</code>
        * @return The furnitureId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
         return furnitureId_;
       }
       /**
-       * <code>uint32 furniture_id = 6;</code>
+       * <code>uint32 furniture_id = 20000;</code>
        * @param value The furnitureId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 furniture_id = 6;</code>
+       * <code>uint32 furniture_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearFurnitureId() {
@@ -458,7 +458,7 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aPGDMMNLIGP_ ;
       /**
-       * <code>uint32 APGDMMNLIGP = 15;</code>
+       * <code>uint32 APGDMMNLIGP = 20001;</code>
        * @return The aPGDMMNLIGP.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
         return aPGDMMNLIGP_;
       }
       /**
-       * <code>uint32 APGDMMNLIGP = 15;</code>
+       * <code>uint32 APGDMMNLIGP = 20001;</code>
        * @param value The aPGDMMNLIGP to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 APGDMMNLIGP = 15;</code>
+       * <code>uint32 APGDMMNLIGP = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearAPGDMMNLIGP() {
@@ -553,9 +553,9 @@ public final class AOACBHIACPAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021AOACBHIACPA.proto\"8\n\013AOACBHIACPA\022\024\n\014fu" +
-      "rniture_id\030\006 \001(\r\022\023\n\013APGDMMNLIGP\030\017 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\021AOACBHIACPA.proto\"<\n\013AOACBHIACPA\022\026\n\014fu" +
+      "rniture_id\030\240\234\001 \001(\r\022\025\n\013APGDMMNLIGP\030\241\234\001 \001(" +
+      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

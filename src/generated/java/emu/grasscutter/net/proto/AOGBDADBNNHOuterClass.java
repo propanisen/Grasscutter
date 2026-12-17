@@ -31,18 +31,18 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EGHMHMPPMLL key = 3;</code>
+     * <code>.EGHMHMPPMLL key = 20000;</code>
      * @return The enum numeric value on the wire for key.
      */
     int getKeyValue();
     /**
-     * <code>.EGHMHMPPMLL key = 3;</code>
+     * <code>.EGHMHMPPMLL key = 20000;</code>
      * @return The key.
      */
     emu.grasscutter.net.proto.EGHMHMPPMLLOuterClass.EGHMHMPPMLL getKey();
 
     /**
-     * <code>uint32 value = 6;</code>
+     * <code>uint32 value = 20001;</code>
      * @return The value.
      */
     int getValue();
@@ -90,17 +90,17 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.class, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder.class);
     }
 
-    public static final int KEY_FIELD_NUMBER = 3;
+    public static final int KEY_FIELD_NUMBER = 20000;
     private int key_ = 0;
     /**
-     * <code>.EGHMHMPPMLL key = 3;</code>
+     * <code>.EGHMHMPPMLL key = 20000;</code>
      * @return The enum numeric value on the wire for key.
      */
     @java.lang.Override public int getKeyValue() {
       return key_;
     }
     /**
-     * <code>.EGHMHMPPMLL key = 3;</code>
+     * <code>.EGHMHMPPMLL key = 20000;</code>
      * @return The key.
      */
     @java.lang.Override public emu.grasscutter.net.proto.EGHMHMPPMLLOuterClass.EGHMHMPPMLL getKey() {
@@ -108,10 +108,10 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.EGHMHMPPMLLOuterClass.EGHMHMPPMLL.UNRECOGNIZED : result;
     }
 
-    public static final int VALUE_FIELD_NUMBER = 6;
+    public static final int VALUE_FIELD_NUMBER = 20001;
     private int value_ = 0;
     /**
-     * <code>uint32 value = 6;</code>
+     * <code>uint32 value = 20001;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -134,10 +134,10 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (key_ != emu.grasscutter.net.proto.EGHMHMPPMLLOuterClass.EGHMHMPPMLL.EGHMHMPPMLL_NONE.getNumber()) {
-        output.writeEnum(3, key_);
+        output.writeEnum(20000, key_);
       }
       if (value_ != 0) {
-        output.writeUInt32(6, value_);
+        output.writeUInt32(20001, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -145,11 +145,11 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (key_ != emu.grasscutter.net.proto.EGHMHMPPMLLOuterClass.EGHMHMPPMLL.EGHMHMPPMLL_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, key_);
+          .computeEnumSize(20000, key_);
       }
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, value_);
+          .computeUInt32Size(20001, value_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 160000: {
                 key_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 48: {
+              } // case 160000
+              case 160008: {
                 value_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -438,14 +438,14 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int key_ = 0;
       /**
-       * <code>.EGHMHMPPMLL key = 3;</code>
+       * <code>.EGHMHMPPMLL key = 20000;</code>
        * @return The enum numeric value on the wire for key.
        */
       @java.lang.Override public int getKeyValue() {
         return key_;
       }
       /**
-       * <code>.EGHMHMPPMLL key = 3;</code>
+       * <code>.EGHMHMPPMLL key = 20000;</code>
        * @param value The enum numeric value on the wire for key to set.
        * @return This builder for chaining.
        */
@@ -456,7 +456,7 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EGHMHMPPMLL key = 3;</code>
+       * <code>.EGHMHMPPMLL key = 20000;</code>
        * @return The key.
        */
       @java.lang.Override
@@ -465,7 +465,7 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.EGHMHMPPMLLOuterClass.EGHMHMPPMLL.UNRECOGNIZED : result;
       }
       /**
-       * <code>.EGHMHMPPMLL key = 3;</code>
+       * <code>.EGHMHMPPMLL key = 20000;</code>
        * @param value The key to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -478,7 +478,7 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EGHMHMPPMLL key = 3;</code>
+       * <code>.EGHMHMPPMLL key = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKey() {
@@ -490,7 +490,7 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int value_ ;
       /**
-       * <code>uint32 value = 6;</code>
+       * <code>uint32 value = 20001;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -498,7 +498,7 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
         return value_;
       }
       /**
-       * <code>uint32 value = 6;</code>
+       * <code>uint32 value = 20001;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 value = 6;</code>
+       * <code>uint32 value = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -585,10 +585,10 @@ public final class AOGBDADBNNHOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021AOGBDADBNNH.proto\032\021EGHMHMPPMLL.proto\"7" +
-      "\n\013AOGBDADBNNH\022\031\n\003key\030\003 \001(\0162\014.EGHMHMPPMLL" +
-      "\022\r\n\005value\030\006 \001(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021AOGBDADBNNH.proto\032\021EGHMHMPPMLL.proto\";" +
+      "\n\013AOGBDADBNNH\022\033\n\003key\030\240\234\001 \001(\0162\014.EGHMHMPPM" +
+      "LL\022\017\n\005value\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

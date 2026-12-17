@@ -3,5 +3,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 // Pinned 7.2 reference; unresolved field names retained.
 message HJAACFCDPDE {
-  uint64 MLCOHNLKLIK = 15;
+  uint64 MLCOHNLKLIK = 20000;
 }

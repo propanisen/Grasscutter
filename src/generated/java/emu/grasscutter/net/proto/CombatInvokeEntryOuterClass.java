@@ -31,35 +31,35 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes combat_data = 8;</code>
+     * <code>bytes combat_data = 4;</code>
      * @return The combatData.
      */
     com.google.protobuf.ByteString getCombatData();
 
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
 
     /**
-     * <code>uint32 LDAODDFLPGB = 3;</code>
+     * <code>uint32 LDAODDFLPGB = 15;</code>
      * @return The lDAODDFLPGB.
      */
     int getLDAODDFLPGB();
 
     /**
-     * <code>.CombatTypeArgument argument_type = 6;</code>
+     * <code>.CombatTypeArgument argument_type = 5;</code>
      * @return The enum numeric value on the wire for argumentType.
      */
     int getArgumentTypeValue();
     /**
-     * <code>.CombatTypeArgument argument_type = 6;</code>
+     * <code>.CombatTypeArgument argument_type = 5;</code>
      * @return The argumentType.
      */
     emu.grasscutter.net.proto.CombatTypeArgumentOuterClass.CombatTypeArgument getArgumentType();
@@ -109,10 +109,10 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder.class);
     }
 
-    public static final int COMBAT_DATA_FIELD_NUMBER = 8;
+    public static final int COMBAT_DATA_FIELD_NUMBER = 4;
     private com.google.protobuf.ByteString combatData_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes combat_data = 8;</code>
+     * <code>bytes combat_data = 4;</code>
      * @return The combatData.
      */
     @java.lang.Override
@@ -120,17 +120,17 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
       return combatData_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 15;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 14;
     private int forwardType_ = 0;
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     @java.lang.Override public int getForwardTypeValue() {
       return forwardType_;
     }
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The forwardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
@@ -138,10 +138,10 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
       return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
-    public static final int LDAODDFLPGB_FIELD_NUMBER = 3;
+    public static final int LDAODDFLPGB_FIELD_NUMBER = 15;
     private int lDAODDFLPGB_ = 0;
     /**
-     * <code>uint32 LDAODDFLPGB = 3;</code>
+     * <code>uint32 LDAODDFLPGB = 15;</code>
      * @return The lDAODDFLPGB.
      */
     @java.lang.Override
@@ -149,17 +149,17 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
       return lDAODDFLPGB_;
     }
 
-    public static final int ARGUMENT_TYPE_FIELD_NUMBER = 6;
+    public static final int ARGUMENT_TYPE_FIELD_NUMBER = 5;
     private int argumentType_ = 0;
     /**
-     * <code>.CombatTypeArgument argument_type = 6;</code>
+     * <code>.CombatTypeArgument argument_type = 5;</code>
      * @return The enum numeric value on the wire for argumentType.
      */
     @java.lang.Override public int getArgumentTypeValue() {
       return argumentType_;
     }
     /**
-     * <code>.CombatTypeArgument argument_type = 6;</code>
+     * <code>.CombatTypeArgument argument_type = 5;</code>
      * @return The argumentType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CombatTypeArgumentOuterClass.CombatTypeArgument getArgumentType() {
@@ -181,37 +181,37 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (lDAODDFLPGB_ != 0) {
-        output.writeUInt32(3, lDAODDFLPGB_);
+      if (!combatData_.isEmpty()) {
+        output.writeBytes(4, combatData_);
       }
       if (argumentType_ != emu.grasscutter.net.proto.CombatTypeArgumentOuterClass.CombatTypeArgument.CombatTypeArgument_COMBAT_NONE.getNumber()) {
-        output.writeEnum(6, argumentType_);
-      }
-      if (!combatData_.isEmpty()) {
-        output.writeBytes(8, combatData_);
+        output.writeEnum(5, argumentType_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(15, forwardType_);
+        output.writeEnum(14, forwardType_);
+      }
+      if (lDAODDFLPGB_ != 0) {
+        output.writeUInt32(15, lDAODDFLPGB_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lDAODDFLPGB_ != 0) {
+      if (!combatData_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, lDAODDFLPGB_);
+          .computeBytesSize(4, combatData_);
       }
       if (argumentType_ != emu.grasscutter.net.proto.CombatTypeArgumentOuterClass.CombatTypeArgument.CombatTypeArgument_COMBAT_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, argumentType_);
-      }
-      if (!combatData_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(8, combatData_);
+          .computeEnumSize(5, argumentType_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, forwardType_);
+          .computeEnumSize(14, forwardType_);
+      }
+      if (lDAODDFLPGB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, lDAODDFLPGB_);
       }
       return size;
     }
@@ -492,24 +492,24 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 24: {
-                lDAODDFLPGB_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 48: {
-                argumentType_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 66: {
+              case 34: {
                 combatData_ = input.readBytes();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
-              case 120: {
+              } // case 34
+              case 40: {
+                argumentType_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 112: {
                 forwardType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 112
+              case 120: {
+                lDAODDFLPGB_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 120
               default: {
@@ -531,7 +531,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
 
       private com.google.protobuf.ByteString combatData_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes combat_data = 8;</code>
+       * <code>bytes combat_data = 4;</code>
        * @return The combatData.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return combatData_;
       }
       /**
-       * <code>bytes combat_data = 8;</code>
+       * <code>bytes combat_data = 4;</code>
        * @param value The combatData to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bytes combat_data = 8;</code>
+       * <code>bytes combat_data = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCombatData() {
@@ -563,14 +563,14 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
 
       private int forwardType_ = 0;
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @return The enum numeric value on the wire for forwardType.
        */
       @java.lang.Override public int getForwardTypeValue() {
         return forwardType_;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @param value The enum numeric value on the wire for forwardType to set.
        * @return This builder for chaining.
        */
@@ -581,7 +581,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @return The forwardType.
        */
       @java.lang.Override
@@ -590,7 +590,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @param value The forwardType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -603,7 +603,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearForwardType() {
@@ -615,7 +615,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
 
       private int lDAODDFLPGB_ ;
       /**
-       * <code>uint32 LDAODDFLPGB = 3;</code>
+       * <code>uint32 LDAODDFLPGB = 15;</code>
        * @return The lDAODDFLPGB.
        */
       @java.lang.Override
@@ -623,7 +623,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return lDAODDFLPGB_;
       }
       /**
-       * <code>uint32 LDAODDFLPGB = 3;</code>
+       * <code>uint32 LDAODDFLPGB = 15;</code>
        * @param value The lDAODDFLPGB to set.
        * @return This builder for chaining.
        */
@@ -635,7 +635,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 LDAODDFLPGB = 3;</code>
+       * <code>uint32 LDAODDFLPGB = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLDAODDFLPGB() {
@@ -647,14 +647,14 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
 
       private int argumentType_ = 0;
       /**
-       * <code>.CombatTypeArgument argument_type = 6;</code>
+       * <code>.CombatTypeArgument argument_type = 5;</code>
        * @return The enum numeric value on the wire for argumentType.
        */
       @java.lang.Override public int getArgumentTypeValue() {
         return argumentType_;
       }
       /**
-       * <code>.CombatTypeArgument argument_type = 6;</code>
+       * <code>.CombatTypeArgument argument_type = 5;</code>
        * @param value The enum numeric value on the wire for argumentType to set.
        * @return This builder for chaining.
        */
@@ -665,7 +665,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.CombatTypeArgument argument_type = 6;</code>
+       * <code>.CombatTypeArgument argument_type = 5;</code>
        * @return The argumentType.
        */
       @java.lang.Override
@@ -674,7 +674,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return result == null ? emu.grasscutter.net.proto.CombatTypeArgumentOuterClass.CombatTypeArgument.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CombatTypeArgument argument_type = 6;</code>
+       * <code>.CombatTypeArgument argument_type = 5;</code>
        * @param value The argumentType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -687,7 +687,7 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.CombatTypeArgument argument_type = 6;</code>
+       * <code>.CombatTypeArgument argument_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearArgumentType() {
@@ -764,9 +764,9 @@ public final class CombatInvokeEntryOuterClass extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\027CombatInvokeEntry.proto\032\030CombatTypeArg" +
       "ument.proto\032\021ForwardType.proto\"\215\001\n\021Comba" +
-      "tInvokeEntry\022\023\n\013combat_data\030\010 \001(\014\022\"\n\014for" +
-      "ward_type\030\017 \001(\0162\014.ForwardType\022\023\n\013LDAODDF" +
-      "LPGB\030\003 \001(\r\022*\n\rargument_type\030\006 \001(\0162\023.Comb" +
+      "tInvokeEntry\022\023\n\013combat_data\030\004 \001(\014\022\"\n\014for" +
+      "ward_type\030\016 \001(\0162\014.ForwardType\022\023\n\013LDAODDF" +
+      "LPGB\030\017 \001(\r\022*\n\rargument_type\030\005 \001(\0162\023.Comb" +
       "atTypeArgumentB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };

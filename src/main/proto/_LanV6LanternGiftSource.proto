@@ -6,10 +6,10 @@ import "EDLMACJNHGP.proto";
 import "FIEHCAPFKFI.proto";
 
 message _LanV6LanternGiftSource {
-  fixed32 BNBMJMEHPLJ = 7;
-  fixed32 timestamp = 9;
+  fixed32 BNBMJMEHPLJ = 14;
+  fixed32 timestamp = 15;
   oneof detail {
-    EDLMACJNHGP player = 550;
-    FIEHCAPFKFI npc = 173;
+    EDLMACJNHGP player = 1741;
+    FIEHCAPFKFI npc = 1271;
   }
 }

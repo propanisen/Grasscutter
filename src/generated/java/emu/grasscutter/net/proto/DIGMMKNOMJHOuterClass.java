@@ -31,199 +31,199 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL> 
         getGIKGKBOOEBAList();
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL getGIKGKBOOEBA(int index);
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     int getGIKGKBOOEBACount();
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALELOrBuilder> 
         getGIKGKBOOEBAOrBuilderList();
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALELOrBuilder getGIKGKBOOEBAOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+     * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
      * @return A list containing the gANBJPGGDCN.
      */
     java.util.List<java.lang.Integer> getGANBJPGGDCNList();
     /**
-     * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+     * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
      * @return The count of gANBJPGGDCN.
      */
     int getGANBJPGGDCNCount();
     /**
-     * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+     * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
      * @param index The index of the element to return.
      * @return The gANBJPGGDCN at the given index.
      */
     int getGANBJPGGDCN(int index);
 
     /**
-     * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+     * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
      * @return Whether the cEBNLIBJDMH field is set.
      */
     boolean hasCEBNLIBJDMH();
     /**
-     * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+     * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
      * @return The cEBNLIBJDMH.
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getCEBNLIBJDMH();
     /**
-     * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+     * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getCEBNLIBJDMHOrBuilder();
 
     /**
-     * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+     * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
      * @return Whether the iEMHJKAFADD field is set.
      */
     boolean hasIEMHJKAFADD();
     /**
-     * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+     * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
      * @return The iEMHJKAFADD.
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getIEMHJKAFADD();
     /**
-     * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+     * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getIEMHJKAFADDOrBuilder();
 
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getDHLLNAJOLGDList();
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDHLLNAJOLGD(int index);
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     int getDHLLNAJOLGDCount();
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getDHLLNAJOLGDOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDHLLNAJOLGDOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+     * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
      * @return A list containing the lJFEALFCNDK.
      */
     java.util.List<java.lang.Integer> getLJFEALFCNDKList();
     /**
-     * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+     * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
      * @return The count of lJFEALFCNDK.
      */
     int getLJFEALFCNDKCount();
     /**
-     * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+     * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
      * @param index The index of the element to return.
      * @return The lJFEALFCNDK at the given index.
      */
     int getLJFEALFCNDK(int index);
 
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO> 
         getPBOLJCMMHAEList();
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO getPBOLJCMMHAE(int index);
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     int getPBOLJCMMHAECount();
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJOOrBuilder> 
         getPBOLJCMMHAEOrBuilderList();
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJOOrBuilder getPBOLJCMMHAEOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+     * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
      * @return A list containing the lBBGFJIIGEF.
      */
     java.util.List<java.lang.Integer> getLBBGFJIIGEFList();
     /**
-     * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+     * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
      * @return The count of lBBGFJIIGEF.
      */
     int getLBBGFJIIGEFCount();
     /**
-     * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+     * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
      * @param index The index of the element to return.
      * @return The lBBGFJIIGEF at the given index.
      */
     int getLBBGFJIIGEF(int index);
 
     /**
-     * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+     * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
      * @return Whether the aLLEKLNOBLE field is set.
      */
     boolean hasALLEKLNOBLE();
     /**
-     * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+     * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
      * @return The aLLEKLNOBLE.
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getALLEKLNOBLE();
     /**
-     * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+     * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getALLEKLNOBLEOrBuilder();
 
     /**
-     * <code>uint32 GLAJBGCECKN = 13;</code>
+     * <code>uint32 GLAJBGCECKN = 20008;</code>
      * @return The gLAJBGCECKN.
      */
     int getGLAJBGCECKN();
 
     /**
-     * <code>uint32 BHLBDKEMLCA = 8;</code>
+     * <code>uint32 BHLBDKEMLCA = 20009;</code>
      * @return The bHLBDKEMLCA.
      */
     int getBHLBDKEMLCA();
 
     /**
-     * <code>uint32 FACBACBDDPB = 1;</code>
+     * <code>uint32 FACBACBDDPB = 20010;</code>
      * @return The fACBACBDDPB.
      */
     int getFACBACBDDPB();
 
     /**
-     * <code>uint32 difficulty_id = 11;</code>
+     * <code>uint32 difficulty_id = 20011;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>uint32 AEOAOJFGECJ = 6;</code>
+     * <code>uint32 AEOAOJFGECJ = 20012;</code>
      * @return The aEOAOJFGECJ.
      */
     int getAEOAOJFGECJ();
@@ -281,24 +281,24 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>repeated uint32 avatar_id_list = 7;</code>
+       * <code>repeated uint32 avatar_id_list = 20000;</code>
        * @return A list containing the avatarIdList.
        */
       java.util.List<java.lang.Integer> getAvatarIdListList();
       /**
-       * <code>repeated uint32 avatar_id_list = 7;</code>
+       * <code>repeated uint32 avatar_id_list = 20000;</code>
        * @return The count of avatarIdList.
        */
       int getAvatarIdListCount();
       /**
-       * <code>repeated uint32 avatar_id_list = 7;</code>
+       * <code>repeated uint32 avatar_id_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The avatarIdList at the given index.
        */
       int getAvatarIdList(int index);
 
       /**
-       * <code>uint32 AAKAOLKKNGC = 3;</code>
+       * <code>uint32 AAKAOLKKNGC = 20001;</code>
        * @return The aAKAOLKKNGC.
        */
       int getAAKAOLKKNGC();
@@ -346,12 +346,12 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
                 emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.class, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder.class);
       }
 
-      public static final int AVATAR_ID_LIST_FIELD_NUMBER = 7;
+      public static final int AVATAR_ID_LIST_FIELD_NUMBER = 20000;
       @SuppressWarnings("serial")
       private com.google.protobuf.Internal.IntList avatarIdList_ =
           emptyIntList();
       /**
-       * <code>repeated uint32 avatar_id_list = 7;</code>
+       * <code>repeated uint32 avatar_id_list = 20000;</code>
        * @return A list containing the avatarIdList.
        */
       @java.lang.Override
@@ -360,14 +360,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return avatarIdList_;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 7;</code>
+       * <code>repeated uint32 avatar_id_list = 20000;</code>
        * @return The count of avatarIdList.
        */
       public int getAvatarIdListCount() {
         return avatarIdList_.size();
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 7;</code>
+       * <code>repeated uint32 avatar_id_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The avatarIdList at the given index.
        */
@@ -376,10 +376,10 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int avatarIdListMemoizedSerializedSize = -1;
 
-      public static final int AAKAOLKKNGC_FIELD_NUMBER = 3;
+      public static final int AAKAOLKKNGC_FIELD_NUMBER = 20001;
       private int aAKAOLKKNGC_ = 0;
       /**
-       * <code>uint32 AAKAOLKKNGC = 3;</code>
+       * <code>uint32 AAKAOLKKNGC = 20001;</code>
        * @return The aAKAOLKKNGC.
        */
       @java.lang.Override
@@ -402,24 +402,20 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         getSerializedSize();
-        if (aAKAOLKKNGC_ != 0) {
-          output.writeUInt32(3, aAKAOLKKNGC_);
-        }
         if (getAvatarIdListList().size() > 0) {
-          output.writeUInt32NoTag(58);
+          output.writeUInt32NoTag(160002);
           output.writeUInt32NoTag(avatarIdListMemoizedSerializedSize);
         }
         for (int i = 0; i < avatarIdList_.size(); i++) {
           output.writeUInt32NoTag(avatarIdList_.getInt(i));
         }
+        if (aAKAOLKKNGC_ != 0) {
+          output.writeUInt32(20001, aAKAOLKKNGC_);
+        }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (aAKAOLKKNGC_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(3, aAKAOLKKNGC_);
-        }
         {
           int dataSize = 0;
           for (int i = 0; i < avatarIdList_.size(); i++) {
@@ -428,11 +424,15 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           }
           size += dataSize;
           if (!getAvatarIdListList().isEmpty()) {
-            size += 1;
+            size += 3;
             size += com.google.protobuf.CodedOutputStream
                 .computeInt32SizeNoTag(dataSize);
           }
           avatarIdListMemoizedSerializedSize = dataSize;
+        }
+        if (aAKAOLKKNGC_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20001, aAKAOLKKNGC_);
         }
         return size;
       }
@@ -704,18 +704,13 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
                 case 0:
                   done = true;
                   break;
-                case 24: {
-                  aAKAOLKKNGC_ = input.readUInt32();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 24
-                case 56: {
+                case 160000: {
                   int v = input.readUInt32();
                   ensureAvatarIdListIsMutable();
                   avatarIdList_.addInt(v);
                   break;
-                } // case 56
-                case 58: {
+                } // case 160000
+                case 160002: {
                   int length = input.readRawVarint32();
                   int limit = input.pushLimit(length);
                   ensureAvatarIdListIsMutable();
@@ -724,7 +719,12 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
                   }
                   input.popLimit(limit);
                   break;
-                } // case 58
+                } // case 160002
+                case 160008: {
+                  aAKAOLKKNGC_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 160008
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -750,7 +750,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           bitField0_ |= 0x00000001;
         }
         /**
-         * <code>repeated uint32 avatar_id_list = 7;</code>
+         * <code>repeated uint32 avatar_id_list = 20000;</code>
          * @return A list containing the avatarIdList.
          */
         public java.util.List<java.lang.Integer>
@@ -759,14 +759,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           return avatarIdList_;
         }
         /**
-         * <code>repeated uint32 avatar_id_list = 7;</code>
+         * <code>repeated uint32 avatar_id_list = 20000;</code>
          * @return The count of avatarIdList.
          */
         public int getAvatarIdListCount() {
           return avatarIdList_.size();
         }
         /**
-         * <code>repeated uint32 avatar_id_list = 7;</code>
+         * <code>repeated uint32 avatar_id_list = 20000;</code>
          * @param index The index of the element to return.
          * @return The avatarIdList at the given index.
          */
@@ -774,7 +774,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           return avatarIdList_.getInt(index);
         }
         /**
-         * <code>repeated uint32 avatar_id_list = 7;</code>
+         * <code>repeated uint32 avatar_id_list = 20000;</code>
          * @param index The index to set the value at.
          * @param value The avatarIdList to set.
          * @return This builder for chaining.
@@ -789,7 +789,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           return this;
         }
         /**
-         * <code>repeated uint32 avatar_id_list = 7;</code>
+         * <code>repeated uint32 avatar_id_list = 20000;</code>
          * @param value The avatarIdList to add.
          * @return This builder for chaining.
          */
@@ -802,7 +802,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           return this;
         }
         /**
-         * <code>repeated uint32 avatar_id_list = 7;</code>
+         * <code>repeated uint32 avatar_id_list = 20000;</code>
          * @param values The avatarIdList to add.
          * @return This builder for chaining.
          */
@@ -816,7 +816,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           return this;
         }
         /**
-         * <code>repeated uint32 avatar_id_list = 7;</code>
+         * <code>repeated uint32 avatar_id_list = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearAvatarIdList() {
@@ -828,7 +828,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
 
         private int aAKAOLKKNGC_ ;
         /**
-         * <code>uint32 AAKAOLKKNGC = 3;</code>
+         * <code>uint32 AAKAOLKKNGC = 20001;</code>
          * @return The aAKAOLKKNGC.
          */
         @java.lang.Override
@@ -836,7 +836,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           return aAKAOLKKNGC_;
         }
         /**
-         * <code>uint32 AAKAOLKKNGC = 3;</code>
+         * <code>uint32 AAKAOLKKNGC = 20001;</code>
          * @param value The aAKAOLKKNGC to set.
          * @return This builder for chaining.
          */
@@ -848,7 +848,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           return this;
         }
         /**
-         * <code>uint32 AAKAOLKKNGC = 3;</code>
+         * <code>uint32 AAKAOLKKNGC = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearAAKAOLKKNGC() {
@@ -910,18 +910,18 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int GIKGKBOOEBA_FIELD_NUMBER = 10;
+    public static final int GIKGKBOOEBA_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL> gIKGKBOOEBA_;
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL> getGIKGKBOOEBAList() {
       return gIKGKBOOEBA_;
     }
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALELOrBuilder> 
@@ -929,21 +929,21 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return gIKGKBOOEBA_;
     }
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     @java.lang.Override
     public int getGIKGKBOOEBACount() {
       return gIKGKBOOEBA_.size();
     }
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL getGIKGKBOOEBA(int index) {
       return gIKGKBOOEBA_.get(index);
     }
     /**
-     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+     * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALELOrBuilder getGIKGKBOOEBAOrBuilder(
@@ -951,12 +951,12 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return gIKGKBOOEBA_.get(index);
     }
 
-    public static final int GANBJPGGDCN_FIELD_NUMBER = 3;
+    public static final int GANBJPGGDCN_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList gANBJPGGDCN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+     * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
      * @return A list containing the gANBJPGGDCN.
      */
     @java.lang.Override
@@ -965,14 +965,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return gANBJPGGDCN_;
     }
     /**
-     * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+     * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
      * @return The count of gANBJPGGDCN.
      */
     public int getGANBJPGGDCNCount() {
       return gANBJPGGDCN_.size();
     }
     /**
-     * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+     * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
      * @param index The index of the element to return.
      * @return The gANBJPGGDCN at the given index.
      */
@@ -981,10 +981,10 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int gANBJPGGDCNMemoizedSerializedSize = -1;
 
-    public static final int CEBNLIBJDMH_FIELD_NUMBER = 4;
+    public static final int CEBNLIBJDMH_FIELD_NUMBER = 20002;
     private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair cEBNLIBJDMH_;
     /**
-     * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+     * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
      * @return Whether the cEBNLIBJDMH field is set.
      */
     @java.lang.Override
@@ -992,7 +992,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+     * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
      * @return The cEBNLIBJDMH.
      */
     @java.lang.Override
@@ -1000,17 +1000,17 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return cEBNLIBJDMH_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : cEBNLIBJDMH_;
     }
     /**
-     * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+     * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getCEBNLIBJDMHOrBuilder() {
       return cEBNLIBJDMH_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : cEBNLIBJDMH_;
     }
 
-    public static final int IEMHJKAFADD_FIELD_NUMBER = 7;
+    public static final int IEMHJKAFADD_FIELD_NUMBER = 20003;
     private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair iEMHJKAFADD_;
     /**
-     * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+     * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
      * @return Whether the iEMHJKAFADD field is set.
      */
     @java.lang.Override
@@ -1018,7 +1018,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+     * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
      * @return The iEMHJKAFADD.
      */
     @java.lang.Override
@@ -1026,25 +1026,25 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return iEMHJKAFADD_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : iEMHJKAFADD_;
     }
     /**
-     * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+     * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getIEMHJKAFADDOrBuilder() {
       return iEMHJKAFADD_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : iEMHJKAFADD_;
     }
 
-    public static final int DHLLNAJOLGD_FIELD_NUMBER = 2;
+    public static final int DHLLNAJOLGD_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> dHLLNAJOLGD_;
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getDHLLNAJOLGDList() {
       return dHLLNAJOLGD_;
     }
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -1052,21 +1052,21 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return dHLLNAJOLGD_;
     }
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     @java.lang.Override
     public int getDHLLNAJOLGDCount() {
       return dHLLNAJOLGD_.size();
     }
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDHLLNAJOLGD(int index) {
       return dHLLNAJOLGD_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+     * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDHLLNAJOLGDOrBuilder(
@@ -1074,12 +1074,12 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return dHLLNAJOLGD_.get(index);
     }
 
-    public static final int LJFEALFCNDK_FIELD_NUMBER = 9;
+    public static final int LJFEALFCNDK_FIELD_NUMBER = 20004;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lJFEALFCNDK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+     * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
      * @return A list containing the lJFEALFCNDK.
      */
     @java.lang.Override
@@ -1088,14 +1088,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return lJFEALFCNDK_;
     }
     /**
-     * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+     * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
      * @return The count of lJFEALFCNDK.
      */
     public int getLJFEALFCNDKCount() {
       return lJFEALFCNDK_.size();
     }
     /**
-     * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+     * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
      * @param index The index of the element to return.
      * @return The lJFEALFCNDK at the given index.
      */
@@ -1104,18 +1104,18 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int lJFEALFCNDKMemoizedSerializedSize = -1;
 
-    public static final int PBOLJCMMHAE_FIELD_NUMBER = 15;
+    public static final int PBOLJCMMHAE_FIELD_NUMBER = 20005;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO> pBOLJCMMHAE_;
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO> getPBOLJCMMHAEList() {
       return pBOLJCMMHAE_;
     }
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJOOrBuilder> 
@@ -1123,21 +1123,21 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return pBOLJCMMHAE_;
     }
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     @java.lang.Override
     public int getPBOLJCMMHAECount() {
       return pBOLJCMMHAE_.size();
     }
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO getPBOLJCMMHAE(int index) {
       return pBOLJCMMHAE_.get(index);
     }
     /**
-     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+     * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJOOrBuilder getPBOLJCMMHAEOrBuilder(
@@ -1145,12 +1145,12 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return pBOLJCMMHAE_.get(index);
     }
 
-    public static final int LBBGFJIIGEF_FIELD_NUMBER = 12;
+    public static final int LBBGFJIIGEF_FIELD_NUMBER = 20006;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lBBGFJIIGEF_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+     * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
      * @return A list containing the lBBGFJIIGEF.
      */
     @java.lang.Override
@@ -1159,14 +1159,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return lBBGFJIIGEF_;
     }
     /**
-     * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+     * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
      * @return The count of lBBGFJIIGEF.
      */
     public int getLBBGFJIIGEFCount() {
       return lBBGFJIIGEF_.size();
     }
     /**
-     * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+     * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
      * @param index The index of the element to return.
      * @return The lBBGFJIIGEF at the given index.
      */
@@ -1175,10 +1175,10 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int lBBGFJIIGEFMemoizedSerializedSize = -1;
 
-    public static final int ALLEKLNOBLE_FIELD_NUMBER = 14;
+    public static final int ALLEKLNOBLE_FIELD_NUMBER = 20007;
     private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair aLLEKLNOBLE_;
     /**
-     * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+     * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
      * @return Whether the aLLEKLNOBLE field is set.
      */
     @java.lang.Override
@@ -1186,7 +1186,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+     * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
      * @return The aLLEKLNOBLE.
      */
     @java.lang.Override
@@ -1194,17 +1194,17 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return aLLEKLNOBLE_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : aLLEKLNOBLE_;
     }
     /**
-     * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+     * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getALLEKLNOBLEOrBuilder() {
       return aLLEKLNOBLE_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : aLLEKLNOBLE_;
     }
 
-    public static final int GLAJBGCECKN_FIELD_NUMBER = 13;
+    public static final int GLAJBGCECKN_FIELD_NUMBER = 20008;
     private int gLAJBGCECKN_ = 0;
     /**
-     * <code>uint32 GLAJBGCECKN = 13;</code>
+     * <code>uint32 GLAJBGCECKN = 20008;</code>
      * @return The gLAJBGCECKN.
      */
     @java.lang.Override
@@ -1212,10 +1212,10 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return gLAJBGCECKN_;
     }
 
-    public static final int BHLBDKEMLCA_FIELD_NUMBER = 8;
+    public static final int BHLBDKEMLCA_FIELD_NUMBER = 20009;
     private int bHLBDKEMLCA_ = 0;
     /**
-     * <code>uint32 BHLBDKEMLCA = 8;</code>
+     * <code>uint32 BHLBDKEMLCA = 20009;</code>
      * @return The bHLBDKEMLCA.
      */
     @java.lang.Override
@@ -1223,10 +1223,10 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return bHLBDKEMLCA_;
     }
 
-    public static final int FACBACBDDPB_FIELD_NUMBER = 1;
+    public static final int FACBACBDDPB_FIELD_NUMBER = 20010;
     private int fACBACBDDPB_ = 0;
     /**
-     * <code>uint32 FACBACBDDPB = 1;</code>
+     * <code>uint32 FACBACBDDPB = 20010;</code>
      * @return The fACBACBDDPB.
      */
     @java.lang.Override
@@ -1234,10 +1234,10 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return fACBACBDDPB_;
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 11;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 20011;
     private int difficultyId_ = 0;
     /**
-     * <code>uint32 difficulty_id = 11;</code>
+     * <code>uint32 difficulty_id = 20011;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -1245,10 +1245,10 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       return difficultyId_;
     }
 
-    public static final int AEOAOJFGECJ_FIELD_NUMBER = 6;
+    public static final int AEOAOJFGECJ_FIELD_NUMBER = 20012;
     private int aEOAOJFGECJ_ = 0;
     /**
-     * <code>uint32 AEOAOJFGECJ = 6;</code>
+     * <code>uint32 AEOAOJFGECJ = 20012;</code>
      * @return The aEOAOJFGECJ.
      */
     @java.lang.Override
@@ -1271,68 +1271,64 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (fACBACBDDPB_ != 0) {
-        output.writeUInt32(1, fACBACBDDPB_);
-      }
       for (int i = 0; i < dHLLNAJOLGD_.size(); i++) {
-        output.writeMessage(2, dHLLNAJOLGD_.get(i));
+        output.writeMessage(8, dHLLNAJOLGD_.get(i));
+      }
+      for (int i = 0; i < gIKGKBOOEBA_.size(); i++) {
+        output.writeMessage(20000, gIKGKBOOEBA_.get(i));
       }
       if (getGANBJPGGDCNList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(gANBJPGGDCNMemoizedSerializedSize);
       }
       for (int i = 0; i < gANBJPGGDCN_.size(); i++) {
         output.writeUInt32NoTag(gANBJPGGDCN_.getInt(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getCEBNLIBJDMH());
-      }
-      if (aEOAOJFGECJ_ != 0) {
-        output.writeUInt32(6, aEOAOJFGECJ_);
+        output.writeMessage(20002, getCEBNLIBJDMH());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(7, getIEMHJKAFADD());
-      }
-      if (bHLBDKEMLCA_ != 0) {
-        output.writeUInt32(8, bHLBDKEMLCA_);
+        output.writeMessage(20003, getIEMHJKAFADD());
       }
       if (getLJFEALFCNDKList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(160034);
         output.writeUInt32NoTag(lJFEALFCNDKMemoizedSerializedSize);
       }
       for (int i = 0; i < lJFEALFCNDK_.size(); i++) {
         output.writeUInt32NoTag(lJFEALFCNDK_.getInt(i));
       }
-      for (int i = 0; i < gIKGKBOOEBA_.size(); i++) {
-        output.writeMessage(10, gIKGKBOOEBA_.get(i));
-      }
-      if (difficultyId_ != 0) {
-        output.writeUInt32(11, difficultyId_);
+      for (int i = 0; i < pBOLJCMMHAE_.size(); i++) {
+        output.writeMessage(20005, pBOLJCMMHAE_.get(i));
       }
       if (getLBBGFJIIGEFList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(160050);
         output.writeUInt32NoTag(lBBGFJIIGEFMemoizedSerializedSize);
       }
       for (int i = 0; i < lBBGFJIIGEF_.size(); i++) {
         output.writeUInt32NoTag(lBBGFJIIGEF_.getInt(i));
       }
-      if (gLAJBGCECKN_ != 0) {
-        output.writeUInt32(13, gLAJBGCECKN_);
-      }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(14, getALLEKLNOBLE());
+        output.writeMessage(20007, getALLEKLNOBLE());
       }
-      for (int i = 0; i < pBOLJCMMHAE_.size(); i++) {
-        output.writeMessage(15, pBOLJCMMHAE_.get(i));
+      if (gLAJBGCECKN_ != 0) {
+        output.writeUInt32(20008, gLAJBGCECKN_);
+      }
+      if (bHLBDKEMLCA_ != 0) {
+        output.writeUInt32(20009, bHLBDKEMLCA_);
+      }
+      if (fACBACBDDPB_ != 0) {
+        output.writeUInt32(20010, fACBACBDDPB_);
+      }
+      if (difficultyId_ != 0) {
+        output.writeUInt32(20011, difficultyId_);
+      }
+      if (aEOAOJFGECJ_ != 0) {
+        output.writeUInt32(20012, aEOAOJFGECJ_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fACBACBDDPB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, fACBACBDDPB_);
-      }
 
           {
             final int count = dHLLNAJOLGD_.size();
@@ -1342,6 +1338,15 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+
+          {
+            final int count = gIKGKBOOEBA_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(gIKGKBOOEBA_.get(i));
+            }
+            size += 3 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < gANBJPGGDCN_.size(); i++) {
@@ -1350,7 +1355,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getGANBJPGGDCNList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -1358,19 +1363,11 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getCEBNLIBJDMH());
-      }
-      if (aEOAOJFGECJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, aEOAOJFGECJ_);
+          .computeMessageSize(20002, getCEBNLIBJDMH());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getIEMHJKAFADD());
-      }
-      if (bHLBDKEMLCA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, bHLBDKEMLCA_);
+          .computeMessageSize(20003, getIEMHJKAFADD());
       }
       {
         int dataSize = 0;
@@ -1380,46 +1377,11 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getLJFEALFCNDKList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         lJFEALFCNDKMemoizedSerializedSize = dataSize;
-      }
-
-          {
-            final int count = gIKGKBOOEBA_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(gIKGKBOOEBA_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (difficultyId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, difficultyId_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < lBBGFJIIGEF_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lBBGFJIIGEF_.getInt(i));
-        }
-        size += dataSize;
-        if (!getLBBGFJIIGEFList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        lBBGFJIIGEFMemoizedSerializedSize = dataSize;
-      }
-      if (gLAJBGCECKN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, gLAJBGCECKN_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getALLEKLNOBLE());
       }
 
           {
@@ -1428,8 +1390,46 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(pBOLJCMMHAE_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < lBBGFJIIGEF_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(lBBGFJIIGEF_.getInt(i));
+        }
+        size += dataSize;
+        if (!getLBBGFJIIGEFList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        lBBGFJIIGEFMemoizedSerializedSize = dataSize;
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20007, getALLEKLNOBLE());
+      }
+      if (gLAJBGCECKN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20008, gLAJBGCECKN_);
+      }
+      if (bHLBDKEMLCA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20009, bHLBDKEMLCA_);
+      }
+      if (fACBACBDDPB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20010, fACBACBDDPB_);
+      }
+      if (difficultyId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20011, difficultyId_);
+      }
+      if (aEOAOJFGECJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20012, aEOAOJFGECJ_);
+      }
       return size;
     }
     @java.lang.Override
@@ -2018,12 +2018,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                fACBACBDDPB_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 8
-              case 18: {
+              case 66: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -2035,64 +2030,8 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
                   dHLLNAJOLGDBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 24: {
-                int v = input.readUInt32();
-                ensureGANBJPGGDCNIsMutable();
-                gANBJPGGDCN_.addInt(v);
-                break;
-              } // case 24
-              case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureGANBJPGGDCNIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  gANBJPGGDCN_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 26
-              case 34: {
-                input.readMessage(
-                    internalGetCEBNLIBJDMHFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 34
-              case 48: {
-                aEOAOJFGECJ_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 48
-              case 58: {
-                input.readMessage(
-                    internalGetIEMHJKAFADDFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 58
-              case 64: {
-                bHLBDKEMLCA_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 64
-              case 72: {
-                int v = input.readUInt32();
-                ensureLJFEALFCNDKIsMutable();
-                lJFEALFCNDK_.addInt(v);
-                break;
-              } // case 72
-              case 74: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureLJFEALFCNDKIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  lJFEALFCNDK_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 74
-              case 82: {
+              } // case 66
+              case 160002: {
                 emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.parser(),
@@ -2104,41 +2043,54 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
                   gIKGKBOOEBABuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 88: {
-                difficultyId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 88
-              case 96: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
-                ensureLBBGFJIIGEFIsMutable();
-                lBBGFJIIGEF_.addInt(v);
+                ensureGANBJPGGDCNIsMutable();
+                gANBJPGGDCN_.addInt(v);
                 break;
-              } // case 96
-              case 98: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureLBBGFJIIGEFIsMutable();
+                ensureGANBJPGGDCNIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  lBBGFJIIGEF_.addInt(input.readUInt32());
+                  gANBJPGGDCN_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 98
-              case 104: {
-                gLAJBGCECKN_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 104
-              case 114: {
+              } // case 160010
+              case 160018: {
                 input.readMessage(
-                    internalGetALLEKLNOBLEFieldBuilder().getBuilder(),
+                    internalGetCEBNLIBJDMHFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 114
-              case 122: {
+              } // case 160018
+              case 160026: {
+                input.readMessage(
+                    internalGetIEMHJKAFADDFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160026
+              case 160032: {
+                int v = input.readUInt32();
+                ensureLJFEALFCNDKIsMutable();
+                lJFEALFCNDK_.addInt(v);
+                break;
+              } // case 160032
+              case 160034: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureLJFEALFCNDKIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  lJFEALFCNDK_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160034
+              case 160042: {
                 emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.parser(),
@@ -2150,7 +2102,55 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
                   pBOLJCMMHAEBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 160042
+              case 160048: {
+                int v = input.readUInt32();
+                ensureLBBGFJIIGEFIsMutable();
+                lBBGFJIIGEF_.addInt(v);
+                break;
+              } // case 160048
+              case 160050: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureLBBGFJIIGEFIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  lBBGFJIIGEF_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160050
+              case 160058: {
+                input.readMessage(
+                    internalGetALLEKLNOBLEFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160058
+              case 160064: {
+                gLAJBGCECKN_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 160064
+              case 160072: {
+                bHLBDKEMLCA_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160072
+              case 160080: {
+                fACBACBDDPB_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 160080
+              case 160088: {
+                difficultyId_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 160088
+              case 160096: {
+                aEOAOJFGECJ_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 160096
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2181,7 +2181,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALELOrBuilder> gIKGKBOOEBABuilder_;
 
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL> getGIKGKBOOEBAList() {
         if (gIKGKBOOEBABuilder_ == null) {
@@ -2191,7 +2191,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public int getGIKGKBOOEBACount() {
         if (gIKGKBOOEBABuilder_ == null) {
@@ -2201,7 +2201,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL getGIKGKBOOEBA(int index) {
         if (gIKGKBOOEBABuilder_ == null) {
@@ -2211,7 +2211,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder setGIKGKBOOEBA(
           int index, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL value) {
@@ -2226,7 +2226,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder setGIKGKBOOEBA(
           int index, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder builderForValue) {
@@ -2240,7 +2240,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder addGIKGKBOOEBA(emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL value) {
         if (gIKGKBOOEBABuilder_ == null) {
@@ -2254,7 +2254,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder addGIKGKBOOEBA(
           int index, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL value) {
@@ -2269,7 +2269,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder addGIKGKBOOEBA(
           emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder builderForValue) {
@@ -2283,7 +2283,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder addGIKGKBOOEBA(
           int index, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder builderForValue) {
@@ -2297,7 +2297,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder addAllGIKGKBOOEBA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL> values) {
@@ -2312,7 +2312,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder clearGIKGKBOOEBA() {
         if (gIKGKBOOEBABuilder_ == null) {
@@ -2325,7 +2325,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public Builder removeGIKGKBOOEBA(int index) {
         if (gIKGKBOOEBABuilder_ == null) {
@@ -2338,14 +2338,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder getGIKGKBOOEBABuilder(
           int index) {
         return internalGetGIKGKBOOEBAFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALELOrBuilder getGIKGKBOOEBAOrBuilder(
           int index) {
@@ -2355,7 +2355,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALELOrBuilder> 
            getGIKGKBOOEBAOrBuilderList() {
@@ -2366,14 +2366,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder addGIKGKBOOEBABuilder() {
         return internalGetGIKGKBOOEBAFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.getDefaultInstance());
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder addGIKGKBOOEBABuilder(
           int index) {
@@ -2381,7 +2381,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.getDefaultInstance());
       }
       /**
-       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 10;</code>
+       * <code>repeated .PHPBCLPALEL GIKGKBOOEBA = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder> 
            getGIKGKBOOEBABuilderList() {
@@ -2410,7 +2410,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+       * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
        * @return A list containing the gANBJPGGDCN.
        */
       public java.util.List<java.lang.Integer>
@@ -2419,14 +2419,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return gANBJPGGDCN_;
       }
       /**
-       * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+       * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
        * @return The count of gANBJPGGDCN.
        */
       public int getGANBJPGGDCNCount() {
         return gANBJPGGDCN_.size();
       }
       /**
-       * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+       * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
        * @param index The index of the element to return.
        * @return The gANBJPGGDCN at the given index.
        */
@@ -2434,7 +2434,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return gANBJPGGDCN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+       * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
        * @param index The index to set the value at.
        * @param value The gANBJPGGDCN to set.
        * @return This builder for chaining.
@@ -2449,7 +2449,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+       * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
        * @param value The gANBJPGGDCN to add.
        * @return This builder for chaining.
        */
@@ -2462,7 +2462,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+       * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
        * @param values The gANBJPGGDCN to add.
        * @return This builder for chaining.
        */
@@ -2476,7 +2476,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GANBJPGGDCN = 3;</code>
+       * <code>repeated uint32 GANBJPGGDCN = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearGANBJPGGDCN() {
@@ -2490,14 +2490,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> cEBNLIBJDMHBuilder_;
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        * @return Whether the cEBNLIBJDMH field is set.
        */
       public boolean hasCEBNLIBJDMH() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        * @return The cEBNLIBJDMH.
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getCEBNLIBJDMH() {
@@ -2508,7 +2508,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        */
       public Builder setCEBNLIBJDMH(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (cEBNLIBJDMHBuilder_ == null) {
@@ -2522,7 +2522,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        */
       public Builder setCEBNLIBJDMH(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2536,7 +2536,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        */
       public Builder mergeCEBNLIBJDMH(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (cEBNLIBJDMHBuilder_ == null) {
@@ -2557,7 +2557,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        */
       public Builder clearCEBNLIBJDMH() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -2570,7 +2570,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getCEBNLIBJDMHBuilder() {
         bitField0_ |= 0x00000004;
@@ -2578,7 +2578,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetCEBNLIBJDMHFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getCEBNLIBJDMHOrBuilder() {
         if (cEBNLIBJDMHBuilder_ != null) {
@@ -2589,7 +2589,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair CEBNLIBJDMH = 4;</code>
+       * <code>.Uint32Pair CEBNLIBJDMH = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -2609,14 +2609,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> iEMHJKAFADDBuilder_;
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        * @return Whether the iEMHJKAFADD field is set.
        */
       public boolean hasIEMHJKAFADD() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        * @return The iEMHJKAFADD.
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getIEMHJKAFADD() {
@@ -2627,7 +2627,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        */
       public Builder setIEMHJKAFADD(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (iEMHJKAFADDBuilder_ == null) {
@@ -2641,7 +2641,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        */
       public Builder setIEMHJKAFADD(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2655,7 +2655,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        */
       public Builder mergeIEMHJKAFADD(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (iEMHJKAFADDBuilder_ == null) {
@@ -2676,7 +2676,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        */
       public Builder clearIEMHJKAFADD() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -2689,7 +2689,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getIEMHJKAFADDBuilder() {
         bitField0_ |= 0x00000008;
@@ -2697,7 +2697,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetIEMHJKAFADDFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getIEMHJKAFADDOrBuilder() {
         if (iEMHJKAFADDBuilder_ != null) {
@@ -2708,7 +2708,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair IEMHJKAFADD = 7;</code>
+       * <code>.Uint32Pair IEMHJKAFADD = 20003;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -2737,7 +2737,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> dHLLNAJOLGDBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getDHLLNAJOLGDList() {
         if (dHLLNAJOLGDBuilder_ == null) {
@@ -2747,7 +2747,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public int getDHLLNAJOLGDCount() {
         if (dHLLNAJOLGDBuilder_ == null) {
@@ -2757,7 +2757,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getDHLLNAJOLGD(int index) {
         if (dHLLNAJOLGDBuilder_ == null) {
@@ -2767,7 +2767,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder setDHLLNAJOLGD(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -2782,7 +2782,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder setDHLLNAJOLGD(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2796,7 +2796,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder addDHLLNAJOLGD(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (dHLLNAJOLGDBuilder_ == null) {
@@ -2810,7 +2810,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder addDHLLNAJOLGD(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -2825,7 +2825,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder addDHLLNAJOLGD(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2839,7 +2839,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder addDHLLNAJOLGD(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2853,7 +2853,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder addAllDHLLNAJOLGD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -2868,7 +2868,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder clearDHLLNAJOLGD() {
         if (dHLLNAJOLGDBuilder_ == null) {
@@ -2881,7 +2881,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public Builder removeDHLLNAJOLGD(int index) {
         if (dHLLNAJOLGDBuilder_ == null) {
@@ -2894,14 +2894,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getDHLLNAJOLGDBuilder(
           int index) {
         return internalGetDHLLNAJOLGDFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getDHLLNAJOLGDOrBuilder(
           int index) {
@@ -2911,7 +2911,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getDHLLNAJOLGDOrBuilderList() {
@@ -2922,14 +2922,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addDHLLNAJOLGDBuilder() {
         return internalGetDHLLNAJOLGDFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addDHLLNAJOLGDBuilder(
           int index) {
@@ -2937,7 +2937,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair DHLLNAJOLGD = 2;</code>
+       * <code>repeated .Uint32Pair DHLLNAJOLGD = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getDHLLNAJOLGDBuilderList() {
@@ -2966,7 +2966,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000020;
       }
       /**
-       * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+       * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
        * @return A list containing the lJFEALFCNDK.
        */
       public java.util.List<java.lang.Integer>
@@ -2975,14 +2975,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return lJFEALFCNDK_;
       }
       /**
-       * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+       * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
        * @return The count of lJFEALFCNDK.
        */
       public int getLJFEALFCNDKCount() {
         return lJFEALFCNDK_.size();
       }
       /**
-       * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+       * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
        * @param index The index of the element to return.
        * @return The lJFEALFCNDK at the given index.
        */
@@ -2990,7 +2990,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return lJFEALFCNDK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+       * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
        * @param index The index to set the value at.
        * @param value The lJFEALFCNDK to set.
        * @return This builder for chaining.
@@ -3005,7 +3005,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+       * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
        * @param value The lJFEALFCNDK to add.
        * @return This builder for chaining.
        */
@@ -3018,7 +3018,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+       * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
        * @param values The lJFEALFCNDK to add.
        * @return This builder for chaining.
        */
@@ -3032,7 +3032,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LJFEALFCNDK = 9;</code>
+       * <code>repeated uint32 LJFEALFCNDK = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearLJFEALFCNDK() {
@@ -3055,7 +3055,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJOOrBuilder> pBOLJCMMHAEBuilder_;
 
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO> getPBOLJCMMHAEList() {
         if (pBOLJCMMHAEBuilder_ == null) {
@@ -3065,7 +3065,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public int getPBOLJCMMHAECount() {
         if (pBOLJCMMHAEBuilder_ == null) {
@@ -3075,7 +3075,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO getPBOLJCMMHAE(int index) {
         if (pBOLJCMMHAEBuilder_ == null) {
@@ -3085,7 +3085,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder setPBOLJCMMHAE(
           int index, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO value) {
@@ -3100,7 +3100,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder setPBOLJCMMHAE(
           int index, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder builderForValue) {
@@ -3114,7 +3114,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder addPBOLJCMMHAE(emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO value) {
         if (pBOLJCMMHAEBuilder_ == null) {
@@ -3128,7 +3128,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder addPBOLJCMMHAE(
           int index, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO value) {
@@ -3143,7 +3143,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder addPBOLJCMMHAE(
           emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder builderForValue) {
@@ -3157,7 +3157,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder addPBOLJCMMHAE(
           int index, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder builderForValue) {
@@ -3171,7 +3171,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder addAllPBOLJCMMHAE(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO> values) {
@@ -3186,7 +3186,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder clearPBOLJCMMHAE() {
         if (pBOLJCMMHAEBuilder_ == null) {
@@ -3199,7 +3199,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public Builder removePBOLJCMMHAE(int index) {
         if (pBOLJCMMHAEBuilder_ == null) {
@@ -3212,14 +3212,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder getPBOLJCMMHAEBuilder(
           int index) {
         return internalGetPBOLJCMMHAEFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJOOrBuilder getPBOLJCMMHAEOrBuilder(
           int index) {
@@ -3229,7 +3229,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJOOrBuilder> 
            getPBOLJCMMHAEOrBuilderList() {
@@ -3240,14 +3240,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder addPBOLJCMMHAEBuilder() {
         return internalGetPBOLJCMMHAEFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.getDefaultInstance());
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder addPBOLJCMMHAEBuilder(
           int index) {
@@ -3255,7 +3255,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.getDefaultInstance());
       }
       /**
-       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;</code>
+       * <code>repeated .DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.BKPMKCLBFJO.Builder> 
            getPBOLJCMMHAEBuilderList() {
@@ -3284,7 +3284,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000080;
       }
       /**
-       * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+       * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
        * @return A list containing the lBBGFJIIGEF.
        */
       public java.util.List<java.lang.Integer>
@@ -3293,14 +3293,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return lBBGFJIIGEF_;
       }
       /**
-       * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+       * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
        * @return The count of lBBGFJIIGEF.
        */
       public int getLBBGFJIIGEFCount() {
         return lBBGFJIIGEF_.size();
       }
       /**
-       * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+       * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
        * @param index The index of the element to return.
        * @return The lBBGFJIIGEF at the given index.
        */
@@ -3308,7 +3308,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return lBBGFJIIGEF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+       * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
        * @param index The index to set the value at.
        * @param value The lBBGFJIIGEF to set.
        * @return This builder for chaining.
@@ -3323,7 +3323,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+       * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
        * @param value The lBBGFJIIGEF to add.
        * @return This builder for chaining.
        */
@@ -3336,7 +3336,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+       * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
        * @param values The lBBGFJIIGEF to add.
        * @return This builder for chaining.
        */
@@ -3350,7 +3350,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LBBGFJIIGEF = 12;</code>
+       * <code>repeated uint32 LBBGFJIIGEF = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearLBBGFJIIGEF() {
@@ -3364,14 +3364,14 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> aLLEKLNOBLEBuilder_;
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        * @return Whether the aLLEKLNOBLE field is set.
        */
       public boolean hasALLEKLNOBLE() {
         return ((bitField0_ & 0x00000100) != 0);
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        * @return The aLLEKLNOBLE.
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getALLEKLNOBLE() {
@@ -3382,7 +3382,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        */
       public Builder setALLEKLNOBLE(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (aLLEKLNOBLEBuilder_ == null) {
@@ -3396,7 +3396,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        */
       public Builder setALLEKLNOBLE(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -3410,7 +3410,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        */
       public Builder mergeALLEKLNOBLE(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (aLLEKLNOBLEBuilder_ == null) {
@@ -3431,7 +3431,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        */
       public Builder clearALLEKLNOBLE() {
         bitField0_ = (bitField0_ & ~0x00000100);
@@ -3444,7 +3444,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getALLEKLNOBLEBuilder() {
         bitField0_ |= 0x00000100;
@@ -3452,7 +3452,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetALLEKLNOBLEFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getALLEKLNOBLEOrBuilder() {
         if (aLLEKLNOBLEBuilder_ != null) {
@@ -3463,7 +3463,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair ALLEKLNOBLE = 14;</code>
+       * <code>.Uint32Pair ALLEKLNOBLE = 20007;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -3481,7 +3481,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int gLAJBGCECKN_ ;
       /**
-       * <code>uint32 GLAJBGCECKN = 13;</code>
+       * <code>uint32 GLAJBGCECKN = 20008;</code>
        * @return The gLAJBGCECKN.
        */
       @java.lang.Override
@@ -3489,7 +3489,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return gLAJBGCECKN_;
       }
       /**
-       * <code>uint32 GLAJBGCECKN = 13;</code>
+       * <code>uint32 GLAJBGCECKN = 20008;</code>
        * @param value The gLAJBGCECKN to set.
        * @return This builder for chaining.
        */
@@ -3501,7 +3501,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 GLAJBGCECKN = 13;</code>
+       * <code>uint32 GLAJBGCECKN = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearGLAJBGCECKN() {
@@ -3513,7 +3513,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bHLBDKEMLCA_ ;
       /**
-       * <code>uint32 BHLBDKEMLCA = 8;</code>
+       * <code>uint32 BHLBDKEMLCA = 20009;</code>
        * @return The bHLBDKEMLCA.
        */
       @java.lang.Override
@@ -3521,7 +3521,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return bHLBDKEMLCA_;
       }
       /**
-       * <code>uint32 BHLBDKEMLCA = 8;</code>
+       * <code>uint32 BHLBDKEMLCA = 20009;</code>
        * @param value The bHLBDKEMLCA to set.
        * @return This builder for chaining.
        */
@@ -3533,7 +3533,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BHLBDKEMLCA = 8;</code>
+       * <code>uint32 BHLBDKEMLCA = 20009;</code>
        * @return This builder for chaining.
        */
       public Builder clearBHLBDKEMLCA() {
@@ -3545,7 +3545,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fACBACBDDPB_ ;
       /**
-       * <code>uint32 FACBACBDDPB = 1;</code>
+       * <code>uint32 FACBACBDDPB = 20010;</code>
        * @return The fACBACBDDPB.
        */
       @java.lang.Override
@@ -3553,7 +3553,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return fACBACBDDPB_;
       }
       /**
-       * <code>uint32 FACBACBDDPB = 1;</code>
+       * <code>uint32 FACBACBDDPB = 20010;</code>
        * @param value The fACBACBDDPB to set.
        * @return This builder for chaining.
        */
@@ -3565,7 +3565,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FACBACBDDPB = 1;</code>
+       * <code>uint32 FACBACBDDPB = 20010;</code>
        * @return This builder for chaining.
        */
       public Builder clearFACBACBDDPB() {
@@ -3577,7 +3577,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 11;</code>
+       * <code>uint32 difficulty_id = 20011;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -3585,7 +3585,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 11;</code>
+       * <code>uint32 difficulty_id = 20011;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -3597,7 +3597,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 11;</code>
+       * <code>uint32 difficulty_id = 20011;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -3609,7 +3609,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aEOAOJFGECJ_ ;
       /**
-       * <code>uint32 AEOAOJFGECJ = 6;</code>
+       * <code>uint32 AEOAOJFGECJ = 20012;</code>
        * @return The aEOAOJFGECJ.
        */
       @java.lang.Override
@@ -3617,7 +3617,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return aEOAOJFGECJ_;
       }
       /**
-       * <code>uint32 AEOAOJFGECJ = 6;</code>
+       * <code>uint32 AEOAOJFGECJ = 20012;</code>
        * @param value The aEOAOJFGECJ to set.
        * @return This builder for chaining.
        */
@@ -3629,7 +3629,7 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 AEOAOJFGECJ = 6;</code>
+       * <code>uint32 AEOAOJFGECJ = 20012;</code>
        * @return This builder for chaining.
        */
       public Builder clearAEOAOJFGECJ() {
@@ -3710,19 +3710,20 @@ public final class DIGMMKNOMJHOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021DIGMMKNOMJH.proto\032\021PHPBCLPALEL.proto\032\020" +
-      "Uint32Pair.proto\"\315\003\n\013DIGMMKNOMJH\022!\n\013GIKG" +
-      "KBOOEBA\030\n \003(\0132\014.PHPBCLPALEL\022\023\n\013GANBJPGGD" +
-      "CN\030\003 \003(\r\022 \n\013CEBNLIBJDMH\030\004 \001(\0132\013.Uint32Pa" +
-      "ir\022 \n\013IEMHJKAFADD\030\007 \001(\0132\013.Uint32Pair\022 \n\013" +
-      "DHLLNAJOLGD\030\002 \003(\0132\013.Uint32Pair\022\023\n\013LJFEAL" +
-      "FCNDK\030\t \003(\r\022-\n\013PBOLJCMMHAE\030\017 \003(\0132\030.DIGMM" +
-      "KNOMJH.BKPMKCLBFJO\022\023\n\013LBBGFJIIGEF\030\014 \003(\r\022" +
-      " \n\013ALLEKLNOBLE\030\016 \001(\0132\013.Uint32Pair\022\023\n\013GLA" +
-      "JBGCECKN\030\r \001(\r\022\023\n\013BHLBDKEMLCA\030\010 \001(\r\022\023\n\013F" +
-      "ACBACBDDPB\030\001 \001(\r\022\025\n\rdifficulty_id\030\013 \001(\r\022" +
-      "\023\n\013AEOAOJFGECJ\030\006 \001(\r\032:\n\013BKPMKCLBFJO\022\026\n\016a" +
-      "vatar_id_list\030\007 \003(\r\022\023\n\013AAKAOLKKNGC\030\003 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "Uint32Pair.proto\"\353\003\n\013DIGMMKNOMJH\022#\n\013GIKG" +
+      "KBOOEBA\030\240\234\001 \003(\0132\014.PHPBCLPALEL\022\025\n\013GANBJPG" +
+      "GDCN\030\241\234\001 \003(\r\022\"\n\013CEBNLIBJDMH\030\242\234\001 \001(\0132\013.Ui" +
+      "nt32Pair\022\"\n\013IEMHJKAFADD\030\243\234\001 \001(\0132\013.Uint32" +
+      "Pair\022 \n\013DHLLNAJOLGD\030\010 \003(\0132\013.Uint32Pair\022\025" +
+      "\n\013LJFEALFCNDK\030\244\234\001 \003(\r\022/\n\013PBOLJCMMHAE\030\245\234\001" +
+      " \003(\0132\030.DIGMMKNOMJH.BKPMKCLBFJO\022\025\n\013LBBGFJ" +
+      "IIGEF\030\246\234\001 \003(\r\022\"\n\013ALLEKLNOBLE\030\247\234\001 \001(\0132\013.U" +
+      "int32Pair\022\025\n\013GLAJBGCECKN\030\250\234\001 \001(\r\022\025\n\013BHLB" +
+      "DKEMLCA\030\251\234\001 \001(\r\022\025\n\013FACBACBDDPB\030\252\234\001 \001(\r\022\027" +
+      "\n\rdifficulty_id\030\253\234\001 \001(\r\022\025\n\013AEOAOJFGECJ\030\254" +
+      "\234\001 \001(\r\032>\n\013BKPMKCLBFJO\022\030\n\016avatar_id_list\030" +
+      "\240\234\001 \003(\r\022\025\n\013AAKAOLKKNGC\030\241\234\001 \001(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

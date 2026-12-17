@@ -42,7 +42,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
     emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType getManipulateType();
 
     /**
-     * <code>uint32 forge_queue_id = 12;</code>
+     * <code>uint32 forge_queue_id = 9;</code>
      * @return The forgeQueueId.
      */
     int getForgeQueueId();
@@ -108,10 +108,10 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       return result == null ? emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.UNRECOGNIZED : result;
     }
 
-    public static final int FORGE_QUEUE_ID_FIELD_NUMBER = 12;
+    public static final int FORGE_QUEUE_ID_FIELD_NUMBER = 9;
     private int forgeQueueId_ = 0;
     /**
-     * <code>uint32 forge_queue_id = 12;</code>
+     * <code>uint32 forge_queue_id = 9;</code>
      * @return The forgeQueueId.
      */
     @java.lang.Override
@@ -134,7 +134,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (forgeQueueId_ != 0) {
-        output.writeUInt32(12, forgeQueueId_);
+        output.writeUInt32(9, forgeQueueId_);
       }
       if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
         output.writeEnum(15, manipulateType_);
@@ -145,7 +145,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       int size = 0;
       if (forgeQueueId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, forgeQueueId_);
+          .computeUInt32Size(9, forgeQueueId_);
       }
       if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
@@ -409,11 +409,11 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 72: {
                 forgeQueueId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 72
               case 120: {
                 manipulateType_ = input.readEnum();
                 bitField0_ |= 0x00000001;
@@ -490,7 +490,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
 
       private int forgeQueueId_ ;
       /**
-       * <code>uint32 forge_queue_id = 12;</code>
+       * <code>uint32 forge_queue_id = 9;</code>
        * @return The forgeQueueId.
        */
       @java.lang.Override
@@ -498,7 +498,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
         return forgeQueueId_;
       }
       /**
-       * <code>uint32 forge_queue_id = 12;</code>
+       * <code>uint32 forge_queue_id = 9;</code>
        * @param value The forgeQueueId to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 forge_queue_id = 12;</code>
+       * <code>uint32 forge_queue_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearForgeQueueId() {
@@ -589,7 +589,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       "eueManipulateType.proto\"e\n\027ForgeQueueMan" +
       "ipulateReq\0222\n\017manipulate_type\030\017 \001(\0162\031.Fo" +
       "rgeQueueManipulateType\022\026\n\016forge_queue_id" +
-      "\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

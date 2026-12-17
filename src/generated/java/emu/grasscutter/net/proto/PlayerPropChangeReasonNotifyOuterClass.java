@@ -31,30 +31,30 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 prop_type = 8;</code>
+     * <code>uint32 prop_type = 7;</code>
      * @return The propType.
      */
     int getPropType();
 
     /**
-     * <code>.PropChangeReason reason = 3;</code>
+     * <code>.PropChangeReason reason = 1;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.PropChangeReason reason = 3;</code>
+     * <code>.PropChangeReason reason = 1;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason getReason();
 
     /**
-     * <code>float old_value = 1;</code>
+     * <code>float old_value = 13;</code>
      * @return The oldValue.
      */
     float getOldValue();
 
     /**
-     * <code>float cur_value = 15;</code>
+     * <code>float cur_value = 3;</code>
      * @return The curValue.
      */
     float getCurValue();
@@ -102,10 +102,10 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
               emu.grasscutter.net.proto.PlayerPropChangeReasonNotifyOuterClass.PlayerPropChangeReasonNotify.class, emu.grasscutter.net.proto.PlayerPropChangeReasonNotifyOuterClass.PlayerPropChangeReasonNotify.Builder.class);
     }
 
-    public static final int PROP_TYPE_FIELD_NUMBER = 8;
+    public static final int PROP_TYPE_FIELD_NUMBER = 7;
     private int propType_ = 0;
     /**
-     * <code>uint32 prop_type = 8;</code>
+     * <code>uint32 prop_type = 7;</code>
      * @return The propType.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
       return propType_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 3;
+    public static final int REASON_FIELD_NUMBER = 1;
     private int reason_ = 0;
     /**
-     * <code>.PropChangeReason reason = 3;</code>
+     * <code>.PropChangeReason reason = 1;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.PropChangeReason reason = 3;</code>
+     * <code>.PropChangeReason reason = 1;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason getReason() {
@@ -131,10 +131,10 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
       return result == null ? emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.UNRECOGNIZED : result;
     }
 
-    public static final int OLD_VALUE_FIELD_NUMBER = 1;
+    public static final int OLD_VALUE_FIELD_NUMBER = 13;
     private float oldValue_ = 0F;
     /**
-     * <code>float old_value = 1;</code>
+     * <code>float old_value = 13;</code>
      * @return The oldValue.
      */
     @java.lang.Override
@@ -142,10 +142,10 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
       return oldValue_;
     }
 
-    public static final int CUR_VALUE_FIELD_NUMBER = 15;
+    public static final int CUR_VALUE_FIELD_NUMBER = 3;
     private float curValue_ = 0F;
     /**
-     * <code>float cur_value = 15;</code>
+     * <code>float cur_value = 3;</code>
      * @return The curValue.
      */
     @java.lang.Override
@@ -167,37 +167,37 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (java.lang.Float.floatToRawIntBits(oldValue_) != 0) {
-        output.writeFloat(1, oldValue_);
-      }
       if (reason_ != emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.PropChangeReason_PROP_CHANGE_NONE.getNumber()) {
-        output.writeEnum(3, reason_);
-      }
-      if (propType_ != 0) {
-        output.writeUInt32(8, propType_);
+        output.writeEnum(1, reason_);
       }
       if (java.lang.Float.floatToRawIntBits(curValue_) != 0) {
-        output.writeFloat(15, curValue_);
+        output.writeFloat(3, curValue_);
+      }
+      if (propType_ != 0) {
+        output.writeUInt32(7, propType_);
+      }
+      if (java.lang.Float.floatToRawIntBits(oldValue_) != 0) {
+        output.writeFloat(13, oldValue_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (java.lang.Float.floatToRawIntBits(oldValue_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, oldValue_);
-      }
       if (reason_ != emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.PropChangeReason_PROP_CHANGE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, reason_);
-      }
-      if (propType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, propType_);
+          .computeEnumSize(1, reason_);
       }
       if (java.lang.Float.floatToRawIntBits(curValue_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(15, curValue_);
+          .computeFloatSize(3, curValue_);
+      }
+      if (propType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, propType_);
+      }
+      if (java.lang.Float.floatToRawIntBits(oldValue_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(13, oldValue_);
       }
       return size;
     }
@@ -483,26 +483,26 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 13: {
-                oldValue_ = input.readFloat();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 13
-              case 24: {
+              case 8: {
                 reason_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 64: {
-                propType_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 64
-              case 125: {
+              } // case 8
+              case 29: {
                 curValue_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 125
+              } // case 29
+              case 56: {
+                propType_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
+              case 109: {
+                oldValue_ = input.readFloat();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 109
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -522,7 +522,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
 
       private int propType_ ;
       /**
-       * <code>uint32 prop_type = 8;</code>
+       * <code>uint32 prop_type = 7;</code>
        * @return The propType.
        */
       @java.lang.Override
@@ -530,7 +530,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return propType_;
       }
       /**
-       * <code>uint32 prop_type = 8;</code>
+       * <code>uint32 prop_type = 7;</code>
        * @param value The propType to set.
        * @return This builder for chaining.
        */
@@ -542,7 +542,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint32 prop_type = 8;</code>
+       * <code>uint32 prop_type = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPropType() {
@@ -554,14 +554,14 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
 
       private int reason_ = 0;
       /**
-       * <code>.PropChangeReason reason = 3;</code>
+       * <code>.PropChangeReason reason = 1;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.PropChangeReason reason = 3;</code>
+       * <code>.PropChangeReason reason = 1;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -572,7 +572,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.PropChangeReason reason = 3;</code>
+       * <code>.PropChangeReason reason = 1;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -581,7 +581,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return result == null ? emu.grasscutter.net.proto.PropChangeReasonOuterClass.PropChangeReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PropChangeReason reason = 3;</code>
+       * <code>.PropChangeReason reason = 1;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -594,7 +594,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.PropChangeReason reason = 3;</code>
+       * <code>.PropChangeReason reason = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -606,7 +606,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
 
       private float oldValue_ ;
       /**
-       * <code>float old_value = 1;</code>
+       * <code>float old_value = 13;</code>
        * @return The oldValue.
        */
       @java.lang.Override
@@ -614,7 +614,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return oldValue_;
       }
       /**
-       * <code>float old_value = 1;</code>
+       * <code>float old_value = 13;</code>
        * @param value The oldValue to set.
        * @return This builder for chaining.
        */
@@ -626,7 +626,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>float old_value = 1;</code>
+       * <code>float old_value = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldValue() {
@@ -638,7 +638,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
 
       private float curValue_ ;
       /**
-       * <code>float cur_value = 15;</code>
+       * <code>float cur_value = 3;</code>
        * @return The curValue.
        */
       @java.lang.Override
@@ -646,7 +646,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return curValue_;
       }
       /**
-       * <code>float cur_value = 15;</code>
+       * <code>float cur_value = 3;</code>
        * @param value The curValue to set.
        * @return This builder for chaining.
        */
@@ -658,7 +658,7 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>float cur_value = 15;</code>
+       * <code>float cur_value = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurValue() {
@@ -735,9 +735,9 @@ public final class PlayerPropChangeReasonNotifyOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"PlayerPropChangeReasonNotify.proto\032\026Pr" +
       "opChangeReason.proto\"z\n\034PlayerPropChange" +
-      "ReasonNotify\022\021\n\tprop_type\030\010 \001(\r\022!\n\006reaso" +
-      "n\030\003 \001(\0162\021.PropChangeReason\022\021\n\told_value\030" +
-      "\001 \001(\002\022\021\n\tcur_value\030\017 \001(\002B\033\n\031emu.grasscut" +
+      "ReasonNotify\022\021\n\tprop_type\030\007 \001(\r\022!\n\006reaso" +
+      "n\030\001 \001(\0162\021.PropChangeReason\022\021\n\told_value\030" +
+      "\r \001(\002\022\021\n\tcur_value\030\003 \001(\002B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

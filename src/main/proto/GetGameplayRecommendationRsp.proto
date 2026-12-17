@@ -10,16 +10,16 @@ import "_GameplayRecommendationReliquarySetResponse.proto";
 import "_GameplayRecommendationWeaponResponse.proto";
 
 message GetGameplayRecommendationRsp {
-  int32 retcode = 2;
-  uint32 type = 3;
-  uint32 avatar_id = 9;
+  int32 retcode = 12;
+  uint32 type = 6;
+  uint32 avatar_id = 14;
   oneof detail {
-    GameplayRecommendationSkillResponse SkillResponse = 128;
-    GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;
-    _GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;
-    _GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;
-    GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;
-    _GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;
-    _GameplayRecommendationWeaponResponse WeaponResponse = 1872;
+    GameplayRecommendationSkillResponse SkillResponse = 1792;
+    GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;
+    _GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;
+    _GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;
+    GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;
+    _GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;
+    _GameplayRecommendationWeaponResponse WeaponResponse = 1060;
   }
 }

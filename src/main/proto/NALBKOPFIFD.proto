@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message NALBKOPFIFD {
-  uint32 personal_line_id = 14;
-  int32 retcode = 3;
+  uint32 personal_line_id = 20000;
+  int32 retcode = 20001;
 }

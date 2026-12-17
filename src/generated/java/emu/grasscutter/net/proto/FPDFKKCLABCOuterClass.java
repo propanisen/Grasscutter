@@ -31,13 +31,13 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level = 10;</code>
+     * <code>uint32 level = 20000;</code>
      * @return The level.
      */
     int getLevel();
 
     /**
-     * <code>uint32 EGBAHHEBBNN = 4;</code>
+     * <code>uint32 EGBAHHEBBNN = 20001;</code>
      * @return The eGBAHHEBBNN.
      */
     int getEGBAHHEBBNN();
@@ -84,10 +84,10 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FPDFKKCLABCOuterClass.FPDFKKCLABC.class, emu.grasscutter.net.proto.FPDFKKCLABCOuterClass.FPDFKKCLABC.Builder.class);
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 10;
+    public static final int LEVEL_FIELD_NUMBER = 20000;
     private int level_ = 0;
     /**
-     * <code>uint32 level = 10;</code>
+     * <code>uint32 level = 20000;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
       return level_;
     }
 
-    public static final int EGBAHHEBBNN_FIELD_NUMBER = 4;
+    public static final int EGBAHHEBBNN_FIELD_NUMBER = 20001;
     private int eGBAHHEBBNN_ = 0;
     /**
-     * <code>uint32 EGBAHHEBBNN = 4;</code>
+     * <code>uint32 EGBAHHEBBNN = 20001;</code>
      * @return The eGBAHHEBBNN.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eGBAHHEBBNN_ != 0) {
-        output.writeUInt32(4, eGBAHHEBBNN_);
-      }
       if (level_ != 0) {
-        output.writeUInt32(10, level_);
+        output.writeUInt32(20000, level_);
+      }
+      if (eGBAHHEBBNN_ != 0) {
+        output.writeUInt32(20001, eGBAHHEBBNN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eGBAHHEBBNN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, eGBAHHEBBNN_);
-      }
       if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, level_);
+          .computeUInt32Size(20000, level_);
+      }
+      if (eGBAHHEBBNN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, eGBAHHEBBNN_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
-                eGBAHHEBBNN_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 80: {
+              case 160000: {
                 level_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 160000
+              case 160008: {
+                eGBAHHEBBNN_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int level_ ;
       /**
-       * <code>uint32 level = 10;</code>
+       * <code>uint32 level = 20000;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
         return level_;
       }
       /**
-       * <code>uint32 level = 10;</code>
+       * <code>uint32 level = 20000;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level = 10;</code>
+       * <code>uint32 level = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -458,7 +458,7 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int eGBAHHEBBNN_ ;
       /**
-       * <code>uint32 EGBAHHEBBNN = 4;</code>
+       * <code>uint32 EGBAHHEBBNN = 20001;</code>
        * @return The eGBAHHEBBNN.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
         return eGBAHHEBBNN_;
       }
       /**
-       * <code>uint32 EGBAHHEBBNN = 4;</code>
+       * <code>uint32 EGBAHHEBBNN = 20001;</code>
        * @param value The eGBAHHEBBNN to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 EGBAHHEBBNN = 4;</code>
+       * <code>uint32 EGBAHHEBBNN = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEGBAHHEBBNN() {
@@ -553,9 +553,9 @@ public final class FPDFKKCLABCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FPDFKKCLABC.proto\"1\n\013FPDFKKCLABC\022\r\n\005le" +
-      "vel\030\n \001(\r\022\023\n\013EGBAHHEBBNN\030\004 \001(\rB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\021FPDFKKCLABC.proto\"5\n\013FPDFKKCLABC\022\017\n\005le" +
+      "vel\030\240\234\001 \001(\r\022\025\n\013EGBAHHEBBNN\030\241\234\001 \001(\rB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,25 +31,25 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ> 
         getPEHHNBNKCCNList();
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ getPEHHNBNKCCN(int index);
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     int getPEHHNBNKCCNCount();
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJOrBuilder> 
         getPEHHNBNKCCNOrBuilderList();
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJOrBuilder getPEHHNBNKCCNOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.class, emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.Builder.class);
     }
 
-    public static final int PEHHNBNKCCN_FIELD_NUMBER = 1;
+    public static final int PEHHNBNKCCN_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ> pEHHNBNKCCN_;
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ> getPEHHNBNKCCNList() {
       return pEHHNBNKCCN_;
     }
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJOrBuilder> 
@@ -116,21 +116,21 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
       return pEHHNBNKCCN_;
     }
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     @java.lang.Override
     public int getPEHHNBNKCCNCount() {
       return pEHHNBNKCCN_.size();
     }
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ getPEHHNBNKCCN(int index) {
       return pEHHNBNKCCN_.get(index);
     }
     /**
-     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+     * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJOrBuilder getPEHHNBNKCCNOrBuilder(
@@ -153,7 +153,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < pEHHNBNKCCN_.size(); i++) {
-        output.writeMessage(1, pEHHNBNKCCN_.get(i));
+        output.writeMessage(20000, pEHHNBNKCCN_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(pEHHNBNKCCN_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.parser(),
@@ -469,7 +469,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
                   pEHHNBNKCCNBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ, emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder, emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJOrBuilder> pEHHNBNKCCNBuilder_;
 
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ> getPEHHNBNKCCNList() {
         if (pEHHNBNKCCNBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public int getPEHHNBNKCCNCount() {
         if (pEHHNBNKCCNBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ getPEHHNBNKCCN(int index) {
         if (pEHHNBNKCCNBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder setPEHHNBNKCCN(
           int index, emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ value) {
@@ -545,7 +545,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder setPEHHNBNKCCN(
           int index, emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder addPEHHNBNKCCN(emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ value) {
         if (pEHHNBNKCCNBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder addPEHHNBNKCCN(
           int index, emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ value) {
@@ -588,7 +588,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder addPEHHNBNKCCN(
           emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder addPEHHNBNKCCN(
           int index, emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder addAllPEHHNBNKCCN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ> values) {
@@ -631,7 +631,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder clearPEHHNBNKCCN() {
         if (pEHHNBNKCCNBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public Builder removePEHHNBNKCCN(int index) {
         if (pEHHNBNKCCNBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder getPEHHNBNKCCNBuilder(
           int index) {
         return internalGetPEHHNBNKCCNFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJOrBuilder getPEHHNBNKCCNOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJOrBuilder> 
            getPEHHNBNKCCNOrBuilderList() {
@@ -685,14 +685,14 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder addPEHHNBNKCCNBuilder() {
         return internalGetPEHHNBNKCCNFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder addPEHHNBNKCCNBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 1;</code>
+       * <code>repeated .MCBKGPEICPJ PEHHNBNKCCN = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MCBKGPEICPJOuterClass.MCBKGPEICPJ.Builder> 
            getPEHHNBNKCCNBuilderList() {
@@ -787,9 +787,9 @@ public final class EquipStuffBagCompOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027EquipStuffBagComp.proto\032\021MCBKGPEICPJ.p" +
-      "roto\"6\n\021EquipStuffBagComp\022!\n\013PEHHNBNKCCN" +
-      "\030\001 \003(\0132\014.MCBKGPEICPJB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "roto\"8\n\021EquipStuffBagComp\022#\n\013PEHHNBNKCCN" +
+      "\030\240\234\001 \003(\0132\014.MCBKGPEICPJB\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

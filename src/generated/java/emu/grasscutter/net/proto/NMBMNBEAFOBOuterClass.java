@@ -31,13 +31,13 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 JAECPMNDFGP = 10;</code>
+     * <code>uint32 JAECPMNDFGP = 20000;</code>
      * @return The jAECPMNDFGP.
      */
     int getJAECPMNDFGP();
 
     /**
-     * <code>uint32 LOGADODHKOG = 13;</code>
+     * <code>uint32 LOGADODHKOG = 20001;</code>
      * @return The lOGADODHKOG.
      */
     int getLOGADODHKOG();
@@ -84,10 +84,10 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.class, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder.class);
     }
 
-    public static final int JAECPMNDFGP_FIELD_NUMBER = 10;
+    public static final int JAECPMNDFGP_FIELD_NUMBER = 20000;
     private int jAECPMNDFGP_ = 0;
     /**
-     * <code>uint32 JAECPMNDFGP = 10;</code>
+     * <code>uint32 JAECPMNDFGP = 20000;</code>
      * @return The jAECPMNDFGP.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
       return jAECPMNDFGP_;
     }
 
-    public static final int LOGADODHKOG_FIELD_NUMBER = 13;
+    public static final int LOGADODHKOG_FIELD_NUMBER = 20001;
     private int lOGADODHKOG_ = 0;
     /**
-     * <code>uint32 LOGADODHKOG = 13;</code>
+     * <code>uint32 LOGADODHKOG = 20001;</code>
      * @return The lOGADODHKOG.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (jAECPMNDFGP_ != 0) {
-        output.writeUInt32(10, jAECPMNDFGP_);
+        output.writeUInt32(20000, jAECPMNDFGP_);
       }
       if (lOGADODHKOG_ != 0) {
-        output.writeUInt32(13, lOGADODHKOG_);
+        output.writeUInt32(20001, lOGADODHKOG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (jAECPMNDFGP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, jAECPMNDFGP_);
+          .computeUInt32Size(20000, jAECPMNDFGP_);
       }
       if (lOGADODHKOG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, lOGADODHKOG_);
+          .computeUInt32Size(20001, lOGADODHKOG_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 160000: {
                 jAECPMNDFGP_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 104: {
+              } // case 160000
+              case 160008: {
                 lOGADODHKOG_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int jAECPMNDFGP_ ;
       /**
-       * <code>uint32 JAECPMNDFGP = 10;</code>
+       * <code>uint32 JAECPMNDFGP = 20000;</code>
        * @return The jAECPMNDFGP.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
         return jAECPMNDFGP_;
       }
       /**
-       * <code>uint32 JAECPMNDFGP = 10;</code>
+       * <code>uint32 JAECPMNDFGP = 20000;</code>
        * @param value The jAECPMNDFGP to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 JAECPMNDFGP = 10;</code>
+       * <code>uint32 JAECPMNDFGP = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearJAECPMNDFGP() {
@@ -458,7 +458,7 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lOGADODHKOG_ ;
       /**
-       * <code>uint32 LOGADODHKOG = 13;</code>
+       * <code>uint32 LOGADODHKOG = 20001;</code>
        * @return The lOGADODHKOG.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
         return lOGADODHKOG_;
       }
       /**
-       * <code>uint32 LOGADODHKOG = 13;</code>
+       * <code>uint32 LOGADODHKOG = 20001;</code>
        * @param value The lOGADODHKOG to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LOGADODHKOG = 13;</code>
+       * <code>uint32 LOGADODHKOG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLOGADODHKOG() {
@@ -553,9 +553,9 @@ public final class NMBMNBEAFOBOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NMBMNBEAFOB.proto\"7\n\013NMBMNBEAFOB\022\023\n\013JA" +
-      "ECPMNDFGP\030\n \001(\r\022\023\n\013LOGADODHKOG\030\r \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021NMBMNBEAFOB.proto\";\n\013NMBMNBEAFOB\022\025\n\013JA" +
+      "ECPMNDFGP\030\240\234\001 \001(\r\022\025\n\013LOGADODHKOG\030\241\234\001 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

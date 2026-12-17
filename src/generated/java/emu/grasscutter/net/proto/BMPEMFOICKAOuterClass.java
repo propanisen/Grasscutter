@@ -31,31 +31,31 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP> 
         getParamListList();
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP getParamList(int index);
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     int getParamListCount();
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder> 
         getParamListOrBuilderList();
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder getParamListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -103,18 +103,18 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BMPEMFOICKAOuterClass.BMPEMFOICKA.class, emu.grasscutter.net.proto.BMPEMFOICKAOuterClass.BMPEMFOICKA.Builder.class);
     }
 
-    public static final int PARAM_LIST_FIELD_NUMBER = 6;
+    public static final int PARAM_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP> paramList_;
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP> getParamListList() {
       return paramList_;
     }
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder> 
@@ -122,21 +122,21 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
       return paramList_;
     }
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     @java.lang.Override
     public int getParamListCount() {
       return paramList_.size();
     }
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP getParamList(int index) {
       return paramList_.get(index);
     }
     /**
-     * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+     * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder getParamListOrBuilder(
@@ -144,10 +144,10 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
       return paramList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -169,16 +169,20 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < paramList_.size(); i++) {
-        output.writeMessage(6, paramList_.get(i));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+        output.writeInt32(8, retcode_);
+      }
+      for (int i = 0; i < paramList_.size(); i++) {
+        output.writeMessage(9, paramList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, retcode_);
+      }
 
           {
             final int count = paramList_.size();
@@ -188,10 +192,6 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
-      }
       return size;
     }
     @java.lang.Override
@@ -492,7 +492,12 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              case 74: {
                 emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.parser(),
@@ -504,12 +509,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
                   paramListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 80: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 80
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder> paramListBuilder_;
 
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP> getParamListList() {
         if (paramListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public int getParamListCount() {
         if (paramListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP getParamList(int index) {
         if (paramListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder setParamList(
           int index, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP value) {
@@ -585,7 +585,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder setParamList(
           int index, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder addParamList(emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP value) {
         if (paramListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder addParamList(
           int index, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP value) {
@@ -628,7 +628,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder addParamList(
           emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder addParamList(
           int index, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder addAllParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP> values) {
@@ -671,7 +671,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder clearParamList() {
         if (paramListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public Builder removeParamList(int index) {
         if (paramListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder getParamListBuilder(
           int index) {
         return internalGetParamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder getParamListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder> 
            getParamListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder addParamListBuilder() {
         return internalGetParamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.getDefaultInstance());
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder addParamListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.getDefaultInstance());
       }
       /**
-       * <code>repeated .GKEDIBFPBOP param_list = 6;</code>
+       * <code>repeated .GKEDIBFPBOP param_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder> 
            getParamListBuilderList() {
@@ -763,7 +763,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -859,8 +859,8 @@ public final class BMPEMFOICKAOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021BMPEMFOICKA.proto\032\021GKEDIBFPBOP.proto\"@" +
-      "\n\013BMPEMFOICKA\022 \n\nparam_list\030\006 \003(\0132\014.GKED" +
-      "IBFPBOP\022\017\n\007retcode\030\n \001(\005B\033\n\031emu.grasscut" +
+      "\n\013BMPEMFOICKA\022 \n\nparam_list\030\t \003(\0132\014.GKED" +
+      "IBFPBOP\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,25 +31,25 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK> 
         getTeamListList();
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK getTeamList(int index);
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     int getTeamListCount();
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJKOrBuilder> 
         getTeamListOrBuilderList();
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJKOrBuilder getTeamListOrBuilder(
         int index);
@@ -61,13 +61,13 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
     int getBOJBEECJFDL();
 
     /**
-     * <code>uint32 difficulty = 2;</code>
+     * <code>uint32 difficulty = 20001;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>uint32 ONEMANNIKIH = 7;</code>
+     * <code>uint32 ONEMANNIKIH = 20002;</code>
      * @return The oNEMANNIKIH.
      */
     int getONEMANNIKIH();
@@ -115,18 +115,18 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG.class, emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG.Builder.class);
     }
 
-    public static final int TEAM_LIST_FIELD_NUMBER = 5;
+    public static final int TEAM_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK> teamList_;
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK> getTeamListList() {
       return teamList_;
     }
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJKOrBuilder> 
@@ -134,21 +134,21 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
       return teamList_;
     }
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     @java.lang.Override
     public int getTeamListCount() {
       return teamList_.size();
     }
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK getTeamList(int index) {
       return teamList_.get(index);
     }
     /**
-     * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+     * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJKOrBuilder getTeamListOrBuilder(
@@ -167,10 +167,10 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
       return bOJBEECJFDL_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 2;
+    public static final int DIFFICULTY_FIELD_NUMBER = 20001;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 2;</code>
+     * <code>uint32 difficulty = 20001;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
       return difficulty_;
     }
 
-    public static final int ONEMANNIKIH_FIELD_NUMBER = 7;
+    public static final int ONEMANNIKIH_FIELD_NUMBER = 20002;
     private int oNEMANNIKIH_ = 0;
     /**
-     * <code>uint32 ONEMANNIKIH = 7;</code>
+     * <code>uint32 ONEMANNIKIH = 20002;</code>
      * @return The oNEMANNIKIH.
      */
     @java.lang.Override
@@ -203,26 +203,22 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (difficulty_ != 0) {
-        output.writeUInt32(2, difficulty_);
-      }
       if (bOJBEECJFDL_ != 0) {
         output.writeUInt32(3, bOJBEECJFDL_);
       }
       for (int i = 0; i < teamList_.size(); i++) {
-        output.writeMessage(5, teamList_.get(i));
+        output.writeMessage(20000, teamList_.get(i));
+      }
+      if (difficulty_ != 0) {
+        output.writeUInt32(20001, difficulty_);
       }
       if (oNEMANNIKIH_ != 0) {
-        output.writeUInt32(7, oNEMANNIKIH_);
+        output.writeUInt32(20002, oNEMANNIKIH_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, difficulty_);
-      }
       if (bOJBEECJFDL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, bOJBEECJFDL_);
@@ -234,11 +230,15 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(teamList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, difficulty_);
+      }
       if (oNEMANNIKIH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, oNEMANNIKIH_);
+          .computeUInt32Size(20002, oNEMANNIKIH_);
       }
       return size;
     }
@@ -562,17 +562,12 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
               case 24: {
                 bOJBEECJFDL_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
-              case 42: {
+              case 160002: {
                 emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.parser(),
@@ -584,12 +579,17 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
                   teamListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 56: {
+              } // case 160002
+              case 160008: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160008
+              case 160016: {
                 oNEMANNIKIH_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 56
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -620,7 +620,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJKOrBuilder> teamListBuilder_;
 
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK> getTeamListList() {
         if (teamListBuilder_ == null) {
@@ -630,7 +630,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public int getTeamListCount() {
         if (teamListBuilder_ == null) {
@@ -640,7 +640,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK getTeamList(int index) {
         if (teamListBuilder_ == null) {
@@ -650,7 +650,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder setTeamList(
           int index, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK value) {
@@ -665,7 +665,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder setTeamList(
           int index, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder addTeamList(emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK value) {
         if (teamListBuilder_ == null) {
@@ -693,7 +693,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder addTeamList(
           int index, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK value) {
@@ -708,7 +708,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder addTeamList(
           emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder addTeamList(
           int index, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder builderForValue) {
@@ -736,7 +736,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder addAllTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK> values) {
@@ -751,7 +751,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder clearTeamList() {
         if (teamListBuilder_ == null) {
@@ -764,7 +764,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public Builder removeTeamList(int index) {
         if (teamListBuilder_ == null) {
@@ -777,14 +777,14 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder getTeamListBuilder(
           int index) {
         return internalGetTeamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJKOrBuilder getTeamListOrBuilder(
           int index) {
@@ -794,7 +794,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJKOrBuilder> 
            getTeamListOrBuilderList() {
@@ -805,14 +805,14 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder addTeamListBuilder() {
         return internalGetTeamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.getDefaultInstance());
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder addTeamListBuilder(
           int index) {
@@ -820,7 +820,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.getDefaultInstance());
       }
       /**
-       * <code>repeated .LEEAPMKHDJK team_list = 5;</code>
+       * <code>repeated .LEEAPMKHDJK team_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder> 
            getTeamListBuilderList() {
@@ -875,7 +875,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 2;</code>
+       * <code>uint32 difficulty = 20001;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -883,7 +883,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 2;</code>
+       * <code>uint32 difficulty = 20001;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -895,7 +895,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 difficulty = 2;</code>
+       * <code>uint32 difficulty = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -907,7 +907,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int oNEMANNIKIH_ ;
       /**
-       * <code>uint32 ONEMANNIKIH = 7;</code>
+       * <code>uint32 ONEMANNIKIH = 20002;</code>
        * @return The oNEMANNIKIH.
        */
       @java.lang.Override
@@ -915,7 +915,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return oNEMANNIKIH_;
       }
       /**
-       * <code>uint32 ONEMANNIKIH = 7;</code>
+       * <code>uint32 ONEMANNIKIH = 20002;</code>
        * @param value The oNEMANNIKIH to set.
        * @return This builder for chaining.
        */
@@ -927,7 +927,7 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 ONEMANNIKIH = 7;</code>
+       * <code>uint32 ONEMANNIKIH = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearONEMANNIKIH() {
@@ -1002,11 +1002,11 @@ public final class DBKDCMPAGEGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021DBKDCMPAGEG.proto\032\021LEEAPMKHDJK.proto\"l" +
-      "\n\013DBKDCMPAGEG\022\037\n\tteam_list\030\005 \003(\0132\014.LEEAP" +
-      "MKHDJK\022\023\n\013BOJBEECJFDL\030\003 \001(\r\022\022\n\ndifficult" +
-      "y\030\002 \001(\r\022\023\n\013ONEMANNIKIH\030\007 \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "\n\021DBKDCMPAGEG.proto\032\021LEEAPMKHDJK.proto\"r" +
+      "\n\013DBKDCMPAGEG\022!\n\tteam_list\030\240\234\001 \003(\0132\014.LEE" +
+      "APMKHDJK\022\023\n\013BOJBEECJFDL\030\003 \001(\r\022\024\n\ndifficu" +
+      "lty\030\241\234\001 \001(\r\022\025\n\013ONEMANNIKIH\030\242\234\001 \001(\rB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

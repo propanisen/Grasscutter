@@ -31,11 +31,11 @@ public final class FleurFairV2MusicGameInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     int getMusicGameRecordMapCount();
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     boolean containsMusicGameRecordMap(
         int key);
@@ -46,12 +46,12 @@ public final class FleurFairV2MusicGameInfoOuterClass extends com.google.protobu
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord>
     getMusicGameRecordMap();
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord>
     getMusicGameRecordMapMap();
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord getMusicGameRecordMapOrDefault(
@@ -59,7 +59,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord getMusicGame
         /* nullable */
 emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue);
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord getMusicGameRecordMapOrThrow(
         int key);
@@ -103,7 +103,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 11:
+        case 20000:
           return internalGetMusicGameRecordMap();
         default:
           throw new RuntimeException(
@@ -118,7 +118,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
               emu.grasscutter.net.proto.FleurFairV2MusicGameInfoOuterClass.FleurFairV2MusicGameInfo.class, emu.grasscutter.net.proto.FleurFairV2MusicGameInfoOuterClass.FleurFairV2MusicGameInfo.Builder.class);
     }
 
-    public static final int MUSIC_GAME_RECORD_MAP_FIELD_NUMBER = 11;
+    public static final int MUSIC_GAME_RECORD_MAP_FIELD_NUMBER = 20000;
     private static final class MusicGameRecordMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord> defaultEntry =
@@ -145,7 +145,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       return internalGetMusicGameRecordMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     @java.lang.Override
     public boolean containsMusicGameRecordMap(
@@ -162,14 +162,14 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       return getMusicGameRecordMapMap();
     }
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord> getMusicGameRecordMapMap() {
       return internalGetMusicGameRecordMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -183,7 +183,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+     * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord getMusicGameRecordMapOrThrow(
@@ -216,7 +216,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
           output,
           internalGetMusicGameRecordMap(),
           MusicGameRecordMapDefaultEntryHolder.defaultEntry,
-          11);
+          20000);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -229,7 +229,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(11, musicGameRecordMap__);
+            .computeMessageSize(20000, musicGameRecordMap__);
       }
       return size;
     }
@@ -385,7 +385,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 20000:
             return internalGetMusicGameRecordMap();
           default:
             throw new RuntimeException(
@@ -396,7 +396,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 20000:
             return internalGetMutableMusicGameRecordMap();
           default:
             throw new RuntimeException(
@@ -503,7 +503,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 160002: {
                 com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord>
                 musicGameRecordMap__ = input.readMessage(
                     MusicGameRecordMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -511,7 +511,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
                     musicGameRecordMap__.getKey(), musicGameRecordMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -565,7 +565,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return internalGetMusicGameRecordMap().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       @java.lang.Override
       public boolean containsMusicGameRecordMap(
@@ -582,14 +582,14 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return getMusicGameRecordMapMap();
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord> getMusicGameRecordMapMap() {
         return internalGetMusicGameRecordMap().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -602,7 +602,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return map.containsKey(key) ? musicGameRecordMapConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord getMusicGameRecordMapOrThrow(
@@ -620,7 +620,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return this;
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       public Builder removeMusicGameRecordMap(
           int key) {
@@ -639,7 +639,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return internalGetMutableMusicGameRecordMap().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       public Builder putMusicGameRecordMap(
           int key,
@@ -652,7 +652,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return this;
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       public Builder putAllMusicGameRecordMap(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord> values) {
@@ -666,7 +666,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return this;
       }
       /**
-       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 11;</code>
+       * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 20000;</code>
        */
       public emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord.Builder putMusicGameRecordMapBuilderIfAbsent(
           int key) {
@@ -754,12 +754,13 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
   static {
     java.lang.String[] descriptorData = {
       "\n\036FleurFairV2MusicGameInfo.proto\032\025MusicG" +
-      "ameRecord.proto\"\271\001\n\030FleurFairV2MusicGame" +
-      "Info\022P\n\025music_game_record_map\030\013 \003(\01321.Fl" +
-      "eurFairV2MusicGameInfo.MusicGameRecordMa" +
-      "pEntry\032K\n\027MusicGameRecordMapEntry\022\013\n\003key" +
-      "\030\001 \001(\r\022\037\n\005value\030\002 \001(\0132\020.MusicGameRecord:" +
-      "\0028\001B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "ameRecord.proto\"\273\001\n\030FleurFairV2MusicGame" +
+      "Info\022R\n\025music_game_record_map\030\240\234\001 \003(\01321." +
+      "FleurFairV2MusicGameInfo.MusicGameRecord" +
+      "MapEntry\032K\n\027MusicGameRecordMapEntry\022\013\n\003k" +
+      "ey\030\001 \001(\r\022\037\n\005value\030\002 \001(\0132\020.MusicGameRecor" +
+      "d:\0028\001B\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

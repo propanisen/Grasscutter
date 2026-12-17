@@ -3,10 +3,10 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _TacticReturnToBornPosInfo {
-  float PBIFLPFDKCE = 5;
+  float PBIFLPFDKCE = 20000;
   int32 speed_level = 2;
-  float IGGBLACBJMO = 4;
-  bool FDNGGBDBPKC = 1;
-  bool GHCPHBOKLLO = 3;
-  bool CLDHGCJEHHF = 6;
+  float IGGBLACBJMO = 20001;
+  bool FDNGGBDBPKC = 20002;
+  bool GHCPHBOKLLO = 20003;
+  bool CLDHGCJEHHF = 20004;
 }

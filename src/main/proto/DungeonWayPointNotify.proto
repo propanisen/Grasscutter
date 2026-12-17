@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message DungeonWayPointNotify {
-  repeated uint32 active_way_point_list = 9;
-  bool is_add = 6;
+  repeated uint32 active_way_point_list = 15;
+  bool is_add = 7;
 }

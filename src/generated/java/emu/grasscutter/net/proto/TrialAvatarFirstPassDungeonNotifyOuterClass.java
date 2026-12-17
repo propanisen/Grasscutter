@@ -31,7 +31,7 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 trial_avatar_index_id = 3;</code>
+     * <code>uint32 trial_avatar_index_id = 1;</code>
      * @return The trialAvatarIndexId.
      */
     int getTrialAvatarIndexId();
@@ -78,10 +78,10 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
               emu.grasscutter.net.proto.TrialAvatarFirstPassDungeonNotifyOuterClass.TrialAvatarFirstPassDungeonNotify.class, emu.grasscutter.net.proto.TrialAvatarFirstPassDungeonNotifyOuterClass.TrialAvatarFirstPassDungeonNotify.Builder.class);
     }
 
-    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 3;
+    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 1;
     private int trialAvatarIndexId_ = 0;
     /**
-     * <code>uint32 trial_avatar_index_id = 3;</code>
+     * <code>uint32 trial_avatar_index_id = 1;</code>
      * @return The trialAvatarIndexId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (trialAvatarIndexId_ != 0) {
-        output.writeUInt32(3, trialAvatarIndexId_);
+        output.writeUInt32(1, trialAvatarIndexId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
       int size = 0;
       if (trialAvatarIndexId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, trialAvatarIndexId_);
+          .computeUInt32Size(1, trialAvatarIndexId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 trialAvatarIndexId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
 
       private int trialAvatarIndexId_ ;
       /**
-       * <code>uint32 trial_avatar_index_id = 3;</code>
+       * <code>uint32 trial_avatar_index_id = 1;</code>
        * @return The trialAvatarIndexId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
         return trialAvatarIndexId_;
       }
       /**
-       * <code>uint32 trial_avatar_index_id = 3;</code>
+       * <code>uint32 trial_avatar_index_id = 1;</code>
        * @param value The trialAvatarIndexId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
         return this;
       }
       /**
-       * <code>uint32 trial_avatar_index_id = 3;</code>
+       * <code>uint32 trial_avatar_index_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearTrialAvatarIndexId() {
@@ -483,7 +483,7 @@ public final class TrialAvatarFirstPassDungeonNotifyOuterClass extends com.googl
     java.lang.String[] descriptorData = {
       "\n\'TrialAvatarFirstPassDungeonNotify.prot" +
       "o\"B\n!TrialAvatarFirstPassDungeonNotify\022\035" +
-      "\n\025trial_avatar_index_id\030\003 \001(\rB\033\n\031emu.gra" +
+      "\n\025trial_avatar_index_id\030\001 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

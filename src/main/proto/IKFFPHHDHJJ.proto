@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "IEDPGJDEMAJ.proto";
 
 message IKFFPHHDHJJ {
-  repeated IEDPGJDEMAJ level_info_list = 14;
-  repeated uint32 PAFKENILOMD = 1;
-  uint32 difficulty = 13;
+  repeated IEDPGJDEMAJ level_info_list = 20000;
+  repeated uint32 PAFKENILOMD = 20001;
+  uint32 difficulty = 20002;
 }

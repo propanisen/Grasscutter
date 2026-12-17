@@ -37,7 +37,7 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
     int getProgress();
 
     /**
-     * <code>uint32 use_time = 3;</code>
+     * <code>uint32 use_time = 13;</code>
      * @return The useTime.
      */
     int getUseTime();
@@ -95,10 +95,10 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
       return progress_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 3;
+    public static final int USE_TIME_FIELD_NUMBER = 13;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 3;</code>
+     * <code>uint32 use_time = 13;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (useTime_ != 0) {
-        output.writeUInt32(3, useTime_);
-      }
       if (progress_ != 0) {
         output.writeUInt32(9, progress_);
+      }
+      if (useTime_ != 0) {
+        output.writeUInt32(13, useTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (useTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, useTime_);
-      }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, progress_);
+      }
+      if (useTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, useTime_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 24: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
               case 72: {
                 progress_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 72
+              case 104: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -458,7 +458,7 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 3;</code>
+       * <code>uint32 use_time = 13;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 3;</code>
+       * <code>uint32 use_time = 13;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 use_time = 3;</code>
+       * <code>uint32 use_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -555,7 +555,7 @@ public final class Mvm2SimulateSettleInfo extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_Mvm2SimulateSettleInfo.proto\"=\n\027_Mvm2" +
       "SimulateSettleInfo\022\020\n\010progress\030\t \001(\r\022\020\n\010" +
-      "use_time\030\003 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "use_time\030\r \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -84,6 +84,6 @@ class ReleaseNewsTest {
         var release = ReleaseNews.latest();
 
         assertNotNull(release, "CHANGELOG.md is not on the classpath");
-        assertTrue(release.tag().startsWith("v7.2.0-"), release.tag());
+        assertTrue(release.tag().matches("v\\d+\\.\\d+\\.\\d+-.+"), release.tag());
     }
 }

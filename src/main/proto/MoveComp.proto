@@ -7,12 +7,12 @@ import "OLDIEOFBBML.proto";
 import "Vector.proto";
 
 message MoveComp {
-  MathQuaternion BOGKEFMDADE = 7;
-  Vector MOFGCKLDPPJ = 6;
-  repeated OLDIEOFBBML ACOLLKOJOBP = 1;
-  Vector FHFMKBHBEEI = 3;
-  MathQuaternion KNFKNLCHLMB = 8;
+  MathQuaternion BOGKEFMDADE = 20000;
+  Vector MOFGCKLDPPJ = 20001;
+  repeated OLDIEOFBBML ACOLLKOJOBP = 3;
+  Vector FHFMKBHBEEI = 20002;
+  MathQuaternion KNFKNLCHLMB = 20003;
   Vector init_pos = 5;
-  Vector FOLGPJCEEML = 4;
-  uint64 DLPEJGHPIIO = 2;
+  Vector FOLGPJCEEML = 20005;
+  uint64 DLPEJGHPIIO = 20006;
 }

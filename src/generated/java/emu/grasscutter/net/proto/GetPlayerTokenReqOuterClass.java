@@ -31,156 +31,156 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string BKIICHHOJAF = 1730;</code>
+     * <code>string BKIICHHOJAF = 20000;</code>
      * @return The bKIICHHOJAF.
      */
     java.lang.String getBKIICHHOJAF();
     /**
-     * <code>string BKIICHHOJAF = 1730;</code>
+     * <code>string BKIICHHOJAF = 20000;</code>
      * @return The bytes for bKIICHHOJAF.
      */
     com.google.protobuf.ByteString
         getBKIICHHOJAFBytes();
 
     /**
-     * <code>string birthday = 924;</code>
+     * <code>string birthday = 541;</code>
      * @return The birthday.
      */
     java.lang.String getBirthday();
     /**
-     * <code>string birthday = 924;</code>
+     * <code>string birthday = 541;</code>
      * @return The bytes for birthday.
      */
     com.google.protobuf.ByteString
         getBirthdayBytes();
 
     /**
-     * <code>string country_code = 8;</code>
+     * <code>string country_code = 10;</code>
      * @return The countryCode.
      */
     java.lang.String getCountryCode();
     /**
-     * <code>string country_code = 8;</code>
+     * <code>string country_code = 10;</code>
      * @return The bytes for countryCode.
      */
     com.google.protobuf.ByteString
         getCountryCodeBytes();
 
     /**
-     * <code>string account_token = 2;</code>
+     * <code>string account_token = 15;</code>
      * @return The accountToken.
      */
     java.lang.String getAccountToken();
     /**
-     * <code>string account_token = 2;</code>
+     * <code>string account_token = 15;</code>
      * @return The bytes for accountToken.
      */
     com.google.protobuf.ByteString
         getAccountTokenBytes();
 
     /**
-     * <code>string client_ip_str = 6;</code>
+     * <code>string client_ip_str = 11;</code>
      * @return The clientIpStr.
      */
     java.lang.String getClientIpStr();
     /**
-     * <code>string client_ip_str = 6;</code>
+     * <code>string client_ip_str = 11;</code>
      * @return The bytes for clientIpStr.
      */
     com.google.protobuf.ByteString
         getClientIpStrBytes();
 
     /**
-     * <code>string _xbox_gamertag = 1283;</code>
+     * <code>string _xbox_gamertag = 1379;</code>
      * @return The xboxGamertag.
      */
     java.lang.String getXboxGamertag();
     /**
-     * <code>string _xbox_gamertag = 1283;</code>
+     * <code>string _xbox_gamertag = 1379;</code>
      * @return The bytes for xboxGamertag.
      */
     com.google.protobuf.ByteString
         getXboxGamertagBytes();
 
     /**
-     * <code>string online_id = 14;</code>
+     * <code>string online_id = 3;</code>
      * @return The onlineId.
      */
     java.lang.String getOnlineId();
     /**
-     * <code>string online_id = 14;</code>
+     * <code>string online_id = 3;</code>
      * @return The bytes for onlineId.
      */
     com.google.protobuf.ByteString
         getOnlineIdBytes();
 
     /**
-     * <code>string GGKODKLBGFD = 1300;</code>
+     * <code>string GGKODKLBGFD = 20001;</code>
      * @return The gGKODKLBGFD.
      */
     java.lang.String getGGKODKLBGFD();
     /**
-     * <code>string GGKODKLBGFD = 1300;</code>
+     * <code>string GGKODKLBGFD = 20001;</code>
      * @return The bytes for gGKODKLBGFD.
      */
     com.google.protobuf.ByteString
         getGGKODKLBGFDBytes();
 
     /**
-     * <code>string _xuid = 884;</code>
+     * <code>string _xuid = 289;</code>
      * @return The xuid.
      */
     java.lang.String getXuid();
     /**
-     * <code>string _xuid = 884;</code>
+     * <code>string _xuid = 289;</code>
      * @return The bytes for xuid.
      */
     com.google.protobuf.ByteString
         getXuidBytes();
 
     /**
-     * <code>string auth_appid = 83;</code>
+     * <code>string auth_appid = 282;</code>
      * @return The authAppid.
      */
     java.lang.String getAuthAppid();
     /**
-     * <code>string auth_appid = 83;</code>
+     * <code>string auth_appid = 282;</code>
      * @return The bytes for authAppid.
      */
     com.google.protobuf.ByteString
         getAuthAppidBytes();
 
     /**
-     * <code>string client_rand_key = 623;</code>
+     * <code>string client_rand_key = 1333;</code>
      * @return The clientRandKey.
      */
     java.lang.String getClientRandKey();
     /**
-     * <code>string client_rand_key = 623;</code>
+     * <code>string client_rand_key = 1333;</code>
      * @return The bytes for clientRandKey.
      */
     com.google.protobuf.ByteString
         getClientRandKeyBytes();
 
     /**
-     * <code>string psn_id = 13;</code>
+     * <code>string psn_id = 14;</code>
      * @return The psnId.
      */
     java.lang.String getPsnId();
     /**
-     * <code>string psn_id = 13;</code>
+     * <code>string psn_id = 14;</code>
      * @return The bytes for psnId.
      */
     com.google.protobuf.ByteString
         getPsnIdBytes();
 
     /**
-     * <code>string account_uid = 9;</code>
+     * <code>string account_uid = 2;</code>
      * @return The accountUid.
      */
     java.lang.String getAccountUid();
     /**
-     * <code>string account_uid = 9;</code>
+     * <code>string account_uid = 2;</code>
      * @return The bytes for accountUid.
      */
     com.google.protobuf.ByteString
@@ -211,85 +211,85 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         getFDCECMCNKGCBytes();
 
     /**
-     * <code>string _gate_ticket = 965;</code>
+     * <code>string _gate_ticket = 1694;</code>
      * @return The gateTicket.
      */
     java.lang.String getGateTicket();
     /**
-     * <code>string _gate_ticket = 965;</code>
+     * <code>string _gate_ticket = 1694;</code>
      * @return The bytes for gateTicket.
      */
     com.google.protobuf.ByteString
         getGateTicketBytes();
 
     /**
-     * <code>uint32 lang = 793;</code>
+     * <code>uint32 lang = 340;</code>
      * @return The lang.
      */
     int getLang();
 
     /**
-     * <code>uint32 authkey_ver = 561;</code>
+     * <code>uint32 authkey_ver = 1241;</code>
      * @return The authkeyVer.
      */
     int getAuthkeyVer();
 
     /**
-     * <code>uint32 uid = 12;</code>
+     * <code>uint32 uid = 7;</code>
      * @return The uid.
      */
     int getUid();
 
     /**
-     * <code>uint32 platform_type = 7;</code>
+     * <code>uint32 platform_type = 12;</code>
      * @return The platformType.
      */
     int getPlatformType();
 
     /**
-     * <code>uint32 minors_reg_min_age = 645;</code>
+     * <code>uint32 minors_reg_min_age = 626;</code>
      * @return The minorsRegMinAge.
      */
     int getMinorsRegMinAge();
 
     /**
-     * <code>uint32 channel_id = 3;</code>
+     * <code>uint32 channel_id = 9;</code>
      * @return The channelId.
      */
     int getChannelId();
 
     /**
-     * <code>uint32 sign_type = 1206;</code>
+     * <code>uint32 sign_type = 1256;</code>
      * @return The signType.
      */
     int getSignType();
 
     /**
-     * <code>bool is_guest = 11;</code>
+     * <code>bool is_guest = 13;</code>
      * @return The isGuest.
      */
     boolean getIsGuest();
 
     /**
-     * <code>uint32 account_type = 20004;</code>
+     * <code>uint32 account_type = 8;</code>
      * @return The accountType.
      */
     int getAccountType();
 
     /**
-     * <code>uint32 sub_channel_id = 20005;</code>
+     * <code>uint32 sub_channel_id = 6;</code>
      * @return The subChannelId.
      */
     int getSubChannelId();
 
     /**
-     * <code>uint32 cloud_client_ip = 4;</code>
+     * <code>uint32 cloud_client_ip = 1;</code>
      * @return The cloudClientIp.
      */
     int getCloudClientIp();
 
     /**
-     * <code>uint32 key_id = 1184;</code>
+     * <code>uint32 key_id = 892;</code>
      * @return The keyId.
      */
     int getKeyId();
@@ -352,11 +352,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.GetPlayerTokenReqOuterClass.GetPlayerTokenReq.class, emu.grasscutter.net.proto.GetPlayerTokenReqOuterClass.GetPlayerTokenReq.Builder.class);
     }
 
-    public static final int BKIICHHOJAF_FIELD_NUMBER = 1730;
+    public static final int BKIICHHOJAF_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bKIICHHOJAF_ = "";
     /**
-     * <code>string BKIICHHOJAF = 1730;</code>
+     * <code>string BKIICHHOJAF = 20000;</code>
      * @return The bKIICHHOJAF.
      */
     @java.lang.Override
@@ -373,7 +373,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string BKIICHHOJAF = 1730;</code>
+     * <code>string BKIICHHOJAF = 20000;</code>
      * @return The bytes for bKIICHHOJAF.
      */
     @java.lang.Override
@@ -391,11 +391,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int BIRTHDAY_FIELD_NUMBER = 924;
+    public static final int BIRTHDAY_FIELD_NUMBER = 541;
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
     /**
-     * <code>string birthday = 924;</code>
+     * <code>string birthday = 541;</code>
      * @return The birthday.
      */
     @java.lang.Override
@@ -412,7 +412,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string birthday = 924;</code>
+     * <code>string birthday = 541;</code>
      * @return The bytes for birthday.
      */
     @java.lang.Override
@@ -430,11 +430,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int COUNTRY_CODE_FIELD_NUMBER = 8;
+    public static final int COUNTRY_CODE_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object countryCode_ = "";
     /**
-     * <code>string country_code = 8;</code>
+     * <code>string country_code = 10;</code>
      * @return The countryCode.
      */
     @java.lang.Override
@@ -451,7 +451,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string country_code = 8;</code>
+     * <code>string country_code = 10;</code>
      * @return The bytes for countryCode.
      */
     @java.lang.Override
@@ -469,11 +469,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int ACCOUNT_TOKEN_FIELD_NUMBER = 2;
+    public static final int ACCOUNT_TOKEN_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object accountToken_ = "";
     /**
-     * <code>string account_token = 2;</code>
+     * <code>string account_token = 15;</code>
      * @return The accountToken.
      */
     @java.lang.Override
@@ -490,7 +490,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string account_token = 2;</code>
+     * <code>string account_token = 15;</code>
      * @return The bytes for accountToken.
      */
     @java.lang.Override
@@ -508,11 +508,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int CLIENT_IP_STR_FIELD_NUMBER = 6;
+    public static final int CLIENT_IP_STR_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object clientIpStr_ = "";
     /**
-     * <code>string client_ip_str = 6;</code>
+     * <code>string client_ip_str = 11;</code>
      * @return The clientIpStr.
      */
     @java.lang.Override
@@ -529,7 +529,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string client_ip_str = 6;</code>
+     * <code>string client_ip_str = 11;</code>
      * @return The bytes for clientIpStr.
      */
     @java.lang.Override
@@ -547,11 +547,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 1283;
+    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 1379;
     @SuppressWarnings("serial")
     private volatile java.lang.Object XboxGamertag_ = "";
     /**
-     * <code>string _xbox_gamertag = 1283;</code>
+     * <code>string _xbox_gamertag = 1379;</code>
      * @return The xboxGamertag.
      */
     @java.lang.Override
@@ -568,7 +568,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string _xbox_gamertag = 1283;</code>
+     * <code>string _xbox_gamertag = 1379;</code>
      * @return The bytes for xboxGamertag.
      */
     @java.lang.Override
@@ -586,11 +586,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int ONLINE_ID_FIELD_NUMBER = 14;
+    public static final int ONLINE_ID_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object onlineId_ = "";
     /**
-     * <code>string online_id = 14;</code>
+     * <code>string online_id = 3;</code>
      * @return The onlineId.
      */
     @java.lang.Override
@@ -607,7 +607,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string online_id = 14;</code>
+     * <code>string online_id = 3;</code>
      * @return The bytes for onlineId.
      */
     @java.lang.Override
@@ -625,11 +625,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int GGKODKLBGFD_FIELD_NUMBER = 1300;
+    public static final int GGKODKLBGFD_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gGKODKLBGFD_ = "";
     /**
-     * <code>string GGKODKLBGFD = 1300;</code>
+     * <code>string GGKODKLBGFD = 20001;</code>
      * @return The gGKODKLBGFD.
      */
     @java.lang.Override
@@ -646,7 +646,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string GGKODKLBGFD = 1300;</code>
+     * <code>string GGKODKLBGFD = 20001;</code>
      * @return The bytes for gGKODKLBGFD.
      */
     @java.lang.Override
@@ -664,11 +664,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int _XUID_FIELD_NUMBER = 884;
+    public static final int _XUID_FIELD_NUMBER = 289;
     @SuppressWarnings("serial")
     private volatile java.lang.Object Xuid_ = "";
     /**
-     * <code>string _xuid = 884;</code>
+     * <code>string _xuid = 289;</code>
      * @return The xuid.
      */
     @java.lang.Override
@@ -685,7 +685,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string _xuid = 884;</code>
+     * <code>string _xuid = 289;</code>
      * @return The bytes for xuid.
      */
     @java.lang.Override
@@ -703,11 +703,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int AUTH_APPID_FIELD_NUMBER = 83;
+    public static final int AUTH_APPID_FIELD_NUMBER = 282;
     @SuppressWarnings("serial")
     private volatile java.lang.Object authAppid_ = "";
     /**
-     * <code>string auth_appid = 83;</code>
+     * <code>string auth_appid = 282;</code>
      * @return The authAppid.
      */
     @java.lang.Override
@@ -724,7 +724,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string auth_appid = 83;</code>
+     * <code>string auth_appid = 282;</code>
      * @return The bytes for authAppid.
      */
     @java.lang.Override
@@ -742,11 +742,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int CLIENT_RAND_KEY_FIELD_NUMBER = 623;
+    public static final int CLIENT_RAND_KEY_FIELD_NUMBER = 1333;
     @SuppressWarnings("serial")
     private volatile java.lang.Object clientRandKey_ = "";
     /**
-     * <code>string client_rand_key = 623;</code>
+     * <code>string client_rand_key = 1333;</code>
      * @return The clientRandKey.
      */
     @java.lang.Override
@@ -763,7 +763,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string client_rand_key = 623;</code>
+     * <code>string client_rand_key = 1333;</code>
      * @return The bytes for clientRandKey.
      */
     @java.lang.Override
@@ -781,11 +781,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int PSN_ID_FIELD_NUMBER = 13;
+    public static final int PSN_ID_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object psnId_ = "";
     /**
-     * <code>string psn_id = 13;</code>
+     * <code>string psn_id = 14;</code>
      * @return The psnId.
      */
     @java.lang.Override
@@ -802,7 +802,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string psn_id = 13;</code>
+     * <code>string psn_id = 14;</code>
      * @return The bytes for psnId.
      */
     @java.lang.Override
@@ -820,11 +820,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int ACCOUNT_UID_FIELD_NUMBER = 9;
+    public static final int ACCOUNT_UID_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object accountUid_ = "";
     /**
-     * <code>string account_uid = 9;</code>
+     * <code>string account_uid = 2;</code>
      * @return The accountUid.
      */
     @java.lang.Override
@@ -841,7 +841,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string account_uid = 9;</code>
+     * <code>string account_uid = 2;</code>
      * @return The bytes for accountUid.
      */
     @java.lang.Override
@@ -937,11 +937,11 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int _GATE_TICKET_FIELD_NUMBER = 965;
+    public static final int _GATE_TICKET_FIELD_NUMBER = 1694;
     @SuppressWarnings("serial")
     private volatile java.lang.Object GateTicket_ = "";
     /**
-     * <code>string _gate_ticket = 965;</code>
+     * <code>string _gate_ticket = 1694;</code>
      * @return The gateTicket.
      */
     @java.lang.Override
@@ -958,7 +958,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string _gate_ticket = 965;</code>
+     * <code>string _gate_ticket = 1694;</code>
      * @return The bytes for gateTicket.
      */
     @java.lang.Override
@@ -976,10 +976,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int LANG_FIELD_NUMBER = 793;
+    public static final int LANG_FIELD_NUMBER = 340;
     private int lang_ = 0;
     /**
-     * <code>uint32 lang = 793;</code>
+     * <code>uint32 lang = 340;</code>
      * @return The lang.
      */
     @java.lang.Override
@@ -987,10 +987,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return lang_;
     }
 
-    public static final int AUTHKEY_VER_FIELD_NUMBER = 561;
+    public static final int AUTHKEY_VER_FIELD_NUMBER = 1241;
     private int authkeyVer_ = 0;
     /**
-     * <code>uint32 authkey_ver = 561;</code>
+     * <code>uint32 authkey_ver = 1241;</code>
      * @return The authkeyVer.
      */
     @java.lang.Override
@@ -998,10 +998,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return authkeyVer_;
     }
 
-    public static final int UID_FIELD_NUMBER = 12;
+    public static final int UID_FIELD_NUMBER = 7;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 12;</code>
+     * <code>uint32 uid = 7;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -1009,10 +1009,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return uid_;
     }
 
-    public static final int PLATFORM_TYPE_FIELD_NUMBER = 7;
+    public static final int PLATFORM_TYPE_FIELD_NUMBER = 12;
     private int platformType_ = 0;
     /**
-     * <code>uint32 platform_type = 7;</code>
+     * <code>uint32 platform_type = 12;</code>
      * @return The platformType.
      */
     @java.lang.Override
@@ -1020,10 +1020,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return platformType_;
     }
 
-    public static final int MINORS_REG_MIN_AGE_FIELD_NUMBER = 645;
+    public static final int MINORS_REG_MIN_AGE_FIELD_NUMBER = 626;
     private int minorsRegMinAge_ = 0;
     /**
-     * <code>uint32 minors_reg_min_age = 645;</code>
+     * <code>uint32 minors_reg_min_age = 626;</code>
      * @return The minorsRegMinAge.
      */
     @java.lang.Override
@@ -1031,10 +1031,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return minorsRegMinAge_;
     }
 
-    public static final int CHANNEL_ID_FIELD_NUMBER = 3;
+    public static final int CHANNEL_ID_FIELD_NUMBER = 9;
     private int channelId_ = 0;
     /**
-     * <code>uint32 channel_id = 3;</code>
+     * <code>uint32 channel_id = 9;</code>
      * @return The channelId.
      */
     @java.lang.Override
@@ -1042,10 +1042,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return channelId_;
     }
 
-    public static final int SIGN_TYPE_FIELD_NUMBER = 1206;
+    public static final int SIGN_TYPE_FIELD_NUMBER = 1256;
     private int signType_ = 0;
     /**
-     * <code>uint32 sign_type = 1206;</code>
+     * <code>uint32 sign_type = 1256;</code>
      * @return The signType.
      */
     @java.lang.Override
@@ -1053,10 +1053,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return signType_;
     }
 
-    public static final int IS_GUEST_FIELD_NUMBER = 11;
+    public static final int IS_GUEST_FIELD_NUMBER = 13;
     private boolean isGuest_ = false;
     /**
-     * <code>bool is_guest = 11;</code>
+     * <code>bool is_guest = 13;</code>
      * @return The isGuest.
      */
     @java.lang.Override
@@ -1064,10 +1064,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return isGuest_;
     }
 
-    public static final int ACCOUNT_TYPE_FIELD_NUMBER = 20004;
+    public static final int ACCOUNT_TYPE_FIELD_NUMBER = 8;
     private int accountType_ = 0;
     /**
-     * <code>uint32 account_type = 20004;</code>
+     * <code>uint32 account_type = 8;</code>
      * @return The accountType.
      */
     @java.lang.Override
@@ -1075,10 +1075,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return accountType_;
     }
 
-    public static final int SUB_CHANNEL_ID_FIELD_NUMBER = 20005;
+    public static final int SUB_CHANNEL_ID_FIELD_NUMBER = 6;
     private int subChannelId_ = 0;
     /**
-     * <code>uint32 sub_channel_id = 20005;</code>
+     * <code>uint32 sub_channel_id = 6;</code>
      * @return The subChannelId.
      */
     @java.lang.Override
@@ -1086,10 +1086,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return subChannelId_;
     }
 
-    public static final int CLOUD_CLIENT_IP_FIELD_NUMBER = 4;
+    public static final int CLOUD_CLIENT_IP_FIELD_NUMBER = 1;
     private int cloudClientIp_ = 0;
     /**
-     * <code>uint32 cloud_client_ip = 4;</code>
+     * <code>uint32 cloud_client_ip = 1;</code>
      * @return The cloudClientIp.
      */
     @java.lang.Override
@@ -1097,10 +1097,10 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       return cloudClientIp_;
     }
 
-    public static final int KEY_ID_FIELD_NUMBER = 1184;
+    public static final int KEY_ID_FIELD_NUMBER = 892;
     private int keyId_ = 0;
     /**
-     * <code>uint32 key_id = 1184;</code>
+     * <code>uint32 key_id = 892;</code>
      * @return The keyId.
      */
     @java.lang.Override
@@ -1122,77 +1122,83 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(accountToken_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, accountToken_);
-      }
-      if (channelId_ != 0) {
-        output.writeUInt32(3, channelId_);
-      }
       if (cloudClientIp_ != 0) {
-        output.writeUInt32(4, cloudClientIp_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientIpStr_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 6, clientIpStr_);
-      }
-      if (platformType_ != 0) {
-        output.writeUInt32(7, platformType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(countryCode_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, countryCode_);
+        output.writeUInt32(1, cloudClientIp_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(accountUid_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 9, accountUid_);
-      }
-      if (isGuest_ != false) {
-        output.writeBool(11, isGuest_);
-      }
-      if (uid_ != 0) {
-        output.writeUInt32(12, uid_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 13, psnId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, accountUid_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 14, onlineId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, onlineId_);
+      }
+      if (subChannelId_ != 0) {
+        output.writeUInt32(6, subChannelId_);
+      }
+      if (uid_ != 0) {
+        output.writeUInt32(7, uid_);
+      }
+      if (accountType_ != 0) {
+        output.writeUInt32(8, accountType_);
+      }
+      if (channelId_ != 0) {
+        output.writeUInt32(9, channelId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(countryCode_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 10, countryCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientIpStr_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 11, clientIpStr_);
+      }
+      if (platformType_ != 0) {
+        output.writeUInt32(12, platformType_);
+      }
+      if (isGuest_ != false) {
+        output.writeBool(13, isGuest_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 14, psnId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(accountToken_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 15, accountToken_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(authAppid_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 83, authAppid_);
-      }
-      if (authkeyVer_ != 0) {
-        output.writeUInt32(561, authkeyVer_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientRandKey_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 623, clientRandKey_);
-      }
-      if (minorsRegMinAge_ != 0) {
-        output.writeUInt32(645, minorsRegMinAge_);
-      }
-      if (lang_ != 0) {
-        output.writeUInt32(793, lang_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 282, authAppid_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 884, Xuid_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 289, Xuid_);
+      }
+      if (lang_ != 0) {
+        output.writeUInt32(340, lang_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(birthday_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 924, birthday_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 541, birthday_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(GateTicket_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 965, GateTicket_);
+      if (minorsRegMinAge_ != 0) {
+        output.writeUInt32(626, minorsRegMinAge_);
       }
       if (keyId_ != 0) {
-        output.writeUInt32(1184, keyId_);
+        output.writeUInt32(892, keyId_);
+      }
+      if (authkeyVer_ != 0) {
+        output.writeUInt32(1241, authkeyVer_);
       }
       if (signType_ != 0) {
-        output.writeUInt32(1206, signType_);
+        output.writeUInt32(1256, signType_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientRandKey_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1333, clientRandKey_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1283, XboxGamertag_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 1379, XboxGamertag_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gGKODKLBGFD_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1300, gGKODKLBGFD_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(GateTicket_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1694, GateTicket_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bKIICHHOJAF_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1730, bKIICHHOJAF_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, bKIICHHOJAF_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gGKODKLBGFD_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20001, gGKODKLBGFD_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bIIJMKDGAGI_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 20002, bIIJMKDGAGI_);
@@ -1200,111 +1206,105 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fDCECMCNKGC_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 20003, fDCECMCNKGC_);
       }
-      if (accountType_ != 0) {
-        output.writeUInt32(20004, accountType_);
-      }
-      if (subChannelId_ != 0) {
-        output.writeUInt32(20005, subChannelId_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(accountToken_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, accountToken_);
-      }
-      if (channelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, channelId_);
-      }
       if (cloudClientIp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, cloudClientIp_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientIpStr_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, clientIpStr_);
-      }
-      if (platformType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, platformType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(countryCode_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, countryCode_);
+          .computeUInt32Size(1, cloudClientIp_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(accountUid_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(9, accountUid_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, accountUid_);
       }
-      if (isGuest_ != false) {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, onlineId_);
+      }
+      if (subChannelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isGuest_);
+          .computeUInt32Size(6, subChannelId_);
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, uid_);
+          .computeUInt32Size(7, uid_);
+      }
+      if (accountType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, accountType_);
+      }
+      if (channelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, channelId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(countryCode_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, countryCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientIpStr_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, clientIpStr_);
+      }
+      if (platformType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, platformType_);
+      }
+      if (isGuest_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, isGuest_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, psnId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, psnId_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, onlineId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(accountToken_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, accountToken_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(authAppid_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(83, authAppid_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(282, authAppid_);
       }
-      if (authkeyVer_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(561, authkeyVer_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientRandKey_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(623, clientRandKey_);
-      }
-      if (minorsRegMinAge_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(645, minorsRegMinAge_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(289, Xuid_);
       }
       if (lang_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(793, lang_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(884, Xuid_);
+          .computeUInt32Size(340, lang_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(birthday_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(924, birthday_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(541, birthday_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(GateTicket_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(965, GateTicket_);
+      if (minorsRegMinAge_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(626, minorsRegMinAge_);
       }
       if (keyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1184, keyId_);
+          .computeUInt32Size(892, keyId_);
+      }
+      if (authkeyVer_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1241, authkeyVer_);
       }
       if (signType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1206, signType_);
+          .computeUInt32Size(1256, signType_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientRandKey_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1333, clientRandKey_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1283, XboxGamertag_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1379, XboxGamertag_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gGKODKLBGFD_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1300, gGKODKLBGFD_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(GateTicket_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1694, GateTicket_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bKIICHHOJAF_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1730, bKIICHHOJAF_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, bKIICHHOJAF_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gGKODKLBGFD_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20001, gGKODKLBGFD_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bIIJMKDGAGI_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, bIIJMKDGAGI_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fDCECMCNKGC_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(20003, fDCECMCNKGC_);
-      }
-      if (accountType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, accountType_);
-      }
-      if (subChannelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, subChannelId_);
       }
       return size;
     }
@@ -1884,126 +1884,136 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 18: {
-                accountToken_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 18
-              case 24: {
-                channelId_ = input.readUInt32();
-                bitField0_ |= 0x00200000;
-                break;
-              } // case 24
-              case 32: {
+              case 8: {
                 cloudClientIp_ = input.readUInt32();
                 bitField0_ |= 0x04000000;
                 break;
-              } // case 32
-              case 50: {
-                clientIpStr_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 50
-              case 56: {
-                platformType_ = input.readUInt32();
-                bitField0_ |= 0x00080000;
-                break;
-              } // case 56
-              case 66: {
-                countryCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 66
-              case 74: {
+              } // case 8
+              case 18: {
                 accountUid_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 74
-              case 88: {
-                isGuest_ = input.readBool();
-                bitField0_ |= 0x00800000;
-                break;
-              } // case 88
-              case 96: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00040000;
-                break;
-              } // case 96
-              case 106: {
-                psnId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 106
-              case 114: {
+              } // case 18
+              case 26: {
                 onlineId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
+              } // case 26
+              case 48: {
+                subChannelId_ = input.readUInt32();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 48
+              case 56: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 56
+              case 64: {
+                accountType_ = input.readUInt32();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 64
+              case 72: {
+                channelId_ = input.readUInt32();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 72
+              case 82: {
+                countryCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 82
+              case 90: {
+                clientIpStr_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 90
+              case 96: {
+                platformType_ = input.readUInt32();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 96
+              case 104: {
+                isGuest_ = input.readBool();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 104
+              case 114: {
+                psnId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
               } // case 114
-              case 666: {
+              case 122: {
+                accountToken_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 122
+              case 2258: {
                 authAppid_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 666
-              case 4488: {
-                authkeyVer_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
-                break;
-              } // case 4488
-              case 4986: {
-                clientRandKey_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 4986
-              case 5160: {
-                minorsRegMinAge_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
-                break;
-              } // case 5160
-              case 6344: {
-                lang_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 6344
-              case 7074: {
+              } // case 2258
+              case 2314: {
                 Xuid_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 7074
-              case 7394: {
+              } // case 2314
+              case 2720: {
+                lang_ = input.readUInt32();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 2720
+              case 4330: {
                 birthday_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 7394
-              case 7722: {
-                GateTicket_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+              } // case 4330
+              case 5008: {
+                minorsRegMinAge_ = input.readUInt32();
+                bitField0_ |= 0x00100000;
                 break;
-              } // case 7722
-              case 9472: {
+              } // case 5008
+              case 7136: {
                 keyId_ = input.readUInt32();
                 bitField0_ |= 0x08000000;
                 break;
-              } // case 9472
-              case 9648: {
+              } // case 7136
+              case 9928: {
+                authkeyVer_ = input.readUInt32();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 9928
+              case 10048: {
                 signType_ = input.readUInt32();
                 bitField0_ |= 0x00400000;
                 break;
-              } // case 9648
-              case 10266: {
+              } // case 10048
+              case 10666: {
+                clientRandKey_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 10666
+              case 11034: {
                 XboxGamertag_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 10266
-              case 10402: {
-                gGKODKLBGFD_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+              } // case 11034
+              case 13554: {
+                GateTicket_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
                 break;
-              } // case 10402
-              case 13842: {
+              } // case 13554
+              case 160002: {
                 bKIICHHOJAF_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 13842
+              } // case 160002
+              case 160010: {
+                gGKODKLBGFD_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160010
               case 160018: {
                 bIIJMKDGAGI_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
@@ -2014,16 +2024,6 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
                 bitField0_ |= 0x00004000;
                 break;
               } // case 160026
-              case 160032: {
-                accountType_ = input.readUInt32();
-                bitField0_ |= 0x01000000;
-                break;
-              } // case 160032
-              case 160040: {
-                subChannelId_ = input.readUInt32();
-                bitField0_ |= 0x02000000;
-                break;
-              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2043,7 +2043,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object bKIICHHOJAF_ = "";
       /**
-       * <code>string BKIICHHOJAF = 1730;</code>
+       * <code>string BKIICHHOJAF = 20000;</code>
        * @return The bKIICHHOJAF.
        */
       public java.lang.String getBKIICHHOJAF() {
@@ -2059,7 +2059,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string BKIICHHOJAF = 1730;</code>
+       * <code>string BKIICHHOJAF = 20000;</code>
        * @return The bytes for bKIICHHOJAF.
        */
       public com.google.protobuf.ByteString
@@ -2076,7 +2076,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string BKIICHHOJAF = 1730;</code>
+       * <code>string BKIICHHOJAF = 20000;</code>
        * @param value The bKIICHHOJAF to set.
        * @return This builder for chaining.
        */
@@ -2089,7 +2089,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string BKIICHHOJAF = 1730;</code>
+       * <code>string BKIICHHOJAF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBKIICHHOJAF() {
@@ -2099,7 +2099,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string BKIICHHOJAF = 1730;</code>
+       * <code>string BKIICHHOJAF = 20000;</code>
        * @param value The bytes for bKIICHHOJAF to set.
        * @return This builder for chaining.
        */
@@ -2115,7 +2115,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object birthday_ = "";
       /**
-       * <code>string birthday = 924;</code>
+       * <code>string birthday = 541;</code>
        * @return The birthday.
        */
       public java.lang.String getBirthday() {
@@ -2131,7 +2131,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string birthday = 924;</code>
+       * <code>string birthday = 541;</code>
        * @return The bytes for birthday.
        */
       public com.google.protobuf.ByteString
@@ -2148,7 +2148,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string birthday = 924;</code>
+       * <code>string birthday = 541;</code>
        * @param value The birthday to set.
        * @return This builder for chaining.
        */
@@ -2161,7 +2161,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string birthday = 924;</code>
+       * <code>string birthday = 541;</code>
        * @return This builder for chaining.
        */
       public Builder clearBirthday() {
@@ -2171,7 +2171,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string birthday = 924;</code>
+       * <code>string birthday = 541;</code>
        * @param value The bytes for birthday to set.
        * @return This builder for chaining.
        */
@@ -2187,7 +2187,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object countryCode_ = "";
       /**
-       * <code>string country_code = 8;</code>
+       * <code>string country_code = 10;</code>
        * @return The countryCode.
        */
       public java.lang.String getCountryCode() {
@@ -2203,7 +2203,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string country_code = 8;</code>
+       * <code>string country_code = 10;</code>
        * @return The bytes for countryCode.
        */
       public com.google.protobuf.ByteString
@@ -2220,7 +2220,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string country_code = 8;</code>
+       * <code>string country_code = 10;</code>
        * @param value The countryCode to set.
        * @return This builder for chaining.
        */
@@ -2233,7 +2233,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string country_code = 8;</code>
+       * <code>string country_code = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountryCode() {
@@ -2243,7 +2243,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string country_code = 8;</code>
+       * <code>string country_code = 10;</code>
        * @param value The bytes for countryCode to set.
        * @return This builder for chaining.
        */
@@ -2259,7 +2259,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object accountToken_ = "";
       /**
-       * <code>string account_token = 2;</code>
+       * <code>string account_token = 15;</code>
        * @return The accountToken.
        */
       public java.lang.String getAccountToken() {
@@ -2275,7 +2275,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string account_token = 2;</code>
+       * <code>string account_token = 15;</code>
        * @return The bytes for accountToken.
        */
       public com.google.protobuf.ByteString
@@ -2292,7 +2292,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string account_token = 2;</code>
+       * <code>string account_token = 15;</code>
        * @param value The accountToken to set.
        * @return This builder for chaining.
        */
@@ -2305,7 +2305,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string account_token = 2;</code>
+       * <code>string account_token = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearAccountToken() {
@@ -2315,7 +2315,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string account_token = 2;</code>
+       * <code>string account_token = 15;</code>
        * @param value The bytes for accountToken to set.
        * @return This builder for chaining.
        */
@@ -2331,7 +2331,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object clientIpStr_ = "";
       /**
-       * <code>string client_ip_str = 6;</code>
+       * <code>string client_ip_str = 11;</code>
        * @return The clientIpStr.
        */
       public java.lang.String getClientIpStr() {
@@ -2347,7 +2347,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string client_ip_str = 6;</code>
+       * <code>string client_ip_str = 11;</code>
        * @return The bytes for clientIpStr.
        */
       public com.google.protobuf.ByteString
@@ -2364,7 +2364,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string client_ip_str = 6;</code>
+       * <code>string client_ip_str = 11;</code>
        * @param value The clientIpStr to set.
        * @return This builder for chaining.
        */
@@ -2377,7 +2377,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string client_ip_str = 6;</code>
+       * <code>string client_ip_str = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientIpStr() {
@@ -2387,7 +2387,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string client_ip_str = 6;</code>
+       * <code>string client_ip_str = 11;</code>
        * @param value The bytes for clientIpStr to set.
        * @return This builder for chaining.
        */
@@ -2403,7 +2403,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object XboxGamertag_ = "";
       /**
-       * <code>string _xbox_gamertag = 1283;</code>
+       * <code>string _xbox_gamertag = 1379;</code>
        * @return The xboxGamertag.
        */
       public java.lang.String getXboxGamertag() {
@@ -2419,7 +2419,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string _xbox_gamertag = 1283;</code>
+       * <code>string _xbox_gamertag = 1379;</code>
        * @return The bytes for xboxGamertag.
        */
       public com.google.protobuf.ByteString
@@ -2436,7 +2436,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string _xbox_gamertag = 1283;</code>
+       * <code>string _xbox_gamertag = 1379;</code>
        * @param value The xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -2449,7 +2449,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 1283;</code>
+       * <code>string _xbox_gamertag = 1379;</code>
        * @return This builder for chaining.
        */
       public Builder clearXboxGamertag() {
@@ -2459,7 +2459,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 1283;</code>
+       * <code>string _xbox_gamertag = 1379;</code>
        * @param value The bytes for xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -2475,7 +2475,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object onlineId_ = "";
       /**
-       * <code>string online_id = 14;</code>
+       * <code>string online_id = 3;</code>
        * @return The onlineId.
        */
       public java.lang.String getOnlineId() {
@@ -2491,7 +2491,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string online_id = 14;</code>
+       * <code>string online_id = 3;</code>
        * @return The bytes for onlineId.
        */
       public com.google.protobuf.ByteString
@@ -2508,7 +2508,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string online_id = 14;</code>
+       * <code>string online_id = 3;</code>
        * @param value The onlineId to set.
        * @return This builder for chaining.
        */
@@ -2521,7 +2521,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string online_id = 14;</code>
+       * <code>string online_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOnlineId() {
@@ -2531,7 +2531,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string online_id = 14;</code>
+       * <code>string online_id = 3;</code>
        * @param value The bytes for onlineId to set.
        * @return This builder for chaining.
        */
@@ -2547,7 +2547,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object gGKODKLBGFD_ = "";
       /**
-       * <code>string GGKODKLBGFD = 1300;</code>
+       * <code>string GGKODKLBGFD = 20001;</code>
        * @return The gGKODKLBGFD.
        */
       public java.lang.String getGGKODKLBGFD() {
@@ -2563,7 +2563,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string GGKODKLBGFD = 1300;</code>
+       * <code>string GGKODKLBGFD = 20001;</code>
        * @return The bytes for gGKODKLBGFD.
        */
       public com.google.protobuf.ByteString
@@ -2580,7 +2580,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string GGKODKLBGFD = 1300;</code>
+       * <code>string GGKODKLBGFD = 20001;</code>
        * @param value The gGKODKLBGFD to set.
        * @return This builder for chaining.
        */
@@ -2593,7 +2593,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string GGKODKLBGFD = 1300;</code>
+       * <code>string GGKODKLBGFD = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearGGKODKLBGFD() {
@@ -2603,7 +2603,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string GGKODKLBGFD = 1300;</code>
+       * <code>string GGKODKLBGFD = 20001;</code>
        * @param value The bytes for gGKODKLBGFD to set.
        * @return This builder for chaining.
        */
@@ -2619,7 +2619,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object Xuid_ = "";
       /**
-       * <code>string _xuid = 884;</code>
+       * <code>string _xuid = 289;</code>
        * @return The xuid.
        */
       public java.lang.String getXuid() {
@@ -2635,7 +2635,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string _xuid = 884;</code>
+       * <code>string _xuid = 289;</code>
        * @return The bytes for xuid.
        */
       public com.google.protobuf.ByteString
@@ -2652,7 +2652,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string _xuid = 884;</code>
+       * <code>string _xuid = 289;</code>
        * @param value The xuid to set.
        * @return This builder for chaining.
        */
@@ -2665,7 +2665,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string _xuid = 884;</code>
+       * <code>string _xuid = 289;</code>
        * @return This builder for chaining.
        */
       public Builder clearXuid() {
@@ -2675,7 +2675,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string _xuid = 884;</code>
+       * <code>string _xuid = 289;</code>
        * @param value The bytes for xuid to set.
        * @return This builder for chaining.
        */
@@ -2691,7 +2691,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object authAppid_ = "";
       /**
-       * <code>string auth_appid = 83;</code>
+       * <code>string auth_appid = 282;</code>
        * @return The authAppid.
        */
       public java.lang.String getAuthAppid() {
@@ -2707,7 +2707,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string auth_appid = 83;</code>
+       * <code>string auth_appid = 282;</code>
        * @return The bytes for authAppid.
        */
       public com.google.protobuf.ByteString
@@ -2724,7 +2724,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string auth_appid = 83;</code>
+       * <code>string auth_appid = 282;</code>
        * @param value The authAppid to set.
        * @return This builder for chaining.
        */
@@ -2737,7 +2737,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string auth_appid = 83;</code>
+       * <code>string auth_appid = 282;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthAppid() {
@@ -2747,7 +2747,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string auth_appid = 83;</code>
+       * <code>string auth_appid = 282;</code>
        * @param value The bytes for authAppid to set.
        * @return This builder for chaining.
        */
@@ -2763,7 +2763,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object clientRandKey_ = "";
       /**
-       * <code>string client_rand_key = 623;</code>
+       * <code>string client_rand_key = 1333;</code>
        * @return The clientRandKey.
        */
       public java.lang.String getClientRandKey() {
@@ -2779,7 +2779,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string client_rand_key = 623;</code>
+       * <code>string client_rand_key = 1333;</code>
        * @return The bytes for clientRandKey.
        */
       public com.google.protobuf.ByteString
@@ -2796,7 +2796,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string client_rand_key = 623;</code>
+       * <code>string client_rand_key = 1333;</code>
        * @param value The clientRandKey to set.
        * @return This builder for chaining.
        */
@@ -2809,7 +2809,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string client_rand_key = 623;</code>
+       * <code>string client_rand_key = 1333;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientRandKey() {
@@ -2819,7 +2819,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string client_rand_key = 623;</code>
+       * <code>string client_rand_key = 1333;</code>
        * @param value The bytes for clientRandKey to set.
        * @return This builder for chaining.
        */
@@ -2835,7 +2835,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object psnId_ = "";
       /**
-       * <code>string psn_id = 13;</code>
+       * <code>string psn_id = 14;</code>
        * @return The psnId.
        */
       public java.lang.String getPsnId() {
@@ -2851,7 +2851,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string psn_id = 13;</code>
+       * <code>string psn_id = 14;</code>
        * @return The bytes for psnId.
        */
       public com.google.protobuf.ByteString
@@ -2868,7 +2868,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string psn_id = 13;</code>
+       * <code>string psn_id = 14;</code>
        * @param value The psnId to set.
        * @return This builder for chaining.
        */
@@ -2881,7 +2881,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string psn_id = 13;</code>
+       * <code>string psn_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPsnId() {
@@ -2891,7 +2891,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string psn_id = 13;</code>
+       * <code>string psn_id = 14;</code>
        * @param value The bytes for psnId to set.
        * @return This builder for chaining.
        */
@@ -2907,7 +2907,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object accountUid_ = "";
       /**
-       * <code>string account_uid = 9;</code>
+       * <code>string account_uid = 2;</code>
        * @return The accountUid.
        */
       public java.lang.String getAccountUid() {
@@ -2923,7 +2923,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string account_uid = 9;</code>
+       * <code>string account_uid = 2;</code>
        * @return The bytes for accountUid.
        */
       public com.google.protobuf.ByteString
@@ -2940,7 +2940,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string account_uid = 9;</code>
+       * <code>string account_uid = 2;</code>
        * @param value The accountUid to set.
        * @return This builder for chaining.
        */
@@ -2953,7 +2953,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string account_uid = 9;</code>
+       * <code>string account_uid = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAccountUid() {
@@ -2963,7 +2963,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string account_uid = 9;</code>
+       * <code>string account_uid = 2;</code>
        * @param value The bytes for accountUid to set.
        * @return This builder for chaining.
        */
@@ -3123,7 +3123,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object GateTicket_ = "";
       /**
-       * <code>string _gate_ticket = 965;</code>
+       * <code>string _gate_ticket = 1694;</code>
        * @return The gateTicket.
        */
       public java.lang.String getGateTicket() {
@@ -3139,7 +3139,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string _gate_ticket = 965;</code>
+       * <code>string _gate_ticket = 1694;</code>
        * @return The bytes for gateTicket.
        */
       public com.google.protobuf.ByteString
@@ -3156,7 +3156,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string _gate_ticket = 965;</code>
+       * <code>string _gate_ticket = 1694;</code>
        * @param value The gateTicket to set.
        * @return This builder for chaining.
        */
@@ -3169,7 +3169,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string _gate_ticket = 965;</code>
+       * <code>string _gate_ticket = 1694;</code>
        * @return This builder for chaining.
        */
       public Builder clearGateTicket() {
@@ -3179,7 +3179,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string _gate_ticket = 965;</code>
+       * <code>string _gate_ticket = 1694;</code>
        * @param value The bytes for gateTicket to set.
        * @return This builder for chaining.
        */
@@ -3195,7 +3195,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int lang_ ;
       /**
-       * <code>uint32 lang = 793;</code>
+       * <code>uint32 lang = 340;</code>
        * @return The lang.
        */
       @java.lang.Override
@@ -3203,7 +3203,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return lang_;
       }
       /**
-       * <code>uint32 lang = 793;</code>
+       * <code>uint32 lang = 340;</code>
        * @param value The lang to set.
        * @return This builder for chaining.
        */
@@ -3215,7 +3215,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 lang = 793;</code>
+       * <code>uint32 lang = 340;</code>
        * @return This builder for chaining.
        */
       public Builder clearLang() {
@@ -3227,7 +3227,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int authkeyVer_ ;
       /**
-       * <code>uint32 authkey_ver = 561;</code>
+       * <code>uint32 authkey_ver = 1241;</code>
        * @return The authkeyVer.
        */
       @java.lang.Override
@@ -3235,7 +3235,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return authkeyVer_;
       }
       /**
-       * <code>uint32 authkey_ver = 561;</code>
+       * <code>uint32 authkey_ver = 1241;</code>
        * @param value The authkeyVer to set.
        * @return This builder for chaining.
        */
@@ -3247,7 +3247,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 authkey_ver = 561;</code>
+       * <code>uint32 authkey_ver = 1241;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthkeyVer() {
@@ -3259,7 +3259,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 12;</code>
+       * <code>uint32 uid = 7;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -3267,7 +3267,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return uid_;
       }
       /**
-       * <code>uint32 uid = 12;</code>
+       * <code>uint32 uid = 7;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -3279,7 +3279,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 uid = 12;</code>
+       * <code>uint32 uid = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -3291,7 +3291,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int platformType_ ;
       /**
-       * <code>uint32 platform_type = 7;</code>
+       * <code>uint32 platform_type = 12;</code>
        * @return The platformType.
        */
       @java.lang.Override
@@ -3299,7 +3299,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return platformType_;
       }
       /**
-       * <code>uint32 platform_type = 7;</code>
+       * <code>uint32 platform_type = 12;</code>
        * @param value The platformType to set.
        * @return This builder for chaining.
        */
@@ -3311,7 +3311,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 platform_type = 7;</code>
+       * <code>uint32 platform_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlatformType() {
@@ -3323,7 +3323,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int minorsRegMinAge_ ;
       /**
-       * <code>uint32 minors_reg_min_age = 645;</code>
+       * <code>uint32 minors_reg_min_age = 626;</code>
        * @return The minorsRegMinAge.
        */
       @java.lang.Override
@@ -3331,7 +3331,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return minorsRegMinAge_;
       }
       /**
-       * <code>uint32 minors_reg_min_age = 645;</code>
+       * <code>uint32 minors_reg_min_age = 626;</code>
        * @param value The minorsRegMinAge to set.
        * @return This builder for chaining.
        */
@@ -3343,7 +3343,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 minors_reg_min_age = 645;</code>
+       * <code>uint32 minors_reg_min_age = 626;</code>
        * @return This builder for chaining.
        */
       public Builder clearMinorsRegMinAge() {
@@ -3355,7 +3355,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int channelId_ ;
       /**
-       * <code>uint32 channel_id = 3;</code>
+       * <code>uint32 channel_id = 9;</code>
        * @return The channelId.
        */
       @java.lang.Override
@@ -3363,7 +3363,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return channelId_;
       }
       /**
-       * <code>uint32 channel_id = 3;</code>
+       * <code>uint32 channel_id = 9;</code>
        * @param value The channelId to set.
        * @return This builder for chaining.
        */
@@ -3375,7 +3375,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 channel_id = 3;</code>
+       * <code>uint32 channel_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearChannelId() {
@@ -3387,7 +3387,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int signType_ ;
       /**
-       * <code>uint32 sign_type = 1206;</code>
+       * <code>uint32 sign_type = 1256;</code>
        * @return The signType.
        */
       @java.lang.Override
@@ -3395,7 +3395,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return signType_;
       }
       /**
-       * <code>uint32 sign_type = 1206;</code>
+       * <code>uint32 sign_type = 1256;</code>
        * @param value The signType to set.
        * @return This builder for chaining.
        */
@@ -3407,7 +3407,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 sign_type = 1206;</code>
+       * <code>uint32 sign_type = 1256;</code>
        * @return This builder for chaining.
        */
       public Builder clearSignType() {
@@ -3419,7 +3419,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private boolean isGuest_ ;
       /**
-       * <code>bool is_guest = 11;</code>
+       * <code>bool is_guest = 13;</code>
        * @return The isGuest.
        */
       @java.lang.Override
@@ -3427,7 +3427,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return isGuest_;
       }
       /**
-       * <code>bool is_guest = 11;</code>
+       * <code>bool is_guest = 13;</code>
        * @param value The isGuest to set.
        * @return This builder for chaining.
        */
@@ -3439,7 +3439,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_guest = 11;</code>
+       * <code>bool is_guest = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGuest() {
@@ -3451,7 +3451,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int accountType_ ;
       /**
-       * <code>uint32 account_type = 20004;</code>
+       * <code>uint32 account_type = 8;</code>
        * @return The accountType.
        */
       @java.lang.Override
@@ -3459,7 +3459,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return accountType_;
       }
       /**
-       * <code>uint32 account_type = 20004;</code>
+       * <code>uint32 account_type = 8;</code>
        * @param value The accountType to set.
        * @return This builder for chaining.
        */
@@ -3471,7 +3471,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 account_type = 20004;</code>
+       * <code>uint32 account_type = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAccountType() {
@@ -3483,7 +3483,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int subChannelId_ ;
       /**
-       * <code>uint32 sub_channel_id = 20005;</code>
+       * <code>uint32 sub_channel_id = 6;</code>
        * @return The subChannelId.
        */
       @java.lang.Override
@@ -3491,7 +3491,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return subChannelId_;
       }
       /**
-       * <code>uint32 sub_channel_id = 20005;</code>
+       * <code>uint32 sub_channel_id = 6;</code>
        * @param value The subChannelId to set.
        * @return This builder for chaining.
        */
@@ -3503,7 +3503,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 sub_channel_id = 20005;</code>
+       * <code>uint32 sub_channel_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearSubChannelId() {
@@ -3515,7 +3515,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int cloudClientIp_ ;
       /**
-       * <code>uint32 cloud_client_ip = 4;</code>
+       * <code>uint32 cloud_client_ip = 1;</code>
        * @return The cloudClientIp.
        */
       @java.lang.Override
@@ -3523,7 +3523,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return cloudClientIp_;
       }
       /**
-       * <code>uint32 cloud_client_ip = 4;</code>
+       * <code>uint32 cloud_client_ip = 1;</code>
        * @param value The cloudClientIp to set.
        * @return This builder for chaining.
        */
@@ -3535,7 +3535,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 cloud_client_ip = 4;</code>
+       * <code>uint32 cloud_client_ip = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCloudClientIp() {
@@ -3547,7 +3547,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
 
       private int keyId_ ;
       /**
-       * <code>uint32 key_id = 1184;</code>
+       * <code>uint32 key_id = 892;</code>
        * @return The keyId.
        */
       @java.lang.Override
@@ -3555,7 +3555,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return keyId_;
       }
       /**
-       * <code>uint32 key_id = 1184;</code>
+       * <code>uint32 key_id = 892;</code>
        * @param value The keyId to set.
        * @return This builder for chaining.
        */
@@ -3567,7 +3567,7 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 key_id = 1184;</code>
+       * <code>uint32 key_id = 892;</code>
        * @return This builder for chaining.
        */
       public Builder clearKeyId() {
@@ -3642,23 +3642,23 @@ public final class GetPlayerTokenReqOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027GetPlayerTokenReq.proto\"\346\004\n\021GetPlayerT" +
-      "okenReq\022\024\n\013BKIICHHOJAF\030\302\r \001(\t\022\021\n\010birthda" +
-      "y\030\234\007 \001(\t\022\024\n\014country_code\030\010 \001(\t\022\025\n\raccoun" +
-      "t_token\030\002 \001(\t\022\025\n\rclient_ip_str\030\006 \001(\t\022\027\n\016" +
-      "_xbox_gamertag\030\203\n \001(\t\022\021\n\tonline_id\030\016 \001(\t" +
-      "\022\024\n\013GGKODKLBGFD\030\224\n \001(\t\022\016\n\005_xuid\030\364\006 \001(\t\022\022" +
-      "\n\nauth_appid\030S \001(\t\022\030\n\017client_rand_key\030\357\004" +
-      " \001(\t\022\016\n\006psn_id\030\r \001(\t\022\023\n\013account_uid\030\t \001(" +
-      "\t\022\025\n\013BIIJMKDGAGI\030\242\234\001 \001(\t\022\025\n\013FDCECMCNKGC\030" +
-      "\243\234\001 \001(\t\022\025\n\014_gate_ticket\030\305\007 \001(\t\022\r\n\004lang\030\231" +
-      "\006 \001(\r\022\024\n\013authkey_ver\030\261\004 \001(\r\022\013\n\003uid\030\014 \001(\r" +
-      "\022\025\n\rplatform_type\030\007 \001(\r\022\033\n\022minors_reg_mi" +
-      "n_age\030\205\005 \001(\r\022\022\n\nchannel_id\030\003 \001(\r\022\022\n\tsign" +
-      "_type\030\266\t \001(\r\022\020\n\010is_guest\030\013 \001(\010\022\026\n\014accoun" +
-      "t_type\030\244\234\001 \001(\r\022\030\n\016sub_channel_id\030\245\234\001 \001(\r" +
-      "\022\027\n\017cloud_client_ip\030\004 \001(\r\022\017\n\006key_id\030\240\t \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\027GetPlayerTokenReq.proto\"\345\004\n\021GetPlayerT" +
+      "okenReq\022\025\n\013BKIICHHOJAF\030\240\234\001 \001(\t\022\021\n\010birthd" +
+      "ay\030\235\004 \001(\t\022\024\n\014country_code\030\n \001(\t\022\025\n\raccou" +
+      "nt_token\030\017 \001(\t\022\025\n\rclient_ip_str\030\013 \001(\t\022\027\n" +
+      "\016_xbox_gamertag\030\343\n \001(\t\022\021\n\tonline_id\030\003 \001(" +
+      "\t\022\025\n\013GGKODKLBGFD\030\241\234\001 \001(\t\022\016\n\005_xuid\030\241\002 \001(\t" +
+      "\022\023\n\nauth_appid\030\232\002 \001(\t\022\030\n\017client_rand_key" +
+      "\030\265\n \001(\t\022\016\n\006psn_id\030\016 \001(\t\022\023\n\013account_uid\030\002" +
+      " \001(\t\022\025\n\013BIIJMKDGAGI\030\242\234\001 \001(\t\022\025\n\013FDCECMCNK" +
+      "GC\030\243\234\001 \001(\t\022\025\n\014_gate_ticket\030\236\r \001(\t\022\r\n\004lan" +
+      "g\030\324\002 \001(\r\022\024\n\013authkey_ver\030\331\t \001(\r\022\013\n\003uid\030\007 " +
+      "\001(\r\022\025\n\rplatform_type\030\014 \001(\r\022\033\n\022minors_reg" +
+      "_min_age\030\362\004 \001(\r\022\022\n\nchannel_id\030\t \001(\r\022\022\n\ts" +
+      "ign_type\030\350\t \001(\r\022\020\n\010is_guest\030\r \001(\010\022\024\n\014acc" +
+      "ount_type\030\010 \001(\r\022\026\n\016sub_channel_id\030\006 \001(\r\022" +
+      "\027\n\017cloud_client_ip\030\001 \001(\r\022\017\n\006key_id\030\374\006 \001(" +
+      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

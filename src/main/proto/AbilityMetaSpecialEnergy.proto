@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AbilityMetaSpecialEnergy {
-  float value = 6;
+  float value = 20000;
 }

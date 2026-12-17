@@ -31,13 +31,13 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 10;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 push_tips_id = 8;</code>
+     * <code>uint32 push_tips_id = 1;</code>
      * @return The pushTipsId.
      */
     int getPushTipsId();
@@ -84,10 +84,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp.class, emu.grasscutter.net.proto.PushTipsReadFinishRspOuterClass.PushTipsReadFinishRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
+    public static final int RETCODE_FIELD_NUMBER = 10;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 10;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       return retcode_;
     }
 
-    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 8;
+    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 1;
     private int pushTipsId_ = 0;
     /**
-     * <code>uint32 push_tips_id = 8;</code>
+     * <code>uint32 push_tips_id = 1;</code>
      * @return The pushTipsId.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pushTipsId_ != 0) {
-        output.writeUInt32(8, pushTipsId_);
+        output.writeUInt32(1, pushTipsId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeInt32(10, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
       int size = 0;
       if (pushTipsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, pushTipsId_);
+          .computeUInt32Size(1, pushTipsId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeInt32Size(10, retcode_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 8: {
                 pushTipsId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 88: {
+              } // case 8
+              case 80: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 10;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 10;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -458,7 +458,7 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
 
       private int pushTipsId_ ;
       /**
-       * <code>uint32 push_tips_id = 8;</code>
+       * <code>uint32 push_tips_id = 1;</code>
        * @return The pushTipsId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
         return pushTipsId_;
       }
       /**
-       * <code>uint32 push_tips_id = 8;</code>
+       * <code>uint32 push_tips_id = 1;</code>
        * @param value The pushTipsId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 push_tips_id = 8;</code>
+       * <code>uint32 push_tips_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPushTipsId() {
@@ -554,8 +554,8 @@ public final class PushTipsReadFinishRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033PushTipsReadFinishRsp.proto\">\n\025PushTip" +
-      "sReadFinishRsp\022\017\n\007retcode\030\013 \001(\005\022\024\n\014push_" +
-      "tips_id\030\010 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "sReadFinishRsp\022\017\n\007retcode\030\n \001(\005\022\024\n\014push_" +
+      "tips_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

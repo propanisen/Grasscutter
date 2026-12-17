@@ -31,25 +31,25 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> 
         getCardListList();
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry getCardList(int index);
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     int getCardListCount();
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> 
         getCardListOrBuilderList();
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder getCardListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.UgcLanV5CardRecord._UgcLanV5CardRecord.class, emu.grasscutter.net.proto.UgcLanV5CardRecord._UgcLanV5CardRecord.Builder.class);
     }
 
-    public static final int CARD_LIST_FIELD_NUMBER = 2;
+    public static final int CARD_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> cardList_;
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> getCardListList() {
       return cardList_;
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> 
@@ -116,21 +116,21 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
       return cardList_;
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     @java.lang.Override
     public int getCardListCount() {
       return cardList_.size();
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry getCardList(int index) {
       return cardList_.get(index);
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 2;</code>
+     * <code>repeated .LanV5CardEntry card_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder getCardListOrBuilder(
@@ -153,7 +153,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < cardList_.size(); i++) {
-        output.writeMessage(2, cardList_.get(i));
+        output.writeMessage(5, cardList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 42: {
                 emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.parser(),
@@ -469,7 +469,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
                   cardListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
           emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> cardListBuilder_;
 
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> getCardListList() {
         if (cardListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public int getCardListCount() {
         if (cardListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry getCardList(int index) {
         if (cardListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder setCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry value) {
@@ -545,7 +545,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder setCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder addCardList(emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry value) {
         if (cardListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder addCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry value) {
@@ -588,7 +588,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder addCardList(
           emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder addCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder addAllCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> values) {
@@ -631,7 +631,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder clearCardList() {
         if (cardListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public Builder removeCardList(int index) {
         if (cardListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder getCardListBuilder(
           int index) {
         return internalGetCardListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder getCardListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> 
            getCardListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder addCardListBuilder() {
         return internalGetCardListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder addCardListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
             index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 2;</code>
+       * <code>repeated .LanV5CardEntry card_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder> 
            getCardListBuilderList() {
@@ -788,7 +788,7 @@ public final class UgcLanV5CardRecord extends com.google.protobuf.GeneratedFile 
     java.lang.String[] descriptorData = {
       "\n\031_UgcLanV5CardRecord.proto\032\024LanV5CardEn" +
       "try.proto\"9\n\023_UgcLanV5CardRecord\022\"\n\tcard" +
-      "_list\030\002 \003(\0132\017.LanV5CardEntryB\033\n\031emu.gras" +
+      "_list\030\005 \003(\0132\017.LanV5CardEntryB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

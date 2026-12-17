@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message MKLDDPJAEOL {
-  bool is_open = 7;
-  bool is_finish = 10;
-  uint32 best_score = 14;
-  uint32 level_id = 9;
+  bool is_open = 20000;
+  bool is_finish = 20001;
+  uint32 best_score = 20002;
+  uint32 level_id = 20003;
 }

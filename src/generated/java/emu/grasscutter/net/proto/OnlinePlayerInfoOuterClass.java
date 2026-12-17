@@ -232,19 +232,19 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
     int getAvatarId();
 
     /**
-     * <code>bool BLBGGMBGLKI = 18;</code>
+     * <code>bool BLBGGMBGLKI = 20002;</code>
      * @return The bLBGGMBGLKI.
      */
     boolean getBLBGGMBGLKI();
 
     /**
-     * <code>bool EEHKAIMJJDO = 17;</code>
+     * <code>bool EEHKAIMJJDO = 20003;</code>
      * @return The eEHKAIMJJDO.
      */
     boolean getEEHKAIMJJDO();
 
     /**
-     * <code>bool KOBLEBEGKJJ = 19;</code>
+     * <code>bool KOBLEBEGKJJ = 20004;</code>
      * @return The kOBLEBEGKJJ.
      */
     boolean getKOBLEBEGKJJ();
@@ -773,10 +773,10 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       return avatarId_;
     }
 
-    public static final int BLBGGMBGLKI_FIELD_NUMBER = 18;
+    public static final int BLBGGMBGLKI_FIELD_NUMBER = 20002;
     private boolean bLBGGMBGLKI_ = false;
     /**
-     * <code>bool BLBGGMBGLKI = 18;</code>
+     * <code>bool BLBGGMBGLKI = 20002;</code>
      * @return The bLBGGMBGLKI.
      */
     @java.lang.Override
@@ -784,10 +784,10 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       return bLBGGMBGLKI_;
     }
 
-    public static final int EEHKAIMJJDO_FIELD_NUMBER = 17;
+    public static final int EEHKAIMJJDO_FIELD_NUMBER = 20003;
     private boolean eEHKAIMJJDO_ = false;
     /**
-     * <code>bool EEHKAIMJJDO = 17;</code>
+     * <code>bool EEHKAIMJJDO = 20003;</code>
      * @return The eEHKAIMJJDO.
      */
     @java.lang.Override
@@ -795,10 +795,10 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       return eEHKAIMJJDO_;
     }
 
-    public static final int KOBLEBEGKJJ_FIELD_NUMBER = 19;
+    public static final int KOBLEBEGKJJ_FIELD_NUMBER = 20004;
     private boolean kOBLEBEGKJJ_ = false;
     /**
-     * <code>bool KOBLEBEGKJJ = 19;</code>
+     * <code>bool KOBLEBEGKJJ = 20004;</code>
      * @return The kOBLEBEGKJJ.
      */
     @java.lang.Override
@@ -895,15 +895,6 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       if (platformType_ != emu.grasscutter.net.proto.PlatformTypeOuterClass.PlatformType.PlatformType_EDITOR.getNumber()) {
         output.writeEnum(16, platformType_);
       }
-      if (eEHKAIMJJDO_ != false) {
-        output.writeBool(17, eEHKAIMJJDO_);
-      }
-      if (bLBGGMBGLKI_ != false) {
-        output.writeBool(18, bLBGGMBGLKI_);
-      }
-      if (kOBLEBEGKJJ_ != false) {
-        output.writeBool(19, kOBLEBEGKJJ_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20, getBeyondProfilePicture());
       }
@@ -915,6 +906,15 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       }
       if (TotalFashionValue_ != 0) {
         output.writeUInt32(23, TotalFashionValue_);
+      }
+      if (bLBGGMBGLKI_ != false) {
+        output.writeBool(20002, bLBGGMBGLKI_);
+      }
+      if (eEHKAIMJJDO_ != false) {
+        output.writeBool(20003, eEHKAIMJJDO_);
+      }
+      if (kOBLEBEGKJJ_ != false) {
+        output.writeBool(20004, kOBLEBEGKJJ_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -988,18 +988,6 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(16, platformType_);
       }
-      if (eEHKAIMJJDO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(17, eEHKAIMJJDO_);
-      }
-      if (bLBGGMBGLKI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(18, bLBGGMBGLKI_);
-      }
-      if (kOBLEBEGKJJ_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(19, kOBLEBEGKJJ_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20, getBeyondProfilePicture());
@@ -1020,6 +1008,18 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       if (TotalFashionValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(23, TotalFashionValue_);
+      }
+      if (bLBGGMBGLKI_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, bLBGGMBGLKI_);
+      }
+      if (eEHKAIMJJDO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, eEHKAIMJJDO_);
+      }
+      if (kOBLEBEGKJJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, kOBLEBEGKJJ_);
       }
       return size;
     }
@@ -1703,21 +1703,6 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
                 bitField0_ |= 0x00010000;
                 break;
               } // case 128
-              case 136: {
-                eEHKAIMJJDO_ = input.readBool();
-                bitField0_ |= 0x00080000;
-                break;
-              } // case 136
-              case 144: {
-                bLBGGMBGLKI_ = input.readBool();
-                bitField0_ |= 0x00040000;
-                break;
-              } // case 144
-              case 152: {
-                kOBLEBEGKJJ_ = input.readBool();
-                bitField0_ |= 0x00100000;
-                break;
-              } // case 152
               case 162: {
                 input.readMessage(
                     internalGetBeyondProfilePictureFieldBuilder().getBuilder(),
@@ -1748,6 +1733,21 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
                 bitField0_ |= 0x00004000;
                 break;
               } // case 184
+              case 160016: {
+                bLBGGMBGLKI_ = input.readBool();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 160016
+              case 160024: {
+                eEHKAIMJJDO_ = input.readBool();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 160024
+              case 160032: {
+                kOBLEBEGKJJ_ = input.readBool();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3051,7 +3051,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
 
       private boolean bLBGGMBGLKI_ ;
       /**
-       * <code>bool BLBGGMBGLKI = 18;</code>
+       * <code>bool BLBGGMBGLKI = 20002;</code>
        * @return The bLBGGMBGLKI.
        */
       @java.lang.Override
@@ -3059,7 +3059,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         return bLBGGMBGLKI_;
       }
       /**
-       * <code>bool BLBGGMBGLKI = 18;</code>
+       * <code>bool BLBGGMBGLKI = 20002;</code>
        * @param value The bLBGGMBGLKI to set.
        * @return This builder for chaining.
        */
@@ -3071,7 +3071,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool BLBGGMBGLKI = 18;</code>
+       * <code>bool BLBGGMBGLKI = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearBLBGGMBGLKI() {
@@ -3083,7 +3083,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
 
       private boolean eEHKAIMJJDO_ ;
       /**
-       * <code>bool EEHKAIMJJDO = 17;</code>
+       * <code>bool EEHKAIMJJDO = 20003;</code>
        * @return The eEHKAIMJJDO.
        */
       @java.lang.Override
@@ -3091,7 +3091,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         return eEHKAIMJJDO_;
       }
       /**
-       * <code>bool EEHKAIMJJDO = 17;</code>
+       * <code>bool EEHKAIMJJDO = 20003;</code>
        * @param value The eEHKAIMJJDO to set.
        * @return This builder for chaining.
        */
@@ -3103,7 +3103,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool EEHKAIMJJDO = 17;</code>
+       * <code>bool EEHKAIMJJDO = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearEEHKAIMJJDO() {
@@ -3115,7 +3115,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
 
       private boolean kOBLEBEGKJJ_ ;
       /**
-       * <code>bool KOBLEBEGKJJ = 19;</code>
+       * <code>bool KOBLEBEGKJJ = 20004;</code>
        * @return The kOBLEBEGKJJ.
        */
       @java.lang.Override
@@ -3123,7 +3123,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         return kOBLEBEGKJJ_;
       }
       /**
-       * <code>bool KOBLEBEGKJJ = 19;</code>
+       * <code>bool KOBLEBEGKJJ = 20004;</code>
        * @param value The kOBLEBEGKJJ to set.
        * @return This builder for chaining.
        */
@@ -3135,7 +3135,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool KOBLEBEGKJJ = 19;</code>
+       * <code>bool KOBLEBEGKJJ = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearKOBLEBEGKJJ() {
@@ -3277,7 +3277,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       "\n\026OnlinePlayerInfo.proto\032\023MpSettingType." +
       "proto\032\022PlatformType.proto\032\024ProfilePictur" +
       "e.proto\032\033_BeyondProfilePicture.proto\032\027_B" +
-      "eyondProfileTag.proto\"\202\005\n\020OnlinePlayerIn" +
+      "eyondProfileTag.proto\"\210\005\n\020OnlinePlayerIn" +
       "fo\022\016\n\006psn_id\030\r \001(\t\022\021\n\tsignature\030\013 \001(\t\022\021\n" +
       "\tonline_id\030\010 \001(\t\0227\n\027_beyond_profile_pict" +
       "ure\030\024 \001(\0132\026._BeyondProfilePicture\022\026\n\016_xb" +
@@ -3290,11 +3290,11 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       "l\030\003 \001(\r\022\'\n\017mp_setting_type\030\005 \001(\0162\016.MpSet" +
       "tingType\022\034\n\024_total_fashion_value\030\027 \001(\r\022\013" +
       "\n\003uid\030\001 \001(\r\022$\n\rplatform_type\030\020 \001(\0162\r.Pla" +
-      "tformType\022\021\n\tavatar_id\030\004 \001(\r\022\023\n\013BLBGGMBG" +
-      "LKI\030\022 \001(\010\022\023\n\013EEHKAIMJJDO\030\021 \001(\010\022\023\n\013KOBLEB" +
-      "EGKJJ\030\023 \001(\010\022\037\n\027cur_player_num_in_world\030\006" +
-      " \001(\r\022\024\n\014name_card_id\030\t \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "tformType\022\021\n\tavatar_id\030\004 \001(\r\022\025\n\013BLBGGMBG" +
+      "LKI\030\242\234\001 \001(\010\022\025\n\013EEHKAIMJJDO\030\243\234\001 \001(\010\022\025\n\013KO" +
+      "BLEBEGKJJ\030\244\234\001 \001(\010\022\037\n\027cur_player_num_in_w" +
+      "orld\030\006 \001(\r\022\024\n\014name_card_id\030\t \001(\rB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

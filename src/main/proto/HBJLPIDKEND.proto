@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "JJAAPEINGAC.proto";
 
 message HBJLPIDKEND {
-  JJAAPEINGAC MKKHNCMBLIG = 5;
+  JJAAPEINGAC MKKHNCMBLIG = 20000;
 }

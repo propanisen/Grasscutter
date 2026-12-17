@@ -31,19 +31,19 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 PMLODDINFCO = 1;</code>
+     * <code>int32 PMLODDINFCO = 20000;</code>
      * @return The pMLODDINFCO.
      */
     int getPMLODDINFCO();
 
     /**
-     * <code>uint32 progress = 3;</code>
+     * <code>uint32 progress = 20001;</code>
      * @return The progress.
      */
     int getProgress();
 
     /**
-     * <code>bool is_finished = 2;</code>
+     * <code>bool is_finished = 20002;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
@@ -90,10 +90,10 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HOIHHDKMFIFOuterClass.HOIHHDKMFIF.class, emu.grasscutter.net.proto.HOIHHDKMFIFOuterClass.HOIHHDKMFIF.Builder.class);
     }
 
-    public static final int PMLODDINFCO_FIELD_NUMBER = 1;
+    public static final int PMLODDINFCO_FIELD_NUMBER = 20000;
     private int pMLODDINFCO_ = 0;
     /**
-     * <code>int32 PMLODDINFCO = 1;</code>
+     * <code>int32 PMLODDINFCO = 20000;</code>
      * @return The pMLODDINFCO.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
       return pMLODDINFCO_;
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 3;
+    public static final int PROGRESS_FIELD_NUMBER = 20001;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 3;</code>
+     * <code>uint32 progress = 20001;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
       return progress_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 2;
+    public static final int IS_FINISHED_FIELD_NUMBER = 20002;
     private boolean isFinished_ = false;
     /**
-     * <code>bool is_finished = 2;</code>
+     * <code>bool is_finished = 20002;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pMLODDINFCO_ != 0) {
-        output.writeInt32(1, pMLODDINFCO_);
-      }
-      if (isFinished_ != false) {
-        output.writeBool(2, isFinished_);
+        output.writeInt32(20000, pMLODDINFCO_);
       }
       if (progress_ != 0) {
-        output.writeUInt32(3, progress_);
+        output.writeUInt32(20001, progress_);
+      }
+      if (isFinished_ != false) {
+        output.writeBool(20002, isFinished_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (pMLODDINFCO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, pMLODDINFCO_);
-      }
-      if (isFinished_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isFinished_);
+          .computeInt32Size(20000, pMLODDINFCO_);
       }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, progress_);
+          .computeUInt32Size(20001, progress_);
+      }
+      if (isFinished_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, isFinished_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 pMLODDINFCO_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
-                isFinished_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 24: {
+              } // case 160000
+              case 160008: {
                 progress_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
+              } // case 160008
+              case 160016: {
+                isFinished_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pMLODDINFCO_ ;
       /**
-       * <code>int32 PMLODDINFCO = 1;</code>
+       * <code>int32 PMLODDINFCO = 20000;</code>
        * @return The pMLODDINFCO.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
         return pMLODDINFCO_;
       }
       /**
-       * <code>int32 PMLODDINFCO = 1;</code>
+       * <code>int32 PMLODDINFCO = 20000;</code>
        * @param value The pMLODDINFCO to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 PMLODDINFCO = 1;</code>
+       * <code>int32 PMLODDINFCO = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPMLODDINFCO() {
@@ -499,7 +499,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 3;</code>
+       * <code>uint32 progress = 20001;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
         return progress_;
       }
       /**
-       * <code>uint32 progress = 3;</code>
+       * <code>uint32 progress = 20001;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 progress = 3;</code>
+       * <code>uint32 progress = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -531,7 +531,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 2;</code>
+       * <code>bool is_finished = 20002;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 2;</code>
+       * <code>bool is_finished = 20002;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finished = 2;</code>
+       * <code>bool is_finished = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -626,10 +626,10 @@ public final class HOIHHDKMFIFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HOIHHDKMFIF.proto\"I\n\013HOIHHDKMFIF\022\023\n\013PM" +
-      "LODDINFCO\030\001 \001(\005\022\020\n\010progress\030\003 \001(\r\022\023\n\013is_" +
-      "finished\030\002 \001(\010B\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\021HOIHHDKMFIF.proto\"O\n\013HOIHHDKMFIF\022\025\n\013PM" +
+      "LODDINFCO\030\240\234\001 \001(\005\022\022\n\010progress\030\241\234\001 \001(\r\022\025\n" +
+      "\013is_finished\030\242\234\001 \001(\010B\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

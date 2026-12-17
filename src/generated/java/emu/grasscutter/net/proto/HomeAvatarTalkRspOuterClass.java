@@ -31,22 +31,22 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
      * @return Whether the avatarTalkInfo field is set.
      */
     boolean hasAvatarTalkInfo();
     /**
-     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
      * @return The avatarTalkInfo.
      */
     emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo getAvatarTalkInfo();
     /**
-     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
      */
     emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfoOrBuilder getAvatarTalkInfoOrBuilder();
 
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -94,10 +94,10 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int AVATAR_TALK_INFO_FIELD_NUMBER = 14;
+    public static final int AVATAR_TALK_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo avatarTalkInfo_;
     /**
-     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
      * @return Whether the avatarTalkInfo field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
      * @return The avatarTalkInfo.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
       return avatarTalkInfo_ == null ? emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.getDefaultInstance() : avatarTalkInfo_;
     }
     /**
-     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+     * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfoOrBuilder getAvatarTalkInfoOrBuilder() {
       return avatarTalkInfo_ == null ? emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.getDefaultInstance() : avatarTalkInfo_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 13;
+    public static final int RETCODE_FIELD_NUMBER = 3;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(13, retcode_);
+        output.writeInt32(3, retcode_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getAvatarTalkInfo());
+        output.writeMessage(7, getAvatarTalkInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(13, retcode_);
+          .computeInt32Size(3, retcode_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getAvatarTalkInfo());
+          .computeMessageSize(7, getAvatarTalkInfo());
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 24: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
-              case 114: {
+              } // case 24
+              case 58: {
                 input.readMessage(
                     internalGetAvatarTalkInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo, emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.Builder, emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfoOrBuilder> avatarTalkInfoBuilder_;
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        * @return Whether the avatarTalkInfo field is set.
        */
       public boolean hasAvatarTalkInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        * @return The avatarTalkInfo.
        */
       public emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo getAvatarTalkInfo() {
@@ -493,7 +493,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        */
       public Builder setAvatarTalkInfo(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo value) {
         if (avatarTalkInfoBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        */
       public Builder setAvatarTalkInfo(
           emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        */
       public Builder mergeAvatarTalkInfo(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo value) {
         if (avatarTalkInfoBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        */
       public Builder clearAvatarTalkInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.Builder getAvatarTalkInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         return internalGetAvatarTalkInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfoOrBuilder getAvatarTalkInfoOrBuilder() {
         if (avatarTalkInfoBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 14;</code>
+       * <code>.HomeAvatarTalkFinishInfo avatar_talk_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo, emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.Builder, emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfoOrBuilder> 
@@ -592,7 +592,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 3;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 3;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -689,8 +689,8 @@ public final class HomeAvatarTalkRspOuterClass extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\027HomeAvatarTalkRsp.proto\032\036HomeAvatarTal" +
       "kFinishInfo.proto\"Y\n\021HomeAvatarTalkRsp\0223" +
-      "\n\020avatar_talk_info\030\016 \001(\0132\031.HomeAvatarTal" +
-      "kFinishInfo\022\017\n\007retcode\030\r \001(\005B\033\n\031emu.gras" +
+      "\n\020avatar_talk_info\030\007 \001(\0132\031.HomeAvatarTal" +
+      "kFinishInfo\022\017\n\007retcode\030\003 \001(\005B\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

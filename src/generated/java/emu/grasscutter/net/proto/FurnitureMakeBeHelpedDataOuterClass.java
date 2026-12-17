@@ -31,46 +31,46 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ProfilePicture profile_picture = 8;</code>
+     * <code>.ProfilePicture profile_picture = 15;</code>
      * @return Whether the profilePicture field is set.
      */
     boolean hasProfilePicture();
     /**
-     * <code>.ProfilePicture profile_picture = 8;</code>
+     * <code>.ProfilePicture profile_picture = 15;</code>
      * @return The profilePicture.
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture();
     /**
-     * <code>.ProfilePicture profile_picture = 8;</code>
+     * <code>.ProfilePicture profile_picture = 15;</code>
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
 
     /**
-     * <code>string player_name = 6;</code>
+     * <code>string player_name = 12;</code>
      * @return The playerName.
      */
     java.lang.String getPlayerName();
     /**
-     * <code>string player_name = 6;</code>
+     * <code>string player_name = 12;</code>
      * @return The bytes for playerName.
      */
     com.google.protobuf.ByteString
         getPlayerNameBytes();
 
     /**
-     * <code>uint32 uid = 7;</code>
+     * <code>uint32 uid = 11;</code>
      * @return The uid.
      */
     int getUid();
 
     /**
-     * <code>uint32 icon = 2;</code>
+     * <code>uint32 icon = 1;</code>
      * @return The icon.
      */
     int getIcon();
 
     /**
-     * <code>fixed32 time = 11;</code>
+     * <code>fixed32 time = 14;</code>
      * @return The time.
      */
     int getTime();
@@ -119,10 +119,10 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int PROFILE_PICTURE_FIELD_NUMBER = 8;
+    public static final int PROFILE_PICTURE_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
     /**
-     * <code>.ProfilePicture profile_picture = 8;</code>
+     * <code>.ProfilePicture profile_picture = 15;</code>
      * @return Whether the profilePicture field is set.
      */
     @java.lang.Override
@@ -130,7 +130,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ProfilePicture profile_picture = 8;</code>
+     * <code>.ProfilePicture profile_picture = 15;</code>
      * @return The profilePicture.
      */
     @java.lang.Override
@@ -138,18 +138,18 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
     /**
-     * <code>.ProfilePicture profile_picture = 8;</code>
+     * <code>.ProfilePicture profile_picture = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
 
-    public static final int PLAYER_NAME_FIELD_NUMBER = 6;
+    public static final int PLAYER_NAME_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object playerName_ = "";
     /**
-     * <code>string player_name = 6;</code>
+     * <code>string player_name = 12;</code>
      * @return The playerName.
      */
     @java.lang.Override
@@ -166,7 +166,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       }
     }
     /**
-     * <code>string player_name = 6;</code>
+     * <code>string player_name = 12;</code>
      * @return The bytes for playerName.
      */
     @java.lang.Override
@@ -184,10 +184,10 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       }
     }
 
-    public static final int UID_FIELD_NUMBER = 7;
+    public static final int UID_FIELD_NUMBER = 11;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 7;</code>
+     * <code>uint32 uid = 11;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -195,10 +195,10 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       return uid_;
     }
 
-    public static final int ICON_FIELD_NUMBER = 2;
+    public static final int ICON_FIELD_NUMBER = 1;
     private int icon_ = 0;
     /**
-     * <code>uint32 icon = 2;</code>
+     * <code>uint32 icon = 1;</code>
      * @return The icon.
      */
     @java.lang.Override
@@ -206,10 +206,10 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       return icon_;
     }
 
-    public static final int TIME_FIELD_NUMBER = 11;
+    public static final int TIME_FIELD_NUMBER = 14;
     private int time_ = 0;
     /**
-     * <code>fixed32 time = 11;</code>
+     * <code>fixed32 time = 14;</code>
      * @return The time.
      */
     @java.lang.Override
@@ -232,19 +232,19 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (icon_ != 0) {
-        output.writeUInt32(2, icon_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(playerName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 6, playerName_);
+        output.writeUInt32(1, icon_);
       }
       if (uid_ != 0) {
-        output.writeUInt32(7, uid_);
+        output.writeUInt32(11, uid_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getProfilePicture());
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(playerName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 12, playerName_);
       }
       if (time_ != 0) {
-        output.writeFixed32(11, time_);
+        output.writeFixed32(14, time_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(15, getProfilePicture());
       }
       getUnknownFields().writeTo(output);
     }
@@ -252,22 +252,22 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       int size = 0;
       if (icon_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, icon_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(playerName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, playerName_);
+          .computeUInt32Size(1, icon_);
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, uid_);
+          .computeUInt32Size(11, uid_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getProfilePicture());
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(playerName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, playerName_);
       }
       if (time_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(11, time_);
+          .computeFixed32Size(14, time_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getProfilePicture());
       }
       return size;
     }
@@ -583,33 +583,33 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 icon_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 16
-              case 50: {
-                playerName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 50
-              case 56: {
+              } // case 8
+              case 88: {
                 uid_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 56
-              case 66: {
+              } // case 88
+              case 98: {
+                playerName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 98
+              case 117: {
+                time_ = input.readFixed32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 117
+              case 122: {
                 input.readMessage(
                     internalGetProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
-              case 93: {
-                time_ = input.readFixed32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 93
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -631,14 +631,14 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> profilePictureBuilder_;
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        * @return Whether the profilePicture field is set.
        */
       public boolean hasProfilePicture() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        * @return The profilePicture.
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
@@ -649,7 +649,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        */
       public Builder setProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
@@ -663,7 +663,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        */
       public Builder setProfilePicture(
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder builderForValue) {
@@ -677,7 +677,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        */
       public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
@@ -698,7 +698,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        */
       public Builder clearProfilePicture() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -711,7 +711,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
         bitField0_ |= 0x00000001;
@@ -719,7 +719,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return internalGetProfilePictureFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
         if (profilePictureBuilder_ != null) {
@@ -730,7 +730,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.ProfilePicture profile_picture = 8;</code>
+       * <code>.ProfilePicture profile_picture = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> 
@@ -748,7 +748,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
 
       private java.lang.Object playerName_ = "";
       /**
-       * <code>string player_name = 6;</code>
+       * <code>string player_name = 12;</code>
        * @return The playerName.
        */
       public java.lang.String getPlayerName() {
@@ -764,7 +764,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>string player_name = 6;</code>
+       * <code>string player_name = 12;</code>
        * @return The bytes for playerName.
        */
       public com.google.protobuf.ByteString
@@ -781,7 +781,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>string player_name = 6;</code>
+       * <code>string player_name = 12;</code>
        * @param value The playerName to set.
        * @return This builder for chaining.
        */
@@ -794,7 +794,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>string player_name = 6;</code>
+       * <code>string player_name = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerName() {
@@ -804,7 +804,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>string player_name = 6;</code>
+       * <code>string player_name = 12;</code>
        * @param value The bytes for playerName to set.
        * @return This builder for chaining.
        */
@@ -820,7 +820,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 7;</code>
+       * <code>uint32 uid = 11;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -828,7 +828,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return uid_;
       }
       /**
-       * <code>uint32 uid = 7;</code>
+       * <code>uint32 uid = 11;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -840,7 +840,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 uid = 7;</code>
+       * <code>uint32 uid = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -852,7 +852,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
 
       private int icon_ ;
       /**
-       * <code>uint32 icon = 2;</code>
+       * <code>uint32 icon = 1;</code>
        * @return The icon.
        */
       @java.lang.Override
@@ -860,7 +860,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return icon_;
       }
       /**
-       * <code>uint32 icon = 2;</code>
+       * <code>uint32 icon = 1;</code>
        * @param value The icon to set.
        * @return This builder for chaining.
        */
@@ -872,7 +872,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 icon = 2;</code>
+       * <code>uint32 icon = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIcon() {
@@ -884,7 +884,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
 
       private int time_ ;
       /**
-       * <code>fixed32 time = 11;</code>
+       * <code>fixed32 time = 14;</code>
        * @return The time.
        */
       @java.lang.Override
@@ -892,7 +892,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return time_;
       }
       /**
-       * <code>fixed32 time = 11;</code>
+       * <code>fixed32 time = 14;</code>
        * @param value The time to set.
        * @return This builder for chaining.
        */
@@ -904,7 +904,7 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>fixed32 time = 11;</code>
+       * <code>fixed32 time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearTime() {
@@ -981,9 +981,9 @@ public final class FurnitureMakeBeHelpedDataOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037FurnitureMakeBeHelpedData.proto\032\024Profi" +
       "lePicture.proto\"\203\001\n\031FurnitureMakeBeHelpe" +
-      "dData\022(\n\017profile_picture\030\010 \001(\0132\017.Profile" +
-      "Picture\022\023\n\013player_name\030\006 \001(\t\022\013\n\003uid\030\007 \001(" +
-      "\r\022\014\n\004icon\030\002 \001(\r\022\014\n\004time\030\013 \001(\007B\033\n\031emu.gra" +
+      "dData\022(\n\017profile_picture\030\017 \001(\0132\017.Profile" +
+      "Picture\022\023\n\013player_name\030\014 \001(\t\022\013\n\003uid\030\013 \001(" +
+      "\r\022\014\n\004icon\030\001 \001(\r\022\014\n\004time\030\016 \001(\007B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

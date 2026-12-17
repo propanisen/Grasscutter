@@ -31,33 +31,33 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector focus_forward = 7;</code>
+     * <code>.Vector focus_forward = 14;</code>
      * @return Whether the focusForward field is set.
      */
     boolean hasFocusForward();
     /**
-     * <code>.Vector focus_forward = 7;</code>
+     * <code>.Vector focus_forward = 14;</code>
      * @return The focusForward.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getFocusForward();
     /**
-     * <code>.Vector focus_forward = 7;</code>
+     * <code>.Vector focus_forward = 14;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFocusForwardOrBuilder();
 
     /**
-     * <code>.ForwardType forward_type = 12;</code>
+     * <code>.ForwardType forward_type = 15;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 12;</code>
+     * <code>.ForwardType forward_type = 15;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
 
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 7;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -106,10 +106,10 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
     }
 
     private int bitField0_;
-    public static final int FOCUS_FORWARD_FIELD_NUMBER = 7;
+    public static final int FOCUS_FORWARD_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector focusForward_;
     /**
-     * <code>.Vector focus_forward = 7;</code>
+     * <code>.Vector focus_forward = 14;</code>
      * @return Whether the focusForward field is set.
      */
     @java.lang.Override
@@ -117,7 +117,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector focus_forward = 7;</code>
+     * <code>.Vector focus_forward = 14;</code>
      * @return The focusForward.
      */
     @java.lang.Override
@@ -125,24 +125,24 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
       return focusForward_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : focusForward_;
     }
     /**
-     * <code>.Vector focus_forward = 7;</code>
+     * <code>.Vector focus_forward = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFocusForwardOrBuilder() {
       return focusForward_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : focusForward_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 12;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 15;
     private int forwardType_ = 0;
     /**
-     * <code>.ForwardType forward_type = 12;</code>
+     * <code>.ForwardType forward_type = 15;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     @java.lang.Override public int getForwardTypeValue() {
       return forwardType_;
     }
     /**
-     * <code>.ForwardType forward_type = 12;</code>
+     * <code>.ForwardType forward_type = 15;</code>
      * @return The forwardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
@@ -150,10 +150,10 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
       return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int ENTITY_ID_FIELD_NUMBER = 7;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 7;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -176,13 +176,13 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(3, entityId_);
+        output.writeUInt32(7, entityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(7, getFocusForward());
+        output.writeMessage(14, getFocusForward());
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(12, forwardType_);
+        output.writeEnum(15, forwardType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,15 +190,15 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
       int size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, entityId_);
+          .computeUInt32Size(7, entityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getFocusForward());
+          .computeMessageSize(14, getFocusForward());
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(12, forwardType_);
+          .computeEnumSize(15, forwardType_);
       }
       return size;
     }
@@ -489,23 +489,23 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 56: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
-              case 58: {
+              } // case 56
+              case 114: {
                 input.readMessage(
                     internalGetFocusForwardFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 58
-              case 96: {
+              } // case 114
+              case 120: {
                 forwardType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,14 +527,14 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> focusForwardBuilder_;
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        * @return Whether the focusForward field is set.
        */
       public boolean hasFocusForward() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        * @return The focusForward.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getFocusForward() {
@@ -545,7 +545,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        */
       public Builder setFocusForward(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (focusForwardBuilder_ == null) {
@@ -559,7 +559,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        */
       public Builder setFocusForward(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -573,7 +573,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        */
       public Builder mergeFocusForward(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (focusForwardBuilder_ == null) {
@@ -594,7 +594,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        */
       public Builder clearFocusForward() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -607,7 +607,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getFocusForwardBuilder() {
         bitField0_ |= 0x00000001;
@@ -615,7 +615,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return internalGetFocusForwardFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFocusForwardOrBuilder() {
         if (focusForwardBuilder_ != null) {
@@ -626,7 +626,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.Vector focus_forward = 7;</code>
+       * <code>.Vector focus_forward = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -644,14 +644,14 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
 
       private int forwardType_ = 0;
       /**
-       * <code>.ForwardType forward_type = 12;</code>
+       * <code>.ForwardType forward_type = 15;</code>
        * @return The enum numeric value on the wire for forwardType.
        */
       @java.lang.Override public int getForwardTypeValue() {
         return forwardType_;
       }
       /**
-       * <code>.ForwardType forward_type = 12;</code>
+       * <code>.ForwardType forward_type = 15;</code>
        * @param value The enum numeric value on the wire for forwardType to set.
        * @return This builder for chaining.
        */
@@ -662,7 +662,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 12;</code>
+       * <code>.ForwardType forward_type = 15;</code>
        * @return The forwardType.
        */
       @java.lang.Override
@@ -671,7 +671,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForwardType forward_type = 12;</code>
+       * <code>.ForwardType forward_type = 15;</code>
        * @param value The forwardType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -684,7 +684,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 12;</code>
+       * <code>.ForwardType forward_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearForwardType() {
@@ -696,7 +696,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 7;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -704,7 +704,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 7;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -716,7 +716,7 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -793,9 +793,9 @@ public final class EvtAvatarUpdateFocusNotifyOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n EvtAvatarUpdateFocusNotify.proto\032\021Forw" +
       "ardType.proto\032\014Vector.proto\"s\n\032EvtAvatar" +
-      "UpdateFocusNotify\022\036\n\rfocus_forward\030\007 \001(\013" +
-      "2\007.Vector\022\"\n\014forward_type\030\014 \001(\0162\014.Forwar" +
-      "dType\022\021\n\tentity_id\030\003 \001(\rB\033\n\031emu.grasscut" +
+      "UpdateFocusNotify\022\036\n\rfocus_forward\030\016 \001(\013" +
+      "2\007.Vector\022\"\n\014forward_type\030\017 \001(\0162\014.Forwar" +
+      "dType\022\021\n\tentity_id\030\007 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

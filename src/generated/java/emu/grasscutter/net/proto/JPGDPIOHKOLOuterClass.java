@@ -31,25 +31,25 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_finish = 10;</code>
+     * <code>bool is_finish = 20000;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 8;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 20002;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint64 ugc_guid = 2;</code>
+     * <code>uint64 ugc_guid = 20003;</code>
      * @return The ugcGuid.
      */
     long getUgcGuid();
@@ -96,10 +96,10 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.JPGDPIOHKOLOuterClass.JPGDPIOHKOL.class, emu.grasscutter.net.proto.JPGDPIOHKOLOuterClass.JPGDPIOHKOL.Builder.class);
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 10;
+    public static final int IS_FINISH_FIELD_NUMBER = 20000;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 10;</code>
+     * <code>bool is_finish = 20000;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 8;
+    public static final int IS_OPEN_FIELD_NUMBER = 20001;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 8;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 9;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20002;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 20002;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int UGC_GUID_FIELD_NUMBER = 2;
+    public static final int UGC_GUID_FIELD_NUMBER = 20003;
     private long ugcGuid_ = 0L;
     /**
-     * <code>uint64 ugc_guid = 2;</code>
+     * <code>uint64 ugc_guid = 20003;</code>
      * @return The ugcGuid.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (ugcGuid_ != 0L) {
-        output.writeUInt64(2, ugcGuid_);
+      if (isFinish_ != false) {
+        output.writeBool(20000, isFinish_);
       }
       if (isOpen_ != false) {
-        output.writeBool(8, isOpen_);
+        output.writeBool(20001, isOpen_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(9, levelId_);
+        output.writeUInt32(20002, levelId_);
       }
-      if (isFinish_ != false) {
-        output.writeBool(10, isFinish_);
+      if (ugcGuid_ != 0L) {
+        output.writeUInt64(20003, ugcGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ugcGuid_ != 0L) {
+      if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, ugcGuid_);
+          .computeBoolSize(20000, isFinish_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isOpen_);
+          .computeBoolSize(20001, isOpen_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, levelId_);
+          .computeUInt32Size(20002, levelId_);
       }
-      if (isFinish_ != false) {
+      if (ugcGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isFinish_);
+          .computeUInt64Size(20003, ugcGuid_);
       }
       return size;
     }
@@ -470,26 +470,26 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                ugcGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 64: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 72: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 80: {
+              case 160000: {
                 isFinish_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 160000
+              case 160008: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                ugcGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -509,7 +509,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 10;</code>
+       * <code>bool is_finish = 20000;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -517,7 +517,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 10;</code>
+       * <code>bool is_finish = 20000;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -529,7 +529,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 10;</code>
+       * <code>bool is_finish = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -541,7 +541,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 20001;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -549,7 +549,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 20001;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -561,7 +561,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -573,7 +573,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -581,7 +581,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -593,7 +593,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -605,7 +605,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private long ugcGuid_ ;
       /**
-       * <code>uint64 ugc_guid = 2;</code>
+       * <code>uint64 ugc_guid = 20003;</code>
        * @return The ugcGuid.
        */
       @java.lang.Override
@@ -613,7 +613,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return ugcGuid_;
       }
       /**
-       * <code>uint64 ugc_guid = 2;</code>
+       * <code>uint64 ugc_guid = 20003;</code>
        * @param value The ugcGuid to set.
        * @return This builder for chaining.
        */
@@ -625,7 +625,7 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 ugc_guid = 2;</code>
+       * <code>uint64 ugc_guid = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcGuid() {
@@ -700,10 +700,10 @@ public final class JPGDPIOHKOLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021JPGDPIOHKOL.proto\"U\n\013JPGDPIOHKOL\022\021\n\tis" +
-      "_finish\030\n \001(\010\022\017\n\007is_open\030\010 \001(\010\022\020\n\010level_" +
-      "id\030\t \001(\r\022\020\n\010ugc_guid\030\002 \001(\004B\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n\021JPGDPIOHKOL.proto\"]\n\013JPGDPIOHKOL\022\023\n\tis" +
+      "_finish\030\240\234\001 \001(\010\022\021\n\007is_open\030\241\234\001 \001(\010\022\022\n\010le" +
+      "vel_id\030\242\234\001 \001(\r\022\022\n\010ugc_guid\030\243\234\001 \001(\004B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

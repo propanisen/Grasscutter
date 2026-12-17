@@ -31,44 +31,44 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 guid = 8;</code>
+     * <code>uint32 guid = 9;</code>
      * @return The guid.
      */
     int getGuid();
 
     /**
-     * <code>.Vector spawn_pos = 9;</code>
+     * <code>.Vector spawn_pos = 10;</code>
      * @return Whether the spawnPos field is set.
      */
     boolean hasSpawnPos();
     /**
-     * <code>.Vector spawn_pos = 9;</code>
+     * <code>.Vector spawn_pos = 10;</code>
      * @return The spawnPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos();
     /**
-     * <code>.Vector spawn_pos = 9;</code>
+     * <code>.Vector spawn_pos = 10;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder();
 
     /**
-     * <code>int32 KEOOGELLBMP = 10;</code>
+     * <code>int32 KEOOGELLBMP = 8;</code>
      * @return The kEOOGELLBMP.
      */
     int getKEOOGELLBMP();
 
     /**
-     * <code>.Vector spawn_rot = 12;</code>
+     * <code>.Vector spawn_rot = 2;</code>
      * @return Whether the spawnRot field is set.
      */
     boolean hasSpawnRot();
     /**
-     * <code>.Vector spawn_rot = 12;</code>
+     * <code>.Vector spawn_rot = 2;</code>
      * @return The spawnRot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnRot();
     /**
-     * <code>.Vector spawn_rot = 12;</code>
+     * <code>.Vector spawn_rot = 2;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder();
 
@@ -125,10 +125,10 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int GUID_FIELD_NUMBER = 8;
+    public static final int GUID_FIELD_NUMBER = 9;
     private int guid_ = 0;
     /**
-     * <code>uint32 guid = 8;</code>
+     * <code>uint32 guid = 9;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -136,10 +136,10 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       return guid_;
     }
 
-    public static final int SPAWN_POS_FIELD_NUMBER = 9;
+    public static final int SPAWN_POS_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
     /**
-     * <code>.Vector spawn_pos = 9;</code>
+     * <code>.Vector spawn_pos = 10;</code>
      * @return Whether the spawnPos field is set.
      */
     @java.lang.Override
@@ -147,7 +147,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector spawn_pos = 9;</code>
+     * <code>.Vector spawn_pos = 10;</code>
      * @return The spawnPos.
      */
     @java.lang.Override
@@ -155,17 +155,17 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
     }
     /**
-     * <code>.Vector spawn_pos = 9;</code>
+     * <code>.Vector spawn_pos = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
       return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
     }
 
-    public static final int KEOOGELLBMP_FIELD_NUMBER = 10;
+    public static final int KEOOGELLBMP_FIELD_NUMBER = 8;
     private int kEOOGELLBMP_ = 0;
     /**
-     * <code>int32 KEOOGELLBMP = 10;</code>
+     * <code>int32 KEOOGELLBMP = 8;</code>
      * @return The kEOOGELLBMP.
      */
     @java.lang.Override
@@ -173,10 +173,10 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       return kEOOGELLBMP_;
     }
 
-    public static final int SPAWN_ROT_FIELD_NUMBER = 12;
+    public static final int SPAWN_ROT_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnRot_;
     /**
-     * <code>.Vector spawn_rot = 12;</code>
+     * <code>.Vector spawn_rot = 2;</code>
      * @return Whether the spawnRot field is set.
      */
     @java.lang.Override
@@ -184,7 +184,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector spawn_rot = 12;</code>
+     * <code>.Vector spawn_rot = 2;</code>
      * @return The spawnRot.
      */
     @java.lang.Override
@@ -192,7 +192,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       return spawnRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnRot_;
     }
     /**
-     * <code>.Vector spawn_rot = 12;</code>
+     * <code>.Vector spawn_rot = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder() {
@@ -224,17 +224,17 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (guid_ != 0) {
-        output.writeUInt32(8, guid_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getSpawnPos());
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(2, getSpawnRot());
       }
       if (kEOOGELLBMP_ != 0) {
-        output.writeInt32(10, kEOOGELLBMP_);
+        output.writeInt32(8, kEOOGELLBMP_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(12, getSpawnRot());
+      if (guid_ != 0) {
+        output.writeUInt32(9, guid_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(10, getSpawnPos());
       }
       if (hJEBFPAOPEH_ != 0) {
         output.writeUInt32(14, hJEBFPAOPEH_);
@@ -243,21 +243,21 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (guid_ != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, guid_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getSpawnPos());
+          .computeMessageSize(2, getSpawnRot());
       }
       if (kEOOGELLBMP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, kEOOGELLBMP_);
+          .computeInt32Size(8, kEOOGELLBMP_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (guid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getSpawnRot());
+          .computeUInt32Size(9, guid_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getSpawnPos());
       }
       if (hJEBFPAOPEH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -592,30 +592,30 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 64: {
-                guid_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 64
-              case 74: {
-                input.readMessage(
-                    internalGetSpawnPosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 74
-              case 80: {
-                kEOOGELLBMP_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 80
-              case 98: {
+              case 18: {
                 input.readMessage(
                     internalGetSpawnRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 98
+              } // case 18
+              case 64: {
+                kEOOGELLBMP_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 72: {
+                guid_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 72
+              case 82: {
+                input.readMessage(
+                    internalGetSpawnPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 82
               case 112: {
                 hJEBFPAOPEH_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -640,7 +640,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int guid_ ;
       /**
-       * <code>uint32 guid = 8;</code>
+       * <code>uint32 guid = 9;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -648,7 +648,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return guid_;
       }
       /**
-       * <code>uint32 guid = 8;</code>
+       * <code>uint32 guid = 9;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -660,7 +660,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 guid = 8;</code>
+       * <code>uint32 guid = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -674,14 +674,14 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> spawnPosBuilder_;
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        * @return Whether the spawnPos field is set.
        */
       public boolean hasSpawnPos() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        * @return The spawnPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
@@ -692,7 +692,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        */
       public Builder setSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnPosBuilder_ == null) {
@@ -706,7 +706,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        */
       public Builder setSpawnPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -720,7 +720,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        */
       public Builder mergeSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnPosBuilder_ == null) {
@@ -741,7 +741,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        */
       public Builder clearSpawnPos() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -754,7 +754,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSpawnPosBuilder() {
         bitField0_ |= 0x00000002;
@@ -762,7 +762,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetSpawnPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
         if (spawnPosBuilder_ != null) {
@@ -773,7 +773,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector spawn_pos = 9;</code>
+       * <code>.Vector spawn_pos = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -791,7 +791,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kEOOGELLBMP_ ;
       /**
-       * <code>int32 KEOOGELLBMP = 10;</code>
+       * <code>int32 KEOOGELLBMP = 8;</code>
        * @return The kEOOGELLBMP.
        */
       @java.lang.Override
@@ -799,7 +799,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return kEOOGELLBMP_;
       }
       /**
-       * <code>int32 KEOOGELLBMP = 10;</code>
+       * <code>int32 KEOOGELLBMP = 8;</code>
        * @param value The kEOOGELLBMP to set.
        * @return This builder for chaining.
        */
@@ -811,7 +811,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 KEOOGELLBMP = 10;</code>
+       * <code>int32 KEOOGELLBMP = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearKEOOGELLBMP() {
@@ -825,14 +825,14 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> spawnRotBuilder_;
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        * @return Whether the spawnRot field is set.
        */
       public boolean hasSpawnRot() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        * @return The spawnRot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnRot() {
@@ -843,7 +843,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        */
       public Builder setSpawnRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnRotBuilder_ == null) {
@@ -857,7 +857,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        */
       public Builder setSpawnRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -871,7 +871,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        */
       public Builder mergeSpawnRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnRotBuilder_ == null) {
@@ -892,7 +892,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        */
       public Builder clearSpawnRot() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -905,7 +905,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSpawnRotBuilder() {
         bitField0_ |= 0x00000008;
@@ -913,7 +913,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetSpawnRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder() {
         if (spawnRotBuilder_ != null) {
@@ -924,7 +924,7 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector spawn_rot = 12;</code>
+       * <code>.Vector spawn_rot = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1038,9 +1038,9 @@ public final class HFLHAECFNGCOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021HFLHAECFNGC.proto\032\014Vector.proto\"}\n\013HFL" +
-      "HAECFNGC\022\014\n\004guid\030\010 \001(\r\022\032\n\tspawn_pos\030\t \001(" +
-      "\0132\007.Vector\022\023\n\013KEOOGELLBMP\030\n \001(\005\022\032\n\tspawn" +
-      "_rot\030\014 \001(\0132\007.Vector\022\023\n\013HJEBFPAOPEH\030\016 \001(\r" +
+      "HAECFNGC\022\014\n\004guid\030\t \001(\r\022\032\n\tspawn_pos\030\n \001(" +
+      "\0132\007.Vector\022\023\n\013KEOOGELLBMP\030\010 \001(\005\022\032\n\tspawn" +
+      "_rot\030\002 \001(\0132\007.Vector\022\023\n\013HJEBFPAOPEH\030\016 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -10,13 +10,13 @@ message GadgetInteractReq {
   bool IKMNHOHNBKJ = 20001;
   bool LPCDPGNKGFL = 20002;
   bool IKDIFBEOEKM = 20003;
-  bool AJDBEGMCGKD = 8;
+  bool AJDBEGMCGKD = 20004;
   bool HDJABIODGCI = 20005;
-  InterOpType op_type = 5;
-  uint32 EBEELPIEKEL = 1;
-  ResinCostType resin_cost_type = 6;
-  uint32 gadget_id = 7;
-  uint32 ALLPOOBNNPH = 15;
+  InterOpType op_type = 15;
+  uint32 EBEELPIEKEL = 4;
+  ResinCostType resin_cost_type = 13;
+  uint32 gadget_id = 8;
+  uint32 ALLPOOBNNPH = 10;
   uint32 gadget_entity_id = 11;
-  uint32 CJIPKAIPCIB = 12;
+  uint32 CJIPKAIPCIB = 3;
 }

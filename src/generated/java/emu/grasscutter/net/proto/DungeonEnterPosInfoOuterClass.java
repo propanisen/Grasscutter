@@ -31,13 +31,13 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 10;</code>
+     * <code>uint32 point_id = 14;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 quest_id = 12;</code>
+     * <code>uint32 quest_id = 7;</code>
      * @return The questId.
      */
     int getQuestId();
@@ -84,10 +84,10 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.class, emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 10;
+    public static final int POINT_ID_FIELD_NUMBER = 14;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 10;</code>
+     * <code>uint32 point_id = 14;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
       return pointId_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 12;
+    public static final int QUEST_ID_FIELD_NUMBER = 7;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 12;</code>
+     * <code>uint32 quest_id = 7;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pointId_ != 0) {
-        output.writeUInt32(10, pointId_);
-      }
       if (questId_ != 0) {
-        output.writeUInt32(12, questId_);
+        output.writeUInt32(7, questId_);
+      }
+      if (pointId_ != 0) {
+        output.writeUInt32(14, pointId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (pointId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, pointId_);
-      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, questId_);
+          .computeUInt32Size(7, questId_);
+      }
+      if (pointId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, pointId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 80: {
-                pointId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 80
-              case 96: {
+              case 56: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 56
+              case 112: {
+                pointId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 10;</code>
+       * <code>uint32 point_id = 14;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 10;</code>
+       * <code>uint32 point_id = 14;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 point_id = 10;</code>
+       * <code>uint32 point_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -458,7 +458,7 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 12;</code>
+       * <code>uint32 quest_id = 7;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 12;</code>
+       * <code>uint32 quest_id = 7;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 quest_id = 12;</code>
+       * <code>uint32 quest_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -554,8 +554,8 @@ public final class DungeonEnterPosInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031DungeonEnterPosInfo.proto\"9\n\023DungeonEn" +
-      "terPosInfo\022\020\n\010point_id\030\n \001(\r\022\020\n\010quest_id" +
-      "\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "terPosInfo\022\020\n\010point_id\030\016 \001(\r\022\020\n\010quest_id" +
+      "\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,35 +31,35 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string IEPFOMHBIPL = 8;</code>
+     * <code>string IEPFOMHBIPL = 12;</code>
      * @return The iEPFOMHBIPL.
      */
     java.lang.String getIEPFOMHBIPL();
     /**
-     * <code>string IEPFOMHBIPL = 8;</code>
+     * <code>string IEPFOMHBIPL = 12;</code>
      * @return The bytes for iEPFOMHBIPL.
      */
     com.google.protobuf.ByteString
         getIEPFOMHBIPLBytes();
 
     /**
-     * <code>uint32 bgm_id = 9;</code>
+     * <code>uint32 bgm_id = 2;</code>
      * @return The bgmId.
      */
     int getBgmId();
 
     /**
-     * <code>repeated uint32 tag_list = 13;</code>
+     * <code>repeated uint32 tag_list = 15;</code>
      * @return A list containing the tagList.
      */
     java.util.List<java.lang.Integer> getTagListList();
     /**
-     * <code>repeated uint32 tag_list = 13;</code>
+     * <code>repeated uint32 tag_list = 15;</code>
      * @return The count of tagList.
      */
     int getTagListCount();
     /**
-     * <code>repeated uint32 tag_list = 13;</code>
+     * <code>repeated uint32 tag_list = 15;</code>
      * @param index The index of the element to return.
      * @return The tagList at the given index.
      */
@@ -113,11 +113,11 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LLIKHFLIDBEOuterClass.LLIKHFLIDBE.class, emu.grasscutter.net.proto.LLIKHFLIDBEOuterClass.LLIKHFLIDBE.Builder.class);
     }
 
-    public static final int IEPFOMHBIPL_FIELD_NUMBER = 8;
+    public static final int IEPFOMHBIPL_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object iEPFOMHBIPL_ = "";
     /**
-     * <code>string IEPFOMHBIPL = 8;</code>
+     * <code>string IEPFOMHBIPL = 12;</code>
      * @return The iEPFOMHBIPL.
      */
     @java.lang.Override
@@ -134,7 +134,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string IEPFOMHBIPL = 8;</code>
+     * <code>string IEPFOMHBIPL = 12;</code>
      * @return The bytes for iEPFOMHBIPL.
      */
     @java.lang.Override
@@ -152,10 +152,10 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int BGM_ID_FIELD_NUMBER = 9;
+    public static final int BGM_ID_FIELD_NUMBER = 2;
     private int bgmId_ = 0;
     /**
-     * <code>uint32 bgm_id = 9;</code>
+     * <code>uint32 bgm_id = 2;</code>
      * @return The bgmId.
      */
     @java.lang.Override
@@ -163,12 +163,12 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
       return bgmId_;
     }
 
-    public static final int TAG_LIST_FIELD_NUMBER = 13;
+    public static final int TAG_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList tagList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 tag_list = 13;</code>
+     * <code>repeated uint32 tag_list = 15;</code>
      * @return A list containing the tagList.
      */
     @java.lang.Override
@@ -177,14 +177,14 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
       return tagList_;
     }
     /**
-     * <code>repeated uint32 tag_list = 13;</code>
+     * <code>repeated uint32 tag_list = 15;</code>
      * @return The count of tagList.
      */
     public int getTagListCount() {
       return tagList_.size();
     }
     /**
-     * <code>repeated uint32 tag_list = 13;</code>
+     * <code>repeated uint32 tag_list = 15;</code>
      * @param index The index of the element to return.
      * @return The tagList at the given index.
      */
@@ -208,14 +208,14 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iEPFOMHBIPL_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, iEPFOMHBIPL_);
-      }
       if (bgmId_ != 0) {
-        output.writeUInt32(9, bgmId_);
+        output.writeUInt32(2, bgmId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iEPFOMHBIPL_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 12, iEPFOMHBIPL_);
       }
       if (getTagListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(tagListMemoizedSerializedSize);
       }
       for (int i = 0; i < tagList_.size(); i++) {
@@ -225,12 +225,12 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iEPFOMHBIPL_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, iEPFOMHBIPL_);
-      }
       if (bgmId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, bgmId_);
+          .computeUInt32Size(2, bgmId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iEPFOMHBIPL_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, iEPFOMHBIPL_);
       }
       {
         int dataSize = 0;
@@ -533,23 +533,23 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 66: {
-                iEPFOMHBIPL_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 66
-              case 72: {
+              case 16: {
                 bgmId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 104: {
+              } // case 16
+              case 98: {
+                iEPFOMHBIPL_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 98
+              case 120: {
                 int v = input.readUInt32();
                 ensureTagListIsMutable();
                 tagList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureTagListIsMutable();
@@ -558,7 +558,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -578,7 +578,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object iEPFOMHBIPL_ = "";
       /**
-       * <code>string IEPFOMHBIPL = 8;</code>
+       * <code>string IEPFOMHBIPL = 12;</code>
        * @return The iEPFOMHBIPL.
        */
       public java.lang.String getIEPFOMHBIPL() {
@@ -594,7 +594,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string IEPFOMHBIPL = 8;</code>
+       * <code>string IEPFOMHBIPL = 12;</code>
        * @return The bytes for iEPFOMHBIPL.
        */
       public com.google.protobuf.ByteString
@@ -611,7 +611,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string IEPFOMHBIPL = 8;</code>
+       * <code>string IEPFOMHBIPL = 12;</code>
        * @param value The iEPFOMHBIPL to set.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string IEPFOMHBIPL = 8;</code>
+       * <code>string IEPFOMHBIPL = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIEPFOMHBIPL() {
@@ -634,7 +634,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string IEPFOMHBIPL = 8;</code>
+       * <code>string IEPFOMHBIPL = 12;</code>
        * @param value The bytes for iEPFOMHBIPL to set.
        * @return This builder for chaining.
        */
@@ -650,7 +650,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bgmId_ ;
       /**
-       * <code>uint32 bgm_id = 9;</code>
+       * <code>uint32 bgm_id = 2;</code>
        * @return The bgmId.
        */
       @java.lang.Override
@@ -658,7 +658,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return bgmId_;
       }
       /**
-       * <code>uint32 bgm_id = 9;</code>
+       * <code>uint32 bgm_id = 2;</code>
        * @param value The bgmId to set.
        * @return This builder for chaining.
        */
@@ -670,7 +670,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 bgm_id = 9;</code>
+       * <code>uint32 bgm_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearBgmId() {
@@ -688,7 +688,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 tag_list = 13;</code>
+       * <code>repeated uint32 tag_list = 15;</code>
        * @return A list containing the tagList.
        */
       public java.util.List<java.lang.Integer>
@@ -697,14 +697,14 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return tagList_;
       }
       /**
-       * <code>repeated uint32 tag_list = 13;</code>
+       * <code>repeated uint32 tag_list = 15;</code>
        * @return The count of tagList.
        */
       public int getTagListCount() {
         return tagList_.size();
       }
       /**
-       * <code>repeated uint32 tag_list = 13;</code>
+       * <code>repeated uint32 tag_list = 15;</code>
        * @param index The index of the element to return.
        * @return The tagList at the given index.
        */
@@ -712,7 +712,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return tagList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 tag_list = 13;</code>
+       * <code>repeated uint32 tag_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The tagList to set.
        * @return This builder for chaining.
@@ -727,7 +727,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 13;</code>
+       * <code>repeated uint32 tag_list = 15;</code>
        * @param value The tagList to add.
        * @return This builder for chaining.
        */
@@ -740,7 +740,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 13;</code>
+       * <code>repeated uint32 tag_list = 15;</code>
        * @param values The tagList to add.
        * @return This builder for chaining.
        */
@@ -754,7 +754,7 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 13;</code>
+       * <code>repeated uint32 tag_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
@@ -830,8 +830,8 @@ public final class LLIKHFLIDBEOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021LLIKHFLIDBE.proto\"D\n\013LLIKHFLIDBE\022\023\n\013IE" +
-      "PFOMHBIPL\030\010 \001(\t\022\016\n\006bgm_id\030\t \001(\r\022\020\n\010tag_l" +
-      "ist\030\r \003(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "PFOMHBIPL\030\014 \001(\t\022\016\n\006bgm_id\030\002 \001(\r\022\020\n\010tag_l" +
+      "ist\030\017 \003(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

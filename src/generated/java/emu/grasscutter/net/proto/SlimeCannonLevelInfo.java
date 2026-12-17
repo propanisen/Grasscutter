@@ -31,43 +31,43 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 _max_combo_num = 9;</code>
+     * <code>uint32 _max_combo_num = 4;</code>
      * @return The maxComboNum.
      */
     int getMaxComboNum();
 
     /**
-     * <code>bool is_finish = 13;</code>
+     * <code>bool is_finish = 3;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 8;</code>
+     * <code>bool is_open = 1;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 score = 14;</code>
+     * <code>uint32 score = 9;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 _max_wave = 15;</code>
+     * <code>uint32 _max_wave = 11;</code>
      * @return The maxWave.
      */
     int getMaxWave();
 
     /**
-     * <code>uint32 use_time = 1;</code>
+     * <code>uint32 use_time = 5;</code>
      * @return The useTime.
      */
     int getUseTime();
@@ -114,10 +114,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.class, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
+    public static final int LEVEL_ID_FIELD_NUMBER = 15;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -125,10 +125,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
       return levelId_;
     }
 
-    public static final int _MAX_COMBO_NUM_FIELD_NUMBER = 9;
+    public static final int _MAX_COMBO_NUM_FIELD_NUMBER = 4;
     private int MaxComboNum_ = 0;
     /**
-     * <code>uint32 _max_combo_num = 9;</code>
+     * <code>uint32 _max_combo_num = 4;</code>
      * @return The maxComboNum.
      */
     @java.lang.Override
@@ -136,10 +136,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
       return MaxComboNum_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 13;
+    public static final int IS_FINISH_FIELD_NUMBER = 3;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 13;</code>
+     * <code>bool is_finish = 3;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -147,10 +147,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 8;
+    public static final int IS_OPEN_FIELD_NUMBER = 1;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 8;</code>
+     * <code>bool is_open = 1;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -158,10 +158,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
       return isOpen_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 14;
+    public static final int SCORE_FIELD_NUMBER = 9;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 14;</code>
+     * <code>uint32 score = 9;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -169,10 +169,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
       return score_;
     }
 
-    public static final int _MAX_WAVE_FIELD_NUMBER = 15;
+    public static final int _MAX_WAVE_FIELD_NUMBER = 11;
     private int MaxWave_ = 0;
     /**
-     * <code>uint32 _max_wave = 15;</code>
+     * <code>uint32 _max_wave = 11;</code>
      * @return The maxWave.
      */
     @java.lang.Override
@@ -180,10 +180,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
       return MaxWave_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 1;
+    public static final int USE_TIME_FIELD_NUMBER = 5;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 1;</code>
+     * <code>uint32 use_time = 5;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -205,58 +205,58 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (useTime_ != 0) {
-        output.writeUInt32(1, useTime_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
-      }
       if (isOpen_ != false) {
-        output.writeBool(8, isOpen_);
-      }
-      if (MaxComboNum_ != 0) {
-        output.writeUInt32(9, MaxComboNum_);
+        output.writeBool(1, isOpen_);
       }
       if (isFinish_ != false) {
-        output.writeBool(13, isFinish_);
+        output.writeBool(3, isFinish_);
+      }
+      if (MaxComboNum_ != 0) {
+        output.writeUInt32(4, MaxComboNum_);
+      }
+      if (useTime_ != 0) {
+        output.writeUInt32(5, useTime_);
       }
       if (score_ != 0) {
-        output.writeUInt32(14, score_);
+        output.writeUInt32(9, score_);
       }
       if (MaxWave_ != 0) {
-        output.writeUInt32(15, MaxWave_);
+        output.writeUInt32(11, MaxWave_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(15, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (useTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, useTime_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
-      }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isOpen_);
-      }
-      if (MaxComboNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, MaxComboNum_);
+          .computeBoolSize(1, isOpen_);
       }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isFinish_);
+          .computeBoolSize(3, isFinish_);
+      }
+      if (MaxComboNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, MaxComboNum_);
+      }
+      if (useTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, useTime_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, score_);
+          .computeUInt32Size(9, score_);
       }
       if (MaxWave_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, MaxWave_);
+          .computeUInt32Size(11, MaxWave_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, levelId_);
       }
       return size;
     }
@@ -575,38 +575,38 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
                 done = true;
                 break;
               case 8: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 8
-              case 48: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 48
-              case 64: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 64
-              case 72: {
-                MaxComboNum_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 104: {
+              } // case 8
+              case 24: {
                 isFinish_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
-              case 112: {
+              } // case 24
+              case 32: {
+                MaxComboNum_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 40: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 40
+              case 72: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 112
-              case 120: {
+              } // case 72
+              case 88: {
                 MaxWave_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
+                break;
+              } // case 88
+              case 120: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 120
               default: {
@@ -628,7 +628,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -636,7 +636,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -648,7 +648,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -660,7 +660,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
 
       private int MaxComboNum_ ;
       /**
-       * <code>uint32 _max_combo_num = 9;</code>
+       * <code>uint32 _max_combo_num = 4;</code>
        * @return The maxComboNum.
        */
       @java.lang.Override
@@ -668,7 +668,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return MaxComboNum_;
       }
       /**
-       * <code>uint32 _max_combo_num = 9;</code>
+       * <code>uint32 _max_combo_num = 4;</code>
        * @param value The maxComboNum to set.
        * @return This builder for chaining.
        */
@@ -680,7 +680,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 _max_combo_num = 9;</code>
+       * <code>uint32 _max_combo_num = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxComboNum() {
@@ -692,7 +692,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 13;</code>
+       * <code>bool is_finish = 3;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -700,7 +700,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 13;</code>
+       * <code>bool is_finish = 3;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -712,7 +712,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool is_finish = 13;</code>
+       * <code>bool is_finish = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -724,7 +724,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 1;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -732,7 +732,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 1;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -744,7 +744,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -756,7 +756,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
 
       private int score_ ;
       /**
-       * <code>uint32 score = 14;</code>
+       * <code>uint32 score = 9;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -764,7 +764,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return score_;
       }
       /**
-       * <code>uint32 score = 14;</code>
+       * <code>uint32 score = 9;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -776,7 +776,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 score = 14;</code>
+       * <code>uint32 score = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -788,7 +788,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
 
       private int MaxWave_ ;
       /**
-       * <code>uint32 _max_wave = 15;</code>
+       * <code>uint32 _max_wave = 11;</code>
        * @return The maxWave.
        */
       @java.lang.Override
@@ -796,7 +796,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return MaxWave_;
       }
       /**
-       * <code>uint32 _max_wave = 15;</code>
+       * <code>uint32 _max_wave = 11;</code>
        * @param value The maxWave to set.
        * @return This builder for chaining.
        */
@@ -808,7 +808,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 _max_wave = 15;</code>
+       * <code>uint32 _max_wave = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxWave() {
@@ -820,7 +820,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 1;</code>
+       * <code>uint32 use_time = 5;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -828,7 +828,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 1;</code>
+       * <code>uint32 use_time = 5;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -840,7 +840,7 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 use_time = 1;</code>
+       * <code>uint32 use_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -916,10 +916,10 @@ public final class SlimeCannonLevelInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_SlimeCannonLevelInfo.proto\"\231\001\n\025_Slime" +
-      "CannonLevelInfo\022\020\n\010level_id\030\006 \001(\r\022\026\n\016_ma" +
-      "x_combo_num\030\t \001(\r\022\021\n\tis_finish\030\r \001(\010\022\017\n\007" +
-      "is_open\030\010 \001(\010\022\r\n\005score\030\016 \001(\r\022\021\n\t_max_wav" +
-      "e\030\017 \001(\r\022\020\n\010use_time\030\001 \001(\rB\033\n\031emu.grasscu" +
+      "CannonLevelInfo\022\020\n\010level_id\030\017 \001(\r\022\026\n\016_ma" +
+      "x_combo_num\030\004 \001(\r\022\021\n\tis_finish\030\003 \001(\010\022\017\n\007" +
+      "is_open\030\001 \001(\010\022\r\n\005score\030\t \001(\r\022\021\n\t_max_wav" +
+      "e\030\013 \001(\r\022\020\n\010use_time\030\005 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

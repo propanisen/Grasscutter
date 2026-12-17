@@ -31,42 +31,42 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+     * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
      * @return A list containing the repeatedPushTipsIdList.
      */
     java.util.List<java.lang.Integer> getRepeatedPushTipsIdListList();
     /**
-     * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+     * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
      * @return The count of repeatedPushTipsIdList.
      */
     int getRepeatedPushTipsIdListCount();
     /**
-     * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+     * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The repeatedPushTipsIdList at the given index.
      */
     int getRepeatedPushTipsIdList(int index);
 
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> 
         getPushTipsListList();
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData getPushTipsList(int index);
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     int getPushTipsListCount();
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsDataOrBuilder> 
         getPushTipsListOrBuilderList();
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsDataOrBuilder getPushTipsListOrBuilder(
         int index);
@@ -115,12 +115,12 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.PushTipsChangeNotifyOuterClass.PushTipsChangeNotify.class, emu.grasscutter.net.proto.PushTipsChangeNotifyOuterClass.PushTipsChangeNotify.Builder.class);
     }
 
-    public static final int _REPEATED_PUSH_TIPS_ID_LIST_FIELD_NUMBER = 10;
+    public static final int _REPEATED_PUSH_TIPS_ID_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList RepeatedPushTipsIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+     * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
      * @return A list containing the repeatedPushTipsIdList.
      */
     @java.lang.Override
@@ -129,14 +129,14 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
       return RepeatedPushTipsIdList_;
     }
     /**
-     * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+     * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
      * @return The count of repeatedPushTipsIdList.
      */
     public int getRepeatedPushTipsIdListCount() {
       return RepeatedPushTipsIdList_.size();
     }
     /**
-     * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+     * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The repeatedPushTipsIdList at the given index.
      */
@@ -145,18 +145,18 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
     }
     private int RepeatedPushTipsIdListMemoizedSerializedSize = -1;
 
-    public static final int PUSH_TIPS_LIST_FIELD_NUMBER = 5;
+    public static final int PUSH_TIPS_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> pushTipsList_;
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> getPushTipsListList() {
       return pushTipsList_;
     }
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsDataOrBuilder> 
@@ -164,21 +164,21 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
       return pushTipsList_;
     }
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     @java.lang.Override
     public int getPushTipsListCount() {
       return pushTipsList_.size();
     }
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData getPushTipsList(int index) {
       return pushTipsList_.get(index);
     }
     /**
-     * <code>repeated .PushTipsData push_tips_list = 5;</code>
+     * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsDataOrBuilder getPushTipsListOrBuilder(
@@ -202,10 +202,10 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
                         throws java.io.IOException {
       getSerializedSize();
       for (int i = 0; i < pushTipsList_.size(); i++) {
-        output.writeMessage(5, pushTipsList_.get(i));
+        output.writeMessage(4, pushTipsList_.get(i));
       }
       if (getRepeatedPushTipsIdListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(RepeatedPushTipsIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < RepeatedPushTipsIdList_.size(); i++) {
@@ -549,7 +549,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 34: {
                 emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.parser(),
@@ -561,14 +561,14 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
                   pushTipsListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 80: {
+              } // case 34
+              case 72: {
                 int v = input.readUInt32();
                 ensureRepeatedPushTipsIdListIsMutable();
                 RepeatedPushTipsIdList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 72
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureRepeatedPushTipsIdListIsMutable();
@@ -577,7 +577,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -603,7 +603,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+       * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
        * @return A list containing the repeatedPushTipsIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -612,14 +612,14 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return RepeatedPushTipsIdList_;
       }
       /**
-       * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+       * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
        * @return The count of repeatedPushTipsIdList.
        */
       public int getRepeatedPushTipsIdListCount() {
         return RepeatedPushTipsIdList_.size();
       }
       /**
-       * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+       * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
        * @param index The index of the element to return.
        * @return The repeatedPushTipsIdList at the given index.
        */
@@ -627,7 +627,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return RepeatedPushTipsIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+       * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The repeatedPushTipsIdList to set.
        * @return This builder for chaining.
@@ -642,7 +642,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+       * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
        * @param value The repeatedPushTipsIdList to add.
        * @return This builder for chaining.
        */
@@ -655,7 +655,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+       * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
        * @param values The repeatedPushTipsIdList to add.
        * @return This builder for chaining.
        */
@@ -669,7 +669,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 _repeated_push_tips_id_list = 10;</code>
+       * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRepeatedPushTipsIdList() {
@@ -692,7 +692,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsDataOrBuilder> pushTipsListBuilder_;
 
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> getPushTipsListList() {
         if (pushTipsListBuilder_ == null) {
@@ -702,7 +702,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public int getPushTipsListCount() {
         if (pushTipsListBuilder_ == null) {
@@ -712,7 +712,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData getPushTipsList(int index) {
         if (pushTipsListBuilder_ == null) {
@@ -722,7 +722,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder setPushTipsList(
           int index, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData value) {
@@ -737,7 +737,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder setPushTipsList(
           int index, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder builderForValue) {
@@ -751,7 +751,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder addPushTipsList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData value) {
         if (pushTipsListBuilder_ == null) {
@@ -765,7 +765,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder addPushTipsList(
           int index, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData value) {
@@ -780,7 +780,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder addPushTipsList(
           emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder builderForValue) {
@@ -794,7 +794,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder addPushTipsList(
           int index, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder builderForValue) {
@@ -808,7 +808,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder addAllPushTipsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> values) {
@@ -823,7 +823,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder clearPushTipsList() {
         if (pushTipsListBuilder_ == null) {
@@ -836,7 +836,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public Builder removePushTipsList(int index) {
         if (pushTipsListBuilder_ == null) {
@@ -849,14 +849,14 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder getPushTipsListBuilder(
           int index) {
         return internalGetPushTipsListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsDataOrBuilder getPushTipsListOrBuilder(
           int index) {
@@ -866,7 +866,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsDataOrBuilder> 
            getPushTipsListOrBuilderList() {
@@ -877,14 +877,14 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder addPushTipsListBuilder() {
         return internalGetPushTipsListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder addPushTipsListBuilder(
           int index) {
@@ -892,7 +892,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PushTipsData push_tips_list = 5;</code>
+       * <code>repeated .PushTipsData push_tips_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder> 
            getPushTipsListBuilderList() {
@@ -980,8 +980,8 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032PushTipsChangeNotify.proto\032\022PushTipsDa" +
       "ta.proto\"b\n\024PushTipsChangeNotify\022#\n\033_rep" +
-      "eated_push_tips_id_list\030\n \003(\r\022%\n\016push_ti" +
-      "ps_list\030\005 \003(\0132\r.PushTipsDataB\033\n\031emu.gras" +
+      "eated_push_tips_id_list\030\t \003(\r\022%\n\016push_ti" +
+      "ps_list\030\004 \003(\0132\r.PushTipsDataB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

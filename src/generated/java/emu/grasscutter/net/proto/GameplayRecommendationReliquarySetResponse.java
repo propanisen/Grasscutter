@@ -31,25 +31,25 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH> 
         getReliquaryDataListList();
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH getReliquaryDataList(int index);
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     int getReliquaryDataListCount();
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFHOrBuilder> 
         getReliquaryDataListOrBuilderList();
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFHOrBuilder getReliquaryDataListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
               emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.class, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder.class);
     }
 
-    public static final int _RELIQUARY_DATA_LIST_FIELD_NUMBER = 4;
+    public static final int _RELIQUARY_DATA_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH> ReliquaryDataList_;
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH> getReliquaryDataListList() {
       return ReliquaryDataList_;
     }
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFHOrBuilder> 
@@ -116,21 +116,21 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
       return ReliquaryDataList_;
     }
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     @java.lang.Override
     public int getReliquaryDataListCount() {
       return ReliquaryDataList_.size();
     }
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH getReliquaryDataList(int index) {
       return ReliquaryDataList_.get(index);
     }
     /**
-     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+     * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFHOrBuilder getReliquaryDataListOrBuilder(
@@ -153,7 +153,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < ReliquaryDataList_.size(); i++) {
-        output.writeMessage(4, ReliquaryDataList_.get(i));
+        output.writeMessage(6, ReliquaryDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 50: {
                 emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.parser(),
@@ -469,7 +469,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
                   ReliquaryDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
           emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFHOrBuilder> ReliquaryDataListBuilder_;
 
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH> getReliquaryDataListList() {
         if (ReliquaryDataListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         }
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public int getReliquaryDataListCount() {
         if (ReliquaryDataListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         }
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH getReliquaryDataList(int index) {
         if (ReliquaryDataListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         }
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder setReliquaryDataList(
           int index, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH value) {
@@ -545,7 +545,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder setReliquaryDataList(
           int index, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder addReliquaryDataList(emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH value) {
         if (ReliquaryDataListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder addReliquaryDataList(
           int index, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH value) {
@@ -588,7 +588,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder addReliquaryDataList(
           emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder addReliquaryDataList(
           int index, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder addAllReliquaryDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH> values) {
@@ -631,7 +631,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder clearReliquaryDataList() {
         if (ReliquaryDataListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public Builder removeReliquaryDataList(int index) {
         if (ReliquaryDataListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         return this;
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder getReliquaryDataListBuilder(
           int index) {
         return internalGetReliquaryDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFHOrBuilder getReliquaryDataListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         }
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFHOrBuilder> 
            getReliquaryDataListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
         }
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder addReliquaryDataListBuilder() {
         return internalGetReliquaryDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.getDefaultInstance());
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder addReliquaryDataListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
             index, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.getDefaultInstance());
       }
       /**
-       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 4;</code>
+       * <code>repeated .GHOKJJIDEFH _reliquary_data_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder> 
            getReliquaryDataListBuilderList() {
@@ -789,7 +789,7 @@ public final class GameplayRecommendationReliquarySetResponse extends com.google
       "\n1_GameplayRecommendationReliquarySetRes" +
       "ponse.proto\032\021GHOKJJIDEFH.proto\"Y\n+_Gamep" +
       "layRecommendationReliquarySetResponse\022*\n" +
-      "\024_reliquary_data_list\030\004 \003(\0132\014.GHOKJJIDEF" +
+      "\024_reliquary_data_list\030\006 \003(\0132\014.GHOKJJIDEF" +
       "HB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

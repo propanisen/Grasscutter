@@ -7,8 +7,8 @@ import "MDGFOMDDDEF.proto";
 import "Vector.proto";
 
 message _GadgetBase {
-  Vector OLIPGCONBJC = 3;
+  Vector OLIPGCONBJC = 20000;
   repeated JGFGJGJGLPD FAHAJIEGCEP = 2;
-  MDGFOMDDDEF JPIGMAONIDJ = 4;
+  MDGFOMDDDEF JPIGMAONIDJ = 20001;
   uint32 GACKKCOFACA = 1;
 }

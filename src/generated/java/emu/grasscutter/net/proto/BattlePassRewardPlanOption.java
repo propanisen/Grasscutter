@@ -31,19 +31,19 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 FBHFDJJIDBD = 7;</code>
+     * <code>uint32 FBHFDJJIDBD = 9;</code>
      * @return The fBHFDJJIDBD.
      */
     int getFBHFDJJIDBD();
 
     /**
-     * <code>uint32 _battle_pass_plan = 11;</code>
+     * <code>uint32 _battle_pass_plan = 15;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
 
     /**
-     * <code>bool ENGHPDCKACD = 3;</code>
+     * <code>bool ENGHPDCKACD = 8;</code>
      * @return The eNGHPDCKACD.
      */
     boolean getENGHPDCKACD();
@@ -90,10 +90,10 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder.class);
     }
 
-    public static final int FBHFDJJIDBD_FIELD_NUMBER = 7;
+    public static final int FBHFDJJIDBD_FIELD_NUMBER = 9;
     private int fBHFDJJIDBD_ = 0;
     /**
-     * <code>uint32 FBHFDJJIDBD = 7;</code>
+     * <code>uint32 FBHFDJJIDBD = 9;</code>
      * @return The fBHFDJJIDBD.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       return fBHFDJJIDBD_;
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 11;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 15;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 11;</code>
+     * <code>uint32 _battle_pass_plan = 15;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       return BattlePassPlan_;
     }
 
-    public static final int ENGHPDCKACD_FIELD_NUMBER = 3;
+    public static final int ENGHPDCKACD_FIELD_NUMBER = 8;
     private boolean eNGHPDCKACD_ = false;
     /**
-     * <code>bool ENGHPDCKACD = 3;</code>
+     * <code>bool ENGHPDCKACD = 8;</code>
      * @return The eNGHPDCKACD.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (eNGHPDCKACD_ != false) {
-        output.writeBool(3, eNGHPDCKACD_);
+        output.writeBool(8, eNGHPDCKACD_);
       }
       if (fBHFDJJIDBD_ != 0) {
-        output.writeUInt32(7, fBHFDJJIDBD_);
+        output.writeUInt32(9, fBHFDJJIDBD_);
       }
       if (BattlePassPlan_ != 0) {
-        output.writeUInt32(11, BattlePassPlan_);
+        output.writeUInt32(15, BattlePassPlan_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       int size = 0;
       if (eNGHPDCKACD_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, eNGHPDCKACD_);
+          .computeBoolSize(8, eNGHPDCKACD_);
       }
       if (fBHFDJJIDBD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, fBHFDJJIDBD_);
+          .computeUInt32Size(9, fBHFDJJIDBD_);
       }
       if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, BattlePassPlan_);
+          .computeUInt32Size(15, BattlePassPlan_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 64: {
                 eNGHPDCKACD_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
-              case 56: {
+              } // case 64
+              case 72: {
                 fBHFDJJIDBD_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 88: {
+              } // case 72
+              case 120: {
                 BattlePassPlan_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
 
       private int fBHFDJJIDBD_ ;
       /**
-       * <code>uint32 FBHFDJJIDBD = 7;</code>
+       * <code>uint32 FBHFDJJIDBD = 9;</code>
        * @return The fBHFDJJIDBD.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
         return fBHFDJJIDBD_;
       }
       /**
-       * <code>uint32 FBHFDJJIDBD = 7;</code>
+       * <code>uint32 FBHFDJJIDBD = 9;</code>
        * @param value The fBHFDJJIDBD to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 FBHFDJJIDBD = 7;</code>
+       * <code>uint32 FBHFDJJIDBD = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFBHFDJJIDBD() {
@@ -499,7 +499,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassPlan() {
@@ -531,7 +531,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
 
       private boolean eNGHPDCKACD_ ;
       /**
-       * <code>bool ENGHPDCKACD = 3;</code>
+       * <code>bool ENGHPDCKACD = 8;</code>
        * @return The eNGHPDCKACD.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
         return eNGHPDCKACD_;
       }
       /**
-       * <code>bool ENGHPDCKACD = 3;</code>
+       * <code>bool ENGHPDCKACD = 8;</code>
        * @param value The eNGHPDCKACD to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool ENGHPDCKACD = 3;</code>
+       * <code>bool ENGHPDCKACD = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearENGHPDCKACD() {
@@ -628,8 +628,8 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_BattlePassRewardPlanOption.proto\"b\n\033_" +
       "BattlePassRewardPlanOption\022\023\n\013FBHFDJJIDB" +
-      "D\030\007 \001(\r\022\031\n\021_battle_pass_plan\030\013 \001(\r\022\023\n\013EN" +
-      "GHPDCKACD\030\003 \001(\010B\033\n\031emu.grasscutter.net.p" +
+      "D\030\t \001(\r\022\031\n\021_battle_pass_plan\030\017 \001(\r\022\023\n\013EN" +
+      "GHPDCKACD\030\010 \001(\010B\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

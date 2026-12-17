@@ -31,43 +31,43 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getScenePointIdListList();
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getScenePointIdList(int index);
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     int getScenePointIdListCount();
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getScenePointIdListOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getScenePointIdListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 point_id = 9;</code>
+     * <code>uint32 point_id = 3;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>bool HGBKKNDDABP = 13;</code>
+     * <code>bool HGBKKNDDABP = 10;</code>
      * @return The hGBKKNDDABP.
      */
     boolean getHGBKKNDDABP();
 
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -115,18 +115,18 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.DungeonEntryInfoReqOuterClass.DungeonEntryInfoReq.class, emu.grasscutter.net.proto.DungeonEntryInfoReqOuterClass.DungeonEntryInfoReq.Builder.class);
     }
 
-    public static final int SCENE_POINT_ID_LIST_FIELD_NUMBER = 8;
+    public static final int SCENE_POINT_ID_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> scenePointIdList_;
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getScenePointIdListList() {
       return scenePointIdList_;
     }
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -134,21 +134,21 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
       return scenePointIdList_;
     }
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     @java.lang.Override
     public int getScenePointIdListCount() {
       return scenePointIdList_.size();
     }
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getScenePointIdList(int index) {
       return scenePointIdList_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+     * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getScenePointIdListOrBuilder(
@@ -156,10 +156,10 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
       return scenePointIdList_.get(index);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 9;
+    public static final int POINT_ID_FIELD_NUMBER = 3;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 9;</code>
+     * <code>uint32 point_id = 3;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
       return pointId_;
     }
 
-    public static final int HGBKKNDDABP_FIELD_NUMBER = 13;
+    public static final int HGBKKNDDABP_FIELD_NUMBER = 10;
     private boolean hGBKKNDDABP_ = false;
     /**
-     * <code>bool HGBKKNDDABP = 13;</code>
+     * <code>bool HGBKKNDDABP = 10;</code>
      * @return The hGBKKNDDABP.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
       return hGBKKNDDABP_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 10;
+    public static final int SCENE_ID_FIELD_NUMBER = 11;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -203,22 +203,34 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < scenePointIdList_.size(); i++) {
-        output.writeMessage(8, scenePointIdList_.get(i));
-      }
       if (pointId_ != 0) {
-        output.writeUInt32(9, pointId_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(10, sceneId_);
+        output.writeUInt32(3, pointId_);
       }
       if (hGBKKNDDABP_ != false) {
-        output.writeBool(13, hGBKKNDDABP_);
+        output.writeBool(10, hGBKKNDDABP_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(11, sceneId_);
+      }
+      for (int i = 0; i < scenePointIdList_.size(); i++) {
+        output.writeMessage(13, scenePointIdList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (pointId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, pointId_);
+      }
+      if (hGBKKNDDABP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, hGBKKNDDABP_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, sceneId_);
+      }
 
           {
             final int count = scenePointIdList_.size();
@@ -228,18 +240,6 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
             }
             size += 1 * count;
           }
-      if (pointId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, pointId_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, sceneId_);
-      }
-      if (hGBKKNDDABP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, hGBKKNDDABP_);
-      }
       return size;
     }
     @java.lang.Override
@@ -563,7 +563,22 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 24: {
+                pointId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 80: {
+                hGBKKNDDABP_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 80
+              case 88: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
+              case 106: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -575,22 +590,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
                   scenePointIdListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 72: {
-                pointId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 80: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 104: {
-                hGBKKNDDABP_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 104
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -621,7 +621,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> scenePointIdListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getScenePointIdListList() {
         if (scenePointIdListBuilder_ == null) {
@@ -631,7 +631,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public int getScenePointIdListCount() {
         if (scenePointIdListBuilder_ == null) {
@@ -641,7 +641,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getScenePointIdList(int index) {
         if (scenePointIdListBuilder_ == null) {
@@ -651,7 +651,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder setScenePointIdList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -666,7 +666,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder setScenePointIdList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -680,7 +680,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder addScenePointIdList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (scenePointIdListBuilder_ == null) {
@@ -694,7 +694,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder addScenePointIdList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -709,7 +709,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder addScenePointIdList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -723,7 +723,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder addScenePointIdList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -737,7 +737,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder addAllScenePointIdList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -752,7 +752,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder clearScenePointIdList() {
         if (scenePointIdListBuilder_ == null) {
@@ -765,7 +765,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public Builder removeScenePointIdList(int index) {
         if (scenePointIdListBuilder_ == null) {
@@ -778,14 +778,14 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getScenePointIdListBuilder(
           int index) {
         return internalGetScenePointIdListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getScenePointIdListOrBuilder(
           int index) {
@@ -795,7 +795,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getScenePointIdListOrBuilderList() {
@@ -806,14 +806,14 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addScenePointIdListBuilder() {
         return internalGetScenePointIdListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addScenePointIdListBuilder(
           int index) {
@@ -821,7 +821,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair scene_point_id_list = 8;</code>
+       * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getScenePointIdListBuilderList() {
@@ -844,7 +844,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 9;</code>
+       * <code>uint32 point_id = 3;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -852,7 +852,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 9;</code>
+       * <code>uint32 point_id = 3;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -864,7 +864,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 point_id = 9;</code>
+       * <code>uint32 point_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -876,7 +876,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
 
       private boolean hGBKKNDDABP_ ;
       /**
-       * <code>bool HGBKKNDDABP = 13;</code>
+       * <code>bool HGBKKNDDABP = 10;</code>
        * @return The hGBKKNDDABP.
        */
       @java.lang.Override
@@ -884,7 +884,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return hGBKKNDDABP_;
       }
       /**
-       * <code>bool HGBKKNDDABP = 13;</code>
+       * <code>bool HGBKKNDDABP = 10;</code>
        * @param value The hGBKKNDDABP to set.
        * @return This builder for chaining.
        */
@@ -896,7 +896,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool HGBKKNDDABP = 13;</code>
+       * <code>bool HGBKKNDDABP = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearHGBKKNDDABP() {
@@ -908,7 +908,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -916,7 +916,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -928,7 +928,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1005,9 +1005,9 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031DungeonEntryInfoReq.proto\032\020Uint32Pair." +
       "proto\"x\n\023DungeonEntryInfoReq\022(\n\023scene_po" +
-      "int_id_list\030\010 \003(\0132\013.Uint32Pair\022\020\n\010point_" +
-      "id\030\t \001(\r\022\023\n\013HGBKKNDDABP\030\r \001(\010\022\020\n\010scene_i" +
-      "d\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "int_id_list\030\r \003(\0132\013.Uint32Pair\022\020\n\010point_" +
+      "id\030\003 \001(\r\022\023\n\013HGBKKNDDABP\030\n \001(\010\022\020\n\010scene_i" +
+      "d\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

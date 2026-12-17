@@ -31,28 +31,28 @@ public final class ForgeQueueDataNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+     * <code>repeated uint32 removed_forge_queue_list = 6;</code>
      * @return A list containing the removedForgeQueueList.
      */
     java.util.List<java.lang.Integer> getRemovedForgeQueueListList();
     /**
-     * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+     * <code>repeated uint32 removed_forge_queue_list = 6;</code>
      * @return The count of removedForgeQueueList.
      */
     int getRemovedForgeQueueListCount();
     /**
-     * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+     * <code>repeated uint32 removed_forge_queue_list = 6;</code>
      * @param index The index of the element to return.
      * @return The removedForgeQueueList at the given index.
      */
     int getRemovedForgeQueueList(int index);
 
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     int getForgeQueueMapCount();
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     boolean containsForgeQueueMap(
         int key);
@@ -63,12 +63,12 @@ public final class ForgeQueueDataNotifyOuterClass extends com.google.protobuf.Ge
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData>
     getForgeQueueMap();
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData>
     getForgeQueueMapMap();
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData getForgeQueueMapOrDefault(
@@ -76,7 +76,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData getForgeQueueM
         /* nullable */
 emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData getForgeQueueMapOrThrow(
         int key);
@@ -121,7 +121,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 3:
+        case 4:
           return internalGetForgeQueueMap();
         default:
           throw new RuntimeException(
@@ -136,12 +136,12 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
               emu.grasscutter.net.proto.ForgeQueueDataNotifyOuterClass.ForgeQueueDataNotify.class, emu.grasscutter.net.proto.ForgeQueueDataNotifyOuterClass.ForgeQueueDataNotify.Builder.class);
     }
 
-    public static final int REMOVED_FORGE_QUEUE_LIST_FIELD_NUMBER = 14;
+    public static final int REMOVED_FORGE_QUEUE_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList removedForgeQueueList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+     * <code>repeated uint32 removed_forge_queue_list = 6;</code>
      * @return A list containing the removedForgeQueueList.
      */
     @java.lang.Override
@@ -150,14 +150,14 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
       return removedForgeQueueList_;
     }
     /**
-     * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+     * <code>repeated uint32 removed_forge_queue_list = 6;</code>
      * @return The count of removedForgeQueueList.
      */
     public int getRemovedForgeQueueListCount() {
       return removedForgeQueueList_.size();
     }
     /**
-     * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+     * <code>repeated uint32 removed_forge_queue_list = 6;</code>
      * @param index The index of the element to return.
      * @return The removedForgeQueueList at the given index.
      */
@@ -166,7 +166,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
     }
     private int removedForgeQueueListMemoizedSerializedSize = -1;
 
-    public static final int FORGE_QUEUE_MAP_FIELD_NUMBER = 3;
+    public static final int FORGE_QUEUE_MAP_FIELD_NUMBER = 4;
     private static final class ForgeQueueMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData> defaultEntry =
@@ -193,7 +193,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
       return internalGetForgeQueueMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     @java.lang.Override
     public boolean containsForgeQueueMap(
@@ -210,14 +210,14 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
       return getForgeQueueMapMap();
     }
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData> getForgeQueueMapMap() {
       return internalGetForgeQueueMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -231,7 +231,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+     * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData getForgeQueueMapOrThrow(
@@ -265,9 +265,9 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
           output,
           internalGetForgeQueueMap(),
           ForgeQueueMapDefaultEntryHolder.defaultEntry,
-          3);
+          4);
       if (getRemovedForgeQueueListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(removedForgeQueueListMemoizedSerializedSize);
       }
       for (int i = 0; i < removedForgeQueueList_.size(); i++) {
@@ -285,7 +285,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, forgeQueueMap__);
+            .computeMessageSize(4, forgeQueueMap__);
       }
       {
         int dataSize = 0;
@@ -461,7 +461,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 4:
             return internalGetForgeQueueMap();
           default:
             throw new RuntimeException(
@@ -472,7 +472,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 4:
             return internalGetMutableForgeQueueMap();
           default:
             throw new RuntimeException(
@@ -595,7 +595,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 34: {
                 com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData>
                 forgeQueueMap__ = input.readMessage(
                     ForgeQueueMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -603,14 +603,14 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
                     forgeQueueMap__.getKey(), forgeQueueMap__.getValue());
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 26
-              case 112: {
+              } // case 34
+              case 48: {
                 int v = input.readUInt32();
                 ensureRemovedForgeQueueListIsMutable();
                 removedForgeQueueList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureRemovedForgeQueueListIsMutable();
@@ -619,7 +619,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -645,7 +645,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+       * <code>repeated uint32 removed_forge_queue_list = 6;</code>
        * @return A list containing the removedForgeQueueList.
        */
       public java.util.List<java.lang.Integer>
@@ -654,14 +654,14 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return removedForgeQueueList_;
       }
       /**
-       * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+       * <code>repeated uint32 removed_forge_queue_list = 6;</code>
        * @return The count of removedForgeQueueList.
        */
       public int getRemovedForgeQueueListCount() {
         return removedForgeQueueList_.size();
       }
       /**
-       * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+       * <code>repeated uint32 removed_forge_queue_list = 6;</code>
        * @param index The index of the element to return.
        * @return The removedForgeQueueList at the given index.
        */
@@ -669,7 +669,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return removedForgeQueueList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+       * <code>repeated uint32 removed_forge_queue_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The removedForgeQueueList to set.
        * @return This builder for chaining.
@@ -684,7 +684,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return this;
       }
       /**
-       * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+       * <code>repeated uint32 removed_forge_queue_list = 6;</code>
        * @param value The removedForgeQueueList to add.
        * @return This builder for chaining.
        */
@@ -697,7 +697,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return this;
       }
       /**
-       * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+       * <code>repeated uint32 removed_forge_queue_list = 6;</code>
        * @param values The removedForgeQueueList to add.
        * @return This builder for chaining.
        */
@@ -711,7 +711,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return this;
       }
       /**
-       * <code>repeated uint32 removed_forge_queue_list = 14;</code>
+       * <code>repeated uint32 removed_forge_queue_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRemovedForgeQueueList() {
@@ -757,7 +757,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return internalGetForgeQueueMap().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       @java.lang.Override
       public boolean containsForgeQueueMap(
@@ -774,14 +774,14 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return getForgeQueueMapMap();
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData> getForgeQueueMapMap() {
         return internalGetForgeQueueMap().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -794,7 +794,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return map.containsKey(key) ? forgeQueueMapConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData getForgeQueueMapOrThrow(
@@ -812,7 +812,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return this;
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       public Builder removeForgeQueueMap(
           int key) {
@@ -831,7 +831,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return internalGetMutableForgeQueueMap().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       public Builder putForgeQueueMap(
           int key,
@@ -844,7 +844,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return this;
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       public Builder putAllForgeQueueMap(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData> values) {
@@ -858,7 +858,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return this;
       }
       /**
-       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 3;</code>
+       * <code>map&lt;uint32, .ForgeQueueData&gt; forge_queue_map = 4;</code>
        */
       public emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData.Builder putForgeQueueMapBuilderIfAbsent(
           int key) {
@@ -947,8 +947,8 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
     java.lang.String[] descriptorData = {
       "\n\032ForgeQueueDataNotify.proto\032\024ForgeQueue" +
       "Data.proto\"\302\001\n\024ForgeQueueDataNotify\022 \n\030r" +
-      "emoved_forge_queue_list\030\016 \003(\r\022A\n\017forge_q" +
-      "ueue_map\030\003 \003(\0132(.ForgeQueueDataNotify.Fo" +
+      "emoved_forge_queue_list\030\006 \003(\r\022A\n\017forge_q" +
+      "ueue_map\030\004 \003(\0132(.ForgeQueueDataNotify.Fo" +
       "rgeQueueMapEntry\032E\n\022ForgeQueueMapEntry\022\013" +
       "\n\003key\030\001 \001(\r\022\036\n\005value\030\002 \001(\0132\017.ForgeQueueD" +
       "ata:\0028\001B\033\n\031emu.grasscutter.net.protob\006pr" +

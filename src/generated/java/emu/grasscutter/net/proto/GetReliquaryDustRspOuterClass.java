@@ -31,13 +31,13 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint64 guid = 5;</code>
+     * <code>uint64 guid = 3;</code>
      * @return The guid.
      */
     long getGuid();
@@ -84,10 +84,10 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.GetReliquaryDustRspOuterClass.GetReliquaryDustRsp.class, emu.grasscutter.net.proto.GetReliquaryDustRspOuterClass.GetReliquaryDustRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
       return retcode_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 5;
+    public static final int GUID_FIELD_NUMBER = 3;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 5;</code>
+     * <code>uint64 guid = 3;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
       if (guid_ != 0L) {
-        output.writeUInt64(5, guid_);
+        output.writeUInt64(3, guid_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(4, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, guid_);
+          .computeUInt64Size(3, guid_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, retcode_);
       }
       return size;
     }
@@ -399,15 +399,15 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
                 done = true;
                 break;
               case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 40: {
                 guid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 24
+              case 32: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -459,7 +459,7 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 5;</code>
+       * <code>uint64 guid = 3;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
         return guid_;
       }
       /**
-       * <code>uint64 guid = 5;</code>
+       * <code>uint64 guid = 3;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint64 guid = 5;</code>
+       * <code>uint64 guid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -555,7 +555,7 @@ public final class GetReliquaryDustRspOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031GetReliquaryDustRsp.proto\"4\n\023GetReliqu" +
-      "aryDustRsp\022\017\n\007retcode\030\003 \001(\005\022\014\n\004guid\030\005 \001(" +
+      "aryDustRsp\022\017\n\007retcode\030\004 \001(\005\022\014\n\004guid\030\003 \001(" +
       "\004B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

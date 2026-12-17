@@ -31,28 +31,28 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 PJABINOBEJL = 12;</code>
+     * <code>repeated uint32 PJABINOBEJL = 20000;</code>
      * @return A list containing the pJABINOBEJL.
      */
     java.util.List<java.lang.Integer> getPJABINOBEJLList();
     /**
-     * <code>repeated uint32 PJABINOBEJL = 12;</code>
+     * <code>repeated uint32 PJABINOBEJL = 20000;</code>
      * @return The count of pJABINOBEJL.
      */
     int getPJABINOBEJLCount();
     /**
-     * <code>repeated uint32 PJABINOBEJL = 12;</code>
+     * <code>repeated uint32 PJABINOBEJL = 20000;</code>
      * @param index The index of the element to return.
      * @return The pJABINOBEJL at the given index.
      */
     int getPJABINOBEJL(int index);
 
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     int getEBCJOCPDGIDCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     boolean containsEBCJOCPDGID(
         int key);
@@ -63,18 +63,18 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getEBCJOCPDGID();
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getEBCJOCPDGIDMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     int getEBCJOCPDGIDOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     int getEBCJOCPDGIDOrThrow(
         int key);
@@ -119,7 +119,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 2:
+        case 20001:
           return internalGetEBCJOCPDGID();
         default:
           throw new RuntimeException(
@@ -134,12 +134,12 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MPJDIGIFJMAOuterClass.MPJDIGIFJMA.class, emu.grasscutter.net.proto.MPJDIGIFJMAOuterClass.MPJDIGIFJMA.Builder.class);
     }
 
-    public static final int PJABINOBEJL_FIELD_NUMBER = 12;
+    public static final int PJABINOBEJL_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList pJABINOBEJL_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 PJABINOBEJL = 12;</code>
+     * <code>repeated uint32 PJABINOBEJL = 20000;</code>
      * @return A list containing the pJABINOBEJL.
      */
     @java.lang.Override
@@ -148,14 +148,14 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       return pJABINOBEJL_;
     }
     /**
-     * <code>repeated uint32 PJABINOBEJL = 12;</code>
+     * <code>repeated uint32 PJABINOBEJL = 20000;</code>
      * @return The count of pJABINOBEJL.
      */
     public int getPJABINOBEJLCount() {
       return pJABINOBEJL_.size();
     }
     /**
-     * <code>repeated uint32 PJABINOBEJL = 12;</code>
+     * <code>repeated uint32 PJABINOBEJL = 20000;</code>
      * @param index The index of the element to return.
      * @return The pJABINOBEJL at the given index.
      */
@@ -164,7 +164,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int pJABINOBEJLMemoizedSerializedSize = -1;
 
-    public static final int EBCJOCPDGID_FIELD_NUMBER = 2;
+    public static final int EBCJOCPDGID_FIELD_NUMBER = 20001;
     private static final class EBCJOCPDGIDDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -191,7 +191,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       return internalGetEBCJOCPDGID().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     @java.lang.Override
     public boolean containsEBCJOCPDGID(
@@ -208,14 +208,14 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       return getEBCJOCPDGIDMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getEBCJOCPDGIDMap() {
       return internalGetEBCJOCPDGID().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     @java.lang.Override
     public int getEBCJOCPDGIDOrDefault(
@@ -227,7 +227,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
      */
     @java.lang.Override
     public int getEBCJOCPDGIDOrThrow(
@@ -256,33 +256,23 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetEBCJOCPDGID(),
-          EBCJOCPDGIDDefaultEntryHolder.defaultEntry,
-          2);
       if (getPJABINOBEJLList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(pJABINOBEJLMemoizedSerializedSize);
       }
       for (int i = 0; i < pJABINOBEJL_.size(); i++) {
         output.writeUInt32NoTag(pJABINOBEJL_.getInt(i));
       }
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetEBCJOCPDGID(),
+          EBCJOCPDGIDDefaultEntryHolder.defaultEntry,
+          20001);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetEBCJOCPDGID().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        eBCJOCPDGID__ = EBCJOCPDGIDDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(2, eBCJOCPDGID__);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < pJABINOBEJL_.size(); i++) {
@@ -291,11 +281,21 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getPJABINOBEJLList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         pJABINOBEJLMemoizedSerializedSize = dataSize;
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetEBCJOCPDGID().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        eBCJOCPDGID__ = EBCJOCPDGIDDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(20001, eBCJOCPDGID__);
       }
       return size;
     }
@@ -457,7 +457,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 2:
+          case 20001:
             return internalGetEBCJOCPDGID();
           default:
             throw new RuntimeException(
@@ -468,7 +468,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 2:
+          case 20001:
             return internalGetMutableEBCJOCPDGID();
           default:
             throw new RuntimeException(
@@ -592,22 +592,13 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 18: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                eBCJOCPDGID__ = input.readMessage(
-                    EBCJOCPDGIDDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableEBCJOCPDGID().getMutableMap().put(
-                    eBCJOCPDGID__.getKey(), eBCJOCPDGID__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 96: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensurePJABINOBEJLIsMutable();
                 pJABINOBEJL_.addInt(v);
                 break;
-              } // case 96
-              case 98: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePJABINOBEJLIsMutable();
@@ -616,7 +607,16 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 98
+              } // case 160002
+              case 160010: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                eBCJOCPDGID__ = input.readMessage(
+                    EBCJOCPDGIDDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableEBCJOCPDGID().getMutableMap().put(
+                    eBCJOCPDGID__.getKey(), eBCJOCPDGID__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -642,7 +642,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 PJABINOBEJL = 12;</code>
+       * <code>repeated uint32 PJABINOBEJL = 20000;</code>
        * @return A list containing the pJABINOBEJL.
        */
       public java.util.List<java.lang.Integer>
@@ -651,14 +651,14 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return pJABINOBEJL_;
       }
       /**
-       * <code>repeated uint32 PJABINOBEJL = 12;</code>
+       * <code>repeated uint32 PJABINOBEJL = 20000;</code>
        * @return The count of pJABINOBEJL.
        */
       public int getPJABINOBEJLCount() {
         return pJABINOBEJL_.size();
       }
       /**
-       * <code>repeated uint32 PJABINOBEJL = 12;</code>
+       * <code>repeated uint32 PJABINOBEJL = 20000;</code>
        * @param index The index of the element to return.
        * @return The pJABINOBEJL at the given index.
        */
@@ -666,7 +666,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return pJABINOBEJL_.getInt(index);
       }
       /**
-       * <code>repeated uint32 PJABINOBEJL = 12;</code>
+       * <code>repeated uint32 PJABINOBEJL = 20000;</code>
        * @param index The index to set the value at.
        * @param value The pJABINOBEJL to set.
        * @return This builder for chaining.
@@ -681,7 +681,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 PJABINOBEJL = 12;</code>
+       * <code>repeated uint32 PJABINOBEJL = 20000;</code>
        * @param value The pJABINOBEJL to add.
        * @return This builder for chaining.
        */
@@ -694,7 +694,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 PJABINOBEJL = 12;</code>
+       * <code>repeated uint32 PJABINOBEJL = 20000;</code>
        * @param values The pJABINOBEJL to add.
        * @return This builder for chaining.
        */
@@ -708,7 +708,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 PJABINOBEJL = 12;</code>
+       * <code>repeated uint32 PJABINOBEJL = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPJABINOBEJL() {
@@ -745,7 +745,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetEBCJOCPDGID().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
        */
       @java.lang.Override
       public boolean containsEBCJOCPDGID(
@@ -762,14 +762,14 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return getEBCJOCPDGIDMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getEBCJOCPDGIDMap() {
         return internalGetEBCJOCPDGID().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
        */
       @java.lang.Override
       public int getEBCJOCPDGIDOrDefault(
@@ -781,7 +781,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
        */
       @java.lang.Override
       public int getEBCJOCPDGIDOrThrow(
@@ -801,7 +801,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
        */
       public Builder removeEBCJOCPDGID(
           int key) {
@@ -820,7 +820,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMutableEBCJOCPDGID().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
        */
       public Builder putEBCJOCPDGID(
           int key,
@@ -833,7 +833,7 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; EBCJOCPDGID = 20001;</code>
        */
       public Builder putAllEBCJOCPDGID(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -913,11 +913,12 @@ public final class MPJDIGIFJMAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MPJDIGIFJMA.proto\"\212\001\n\013MPJDIGIFJMA\022\023\n\013P" +
-      "JABINOBEJL\030\014 \003(\r\0222\n\013EBCJOCPDGID\030\002 \003(\0132\035." +
-      "MPJDIGIFJMA.EBCJOCPDGIDEntry\0322\n\020EBCJOCPD" +
-      "GIDEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021MPJDIGIFJMA.proto\"\216\001\n\013MPJDIGIFJMA\022\025\n\013P" +
+      "JABINOBEJL\030\240\234\001 \003(\r\0224\n\013EBCJOCPDGID\030\241\234\001 \003(" +
+      "\0132\035.MPJDIGIFJMA.EBCJOCPDGIDEntry\0322\n\020EBCJ" +
+      "OCPDGIDEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r" +
+      ":\0028\001B\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

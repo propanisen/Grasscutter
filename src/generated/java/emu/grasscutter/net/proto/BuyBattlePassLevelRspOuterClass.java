@@ -31,7 +31,7 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -84,10 +84,10 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.BuyBattlePassLevelRspOuterClass.BuyBattlePassLevelRsp.class, emu.grasscutter.net.proto.BuyBattlePassLevelRspOuterClass.BuyBattlePassLevelRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
+      }
       if (buyLevel_ != 0) {
         output.writeUInt32(9, buyLevel_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
+      }
       if (buyLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, buyLevel_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
+              case 48: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
               case 72: {
                 buyLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 72
-              case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -554,7 +554,7 @@ public final class BuyBattlePassLevelRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033BuyBattlePassLevelRsp.proto\";\n\025BuyBatt" +
-      "lePassLevelRsp\022\017\n\007retcode\030\014 \001(\005\022\021\n\tbuy_l" +
+      "lePassLevelRsp\022\017\n\007retcode\030\006 \001(\005\022\021\n\tbuy_l" +
       "evel\030\t \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };

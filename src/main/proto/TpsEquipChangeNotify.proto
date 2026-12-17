@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "SceneWeaponInfo.proto";
 
 message TpsEquipChangeNotify {
-  uint64 avatar_guid = 3;
-  repeated SceneWeaponInfo tps_weapon_list = 7;
+  uint64 avatar_guid = 5;
+  repeated SceneWeaponInfo tps_weapon_list = 20001;
 }

@@ -31,262 +31,262 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string gacha_preview_prefab_path = 11;</code>
+     * <code>string gacha_preview_prefab_path = 13;</code>
      * @return The gachaPreviewPrefabPath.
      */
     java.lang.String getGachaPreviewPrefabPath();
     /**
-     * <code>string gacha_preview_prefab_path = 11;</code>
+     * <code>string gacha_preview_prefab_path = 13;</code>
      * @return The bytes for gachaPreviewPrefabPath.
      */
     com.google.protobuf.ByteString
         getGachaPreviewPrefabPathBytes();
 
     /**
-     * <code>uint32 ten_cost_item_id = 12;</code>
+     * <code>uint32 ten_cost_item_id = 7;</code>
      * @return The tenCostItemId.
      */
     int getTenCostItemId();
 
     /**
-     * <code>uint32 gacha_type = 5;</code>
+     * <code>uint32 gacha_type = 11;</code>
      * @return The gachaType.
      */
     int getGachaType();
 
     /**
-     * <code>uint32 begin_time = 10;</code>
+     * <code>uint32 begin_time = 6;</code>
      * @return The beginTime.
      */
     int getBeginTime();
 
     /**
-     * <code>uint32 schedule_id = 4;</code>
+     * <code>uint32 schedule_id = 15;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>uint32 left_gacha_times = 8;</code>
+     * <code>uint32 left_gacha_times = 5;</code>
      * @return The leftGachaTimes.
      */
     int getLeftGachaTimes();
 
     /**
-     * <code>uint32 ten_cost_item_num = 1;</code>
+     * <code>uint32 ten_cost_item_num = 14;</code>
      * @return The tenCostItemNum.
      */
     int getTenCostItemNum();
 
     /**
-     * <code>uint32 gacha_times_limit = 15;</code>
+     * <code>uint32 gacha_times_limit = 1;</code>
      * @return The gachaTimesLimit.
      */
     int getGachaTimesLimit();
 
     /**
-     * <code>uint32 cost_item_id = 13;</code>
+     * <code>uint32 cost_item_id = 3;</code>
      * @return The costItemId.
      */
     int getCostItemId();
 
     /**
-     * <code>string gacha_record_url = 7;</code>
+     * <code>string gacha_record_url = 2;</code>
      * @return The gachaRecordUrl.
      */
     java.lang.String getGachaRecordUrl();
     /**
-     * <code>string gacha_record_url = 7;</code>
+     * <code>string gacha_record_url = 2;</code>
      * @return The bytes for gachaRecordUrl.
      */
     com.google.protobuf.ByteString
         getGachaRecordUrlBytes();
 
     /**
-     * <code>uint32 cost_item_num = 3;</code>
+     * <code>uint32 cost_item_num = 9;</code>
      * @return The costItemNum.
      */
     int getCostItemNum();
 
     /**
-     * <code>string gacha_prob_url = 9;</code>
+     * <code>string gacha_prob_url = 4;</code>
      * @return The gachaProbUrl.
      */
     java.lang.String getGachaProbUrl();
     /**
-     * <code>string gacha_prob_url = 9;</code>
+     * <code>string gacha_prob_url = 4;</code>
      * @return The bytes for gachaProbUrl.
      */
     com.google.protobuf.ByteString
         getGachaProbUrlBytes();
 
     /**
-     * <code>string gacha_prefab_path = 14;</code>
+     * <code>string gacha_prefab_path = 10;</code>
      * @return The gachaPrefabPath.
      */
     java.lang.String getGachaPrefabPath();
     /**
-     * <code>string gacha_prefab_path = 14;</code>
+     * <code>string gacha_prefab_path = 10;</code>
      * @return The bytes for gachaPrefabPath.
      */
     com.google.protobuf.ByteString
         getGachaPrefabPathBytes();
 
     /**
-     * <code>uint32 end_time = 6;</code>
+     * <code>uint32 end_time = 12;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>uint32 gacha_sort_id = 2;</code>
+     * <code>uint32 gacha_sort_id = 8;</code>
      * @return The gachaSortId.
      */
     int getGachaSortId();
 
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
      * @return A list containing the displayChronicle5ItemList.
      */
     java.util.List<java.lang.Integer> getDisplayChronicle5ItemListList();
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
      * @return The count of displayChronicle5ItemList.
      */
     int getDisplayChronicle5ItemListCount();
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
      * @param index The index of the element to return.
      * @return The displayChronicle5ItemList at the given index.
      */
     int getDisplayChronicle5ItemList(int index);
 
     /**
-     * <code>bool HMOJLEMLHDK = 1859;</code>
+     * <code>bool HMOJLEMLHDK = 1936;</code>
      * @return The hMOJLEMLHDK.
      */
     boolean getHMOJLEMLHDK();
 
     /**
-     * <code>repeated uint32 display_up4_item_list = 57;</code>
+     * <code>repeated uint32 display_up4_item_list = 472;</code>
      * @return A list containing the displayUp4ItemList.
      */
     java.util.List<java.lang.Integer> getDisplayUp4ItemListList();
     /**
-     * <code>repeated uint32 display_up4_item_list = 57;</code>
+     * <code>repeated uint32 display_up4_item_list = 472;</code>
      * @return The count of displayUp4ItemList.
      */
     int getDisplayUp4ItemListCount();
     /**
-     * <code>repeated uint32 display_up4_item_list = 57;</code>
+     * <code>repeated uint32 display_up4_item_list = 472;</code>
      * @param index The index of the element to return.
      * @return The displayUp4ItemList at the given index.
      */
     int getDisplayUp4ItemList(int index);
 
     /**
-     * <code>bool is_new_wish = 514;</code>
+     * <code>bool is_new_wish = 769;</code>
      * @return The isNewWish.
      */
     boolean getIsNewWish();
 
     /**
-     * <code>repeated uint32 display_up5_item_list = 856;</code>
+     * <code>repeated uint32 display_up5_item_list = 981;</code>
      * @return A list containing the displayUp5ItemList.
      */
     java.util.List<java.lang.Integer> getDisplayUp5ItemListList();
     /**
-     * <code>repeated uint32 display_up5_item_list = 856;</code>
+     * <code>repeated uint32 display_up5_item_list = 981;</code>
      * @return The count of displayUp5ItemList.
      */
     int getDisplayUp5ItemListCount();
     /**
-     * <code>repeated uint32 display_up5_item_list = 856;</code>
+     * <code>repeated uint32 display_up5_item_list = 981;</code>
      * @param index The index of the element to return.
      * @return The displayUp5ItemList at the given index.
      */
     int getDisplayUp5ItemList(int index);
 
     /**
-     * <code>string gacha_record_url_oversea = 414;</code>
+     * <code>string gacha_record_url_oversea = 540;</code>
      * @return The gachaRecordUrlOversea.
      */
     java.lang.String getGachaRecordUrlOversea();
     /**
-     * <code>string gacha_record_url_oversea = 414;</code>
+     * <code>string gacha_record_url_oversea = 540;</code>
      * @return The bytes for gachaRecordUrlOversea.
      */
     com.google.protobuf.ByteString
         getGachaRecordUrlOverseaBytes();
 
     /**
-     * <code>string gacha_prob_url_oversea = 1518;</code>
+     * <code>string gacha_prob_url_oversea = 1171;</code>
      * @return The gachaProbUrlOversea.
      */
     java.lang.String getGachaProbUrlOversea();
     /**
-     * <code>string gacha_prob_url_oversea = 1518;</code>
+     * <code>string gacha_prob_url_oversea = 1171;</code>
      * @return The bytes for gachaProbUrlOversea.
      */
     com.google.protobuf.ByteString
         getGachaProbUrlOverseaBytes();
 
     /**
-     * <code>string title_textmap = 366;</code>
+     * <code>string title_textmap = 1709;</code>
      * @return The titleTextmap.
      */
     java.lang.String getTitleTextmap();
     /**
-     * <code>string title_textmap = 366;</code>
+     * <code>string title_textmap = 1709;</code>
      * @return The bytes for titleTextmap.
      */
     com.google.protobuf.ByteString
         getTitleTextmapBytes();
 
     /**
-     * <code>uint32 wish_max_progress = 636;</code>
+     * <code>uint32 wish_max_progress = 97;</code>
      * @return The wishMaxProgress.
      */
     int getWishMaxProgress();
 
     /**
-     * <code>uint32 wish_progress = 1018;</code>
+     * <code>uint32 wish_progress = 1617;</code>
      * @return The wishProgress.
      */
     int getWishProgress();
 
     /**
-     * <code>uint32 cur_schedule_daily_gacha_times = 2039;</code>
+     * <code>uint32 cur_schedule_daily_gacha_times = 558;</code>
      * @return The curScheduleDailyGachaTimes.
      */
     int getCurScheduleDailyGachaTimes();
 
     /**
-     * <code>uint32 wish_item_id = 34;</code>
+     * <code>uint32 wish_item_id = 1447;</code>
      * @return The wishItemId.
      */
     int getWishItemId();
 
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> 
         getGachaUpInfoListList();
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo getGachaUpInfoList(int index);
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     int getGachaUpInfoListCount();
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfoOrBuilder> 
         getGachaUpInfoListOrBuilderList();
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfoOrBuilder getGachaUpInfoListOrBuilder(
         int index);
@@ -352,11 +352,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.class, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder.class);
     }
 
-    public static final int GACHA_PREVIEW_PREFAB_PATH_FIELD_NUMBER = 11;
+    public static final int GACHA_PREVIEW_PREFAB_PATH_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gachaPreviewPrefabPath_ = "";
     /**
-     * <code>string gacha_preview_prefab_path = 11;</code>
+     * <code>string gacha_preview_prefab_path = 13;</code>
      * @return The gachaPreviewPrefabPath.
      */
     @java.lang.Override
@@ -373,7 +373,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
     /**
-     * <code>string gacha_preview_prefab_path = 11;</code>
+     * <code>string gacha_preview_prefab_path = 13;</code>
      * @return The bytes for gachaPreviewPrefabPath.
      */
     @java.lang.Override
@@ -391,10 +391,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
 
-    public static final int TEN_COST_ITEM_ID_FIELD_NUMBER = 12;
+    public static final int TEN_COST_ITEM_ID_FIELD_NUMBER = 7;
     private int tenCostItemId_ = 0;
     /**
-     * <code>uint32 ten_cost_item_id = 12;</code>
+     * <code>uint32 ten_cost_item_id = 7;</code>
      * @return The tenCostItemId.
      */
     @java.lang.Override
@@ -402,10 +402,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return tenCostItemId_;
     }
 
-    public static final int GACHA_TYPE_FIELD_NUMBER = 5;
+    public static final int GACHA_TYPE_FIELD_NUMBER = 11;
     private int gachaType_ = 0;
     /**
-     * <code>uint32 gacha_type = 5;</code>
+     * <code>uint32 gacha_type = 11;</code>
      * @return The gachaType.
      */
     @java.lang.Override
@@ -413,10 +413,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return gachaType_;
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 10;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 6;
     private int beginTime_ = 0;
     /**
-     * <code>uint32 begin_time = 10;</code>
+     * <code>uint32 begin_time = 6;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -424,10 +424,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return beginTime_;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 4;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 15;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 4;</code>
+     * <code>uint32 schedule_id = 15;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -435,10 +435,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return scheduleId_;
     }
 
-    public static final int LEFT_GACHA_TIMES_FIELD_NUMBER = 8;
+    public static final int LEFT_GACHA_TIMES_FIELD_NUMBER = 5;
     private int leftGachaTimes_ = 0;
     /**
-     * <code>uint32 left_gacha_times = 8;</code>
+     * <code>uint32 left_gacha_times = 5;</code>
      * @return The leftGachaTimes.
      */
     @java.lang.Override
@@ -446,10 +446,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return leftGachaTimes_;
     }
 
-    public static final int TEN_COST_ITEM_NUM_FIELD_NUMBER = 1;
+    public static final int TEN_COST_ITEM_NUM_FIELD_NUMBER = 14;
     private int tenCostItemNum_ = 0;
     /**
-     * <code>uint32 ten_cost_item_num = 1;</code>
+     * <code>uint32 ten_cost_item_num = 14;</code>
      * @return The tenCostItemNum.
      */
     @java.lang.Override
@@ -457,10 +457,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return tenCostItemNum_;
     }
 
-    public static final int GACHA_TIMES_LIMIT_FIELD_NUMBER = 15;
+    public static final int GACHA_TIMES_LIMIT_FIELD_NUMBER = 1;
     private int gachaTimesLimit_ = 0;
     /**
-     * <code>uint32 gacha_times_limit = 15;</code>
+     * <code>uint32 gacha_times_limit = 1;</code>
      * @return The gachaTimesLimit.
      */
     @java.lang.Override
@@ -468,10 +468,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return gachaTimesLimit_;
     }
 
-    public static final int COST_ITEM_ID_FIELD_NUMBER = 13;
+    public static final int COST_ITEM_ID_FIELD_NUMBER = 3;
     private int costItemId_ = 0;
     /**
-     * <code>uint32 cost_item_id = 13;</code>
+     * <code>uint32 cost_item_id = 3;</code>
      * @return The costItemId.
      */
     @java.lang.Override
@@ -479,11 +479,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return costItemId_;
     }
 
-    public static final int GACHA_RECORD_URL_FIELD_NUMBER = 7;
+    public static final int GACHA_RECORD_URL_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gachaRecordUrl_ = "";
     /**
-     * <code>string gacha_record_url = 7;</code>
+     * <code>string gacha_record_url = 2;</code>
      * @return The gachaRecordUrl.
      */
     @java.lang.Override
@@ -500,7 +500,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
     /**
-     * <code>string gacha_record_url = 7;</code>
+     * <code>string gacha_record_url = 2;</code>
      * @return The bytes for gachaRecordUrl.
      */
     @java.lang.Override
@@ -518,10 +518,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
 
-    public static final int COST_ITEM_NUM_FIELD_NUMBER = 3;
+    public static final int COST_ITEM_NUM_FIELD_NUMBER = 9;
     private int costItemNum_ = 0;
     /**
-     * <code>uint32 cost_item_num = 3;</code>
+     * <code>uint32 cost_item_num = 9;</code>
      * @return The costItemNum.
      */
     @java.lang.Override
@@ -529,11 +529,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return costItemNum_;
     }
 
-    public static final int GACHA_PROB_URL_FIELD_NUMBER = 9;
+    public static final int GACHA_PROB_URL_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gachaProbUrl_ = "";
     /**
-     * <code>string gacha_prob_url = 9;</code>
+     * <code>string gacha_prob_url = 4;</code>
      * @return The gachaProbUrl.
      */
     @java.lang.Override
@@ -550,7 +550,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
     /**
-     * <code>string gacha_prob_url = 9;</code>
+     * <code>string gacha_prob_url = 4;</code>
      * @return The bytes for gachaProbUrl.
      */
     @java.lang.Override
@@ -568,11 +568,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
 
-    public static final int GACHA_PREFAB_PATH_FIELD_NUMBER = 14;
+    public static final int GACHA_PREFAB_PATH_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gachaPrefabPath_ = "";
     /**
-     * <code>string gacha_prefab_path = 14;</code>
+     * <code>string gacha_prefab_path = 10;</code>
      * @return The gachaPrefabPath.
      */
     @java.lang.Override
@@ -589,7 +589,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
     /**
-     * <code>string gacha_prefab_path = 14;</code>
+     * <code>string gacha_prefab_path = 10;</code>
      * @return The bytes for gachaPrefabPath.
      */
     @java.lang.Override
@@ -607,10 +607,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 6;
+    public static final int END_TIME_FIELD_NUMBER = 12;
     private int endTime_ = 0;
     /**
-     * <code>uint32 end_time = 6;</code>
+     * <code>uint32 end_time = 12;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -618,10 +618,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return endTime_;
     }
 
-    public static final int GACHA_SORT_ID_FIELD_NUMBER = 2;
+    public static final int GACHA_SORT_ID_FIELD_NUMBER = 8;
     private int gachaSortId_ = 0;
     /**
-     * <code>uint32 gacha_sort_id = 2;</code>
+     * <code>uint32 gacha_sort_id = 8;</code>
      * @return The gachaSortId.
      */
     @java.lang.Override
@@ -629,12 +629,12 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return gachaSortId_;
     }
 
-    public static final int DISPLAY_CHRONICLE_5_ITEM_LIST_FIELD_NUMBER = 1779;
+    public static final int DISPLAY_CHRONICLE_5_ITEM_LIST_FIELD_NUMBER = 20010;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList displayChronicle5ItemList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
      * @return A list containing the displayChronicle5ItemList.
      */
     @java.lang.Override
@@ -643,14 +643,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return displayChronicle5ItemList_;
     }
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
      * @return The count of displayChronicle5ItemList.
      */
     public int getDisplayChronicle5ItemListCount() {
       return displayChronicle5ItemList_.size();
     }
     /**
-     * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+     * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
      * @param index The index of the element to return.
      * @return The displayChronicle5ItemList at the given index.
      */
@@ -659,10 +659,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int displayChronicle5ItemListMemoizedSerializedSize = -1;
 
-    public static final int HMOJLEMLHDK_FIELD_NUMBER = 1859;
+    public static final int HMOJLEMLHDK_FIELD_NUMBER = 1936;
     private boolean hMOJLEMLHDK_ = false;
     /**
-     * <code>bool HMOJLEMLHDK = 1859;</code>
+     * <code>bool HMOJLEMLHDK = 1936;</code>
      * @return The hMOJLEMLHDK.
      */
     @java.lang.Override
@@ -670,12 +670,12 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return hMOJLEMLHDK_;
     }
 
-    public static final int DISPLAY_UP4_ITEM_LIST_FIELD_NUMBER = 57;
+    public static final int DISPLAY_UP4_ITEM_LIST_FIELD_NUMBER = 472;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList displayUp4ItemList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 display_up4_item_list = 57;</code>
+     * <code>repeated uint32 display_up4_item_list = 472;</code>
      * @return A list containing the displayUp4ItemList.
      */
     @java.lang.Override
@@ -684,14 +684,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return displayUp4ItemList_;
     }
     /**
-     * <code>repeated uint32 display_up4_item_list = 57;</code>
+     * <code>repeated uint32 display_up4_item_list = 472;</code>
      * @return The count of displayUp4ItemList.
      */
     public int getDisplayUp4ItemListCount() {
       return displayUp4ItemList_.size();
     }
     /**
-     * <code>repeated uint32 display_up4_item_list = 57;</code>
+     * <code>repeated uint32 display_up4_item_list = 472;</code>
      * @param index The index of the element to return.
      * @return The displayUp4ItemList at the given index.
      */
@@ -700,10 +700,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int displayUp4ItemListMemoizedSerializedSize = -1;
 
-    public static final int IS_NEW_WISH_FIELD_NUMBER = 514;
+    public static final int IS_NEW_WISH_FIELD_NUMBER = 769;
     private boolean isNewWish_ = false;
     /**
-     * <code>bool is_new_wish = 514;</code>
+     * <code>bool is_new_wish = 769;</code>
      * @return The isNewWish.
      */
     @java.lang.Override
@@ -711,12 +711,12 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return isNewWish_;
     }
 
-    public static final int DISPLAY_UP5_ITEM_LIST_FIELD_NUMBER = 856;
+    public static final int DISPLAY_UP5_ITEM_LIST_FIELD_NUMBER = 981;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList displayUp5ItemList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 display_up5_item_list = 856;</code>
+     * <code>repeated uint32 display_up5_item_list = 981;</code>
      * @return A list containing the displayUp5ItemList.
      */
     @java.lang.Override
@@ -725,14 +725,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return displayUp5ItemList_;
     }
     /**
-     * <code>repeated uint32 display_up5_item_list = 856;</code>
+     * <code>repeated uint32 display_up5_item_list = 981;</code>
      * @return The count of displayUp5ItemList.
      */
     public int getDisplayUp5ItemListCount() {
       return displayUp5ItemList_.size();
     }
     /**
-     * <code>repeated uint32 display_up5_item_list = 856;</code>
+     * <code>repeated uint32 display_up5_item_list = 981;</code>
      * @param index The index of the element to return.
      * @return The displayUp5ItemList at the given index.
      */
@@ -741,11 +741,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int displayUp5ItemListMemoizedSerializedSize = -1;
 
-    public static final int GACHA_RECORD_URL_OVERSEA_FIELD_NUMBER = 414;
+    public static final int GACHA_RECORD_URL_OVERSEA_FIELD_NUMBER = 540;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gachaRecordUrlOversea_ = "";
     /**
-     * <code>string gacha_record_url_oversea = 414;</code>
+     * <code>string gacha_record_url_oversea = 540;</code>
      * @return The gachaRecordUrlOversea.
      */
     @java.lang.Override
@@ -762,7 +762,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
     /**
-     * <code>string gacha_record_url_oversea = 414;</code>
+     * <code>string gacha_record_url_oversea = 540;</code>
      * @return The bytes for gachaRecordUrlOversea.
      */
     @java.lang.Override
@@ -780,11 +780,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
 
-    public static final int GACHA_PROB_URL_OVERSEA_FIELD_NUMBER = 1518;
+    public static final int GACHA_PROB_URL_OVERSEA_FIELD_NUMBER = 1171;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gachaProbUrlOversea_ = "";
     /**
-     * <code>string gacha_prob_url_oversea = 1518;</code>
+     * <code>string gacha_prob_url_oversea = 1171;</code>
      * @return The gachaProbUrlOversea.
      */
     @java.lang.Override
@@ -801,7 +801,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
     /**
-     * <code>string gacha_prob_url_oversea = 1518;</code>
+     * <code>string gacha_prob_url_oversea = 1171;</code>
      * @return The bytes for gachaProbUrlOversea.
      */
     @java.lang.Override
@@ -819,11 +819,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
 
-    public static final int TITLE_TEXTMAP_FIELD_NUMBER = 366;
+    public static final int TITLE_TEXTMAP_FIELD_NUMBER = 1709;
     @SuppressWarnings("serial")
     private volatile java.lang.Object titleTextmap_ = "";
     /**
-     * <code>string title_textmap = 366;</code>
+     * <code>string title_textmap = 1709;</code>
      * @return The titleTextmap.
      */
     @java.lang.Override
@@ -840,7 +840,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
     /**
-     * <code>string title_textmap = 366;</code>
+     * <code>string title_textmap = 1709;</code>
      * @return The bytes for titleTextmap.
      */
     @java.lang.Override
@@ -858,10 +858,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
     }
 
-    public static final int WISH_MAX_PROGRESS_FIELD_NUMBER = 636;
+    public static final int WISH_MAX_PROGRESS_FIELD_NUMBER = 97;
     private int wishMaxProgress_ = 0;
     /**
-     * <code>uint32 wish_max_progress = 636;</code>
+     * <code>uint32 wish_max_progress = 97;</code>
      * @return The wishMaxProgress.
      */
     @java.lang.Override
@@ -869,10 +869,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return wishMaxProgress_;
     }
 
-    public static final int WISH_PROGRESS_FIELD_NUMBER = 1018;
+    public static final int WISH_PROGRESS_FIELD_NUMBER = 1617;
     private int wishProgress_ = 0;
     /**
-     * <code>uint32 wish_progress = 1018;</code>
+     * <code>uint32 wish_progress = 1617;</code>
      * @return The wishProgress.
      */
     @java.lang.Override
@@ -880,10 +880,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return wishProgress_;
     }
 
-    public static final int CUR_SCHEDULE_DAILY_GACHA_TIMES_FIELD_NUMBER = 2039;
+    public static final int CUR_SCHEDULE_DAILY_GACHA_TIMES_FIELD_NUMBER = 558;
     private int curScheduleDailyGachaTimes_ = 0;
     /**
-     * <code>uint32 cur_schedule_daily_gacha_times = 2039;</code>
+     * <code>uint32 cur_schedule_daily_gacha_times = 558;</code>
      * @return The curScheduleDailyGachaTimes.
      */
     @java.lang.Override
@@ -891,10 +891,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return curScheduleDailyGachaTimes_;
     }
 
-    public static final int WISH_ITEM_ID_FIELD_NUMBER = 34;
+    public static final int WISH_ITEM_ID_FIELD_NUMBER = 1447;
     private int wishItemId_ = 0;
     /**
-     * <code>uint32 wish_item_id = 34;</code>
+     * <code>uint32 wish_item_id = 1447;</code>
      * @return The wishItemId.
      */
     @java.lang.Override
@@ -902,18 +902,18 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return wishItemId_;
     }
 
-    public static final int GACHA_UP_INFO_LIST_FIELD_NUMBER = 2013;
+    public static final int GACHA_UP_INFO_LIST_FIELD_NUMBER = 1726;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> gachaUpInfoList_;
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> getGachaUpInfoListList() {
       return gachaUpInfoList_;
     }
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfoOrBuilder> 
@@ -921,21 +921,21 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       return gachaUpInfoList_;
     }
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     @java.lang.Override
     public int getGachaUpInfoListCount() {
       return gachaUpInfoList_.size();
     }
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo getGachaUpInfoList(int index) {
       return gachaUpInfoList_.get(index);
     }
     /**
-     * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+     * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfoOrBuilder getGachaUpInfoListOrBuilder(
@@ -958,165 +958,165 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (tenCostItemNum_ != 0) {
-        output.writeUInt32(1, tenCostItemNum_);
-      }
-      if (gachaSortId_ != 0) {
-        output.writeUInt32(2, gachaSortId_);
-      }
-      if (costItemNum_ != 0) {
-        output.writeUInt32(3, costItemNum_);
-      }
-      if (scheduleId_ != 0) {
-        output.writeUInt32(4, scheduleId_);
-      }
-      if (gachaType_ != 0) {
-        output.writeUInt32(5, gachaType_);
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(6, endTime_);
+      if (gachaTimesLimit_ != 0) {
+        output.writeUInt32(1, gachaTimesLimit_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaRecordUrl_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, gachaRecordUrl_);
-      }
-      if (leftGachaTimes_ != 0) {
-        output.writeUInt32(8, leftGachaTimes_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaProbUrl_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 9, gachaProbUrl_);
-      }
-      if (beginTime_ != 0) {
-        output.writeUInt32(10, beginTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaPreviewPrefabPath_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 11, gachaPreviewPrefabPath_);
-      }
-      if (tenCostItemId_ != 0) {
-        output.writeUInt32(12, tenCostItemId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, gachaRecordUrl_);
       }
       if (costItemId_ != 0) {
-        output.writeUInt32(13, costItemId_);
+        output.writeUInt32(3, costItemId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaProbUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, gachaProbUrl_);
+      }
+      if (leftGachaTimes_ != 0) {
+        output.writeUInt32(5, leftGachaTimes_);
+      }
+      if (beginTime_ != 0) {
+        output.writeUInt32(6, beginTime_);
+      }
+      if (tenCostItemId_ != 0) {
+        output.writeUInt32(7, tenCostItemId_);
+      }
+      if (gachaSortId_ != 0) {
+        output.writeUInt32(8, gachaSortId_);
+      }
+      if (costItemNum_ != 0) {
+        output.writeUInt32(9, costItemNum_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaPrefabPath_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 14, gachaPrefabPath_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 10, gachaPrefabPath_);
       }
-      if (gachaTimesLimit_ != 0) {
-        output.writeUInt32(15, gachaTimesLimit_);
+      if (gachaType_ != 0) {
+        output.writeUInt32(11, gachaType_);
       }
-      if (wishItemId_ != 0) {
-        output.writeUInt32(34, wishItemId_);
+      if (endTime_ != 0) {
+        output.writeUInt32(12, endTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaPreviewPrefabPath_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 13, gachaPreviewPrefabPath_);
+      }
+      if (tenCostItemNum_ != 0) {
+        output.writeUInt32(14, tenCostItemNum_);
+      }
+      if (scheduleId_ != 0) {
+        output.writeUInt32(15, scheduleId_);
+      }
+      if (wishMaxProgress_ != 0) {
+        output.writeUInt32(97, wishMaxProgress_);
       }
       if (getDisplayUp4ItemListList().size() > 0) {
-        output.writeUInt32NoTag(458);
+        output.writeUInt32NoTag(3778);
         output.writeUInt32NoTag(displayUp4ItemListMemoizedSerializedSize);
       }
       for (int i = 0; i < displayUp4ItemList_.size(); i++) {
         output.writeUInt32NoTag(displayUp4ItemList_.getInt(i));
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(titleTextmap_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 366, titleTextmap_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaRecordUrlOversea_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 414, gachaRecordUrlOversea_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 540, gachaRecordUrlOversea_);
+      }
+      if (curScheduleDailyGachaTimes_ != 0) {
+        output.writeUInt32(558, curScheduleDailyGachaTimes_);
       }
       if (isNewWish_ != false) {
-        output.writeBool(514, isNewWish_);
-      }
-      if (wishMaxProgress_ != 0) {
-        output.writeUInt32(636, wishMaxProgress_);
+        output.writeBool(769, isNewWish_);
       }
       if (getDisplayUp5ItemListList().size() > 0) {
-        output.writeUInt32NoTag(6850);
+        output.writeUInt32NoTag(7850);
         output.writeUInt32NoTag(displayUp5ItemListMemoizedSerializedSize);
       }
       for (int i = 0; i < displayUp5ItemList_.size(); i++) {
         output.writeUInt32NoTag(displayUp5ItemList_.getInt(i));
       }
-      if (wishProgress_ != 0) {
-        output.writeUInt32(1018, wishProgress_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaProbUrlOversea_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1518, gachaProbUrlOversea_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 1171, gachaProbUrlOversea_);
+      }
+      if (wishItemId_ != 0) {
+        output.writeUInt32(1447, wishItemId_);
+      }
+      if (wishProgress_ != 0) {
+        output.writeUInt32(1617, wishProgress_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(titleTextmap_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1709, titleTextmap_);
+      }
+      for (int i = 0; i < gachaUpInfoList_.size(); i++) {
+        output.writeMessage(1726, gachaUpInfoList_.get(i));
+      }
+      if (hMOJLEMLHDK_ != false) {
+        output.writeBool(1936, hMOJLEMLHDK_);
       }
       if (getDisplayChronicle5ItemListList().size() > 0) {
-        output.writeUInt32NoTag(14234);
+        output.writeUInt32NoTag(160082);
         output.writeUInt32NoTag(displayChronicle5ItemListMemoizedSerializedSize);
       }
       for (int i = 0; i < displayChronicle5ItemList_.size(); i++) {
         output.writeUInt32NoTag(displayChronicle5ItemList_.getInt(i));
       }
-      if (hMOJLEMLHDK_ != false) {
-        output.writeBool(1859, hMOJLEMLHDK_);
-      }
-      for (int i = 0; i < gachaUpInfoList_.size(); i++) {
-        output.writeMessage(2013, gachaUpInfoList_.get(i));
-      }
-      if (curScheduleDailyGachaTimes_ != 0) {
-        output.writeUInt32(2039, curScheduleDailyGachaTimes_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (tenCostItemNum_ != 0) {
+      if (gachaTimesLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, tenCostItemNum_);
-      }
-      if (gachaSortId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, gachaSortId_);
-      }
-      if (costItemNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, costItemNum_);
-      }
-      if (scheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, scheduleId_);
-      }
-      if (gachaType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, gachaType_);
-      }
-      if (endTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, endTime_);
+          .computeUInt32Size(1, gachaTimesLimit_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaRecordUrl_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, gachaRecordUrl_);
-      }
-      if (leftGachaTimes_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, leftGachaTimes_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaProbUrl_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(9, gachaProbUrl_);
-      }
-      if (beginTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, beginTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaPreviewPrefabPath_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, gachaPreviewPrefabPath_);
-      }
-      if (tenCostItemId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, tenCostItemId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, gachaRecordUrl_);
       }
       if (costItemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, costItemId_);
+          .computeUInt32Size(3, costItemId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaProbUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, gachaProbUrl_);
+      }
+      if (leftGachaTimes_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, leftGachaTimes_);
+      }
+      if (beginTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, beginTime_);
+      }
+      if (tenCostItemId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, tenCostItemId_);
+      }
+      if (gachaSortId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, gachaSortId_);
+      }
+      if (costItemNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, costItemNum_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaPrefabPath_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, gachaPrefabPath_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, gachaPrefabPath_);
       }
-      if (gachaTimesLimit_ != 0) {
+      if (gachaType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, gachaTimesLimit_);
+          .computeUInt32Size(11, gachaType_);
       }
-      if (wishItemId_ != 0) {
+      if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(34, wishItemId_);
+          .computeUInt32Size(12, endTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaPreviewPrefabPath_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, gachaPreviewPrefabPath_);
+      }
+      if (tenCostItemNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, tenCostItemNum_);
+      }
+      if (scheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, scheduleId_);
+      }
+      if (wishMaxProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(97, wishMaxProgress_);
       }
       {
         int dataSize = 0;
@@ -1132,19 +1132,16 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
         displayUp4ItemListMemoizedSerializedSize = dataSize;
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(titleTextmap_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(366, titleTextmap_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaRecordUrlOversea_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(414, gachaRecordUrlOversea_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(540, gachaRecordUrlOversea_);
+      }
+      if (curScheduleDailyGachaTimes_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(558, curScheduleDailyGachaTimes_);
       }
       if (isNewWish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(514, isNewWish_);
-      }
-      if (wishMaxProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(636, wishMaxProgress_);
+          .computeBoolSize(769, isNewWish_);
       }
       {
         int dataSize = 0;
@@ -1160,30 +1157,19 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
         displayUp5ItemListMemoizedSerializedSize = dataSize;
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaProbUrlOversea_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1171, gachaProbUrlOversea_);
+      }
+      if (wishItemId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1447, wishItemId_);
+      }
       if (wishProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1018, wishProgress_);
+          .computeUInt32Size(1617, wishProgress_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaProbUrlOversea_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1518, gachaProbUrlOversea_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < displayChronicle5ItemList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(displayChronicle5ItemList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getDisplayChronicle5ItemListList().isEmpty()) {
-          size += 2;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        displayChronicle5ItemListMemoizedSerializedSize = dataSize;
-      }
-      if (hMOJLEMLHDK_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1859, hMOJLEMLHDK_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(titleTextmap_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1709, titleTextmap_);
       }
 
           {
@@ -1194,9 +1180,23 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
             }
             size += 2 * count;
           }
-      if (curScheduleDailyGachaTimes_ != 0) {
+      if (hMOJLEMLHDK_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2039, curScheduleDailyGachaTimes_);
+          .computeBoolSize(1936, hMOJLEMLHDK_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < displayChronicle5ItemList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(displayChronicle5ItemList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getDisplayChronicle5ItemListList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        displayChronicle5ItemListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -1842,92 +1842,92 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
                 done = true;
                 break;
               case 8: {
-                tenCostItemNum_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 8
-              case 16: {
-                gachaSortId_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
-                break;
-              } // case 16
-              case 24: {
-                costItemNum_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 24
-              case 32: {
-                scheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
-              case 40: {
-                gachaType_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 48: {
-                endTime_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 48
-              case 58: {
-                gachaRecordUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 58
-              case 64: {
-                leftGachaTimes_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 64
-              case 74: {
-                gachaProbUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 74
-              case 80: {
-                beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 90: {
-                gachaPreviewPrefabPath_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 90
-              case 96: {
-                tenCostItemId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 104: {
-                costItemId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 104
-              case 114: {
-                gachaPrefabPath_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 114
-              case 120: {
                 gachaTimesLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 120
-              case 272: {
-                wishItemId_ = input.readUInt32();
-                bitField0_ |= 0x04000000;
+              } // case 8
+              case 18: {
+                gachaRecordUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
                 break;
-              } // case 272
-              case 456: {
+              } // case 18
+              case 24: {
+                costItemId_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 24
+              case 34: {
+                gachaProbUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 34
+              case 40: {
+                leftGachaTimes_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 40
+              case 48: {
+                beginTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 48
+              case 56: {
+                tenCostItemId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 64: {
+                gachaSortId_ = input.readUInt32();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 64
+              case 72: {
+                costItemNum_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 72
+              case 82: {
+                gachaPrefabPath_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 82
+              case 88: {
+                gachaType_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 96: {
+                endTime_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 96
+              case 106: {
+                gachaPreviewPrefabPath_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 106
+              case 112: {
+                tenCostItemNum_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 112
+              case 120: {
+                scheduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 120
+              case 776: {
+                wishMaxProgress_ = input.readUInt32();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 776
+              case 3776: {
                 int v = input.readUInt32();
                 ensureDisplayUp4ItemListIsMutable();
                 displayUp4ItemList_.addInt(v);
                 break;
-              } // case 456
-              case 458: {
+              } // case 3776
+              case 3778: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDisplayUp4ItemListIsMutable();
@@ -1936,34 +1936,29 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
                 }
                 input.popLimit(limit);
                 break;
-              } // case 458
-              case 2930: {
-                titleTextmap_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00400000;
-                break;
-              } // case 2930
-              case 3314: {
+              } // case 3778
+              case 4322: {
                 gachaRecordUrlOversea_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00100000;
                 break;
-              } // case 3314
-              case 4112: {
+              } // case 4322
+              case 4464: {
+                curScheduleDailyGachaTimes_ = input.readUInt32();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 4464
+              case 6152: {
                 isNewWish_ = input.readBool();
                 bitField0_ |= 0x00040000;
                 break;
-              } // case 4112
-              case 5088: {
-                wishMaxProgress_ = input.readUInt32();
-                bitField0_ |= 0x00800000;
-                break;
-              } // case 5088
-              case 6848: {
+              } // case 6152
+              case 7848: {
                 int v = input.readUInt32();
                 ensureDisplayUp5ItemListIsMutable();
                 displayUp5ItemList_.addInt(v);
                 break;
-              } // case 6848
-              case 6850: {
+              } // case 7848
+              case 7850: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDisplayUp5ItemListIsMutable();
@@ -1972,39 +1967,28 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
                 }
                 input.popLimit(limit);
                 break;
-              } // case 6850
-              case 8144: {
-                wishProgress_ = input.readUInt32();
-                bitField0_ |= 0x01000000;
-                break;
-              } // case 8144
-              case 12146: {
+              } // case 7850
+              case 9370: {
                 gachaProbUrlOversea_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 12146
-              case 14232: {
-                int v = input.readUInt32();
-                ensureDisplayChronicle5ItemListIsMutable();
-                displayChronicle5ItemList_.addInt(v);
+              } // case 9370
+              case 11576: {
+                wishItemId_ = input.readUInt32();
+                bitField0_ |= 0x04000000;
                 break;
-              } // case 14232
-              case 14234: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureDisplayChronicle5ItemListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  displayChronicle5ItemList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
+              } // case 11576
+              case 12936: {
+                wishProgress_ = input.readUInt32();
+                bitField0_ |= 0x01000000;
                 break;
-              } // case 14234
-              case 14872: {
-                hMOJLEMLHDK_ = input.readBool();
-                bitField0_ |= 0x00010000;
+              } // case 12936
+              case 13674: {
+                titleTextmap_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00400000;
                 break;
-              } // case 14872
-              case 16106: {
+              } // case 13674
+              case 13810: {
                 emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.parser(),
@@ -2016,12 +2000,28 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
                   gachaUpInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 16106
-              case 16312: {
-                curScheduleDailyGachaTimes_ = input.readUInt32();
-                bitField0_ |= 0x02000000;
+              } // case 13810
+              case 15488: {
+                hMOJLEMLHDK_ = input.readBool();
+                bitField0_ |= 0x00010000;
                 break;
-              } // case 16312
+              } // case 15488
+              case 160080: {
+                int v = input.readUInt32();
+                ensureDisplayChronicle5ItemListIsMutable();
+                displayChronicle5ItemList_.addInt(v);
+                break;
+              } // case 160080
+              case 160082: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureDisplayChronicle5ItemListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  displayChronicle5ItemList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160082
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2041,7 +2041,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private java.lang.Object gachaPreviewPrefabPath_ = "";
       /**
-       * <code>string gacha_preview_prefab_path = 11;</code>
+       * <code>string gacha_preview_prefab_path = 13;</code>
        * @return The gachaPreviewPrefabPath.
        */
       public java.lang.String getGachaPreviewPrefabPath() {
@@ -2057,7 +2057,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_preview_prefab_path = 11;</code>
+       * <code>string gacha_preview_prefab_path = 13;</code>
        * @return The bytes for gachaPreviewPrefabPath.
        */
       public com.google.protobuf.ByteString
@@ -2074,7 +2074,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_preview_prefab_path = 11;</code>
+       * <code>string gacha_preview_prefab_path = 13;</code>
        * @param value The gachaPreviewPrefabPath to set.
        * @return This builder for chaining.
        */
@@ -2087,7 +2087,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_preview_prefab_path = 11;</code>
+       * <code>string gacha_preview_prefab_path = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaPreviewPrefabPath() {
@@ -2097,7 +2097,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_preview_prefab_path = 11;</code>
+       * <code>string gacha_preview_prefab_path = 13;</code>
        * @param value The bytes for gachaPreviewPrefabPath to set.
        * @return This builder for chaining.
        */
@@ -2113,7 +2113,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int tenCostItemId_ ;
       /**
-       * <code>uint32 ten_cost_item_id = 12;</code>
+       * <code>uint32 ten_cost_item_id = 7;</code>
        * @return The tenCostItemId.
        */
       @java.lang.Override
@@ -2121,7 +2121,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return tenCostItemId_;
       }
       /**
-       * <code>uint32 ten_cost_item_id = 12;</code>
+       * <code>uint32 ten_cost_item_id = 7;</code>
        * @param value The tenCostItemId to set.
        * @return This builder for chaining.
        */
@@ -2133,7 +2133,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 ten_cost_item_id = 12;</code>
+       * <code>uint32 ten_cost_item_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearTenCostItemId() {
@@ -2145,7 +2145,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int gachaType_ ;
       /**
-       * <code>uint32 gacha_type = 5;</code>
+       * <code>uint32 gacha_type = 11;</code>
        * @return The gachaType.
        */
       @java.lang.Override
@@ -2153,7 +2153,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return gachaType_;
       }
       /**
-       * <code>uint32 gacha_type = 5;</code>
+       * <code>uint32 gacha_type = 11;</code>
        * @param value The gachaType to set.
        * @return This builder for chaining.
        */
@@ -2165,7 +2165,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 gacha_type = 5;</code>
+       * <code>uint32 gacha_type = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaType() {
@@ -2177,7 +2177,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 10;</code>
+       * <code>uint32 begin_time = 6;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -2185,7 +2185,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 10;</code>
+       * <code>uint32 begin_time = 6;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -2197,7 +2197,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 begin_time = 10;</code>
+       * <code>uint32 begin_time = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -2209,7 +2209,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 4;</code>
+       * <code>uint32 schedule_id = 15;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -2217,7 +2217,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 4;</code>
+       * <code>uint32 schedule_id = 15;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -2229,7 +2229,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 4;</code>
+       * <code>uint32 schedule_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -2241,7 +2241,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int leftGachaTimes_ ;
       /**
-       * <code>uint32 left_gacha_times = 8;</code>
+       * <code>uint32 left_gacha_times = 5;</code>
        * @return The leftGachaTimes.
        */
       @java.lang.Override
@@ -2249,7 +2249,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return leftGachaTimes_;
       }
       /**
-       * <code>uint32 left_gacha_times = 8;</code>
+       * <code>uint32 left_gacha_times = 5;</code>
        * @param value The leftGachaTimes to set.
        * @return This builder for chaining.
        */
@@ -2261,7 +2261,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 left_gacha_times = 8;</code>
+       * <code>uint32 left_gacha_times = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearLeftGachaTimes() {
@@ -2273,7 +2273,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int tenCostItemNum_ ;
       /**
-       * <code>uint32 ten_cost_item_num = 1;</code>
+       * <code>uint32 ten_cost_item_num = 14;</code>
        * @return The tenCostItemNum.
        */
       @java.lang.Override
@@ -2281,7 +2281,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return tenCostItemNum_;
       }
       /**
-       * <code>uint32 ten_cost_item_num = 1;</code>
+       * <code>uint32 ten_cost_item_num = 14;</code>
        * @param value The tenCostItemNum to set.
        * @return This builder for chaining.
        */
@@ -2293,7 +2293,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 ten_cost_item_num = 1;</code>
+       * <code>uint32 ten_cost_item_num = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearTenCostItemNum() {
@@ -2305,7 +2305,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int gachaTimesLimit_ ;
       /**
-       * <code>uint32 gacha_times_limit = 15;</code>
+       * <code>uint32 gacha_times_limit = 1;</code>
        * @return The gachaTimesLimit.
        */
       @java.lang.Override
@@ -2313,7 +2313,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return gachaTimesLimit_;
       }
       /**
-       * <code>uint32 gacha_times_limit = 15;</code>
+       * <code>uint32 gacha_times_limit = 1;</code>
        * @param value The gachaTimesLimit to set.
        * @return This builder for chaining.
        */
@@ -2325,7 +2325,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 gacha_times_limit = 15;</code>
+       * <code>uint32 gacha_times_limit = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaTimesLimit() {
@@ -2337,7 +2337,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int costItemId_ ;
       /**
-       * <code>uint32 cost_item_id = 13;</code>
+       * <code>uint32 cost_item_id = 3;</code>
        * @return The costItemId.
        */
       @java.lang.Override
@@ -2345,7 +2345,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return costItemId_;
       }
       /**
-       * <code>uint32 cost_item_id = 13;</code>
+       * <code>uint32 cost_item_id = 3;</code>
        * @param value The costItemId to set.
        * @return This builder for chaining.
        */
@@ -2357,7 +2357,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 cost_item_id = 13;</code>
+       * <code>uint32 cost_item_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostItemId() {
@@ -2369,7 +2369,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private java.lang.Object gachaRecordUrl_ = "";
       /**
-       * <code>string gacha_record_url = 7;</code>
+       * <code>string gacha_record_url = 2;</code>
        * @return The gachaRecordUrl.
        */
       public java.lang.String getGachaRecordUrl() {
@@ -2385,7 +2385,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_record_url = 7;</code>
+       * <code>string gacha_record_url = 2;</code>
        * @return The bytes for gachaRecordUrl.
        */
       public com.google.protobuf.ByteString
@@ -2402,7 +2402,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_record_url = 7;</code>
+       * <code>string gacha_record_url = 2;</code>
        * @param value The gachaRecordUrl to set.
        * @return This builder for chaining.
        */
@@ -2415,7 +2415,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_record_url = 7;</code>
+       * <code>string gacha_record_url = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaRecordUrl() {
@@ -2425,7 +2425,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_record_url = 7;</code>
+       * <code>string gacha_record_url = 2;</code>
        * @param value The bytes for gachaRecordUrl to set.
        * @return This builder for chaining.
        */
@@ -2441,7 +2441,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int costItemNum_ ;
       /**
-       * <code>uint32 cost_item_num = 3;</code>
+       * <code>uint32 cost_item_num = 9;</code>
        * @return The costItemNum.
        */
       @java.lang.Override
@@ -2449,7 +2449,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return costItemNum_;
       }
       /**
-       * <code>uint32 cost_item_num = 3;</code>
+       * <code>uint32 cost_item_num = 9;</code>
        * @param value The costItemNum to set.
        * @return This builder for chaining.
        */
@@ -2461,7 +2461,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 cost_item_num = 3;</code>
+       * <code>uint32 cost_item_num = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostItemNum() {
@@ -2473,7 +2473,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private java.lang.Object gachaProbUrl_ = "";
       /**
-       * <code>string gacha_prob_url = 9;</code>
+       * <code>string gacha_prob_url = 4;</code>
        * @return The gachaProbUrl.
        */
       public java.lang.String getGachaProbUrl() {
@@ -2489,7 +2489,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_prob_url = 9;</code>
+       * <code>string gacha_prob_url = 4;</code>
        * @return The bytes for gachaProbUrl.
        */
       public com.google.protobuf.ByteString
@@ -2506,7 +2506,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_prob_url = 9;</code>
+       * <code>string gacha_prob_url = 4;</code>
        * @param value The gachaProbUrl to set.
        * @return This builder for chaining.
        */
@@ -2519,7 +2519,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_prob_url = 9;</code>
+       * <code>string gacha_prob_url = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaProbUrl() {
@@ -2529,7 +2529,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_prob_url = 9;</code>
+       * <code>string gacha_prob_url = 4;</code>
        * @param value The bytes for gachaProbUrl to set.
        * @return This builder for chaining.
        */
@@ -2545,7 +2545,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private java.lang.Object gachaPrefabPath_ = "";
       /**
-       * <code>string gacha_prefab_path = 14;</code>
+       * <code>string gacha_prefab_path = 10;</code>
        * @return The gachaPrefabPath.
        */
       public java.lang.String getGachaPrefabPath() {
@@ -2561,7 +2561,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_prefab_path = 14;</code>
+       * <code>string gacha_prefab_path = 10;</code>
        * @return The bytes for gachaPrefabPath.
        */
       public com.google.protobuf.ByteString
@@ -2578,7 +2578,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_prefab_path = 14;</code>
+       * <code>string gacha_prefab_path = 10;</code>
        * @param value The gachaPrefabPath to set.
        * @return This builder for chaining.
        */
@@ -2591,7 +2591,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_prefab_path = 14;</code>
+       * <code>string gacha_prefab_path = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaPrefabPath() {
@@ -2601,7 +2601,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_prefab_path = 14;</code>
+       * <code>string gacha_prefab_path = 10;</code>
        * @param value The bytes for gachaPrefabPath to set.
        * @return This builder for chaining.
        */
@@ -2617,7 +2617,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 6;</code>
+       * <code>uint32 end_time = 12;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -2625,7 +2625,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 6;</code>
+       * <code>uint32 end_time = 12;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -2637,7 +2637,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 end_time = 6;</code>
+       * <code>uint32 end_time = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -2649,7 +2649,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int gachaSortId_ ;
       /**
-       * <code>uint32 gacha_sort_id = 2;</code>
+       * <code>uint32 gacha_sort_id = 8;</code>
        * @return The gachaSortId.
        */
       @java.lang.Override
@@ -2657,7 +2657,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return gachaSortId_;
       }
       /**
-       * <code>uint32 gacha_sort_id = 2;</code>
+       * <code>uint32 gacha_sort_id = 8;</code>
        * @param value The gachaSortId to set.
        * @return This builder for chaining.
        */
@@ -2669,7 +2669,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 gacha_sort_id = 2;</code>
+       * <code>uint32 gacha_sort_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaSortId() {
@@ -2687,7 +2687,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00008000;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
        * @return A list containing the displayChronicle5ItemList.
        */
       public java.util.List<java.lang.Integer>
@@ -2696,14 +2696,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayChronicle5ItemList_;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
        * @return The count of displayChronicle5ItemList.
        */
       public int getDisplayChronicle5ItemListCount() {
         return displayChronicle5ItemList_.size();
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
        * @param index The index of the element to return.
        * @return The displayChronicle5ItemList at the given index.
        */
@@ -2711,7 +2711,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayChronicle5ItemList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
        * @param index The index to set the value at.
        * @param value The displayChronicle5ItemList to set.
        * @return This builder for chaining.
@@ -2726,7 +2726,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
        * @param value The displayChronicle5ItemList to add.
        * @return This builder for chaining.
        */
@@ -2739,7 +2739,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
        * @param values The displayChronicle5ItemList to add.
        * @return This builder for chaining.
        */
@@ -2753,7 +2753,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_chronicle_5_item_list = 1779;</code>
+       * <code>repeated uint32 display_chronicle_5_item_list = 20010;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisplayChronicle5ItemList() {
@@ -2765,7 +2765,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private boolean hMOJLEMLHDK_ ;
       /**
-       * <code>bool HMOJLEMLHDK = 1859;</code>
+       * <code>bool HMOJLEMLHDK = 1936;</code>
        * @return The hMOJLEMLHDK.
        */
       @java.lang.Override
@@ -2773,7 +2773,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return hMOJLEMLHDK_;
       }
       /**
-       * <code>bool HMOJLEMLHDK = 1859;</code>
+       * <code>bool HMOJLEMLHDK = 1936;</code>
        * @param value The hMOJLEMLHDK to set.
        * @return This builder for chaining.
        */
@@ -2785,7 +2785,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>bool HMOJLEMLHDK = 1859;</code>
+       * <code>bool HMOJLEMLHDK = 1936;</code>
        * @return This builder for chaining.
        */
       public Builder clearHMOJLEMLHDK() {
@@ -2803,7 +2803,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00020000;
       }
       /**
-       * <code>repeated uint32 display_up4_item_list = 57;</code>
+       * <code>repeated uint32 display_up4_item_list = 472;</code>
        * @return A list containing the displayUp4ItemList.
        */
       public java.util.List<java.lang.Integer>
@@ -2812,14 +2812,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayUp4ItemList_;
       }
       /**
-       * <code>repeated uint32 display_up4_item_list = 57;</code>
+       * <code>repeated uint32 display_up4_item_list = 472;</code>
        * @return The count of displayUp4ItemList.
        */
       public int getDisplayUp4ItemListCount() {
         return displayUp4ItemList_.size();
       }
       /**
-       * <code>repeated uint32 display_up4_item_list = 57;</code>
+       * <code>repeated uint32 display_up4_item_list = 472;</code>
        * @param index The index of the element to return.
        * @return The displayUp4ItemList at the given index.
        */
@@ -2827,7 +2827,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayUp4ItemList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 display_up4_item_list = 57;</code>
+       * <code>repeated uint32 display_up4_item_list = 472;</code>
        * @param index The index to set the value at.
        * @param value The displayUp4ItemList to set.
        * @return This builder for chaining.
@@ -2842,7 +2842,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_up4_item_list = 57;</code>
+       * <code>repeated uint32 display_up4_item_list = 472;</code>
        * @param value The displayUp4ItemList to add.
        * @return This builder for chaining.
        */
@@ -2855,7 +2855,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_up4_item_list = 57;</code>
+       * <code>repeated uint32 display_up4_item_list = 472;</code>
        * @param values The displayUp4ItemList to add.
        * @return This builder for chaining.
        */
@@ -2869,7 +2869,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_up4_item_list = 57;</code>
+       * <code>repeated uint32 display_up4_item_list = 472;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisplayUp4ItemList() {
@@ -2881,7 +2881,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private boolean isNewWish_ ;
       /**
-       * <code>bool is_new_wish = 514;</code>
+       * <code>bool is_new_wish = 769;</code>
        * @return The isNewWish.
        */
       @java.lang.Override
@@ -2889,7 +2889,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return isNewWish_;
       }
       /**
-       * <code>bool is_new_wish = 514;</code>
+       * <code>bool is_new_wish = 769;</code>
        * @param value The isNewWish to set.
        * @return This builder for chaining.
        */
@@ -2901,7 +2901,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>bool is_new_wish = 514;</code>
+       * <code>bool is_new_wish = 769;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewWish() {
@@ -2919,7 +2919,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00080000;
       }
       /**
-       * <code>repeated uint32 display_up5_item_list = 856;</code>
+       * <code>repeated uint32 display_up5_item_list = 981;</code>
        * @return A list containing the displayUp5ItemList.
        */
       public java.util.List<java.lang.Integer>
@@ -2928,14 +2928,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayUp5ItemList_;
       }
       /**
-       * <code>repeated uint32 display_up5_item_list = 856;</code>
+       * <code>repeated uint32 display_up5_item_list = 981;</code>
        * @return The count of displayUp5ItemList.
        */
       public int getDisplayUp5ItemListCount() {
         return displayUp5ItemList_.size();
       }
       /**
-       * <code>repeated uint32 display_up5_item_list = 856;</code>
+       * <code>repeated uint32 display_up5_item_list = 981;</code>
        * @param index The index of the element to return.
        * @return The displayUp5ItemList at the given index.
        */
@@ -2943,7 +2943,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return displayUp5ItemList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 display_up5_item_list = 856;</code>
+       * <code>repeated uint32 display_up5_item_list = 981;</code>
        * @param index The index to set the value at.
        * @param value The displayUp5ItemList to set.
        * @return This builder for chaining.
@@ -2958,7 +2958,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_up5_item_list = 856;</code>
+       * <code>repeated uint32 display_up5_item_list = 981;</code>
        * @param value The displayUp5ItemList to add.
        * @return This builder for chaining.
        */
@@ -2971,7 +2971,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_up5_item_list = 856;</code>
+       * <code>repeated uint32 display_up5_item_list = 981;</code>
        * @param values The displayUp5ItemList to add.
        * @return This builder for chaining.
        */
@@ -2985,7 +2985,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 display_up5_item_list = 856;</code>
+       * <code>repeated uint32 display_up5_item_list = 981;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisplayUp5ItemList() {
@@ -2997,7 +2997,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private java.lang.Object gachaRecordUrlOversea_ = "";
       /**
-       * <code>string gacha_record_url_oversea = 414;</code>
+       * <code>string gacha_record_url_oversea = 540;</code>
        * @return The gachaRecordUrlOversea.
        */
       public java.lang.String getGachaRecordUrlOversea() {
@@ -3013,7 +3013,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_record_url_oversea = 414;</code>
+       * <code>string gacha_record_url_oversea = 540;</code>
        * @return The bytes for gachaRecordUrlOversea.
        */
       public com.google.protobuf.ByteString
@@ -3030,7 +3030,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_record_url_oversea = 414;</code>
+       * <code>string gacha_record_url_oversea = 540;</code>
        * @param value The gachaRecordUrlOversea to set.
        * @return This builder for chaining.
        */
@@ -3043,7 +3043,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_record_url_oversea = 414;</code>
+       * <code>string gacha_record_url_oversea = 540;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaRecordUrlOversea() {
@@ -3053,7 +3053,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_record_url_oversea = 414;</code>
+       * <code>string gacha_record_url_oversea = 540;</code>
        * @param value The bytes for gachaRecordUrlOversea to set.
        * @return This builder for chaining.
        */
@@ -3069,7 +3069,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private java.lang.Object gachaProbUrlOversea_ = "";
       /**
-       * <code>string gacha_prob_url_oversea = 1518;</code>
+       * <code>string gacha_prob_url_oversea = 1171;</code>
        * @return The gachaProbUrlOversea.
        */
       public java.lang.String getGachaProbUrlOversea() {
@@ -3085,7 +3085,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_prob_url_oversea = 1518;</code>
+       * <code>string gacha_prob_url_oversea = 1171;</code>
        * @return The bytes for gachaProbUrlOversea.
        */
       public com.google.protobuf.ByteString
@@ -3102,7 +3102,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string gacha_prob_url_oversea = 1518;</code>
+       * <code>string gacha_prob_url_oversea = 1171;</code>
        * @param value The gachaProbUrlOversea to set.
        * @return This builder for chaining.
        */
@@ -3115,7 +3115,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_prob_url_oversea = 1518;</code>
+       * <code>string gacha_prob_url_oversea = 1171;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaProbUrlOversea() {
@@ -3125,7 +3125,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string gacha_prob_url_oversea = 1518;</code>
+       * <code>string gacha_prob_url_oversea = 1171;</code>
        * @param value The bytes for gachaProbUrlOversea to set.
        * @return This builder for chaining.
        */
@@ -3141,7 +3141,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private java.lang.Object titleTextmap_ = "";
       /**
-       * <code>string title_textmap = 366;</code>
+       * <code>string title_textmap = 1709;</code>
        * @return The titleTextmap.
        */
       public java.lang.String getTitleTextmap() {
@@ -3157,7 +3157,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string title_textmap = 366;</code>
+       * <code>string title_textmap = 1709;</code>
        * @return The bytes for titleTextmap.
        */
       public com.google.protobuf.ByteString
@@ -3174,7 +3174,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>string title_textmap = 366;</code>
+       * <code>string title_textmap = 1709;</code>
        * @param value The titleTextmap to set.
        * @return This builder for chaining.
        */
@@ -3187,7 +3187,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string title_textmap = 366;</code>
+       * <code>string title_textmap = 1709;</code>
        * @return This builder for chaining.
        */
       public Builder clearTitleTextmap() {
@@ -3197,7 +3197,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>string title_textmap = 366;</code>
+       * <code>string title_textmap = 1709;</code>
        * @param value The bytes for titleTextmap to set.
        * @return This builder for chaining.
        */
@@ -3213,7 +3213,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int wishMaxProgress_ ;
       /**
-       * <code>uint32 wish_max_progress = 636;</code>
+       * <code>uint32 wish_max_progress = 97;</code>
        * @return The wishMaxProgress.
        */
       @java.lang.Override
@@ -3221,7 +3221,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return wishMaxProgress_;
       }
       /**
-       * <code>uint32 wish_max_progress = 636;</code>
+       * <code>uint32 wish_max_progress = 97;</code>
        * @param value The wishMaxProgress to set.
        * @return This builder for chaining.
        */
@@ -3233,7 +3233,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 wish_max_progress = 636;</code>
+       * <code>uint32 wish_max_progress = 97;</code>
        * @return This builder for chaining.
        */
       public Builder clearWishMaxProgress() {
@@ -3245,7 +3245,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int wishProgress_ ;
       /**
-       * <code>uint32 wish_progress = 1018;</code>
+       * <code>uint32 wish_progress = 1617;</code>
        * @return The wishProgress.
        */
       @java.lang.Override
@@ -3253,7 +3253,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return wishProgress_;
       }
       /**
-       * <code>uint32 wish_progress = 1018;</code>
+       * <code>uint32 wish_progress = 1617;</code>
        * @param value The wishProgress to set.
        * @return This builder for chaining.
        */
@@ -3265,7 +3265,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 wish_progress = 1018;</code>
+       * <code>uint32 wish_progress = 1617;</code>
        * @return This builder for chaining.
        */
       public Builder clearWishProgress() {
@@ -3277,7 +3277,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int curScheduleDailyGachaTimes_ ;
       /**
-       * <code>uint32 cur_schedule_daily_gacha_times = 2039;</code>
+       * <code>uint32 cur_schedule_daily_gacha_times = 558;</code>
        * @return The curScheduleDailyGachaTimes.
        */
       @java.lang.Override
@@ -3285,7 +3285,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return curScheduleDailyGachaTimes_;
       }
       /**
-       * <code>uint32 cur_schedule_daily_gacha_times = 2039;</code>
+       * <code>uint32 cur_schedule_daily_gacha_times = 558;</code>
        * @param value The curScheduleDailyGachaTimes to set.
        * @return This builder for chaining.
        */
@@ -3297,7 +3297,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 cur_schedule_daily_gacha_times = 2039;</code>
+       * <code>uint32 cur_schedule_daily_gacha_times = 558;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurScheduleDailyGachaTimes() {
@@ -3309,7 +3309,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       private int wishItemId_ ;
       /**
-       * <code>uint32 wish_item_id = 34;</code>
+       * <code>uint32 wish_item_id = 1447;</code>
        * @return The wishItemId.
        */
       @java.lang.Override
@@ -3317,7 +3317,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return wishItemId_;
       }
       /**
-       * <code>uint32 wish_item_id = 34;</code>
+       * <code>uint32 wish_item_id = 1447;</code>
        * @param value The wishItemId to set.
        * @return This builder for chaining.
        */
@@ -3329,7 +3329,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 wish_item_id = 34;</code>
+       * <code>uint32 wish_item_id = 1447;</code>
        * @return This builder for chaining.
        */
       public Builder clearWishItemId() {
@@ -3352,7 +3352,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
           emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfoOrBuilder> gachaUpInfoListBuilder_;
 
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> getGachaUpInfoListList() {
         if (gachaUpInfoListBuilder_ == null) {
@@ -3362,7 +3362,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public int getGachaUpInfoListCount() {
         if (gachaUpInfoListBuilder_ == null) {
@@ -3372,7 +3372,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo getGachaUpInfoList(int index) {
         if (gachaUpInfoListBuilder_ == null) {
@@ -3382,7 +3382,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder setGachaUpInfoList(
           int index, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo value) {
@@ -3397,7 +3397,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder setGachaUpInfoList(
           int index, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder builderForValue) {
@@ -3411,7 +3411,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder addGachaUpInfoList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo value) {
         if (gachaUpInfoListBuilder_ == null) {
@@ -3425,7 +3425,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder addGachaUpInfoList(
           int index, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo value) {
@@ -3440,7 +3440,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder addGachaUpInfoList(
           emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder builderForValue) {
@@ -3454,7 +3454,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder addGachaUpInfoList(
           int index, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder builderForValue) {
@@ -3468,7 +3468,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder addAllGachaUpInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> values) {
@@ -3483,7 +3483,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder clearGachaUpInfoList() {
         if (gachaUpInfoListBuilder_ == null) {
@@ -3496,7 +3496,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public Builder removeGachaUpInfoList(int index) {
         if (gachaUpInfoListBuilder_ == null) {
@@ -3509,14 +3509,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder getGachaUpInfoListBuilder(
           int index) {
         return internalGetGachaUpInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfoOrBuilder getGachaUpInfoListOrBuilder(
           int index) {
@@ -3526,7 +3526,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfoOrBuilder> 
            getGachaUpInfoListOrBuilderList() {
@@ -3537,14 +3537,14 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder addGachaUpInfoListBuilder() {
         return internalGetGachaUpInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder addGachaUpInfoListBuilder(
           int index) {
@@ -3552,7 +3552,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
             index, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GachaUpInfo gacha_up_info_list = 2013;</code>
+       * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder> 
            getGachaUpInfoListBuilderList() {
@@ -3638,28 +3638,28 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017GachaInfo.proto\032\021GachaUpInfo.proto\"\205\006\n" +
+      "\n\017GachaInfo.proto\032\021GachaUpInfo.proto\"\207\006\n" +
       "\tGachaInfo\022!\n\031gacha_preview_prefab_path\030" +
-      "\013 \001(\t\022\030\n\020ten_cost_item_id\030\014 \001(\r\022\022\n\ngacha" +
-      "_type\030\005 \001(\r\022\022\n\nbegin_time\030\n \001(\r\022\023\n\013sched" +
-      "ule_id\030\004 \001(\r\022\030\n\020left_gacha_times\030\010 \001(\r\022\031" +
-      "\n\021ten_cost_item_num\030\001 \001(\r\022\031\n\021gacha_times" +
-      "_limit\030\017 \001(\r\022\024\n\014cost_item_id\030\r \001(\r\022\030\n\020ga" +
-      "cha_record_url\030\007 \001(\t\022\025\n\rcost_item_num\030\003 " +
-      "\001(\r\022\026\n\016gacha_prob_url\030\t \001(\t\022\031\n\021gacha_pre" +
-      "fab_path\030\016 \001(\t\022\020\n\010end_time\030\006 \001(\r\022\025\n\rgach" +
-      "a_sort_id\030\002 \001(\r\022&\n\035display_chronicle_5_i" +
-      "tem_list\030\363\r \003(\r\022\024\n\013HMOJLEMLHDK\030\303\016 \001(\010\022\035\n" +
-      "\025display_up4_item_list\0309 \003(\r\022\024\n\013is_new_w" +
-      "ish\030\202\004 \001(\010\022\036\n\025display_up5_item_list\030\330\006 \003" +
-      "(\r\022!\n\030gacha_record_url_oversea\030\236\003 \001(\t\022\037\n" +
-      "\026gacha_prob_url_oversea\030\356\013 \001(\t\022\026\n\rtitle_" +
-      "textmap\030\356\002 \001(\t\022\032\n\021wish_max_progress\030\374\004 \001" +
-      "(\r\022\026\n\rwish_progress\030\372\007 \001(\r\022\'\n\036cur_schedu" +
-      "le_daily_gacha_times\030\367\017 \001(\r\022\024\n\014wish_item" +
-      "_id\030\" \001(\r\022)\n\022gacha_up_info_list\030\335\017 \003(\0132\014" +
-      ".GachaUpInfoB0\n\031emu.grasscutter.net.prot" +
-      "oB\023GachaInfoOuterClassb\006proto3"
+      "\r \001(\t\022\030\n\020ten_cost_item_id\030\007 \001(\r\022\022\n\ngacha" +
+      "_type\030\013 \001(\r\022\022\n\nbegin_time\030\006 \001(\r\022\023\n\013sched" +
+      "ule_id\030\017 \001(\r\022\030\n\020left_gacha_times\030\005 \001(\r\022\031" +
+      "\n\021ten_cost_item_num\030\016 \001(\r\022\031\n\021gacha_times" +
+      "_limit\030\001 \001(\r\022\024\n\014cost_item_id\030\003 \001(\r\022\030\n\020ga" +
+      "cha_record_url\030\002 \001(\t\022\025\n\rcost_item_num\030\t " +
+      "\001(\r\022\026\n\016gacha_prob_url\030\004 \001(\t\022\031\n\021gacha_pre" +
+      "fab_path\030\n \001(\t\022\020\n\010end_time\030\014 \001(\r\022\025\n\rgach" +
+      "a_sort_id\030\010 \001(\r\022\'\n\035display_chronicle_5_i" +
+      "tem_list\030\252\234\001 \003(\r\022\024\n\013HMOJLEMLHDK\030\220\017 \001(\010\022\036" +
+      "\n\025display_up4_item_list\030\330\003 \003(\r\022\024\n\013is_new" +
+      "_wish\030\201\006 \001(\010\022\036\n\025display_up5_item_list\030\325\007" +
+      " \003(\r\022!\n\030gacha_record_url_oversea\030\234\004 \001(\t\022" +
+      "\037\n\026gacha_prob_url_oversea\030\223\t \001(\t\022\026\n\rtitl" +
+      "e_textmap\030\255\r \001(\t\022\031\n\021wish_max_progress\030a " +
+      "\001(\r\022\026\n\rwish_progress\030\321\014 \001(\r\022\'\n\036cur_sched" +
+      "ule_daily_gacha_times\030\256\004 \001(\r\022\025\n\014wish_ite" +
+      "m_id\030\247\013 \001(\r\022)\n\022gacha_up_info_list\030\276\r \003(\013" +
+      "2\014.GachaUpInfoB0\n\031emu.grasscutter.net.pr" +
+      "otoB\023GachaInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -46,71 +46,71 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGEAKGEBKLGBOrBuilder();
 
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> 
         getDestinationPosList();
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDestinationPos(int index);
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     int getDestinationPosCount();
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
         getDestinationPosOrBuilderList();
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestinationPosOrBuilder(
         int index);
 
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return Whether the sourcePos field is set.
      */
     boolean hasSourcePos();
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return The sourcePos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getSourcePos();
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSourcePosOrBuilder();
 
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return Whether the filter field is set.
      */
     boolean hasFilter();
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return The filter.
      */
     emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter getFilter();
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      */
     emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder getFilterOrBuilder();
 
     /**
-     * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+     * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
      * @return Whether the fLFPHIAAGME field is set.
      */
     boolean hasFLFPHIAAGME();
     /**
-     * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+     * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
      * @return The fLFPHIAAGME.
      */
     emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC getFLFPHIAAGME();
     /**
-     * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+     * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
      */
     emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODECOrBuilder getFLFPHIAAGMEOrBuilder();
 
@@ -130,24 +130,24 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getCPMFACKILJNOrBuilder();
 
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The enum numeric value on the wire for queryType.
      */
     int getQueryTypeValue();
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The queryType.
      */
     emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType getQueryType();
 
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>int32 query_id = 2;</code>
+     * <code>int32 query_id = 14;</code>
      * @return The queryId.
      */
     int getQueryId();
@@ -358,18 +358,18 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return gEAKGEBKLGB_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gEAKGEBKLGB_;
     }
 
-    public static final int DESTINATION_POS_FIELD_NUMBER = 8;
+    public static final int DESTINATION_POS_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> destinationPos_;
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> getDestinationPosList() {
       return destinationPos_;
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -377,21 +377,21 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return destinationPos_;
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public int getDestinationPosCount() {
       return destinationPos_.size();
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.Vector getDestinationPos(int index) {
       return destinationPos_.get(index);
     }
     /**
-     * <code>repeated .Vector destination_pos = 8;</code>
+     * <code>repeated .Vector destination_pos = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestinationPosOrBuilder(
@@ -399,10 +399,10 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return destinationPos_.get(index);
     }
 
-    public static final int SOURCE_POS_FIELD_NUMBER = 3;
+    public static final int SOURCE_POS_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector sourcePos_;
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return Whether the sourcePos field is set.
      */
     @java.lang.Override
@@ -410,7 +410,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      * @return The sourcePos.
      */
     @java.lang.Override
@@ -418,17 +418,17 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return sourcePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : sourcePos_;
     }
     /**
-     * <code>.Vector source_pos = 3;</code>
+     * <code>.Vector source_pos = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSourcePosOrBuilder() {
       return sourcePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : sourcePos_;
     }
 
-    public static final int FILTER_FIELD_NUMBER = 4;
+    public static final int FILTER_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter filter_;
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return Whether the filter field is set.
      */
     @java.lang.Override
@@ -436,7 +436,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      * @return The filter.
      */
     @java.lang.Override
@@ -444,17 +444,17 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return filter_ == null ? emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.getDefaultInstance() : filter_;
     }
     /**
-     * <code>.QueryFilter filter = 4;</code>
+     * <code>.QueryFilter filter = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder getFilterOrBuilder() {
       return filter_ == null ? emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.getDefaultInstance() : filter_;
     }
 
-    public static final int FLFPHIAAGME_FIELD_NUMBER = 5;
+    public static final int FLFPHIAAGME_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC fLFPHIAAGME_;
     /**
-     * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+     * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
      * @return Whether the fLFPHIAAGME field is set.
      */
     @java.lang.Override
@@ -462,7 +462,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+     * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
      * @return The fLFPHIAAGME.
      */
     @java.lang.Override
@@ -470,7 +470,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return fLFPHIAAGME_ == null ? emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC.getDefaultInstance() : fLFPHIAAGME_;
     }
     /**
-     * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+     * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODECOrBuilder getFLFPHIAAGMEOrBuilder() {
@@ -503,17 +503,17 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return cPMFACKILJN_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : cPMFACKILJN_;
     }
 
-    public static final int QUERY_TYPE_FIELD_NUMBER = 9;
+    public static final int QUERY_TYPE_FIELD_NUMBER = 15;
     private int queryType_ = 0;
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The enum numeric value on the wire for queryType.
      */
     @java.lang.Override public int getQueryTypeValue() {
       return queryType_;
     }
     /**
-     * <code>.QueryPathReq.OptionType query_type = 9;</code>
+     * <code>.QueryPathReq.OptionType query_type = 15;</code>
      * @return The queryType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType getQueryType() {
@@ -521,10 +521,10 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return result == null ? emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.UNRECOGNIZED : result;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 1;
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -532,10 +532,10 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       return sceneId_;
     }
 
-    public static final int QUERY_ID_FIELD_NUMBER = 2;
+    public static final int QUERY_ID_FIELD_NUMBER = 14;
     private int queryId_ = 0;
     /**
-     * <code>int32 query_id = 2;</code>
+     * <code>int32 query_id = 14;</code>
      * @return The queryId.
      */
     @java.lang.Override
@@ -558,28 +558,28 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (sceneId_ != 0) {
-        output.writeUInt32(1, sceneId_);
-      }
-      if (queryId_ != 0) {
-        output.writeInt32(2, queryId_);
+        output.writeUInt32(4, sceneId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(3, getSourcePos());
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(4, getFilter());
-      }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(5, getFLFPHIAAGME());
+        output.writeMessage(8, getSourcePos());
       }
       for (int i = 0; i < destinationPos_.size(); i++) {
-        output.writeMessage(8, destinationPos_.get(i));
+        output.writeMessage(9, destinationPos_.get(i));
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(10, getFilter());
+      }
+      if (queryId_ != 0) {
+        output.writeInt32(14, queryId_);
       }
       if (queryType_ != emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.OptionType_OPTION_NONE.getNumber()) {
-        output.writeEnum(9, queryType_);
+        output.writeEnum(15, queryType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getGEAKGEBKLGB());
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(20001, getFLFPHIAAGME());
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         output.writeMessage(20002, getCPMFACKILJN());
@@ -590,23 +590,11 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       int size = 0;
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sceneId_);
-      }
-      if (queryId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, queryId_);
+          .computeUInt32Size(4, sceneId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getSourcePos());
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getFilter());
-      }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getFLFPHIAAGME());
+          .computeMessageSize(8, getSourcePos());
       }
 
           {
@@ -617,13 +605,25 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
             }
             size += 1 * count;
           }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getFilter());
+      }
+      if (queryId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, queryId_);
+      }
       if (queryType_ != emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.OptionType_OPTION_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, queryType_);
+          .computeEnumSize(15, queryType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, getGEAKGEBKLGB());
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getFLFPHIAAGME());
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -1078,38 +1078,19 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 32: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 8
-              case 16: {
-                queryId_ = input.readInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 16
-              case 26: {
+              } // case 32
+              case 66: {
                 input.readMessage(
                     internalGetSourcePosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                input.readMessage(
-                    internalGetFilterFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
-              case 42: {
-                input.readMessage(
-                    internalGetFLFPHIAAGMEFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 42
-              case 66: {
+              } // case 66
+              case 74: {
                 emu.grasscutter.net.proto.VectorOuterClass.Vector m =
                     input.readMessage(
                         emu.grasscutter.net.proto.VectorOuterClass.Vector.parser(),
@@ -1121,12 +1102,24 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
                   destinationPosBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 72: {
+              } // case 74
+              case 82: {
+                input.readMessage(
+                    internalGetFilterFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 82
+              case 112: {
+                queryId_ = input.readInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 112
+              case 120: {
                 queryType_ = input.readEnum();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 72
+              } // case 120
               case 160002: {
                 input.readMessage(
                     internalGetGEAKGEBKLGBFieldBuilder().getBuilder(),
@@ -1134,6 +1127,13 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000001;
                 break;
               } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetFLFPHIAAGMEFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160010
               case 160018: {
                 input.readMessage(
                     internalGetCPMFACKILJNFieldBuilder().getBuilder(),
@@ -1290,7 +1290,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> destinationPosBuilder_;
 
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector> getDestinationPosList() {
         if (destinationPosBuilder_ == null) {
@@ -1300,7 +1300,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public int getDestinationPosCount() {
         if (destinationPosBuilder_ == null) {
@@ -1310,7 +1310,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDestinationPos(int index) {
         if (destinationPosBuilder_ == null) {
@@ -1320,7 +1320,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder setDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
@@ -1335,7 +1335,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder setDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1349,7 +1349,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (destinationPosBuilder_ == null) {
@@ -1363,7 +1363,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
@@ -1378,7 +1378,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1392,7 +1392,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addDestinationPos(
           int index, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1406,7 +1406,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder addAllDestinationPos(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorOuterClass.Vector> values) {
@@ -1421,7 +1421,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder clearDestinationPos() {
         if (destinationPosBuilder_ == null) {
@@ -1434,7 +1434,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public Builder removeDestinationPos(int index) {
         if (destinationPosBuilder_ == null) {
@@ -1447,14 +1447,14 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDestinationPosBuilder(
           int index) {
         return internalGetDestinationPosFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestinationPosOrBuilder(
           int index) {
@@ -1464,7 +1464,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
            getDestinationPosOrBuilderList() {
@@ -1475,14 +1475,14 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder addDestinationPosBuilder() {
         return internalGetDestinationPosFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance());
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder addDestinationPosBuilder(
           int index) {
@@ -1490,7 +1490,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance());
       }
       /**
-       * <code>repeated .Vector destination_pos = 8;</code>
+       * <code>repeated .Vector destination_pos = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder> 
            getDestinationPosBuilderList() {
@@ -1515,14 +1515,14 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> sourcePosBuilder_;
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        * @return Whether the sourcePos field is set.
        */
       public boolean hasSourcePos() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        * @return The sourcePos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getSourcePos() {
@@ -1533,7 +1533,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder setSourcePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (sourcePosBuilder_ == null) {
@@ -1547,7 +1547,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder setSourcePos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1561,7 +1561,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder mergeSourcePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (sourcePosBuilder_ == null) {
@@ -1582,7 +1582,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public Builder clearSourcePos() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1595,7 +1595,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSourcePosBuilder() {
         bitField0_ |= 0x00000004;
@@ -1603,7 +1603,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return internalGetSourcePosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSourcePosOrBuilder() {
         if (sourcePosBuilder_ != null) {
@@ -1614,7 +1614,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector source_pos = 3;</code>
+       * <code>.Vector source_pos = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1634,14 +1634,14 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder> filterBuilder_;
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        * @return Whether the filter field is set.
        */
       public boolean hasFilter() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        * @return The filter.
        */
       public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter getFilter() {
@@ -1652,7 +1652,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder setFilter(emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter value) {
         if (filterBuilder_ == null) {
@@ -1666,7 +1666,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder setFilter(
           emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder builderForValue) {
@@ -1680,7 +1680,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder mergeFilter(emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter value) {
         if (filterBuilder_ == null) {
@@ -1701,7 +1701,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public Builder clearFilter() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1714,7 +1714,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder getFilterBuilder() {
         bitField0_ |= 0x00000008;
@@ -1722,7 +1722,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return internalGetFilterFieldBuilder().getBuilder();
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       public emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder getFilterOrBuilder() {
         if (filterBuilder_ != null) {
@@ -1733,7 +1733,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.QueryFilter filter = 4;</code>
+       * <code>.QueryFilter filter = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilterOrBuilder> 
@@ -1753,14 +1753,14 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC, emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC.Builder, emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODECOrBuilder> fLFPHIAAGMEBuilder_;
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        * @return Whether the fLFPHIAAGME field is set.
        */
       public boolean hasFLFPHIAAGME() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        * @return The fLFPHIAAGME.
        */
       public emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC getFLFPHIAAGME() {
@@ -1771,7 +1771,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        */
       public Builder setFLFPHIAAGME(emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC value) {
         if (fLFPHIAAGMEBuilder_ == null) {
@@ -1785,7 +1785,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        */
       public Builder setFLFPHIAAGME(
           emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC.Builder builderForValue) {
@@ -1799,7 +1799,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        */
       public Builder mergeFLFPHIAAGME(emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC value) {
         if (fLFPHIAAGMEBuilder_ == null) {
@@ -1820,7 +1820,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        */
       public Builder clearFLFPHIAAGME() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -1833,7 +1833,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        */
       public emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC.Builder getFLFPHIAAGMEBuilder() {
         bitField0_ |= 0x00000010;
@@ -1841,7 +1841,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return internalGetFLFPHIAAGMEFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        */
       public emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODECOrBuilder getFLFPHIAAGMEOrBuilder() {
         if (fLFPHIAAGMEBuilder_ != null) {
@@ -1852,7 +1852,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.DICLKEBODEC FLFPHIAAGME = 5;</code>
+       * <code>.DICLKEBODEC FLFPHIAAGME = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC, emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC.Builder, emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODECOrBuilder> 
@@ -1989,14 +1989,14 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
 
       private int queryType_ = 0;
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @return The enum numeric value on the wire for queryType.
        */
       @java.lang.Override public int getQueryTypeValue() {
         return queryType_;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @param value The enum numeric value on the wire for queryType to set.
        * @return This builder for chaining.
        */
@@ -2007,7 +2007,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @return The queryType.
        */
       @java.lang.Override
@@ -2016,7 +2016,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return result == null ? emu.grasscutter.net.proto.QueryPathReqOuterClass.QueryPathReq.OptionType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @param value The queryType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -2029,7 +2029,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.QueryPathReq.OptionType query_type = 9;</code>
+       * <code>.QueryPathReq.OptionType query_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearQueryType() {
@@ -2041,7 +2041,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -2049,7 +2049,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -2061,7 +2061,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -2073,7 +2073,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
 
       private int queryId_ ;
       /**
-       * <code>int32 query_id = 2;</code>
+       * <code>int32 query_id = 14;</code>
        * @return The queryId.
        */
       @java.lang.Override
@@ -2081,7 +2081,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return queryId_;
       }
       /**
-       * <code>int32 query_id = 2;</code>
+       * <code>int32 query_id = 14;</code>
        * @param value The queryId to set.
        * @return This builder for chaining.
        */
@@ -2093,7 +2093,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>int32 query_id = 2;</code>
+       * <code>int32 query_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearQueryId() {
@@ -2170,19 +2170,19 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\022QueryPathReq.proto\032\021DICLKEBODEC.proto\032" +
       "\021QueryFilter.proto\032\014Vector.proto\032\020Vector" +
-      "3Int.proto\"\306\003\n\014QueryPathReq\022\"\n\013GEAKGEBKL" +
+      "3Int.proto\"\310\003\n\014QueryPathReq\022\"\n\013GEAKGEBKL" +
       "GB\030\240\234\001 \001(\0132\013.Vector3Int\022 \n\017destination_p" +
-      "os\030\010 \003(\0132\007.Vector\022\033\n\nsource_pos\030\003 \001(\0132\007." +
-      "Vector\022\034\n\006filter\030\004 \001(\0132\014.QueryFilter\022!\n\013" +
-      "FLFPHIAAGME\030\005 \001(\0132\014.DICLKEBODEC\022\"\n\013CPMFA" +
-      "CKILJN\030\242\234\001 \001(\0132\013.Vector3Int\022,\n\nquery_typ" +
-      "e\030\t \001(\0162\030.QueryPathReq.OptionType\022\020\n\010sce" +
-      "ne_id\030\001 \001(\r\022\020\n\010query_id\030\002 \001(\005\"\233\001\n\nOption" +
-      "Type\022\032\n\026OptionType_OPTION_NONE\020\000\022\034\n\030Opti" +
-      "onType_OPTION_NORMAL\020\001\022\"\n\036OptionType_OPT" +
-      "ION_FIRST_CAN_GO\020\002\022/\n+OptionType_OPTION_" +
-      "FIRST_CAN_GO_SUCCESS_ONLY\020\003B\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "os\030\t \003(\0132\007.Vector\022\033\n\nsource_pos\030\010 \001(\0132\007." +
+      "Vector\022\034\n\006filter\030\n \001(\0132\014.QueryFilter\022#\n\013" +
+      "FLFPHIAAGME\030\241\234\001 \001(\0132\014.DICLKEBODEC\022\"\n\013CPM" +
+      "FACKILJN\030\242\234\001 \001(\0132\013.Vector3Int\022,\n\nquery_t" +
+      "ype\030\017 \001(\0162\030.QueryPathReq.OptionType\022\020\n\010s" +
+      "cene_id\030\004 \001(\r\022\020\n\010query_id\030\016 \001(\005\"\233\001\n\nOpti" +
+      "onType\022\032\n\026OptionType_OPTION_NONE\020\000\022\034\n\030Op" +
+      "tionType_OPTION_NORMAL\020\001\022\"\n\036OptionType_O" +
+      "PTION_FIRST_CAN_GO\020\002\022/\n+OptionType_OPTIO" +
+      "N_FIRST_CAN_GO_SUCCESS_ONLY\020\003B\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -3,9 +3,9 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message KDIBMDNOKDB {
-  uint32 camp_id = 1;
-  bool FBHFAMPKPPK = 6;
-  bool is_open = 15;
-  bool CLGJGGGKHBF = 13;
-  uint32 level_id = 11;
+  uint32 camp_id = 20000;
+  bool FBHFAMPKPPK = 20001;
+  bool is_open = 20002;
+  bool CLGJGGGKHBF = 20003;
+  uint32 level_id = 20004;
 }

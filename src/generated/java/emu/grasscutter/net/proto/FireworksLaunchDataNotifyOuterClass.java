@@ -31,31 +31,31 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> 
         getSchemeDataListList();
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData getSchemeDataList(int index);
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     int getSchemeDataListCount();
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder> 
         getSchemeDataListOrBuilderList();
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder getSchemeDataListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 last_use_scheme_id = 4;</code>
+     * <code>uint32 last_use_scheme_id = 14;</code>
      * @return The lastUseSchemeId.
      */
     int getLastUseSchemeId();
@@ -103,18 +103,18 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.FireworksLaunchDataNotifyOuterClass.FireworksLaunchDataNotify.class, emu.grasscutter.net.proto.FireworksLaunchDataNotifyOuterClass.FireworksLaunchDataNotify.Builder.class);
     }
 
-    public static final int SCHEME_DATA_LIST_FIELD_NUMBER = 8;
+    public static final int SCHEME_DATA_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> schemeDataList_;
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> getSchemeDataListList() {
       return schemeDataList_;
     }
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder> 
@@ -122,21 +122,21 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
       return schemeDataList_;
     }
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     @java.lang.Override
     public int getSchemeDataListCount() {
       return schemeDataList_.size();
     }
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData getSchemeDataList(int index) {
       return schemeDataList_.get(index);
     }
     /**
-     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+     * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder getSchemeDataListOrBuilder(
@@ -144,10 +144,10 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
       return schemeDataList_.get(index);
     }
 
-    public static final int LAST_USE_SCHEME_ID_FIELD_NUMBER = 4;
+    public static final int LAST_USE_SCHEME_ID_FIELD_NUMBER = 14;
     private int lastUseSchemeId_ = 0;
     /**
-     * <code>uint32 last_use_scheme_id = 4;</code>
+     * <code>uint32 last_use_scheme_id = 14;</code>
      * @return The lastUseSchemeId.
      */
     @java.lang.Override
@@ -169,20 +169,16 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (lastUseSchemeId_ != 0) {
-        output.writeUInt32(4, lastUseSchemeId_);
-      }
       for (int i = 0; i < schemeDataList_.size(); i++) {
-        output.writeMessage(8, schemeDataList_.get(i));
+        output.writeMessage(10, schemeDataList_.get(i));
+      }
+      if (lastUseSchemeId_ != 0) {
+        output.writeUInt32(14, lastUseSchemeId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lastUseSchemeId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, lastUseSchemeId_);
-      }
 
           {
             final int count = schemeDataList_.size();
@@ -192,6 +188,10 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
             }
             size += 1 * count;
           }
+      if (lastUseSchemeId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, lastUseSchemeId_);
+      }
       return size;
     }
     @java.lang.Override
@@ -492,12 +492,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 32: {
-                lastUseSchemeId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 66: {
+              case 82: {
                 emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.parser(),
@@ -509,7 +504,12 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
                   schemeDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
+              } // case 82
+              case 112: {
+                lastUseSchemeId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
           emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder> schemeDataListBuilder_;
 
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> getSchemeDataListList() {
         if (schemeDataListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public int getSchemeDataListCount() {
         if (schemeDataListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData getSchemeDataList(int index) {
         if (schemeDataListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder setSchemeDataList(
           int index, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData value) {
@@ -585,7 +585,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder setSchemeDataList(
           int index, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder addSchemeDataList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData value) {
         if (schemeDataListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder addSchemeDataList(
           int index, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData value) {
@@ -628,7 +628,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder addSchemeDataList(
           emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder addSchemeDataList(
           int index, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder addAllSchemeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> values) {
@@ -671,7 +671,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder clearSchemeDataList() {
         if (schemeDataListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public Builder removeSchemeDataList(int index) {
         if (schemeDataListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder getSchemeDataListBuilder(
           int index) {
         return internalGetSchemeDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder getSchemeDataListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder> 
            getSchemeDataListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder addSchemeDataListBuilder() {
         return internalGetSchemeDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder addSchemeDataListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 8;</code>
+       * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder> 
            getSchemeDataListBuilderList() {
@@ -763,7 +763,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
 
       private int lastUseSchemeId_ ;
       /**
-       * <code>uint32 last_use_scheme_id = 4;</code>
+       * <code>uint32 last_use_scheme_id = 14;</code>
        * @return The lastUseSchemeId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return lastUseSchemeId_;
       }
       /**
-       * <code>uint32 last_use_scheme_id = 4;</code>
+       * <code>uint32 last_use_scheme_id = 14;</code>
        * @param value The lastUseSchemeId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 last_use_scheme_id = 4;</code>
+       * <code>uint32 last_use_scheme_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearLastUseSchemeId() {
@@ -860,9 +860,9 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037FireworksLaunchDataNotify.proto\032\037Firew" +
       "orksLaunchSchemeData.proto\"m\n\031FireworksL" +
-      "aunchDataNotify\0224\n\020scheme_data_list\030\010 \003(" +
+      "aunchDataNotify\0224\n\020scheme_data_list\030\n \003(" +
       "\0132\032.FireworksLaunchSchemeData\022\032\n\022last_us" +
-      "e_scheme_id\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
+      "e_scheme_id\030\016 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

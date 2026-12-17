@@ -31,64 +31,64 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 verify_code = 3;</code>
+     * <code>uint32 verify_code = 10;</code>
      * @return The verifyCode.
      */
     int getVerifyCode();
 
     /**
-     * <code>bool is_under_minors_restrict = 6;</code>
+     * <code>bool is_under_minors_restrict = 20000;</code>
      * @return The isUnderMinorsRestrict.
      */
     boolean getIsUnderMinorsRestrict();
 
     /**
-     * <code>bool is_under_general_restrict = 11;</code>
+     * <code>bool is_under_general_restrict = 20001;</code>
      * @return The isUnderGeneralRestrict.
      */
     boolean getIsUnderGeneralRestrict();
 
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return Whether the gachaTypeState field is set.
      */
     boolean hasGachaTypeState();
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return The gachaTypeState.
      */
     emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState getGachaTypeState();
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder getGachaTypeStateOrBuilder();
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> 
         getBeyondGachaInfoListList();
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo getBeyondGachaInfoList(int index);
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     int getBeyondGachaInfoListCount();
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> 
         getBeyondGachaInfoListOrBuilderList();
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder getBeyondGachaInfoListOrBuilder(
         int index);
@@ -141,10 +141,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int VERIFY_CODE_FIELD_NUMBER = 3;
+    public static final int VERIFY_CODE_FIELD_NUMBER = 10;
     private int verifyCode_ = 0;
     /**
-     * <code>uint32 verify_code = 3;</code>
+     * <code>uint32 verify_code = 10;</code>
      * @return The verifyCode.
      */
     @java.lang.Override
@@ -152,10 +152,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return verifyCode_;
     }
 
-    public static final int IS_UNDER_MINORS_RESTRICT_FIELD_NUMBER = 6;
+    public static final int IS_UNDER_MINORS_RESTRICT_FIELD_NUMBER = 20000;
     private boolean isUnderMinorsRestrict_ = false;
     /**
-     * <code>bool is_under_minors_restrict = 6;</code>
+     * <code>bool is_under_minors_restrict = 20000;</code>
      * @return The isUnderMinorsRestrict.
      */
     @java.lang.Override
@@ -163,10 +163,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return isUnderMinorsRestrict_;
     }
 
-    public static final int IS_UNDER_GENERAL_RESTRICT_FIELD_NUMBER = 11;
+    public static final int IS_UNDER_GENERAL_RESTRICT_FIELD_NUMBER = 20001;
     private boolean isUnderGeneralRestrict_ = false;
     /**
-     * <code>bool is_under_general_restrict = 11;</code>
+     * <code>bool is_under_general_restrict = 20001;</code>
      * @return The isUnderGeneralRestrict.
      */
     @java.lang.Override
@@ -174,10 +174,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return isUnderGeneralRestrict_;
     }
 
-    public static final int GACHA_TYPE_STATE_FIELD_NUMBER = 13;
+    public static final int GACHA_TYPE_STATE_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState gachaTypeState_;
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return Whether the gachaTypeState field is set.
      */
     @java.lang.Override
@@ -185,7 +185,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return The gachaTypeState.
      */
     @java.lang.Override
@@ -193,17 +193,17 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return gachaTypeState_ == null ? emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.getDefaultInstance() : gachaTypeState_;
     }
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder getGachaTypeStateOrBuilder() {
       return gachaTypeState_ == null ? emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.getDefaultInstance() : gachaTypeState_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -211,18 +211,18 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return retcode_;
     }
 
-    public static final int _BEYOND_GACHA_INFO_LIST_FIELD_NUMBER = 15;
+    public static final int _BEYOND_GACHA_INFO_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> BeyondGachaInfoList_;
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> getBeyondGachaInfoListList() {
       return BeyondGachaInfoList_;
     }
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> 
@@ -230,21 +230,21 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return BeyondGachaInfoList_;
     }
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     @java.lang.Override
     public int getBeyondGachaInfoListCount() {
       return BeyondGachaInfoList_.size();
     }
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo getBeyondGachaInfoList(int index) {
       return BeyondGachaInfoList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder getBeyondGachaInfoListOrBuilder(
@@ -266,47 +266,31 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (verifyCode_ != 0) {
-        output.writeUInt32(3, verifyCode_);
-      }
-      if (isUnderMinorsRestrict_ != false) {
-        output.writeBool(6, isUnderMinorsRestrict_);
-      }
-      if (isUnderGeneralRestrict_ != false) {
-        output.writeBool(11, isUnderGeneralRestrict_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getGachaTypeState());
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeMessage(2, getGachaTypeState());
       }
       for (int i = 0; i < BeyondGachaInfoList_.size(); i++) {
-        output.writeMessage(15, BeyondGachaInfoList_.get(i));
+        output.writeMessage(5, BeyondGachaInfoList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(9, retcode_);
+      }
+      if (verifyCode_ != 0) {
+        output.writeUInt32(10, verifyCode_);
+      }
+      if (isUnderMinorsRestrict_ != false) {
+        output.writeBool(20000, isUnderMinorsRestrict_);
+      }
+      if (isUnderGeneralRestrict_ != false) {
+        output.writeBool(20001, isUnderGeneralRestrict_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (verifyCode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, verifyCode_);
-      }
-      if (isUnderMinorsRestrict_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isUnderMinorsRestrict_);
-      }
-      if (isUnderGeneralRestrict_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isUnderGeneralRestrict_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getGachaTypeState());
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeMessageSize(2, getGachaTypeState());
       }
 
           {
@@ -317,6 +301,22 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
+      }
+      if (verifyCode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, verifyCode_);
+      }
+      if (isUnderMinorsRestrict_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20000, isUnderMinorsRestrict_);
+      }
+      if (isUnderGeneralRestrict_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, isUnderGeneralRestrict_);
+      }
       return size;
     }
     @java.lang.Override
@@ -688,34 +688,14 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                verifyCode_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 48: {
-                isUnderMinorsRestrict_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 88: {
-                isUnderGeneralRestrict_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 106: {
+              case 18: {
                 input.readMessage(
                     internalGetGachaTypeStateFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 106
-              case 112: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 112
-              case 122: {
+              } // case 18
+              case 42: {
                 emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.parser(),
@@ -727,7 +707,27 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
                   BeyondGachaInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 42
+              case 72: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
+              case 80: {
+                verifyCode_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 80
+              case 160000: {
+                isUnderMinorsRestrict_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160000
+              case 160008: {
+                isUnderGeneralRestrict_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -747,7 +747,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
 
       private int verifyCode_ ;
       /**
-       * <code>uint32 verify_code = 3;</code>
+       * <code>uint32 verify_code = 10;</code>
        * @return The verifyCode.
        */
       @java.lang.Override
@@ -755,7 +755,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return verifyCode_;
       }
       /**
-       * <code>uint32 verify_code = 3;</code>
+       * <code>uint32 verify_code = 10;</code>
        * @param value The verifyCode to set.
        * @return This builder for chaining.
        */
@@ -767,7 +767,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 verify_code = 3;</code>
+       * <code>uint32 verify_code = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearVerifyCode() {
@@ -779,7 +779,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
 
       private boolean isUnderMinorsRestrict_ ;
       /**
-       * <code>bool is_under_minors_restrict = 6;</code>
+       * <code>bool is_under_minors_restrict = 20000;</code>
        * @return The isUnderMinorsRestrict.
        */
       @java.lang.Override
@@ -787,7 +787,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return isUnderMinorsRestrict_;
       }
       /**
-       * <code>bool is_under_minors_restrict = 6;</code>
+       * <code>bool is_under_minors_restrict = 20000;</code>
        * @param value The isUnderMinorsRestrict to set.
        * @return This builder for chaining.
        */
@@ -799,7 +799,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_under_minors_restrict = 6;</code>
+       * <code>bool is_under_minors_restrict = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUnderMinorsRestrict() {
@@ -811,7 +811,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
 
       private boolean isUnderGeneralRestrict_ ;
       /**
-       * <code>bool is_under_general_restrict = 11;</code>
+       * <code>bool is_under_general_restrict = 20001;</code>
        * @return The isUnderGeneralRestrict.
        */
       @java.lang.Override
@@ -819,7 +819,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return isUnderGeneralRestrict_;
       }
       /**
-       * <code>bool is_under_general_restrict = 11;</code>
+       * <code>bool is_under_general_restrict = 20001;</code>
        * @param value The isUnderGeneralRestrict to set.
        * @return This builder for chaining.
        */
@@ -831,7 +831,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_under_general_restrict = 11;</code>
+       * <code>bool is_under_general_restrict = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUnderGeneralRestrict() {
@@ -845,14 +845,14 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder> gachaTypeStateBuilder_;
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        * @return Whether the gachaTypeState field is set.
        */
       public boolean hasGachaTypeState() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        * @return The gachaTypeState.
        */
       public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState getGachaTypeState() {
@@ -863,7 +863,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder setGachaTypeState(emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState value) {
         if (gachaTypeStateBuilder_ == null) {
@@ -877,7 +877,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder setGachaTypeState(
           emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder builderForValue) {
@@ -891,7 +891,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder mergeGachaTypeState(emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState value) {
         if (gachaTypeStateBuilder_ == null) {
@@ -912,7 +912,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder clearGachaTypeState() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -925,7 +925,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder getGachaTypeStateBuilder() {
         bitField0_ |= 0x00000008;
@@ -933,7 +933,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return internalGetGachaTypeStateFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder getGachaTypeStateOrBuilder() {
         if (gachaTypeStateBuilder_ != null) {
@@ -944,7 +944,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder> 
@@ -962,7 +962,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 9;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -970,7 +970,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 9;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -982,7 +982,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1005,7 +1005,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> BeyondGachaInfoListBuilder_;
 
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> getBeyondGachaInfoListList() {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1015,7 +1015,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public int getBeyondGachaInfoListCount() {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1025,7 +1025,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo getBeyondGachaInfoList(int index) {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1035,7 +1035,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder setBeyondGachaInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo value) {
@@ -1050,7 +1050,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder setBeyondGachaInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder builderForValue) {
@@ -1064,7 +1064,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder addBeyondGachaInfoList(emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo value) {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1078,7 +1078,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder addBeyondGachaInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo value) {
@@ -1093,7 +1093,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder addBeyondGachaInfoList(
           emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder builderForValue) {
@@ -1107,7 +1107,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder addBeyondGachaInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder builderForValue) {
@@ -1121,7 +1121,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder addAllBeyondGachaInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> values) {
@@ -1136,7 +1136,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder clearBeyondGachaInfoList() {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1149,7 +1149,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public Builder removeBeyondGachaInfoList(int index) {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1162,14 +1162,14 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder getBeyondGachaInfoListBuilder(
           int index) {
         return internalGetBeyondGachaInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder getBeyondGachaInfoListOrBuilder(
           int index) {
@@ -1179,7 +1179,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> 
            getBeyondGachaInfoListOrBuilderList() {
@@ -1190,14 +1190,14 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder addBeyondGachaInfoListBuilder() {
         return internalGetBeyondGachaInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder addBeyondGachaInfoListBuilder(
           int index) {
@@ -1205,7 +1205,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder> 
            getBeyondGachaInfoListBuilderList() {
@@ -1293,13 +1293,13 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\034_GetBeyondGachaInfoRsp.proto\032\032BeyondGa" +
       "chaTypeState.proto\032\026_BeyondGachaInfo.pro" +
-      "to\"\350\001\n\026_GetBeyondGachaInfoRsp\022\023\n\013verify_" +
-      "code\030\003 \001(\r\022 \n\030is_under_minors_restrict\030\006" +
-      " \001(\010\022!\n\031is_under_general_restrict\030\013 \001(\010\022" +
-      "/\n\020gacha_type_state\030\r \001(\0132\025.BeyondGachaT" +
-      "ypeState\022\017\n\007retcode\030\016 \001(\005\0222\n\027_beyond_gac" +
-      "ha_info_list\030\017 \003(\0132\021._BeyondGachaInfoB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "to\"\354\001\n\026_GetBeyondGachaInfoRsp\022\023\n\013verify_" +
+      "code\030\n \001(\r\022\"\n\030is_under_minors_restrict\030\240" +
+      "\234\001 \001(\010\022#\n\031is_under_general_restrict\030\241\234\001 " +
+      "\001(\010\022/\n\020gacha_type_state\030\002 \001(\0132\025.BeyondGa" +
+      "chaTypeState\022\017\n\007retcode\030\t \001(\005\0222\n\027_beyond" +
+      "_gacha_info_list\030\005 \003(\0132\021._BeyondGachaInf" +
+      "oB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -3,5 +3,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message GetReliquaryDustSelectRsp {
-  int32 retcode = 15;
+  int32 retcode = 10;
 }

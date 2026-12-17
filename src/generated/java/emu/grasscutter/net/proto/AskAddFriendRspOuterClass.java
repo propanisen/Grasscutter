@@ -37,13 +37,13 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
     int getTargetUid();
 
     /**
-     * <code>uint32 param = 13;</code>
+     * <code>uint32 param = 12;</code>
      * @return The param.
      */
     int getParam();
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -101,10 +101,10 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
       return targetUid_;
     }
 
-    public static final int PARAM_FIELD_NUMBER = 13;
+    public static final int PARAM_FIELD_NUMBER = 12;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 13;</code>
+     * <code>uint32 param = 12;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
       return param_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -141,10 +141,10 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
         output.writeUInt32(3, targetUid_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
+        output.writeInt32(7, retcode_);
       }
       if (param_ != 0) {
-        output.writeUInt32(13, param_);
+        output.writeUInt32(12, param_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -156,11 +156,11 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
+          .computeInt32Size(7, retcode_);
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, param_);
+          .computeUInt32Size(12, param_);
       }
       return size;
     }
@@ -437,16 +437,16 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000001;
                 break;
               } // case 24
-              case 48: {
+              case 56: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
-              case 104: {
+              } // case 56
+              case 96: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -498,7 +498,7 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
 
       private int param_ ;
       /**
-       * <code>uint32 param = 13;</code>
+       * <code>uint32 param = 12;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
         return param_;
       }
       /**
-       * <code>uint32 param = 13;</code>
+       * <code>uint32 param = 12;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 param = 13;</code>
+       * <code>uint32 param = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -530,7 +530,7 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -626,8 +626,8 @@ public final class AskAddFriendRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025AskAddFriendRsp.proto\"E\n\017AskAddFriendR" +
-      "sp\022\022\n\ntarget_uid\030\003 \001(\r\022\r\n\005param\030\r \001(\r\022\017\n" +
-      "\007retcode\030\006 \001(\005B\033\n\031emu.grasscutter.net.pr" +
+      "sp\022\022\n\ntarget_uid\030\003 \001(\r\022\r\n\005param\030\014 \001(\r\022\017\n" +
+      "\007retcode\030\007 \001(\005B\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

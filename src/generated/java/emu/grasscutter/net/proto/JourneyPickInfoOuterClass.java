@@ -31,17 +31,17 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 invited_id_list = 3;</code>
+     * <code>repeated uint32 invited_id_list = 20000;</code>
      * @return A list containing the invitedIdList.
      */
     java.util.List<java.lang.Integer> getInvitedIdListList();
     /**
-     * <code>repeated uint32 invited_id_list = 3;</code>
+     * <code>repeated uint32 invited_id_list = 20000;</code>
      * @return The count of invitedIdList.
      */
     int getInvitedIdListCount();
     /**
-     * <code>repeated uint32 invited_id_list = 3;</code>
+     * <code>repeated uint32 invited_id_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The invitedIdList at the given index.
      */
@@ -90,12 +90,12 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.class, emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.Builder.class);
     }
 
-    public static final int INVITED_ID_LIST_FIELD_NUMBER = 3;
+    public static final int INVITED_ID_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList invitedIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 invited_id_list = 3;</code>
+     * <code>repeated uint32 invited_id_list = 20000;</code>
      * @return A list containing the invitedIdList.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
       return invitedIdList_;
     }
     /**
-     * <code>repeated uint32 invited_id_list = 3;</code>
+     * <code>repeated uint32 invited_id_list = 20000;</code>
      * @return The count of invitedIdList.
      */
     public int getInvitedIdListCount() {
       return invitedIdList_.size();
     }
     /**
-     * <code>repeated uint32 invited_id_list = 3;</code>
+     * <code>repeated uint32 invited_id_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The invitedIdList at the given index.
      */
@@ -136,7 +136,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
                         throws java.io.IOException {
       getSerializedSize();
       if (getInvitedIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(invitedIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < invitedIdList_.size(); i++) {
@@ -154,7 +154,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
         }
         size += dataSize;
         if (!getInvitedIdListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -419,13 +419,13 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureInvitedIdListIsMutable();
                 invitedIdList_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureInvitedIdListIsMutable();
@@ -434,7 +434,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +460,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 invited_id_list = 3;</code>
+       * <code>repeated uint32 invited_id_list = 20000;</code>
        * @return A list containing the invitedIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +469,14 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
         return invitedIdList_;
       }
       /**
-       * <code>repeated uint32 invited_id_list = 3;</code>
+       * <code>repeated uint32 invited_id_list = 20000;</code>
        * @return The count of invitedIdList.
        */
       public int getInvitedIdListCount() {
         return invitedIdList_.size();
       }
       /**
-       * <code>repeated uint32 invited_id_list = 3;</code>
+       * <code>repeated uint32 invited_id_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The invitedIdList at the given index.
        */
@@ -484,7 +484,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
         return invitedIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 invited_id_list = 3;</code>
+       * <code>repeated uint32 invited_id_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The invitedIdList to set.
        * @return This builder for chaining.
@@ -499,7 +499,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 invited_id_list = 3;</code>
+       * <code>repeated uint32 invited_id_list = 20000;</code>
        * @param value The invitedIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 invited_id_list = 3;</code>
+       * <code>repeated uint32 invited_id_list = 20000;</code>
        * @param values The invitedIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 invited_id_list = 3;</code>
+       * <code>repeated uint32 invited_id_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearInvitedIdList() {
@@ -601,9 +601,9 @@ public final class JourneyPickInfoOuterClass extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025JourneyPickInfo.proto\"*\n\017JourneyPickIn" +
-      "fo\022\027\n\017invited_id_list\030\003 \003(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "\n\025JourneyPickInfo.proto\",\n\017JourneyPickIn" +
+      "fo\022\031\n\017invited_id_list\030\240\234\001 \003(\rB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,13 +31,13 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 key = 8;</code>
+     * <code>uint32 key = 20000;</code>
      * @return The key.
      */
     int getKey();
 
     /**
-     * <code>uint32 value = 13;</code>
+     * <code>uint32 value = 20001;</code>
      * @return The value.
      */
     int getValue();
@@ -84,10 +84,10 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.class, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder.class);
     }
 
-    public static final int KEY_FIELD_NUMBER = 8;
+    public static final int KEY_FIELD_NUMBER = 20000;
     private int key_ = 0;
     /**
-     * <code>uint32 key = 8;</code>
+     * <code>uint32 key = 20000;</code>
      * @return The key.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
       return key_;
     }
 
-    public static final int VALUE_FIELD_NUMBER = 13;
+    public static final int VALUE_FIELD_NUMBER = 20001;
     private int value_ = 0;
     /**
-     * <code>uint32 value = 13;</code>
+     * <code>uint32 value = 20001;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (key_ != 0) {
-        output.writeUInt32(8, key_);
+        output.writeUInt32(20000, key_);
       }
       if (value_ != 0) {
-        output.writeUInt32(13, value_);
+        output.writeUInt32(20001, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (key_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, key_);
+          .computeUInt32Size(20000, key_);
       }
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, value_);
+          .computeUInt32Size(20001, value_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 160000: {
                 key_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 104: {
+              } // case 160000
+              case 160008: {
                 value_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int key_ ;
       /**
-       * <code>uint32 key = 8;</code>
+       * <code>uint32 key = 20000;</code>
        * @return The key.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
         return key_;
       }
       /**
-       * <code>uint32 key = 8;</code>
+       * <code>uint32 key = 20000;</code>
        * @param value The key to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 key = 8;</code>
+       * <code>uint32 key = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKey() {
@@ -458,7 +458,7 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int value_ ;
       /**
-       * <code>uint32 value = 13;</code>
+       * <code>uint32 value = 20001;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
         return value_;
       }
       /**
-       * <code>uint32 value = 13;</code>
+       * <code>uint32 value = 20001;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 value = 13;</code>
+       * <code>uint32 value = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -553,9 +553,9 @@ public final class NAOPGAHKGGGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NAOPGAHKGGG.proto\")\n\013NAOPGAHKGGG\022\013\n\003ke" +
-      "y\030\010 \001(\r\022\r\n\005value\030\r \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\n\021NAOPGAHKGGG.proto\"-\n\013NAOPGAHKGGG\022\r\n\003ke" +
+      "y\030\240\234\001 \001(\r\022\017\n\005value\030\241\234\001 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

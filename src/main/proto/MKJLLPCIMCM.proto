@@ -6,16 +6,16 @@ import "AHKBALPHAAB.proto";
 import "_TemplatePotionInfo.proto";
 
 message MKJLLPCIMCM {
-  AHKBALPHAAB ELKDIMBAEPJ = 1;
-  _TemplatePotionInfo BNDLHOBBABM = 9;
-  repeated _TemplatePotionInfo NFCHLDDOALL = 11;
-  uint32 IDBAEDDIAGI = 3;
-  uint32 GLNPCFFJOMK = 10;
-  uint32 CPLCJCLPOPH = 12;
-  uint32 PFGKLKDGKNI = 5;
-  bool GHEDNNPDEMO = 15;
-  uint32 ACJECNOJOBP = 13;
-  uint32 PABCOFFLFMF = 7;
-  uint32 BMFLNENJCCJ = 8;
-  uint32 OICBPFABKFM = 2;
+  AHKBALPHAAB ELKDIMBAEPJ = 20000;
+  _TemplatePotionInfo BNDLHOBBABM = 20001;
+  repeated _TemplatePotionInfo NFCHLDDOALL = 20002;
+  uint32 IDBAEDDIAGI = 20003;
+  uint32 GLNPCFFJOMK = 20004;
+  uint32 CPLCJCLPOPH = 20005;
+  uint32 PFGKLKDGKNI = 20006;
+  bool GHEDNNPDEMO = 20007;
+  uint32 ACJECNOJOBP = 20008;
+  uint32 PABCOFFLFMF = 20009;
+  uint32 BMFLNENJCCJ = 20010;
+  uint32 OICBPFABKFM = 20011;
 }

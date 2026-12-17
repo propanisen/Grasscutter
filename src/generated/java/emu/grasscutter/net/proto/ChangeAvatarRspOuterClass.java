@@ -31,7 +31,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 skill_id = 8;</code>
+     * <code>uint32 skill_id = 14;</code>
      * @return The skillId.
      */
     int getSkillId();
@@ -43,7 +43,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
     int getRetcode();
 
     /**
-     * <code>uint64 cur_guid = 1;</code>
+     * <code>uint64 cur_guid = 13;</code>
      * @return The curGuid.
      */
     long getCurGuid();
@@ -90,10 +90,10 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.ChangeAvatarRspOuterClass.ChangeAvatarRsp.class, emu.grasscutter.net.proto.ChangeAvatarRspOuterClass.ChangeAvatarRsp.Builder.class);
     }
 
-    public static final int SKILL_ID_FIELD_NUMBER = 8;
+    public static final int SKILL_ID_FIELD_NUMBER = 14;
     private int skillId_ = 0;
     /**
-     * <code>uint32 skill_id = 8;</code>
+     * <code>uint32 skill_id = 14;</code>
      * @return The skillId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
       return retcode_;
     }
 
-    public static final int CUR_GUID_FIELD_NUMBER = 1;
+    public static final int CUR_GUID_FIELD_NUMBER = 13;
     private long curGuid_ = 0L;
     /**
-     * <code>uint64 cur_guid = 1;</code>
+     * <code>uint64 cur_guid = 13;</code>
      * @return The curGuid.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (curGuid_ != 0L) {
-        output.writeUInt64(1, curGuid_);
-      }
-      if (skillId_ != 0) {
-        output.writeUInt32(8, skillId_);
-      }
       if (retcode_ != 0) {
         output.writeInt32(9, retcode_);
+      }
+      if (curGuid_ != 0L) {
+        output.writeUInt64(13, curGuid_);
+      }
+      if (skillId_ != 0) {
+        output.writeUInt32(14, skillId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (curGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, curGuid_);
-      }
-      if (skillId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, skillId_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(9, retcode_);
+      }
+      if (curGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, curGuid_);
+      }
+      if (skillId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, skillId_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 8: {
-                curGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 64: {
-                skillId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 64
               case 72: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 72
+              case 104: {
+                curGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
+              case 112: {
+                skillId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
 
       private int skillId_ ;
       /**
-       * <code>uint32 skill_id = 8;</code>
+       * <code>uint32 skill_id = 14;</code>
        * @return The skillId.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
         return skillId_;
       }
       /**
-       * <code>uint32 skill_id = 8;</code>
+       * <code>uint32 skill_id = 14;</code>
        * @param value The skillId to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 skill_id = 8;</code>
+       * <code>uint32 skill_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSkillId() {
@@ -531,7 +531,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
 
       private long curGuid_ ;
       /**
-       * <code>uint64 cur_guid = 1;</code>
+       * <code>uint64 cur_guid = 13;</code>
        * @return The curGuid.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
         return curGuid_;
       }
       /**
-       * <code>uint64 cur_guid = 1;</code>
+       * <code>uint64 cur_guid = 13;</code>
        * @param value The curGuid to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 cur_guid = 1;</code>
+       * <code>uint64 cur_guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurGuid() {
@@ -627,8 +627,8 @@ public final class ChangeAvatarRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025ChangeAvatarRsp.proto\"F\n\017ChangeAvatarR" +
-      "sp\022\020\n\010skill_id\030\010 \001(\r\022\017\n\007retcode\030\t \001(\005\022\020\n" +
-      "\010cur_guid\030\001 \001(\004B\033\n\031emu.grasscutter.net.p" +
+      "sp\022\020\n\010skill_id\030\016 \001(\r\022\017\n\007retcode\030\t \001(\005\022\020\n" +
+      "\010cur_guid\030\r \001(\004B\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

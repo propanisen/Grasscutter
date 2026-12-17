@@ -35,7 +35,7 @@ import "_UgcSpecialGadgetInfo.proto";
 import "_UgcTowerLevelUpGadgetInfo.proto";
 
 message SceneGadgetInfo {
-  BGBKIIKGFFA AOLIIOCJNLE = 106;
+  BGBKIIKGFFA AOLIIOCJNLE = 20000;
   _LanV6CardTextInfo _lan_v6_card_text_info = 105;
   GadgetPlayInfo play_info = 100;
   _JourneyGearGadgetInfo _journey_gear_operator_info = 102;

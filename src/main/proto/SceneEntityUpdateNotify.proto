@@ -6,7 +6,7 @@ import "VisionType.proto";
 import "SceneEntityInfo.proto";
 
 message SceneEntityUpdateNotify {
-  uint32 param = 2;
-  repeated SceneEntityInfo entity_list = 7;
-  VisionType appear_type = 15;
+  uint32 param = 5;
+  repeated SceneEntityInfo entity_list = 20000;
+  VisionType appear_type = 20001;
 }

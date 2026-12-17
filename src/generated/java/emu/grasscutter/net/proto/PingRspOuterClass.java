@@ -31,7 +31,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 client_time = 6;</code>
+     * <code>uint32 client_time = 5;</code>
      * @return The clientTime.
      */
     int getClientTime();
@@ -43,7 +43,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
     int getRetcode();
 
     /**
-     * <code>uint32 seq = 1;</code>
+     * <code>uint32 seq = 9;</code>
      * @return The seq.
      */
     int getSeq();
@@ -90,10 +90,10 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PingRspOuterClass.PingRsp.class, emu.grasscutter.net.proto.PingRspOuterClass.PingRsp.Builder.class);
     }
 
-    public static final int CLIENT_TIME_FIELD_NUMBER = 6;
+    public static final int CLIENT_TIME_FIELD_NUMBER = 5;
     private int clientTime_ = 0;
     /**
-     * <code>uint32 client_time = 6;</code>
+     * <code>uint32 client_time = 5;</code>
      * @return The clientTime.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
       return retcode_;
     }
 
-    public static final int SEQ_FIELD_NUMBER = 1;
+    public static final int SEQ_FIELD_NUMBER = 9;
     private int seq_ = 0;
     /**
-     * <code>uint32 seq = 1;</code>
+     * <code>uint32 seq = 9;</code>
      * @return The seq.
      */
     @java.lang.Override
@@ -137,11 +137,11 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (seq_ != 0) {
-        output.writeUInt32(1, seq_);
-      }
       if (clientTime_ != 0) {
-        output.writeUInt32(6, clientTime_);
+        output.writeUInt32(5, clientTime_);
+      }
+      if (seq_ != 0) {
+        output.writeUInt32(9, seq_);
       }
       if (retcode_ != 0) {
         output.writeInt32(11, retcode_);
@@ -150,13 +150,13 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (seq_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, seq_);
-      }
       if (clientTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, clientTime_);
+          .computeUInt32Size(5, clientTime_);
+      }
+      if (seq_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, seq_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -432,16 +432,16 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                seq_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 48: {
+              case 40: {
                 clientTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 40
+              case 72: {
+                seq_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
               case 88: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
@@ -466,7 +466,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
 
       private int clientTime_ ;
       /**
-       * <code>uint32 client_time = 6;</code>
+       * <code>uint32 client_time = 5;</code>
        * @return The clientTime.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         return clientTime_;
       }
       /**
-       * <code>uint32 client_time = 6;</code>
+       * <code>uint32 client_time = 5;</code>
        * @param value The clientTime to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 client_time = 6;</code>
+       * <code>uint32 client_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientTime() {
@@ -530,7 +530,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
 
       private int seq_ ;
       /**
-       * <code>uint32 seq = 1;</code>
+       * <code>uint32 seq = 9;</code>
        * @return The seq.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         return seq_;
       }
       /**
-       * <code>uint32 seq = 1;</code>
+       * <code>uint32 seq = 9;</code>
        * @param value The seq to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 seq = 1;</code>
+       * <code>uint32 seq = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearSeq() {
@@ -626,7 +626,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\rPingRsp.proto\"<\n\007PingRsp\022\023\n\013client_tim" +
-      "e\030\006 \001(\r\022\017\n\007retcode\030\013 \001(\005\022\013\n\003seq\030\001 \001(\rB\033\n" +
+      "e\030\005 \001(\r\022\017\n\007retcode\030\013 \001(\005\022\013\n\003seq\030\t \001(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

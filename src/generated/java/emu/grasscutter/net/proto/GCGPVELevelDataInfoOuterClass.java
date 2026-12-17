@@ -31,24 +31,24 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 affix_list = 14;</code>
+     * <code>repeated uint32 affix_list = 4;</code>
      * @return A list containing the affixList.
      */
     java.util.List<java.lang.Integer> getAffixListList();
     /**
-     * <code>repeated uint32 affix_list = 14;</code>
+     * <code>repeated uint32 affix_list = 4;</code>
      * @return The count of affixList.
      */
     int getAffixListCount();
     /**
-     * <code>repeated uint32 affix_list = 14;</code>
+     * <code>repeated uint32 affix_list = 4;</code>
      * @param index The index of the element to return.
      * @return The affixList at the given index.
      */
     int getAffixList(int index);
 
     /**
-     * <code>uint32 game_id = 11;</code>
+     * <code>uint32 game_id = 15;</code>
      * @return The gameId.
      */
     int getGameId();
@@ -60,7 +60,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
     int getMaxScore();
 
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 9;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -108,12 +108,12 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.class, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder.class);
     }
 
-    public static final int AFFIX_LIST_FIELD_NUMBER = 14;
+    public static final int AFFIX_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList affixList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 affix_list = 14;</code>
+     * <code>repeated uint32 affix_list = 4;</code>
      * @return A list containing the affixList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
       return affixList_;
     }
     /**
-     * <code>repeated uint32 affix_list = 14;</code>
+     * <code>repeated uint32 affix_list = 4;</code>
      * @return The count of affixList.
      */
     public int getAffixListCount() {
       return affixList_.size();
     }
     /**
-     * <code>repeated uint32 affix_list = 14;</code>
+     * <code>repeated uint32 affix_list = 4;</code>
      * @param index The index of the element to return.
      * @return The affixList at the given index.
      */
@@ -138,10 +138,10 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
     }
     private int affixListMemoizedSerializedSize = -1;
 
-    public static final int GAME_ID_FIELD_NUMBER = 11;
+    public static final int GAME_ID_FIELD_NUMBER = 15;
     private int gameId_ = 0;
     /**
-     * <code>uint32 game_id = 11;</code>
+     * <code>uint32 game_id = 15;</code>
      * @return The gameId.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
       return maxScore_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    public static final int LEVEL_ID_FIELD_NUMBER = 9;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 9;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -186,38 +186,26 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
-      }
-      if (maxScore_ != 0) {
-        output.writeUInt32(10, maxScore_);
-      }
-      if (gameId_ != 0) {
-        output.writeUInt32(11, gameId_);
-      }
       if (getAffixListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(affixListMemoizedSerializedSize);
       }
       for (int i = 0; i < affixList_.size(); i++) {
         output.writeUInt32NoTag(affixList_.getInt(i));
       }
+      if (levelId_ != 0) {
+        output.writeUInt32(9, levelId_);
+      }
+      if (maxScore_ != 0) {
+        output.writeUInt32(10, maxScore_);
+      }
+      if (gameId_ != 0) {
+        output.writeUInt32(15, gameId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
-      }
-      if (maxScore_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, maxScore_);
-      }
-      if (gameId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, gameId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < affixList_.size(); i++) {
@@ -231,6 +219,18 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
               .computeInt32SizeNoTag(dataSize);
         }
         affixListMemoizedSerializedSize = dataSize;
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, levelId_);
+      }
+      if (maxScore_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, maxScore_);
+      }
+      if (gameId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, gameId_);
       }
       return size;
     }
@@ -524,28 +524,13 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 64: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 80: {
-                maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 80
-              case 88: {
-                gameId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 112: {
+              case 32: {
                 int v = input.readUInt32();
                 ensureAffixListIsMutable();
                 affixList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAffixListIsMutable();
@@ -554,7 +539,22 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 34
+              case 72: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 80: {
+                maxScore_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 80
+              case 120: {
+                gameId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 affix_list = 14;</code>
+       * <code>repeated uint32 affix_list = 4;</code>
        * @return A list containing the affixList.
        */
       public java.util.List<java.lang.Integer>
@@ -589,14 +589,14 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return affixList_;
       }
       /**
-       * <code>repeated uint32 affix_list = 14;</code>
+       * <code>repeated uint32 affix_list = 4;</code>
        * @return The count of affixList.
        */
       public int getAffixListCount() {
         return affixList_.size();
       }
       /**
-       * <code>repeated uint32 affix_list = 14;</code>
+       * <code>repeated uint32 affix_list = 4;</code>
        * @param index The index of the element to return.
        * @return The affixList at the given index.
        */
@@ -604,7 +604,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return affixList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 affix_list = 14;</code>
+       * <code>repeated uint32 affix_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The affixList to set.
        * @return This builder for chaining.
@@ -619,7 +619,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 14;</code>
+       * <code>repeated uint32 affix_list = 4;</code>
        * @param value The affixList to add.
        * @return This builder for chaining.
        */
@@ -632,7 +632,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 14;</code>
+       * <code>repeated uint32 affix_list = 4;</code>
        * @param values The affixList to add.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 14;</code>
+       * <code>repeated uint32 affix_list = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
@@ -658,7 +658,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
 
       private int gameId_ ;
       /**
-       * <code>uint32 game_id = 11;</code>
+       * <code>uint32 game_id = 15;</code>
        * @return The gameId.
        */
       @java.lang.Override
@@ -666,7 +666,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return gameId_;
       }
       /**
-       * <code>uint32 game_id = 11;</code>
+       * <code>uint32 game_id = 15;</code>
        * @param value The gameId to set.
        * @return This builder for chaining.
        */
@@ -678,7 +678,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 game_id = 11;</code>
+       * <code>uint32 game_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameId() {
@@ -722,7 +722,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 9;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -730,7 +730,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 9;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -742,7 +742,7 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -818,8 +818,8 @@ public final class GCGPVELevelDataInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031GCGPVELevelDataInfo.proto\"_\n\023GCGPVELev" +
-      "elDataInfo\022\022\n\naffix_list\030\016 \003(\r\022\017\n\007game_i" +
-      "d\030\013 \001(\r\022\021\n\tmax_score\030\n \001(\r\022\020\n\010level_id\030\010" +
+      "elDataInfo\022\022\n\naffix_list\030\004 \003(\r\022\017\n\007game_i" +
+      "d\030\017 \001(\r\022\021\n\tmax_score\030\n \001(\r\022\020\n\010level_id\030\t" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

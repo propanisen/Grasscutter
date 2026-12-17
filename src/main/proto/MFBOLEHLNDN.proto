@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "JEOKDCIGCFP.proto";
 
 message MFBOLEHLNDN {
-  JEOKDCIGCFP FJCGDKEJEFF = 3;
-  float OJEDFILLGKD = 1;
-  int32 APAOHGJIMMH = 4;
+  JEOKDCIGCFP FJCGDKEJEFF = 20000;
+  float OJEDFILLGKD = 20001;
+  int32 APAOHGJIMMH = 20002;
 }

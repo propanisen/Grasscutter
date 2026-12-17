@@ -31,55 +31,55 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo> 
         getGachaInfoListList();
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo getGachaInfoList(int index);
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     int getGachaInfoListCount();
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfoOrBuilder> 
         getGachaInfoListOrBuilderList();
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfoOrBuilder getGachaInfoListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 gacha_random = 15;</code>
+     * <code>uint32 gacha_random = 12;</code>
      * @return The gachaRandom.
      */
     int getGachaRandom();
 
     /**
-     * <code>uint32 daily_gacha_times = 9;</code>
+     * <code>uint32 daily_gacha_times = 6;</code>
      * @return The dailyGachaTimes.
      */
     int getDailyGachaTimes();
 
     /**
-     * <code>bool BKMCHIJHJJE = 14;</code>
+     * <code>bool BKMCHIJHJJE = 20000;</code>
      * @return The bKMCHIJHJJE.
      */
     boolean getBKMCHIJHJJE();
 
     /**
-     * <code>bool LHBELFNPPNK = 1;</code>
+     * <code>bool LHBELFNPPNK = 20001;</code>
      * @return The lHBELFNPPNK.
      */
     boolean getLHBELFNPPNK();
@@ -127,18 +127,18 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.GetGachaInfoRspOuterClass.GetGachaInfoRsp.class, emu.grasscutter.net.proto.GetGachaInfoRspOuterClass.GetGachaInfoRsp.Builder.class);
     }
 
-    public static final int GACHA_INFO_LIST_FIELD_NUMBER = 2;
+    public static final int GACHA_INFO_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo> gachaInfoList_;
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo> getGachaInfoListList() {
       return gachaInfoList_;
     }
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfoOrBuilder> 
@@ -146,21 +146,21 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
       return gachaInfoList_;
     }
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     @java.lang.Override
     public int getGachaInfoListCount() {
       return gachaInfoList_.size();
     }
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo getGachaInfoList(int index) {
       return gachaInfoList_.get(index);
     }
     /**
-     * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+     * <code>repeated .GachaInfo gacha_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfoOrBuilder getGachaInfoListOrBuilder(
@@ -168,10 +168,10 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
       return gachaInfoList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 13;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -179,10 +179,10 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
       return retcode_;
     }
 
-    public static final int GACHA_RANDOM_FIELD_NUMBER = 15;
+    public static final int GACHA_RANDOM_FIELD_NUMBER = 12;
     private int gachaRandom_ = 0;
     /**
-     * <code>uint32 gacha_random = 15;</code>
+     * <code>uint32 gacha_random = 12;</code>
      * @return The gachaRandom.
      */
     @java.lang.Override
@@ -190,10 +190,10 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
       return gachaRandom_;
     }
 
-    public static final int DAILY_GACHA_TIMES_FIELD_NUMBER = 9;
+    public static final int DAILY_GACHA_TIMES_FIELD_NUMBER = 6;
     private int dailyGachaTimes_ = 0;
     /**
-     * <code>uint32 daily_gacha_times = 9;</code>
+     * <code>uint32 daily_gacha_times = 6;</code>
      * @return The dailyGachaTimes.
      */
     @java.lang.Override
@@ -201,10 +201,10 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
       return dailyGachaTimes_;
     }
 
-    public static final int BKMCHIJHJJE_FIELD_NUMBER = 14;
+    public static final int BKMCHIJHJJE_FIELD_NUMBER = 20000;
     private boolean bKMCHIJHJJE_ = false;
     /**
-     * <code>bool BKMCHIJHJJE = 14;</code>
+     * <code>bool BKMCHIJHJJE = 20000;</code>
      * @return The bKMCHIJHJJE.
      */
     @java.lang.Override
@@ -212,10 +212,10 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
       return bKMCHIJHJJE_;
     }
 
-    public static final int LHBELFNPPNK_FIELD_NUMBER = 1;
+    public static final int LHBELFNPPNK_FIELD_NUMBER = 20001;
     private boolean lHBELFNPPNK_ = false;
     /**
-     * <code>bool LHBELFNPPNK = 1;</code>
+     * <code>bool LHBELFNPPNK = 20001;</code>
      * @return The lHBELFNPPNK.
      */
     @java.lang.Override
@@ -237,31 +237,31 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (lHBELFNPPNK_ != false) {
-        output.writeBool(1, lHBELFNPPNK_);
+      if (dailyGachaTimes_ != 0) {
+        output.writeUInt32(6, dailyGachaTimes_);
       }
       for (int i = 0; i < gachaInfoList_.size(); i++) {
-        output.writeMessage(2, gachaInfoList_.get(i));
-      }
-      if (dailyGachaTimes_ != 0) {
-        output.writeUInt32(9, dailyGachaTimes_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
-      }
-      if (bKMCHIJHJJE_ != false) {
-        output.writeBool(14, bKMCHIJHJJE_);
+        output.writeMessage(8, gachaInfoList_.get(i));
       }
       if (gachaRandom_ != 0) {
-        output.writeUInt32(15, gachaRandom_);
+        output.writeUInt32(12, gachaRandom_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(13, retcode_);
+      }
+      if (bKMCHIJHJJE_ != false) {
+        output.writeBool(20000, bKMCHIJHJJE_);
+      }
+      if (lHBELFNPPNK_ != false) {
+        output.writeBool(20001, lHBELFNPPNK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lHBELFNPPNK_ != false) {
+      if (dailyGachaTimes_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, lHBELFNPPNK_);
+          .computeUInt32Size(6, dailyGachaTimes_);
       }
 
           {
@@ -272,21 +272,21 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
             }
             size += 1 * count;
           }
-      if (dailyGachaTimes_ != 0) {
+      if (gachaRandom_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, dailyGachaTimes_);
+          .computeUInt32Size(12, gachaRandom_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(13, retcode_);
       }
       if (bKMCHIJHJJE_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, bKMCHIJHJJE_);
+          .computeBoolSize(20000, bKMCHIJHJJE_);
       }
-      if (gachaRandom_ != 0) {
+      if (lHBELFNPPNK_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, gachaRandom_);
+          .computeBoolSize(20001, lHBELFNPPNK_);
       }
       return size;
     }
@@ -634,12 +634,12 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 8: {
-                lHBELFNPPNK_ = input.readBool();
-                bitField0_ |= 0x00000020;
+              case 48: {
+                dailyGachaTimes_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 8
-              case 18: {
+              } // case 48
+              case 66: {
                 emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.parser(),
@@ -651,27 +651,27 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
                   gachaInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 72: {
-                dailyGachaTimes_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
+              } // case 66
               case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 112: {
-                bKMCHIJHJJE_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 112
-              case 120: {
                 gachaRandom_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 96
+              case 104: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
+              case 160000: {
+                bKMCHIJHJJE_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160000
+              case 160008: {
+                lHBELFNPPNK_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -702,7 +702,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
           emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfoOrBuilder> gachaInfoListBuilder_;
 
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo> getGachaInfoListList() {
         if (gachaInfoListBuilder_ == null) {
@@ -712,7 +712,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public int getGachaInfoListCount() {
         if (gachaInfoListBuilder_ == null) {
@@ -722,7 +722,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo getGachaInfoList(int index) {
         if (gachaInfoListBuilder_ == null) {
@@ -732,7 +732,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder setGachaInfoList(
           int index, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo value) {
@@ -747,7 +747,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder setGachaInfoList(
           int index, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder builderForValue) {
@@ -761,7 +761,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder addGachaInfoList(emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo value) {
         if (gachaInfoListBuilder_ == null) {
@@ -775,7 +775,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder addGachaInfoList(
           int index, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo value) {
@@ -790,7 +790,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder addGachaInfoList(
           emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder builderForValue) {
@@ -804,7 +804,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder addGachaInfoList(
           int index, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder builderForValue) {
@@ -818,7 +818,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder addAllGachaInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo> values) {
@@ -833,7 +833,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder clearGachaInfoList() {
         if (gachaInfoListBuilder_ == null) {
@@ -846,7 +846,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public Builder removeGachaInfoList(int index) {
         if (gachaInfoListBuilder_ == null) {
@@ -859,14 +859,14 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder getGachaInfoListBuilder(
           int index) {
         return internalGetGachaInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfoOrBuilder getGachaInfoListOrBuilder(
           int index) {
@@ -876,7 +876,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfoOrBuilder> 
            getGachaInfoListOrBuilderList() {
@@ -887,14 +887,14 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder addGachaInfoListBuilder() {
         return internalGetGachaInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder addGachaInfoListBuilder(
           int index) {
@@ -902,7 +902,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
             index, emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GachaInfo gacha_info_list = 2;</code>
+       * <code>repeated .GachaInfo gacha_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GachaInfoOuterClass.GachaInfo.Builder> 
            getGachaInfoListBuilderList() {
@@ -925,7 +925,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 13;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -933,7 +933,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 13;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -945,7 +945,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -957,7 +957,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
 
       private int gachaRandom_ ;
       /**
-       * <code>uint32 gacha_random = 15;</code>
+       * <code>uint32 gacha_random = 12;</code>
        * @return The gachaRandom.
        */
       @java.lang.Override
@@ -965,7 +965,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return gachaRandom_;
       }
       /**
-       * <code>uint32 gacha_random = 15;</code>
+       * <code>uint32 gacha_random = 12;</code>
        * @param value The gachaRandom to set.
        * @return This builder for chaining.
        */
@@ -977,7 +977,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 gacha_random = 15;</code>
+       * <code>uint32 gacha_random = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaRandom() {
@@ -989,7 +989,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
 
       private int dailyGachaTimes_ ;
       /**
-       * <code>uint32 daily_gacha_times = 9;</code>
+       * <code>uint32 daily_gacha_times = 6;</code>
        * @return The dailyGachaTimes.
        */
       @java.lang.Override
@@ -997,7 +997,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return dailyGachaTimes_;
       }
       /**
-       * <code>uint32 daily_gacha_times = 9;</code>
+       * <code>uint32 daily_gacha_times = 6;</code>
        * @param value The dailyGachaTimes to set.
        * @return This builder for chaining.
        */
@@ -1009,7 +1009,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 daily_gacha_times = 9;</code>
+       * <code>uint32 daily_gacha_times = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDailyGachaTimes() {
@@ -1021,7 +1021,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
 
       private boolean bKMCHIJHJJE_ ;
       /**
-       * <code>bool BKMCHIJHJJE = 14;</code>
+       * <code>bool BKMCHIJHJJE = 20000;</code>
        * @return The bKMCHIJHJJE.
        */
       @java.lang.Override
@@ -1029,7 +1029,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return bKMCHIJHJJE_;
       }
       /**
-       * <code>bool BKMCHIJHJJE = 14;</code>
+       * <code>bool BKMCHIJHJJE = 20000;</code>
        * @param value The bKMCHIJHJJE to set.
        * @return This builder for chaining.
        */
@@ -1041,7 +1041,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool BKMCHIJHJJE = 14;</code>
+       * <code>bool BKMCHIJHJJE = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBKMCHIJHJJE() {
@@ -1053,7 +1053,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
 
       private boolean lHBELFNPPNK_ ;
       /**
-       * <code>bool LHBELFNPPNK = 1;</code>
+       * <code>bool LHBELFNPPNK = 20001;</code>
        * @return The lHBELFNPPNK.
        */
       @java.lang.Override
@@ -1061,7 +1061,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return lHBELFNPPNK_;
       }
       /**
-       * <code>bool LHBELFNPPNK = 1;</code>
+       * <code>bool LHBELFNPPNK = 20001;</code>
        * @param value The lHBELFNPPNK to set.
        * @return This builder for chaining.
        */
@@ -1073,7 +1073,7 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool LHBELFNPPNK = 1;</code>
+       * <code>bool LHBELFNPPNK = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLHBELFNPPNK() {
@@ -1149,12 +1149,12 @@ public final class GetGachaInfoRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025GetGachaInfoRsp.proto\032\017GachaInfo.proto" +
-      "\"\242\001\n\017GetGachaInfoRsp\022#\n\017gacha_info_list\030" +
-      "\002 \003(\0132\n.GachaInfo\022\017\n\007retcode\030\014 \001(\005\022\024\n\014ga" +
-      "cha_random\030\017 \001(\r\022\031\n\021daily_gacha_times\030\t " +
-      "\001(\r\022\023\n\013BKMCHIJHJJE\030\016 \001(\010\022\023\n\013LHBELFNPPNK\030" +
-      "\001 \001(\010B\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "\"\246\001\n\017GetGachaInfoRsp\022#\n\017gacha_info_list\030" +
+      "\010 \003(\0132\n.GachaInfo\022\017\n\007retcode\030\r \001(\005\022\024\n\014ga" +
+      "cha_random\030\014 \001(\r\022\031\n\021daily_gacha_times\030\006 " +
+      "\001(\r\022\025\n\013BKMCHIJHJJE\030\240\234\001 \001(\010\022\025\n\013LHBELFNPPN" +
+      "K\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

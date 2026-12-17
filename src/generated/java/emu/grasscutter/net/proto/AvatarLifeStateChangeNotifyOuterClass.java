@@ -31,48 +31,48 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> 
         getServerBuffListList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index);
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     int getServerBuffListCount();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
         getServerBuffListOrBuilderList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
         int index);
 
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @return A list containing the eEOIMNHKALK.
      */
     java.util.List<java.lang.String>
         getEEOIMNHKALKList();
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @return The count of eEOIMNHKALK.
      */
     int getEEOIMNHKALKCount();
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @param index The index of the element to return.
      * @return The eEOIMNHKALK at the given index.
      */
     java.lang.String getEEOIMNHKALK(int index);
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @param index The index of the value to return.
      * @return The bytes of the eEOIMNHKALK at the given index.
      */
@@ -80,60 +80,60 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         getEEOIMNHKALKBytes(int index);
 
     /**
-     * <code>string attack_tag = 7;</code>
+     * <code>string attack_tag = 11;</code>
      * @return The attackTag.
      */
     java.lang.String getAttackTag();
     /**
-     * <code>string attack_tag = 7;</code>
+     * <code>string attack_tag = 11;</code>
      * @return The bytes for attackTag.
      */
     com.google.protobuf.ByteString
         getAttackTagBytes();
 
     /**
-     * <code>.PlayerDieType die_type = 3;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     int getDieTypeValue();
     /**
-     * <code>.PlayerDieType die_type = 3;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The dieType.
      */
     emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType();
 
     /**
-     * <code>uint32 life_state = 11;</code>
+     * <code>uint32 life_state = 12;</code>
      * @return The lifeState.
      */
     int getLifeState();
 
     /**
-     * <code>uint64 avatar_guid = 12;</code>
+     * <code>uint64 avatar_guid = 13;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 client_sequence_id = 14;</code>
+     * <code>uint32 client_sequence_id = 15;</code>
      * @return The clientSequenceId.
      */
     int getClientSequenceId();
 
     /**
-     * <code>uint32 move_reliable_seq = 2;</code>
+     * <code>uint32 move_reliable_seq = 9;</code>
      * @return The moveReliableSeq.
      */
     int getMoveReliableSeq();
 
     /**
-     * <code>uint32 LDAODDFLPGB = 4;</code>
+     * <code>uint32 LDAODDFLPGB = 7;</code>
      * @return The lDAODDFLPGB.
      */
     int getLDAODDFLPGB();
 
     /**
-     * <code>uint32 source_entity_id = 1;</code>
+     * <code>uint32 source_entity_id = 10;</code>
      * @return The sourceEntityId.
      */
     int getSourceEntityId();
@@ -185,18 +185,18 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
               emu.grasscutter.net.proto.AvatarLifeStateChangeNotifyOuterClass.AvatarLifeStateChangeNotify.class, emu.grasscutter.net.proto.AvatarLifeStateChangeNotifyOuterClass.AvatarLifeStateChangeNotify.Builder.class);
     }
 
-    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 15;
+    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_;
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
@@ -204,21 +204,21 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     @java.lang.Override
     public int getServerBuffListCount() {
       return serverBuffList_.size();
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
       return serverBuffList_.get(index);
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 15;</code>
+     * <code>repeated .ServerBuff server_buff_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
@@ -226,12 +226,12 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return serverBuffList_.get(index);
     }
 
-    public static final int EEOIMNHKALK_FIELD_NUMBER = 10;
+    public static final int EEOIMNHKALK_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList eEOIMNHKALK_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @return A list containing the eEOIMNHKALK.
      */
     public com.google.protobuf.ProtocolStringList
@@ -239,14 +239,14 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return eEOIMNHKALK_;
     }
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @return The count of eEOIMNHKALK.
      */
     public int getEEOIMNHKALKCount() {
       return eEOIMNHKALK_.size();
     }
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @param index The index of the element to return.
      * @return The eEOIMNHKALK at the given index.
      */
@@ -254,7 +254,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return eEOIMNHKALK_.get(index);
     }
     /**
-     * <code>repeated string EEOIMNHKALK = 10;</code>
+     * <code>repeated string EEOIMNHKALK = 6;</code>
      * @param index The index of the value to return.
      * @return The bytes of the eEOIMNHKALK at the given index.
      */
@@ -263,11 +263,11 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return eEOIMNHKALK_.getByteString(index);
     }
 
-    public static final int ATTACK_TAG_FIELD_NUMBER = 7;
+    public static final int ATTACK_TAG_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object attackTag_ = "";
     /**
-     * <code>string attack_tag = 7;</code>
+     * <code>string attack_tag = 11;</code>
      * @return The attackTag.
      */
     @java.lang.Override
@@ -284,7 +284,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       }
     }
     /**
-     * <code>string attack_tag = 7;</code>
+     * <code>string attack_tag = 11;</code>
      * @return The bytes for attackTag.
      */
     @java.lang.Override
@@ -302,17 +302,17 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       }
     }
 
-    public static final int DIE_TYPE_FIELD_NUMBER = 3;
+    public static final int DIE_TYPE_FIELD_NUMBER = 8;
     private int dieType_ = 0;
     /**
-     * <code>.PlayerDieType die_type = 3;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     @java.lang.Override public int getDieTypeValue() {
       return dieType_;
     }
     /**
-     * <code>.PlayerDieType die_type = 3;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The dieType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType() {
@@ -320,10 +320,10 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
     }
 
-    public static final int LIFE_STATE_FIELD_NUMBER = 11;
+    public static final int LIFE_STATE_FIELD_NUMBER = 12;
     private int lifeState_ = 0;
     /**
-     * <code>uint32 life_state = 11;</code>
+     * <code>uint32 life_state = 12;</code>
      * @return The lifeState.
      */
     @java.lang.Override
@@ -331,10 +331,10 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return lifeState_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 12;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 12;</code>
+     * <code>uint64 avatar_guid = 13;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -342,10 +342,10 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return avatarGuid_;
     }
 
-    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 14;
+    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 15;
     private int clientSequenceId_ = 0;
     /**
-     * <code>uint32 client_sequence_id = 14;</code>
+     * <code>uint32 client_sequence_id = 15;</code>
      * @return The clientSequenceId.
      */
     @java.lang.Override
@@ -353,10 +353,10 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return clientSequenceId_;
     }
 
-    public static final int MOVE_RELIABLE_SEQ_FIELD_NUMBER = 2;
+    public static final int MOVE_RELIABLE_SEQ_FIELD_NUMBER = 9;
     private int moveReliableSeq_ = 0;
     /**
-     * <code>uint32 move_reliable_seq = 2;</code>
+     * <code>uint32 move_reliable_seq = 9;</code>
      * @return The moveReliableSeq.
      */
     @java.lang.Override
@@ -364,10 +364,10 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return moveReliableSeq_;
     }
 
-    public static final int LDAODDFLPGB_FIELD_NUMBER = 4;
+    public static final int LDAODDFLPGB_FIELD_NUMBER = 7;
     private int lDAODDFLPGB_ = 0;
     /**
-     * <code>uint32 LDAODDFLPGB = 4;</code>
+     * <code>uint32 LDAODDFLPGB = 7;</code>
      * @return The lDAODDFLPGB.
      */
     @java.lang.Override
@@ -375,10 +375,10 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       return lDAODDFLPGB_;
     }
 
-    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 1;
+    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 10;
     private int sourceEntityId_ = 0;
     /**
-     * <code>uint32 source_entity_id = 1;</code>
+     * <code>uint32 source_entity_id = 10;</code>
      * @return The sourceEntityId.
      */
     @java.lang.Override
@@ -400,79 +400,40 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (sourceEntityId_ != 0) {
-        output.writeUInt32(1, sourceEntityId_);
-      }
-      if (moveReliableSeq_ != 0) {
-        output.writeUInt32(2, moveReliableSeq_);
-      }
-      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
-        output.writeEnum(3, dieType_);
-      }
-      if (lDAODDFLPGB_ != 0) {
-        output.writeUInt32(4, lDAODDFLPGB_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(attackTag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, attackTag_);
+      for (int i = 0; i < serverBuffList_.size(); i++) {
+        output.writeMessage(1, serverBuffList_.get(i));
       }
       for (int i = 0; i < eEOIMNHKALK_.size(); i++) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 10, eEOIMNHKALK_.getRaw(i));
+        com.google.protobuf.GeneratedMessage.writeString(output, 6, eEOIMNHKALK_.getRaw(i));
+      }
+      if (lDAODDFLPGB_ != 0) {
+        output.writeUInt32(7, lDAODDFLPGB_);
+      }
+      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
+        output.writeEnum(8, dieType_);
+      }
+      if (moveReliableSeq_ != 0) {
+        output.writeUInt32(9, moveReliableSeq_);
+      }
+      if (sourceEntityId_ != 0) {
+        output.writeUInt32(10, sourceEntityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(attackTag_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 11, attackTag_);
       }
       if (lifeState_ != 0) {
-        output.writeUInt32(11, lifeState_);
+        output.writeUInt32(12, lifeState_);
       }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(12, avatarGuid_);
+        output.writeUInt64(13, avatarGuid_);
       }
       if (clientSequenceId_ != 0) {
-        output.writeUInt32(14, clientSequenceId_);
-      }
-      for (int i = 0; i < serverBuffList_.size(); i++) {
-        output.writeMessage(15, serverBuffList_.get(i));
+        output.writeUInt32(15, clientSequenceId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (sourceEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sourceEntityId_);
-      }
-      if (moveReliableSeq_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, moveReliableSeq_);
-      }
-      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, dieType_);
-      }
-      if (lDAODDFLPGB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, lDAODDFLPGB_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(attackTag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, attackTag_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < eEOIMNHKALK_.size(); i++) {
-          dataSize += computeStringSizeNoTag(eEOIMNHKALK_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getEEOIMNHKALKList().size();
-      }
-      if (lifeState_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, lifeState_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(12, avatarGuid_);
-      }
-      if (clientSequenceId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, clientSequenceId_);
-      }
 
           {
             final int count = serverBuffList_.size();
@@ -482,6 +443,45 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < eEOIMNHKALK_.size(); i++) {
+          dataSize += computeStringSizeNoTag(eEOIMNHKALK_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getEEOIMNHKALKList().size();
+      }
+      if (lDAODDFLPGB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, lDAODDFLPGB_);
+      }
+      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(8, dieType_);
+      }
+      if (moveReliableSeq_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, moveReliableSeq_);
+      }
+      if (sourceEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, sourceEntityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(attackTag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, attackTag_);
+      }
+      if (lifeState_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, lifeState_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, avatarGuid_);
+      }
+      if (clientSequenceId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, clientSequenceId_);
+      }
       return size;
     }
     @java.lang.Override
@@ -883,52 +883,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 8: {
-                sourceEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 8
-              case 16: {
-                moveReliableSeq_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 16
-              case 24: {
-                dieType_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 32: {
-                lDAODDFLPGB_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 32
-              case 58: {
-                attackTag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 58
-              case 82: {
-                ensureEEOIMNHKALKIsMutable();
-                eEOIMNHKALK_.add(input.readStringRequireUtf8());
-                break;
-              } // case 82
-              case 88: {
-                lifeState_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 88
-              case 96: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 96
-              case 112: {
-                clientSequenceId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 112
-              case 122: {
+              case 10: {
                 emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.parser(),
@@ -940,7 +895,52 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
                   serverBuffListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 10
+              case 50: {
+                ensureEEOIMNHKALKIsMutable();
+                eEOIMNHKALK_.add(input.readStringRequireUtf8());
+                break;
+              } // case 50
+              case 56: {
+                lDAODDFLPGB_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 56
+              case 64: {
+                dieType_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
+              case 72: {
+                moveReliableSeq_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 72
+              case 80: {
+                sourceEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
+              case 90: {
+                attackTag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 90
+              case 96: {
+                lifeState_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
+              case 104: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 104
+              case 120: {
+                clientSequenceId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -971,7 +971,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> serverBuffListBuilder_;
 
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
         if (serverBuffListBuilder_ == null) {
@@ -981,7 +981,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public int getServerBuffListCount() {
         if (serverBuffListBuilder_ == null) {
@@ -991,7 +991,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -1001,7 +1001,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -1016,7 +1016,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1030,7 +1030,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder addServerBuffList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
         if (serverBuffListBuilder_ == null) {
@@ -1044,7 +1044,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -1059,7 +1059,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder addServerBuffList(
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1073,7 +1073,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1087,7 +1087,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
@@ -1102,7 +1102,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
@@ -1115,7 +1115,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public Builder removeServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -1128,14 +1128,14 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder getServerBuffListBuilder(
           int index) {
         return internalGetServerBuffListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
           int index) {
@@ -1145,7 +1145,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
            getServerBuffListOrBuilderList() {
@@ -1156,14 +1156,14 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder() {
         return internalGetServerBuffListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder(
           int index) {
@@ -1171,7 +1171,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
             index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 15;</code>
+       * <code>repeated .ServerBuff server_buff_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder> 
            getServerBuffListBuilderList() {
@@ -1201,7 +1201,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @return A list containing the eEOIMNHKALK.
        */
       public com.google.protobuf.ProtocolStringList
@@ -1210,14 +1210,14 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return eEOIMNHKALK_;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @return The count of eEOIMNHKALK.
        */
       public int getEEOIMNHKALKCount() {
         return eEOIMNHKALK_.size();
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @param index The index of the element to return.
        * @return The eEOIMNHKALK at the given index.
        */
@@ -1225,7 +1225,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return eEOIMNHKALK_.get(index);
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @param index The index of the value to return.
        * @return The bytes of the eEOIMNHKALK at the given index.
        */
@@ -1234,7 +1234,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return eEOIMNHKALK_.getByteString(index);
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @param index The index to set the value at.
        * @param value The eEOIMNHKALK to set.
        * @return This builder for chaining.
@@ -1249,7 +1249,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @param value The eEOIMNHKALK to add.
        * @return This builder for chaining.
        */
@@ -1263,7 +1263,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @param values The eEOIMNHKALK to add.
        * @return This builder for chaining.
        */
@@ -1277,7 +1277,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEEOIMNHKALK() {
@@ -1288,7 +1288,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 10;</code>
+       * <code>repeated string EEOIMNHKALK = 6;</code>
        * @param value The bytes of the eEOIMNHKALK to add.
        * @return This builder for chaining.
        */
@@ -1305,7 +1305,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private java.lang.Object attackTag_ = "";
       /**
-       * <code>string attack_tag = 7;</code>
+       * <code>string attack_tag = 11;</code>
        * @return The attackTag.
        */
       public java.lang.String getAttackTag() {
@@ -1321,7 +1321,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>string attack_tag = 7;</code>
+       * <code>string attack_tag = 11;</code>
        * @return The bytes for attackTag.
        */
       public com.google.protobuf.ByteString
@@ -1338,7 +1338,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>string attack_tag = 7;</code>
+       * <code>string attack_tag = 11;</code>
        * @param value The attackTag to set.
        * @return This builder for chaining.
        */
@@ -1351,7 +1351,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>string attack_tag = 7;</code>
+       * <code>string attack_tag = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearAttackTag() {
@@ -1361,7 +1361,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>string attack_tag = 7;</code>
+       * <code>string attack_tag = 11;</code>
        * @param value The bytes for attackTag to set.
        * @return This builder for chaining.
        */
@@ -1377,14 +1377,14 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private int dieType_ = 0;
       /**
-       * <code>.PlayerDieType die_type = 3;</code>
+       * <code>.PlayerDieType die_type = 8;</code>
        * @return The enum numeric value on the wire for dieType.
        */
       @java.lang.Override public int getDieTypeValue() {
         return dieType_;
       }
       /**
-       * <code>.PlayerDieType die_type = 3;</code>
+       * <code>.PlayerDieType die_type = 8;</code>
        * @param value The enum numeric value on the wire for dieType to set.
        * @return This builder for chaining.
        */
@@ -1395,7 +1395,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.PlayerDieType die_type = 3;</code>
+       * <code>.PlayerDieType die_type = 8;</code>
        * @return The dieType.
        */
       @java.lang.Override
@@ -1404,7 +1404,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PlayerDieType die_type = 3;</code>
+       * <code>.PlayerDieType die_type = 8;</code>
        * @param value The dieType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1417,7 +1417,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.PlayerDieType die_type = 3;</code>
+       * <code>.PlayerDieType die_type = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDieType() {
@@ -1429,7 +1429,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private int lifeState_ ;
       /**
-       * <code>uint32 life_state = 11;</code>
+       * <code>uint32 life_state = 12;</code>
        * @return The lifeState.
        */
       @java.lang.Override
@@ -1437,7 +1437,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return lifeState_;
       }
       /**
-       * <code>uint32 life_state = 11;</code>
+       * <code>uint32 life_state = 12;</code>
        * @param value The lifeState to set.
        * @return This builder for chaining.
        */
@@ -1449,7 +1449,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 life_state = 11;</code>
+       * <code>uint32 life_state = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLifeState() {
@@ -1461,7 +1461,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -1469,7 +1469,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -1481,7 +1481,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -1493,7 +1493,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private int clientSequenceId_ ;
       /**
-       * <code>uint32 client_sequence_id = 14;</code>
+       * <code>uint32 client_sequence_id = 15;</code>
        * @return The clientSequenceId.
        */
       @java.lang.Override
@@ -1501,7 +1501,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return clientSequenceId_;
       }
       /**
-       * <code>uint32 client_sequence_id = 14;</code>
+       * <code>uint32 client_sequence_id = 15;</code>
        * @param value The clientSequenceId to set.
        * @return This builder for chaining.
        */
@@ -1513,7 +1513,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 client_sequence_id = 14;</code>
+       * <code>uint32 client_sequence_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientSequenceId() {
@@ -1525,7 +1525,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private int moveReliableSeq_ ;
       /**
-       * <code>uint32 move_reliable_seq = 2;</code>
+       * <code>uint32 move_reliable_seq = 9;</code>
        * @return The moveReliableSeq.
        */
       @java.lang.Override
@@ -1533,7 +1533,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return moveReliableSeq_;
       }
       /**
-       * <code>uint32 move_reliable_seq = 2;</code>
+       * <code>uint32 move_reliable_seq = 9;</code>
        * @param value The moveReliableSeq to set.
        * @return This builder for chaining.
        */
@@ -1545,7 +1545,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 move_reliable_seq = 2;</code>
+       * <code>uint32 move_reliable_seq = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMoveReliableSeq() {
@@ -1557,7 +1557,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private int lDAODDFLPGB_ ;
       /**
-       * <code>uint32 LDAODDFLPGB = 4;</code>
+       * <code>uint32 LDAODDFLPGB = 7;</code>
        * @return The lDAODDFLPGB.
        */
       @java.lang.Override
@@ -1565,7 +1565,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return lDAODDFLPGB_;
       }
       /**
-       * <code>uint32 LDAODDFLPGB = 4;</code>
+       * <code>uint32 LDAODDFLPGB = 7;</code>
        * @param value The lDAODDFLPGB to set.
        * @return This builder for chaining.
        */
@@ -1577,7 +1577,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 LDAODDFLPGB = 4;</code>
+       * <code>uint32 LDAODDFLPGB = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLDAODDFLPGB() {
@@ -1589,7 +1589,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
 
       private int sourceEntityId_ ;
       /**
-       * <code>uint32 source_entity_id = 1;</code>
+       * <code>uint32 source_entity_id = 10;</code>
        * @return The sourceEntityId.
        */
       @java.lang.Override
@@ -1597,7 +1597,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return sourceEntityId_;
       }
       /**
-       * <code>uint32 source_entity_id = 1;</code>
+       * <code>uint32 source_entity_id = 10;</code>
        * @param value The sourceEntityId to set.
        * @return This builder for chaining.
        */
@@ -1609,7 +1609,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 source_entity_id = 1;</code>
+       * <code>uint32 source_entity_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceEntityId() {
@@ -1687,12 +1687,12 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       "\n!AvatarLifeStateChangeNotify.proto\032\023Pla" +
       "yerDieType.proto\032\020ServerBuff.proto\"\236\002\n\033A" +
       "vatarLifeStateChangeNotify\022%\n\020server_buf" +
-      "f_list\030\017 \003(\0132\013.ServerBuff\022\023\n\013EEOIMNHKALK" +
-      "\030\n \003(\t\022\022\n\nattack_tag\030\007 \001(\t\022 \n\010die_type\030\003" +
-      " \001(\0162\016.PlayerDieType\022\022\n\nlife_state\030\013 \001(\r" +
-      "\022\023\n\013avatar_guid\030\014 \001(\004\022\032\n\022client_sequence" +
-      "_id\030\016 \001(\r\022\031\n\021move_reliable_seq\030\002 \001(\r\022\023\n\013" +
-      "LDAODDFLPGB\030\004 \001(\r\022\030\n\020source_entity_id\030\001 " +
+      "f_list\030\001 \003(\0132\013.ServerBuff\022\023\n\013EEOIMNHKALK" +
+      "\030\006 \003(\t\022\022\n\nattack_tag\030\013 \001(\t\022 \n\010die_type\030\010" +
+      " \001(\0162\016.PlayerDieType\022\022\n\nlife_state\030\014 \001(\r" +
+      "\022\023\n\013avatar_guid\030\r \001(\004\022\032\n\022client_sequence" +
+      "_id\030\017 \001(\r\022\031\n\021move_reliable_seq\030\t \001(\r\022\023\n\013" +
+      "LDAODDFLPGB\030\007 \001(\r\022\030\n\020source_entity_id\030\n " +
       "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

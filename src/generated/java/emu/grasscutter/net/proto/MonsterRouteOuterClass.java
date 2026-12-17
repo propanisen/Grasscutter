@@ -76,25 +76,25 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
     int getSpeedLevel();
 
     /**
-     * <code>bool DKOAOHGJOLE = 6;</code>
+     * <code>bool DKOAOHGJOLE = 20000;</code>
      * @return The dKOAOHGJOLE.
      */
     boolean getDKOAOHGJOLE();
 
     /**
-     * <code>bool OEBCFCLIDMA = 10;</code>
+     * <code>bool OEBCFCLIDMA = 20001;</code>
      * @return The oEBCFCLIDMA.
      */
     boolean getOEBCFCLIDMA();
 
     /**
-     * <code>bool DHBMEFLJCMJ = 9;</code>
+     * <code>bool DHBMEFLJCMJ = 20002;</code>
      * @return The dHBMEFLJCMJ.
      */
     boolean getDHBMEFLJCMJ();
 
     /**
-     * <code>bool OODNNGPEAGN = 7;</code>
+     * <code>bool OODNNGPEAGN = 20003;</code>
      * @return The oODNNGPEAGN.
      */
     boolean getOODNNGPEAGN();
@@ -118,7 +118,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
     float getArriveRange();
 
     /**
-     * <code>bool FCNJEIJEJCD = 5;</code>
+     * <code>bool FCNJEIJEJCD = 20004;</code>
      * @return The fCNJEIJEJCD.
      */
     boolean getFCNJEIJEJCD();
@@ -245,10 +245,10 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       return speedLevel_;
     }
 
-    public static final int DKOAOHGJOLE_FIELD_NUMBER = 6;
+    public static final int DKOAOHGJOLE_FIELD_NUMBER = 20000;
     private boolean dKOAOHGJOLE_ = false;
     /**
-     * <code>bool DKOAOHGJOLE = 6;</code>
+     * <code>bool DKOAOHGJOLE = 20000;</code>
      * @return The dKOAOHGJOLE.
      */
     @java.lang.Override
@@ -256,10 +256,10 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       return dKOAOHGJOLE_;
     }
 
-    public static final int OEBCFCLIDMA_FIELD_NUMBER = 10;
+    public static final int OEBCFCLIDMA_FIELD_NUMBER = 20001;
     private boolean oEBCFCLIDMA_ = false;
     /**
-     * <code>bool OEBCFCLIDMA = 10;</code>
+     * <code>bool OEBCFCLIDMA = 20001;</code>
      * @return The oEBCFCLIDMA.
      */
     @java.lang.Override
@@ -267,10 +267,10 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       return oEBCFCLIDMA_;
     }
 
-    public static final int DHBMEFLJCMJ_FIELD_NUMBER = 9;
+    public static final int DHBMEFLJCMJ_FIELD_NUMBER = 20002;
     private boolean dHBMEFLJCMJ_ = false;
     /**
-     * <code>bool DHBMEFLJCMJ = 9;</code>
+     * <code>bool DHBMEFLJCMJ = 20002;</code>
      * @return The dHBMEFLJCMJ.
      */
     @java.lang.Override
@@ -278,10 +278,10 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       return dHBMEFLJCMJ_;
     }
 
-    public static final int OODNNGPEAGN_FIELD_NUMBER = 7;
+    public static final int OODNNGPEAGN_FIELD_NUMBER = 20003;
     private boolean oODNNGPEAGN_ = false;
     /**
-     * <code>bool OODNNGPEAGN = 7;</code>
+     * <code>bool OODNNGPEAGN = 20003;</code>
      * @return The oODNNGPEAGN.
      */
     @java.lang.Override
@@ -322,10 +322,10 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       return arriveRange_;
     }
 
-    public static final int FCNJEIJEJCD_FIELD_NUMBER = 5;
+    public static final int FCNJEIJEJCD_FIELD_NUMBER = 20004;
     private boolean fCNJEIJEJCD_ = false;
     /**
-     * <code>bool FCNJEIJEJCD = 5;</code>
+     * <code>bool FCNJEIJEJCD = 20004;</code>
      * @return The fCNJEIJEJCD.
      */
     @java.lang.Override
@@ -359,26 +359,26 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       if (java.lang.Float.floatToRawIntBits(arriveRange_) != 0) {
         output.writeFloat(4, arriveRange_);
       }
-      if (fCNJEIJEJCD_ != false) {
-        output.writeBool(5, fCNJEIJEJCD_);
-      }
-      if (dKOAOHGJOLE_ != false) {
-        output.writeBool(6, dKOAOHGJOLE_);
-      }
-      if (oODNNGPEAGN_ != false) {
-        output.writeBool(7, oODNNGPEAGN_);
-      }
       if (routeId_ != 0) {
         output.writeInt32(8, routeId_);
       }
-      if (dHBMEFLJCMJ_ != false) {
-        output.writeBool(9, dHBMEFLJCMJ_);
-      }
-      if (oEBCFCLIDMA_ != false) {
-        output.writeBool(10, oEBCFCLIDMA_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(11, getBPKJKEENKKI());
+      }
+      if (dKOAOHGJOLE_ != false) {
+        output.writeBool(20000, dKOAOHGJOLE_);
+      }
+      if (oEBCFCLIDMA_ != false) {
+        output.writeBool(20001, oEBCFCLIDMA_);
+      }
+      if (dHBMEFLJCMJ_ != false) {
+        output.writeBool(20002, dHBMEFLJCMJ_);
+      }
+      if (oODNNGPEAGN_ != false) {
+        output.writeBool(20003, oODNNGPEAGN_);
+      }
+      if (fCNJEIJEJCD_ != false) {
+        output.writeBool(20004, fCNJEIJEJCD_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -405,33 +405,33 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(4, arriveRange_);
       }
-      if (fCNJEIJEJCD_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, fCNJEIJEJCD_);
-      }
-      if (dKOAOHGJOLE_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, dKOAOHGJOLE_);
-      }
-      if (oODNNGPEAGN_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, oODNNGPEAGN_);
-      }
       if (routeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(8, routeId_);
       }
-      if (dHBMEFLJCMJ_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, dHBMEFLJCMJ_);
-      }
-      if (oEBCFCLIDMA_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, oEBCFCLIDMA_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(11, getBPKJKEENKKI());
+      }
+      if (dKOAOHGJOLE_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20000, dKOAOHGJOLE_);
+      }
+      if (oEBCFCLIDMA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, oEBCFCLIDMA_);
+      }
+      if (dHBMEFLJCMJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, dHBMEFLJCMJ_);
+      }
+      if (oODNNGPEAGN_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, oODNNGPEAGN_);
+      }
+      if (fCNJEIJEJCD_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, fCNJEIJEJCD_);
       }
       return size;
     }
@@ -888,36 +888,11 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000200;
                 break;
               } // case 37
-              case 40: {
-                fCNJEIJEJCD_ = input.readBool();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 40
-              case 48: {
-                dKOAOHGJOLE_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 56: {
-                oODNNGPEAGN_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 56
               case 64: {
                 routeId_ = input.readInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
-              case 72: {
-                dHBMEFLJCMJ_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 72
-              case 80: {
-                oEBCFCLIDMA_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 80
               case 90: {
                 input.readMessage(
                     internalGetBPKJKEENKKIFieldBuilder().getBuilder(),
@@ -925,6 +900,31 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000002;
                 break;
               } // case 90
+              case 160000: {
+                dKOAOHGJOLE_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160000
+              case 160008: {
+                oEBCFCLIDMA_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160008
+              case 160016: {
+                dHBMEFLJCMJ_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160016
+              case 160024: {
+                oODNNGPEAGN_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160024
+              case 160032: {
+                fCNJEIJEJCD_ = input.readBool();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1329,7 +1329,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean dKOAOHGJOLE_ ;
       /**
-       * <code>bool DKOAOHGJOLE = 6;</code>
+       * <code>bool DKOAOHGJOLE = 20000;</code>
        * @return The dKOAOHGJOLE.
        */
       @java.lang.Override
@@ -1337,7 +1337,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return dKOAOHGJOLE_;
       }
       /**
-       * <code>bool DKOAOHGJOLE = 6;</code>
+       * <code>bool DKOAOHGJOLE = 20000;</code>
        * @param value The dKOAOHGJOLE to set.
        * @return This builder for chaining.
        */
@@ -1349,7 +1349,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool DKOAOHGJOLE = 6;</code>
+       * <code>bool DKOAOHGJOLE = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDKOAOHGJOLE() {
@@ -1361,7 +1361,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean oEBCFCLIDMA_ ;
       /**
-       * <code>bool OEBCFCLIDMA = 10;</code>
+       * <code>bool OEBCFCLIDMA = 20001;</code>
        * @return The oEBCFCLIDMA.
        */
       @java.lang.Override
@@ -1369,7 +1369,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return oEBCFCLIDMA_;
       }
       /**
-       * <code>bool OEBCFCLIDMA = 10;</code>
+       * <code>bool OEBCFCLIDMA = 20001;</code>
        * @param value The oEBCFCLIDMA to set.
        * @return This builder for chaining.
        */
@@ -1381,7 +1381,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool OEBCFCLIDMA = 10;</code>
+       * <code>bool OEBCFCLIDMA = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearOEBCFCLIDMA() {
@@ -1393,7 +1393,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean dHBMEFLJCMJ_ ;
       /**
-       * <code>bool DHBMEFLJCMJ = 9;</code>
+       * <code>bool DHBMEFLJCMJ = 20002;</code>
        * @return The dHBMEFLJCMJ.
        */
       @java.lang.Override
@@ -1401,7 +1401,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return dHBMEFLJCMJ_;
       }
       /**
-       * <code>bool DHBMEFLJCMJ = 9;</code>
+       * <code>bool DHBMEFLJCMJ = 20002;</code>
        * @param value The dHBMEFLJCMJ to set.
        * @return This builder for chaining.
        */
@@ -1413,7 +1413,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool DHBMEFLJCMJ = 9;</code>
+       * <code>bool DHBMEFLJCMJ = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearDHBMEFLJCMJ() {
@@ -1425,7 +1425,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean oODNNGPEAGN_ ;
       /**
-       * <code>bool OODNNGPEAGN = 7;</code>
+       * <code>bool OODNNGPEAGN = 20003;</code>
        * @return The oODNNGPEAGN.
        */
       @java.lang.Override
@@ -1433,7 +1433,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return oODNNGPEAGN_;
       }
       /**
-       * <code>bool OODNNGPEAGN = 7;</code>
+       * <code>bool OODNNGPEAGN = 20003;</code>
        * @param value The oODNNGPEAGN to set.
        * @return This builder for chaining.
        */
@@ -1445,7 +1445,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool OODNNGPEAGN = 7;</code>
+       * <code>bool OODNNGPEAGN = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearOODNNGPEAGN() {
@@ -1553,7 +1553,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean fCNJEIJEJCD_ ;
       /**
-       * <code>bool FCNJEIJEJCD = 5;</code>
+       * <code>bool FCNJEIJEJCD = 20004;</code>
        * @return The fCNJEIJEJCD.
        */
       @java.lang.Override
@@ -1561,7 +1561,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return fCNJEIJEJCD_;
       }
       /**
-       * <code>bool FCNJEIJEJCD = 5;</code>
+       * <code>bool FCNJEIJEJCD = 20004;</code>
        * @param value The fCNJEIJEJCD to set.
        * @return This builder for chaining.
        */
@@ -1573,7 +1573,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool FCNJEIJEJCD = 5;</code>
+       * <code>bool FCNJEIJEJCD = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearFCNJEIJEJCD() {
@@ -1649,15 +1649,15 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022MonsterRoute.proto\032\021COEBLNIFMOB.proto\032" +
-      "\020RoutePoint.proto\"\216\002\n\014MonsterRoute\022!\n\014ro" +
+      "\020RoutePoint.proto\"\230\002\n\014MonsterRoute\022!\n\014ro" +
       "ute_points\030\001 \003(\0132\013.RoutePoint\022!\n\013BPKJKEE" +
       "NKKI\030\013 \001(\0132\014.COEBLNIFMOB\022\023\n\013speed_level\030" +
-      "\002 \001(\r\022\023\n\013DKOAOHGJOLE\030\006 \001(\010\022\023\n\013OEBCFCLIDM" +
-      "A\030\n \001(\010\022\023\n\013DHBMEFLJCMJ\030\t \001(\010\022\023\n\013OODNNGPE" +
-      "AGN\030\007 \001(\010\022\020\n\010route_id\030\010 \001(\005\022\022\n\nroute_typ" +
-      "e\030\003 \001(\r\022\024\n\014arrive_range\030\004 \001(\002\022\023\n\013FCNJEIJ" +
-      "EJCD\030\005 \001(\010B\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\002 \001(\r\022\025\n\013DKOAOHGJOLE\030\240\234\001 \001(\010\022\025\n\013OEBCFCLI" +
+      "DMA\030\241\234\001 \001(\010\022\025\n\013DHBMEFLJCMJ\030\242\234\001 \001(\010\022\025\n\013OO" +
+      "DNNGPEAGN\030\243\234\001 \001(\010\022\020\n\010route_id\030\010 \001(\005\022\022\n\nr" +
+      "oute_type\030\003 \001(\r\022\024\n\014arrive_range\030\004 \001(\002\022\025\n" +
+      "\013FCNJEIJEJCD\030\244\234\001 \001(\010B\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

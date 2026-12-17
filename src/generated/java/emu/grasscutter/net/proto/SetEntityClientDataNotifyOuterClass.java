@@ -31,22 +31,22 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EntityClientData entity_client_data = 8;</code>
+     * <code>.EntityClientData entity_client_data = 12;</code>
      * @return Whether the entityClientData field is set.
      */
     boolean hasEntityClientData();
     /**
-     * <code>.EntityClientData entity_client_data = 8;</code>
+     * <code>.EntityClientData entity_client_data = 12;</code>
      * @return The entityClientData.
      */
     emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData getEntityClientData();
     /**
-     * <code>.EntityClientData entity_client_data = 8;</code>
+     * <code>.EntityClientData entity_client_data = 12;</code>
      */
     emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientDataOrBuilder getEntityClientDataOrBuilder();
 
     /**
-     * <code>uint32 entity_id = 4;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -94,10 +94,10 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int ENTITY_CLIENT_DATA_FIELD_NUMBER = 8;
+    public static final int ENTITY_CLIENT_DATA_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData entityClientData_;
     /**
-     * <code>.EntityClientData entity_client_data = 8;</code>
+     * <code>.EntityClientData entity_client_data = 12;</code>
      * @return Whether the entityClientData field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EntityClientData entity_client_data = 8;</code>
+     * <code>.EntityClientData entity_client_data = 12;</code>
      * @return The entityClientData.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
       return entityClientData_ == null ? emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData.getDefaultInstance() : entityClientData_;
     }
     /**
-     * <code>.EntityClientData entity_client_data = 8;</code>
+     * <code>.EntityClientData entity_client_data = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientDataOrBuilder getEntityClientDataOrBuilder() {
       return entityClientData_ == null ? emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData.getDefaultInstance() : entityClientData_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 4;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 4;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(4, entityId_);
+        output.writeUInt32(1, entityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getEntityClientData());
+        output.writeMessage(12, getEntityClientData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
       int size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, entityId_);
+          .computeUInt32Size(1, entityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getEntityClientData());
+          .computeMessageSize(12, getEntityClientData());
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 8: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 66: {
+              } // case 8
+              case 98: {
                 input.readMessage(
                     internalGetEntityClientDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData, emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData.Builder, emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientDataOrBuilder> entityClientDataBuilder_;
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        * @return Whether the entityClientData field is set.
        */
       public boolean hasEntityClientData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        * @return The entityClientData.
        */
       public emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData getEntityClientData() {
@@ -493,7 +493,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        */
       public Builder setEntityClientData(emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData value) {
         if (entityClientDataBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        */
       public Builder setEntityClientData(
           emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        */
       public Builder mergeEntityClientData(emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData value) {
         if (entityClientDataBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        */
       public Builder clearEntityClientData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        */
       public emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData.Builder getEntityClientDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         return internalGetEntityClientDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        */
       public emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientDataOrBuilder getEntityClientDataOrBuilder() {
         if (entityClientDataBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.EntityClientData entity_client_data = 8;</code>
+       * <code>.EntityClientData entity_client_data = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData, emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientData.Builder, emu.grasscutter.net.proto.EntityClientDataOuterClass.EntityClientDataOrBuilder> 
@@ -592,7 +592,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 4;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 4;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 entity_id = 4;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -689,8 +689,8 @@ public final class SetEntityClientDataNotifyOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037SetEntityClientDataNotify.proto\032\026Entit" +
       "yClientData.proto\"]\n\031SetEntityClientData" +
-      "Notify\022-\n\022entity_client_data\030\010 \001(\0132\021.Ent" +
-      "ityClientData\022\021\n\tentity_id\030\004 \001(\rB\033\n\031emu." +
+      "Notify\022-\n\022entity_client_data\030\014 \001(\0132\021.Ent" +
+      "ityClientData\022\021\n\tentity_id\030\001 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

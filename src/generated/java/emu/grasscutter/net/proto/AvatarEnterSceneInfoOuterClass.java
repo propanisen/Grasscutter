@@ -31,120 +31,120 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
      * @return Whether the avatarAbilityInfo field is set.
      */
     boolean hasAvatarAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
      * @return The avatarAbilityInfo.
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAvatarAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAvatarAbilityInfoOrBuilder();
 
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> 
         getServerBuffListList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index);
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     int getServerBuffListCount();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
         getServerBuffListOrBuilderList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> 
         getTpsWeaponListList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index);
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     int getTpsWeaponListCount();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
         getTpsWeaponListOrBuilderList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
         int index);
 
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
      * @return Whether the weaponAbilityInfo field is set.
      */
     boolean hasWeaponAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
      * @return The weaponAbilityInfo.
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getWeaponAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getWeaponAbilityInfoOrBuilder();
 
     /**
-     * <code>repeated uint32 buff_id_list = 6;</code>
+     * <code>repeated uint32 buff_id_list = 1;</code>
      * @return A list containing the buffIdList.
      */
     java.util.List<java.lang.Integer> getBuffIdListList();
     /**
-     * <code>repeated uint32 buff_id_list = 6;</code>
+     * <code>repeated uint32 buff_id_list = 1;</code>
      * @return The count of buffIdList.
      */
     int getBuffIdListCount();
     /**
-     * <code>repeated uint32 buff_id_list = 6;</code>
+     * <code>repeated uint32 buff_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The buffIdList at the given index.
      */
     int getBuffIdList(int index);
 
     /**
-     * <code>uint64 weapon_guid = 10;</code>
+     * <code>uint64 weapon_guid = 8;</code>
      * @return The weaponGuid.
      */
     long getWeaponGuid();
 
     /**
-     * <code>uint32 weapon_entity_id = 7;</code>
+     * <code>uint32 weapon_entity_id = 13;</code>
      * @return The weaponEntityId.
      */
     int getWeaponEntityId();
 
     /**
-     * <code>uint32 avatar_entity_id = 4;</code>
+     * <code>uint32 avatar_entity_id = 6;</code>
      * @return The avatarEntityId.
      */
     int getAvatarEntityId();
 
     /**
-     * <code>uint64 avatar_guid = 13;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
@@ -195,10 +195,10 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
-    public static final int AVATAR_ABILITY_INFO_FIELD_NUMBER = 5;
+    public static final int AVATAR_ABILITY_INFO_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo avatarAbilityInfo_;
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
      * @return Whether the avatarAbilityInfo field is set.
      */
     @java.lang.Override
@@ -206,7 +206,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
      * @return The avatarAbilityInfo.
      */
     @java.lang.Override
@@ -214,25 +214,25 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return avatarAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : avatarAbilityInfo_;
     }
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAvatarAbilityInfoOrBuilder() {
       return avatarAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : avatarAbilityInfo_;
     }
 
-    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 11;
+    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_;
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
@@ -240,21 +240,21 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     @java.lang.Override
     public int getServerBuffListCount() {
       return serverBuffList_.size();
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
       return serverBuffList_.get(index);
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 11;</code>
+     * <code>repeated .ServerBuff server_buff_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
@@ -262,18 +262,18 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return serverBuffList_.get(index);
     }
 
-    public static final int TPS_WEAPON_LIST_FIELD_NUMBER = 12;
+    public static final int TPS_WEAPON_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> tpsWeaponList_;
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
       return tpsWeaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
@@ -281,21 +281,21 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return tpsWeaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     @java.lang.Override
     public int getTpsWeaponListCount() {
       return tpsWeaponList_.size();
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
       return tpsWeaponList_.get(index);
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
@@ -303,10 +303,10 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return tpsWeaponList_.get(index);
     }
 
-    public static final int WEAPON_ABILITY_INFO_FIELD_NUMBER = 8;
+    public static final int WEAPON_ABILITY_INFO_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo weaponAbilityInfo_;
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
      * @return Whether the weaponAbilityInfo field is set.
      */
     @java.lang.Override
@@ -314,7 +314,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
      * @return The weaponAbilityInfo.
      */
     @java.lang.Override
@@ -322,19 +322,19 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return weaponAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : weaponAbilityInfo_;
     }
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getWeaponAbilityInfoOrBuilder() {
       return weaponAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : weaponAbilityInfo_;
     }
 
-    public static final int BUFF_ID_LIST_FIELD_NUMBER = 6;
+    public static final int BUFF_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList buffIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 buff_id_list = 6;</code>
+     * <code>repeated uint32 buff_id_list = 1;</code>
      * @return A list containing the buffIdList.
      */
     @java.lang.Override
@@ -343,14 +343,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return buffIdList_;
     }
     /**
-     * <code>repeated uint32 buff_id_list = 6;</code>
+     * <code>repeated uint32 buff_id_list = 1;</code>
      * @return The count of buffIdList.
      */
     public int getBuffIdListCount() {
       return buffIdList_.size();
     }
     /**
-     * <code>repeated uint32 buff_id_list = 6;</code>
+     * <code>repeated uint32 buff_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The buffIdList at the given index.
      */
@@ -359,10 +359,10 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
     }
     private int buffIdListMemoizedSerializedSize = -1;
 
-    public static final int WEAPON_GUID_FIELD_NUMBER = 10;
+    public static final int WEAPON_GUID_FIELD_NUMBER = 8;
     private long weaponGuid_ = 0L;
     /**
-     * <code>uint64 weapon_guid = 10;</code>
+     * <code>uint64 weapon_guid = 8;</code>
      * @return The weaponGuid.
      */
     @java.lang.Override
@@ -370,10 +370,10 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return weaponGuid_;
     }
 
-    public static final int WEAPON_ENTITY_ID_FIELD_NUMBER = 7;
+    public static final int WEAPON_ENTITY_ID_FIELD_NUMBER = 13;
     private int weaponEntityId_ = 0;
     /**
-     * <code>uint32 weapon_entity_id = 7;</code>
+     * <code>uint32 weapon_entity_id = 13;</code>
      * @return The weaponEntityId.
      */
     @java.lang.Override
@@ -381,10 +381,10 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return weaponEntityId_;
     }
 
-    public static final int AVATAR_ENTITY_ID_FIELD_NUMBER = 4;
+    public static final int AVATAR_ENTITY_ID_FIELD_NUMBER = 6;
     private int avatarEntityId_ = 0;
     /**
-     * <code>uint32 avatar_entity_id = 4;</code>
+     * <code>uint32 avatar_entity_id = 6;</code>
      * @return The avatarEntityId.
      */
     @java.lang.Override
@@ -392,10 +392,10 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       return avatarEntityId_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 13;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -418,49 +418,41 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (avatarEntityId_ != 0) {
-        output.writeUInt32(4, avatarEntityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getAvatarAbilityInfo());
-      }
       if (getBuffIdListList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(buffIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < buffIdList_.size(); i++) {
         output.writeUInt32NoTag(buffIdList_.getInt(i));
       }
-      if (weaponEntityId_ != 0) {
-        output.writeUInt32(7, weaponEntityId_);
+      for (int i = 0; i < serverBuffList_.size(); i++) {
+        output.writeMessage(3, serverBuffList_.get(i));
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(8, getWeaponAbilityInfo());
+      if (avatarEntityId_ != 0) {
+        output.writeUInt32(6, avatarEntityId_);
       }
       if (weaponGuid_ != 0L) {
-        output.writeUInt64(10, weaponGuid_);
-      }
-      for (int i = 0; i < serverBuffList_.size(); i++) {
-        output.writeMessage(11, serverBuffList_.get(i));
+        output.writeUInt64(8, weaponGuid_);
       }
       for (int i = 0; i < tpsWeaponList_.size(); i++) {
-        output.writeMessage(12, tpsWeaponList_.get(i));
+        output.writeMessage(9, tpsWeaponList_.get(i));
       }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(13, avatarGuid_);
+        output.writeUInt64(10, avatarGuid_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(12, getAvatarAbilityInfo());
+      }
+      if (weaponEntityId_ != 0) {
+        output.writeUInt32(13, weaponEntityId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(14, getWeaponAbilityInfo());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, avatarEntityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getAvatarAbilityInfo());
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < buffIdList_.size(); i++) {
@@ -475,18 +467,6 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
         buffIdListMemoizedSerializedSize = dataSize;
       }
-      if (weaponEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, weaponEntityId_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getWeaponAbilityInfo());
-      }
-      if (weaponGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(10, weaponGuid_);
-      }
 
           {
             final int count = serverBuffList_.size();
@@ -496,6 +476,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
             }
             size += 1 * count;
           }
+      if (avatarEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, avatarEntityId_);
+      }
+      if (weaponGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(8, weaponGuid_);
+      }
 
           {
             final int count = tpsWeaponList_.size();
@@ -507,7 +495,19 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
           }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, avatarGuid_);
+          .computeUInt64Size(10, avatarGuid_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(12, getAvatarAbilityInfo());
+      }
+      if (weaponEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, weaponEntityId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, getWeaponAbilityInfo());
       }
       return size;
     }
@@ -971,25 +971,13 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 32: {
-                avatarEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 32
-              case 42: {
-                input.readMessage(
-                    internalGetAvatarAbilityInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 42
-              case 48: {
+              case 8: {
                 int v = input.readUInt32();
                 ensureBuffIdListIsMutable();
                 buffIdList_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBuffIdListIsMutable();
@@ -998,25 +986,8 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
-              case 56: {
-                weaponEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 56
-              case 66: {
-                input.readMessage(
-                    internalGetWeaponAbilityInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 66
-              case 80: {
-                weaponGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 80
-              case 90: {
+              } // case 10
+              case 26: {
                 emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.parser(),
@@ -1028,8 +999,18 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
                   serverBuffListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
-              case 98: {
+              } // case 26
+              case 48: {
+                avatarEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 48
+              case 64: {
+                weaponGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 64
+              case 74: {
                 emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.parser(),
@@ -1041,12 +1022,31 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
                   tpsWeaponListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
-              case 104: {
+              } // case 74
+              case 80: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000100;
                 break;
+              } // case 80
+              case 98: {
+                input.readMessage(
+                    internalGetAvatarAbilityInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 98
+              case 104: {
+                weaponEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
               } // case 104
+              case 114: {
+                input.readMessage(
+                    internalGetWeaponAbilityInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1068,14 +1068,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> avatarAbilityInfoBuilder_;
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        * @return Whether the avatarAbilityInfo field is set.
        */
       public boolean hasAvatarAbilityInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        * @return The avatarAbilityInfo.
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAvatarAbilityInfo() {
@@ -1086,7 +1086,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        */
       public Builder setAvatarAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (avatarAbilityInfoBuilder_ == null) {
@@ -1100,7 +1100,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        */
       public Builder setAvatarAbilityInfo(
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
@@ -1114,7 +1114,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        */
       public Builder mergeAvatarAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (avatarAbilityInfoBuilder_ == null) {
@@ -1135,7 +1135,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        */
       public Builder clearAvatarAbilityInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1148,7 +1148,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getAvatarAbilityInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -1156,7 +1156,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return internalGetAvatarAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAvatarAbilityInfoOrBuilder() {
         if (avatarAbilityInfoBuilder_ != null) {
@@ -1167,7 +1167,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 5;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
@@ -1196,7 +1196,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> serverBuffListBuilder_;
 
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
         if (serverBuffListBuilder_ == null) {
@@ -1206,7 +1206,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public int getServerBuffListCount() {
         if (serverBuffListBuilder_ == null) {
@@ -1216,7 +1216,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -1226,7 +1226,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -1241,7 +1241,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1255,7 +1255,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder addServerBuffList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
         if (serverBuffListBuilder_ == null) {
@@ -1269,7 +1269,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -1284,7 +1284,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder addServerBuffList(
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1298,7 +1298,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1312,7 +1312,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
@@ -1327,7 +1327,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
@@ -1340,7 +1340,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public Builder removeServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -1353,14 +1353,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder getServerBuffListBuilder(
           int index) {
         return internalGetServerBuffListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
           int index) {
@@ -1370,7 +1370,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
            getServerBuffListOrBuilderList() {
@@ -1381,14 +1381,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder() {
         return internalGetServerBuffListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder(
           int index) {
@@ -1396,7 +1396,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 11;</code>
+       * <code>repeated .ServerBuff server_buff_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder> 
            getServerBuffListBuilderList() {
@@ -1430,7 +1430,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> tpsWeaponListBuilder_;
 
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
         if (tpsWeaponListBuilder_ == null) {
@@ -1440,7 +1440,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public int getTpsWeaponListCount() {
         if (tpsWeaponListBuilder_ == null) {
@@ -1450,7 +1450,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
         if (tpsWeaponListBuilder_ == null) {
@@ -1460,7 +1460,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder setTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
@@ -1475,7 +1475,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder setTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -1489,7 +1489,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder addTpsWeaponList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
         if (tpsWeaponListBuilder_ == null) {
@@ -1503,7 +1503,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder addTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
@@ -1518,7 +1518,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder addTpsWeaponList(
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -1532,7 +1532,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder addTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -1546,7 +1546,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder addAllTpsWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> values) {
@@ -1561,7 +1561,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder clearTpsWeaponList() {
         if (tpsWeaponListBuilder_ == null) {
@@ -1574,7 +1574,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public Builder removeTpsWeaponList(int index) {
         if (tpsWeaponListBuilder_ == null) {
@@ -1587,14 +1587,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder getTpsWeaponListBuilder(
           int index) {
         return internalGetTpsWeaponListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
           int index) {
@@ -1604,7 +1604,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
            getTpsWeaponListOrBuilderList() {
@@ -1615,14 +1615,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder() {
         return internalGetTpsWeaponListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder(
           int index) {
@@ -1630,7 +1630,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 12;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder> 
            getTpsWeaponListBuilderList() {
@@ -1655,14 +1655,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> weaponAbilityInfoBuilder_;
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        * @return Whether the weaponAbilityInfo field is set.
        */
       public boolean hasWeaponAbilityInfo() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        * @return The weaponAbilityInfo.
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getWeaponAbilityInfo() {
@@ -1673,7 +1673,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        */
       public Builder setWeaponAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (weaponAbilityInfoBuilder_ == null) {
@@ -1687,7 +1687,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        */
       public Builder setWeaponAbilityInfo(
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
@@ -1701,7 +1701,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        */
       public Builder mergeWeaponAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (weaponAbilityInfoBuilder_ == null) {
@@ -1722,7 +1722,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        */
       public Builder clearWeaponAbilityInfo() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1735,7 +1735,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getWeaponAbilityInfoBuilder() {
         bitField0_ |= 0x00000008;
@@ -1743,7 +1743,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return internalGetWeaponAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getWeaponAbilityInfoOrBuilder() {
         if (weaponAbilityInfoBuilder_ != null) {
@@ -1754,7 +1754,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
@@ -1778,7 +1778,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000010;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 6;</code>
+       * <code>repeated uint32 buff_id_list = 1;</code>
        * @return A list containing the buffIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1787,14 +1787,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return buffIdList_;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 6;</code>
+       * <code>repeated uint32 buff_id_list = 1;</code>
        * @return The count of buffIdList.
        */
       public int getBuffIdListCount() {
         return buffIdList_.size();
       }
       /**
-       * <code>repeated uint32 buff_id_list = 6;</code>
+       * <code>repeated uint32 buff_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The buffIdList at the given index.
        */
@@ -1802,7 +1802,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return buffIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 buff_id_list = 6;</code>
+       * <code>repeated uint32 buff_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The buffIdList to set.
        * @return This builder for chaining.
@@ -1817,7 +1817,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 6;</code>
+       * <code>repeated uint32 buff_id_list = 1;</code>
        * @param value The buffIdList to add.
        * @return This builder for chaining.
        */
@@ -1830,7 +1830,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 6;</code>
+       * <code>repeated uint32 buff_id_list = 1;</code>
        * @param values The buffIdList to add.
        * @return This builder for chaining.
        */
@@ -1844,7 +1844,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 6;</code>
+       * <code>repeated uint32 buff_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearBuffIdList() {
@@ -1856,7 +1856,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
 
       private long weaponGuid_ ;
       /**
-       * <code>uint64 weapon_guid = 10;</code>
+       * <code>uint64 weapon_guid = 8;</code>
        * @return The weaponGuid.
        */
       @java.lang.Override
@@ -1864,7 +1864,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return weaponGuid_;
       }
       /**
-       * <code>uint64 weapon_guid = 10;</code>
+       * <code>uint64 weapon_guid = 8;</code>
        * @param value The weaponGuid to set.
        * @return This builder for chaining.
        */
@@ -1876,7 +1876,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint64 weapon_guid = 10;</code>
+       * <code>uint64 weapon_guid = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeaponGuid() {
@@ -1888,7 +1888,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
 
       private int weaponEntityId_ ;
       /**
-       * <code>uint32 weapon_entity_id = 7;</code>
+       * <code>uint32 weapon_entity_id = 13;</code>
        * @return The weaponEntityId.
        */
       @java.lang.Override
@@ -1896,7 +1896,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return weaponEntityId_;
       }
       /**
-       * <code>uint32 weapon_entity_id = 7;</code>
+       * <code>uint32 weapon_entity_id = 13;</code>
        * @param value The weaponEntityId to set.
        * @return This builder for chaining.
        */
@@ -1908,7 +1908,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 weapon_entity_id = 7;</code>
+       * <code>uint32 weapon_entity_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeaponEntityId() {
@@ -1920,7 +1920,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
 
       private int avatarEntityId_ ;
       /**
-       * <code>uint32 avatar_entity_id = 4;</code>
+       * <code>uint32 avatar_entity_id = 6;</code>
        * @return The avatarEntityId.
        */
       @java.lang.Override
@@ -1928,7 +1928,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return avatarEntityId_;
       }
       /**
-       * <code>uint32 avatar_entity_id = 4;</code>
+       * <code>uint32 avatar_entity_id = 6;</code>
        * @param value The avatarEntityId to set.
        * @return This builder for chaining.
        */
@@ -1940,7 +1940,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 avatar_entity_id = 4;</code>
+       * <code>uint32 avatar_entity_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarEntityId() {
@@ -1952,7 +1952,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -1960,7 +1960,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -1972,7 +1972,7 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -2050,14 +2050,14 @@ public final class AvatarEnterSceneInfoOuterClass extends com.google.protobuf.Ge
       "\n\032AvatarEnterSceneInfo.proto\032\032AbilitySyn" +
       "cStateInfo.proto\032\025SceneWeaponInfo.proto\032" +
       "\020ServerBuff.proto\"\304\002\n\024AvatarEnterSceneIn" +
-      "fo\0222\n\023avatar_ability_info\030\005 \001(\0132\025.Abilit" +
-      "ySyncStateInfo\022%\n\020server_buff_list\030\013 \003(\013" +
-      "2\013.ServerBuff\022)\n\017tps_weapon_list\030\014 \003(\0132\020" +
+      "fo\0222\n\023avatar_ability_info\030\014 \001(\0132\025.Abilit" +
+      "ySyncStateInfo\022%\n\020server_buff_list\030\003 \003(\013" +
+      "2\013.ServerBuff\022)\n\017tps_weapon_list\030\t \003(\0132\020" +
       ".SceneWeaponInfo\0222\n\023weapon_ability_info\030" +
-      "\010 \001(\0132\025.AbilitySyncStateInfo\022\024\n\014buff_id_" +
-      "list\030\006 \003(\r\022\023\n\013weapon_guid\030\n \001(\004\022\030\n\020weapo" +
-      "n_entity_id\030\007 \001(\r\022\030\n\020avatar_entity_id\030\004 " +
-      "\001(\r\022\023\n\013avatar_guid\030\r \001(\004B\033\n\031emu.grasscut" +
+      "\016 \001(\0132\025.AbilitySyncStateInfo\022\024\n\014buff_id_" +
+      "list\030\001 \003(\r\022\023\n\013weapon_guid\030\010 \001(\004\022\030\n\020weapo" +
+      "n_entity_id\030\r \001(\r\022\030\n\020avatar_entity_id\030\006 " +
+      "\001(\r\022\023\n\013avatar_guid\030\n \001(\004B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

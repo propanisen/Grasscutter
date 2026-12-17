@@ -31,78 +31,78 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 uid_list = 11;</code>
+     * <code>repeated uint32 uid_list = 8;</code>
      * @return A list containing the uidList.
      */
     java.util.List<java.lang.Integer> getUidListList();
     /**
-     * <code>repeated uint32 uid_list = 11;</code>
+     * <code>repeated uint32 uid_list = 8;</code>
      * @return The count of uidList.
      */
     int getUidListCount();
     /**
-     * <code>repeated uint32 uid_list = 11;</code>
+     * <code>repeated uint32 uid_list = 8;</code>
      * @param index The index of the element to return.
      * @return The uidList at the given index.
      */
     int getUidList(int index);
 
     /**
-     * <code>.Vector rot = 15;</code>
+     * <code>.Vector rot = 6;</code>
      * @return Whether the rot field is set.
      */
     boolean hasRot();
     /**
-     * <code>.Vector rot = 15;</code>
+     * <code>.Vector rot = 6;</code>
      * @return The rot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
     /**
-     * <code>.Vector rot = 15;</code>
+     * <code>.Vector rot = 6;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
 
     /**
-     * <code>.Vector pos = 8;</code>
+     * <code>.Vector pos = 10;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 8;</code>
+     * <code>.Vector pos = 10;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 8;</code>
+     * <code>.Vector pos = 10;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>float cur_hp = 5;</code>
+     * <code>float cur_hp = 2;</code>
      * @return The curHp.
      */
     float getCurHp();
 
     /**
-     * <code>uint32 gadget_id = 13;</code>
+     * <code>uint32 gadget_id = 4;</code>
      * @return The gadgetId.
      */
     int getGadgetId();
 
     /**
-     * <code>uint32 entity_id = 6;</code>
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>float max_hp = 9;</code>
+     * <code>float max_hp = 7;</code>
      * @return The maxHp.
      */
     float getMaxHp();
 
     /**
-     * <code>uint32 owner_uid = 1;</code>
+     * <code>uint32 owner_uid = 15;</code>
      * @return The ownerUid.
      */
     int getOwnerUid();
@@ -151,12 +151,12 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int UID_LIST_FIELD_NUMBER = 11;
+    public static final int UID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList uidList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 uid_list = 11;</code>
+     * <code>repeated uint32 uid_list = 8;</code>
      * @return A list containing the uidList.
      */
     @java.lang.Override
@@ -165,14 +165,14 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return uidList_;
     }
     /**
-     * <code>repeated uint32 uid_list = 11;</code>
+     * <code>repeated uint32 uid_list = 8;</code>
      * @return The count of uidList.
      */
     public int getUidListCount() {
       return uidList_.size();
     }
     /**
-     * <code>repeated uint32 uid_list = 11;</code>
+     * <code>repeated uint32 uid_list = 8;</code>
      * @param index The index of the element to return.
      * @return The uidList at the given index.
      */
@@ -181,10 +181,10 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
     }
     private int uidListMemoizedSerializedSize = -1;
 
-    public static final int ROT_FIELD_NUMBER = 15;
+    public static final int ROT_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
     /**
-     * <code>.Vector rot = 15;</code>
+     * <code>.Vector rot = 6;</code>
      * @return Whether the rot field is set.
      */
     @java.lang.Override
@@ -192,7 +192,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector rot = 15;</code>
+     * <code>.Vector rot = 6;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -200,17 +200,17 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector rot = 15;</code>
+     * <code>.Vector rot = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
 
-    public static final int POS_FIELD_NUMBER = 8;
+    public static final int POS_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 8;</code>
+     * <code>.Vector pos = 10;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -218,7 +218,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector pos = 8;</code>
+     * <code>.Vector pos = 10;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -226,17 +226,17 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 8;</code>
+     * <code>.Vector pos = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int CUR_HP_FIELD_NUMBER = 5;
+    public static final int CUR_HP_FIELD_NUMBER = 2;
     private float curHp_ = 0F;
     /**
-     * <code>float cur_hp = 5;</code>
+     * <code>float cur_hp = 2;</code>
      * @return The curHp.
      */
     @java.lang.Override
@@ -244,10 +244,10 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return curHp_;
     }
 
-    public static final int GADGET_ID_FIELD_NUMBER = 13;
+    public static final int GADGET_ID_FIELD_NUMBER = 4;
     private int gadgetId_ = 0;
     /**
-     * <code>uint32 gadget_id = 13;</code>
+     * <code>uint32 gadget_id = 4;</code>
      * @return The gadgetId.
      */
     @java.lang.Override
@@ -255,10 +255,10 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return gadgetId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 6;
+    public static final int ENTITY_ID_FIELD_NUMBER = 11;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 6;</code>
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -266,10 +266,10 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return entityId_;
     }
 
-    public static final int MAX_HP_FIELD_NUMBER = 9;
+    public static final int MAX_HP_FIELD_NUMBER = 7;
     private float maxHp_ = 0F;
     /**
-     * <code>float max_hp = 9;</code>
+     * <code>float max_hp = 7;</code>
      * @return The maxHp.
      */
     @java.lang.Override
@@ -277,10 +277,10 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       return maxHp_;
     }
 
-    public static final int OWNER_UID_FIELD_NUMBER = 1;
+    public static final int OWNER_UID_FIELD_NUMBER = 15;
     private int ownerUid_ = 0;
     /**
-     * <code>uint32 owner_uid = 1;</code>
+     * <code>uint32 owner_uid = 15;</code>
      * @return The ownerUid.
      */
     @java.lang.Override
@@ -303,57 +303,53 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (ownerUid_ != 0) {
-        output.writeUInt32(1, ownerUid_);
-      }
       if (java.lang.Float.floatToRawIntBits(curHp_) != 0) {
-        output.writeFloat(5, curHp_);
+        output.writeFloat(2, curHp_);
       }
-      if (entityId_ != 0) {
-        output.writeUInt32(6, entityId_);
+      if (gadgetId_ != 0) {
+        output.writeUInt32(4, gadgetId_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(8, getPos());
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(6, getRot());
       }
       if (java.lang.Float.floatToRawIntBits(maxHp_) != 0) {
-        output.writeFloat(9, maxHp_);
+        output.writeFloat(7, maxHp_);
       }
       if (getUidListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(uidListMemoizedSerializedSize);
       }
       for (int i = 0; i < uidList_.size(); i++) {
         output.writeUInt32NoTag(uidList_.getInt(i));
       }
-      if (gadgetId_ != 0) {
-        output.writeUInt32(13, gadgetId_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(10, getPos());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getRot());
+      if (entityId_ != 0) {
+        output.writeUInt32(11, entityId_);
+      }
+      if (ownerUid_ != 0) {
+        output.writeUInt32(15, ownerUid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ownerUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, ownerUid_);
-      }
       if (java.lang.Float.floatToRawIntBits(curHp_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, curHp_);
+          .computeFloatSize(2, curHp_);
       }
-      if (entityId_ != 0) {
+      if (gadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, entityId_);
+          .computeUInt32Size(4, gadgetId_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getPos());
+          .computeMessageSize(6, getRot());
       }
       if (java.lang.Float.floatToRawIntBits(maxHp_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(9, maxHp_);
+          .computeFloatSize(7, maxHp_);
       }
       {
         int dataSize = 0;
@@ -369,13 +365,17 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         }
         uidListMemoizedSerializedSize = dataSize;
       }
-      if (gadgetId_ != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, gadgetId_);
+          .computeMessageSize(10, getPos());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getRot());
+          .computeUInt32Size(11, entityId_);
+      }
+      if (ownerUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, ownerUid_);
       }
       return size;
     }
@@ -750,40 +750,35 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 8: {
-                ownerUid_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 8
-              case 45: {
+              case 21: {
                 curHp_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 45
-              case 48: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+              } // case 21
+              case 32: {
+                gadgetId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 48
-              case 66: {
+              } // case 32
+              case 50: {
                 input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
+                    internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 66
-              case 77: {
+              } // case 50
+              case 61: {
                 maxHp_ = input.readFloat();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 77
-              case 88: {
+              } // case 61
+              case 64: {
                 int v = input.readUInt32();
                 ensureUidListIsMutable();
                 uidList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureUidListIsMutable();
@@ -792,19 +787,24 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
-              case 104: {
-                gadgetId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 104
-              case 122: {
+              } // case 66
+              case 82: {
                 input.readMessage(
-                    internalGetRotFieldBuilder().getBuilder(),
+                    internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 122
+              } // case 82
+              case 88: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 88
+              case 120: {
+                ownerUid_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -830,7 +830,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 uid_list = 8;</code>
        * @return A list containing the uidList.
        */
       public java.util.List<java.lang.Integer>
@@ -839,14 +839,14 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return uidList_;
       }
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 uid_list = 8;</code>
        * @return The count of uidList.
        */
       public int getUidListCount() {
         return uidList_.size();
       }
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 uid_list = 8;</code>
        * @param index The index of the element to return.
        * @return The uidList at the given index.
        */
@@ -854,7 +854,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return uidList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 uid_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The uidList to set.
        * @return This builder for chaining.
@@ -869,7 +869,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 uid_list = 8;</code>
        * @param value The uidList to add.
        * @return This builder for chaining.
        */
@@ -882,7 +882,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 uid_list = 8;</code>
        * @param values The uidList to add.
        * @return This builder for chaining.
        */
@@ -896,7 +896,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 uid_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
@@ -910,14 +910,14 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -928,7 +928,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -942,7 +942,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -956,7 +956,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -977,7 +977,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        */
       public Builder clearRot() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -990,7 +990,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
         bitField0_ |= 0x00000002;
@@ -998,7 +998,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -1009,7 +1009,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1029,14 +1029,14 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -1047,7 +1047,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1061,7 +1061,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1075,7 +1075,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1096,7 +1096,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1109,7 +1109,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000004;
@@ -1117,7 +1117,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -1128,7 +1128,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector pos = 8;</code>
+       * <code>.Vector pos = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1146,7 +1146,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
 
       private float curHp_ ;
       /**
-       * <code>float cur_hp = 5;</code>
+       * <code>float cur_hp = 2;</code>
        * @return The curHp.
        */
       @java.lang.Override
@@ -1154,7 +1154,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return curHp_;
       }
       /**
-       * <code>float cur_hp = 5;</code>
+       * <code>float cur_hp = 2;</code>
        * @param value The curHp to set.
        * @return This builder for chaining.
        */
@@ -1166,7 +1166,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>float cur_hp = 5;</code>
+       * <code>float cur_hp = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurHp() {
@@ -1178,7 +1178,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
 
       private int gadgetId_ ;
       /**
-       * <code>uint32 gadget_id = 13;</code>
+       * <code>uint32 gadget_id = 4;</code>
        * @return The gadgetId.
        */
       @java.lang.Override
@@ -1186,7 +1186,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return gadgetId_;
       }
       /**
-       * <code>uint32 gadget_id = 13;</code>
+       * <code>uint32 gadget_id = 4;</code>
        * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
@@ -1198,7 +1198,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 13;</code>
+       * <code>uint32 gadget_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
@@ -1210,7 +1210,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 6;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -1218,7 +1218,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 6;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -1230,7 +1230,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 entity_id = 6;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -1242,7 +1242,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
 
       private float maxHp_ ;
       /**
-       * <code>float max_hp = 9;</code>
+       * <code>float max_hp = 7;</code>
        * @return The maxHp.
        */
       @java.lang.Override
@@ -1250,7 +1250,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return maxHp_;
       }
       /**
-       * <code>float max_hp = 9;</code>
+       * <code>float max_hp = 7;</code>
        * @param value The maxHp to set.
        * @return This builder for chaining.
        */
@@ -1262,7 +1262,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>float max_hp = 9;</code>
+       * <code>float max_hp = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxHp() {
@@ -1274,7 +1274,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
 
       private int ownerUid_ ;
       /**
-       * <code>uint32 owner_uid = 1;</code>
+       * <code>uint32 owner_uid = 15;</code>
        * @return The ownerUid.
        */
       @java.lang.Override
@@ -1282,7 +1282,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return ownerUid_;
       }
       /**
-       * <code>uint32 owner_uid = 1;</code>
+       * <code>uint32 owner_uid = 15;</code>
        * @param value The ownerUid to set.
        * @return This builder for chaining.
        */
@@ -1294,7 +1294,7 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 owner_uid = 1;</code>
+       * <code>uint32 owner_uid = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearOwnerUid() {
@@ -1370,11 +1370,11 @@ public final class VehicleLocationInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031VehicleLocationInfo.proto\032\014Vector.prot" +
-      "o\"\254\001\n\023VehicleLocationInfo\022\020\n\010uid_list\030\013 " +
-      "\003(\r\022\024\n\003rot\030\017 \001(\0132\007.Vector\022\024\n\003pos\030\010 \001(\0132\007" +
-      ".Vector\022\016\n\006cur_hp\030\005 \001(\002\022\021\n\tgadget_id\030\r \001" +
-      "(\r\022\021\n\tentity_id\030\006 \001(\r\022\016\n\006max_hp\030\t \001(\002\022\021\n" +
-      "\towner_uid\030\001 \001(\rB\033\n\031emu.grasscutter.net." +
+      "o\"\254\001\n\023VehicleLocationInfo\022\020\n\010uid_list\030\010 " +
+      "\003(\r\022\024\n\003rot\030\006 \001(\0132\007.Vector\022\024\n\003pos\030\n \001(\0132\007" +
+      ".Vector\022\016\n\006cur_hp\030\002 \001(\002\022\021\n\tgadget_id\030\004 \001" +
+      "(\r\022\021\n\tentity_id\030\013 \001(\r\022\016\n\006max_hp\030\007 \001(\002\022\021\n" +
+      "\towner_uid\030\017 \001(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

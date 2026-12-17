@@ -31,42 +31,42 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+     * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
      * @return A list containing the hEMLPIJAGIL.
      */
     java.util.List<java.lang.Integer> getHEMLPIJAGILList();
     /**
-     * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+     * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
      * @return The count of hEMLPIJAGIL.
      */
     int getHEMLPIJAGILCount();
     /**
-     * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+     * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
      * @param index The index of the element to return.
      * @return The hEMLPIJAGIL at the given index.
      */
     int getHEMLPIJAGIL(int index);
 
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> 
         getKBNICINGGBHList();
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getKBNICINGGBH(int index);
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     int getKBNICINGGBHCount();
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> 
         getKBNICINGGBHOrBuilderList();
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getKBNICINGGBHOrBuilder(
         int index);
@@ -115,12 +115,12 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.class, emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.Builder.class);
     }
 
-    public static final int HEMLPIJAGIL_FIELD_NUMBER = 1;
+    public static final int HEMLPIJAGIL_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList hEMLPIJAGIL_ =
         emptyIntList();
     /**
-     * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+     * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
      * @return A list containing the hEMLPIJAGIL.
      */
     @java.lang.Override
@@ -129,14 +129,14 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
       return hEMLPIJAGIL_;
     }
     /**
-     * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+     * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
      * @return The count of hEMLPIJAGIL.
      */
     public int getHEMLPIJAGILCount() {
       return hEMLPIJAGIL_.size();
     }
     /**
-     * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+     * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
      * @param index The index of the element to return.
      * @return The hEMLPIJAGIL at the given index.
      */
@@ -145,18 +145,18 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
     }
     private int hEMLPIJAGILMemoizedSerializedSize = -1;
 
-    public static final int KBNICINGGBH_FIELD_NUMBER = 2;
+    public static final int KBNICINGGBH_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> kBNICINGGBH_;
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> getKBNICINGGBHList() {
       return kBNICINGGBH_;
     }
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> 
@@ -164,21 +164,21 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
       return kBNICINGGBH_;
     }
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     @java.lang.Override
     public int getKBNICINGGBHCount() {
       return kBNICINGGBH_.size();
     }
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getKBNICINGGBH(int index) {
       return kBNICINGGBH_.get(index);
     }
     /**
-     * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+     * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getKBNICINGGBHOrBuilder(
@@ -201,34 +201,20 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < kBNICINGGBH_.size(); i++) {
+        output.writeMessage(1, kBNICINGGBH_.get(i));
+      }
       if (getHEMLPIJAGILList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(hEMLPIJAGILMemoizedSerializedSize);
       }
       for (int i = 0; i < hEMLPIJAGIL_.size(); i++) {
         output.writeInt32NoTag(hEMLPIJAGIL_.getInt(i));
       }
-      for (int i = 0; i < kBNICINGGBH_.size(); i++) {
-        output.writeMessage(2, kBNICINGGBH_.get(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < hEMLPIJAGIL_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt32SizeNoTag(hEMLPIJAGIL_.getInt(i));
-        }
-        size += dataSize;
-        if (!getHEMLPIJAGILList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        hEMLPIJAGILMemoizedSerializedSize = dataSize;
-      }
 
           {
             final int count = kBNICINGGBH_.size();
@@ -238,6 +224,20 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < hEMLPIJAGIL_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(hEMLPIJAGIL_.getInt(i));
+        }
+        size += dataSize;
+        if (!getHEMLPIJAGILList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        hEMLPIJAGILMemoizedSerializedSize = dataSize;
+      }
       return size;
     }
     @java.lang.Override
@@ -549,23 +549,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 8: {
-                int v = input.readInt32();
-                ensureHEMLPIJAGILIsMutable();
-                hEMLPIJAGIL_.addInt(v);
-                break;
-              } // case 8
               case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHEMLPIJAGILIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hEMLPIJAGIL_.addInt(input.readInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 18: {
                 emu.grasscutter.net.proto.CurrentPhase._CurrentPhase m =
                     input.readMessage(
                         emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.parser(),
@@ -577,7 +561,23 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
                   kBNICINGGBHBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 10
+              case 160000: {
+                int v = input.readInt32();
+                ensureHEMLPIJAGILIsMutable();
+                hEMLPIJAGIL_.addInt(v);
+                break;
+              } // case 160000
+              case 160002: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureHEMLPIJAGILIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  hEMLPIJAGIL_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -603,7 +603,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+       * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
        * @return A list containing the hEMLPIJAGIL.
        */
       public java.util.List<java.lang.Integer>
@@ -612,14 +612,14 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return hEMLPIJAGIL_;
       }
       /**
-       * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+       * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
        * @return The count of hEMLPIJAGIL.
        */
       public int getHEMLPIJAGILCount() {
         return hEMLPIJAGIL_.size();
       }
       /**
-       * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+       * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
        * @param index The index of the element to return.
        * @return The hEMLPIJAGIL at the given index.
        */
@@ -627,7 +627,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return hEMLPIJAGIL_.getInt(index);
       }
       /**
-       * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+       * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
        * @param index The index to set the value at.
        * @param value The hEMLPIJAGIL to set.
        * @return This builder for chaining.
@@ -642,7 +642,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+       * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
        * @param value The hEMLPIJAGIL to add.
        * @return This builder for chaining.
        */
@@ -655,7 +655,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+       * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
        * @param values The hEMLPIJAGIL to add.
        * @return This builder for chaining.
        */
@@ -669,7 +669,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated int32 HEMLPIJAGIL = 1;</code>
+       * <code>repeated int32 HEMLPIJAGIL = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearHEMLPIJAGIL() {
@@ -692,7 +692,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder, emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> kBNICINGGBHBuilder_;
 
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> getKBNICINGGBHList() {
         if (kBNICINGGBHBuilder_ == null) {
@@ -702,7 +702,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public int getKBNICINGGBHCount() {
         if (kBNICINGGBHBuilder_ == null) {
@@ -712,7 +712,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getKBNICINGGBH(int index) {
         if (kBNICINGGBHBuilder_ == null) {
@@ -722,7 +722,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder setKBNICINGGBH(
           int index, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
@@ -737,7 +737,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder setKBNICINGGBH(
           int index, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder builderForValue) {
@@ -751,7 +751,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder addKBNICINGGBH(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
         if (kBNICINGGBHBuilder_ == null) {
@@ -765,7 +765,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder addKBNICINGGBH(
           int index, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
@@ -780,7 +780,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder addKBNICINGGBH(
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder builderForValue) {
@@ -794,7 +794,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder addKBNICINGGBH(
           int index, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder builderForValue) {
@@ -808,7 +808,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder addAllKBNICINGGBH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> values) {
@@ -823,7 +823,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder clearKBNICINGGBH() {
         if (kBNICINGGBHBuilder_ == null) {
@@ -836,7 +836,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public Builder removeKBNICINGGBH(int index) {
         if (kBNICINGGBHBuilder_ == null) {
@@ -849,14 +849,14 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder getKBNICINGGBHBuilder(
           int index) {
         return internalGetKBNICINGGBHFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getKBNICINGGBHOrBuilder(
           int index) {
@@ -866,7 +866,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> 
            getKBNICINGGBHOrBuilderList() {
@@ -877,14 +877,14 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder addKBNICINGGBHBuilder() {
         return internalGetKBNICINGGBHFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance());
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder addKBNICINGGBHBuilder(
           int index) {
@@ -892,7 +892,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
             index, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance());
       }
       /**
-       * <code>repeated ._CurrentPhase KBNICINGGBH = 2;</code>
+       * <code>repeated ._CurrentPhase KBNICINGGBH = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder> 
            getKBNICINGGBHBuilderList() {
@@ -979,9 +979,9 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023NameplateComp.proto\032\023_CurrentPhase.pro" +
-      "to\"I\n\rNameplateComp\022\023\n\013HEMLPIJAGIL\030\001 \003(\005" +
-      "\022#\n\013KBNICINGGBH\030\002 \003(\0132\016._CurrentPhaseB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "to\"K\n\rNameplateComp\022\025\n\013HEMLPIJAGIL\030\240\234\001 \003" +
+      "(\005\022#\n\013KBNICINGGBH\030\001 \003(\0132\016._CurrentPhaseB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

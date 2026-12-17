@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message OLFKDMCHEDP {
-  string product_id = 1;
-  string price_tier = 2;
+  string product_id = 20000;
+  string price_tier = 20001;
 }

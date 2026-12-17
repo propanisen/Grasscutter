@@ -31,17 +31,17 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._PlatformKey platform_key = 8;</code>
+     * <code>._PlatformKey platform_key = 20000;</code>
      * @return Whether the platformKey field is set.
      */
     boolean hasPlatformKey();
     /**
-     * <code>._PlatformKey platform_key = 8;</code>
+     * <code>._PlatformKey platform_key = 20000;</code>
      * @return The platformKey.
      */
     emu.grasscutter.net.proto.PlatformKey._PlatformKey getPlatformKey();
     /**
-     * <code>._PlatformKey platform_key = 8;</code>
+     * <code>._PlatformKey platform_key = 20000;</code>
      */
     emu.grasscutter.net.proto.PlatformKey._PlatformKeyOrBuilder getPlatformKeyOrBuilder();
 
@@ -95,7 +95,7 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      PLATFORM_KEY(8),
+      PLATFORM_KEY(20000),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -113,7 +113,7 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 8: return PLATFORM_KEY;
+          case 20000: return PLATFORM_KEY;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -129,32 +129,32 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
           detailCase_);
     }
 
-    public static final int PLATFORM_KEY_FIELD_NUMBER = 8;
+    public static final int PLATFORM_KEY_FIELD_NUMBER = 20000;
     /**
-     * <code>._PlatformKey platform_key = 8;</code>
+     * <code>._PlatformKey platform_key = 20000;</code>
      * @return Whether the platformKey field is set.
      */
     @java.lang.Override
     public boolean hasPlatformKey() {
-      return detailCase_ == 8;
+      return detailCase_ == 20000;
     }
     /**
-     * <code>._PlatformKey platform_key = 8;</code>
+     * <code>._PlatformKey platform_key = 20000;</code>
      * @return The platformKey.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlatformKey._PlatformKey getPlatformKey() {
-      if (detailCase_ == 8) {
+      if (detailCase_ == 20000) {
          return (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_;
       }
       return emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance();
     }
     /**
-     * <code>._PlatformKey platform_key = 8;</code>
+     * <code>._PlatformKey platform_key = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlatformKey._PlatformKeyOrBuilder getPlatformKeyOrBuilder() {
-      if (detailCase_ == 8) {
+      if (detailCase_ == 20000) {
          return (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_;
       }
       return emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance();
@@ -174,16 +174,16 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (detailCase_ == 8) {
-        output.writeMessage(8, (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_);
+      if (detailCase_ == 20000) {
+        output.writeMessage(20000, (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (detailCase_ == 8) {
+      if (detailCase_ == 20000) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_);
+          .computeMessageSize(20000, (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_);
       }
       return size;
     }
@@ -211,7 +211,7 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
 
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 8:
+        case 20000:
           if (!getPlatformKey()
               .equals(other.getPlatformKey())) return false;
           break;
@@ -230,7 +230,7 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       switch (detailCase_) {
-        case 8:
+        case 20000:
           hash = (37 * hash) + PLATFORM_KEY_FIELD_NUMBER;
           hash = (53 * hash) + getPlatformKey().hashCode();
           break;
@@ -412,7 +412,7 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.DICLKEBODECOuterClass.DICLKEBODEC result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 8 &&
+        if (detailCase_ == 20000 &&
             platformKeyBuilder_ != null) {
           result.detail_ = platformKeyBuilder_.build();
         }
@@ -463,13 +463,13 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 160002: {
                 input.readMessage(
                     internalGetPlatformKeyFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 8;
+                detailCase_ = 20000;
                 break;
-              } // case 66
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,33 +505,33 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PlatformKey._PlatformKey, emu.grasscutter.net.proto.PlatformKey._PlatformKey.Builder, emu.grasscutter.net.proto.PlatformKey._PlatformKeyOrBuilder> platformKeyBuilder_;
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        * @return Whether the platformKey field is set.
        */
       @java.lang.Override
       public boolean hasPlatformKey() {
-        return detailCase_ == 8;
+        return detailCase_ == 20000;
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        * @return The platformKey.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PlatformKey._PlatformKey getPlatformKey() {
         if (platformKeyBuilder_ == null) {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 20000) {
             return (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_;
           }
           return emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 20000) {
             return platformKeyBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance();
         }
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        */
       public Builder setPlatformKey(emu.grasscutter.net.proto.PlatformKey._PlatformKey value) {
         if (platformKeyBuilder_ == null) {
@@ -541,11 +541,11 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           platformKeyBuilder_.setMessage(value);
         }
-        detailCase_ = 8;
+        detailCase_ = 20000;
         return this;
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        */
       public Builder setPlatformKey(
           emu.grasscutter.net.proto.PlatformKey._PlatformKey.Builder builderForValue) {
@@ -555,15 +555,15 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           platformKeyBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 8;
+        detailCase_ = 20000;
         return this;
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        */
       public Builder mergePlatformKey(emu.grasscutter.net.proto.PlatformKey._PlatformKey value) {
         if (platformKeyBuilder_ == null) {
-          if (detailCase_ == 8 &&
+          if (detailCase_ == 20000 &&
               detail_ != emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.PlatformKey._PlatformKey.newBuilder((emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_)
                 .mergeFrom(value).buildPartial();
@@ -572,27 +572,27 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 20000) {
             platformKeyBuilder_.mergeFrom(value);
           } else {
             platformKeyBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 8;
+        detailCase_ = 20000;
         return this;
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        */
       public Builder clearPlatformKey() {
         if (platformKeyBuilder_ == null) {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 20000) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 20000) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -601,33 +601,33 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        */
       public emu.grasscutter.net.proto.PlatformKey._PlatformKey.Builder getPlatformKeyBuilder() {
         return internalGetPlatformKeyFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PlatformKey._PlatformKeyOrBuilder getPlatformKeyOrBuilder() {
-        if ((detailCase_ == 8) && (platformKeyBuilder_ != null)) {
+        if ((detailCase_ == 20000) && (platformKeyBuilder_ != null)) {
           return platformKeyBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 20000) {
             return (emu.grasscutter.net.proto.PlatformKey._PlatformKey) detail_;
           }
           return emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance();
         }
       }
       /**
-       * <code>._PlatformKey platform_key = 8;</code>
+       * <code>._PlatformKey platform_key = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PlatformKey._PlatformKey, emu.grasscutter.net.proto.PlatformKey._PlatformKey.Builder, emu.grasscutter.net.proto.PlatformKey._PlatformKeyOrBuilder> 
           internalGetPlatformKeyFieldBuilder() {
         if (platformKeyBuilder_ == null) {
-          if (!(detailCase_ == 8)) {
+          if (!(detailCase_ == 20000)) {
             detail_ = emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance();
           }
           platformKeyBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -637,7 +637,7 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 8;
+        detailCase_ = 20000;
         onChanged();
         return platformKeyBuilder_;
       }
@@ -708,9 +708,9 @@ public final class DICLKEBODECOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021DICLKEBODEC.proto\032\022_PlatformKey.proto\"" +
-      ">\n\013DICLKEBODEC\022%\n\014platform_key\030\010 \001(\0132\r._" +
-      "PlatformKeyH\000B\010\n\006detailB\033\n\031emu.grasscutt" +
-      "er.net.protob\006proto3"
+      "@\n\013DICLKEBODEC\022\'\n\014platform_key\030\240\234\001 \001(\0132\r" +
+      "._PlatformKeyH\000B\010\n\006detailB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

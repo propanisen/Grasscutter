@@ -8,5 +8,5 @@ message EffigyChallengeV2SettleInfo {
   uint32 MMBMGOKCLJI = 20002;
   bool DACBILBGHCK = 20003;
   bool CIKPIBCMPMB = 20004;
-  uint32 challenge_mode_difficulty = 20005;
+  uint32 challenge_mode_difficulty = 4;
 }

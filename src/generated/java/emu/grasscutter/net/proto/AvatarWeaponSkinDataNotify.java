@@ -31,30 +31,30 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 expire_time = 2;</code>
+     * <code>uint64 expire_time = 8;</code>
      * @return The expireTime.
      */
     long getExpireTime();
 
     /**
-     * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+     * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
      * @return A list containing the equippedAvatarGuidList.
      */
     java.util.List<java.lang.Long> getEquippedAvatarGuidListList();
     /**
-     * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+     * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
      * @return The count of equippedAvatarGuidList.
      */
     int getEquippedAvatarGuidListCount();
     /**
-     * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+     * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The equippedAvatarGuidList at the given index.
      */
     long getEquippedAvatarGuidList(int index);
 
     /**
-     * <code>uint32 weapon_skin_id = 10;</code>
+     * <code>uint32 weapon_skin_id = 1;</code>
      * @return The weaponSkinId.
      */
     int getWeaponSkinId();
@@ -102,10 +102,10 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.class, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder.class);
     }
 
-    public static final int EXPIRE_TIME_FIELD_NUMBER = 2;
+    public static final int EXPIRE_TIME_FIELD_NUMBER = 8;
     private long expireTime_ = 0L;
     /**
-     * <code>uint64 expire_time = 2;</code>
+     * <code>uint64 expire_time = 8;</code>
      * @return The expireTime.
      */
     @java.lang.Override
@@ -113,12 +113,12 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       return expireTime_;
     }
 
-    public static final int EQUIPPED_AVATAR_GUID_LIST_FIELD_NUMBER = 3;
+    public static final int EQUIPPED_AVATAR_GUID_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList equippedAvatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+     * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
      * @return A list containing the equippedAvatarGuidList.
      */
     @java.lang.Override
@@ -127,14 +127,14 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       return equippedAvatarGuidList_;
     }
     /**
-     * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+     * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
      * @return The count of equippedAvatarGuidList.
      */
     public int getEquippedAvatarGuidListCount() {
       return equippedAvatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+     * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The equippedAvatarGuidList at the given index.
      */
@@ -143,10 +143,10 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
     }
     private int equippedAvatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int WEAPON_SKIN_ID_FIELD_NUMBER = 10;
+    public static final int WEAPON_SKIN_ID_FIELD_NUMBER = 1;
     private int weaponSkinId_ = 0;
     /**
-     * <code>uint32 weapon_skin_id = 10;</code>
+     * <code>uint32 weapon_skin_id = 1;</code>
      * @return The weaponSkinId.
      */
     @java.lang.Override
@@ -169,26 +169,30 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (weaponSkinId_ != 0) {
+        output.writeUInt32(1, weaponSkinId_);
+      }
       if (expireTime_ != 0L) {
-        output.writeUInt64(2, expireTime_);
+        output.writeUInt64(8, expireTime_);
       }
       if (getEquippedAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(equippedAvatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < equippedAvatarGuidList_.size(); i++) {
         output.writeUInt64NoTag(equippedAvatarGuidList_.getLong(i));
       }
-      if (weaponSkinId_ != 0) {
-        output.writeUInt32(10, weaponSkinId_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (weaponSkinId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, weaponSkinId_);
+      }
       if (expireTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, expireTime_);
+          .computeUInt64Size(8, expireTime_);
       }
       {
         int dataSize = 0;
@@ -203,10 +207,6 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         equippedAvatarGuidListMemoizedSerializedSize = dataSize;
-      }
-      if (weaponSkinId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, weaponSkinId_);
       }
       return size;
     }
@@ -490,18 +490,23 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
+                weaponSkinId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 8
+              case 64: {
                 expireTime_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
+              } // case 64
+              case 96: {
                 long v = input.readUInt64();
                 ensureEquippedAvatarGuidListIsMutable();
                 equippedAvatarGuidList_.addLong(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 96
+              case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEquippedAvatarGuidListIsMutable();
@@ -510,12 +515,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
-              case 80: {
-                weaponSkinId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 80
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -535,7 +535,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
 
       private long expireTime_ ;
       /**
-       * <code>uint64 expire_time = 2;</code>
+       * <code>uint64 expire_time = 8;</code>
        * @return The expireTime.
        */
       @java.lang.Override
@@ -543,7 +543,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return expireTime_;
       }
       /**
-       * <code>uint64 expire_time = 2;</code>
+       * <code>uint64 expire_time = 8;</code>
        * @param value The expireTime to set.
        * @return This builder for chaining.
        */
@@ -555,7 +555,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 expire_time = 2;</code>
+       * <code>uint64 expire_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpireTime() {
@@ -573,7 +573,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+       * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
        * @return A list containing the equippedAvatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -582,14 +582,14 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return equippedAvatarGuidList_;
       }
       /**
-       * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+       * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
        * @return The count of equippedAvatarGuidList.
        */
       public int getEquippedAvatarGuidListCount() {
         return equippedAvatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+       * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
        * @param index The index of the element to return.
        * @return The equippedAvatarGuidList at the given index.
        */
@@ -597,7 +597,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return equippedAvatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+       * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The equippedAvatarGuidList to set.
        * @return This builder for chaining.
@@ -612,7 +612,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+       * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
        * @param value The equippedAvatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -625,7 +625,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+       * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
        * @param values The equippedAvatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -639,7 +639,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint64 equipped_avatar_guid_list = 3;</code>
+       * <code>repeated uint64 equipped_avatar_guid_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquippedAvatarGuidList() {
@@ -651,7 +651,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
 
       private int weaponSkinId_ ;
       /**
-       * <code>uint32 weapon_skin_id = 10;</code>
+       * <code>uint32 weapon_skin_id = 1;</code>
        * @return The weaponSkinId.
        */
       @java.lang.Override
@@ -659,7 +659,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return weaponSkinId_;
       }
       /**
-       * <code>uint32 weapon_skin_id = 10;</code>
+       * <code>uint32 weapon_skin_id = 1;</code>
        * @param value The weaponSkinId to set.
        * @return This builder for chaining.
        */
@@ -671,7 +671,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 weapon_skin_id = 10;</code>
+       * <code>uint32 weapon_skin_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeaponSkinId() {
@@ -737,48 +737,48 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo> 
         getInfoListList();
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo getInfoList(int index);
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     int getInfoListCount();
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfoOrBuilder> 
         getInfoListOrBuilderList();
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfoOrBuilder getInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 record_id_list = 14;</code>
+     * <code>repeated uint32 record_id_list = 9;</code>
      * @return A list containing the recordIdList.
      */
     java.util.List<java.lang.Integer> getRecordIdListList();
     /**
-     * <code>repeated uint32 record_id_list = 14;</code>
+     * <code>repeated uint32 record_id_list = 9;</code>
      * @return The count of recordIdList.
      */
     int getRecordIdListCount();
     /**
-     * <code>repeated uint32 record_id_list = 14;</code>
+     * <code>repeated uint32 record_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The recordIdList at the given index.
      */
     int getRecordIdList(int index);
 
     /**
-     * <code>uint64 timestamp = 7;</code>
+     * <code>uint64 timestamp = 11;</code>
      * @return The timestamp.
      */
     long getTimestamp();
@@ -827,18 +827,18 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._AvatarWeaponSkinDataNotify.class, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._AvatarWeaponSkinDataNotify.Builder.class);
     }
 
-    public static final int INFO_LIST_FIELD_NUMBER = 2;
+    public static final int INFO_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo> infoList_;
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo> getInfoListList() {
       return infoList_;
     }
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfoOrBuilder> 
@@ -846,21 +846,21 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       return infoList_;
     }
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     @java.lang.Override
     public int getInfoListCount() {
       return infoList_.size();
     }
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo getInfoList(int index) {
       return infoList_.get(index);
     }
     /**
-     * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+     * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfoOrBuilder getInfoListOrBuilder(
@@ -868,12 +868,12 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       return infoList_.get(index);
     }
 
-    public static final int RECORD_ID_LIST_FIELD_NUMBER = 14;
+    public static final int RECORD_ID_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList recordIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 record_id_list = 14;</code>
+     * <code>repeated uint32 record_id_list = 9;</code>
      * @return A list containing the recordIdList.
      */
     @java.lang.Override
@@ -882,14 +882,14 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       return recordIdList_;
     }
     /**
-     * <code>repeated uint32 record_id_list = 14;</code>
+     * <code>repeated uint32 record_id_list = 9;</code>
      * @return The count of recordIdList.
      */
     public int getRecordIdListCount() {
       return recordIdList_.size();
     }
     /**
-     * <code>repeated uint32 record_id_list = 14;</code>
+     * <code>repeated uint32 record_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The recordIdList at the given index.
      */
@@ -898,10 +898,10 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
     }
     private int recordIdListMemoizedSerializedSize = -1;
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 7;
+    public static final int TIMESTAMP_FIELD_NUMBER = 11;
     private long timestamp_ = 0L;
     /**
-     * <code>uint64 timestamp = 7;</code>
+     * <code>uint64 timestamp = 11;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -925,17 +925,17 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
                         throws java.io.IOException {
       getSerializedSize();
       for (int i = 0; i < infoList_.size(); i++) {
-        output.writeMessage(2, infoList_.get(i));
-      }
-      if (timestamp_ != 0L) {
-        output.writeUInt64(7, timestamp_);
+        output.writeMessage(5, infoList_.get(i));
       }
       if (getRecordIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(recordIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < recordIdList_.size(); i++) {
         output.writeUInt32NoTag(recordIdList_.getInt(i));
+      }
+      if (timestamp_ != 0L) {
+        output.writeUInt64(11, timestamp_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -950,10 +950,6 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
             }
             size += 1 * count;
           }
-      if (timestamp_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, timestamp_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < recordIdList_.size(); i++) {
@@ -967,6 +963,10 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         recordIdListMemoizedSerializedSize = dataSize;
+      }
+      if (timestamp_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(11, timestamp_);
       }
       return size;
     }
@@ -1291,7 +1291,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 42: {
                 emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.parser(),
@@ -1303,19 +1303,14 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
                   infoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 56: {
-                timestamp_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 112: {
+              } // case 42
+              case 72: {
                 int v = input.readUInt32();
                 ensureRecordIdListIsMutable();
                 recordIdList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 72
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureRecordIdListIsMutable();
@@ -1324,7 +1319,12 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 74
+              case 88: {
+                timestamp_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1355,7 +1355,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfoOrBuilder> infoListBuilder_;
 
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo> getInfoListList() {
         if (infoListBuilder_ == null) {
@@ -1365,7 +1365,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public int getInfoListCount() {
         if (infoListBuilder_ == null) {
@@ -1375,7 +1375,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo getInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -1385,7 +1385,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo value) {
@@ -1400,7 +1400,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder builderForValue) {
@@ -1414,7 +1414,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder addInfoList(emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo value) {
         if (infoListBuilder_ == null) {
@@ -1428,7 +1428,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo value) {
@@ -1443,7 +1443,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder addInfoList(
           emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder builderForValue) {
@@ -1457,7 +1457,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder builderForValue) {
@@ -1471,7 +1471,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo> values) {
@@ -1486,7 +1486,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
@@ -1499,7 +1499,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public Builder removeInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -1512,14 +1512,14 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder getInfoListBuilder(
           int index) {
         return internalGetInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfoOrBuilder getInfoListOrBuilder(
           int index) {
@@ -1529,7 +1529,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfoOrBuilder> 
            getInfoListOrBuilderList() {
@@ -1540,14 +1540,14 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder addInfoListBuilder() {
         return internalGetInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder addInfoListBuilder(
           int index) {
@@ -1555,7 +1555,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._WeaponSkinInfo info_list = 2;</code>
+       * <code>repeated ._WeaponSkinInfo info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AvatarWeaponSkinDataNotify._WeaponSkinInfo.Builder> 
            getInfoListBuilderList() {
@@ -1584,7 +1584,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 record_id_list = 14;</code>
+       * <code>repeated uint32 record_id_list = 9;</code>
        * @return A list containing the recordIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1593,14 +1593,14 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return recordIdList_;
       }
       /**
-       * <code>repeated uint32 record_id_list = 14;</code>
+       * <code>repeated uint32 record_id_list = 9;</code>
        * @return The count of recordIdList.
        */
       public int getRecordIdListCount() {
         return recordIdList_.size();
       }
       /**
-       * <code>repeated uint32 record_id_list = 14;</code>
+       * <code>repeated uint32 record_id_list = 9;</code>
        * @param index The index of the element to return.
        * @return The recordIdList at the given index.
        */
@@ -1608,7 +1608,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return recordIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 record_id_list = 14;</code>
+       * <code>repeated uint32 record_id_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The recordIdList to set.
        * @return This builder for chaining.
@@ -1623,7 +1623,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 record_id_list = 14;</code>
+       * <code>repeated uint32 record_id_list = 9;</code>
        * @param value The recordIdList to add.
        * @return This builder for chaining.
        */
@@ -1636,7 +1636,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 record_id_list = 14;</code>
+       * <code>repeated uint32 record_id_list = 9;</code>
        * @param values The recordIdList to add.
        * @return This builder for chaining.
        */
@@ -1650,7 +1650,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 record_id_list = 14;</code>
+       * <code>repeated uint32 record_id_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRecordIdList() {
@@ -1662,7 +1662,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
 
       private long timestamp_ ;
       /**
-       * <code>uint64 timestamp = 7;</code>
+       * <code>uint64 timestamp = 11;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -1670,7 +1670,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return timestamp_;
       }
       /**
-       * <code>uint64 timestamp = 7;</code>
+       * <code>uint64 timestamp = 11;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -1682,7 +1682,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 timestamp = 7;</code>
+       * <code>uint64 timestamp = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -1763,12 +1763,12 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n!_AvatarWeaponSkinDataNotify.proto\"a\n\017_" +
-      "WeaponSkinInfo\022\023\n\013expire_time\030\002 \001(\004\022!\n\031e" +
-      "quipped_avatar_guid_list\030\003 \003(\004\022\026\n\016weapon" +
-      "_skin_id\030\n \001(\r\"m\n\033_AvatarWeaponSkinDataN" +
-      "otify\022#\n\tinfo_list\030\002 \003(\0132\020._WeaponSkinIn" +
-      "fo\022\026\n\016record_id_list\030\016 \003(\r\022\021\n\ttimestamp\030" +
-      "\007 \001(\004B\033\n\031emu.grasscutter.net.protob\006prot" +
+      "WeaponSkinInfo\022\023\n\013expire_time\030\010 \001(\004\022!\n\031e" +
+      "quipped_avatar_guid_list\030\014 \003(\004\022\026\n\016weapon" +
+      "_skin_id\030\001 \001(\r\"m\n\033_AvatarWeaponSkinDataN" +
+      "otify\022#\n\tinfo_list\030\005 \003(\0132\020._WeaponSkinIn" +
+      "fo\022\026\n\016record_id_list\030\t \003(\r\022\021\n\ttimestamp\030" +
+      "\013 \001(\004B\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

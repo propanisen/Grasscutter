@@ -31,19 +31,19 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 finish_time = 12;</code>
+     * <code>uint32 finish_time = 20000;</code>
      * @return The finishTime.
      */
     int getFinishTime();
 
     /**
-     * <code>bool is_finish = 1;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>uint32 BLCPLGCJEBJ = 4;</code>
+     * <code>uint32 BLCPLGCJEBJ = 20002;</code>
      * @return The bLCPLGCJEBJ.
      */
     int getBLCPLGCJEBJ();
@@ -90,10 +90,10 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.class, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder.class);
     }
 
-    public static final int FINISH_TIME_FIELD_NUMBER = 12;
+    public static final int FINISH_TIME_FIELD_NUMBER = 20000;
     private int finishTime_ = 0;
     /**
-     * <code>uint32 finish_time = 12;</code>
+     * <code>uint32 finish_time = 20000;</code>
      * @return The finishTime.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
       return finishTime_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 1;
+    public static final int IS_FINISH_FIELD_NUMBER = 20001;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 1;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int BLCPLGCJEBJ_FIELD_NUMBER = 4;
+    public static final int BLCPLGCJEBJ_FIELD_NUMBER = 20002;
     private int bLCPLGCJEBJ_ = 0;
     /**
-     * <code>uint32 BLCPLGCJEBJ = 4;</code>
+     * <code>uint32 BLCPLGCJEBJ = 20002;</code>
      * @return The bLCPLGCJEBJ.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (finishTime_ != 0) {
+        output.writeUInt32(20000, finishTime_);
+      }
       if (isFinish_ != false) {
-        output.writeBool(1, isFinish_);
+        output.writeBool(20001, isFinish_);
       }
       if (bLCPLGCJEBJ_ != 0) {
-        output.writeUInt32(4, bLCPLGCJEBJ_);
-      }
-      if (finishTime_ != 0) {
-        output.writeUInt32(12, finishTime_);
+        output.writeUInt32(20002, bLCPLGCJEBJ_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (finishTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, finishTime_);
+      }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isFinish_);
+          .computeBoolSize(20001, isFinish_);
       }
       if (bLCPLGCJEBJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, bLCPLGCJEBJ_);
-      }
-      if (finishTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, finishTime_);
+          .computeUInt32Size(20002, bLCPLGCJEBJ_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 32: {
-                bLCPLGCJEBJ_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 96: {
+              case 160000: {
                 finishTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 160000
+              case 160008: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                bLCPLGCJEBJ_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int finishTime_ ;
       /**
-       * <code>uint32 finish_time = 12;</code>
+       * <code>uint32 finish_time = 20000;</code>
        * @return The finishTime.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
         return finishTime_;
       }
       /**
-       * <code>uint32 finish_time = 12;</code>
+       * <code>uint32 finish_time = 20000;</code>
        * @param value The finishTime to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 finish_time = 12;</code>
+       * <code>uint32 finish_time = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishTime() {
@@ -499,7 +499,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 1;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 1;</code>
+       * <code>bool is_finish = 20001;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 1;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -531,7 +531,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bLCPLGCJEBJ_ ;
       /**
-       * <code>uint32 BLCPLGCJEBJ = 4;</code>
+       * <code>uint32 BLCPLGCJEBJ = 20002;</code>
        * @return The bLCPLGCJEBJ.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
         return bLCPLGCJEBJ_;
       }
       /**
-       * <code>uint32 BLCPLGCJEBJ = 4;</code>
+       * <code>uint32 BLCPLGCJEBJ = 20002;</code>
        * @param value The bLCPLGCJEBJ to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BLCPLGCJEBJ = 4;</code>
+       * <code>uint32 BLCPLGCJEBJ = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearBLCPLGCJEBJ() {
@@ -626,10 +626,10 @@ public final class BHJLAGLDHCOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BHJLAGLDHCO.proto\"J\n\013BHJLAGLDHCO\022\023\n\013fi" +
-      "nish_time\030\014 \001(\r\022\021\n\tis_finish\030\001 \001(\010\022\023\n\013BL" +
-      "CPLGCJEBJ\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021BHJLAGLDHCO.proto\"P\n\013BHJLAGLDHCO\022\025\n\013fi" +
+      "nish_time\030\240\234\001 \001(\r\022\023\n\tis_finish\030\241\234\001 \001(\010\022\025" +
+      "\n\013BLCPLGCJEBJ\030\242\234\001 \001(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

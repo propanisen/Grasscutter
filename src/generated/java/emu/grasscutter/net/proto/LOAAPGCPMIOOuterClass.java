@@ -31,55 +31,55 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
      * @return Whether the oIIIOAEMICJ field is set.
      */
     boolean hasOIIIOAEMICJ();
     /**
-     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
      * @return The oIIIOAEMICJ.
      */
     emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD getOIIIOAEMICJ();
     /**
-     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
      */
     emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOADOrBuilder getOIIIOAEMICJOrBuilder();
 
     /**
-     * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+     * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
      * @return Whether the jJFAGNLJDMN field is set.
      */
     boolean hasJJFAGNLJDMN();
     /**
-     * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+     * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
      * @return The jJFAGNLJDMN.
      */
     emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH getJJFAGNLJDMN();
     /**
-     * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+     * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
      */
     emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder getJJFAGNLJDMNOrBuilder();
 
     /**
-     * <code>uint32 progress = 4;</code>
+     * <code>uint32 progress = 20002;</code>
      * @return The progress.
      */
     int getProgress();
 
     /**
-     * <code>uint32 DEMNDDHDDKF = 14;</code>
+     * <code>uint32 DEMNDDHDDKF = 20003;</code>
      * @return The dEMNDDHDDKF.
      */
     int getDEMNDDHDDKF();
 
     /**
-     * <code>uint32 NJIAIJLAFEI = 2;</code>
+     * <code>uint32 NJIAIJLAFEI = 20004;</code>
      * @return The nJIAIJLAFEI.
      */
     int getNJIAIJLAFEI();
 
     /**
-     * <code>bool is_accept = 6;</code>
+     * <code>bool is_accept = 20005;</code>
      * @return The isAccept.
      */
     boolean getIsAccept();
@@ -127,10 +127,10 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int OIIIOAEMICJ_FIELD_NUMBER = 5;
+    public static final int OIIIOAEMICJ_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD oIIIOAEMICJ_;
     /**
-     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
      * @return Whether the oIIIOAEMICJ field is set.
      */
     @java.lang.Override
@@ -138,7 +138,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
      * @return The oIIIOAEMICJ.
      */
     @java.lang.Override
@@ -146,17 +146,17 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       return oIIIOAEMICJ_ == null ? emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD.getDefaultInstance() : oIIIOAEMICJ_;
     }
     /**
-     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+     * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOADOrBuilder getOIIIOAEMICJOrBuilder() {
       return oIIIOAEMICJ_ == null ? emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD.getDefaultInstance() : oIIIOAEMICJ_;
     }
 
-    public static final int JJFAGNLJDMN_FIELD_NUMBER = 7;
+    public static final int JJFAGNLJDMN_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH jJFAGNLJDMN_;
     /**
-     * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+     * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
      * @return Whether the jJFAGNLJDMN field is set.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+     * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
      * @return The jJFAGNLJDMN.
      */
     @java.lang.Override
@@ -172,17 +172,17 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       return jJFAGNLJDMN_ == null ? emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.getDefaultInstance() : jJFAGNLJDMN_;
     }
     /**
-     * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+     * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder getJJFAGNLJDMNOrBuilder() {
       return jJFAGNLJDMN_ == null ? emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.getDefaultInstance() : jJFAGNLJDMN_;
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 4;
+    public static final int PROGRESS_FIELD_NUMBER = 20002;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 4;</code>
+     * <code>uint32 progress = 20002;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -190,10 +190,10 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       return progress_;
     }
 
-    public static final int DEMNDDHDDKF_FIELD_NUMBER = 14;
+    public static final int DEMNDDHDDKF_FIELD_NUMBER = 20003;
     private int dEMNDDHDDKF_ = 0;
     /**
-     * <code>uint32 DEMNDDHDDKF = 14;</code>
+     * <code>uint32 DEMNDDHDDKF = 20003;</code>
      * @return The dEMNDDHDDKF.
      */
     @java.lang.Override
@@ -201,10 +201,10 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       return dEMNDDHDDKF_;
     }
 
-    public static final int NJIAIJLAFEI_FIELD_NUMBER = 2;
+    public static final int NJIAIJLAFEI_FIELD_NUMBER = 20004;
     private int nJIAIJLAFEI_ = 0;
     /**
-     * <code>uint32 NJIAIJLAFEI = 2;</code>
+     * <code>uint32 NJIAIJLAFEI = 20004;</code>
      * @return The nJIAIJLAFEI.
      */
     @java.lang.Override
@@ -212,10 +212,10 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       return nJIAIJLAFEI_;
     }
 
-    public static final int IS_ACCEPT_FIELD_NUMBER = 6;
+    public static final int IS_ACCEPT_FIELD_NUMBER = 20005;
     private boolean isAccept_ = false;
     /**
-     * <code>bool is_accept = 6;</code>
+     * <code>bool is_accept = 20005;</code>
      * @return The isAccept.
      */
     @java.lang.Override
@@ -237,51 +237,51 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nJIAIJLAFEI_ != 0) {
-        output.writeUInt32(2, nJIAIJLAFEI_);
-      }
-      if (progress_ != 0) {
-        output.writeUInt32(4, progress_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getOIIIOAEMICJ());
-      }
-      if (isAccept_ != false) {
-        output.writeBool(6, isAccept_);
+        output.writeMessage(20000, getOIIIOAEMICJ());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(7, getJJFAGNLJDMN());
+        output.writeMessage(20001, getJJFAGNLJDMN());
+      }
+      if (progress_ != 0) {
+        output.writeUInt32(20002, progress_);
       }
       if (dEMNDDHDDKF_ != 0) {
-        output.writeUInt32(14, dEMNDDHDDKF_);
+        output.writeUInt32(20003, dEMNDDHDDKF_);
+      }
+      if (nJIAIJLAFEI_ != 0) {
+        output.writeUInt32(20004, nJIAIJLAFEI_);
+      }
+      if (isAccept_ != false) {
+        output.writeBool(20005, isAccept_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (nJIAIJLAFEI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, nJIAIJLAFEI_);
-      }
-      if (progress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, progress_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getOIIIOAEMICJ());
-      }
-      if (isAccept_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isAccept_);
+          .computeMessageSize(20000, getOIIIOAEMICJ());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getJJFAGNLJDMN());
+          .computeMessageSize(20001, getJJFAGNLJDMN());
+      }
+      if (progress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, progress_);
       }
       if (dEMNDDHDDKF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, dEMNDDHDDKF_);
+          .computeUInt32Size(20003, dEMNDDHDDKF_);
+      }
+      if (nJIAIJLAFEI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, nJIAIJLAFEI_);
+      }
+      if (isAccept_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20005, isAccept_);
       }
       return size;
     }
@@ -620,40 +620,40 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                nJIAIJLAFEI_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 32: {
-                progress_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 42: {
+              case 160002: {
                 input.readMessage(
                     internalGetOIIIOAEMICJFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 42
-              case 48: {
-                isAccept_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 58: {
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetJJFAGNLJDMNFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 58
-              case 112: {
+              } // case 160010
+              case 160016: {
+                progress_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
                 dEMNDDHDDKF_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 112
+              } // case 160024
+              case 160032: {
+                nJIAIJLAFEI_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                isAccept_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -675,14 +675,14 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD, emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD.Builder, emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOADOrBuilder> oIIIOAEMICJBuilder_;
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        * @return Whether the oIIIOAEMICJ field is set.
        */
       public boolean hasOIIIOAEMICJ() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        * @return The oIIIOAEMICJ.
        */
       public emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD getOIIIOAEMICJ() {
@@ -693,7 +693,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        */
       public Builder setOIIIOAEMICJ(emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD value) {
         if (oIIIOAEMICJBuilder_ == null) {
@@ -707,7 +707,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        */
       public Builder setOIIIOAEMICJ(
           emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD.Builder builderForValue) {
@@ -721,7 +721,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        */
       public Builder mergeOIIIOAEMICJ(emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD value) {
         if (oIIIOAEMICJBuilder_ == null) {
@@ -742,7 +742,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        */
       public Builder clearOIIIOAEMICJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -755,7 +755,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD.Builder getOIIIOAEMICJBuilder() {
         bitField0_ |= 0x00000001;
@@ -763,7 +763,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetOIIIOAEMICJFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOADOrBuilder getOIIIOAEMICJOrBuilder() {
         if (oIIIOAEMICJBuilder_ != null) {
@@ -774,7 +774,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 5;</code>
+       * <code>.MHJHCJJGOAD OIIIOAEMICJ = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD, emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOAD.Builder, emu.grasscutter.net.proto.MHJHCJJGOADOuterClass.MHJHCJJGOADOrBuilder> 
@@ -794,14 +794,14 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder> jJFAGNLJDMNBuilder_;
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        * @return Whether the jJFAGNLJDMN field is set.
        */
       public boolean hasJJFAGNLJDMN() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        * @return The jJFAGNLJDMN.
        */
       public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH getJJFAGNLJDMN() {
@@ -812,7 +812,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        */
       public Builder setJJFAGNLJDMN(emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH value) {
         if (jJFAGNLJDMNBuilder_ == null) {
@@ -826,7 +826,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        */
       public Builder setJJFAGNLJDMN(
           emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder builderForValue) {
@@ -840,7 +840,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        */
       public Builder mergeJJFAGNLJDMN(emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH value) {
         if (jJFAGNLJDMNBuilder_ == null) {
@@ -861,7 +861,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        */
       public Builder clearJJFAGNLJDMN() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -874,7 +874,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        */
       public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder getJJFAGNLJDMNBuilder() {
         bitField0_ |= 0x00000002;
@@ -882,7 +882,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetJJFAGNLJDMNFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        */
       public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder getJJFAGNLJDMNOrBuilder() {
         if (jJFAGNLJDMNBuilder_ != null) {
@@ -893,7 +893,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.DACMDDCLPNH JJFAGNLJDMN = 7;</code>
+       * <code>.DACMDDCLPNH JJFAGNLJDMN = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder> 
@@ -911,7 +911,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 4;</code>
+       * <code>uint32 progress = 20002;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -919,7 +919,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return progress_;
       }
       /**
-       * <code>uint32 progress = 4;</code>
+       * <code>uint32 progress = 20002;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -931,7 +931,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 progress = 4;</code>
+       * <code>uint32 progress = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -943,7 +943,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dEMNDDHDDKF_ ;
       /**
-       * <code>uint32 DEMNDDHDDKF = 14;</code>
+       * <code>uint32 DEMNDDHDDKF = 20003;</code>
        * @return The dEMNDDHDDKF.
        */
       @java.lang.Override
@@ -951,7 +951,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return dEMNDDHDDKF_;
       }
       /**
-       * <code>uint32 DEMNDDHDDKF = 14;</code>
+       * <code>uint32 DEMNDDHDDKF = 20003;</code>
        * @param value The dEMNDDHDDKF to set.
        * @return This builder for chaining.
        */
@@ -963,7 +963,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DEMNDDHDDKF = 14;</code>
+       * <code>uint32 DEMNDDHDDKF = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearDEMNDDHDDKF() {
@@ -975,7 +975,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nJIAIJLAFEI_ ;
       /**
-       * <code>uint32 NJIAIJLAFEI = 2;</code>
+       * <code>uint32 NJIAIJLAFEI = 20004;</code>
        * @return The nJIAIJLAFEI.
        */
       @java.lang.Override
@@ -983,7 +983,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return nJIAIJLAFEI_;
       }
       /**
-       * <code>uint32 NJIAIJLAFEI = 2;</code>
+       * <code>uint32 NJIAIJLAFEI = 20004;</code>
        * @param value The nJIAIJLAFEI to set.
        * @return This builder for chaining.
        */
@@ -995,7 +995,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 NJIAIJLAFEI = 2;</code>
+       * <code>uint32 NJIAIJLAFEI = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearNJIAIJLAFEI() {
@@ -1007,7 +1007,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isAccept_ ;
       /**
-       * <code>bool is_accept = 6;</code>
+       * <code>bool is_accept = 20005;</code>
        * @return The isAccept.
        */
       @java.lang.Override
@@ -1015,7 +1015,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return isAccept_;
       }
       /**
-       * <code>bool is_accept = 6;</code>
+       * <code>bool is_accept = 20005;</code>
        * @param value The isAccept to set.
        * @return This builder for chaining.
        */
@@ -1027,7 +1027,7 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_accept = 6;</code>
+       * <code>bool is_accept = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAccept() {
@@ -1103,12 +1103,12 @@ public final class LOAAPGCPMIOOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021LOAAPGCPMIO.proto\032\021DACMDDCLPNH.proto\032\021" +
-      "MHJHCJJGOAD.proto\"\242\001\n\013LOAAPGCPMIO\022!\n\013OII" +
-      "IOAEMICJ\030\005 \001(\0132\014.MHJHCJJGOAD\022!\n\013JJFAGNLJ" +
-      "DMN\030\007 \001(\0132\014.DACMDDCLPNH\022\020\n\010progress\030\004 \001(" +
-      "\r\022\023\n\013DEMNDDHDDKF\030\016 \001(\r\022\023\n\013NJIAIJLAFEI\030\002 " +
-      "\001(\r\022\021\n\tis_accept\030\006 \001(\010B\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "MHJHCJJGOAD.proto\"\256\001\n\013LOAAPGCPMIO\022#\n\013OII" +
+      "IOAEMICJ\030\240\234\001 \001(\0132\014.MHJHCJJGOAD\022#\n\013JJFAGN" +
+      "LJDMN\030\241\234\001 \001(\0132\014.DACMDDCLPNH\022\022\n\010progress\030" +
+      "\242\234\001 \001(\r\022\025\n\013DEMNDDHDDKF\030\243\234\001 \001(\r\022\025\n\013NJIAIJ" +
+      "LAFEI\030\244\234\001 \001(\r\022\023\n\tis_accept\030\245\234\001 \001(\010B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

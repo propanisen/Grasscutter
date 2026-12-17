@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message HGJIDLNNCFH {
-  Vector pos = 11;
+  Vector pos = 20000;
 }

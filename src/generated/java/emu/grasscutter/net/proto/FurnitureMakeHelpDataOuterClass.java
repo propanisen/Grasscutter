@@ -31,13 +31,13 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 times = 6;</code>
+     * <code>uint32 times = 12;</code>
      * @return The times.
      */
     int getTimes();
 
     /**
-     * <code>uint32 uid = 5;</code>
+     * <code>uint32 uid = 1;</code>
      * @return The uid.
      */
     int getUid();
@@ -84,10 +84,10 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.class, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder.class);
     }
 
-    public static final int TIMES_FIELD_NUMBER = 6;
+    public static final int TIMES_FIELD_NUMBER = 12;
     private int times_ = 0;
     /**
-     * <code>uint32 times = 6;</code>
+     * <code>uint32 times = 12;</code>
      * @return The times.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
       return times_;
     }
 
-    public static final int UID_FIELD_NUMBER = 5;
+    public static final int UID_FIELD_NUMBER = 1;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 5;</code>
+     * <code>uint32 uid = 1;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (uid_ != 0) {
-        output.writeUInt32(5, uid_);
+        output.writeUInt32(1, uid_);
       }
       if (times_ != 0) {
-        output.writeUInt32(6, times_);
+        output.writeUInt32(12, times_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
       int size = 0;
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, uid_);
+          .computeUInt32Size(1, uid_);
       }
       if (times_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, times_);
+          .computeUInt32Size(12, times_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
                 uid_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 48: {
+              } // case 8
+              case 96: {
                 times_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
 
       private int times_ ;
       /**
-       * <code>uint32 times = 6;</code>
+       * <code>uint32 times = 12;</code>
        * @return The times.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
         return times_;
       }
       /**
-       * <code>uint32 times = 6;</code>
+       * <code>uint32 times = 12;</code>
        * @param value The times to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 times = 6;</code>
+       * <code>uint32 times = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimes() {
@@ -458,7 +458,7 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 5;</code>
+       * <code>uint32 uid = 1;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
         return uid_;
       }
       /**
-       * <code>uint32 uid = 5;</code>
+       * <code>uint32 uid = 1;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 uid = 5;</code>
+       * <code>uint32 uid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -554,7 +554,7 @@ public final class FurnitureMakeHelpDataOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033FurnitureMakeHelpData.proto\"3\n\025Furnitu" +
-      "reMakeHelpData\022\r\n\005times\030\006 \001(\r\022\013\n\003uid\030\005 \001" +
+      "reMakeHelpData\022\r\n\005times\030\014 \001(\r\022\013\n\003uid\030\001 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

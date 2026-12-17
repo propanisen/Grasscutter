@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message FMCJAEEPDAE {
-  bool is_open = 14;
-  bool is_finish = 9;
-  uint32 level_id = 12;
+  bool is_open = 1;
+  bool is_finish = 12;
+  uint32 level_id = 2;
 }

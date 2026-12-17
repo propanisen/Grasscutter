@@ -9,15 +9,15 @@ import "PropChangeReason.proto";
 import "_ChangeHpDebtsReason.proto";
 
 message EntityFightPropChangeReasonNotify {
-  repeated uint32 param_list = 9;
-  DPICLKABIDC detail_info = 5;
-  uint32 EFIBMPKIJJH = 3;
-  uint32 entity_id = 8;
-  uint32 prop_type = 15;
-  _ChangeHpDebtsReason _change_hp_debts_reason = 11;
+  repeated uint32 param_list = 15;
+  DPICLKABIDC detail_info = 8;
+  uint32 EFIBMPKIJJH = 4;
+  uint32 entity_id = 10;
+  uint32 prop_type = 1;
+  _ChangeHpDebtsReason _change_hp_debts_reason = 13;
   ChangHpReason change_hp_reason = 2;
-  ChangeEnergyReason change_energy_reson = 13;
-  float _paid_hp_debts = 14;
-  PropChangeReason reason = 1;
-  float prop_delta = 10;
+  ChangeEnergyReason change_energy_reson = 9;
+  float _paid_hp_debts = 3;
+  PropChangeReason reason = 11;
+  float prop_delta = 6;
 }

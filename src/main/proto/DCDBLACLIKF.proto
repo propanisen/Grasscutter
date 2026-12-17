@@ -5,12 +5,12 @@ import "_CostumeInfo.proto";
 import "_PrimitiveAvatarInfo.proto";
 // Pinned author 7.2 reference; unresolved field names retained.
 message DCDBLACLIKF {
-  uint32 PKDHLICMCAM = 2;
-  Vector rot = 3;
-  Vector pos = 5;
-  uint32 uid = 6;
+  uint32 PKDHLICMCAM = 9;
+  Vector rot = 14;
+  Vector pos = 10;
+  uint32 uid = 7;
   oneof detail {
-    _PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;
-    _CostumeInfo CostumeInfo = 12;
+    _PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;
+    _CostumeInfo CostumeInfo = 11;
   }
 }

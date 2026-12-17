@@ -31,74 +31,74 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 PKDHLICMCAM = 2;</code>
+     * <code>uint32 PKDHLICMCAM = 9;</code>
      * @return The pKDHLICMCAM.
      */
     int getPKDHLICMCAM();
 
     /**
-     * <code>.Vector rot = 3;</code>
+     * <code>.Vector rot = 14;</code>
      * @return Whether the rot field is set.
      */
     boolean hasRot();
     /**
-     * <code>.Vector rot = 3;</code>
+     * <code>.Vector rot = 14;</code>
      * @return The rot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
     /**
-     * <code>.Vector rot = 3;</code>
+     * <code>.Vector rot = 14;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
 
     /**
-     * <code>.Vector pos = 5;</code>
+     * <code>.Vector pos = 10;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 5;</code>
+     * <code>.Vector pos = 10;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 5;</code>
+     * <code>.Vector pos = 10;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 uid = 6;</code>
+     * <code>uint32 uid = 7;</code>
      * @return The uid.
      */
     int getUid();
 
     /**
-     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
      * @return Whether the primitiveAvatarInfo field is set.
      */
     boolean hasPrimitiveAvatarInfo();
     /**
-     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
      * @return The primitiveAvatarInfo.
      */
     emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo getPrimitiveAvatarInfo();
     /**
-     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
      */
     emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfoOrBuilder getPrimitiveAvatarInfoOrBuilder();
 
     /**
-     * <code>._CostumeInfo CostumeInfo = 12;</code>
+     * <code>._CostumeInfo CostumeInfo = 11;</code>
      * @return Whether the costumeInfo field is set.
      */
     boolean hasCostumeInfo();
     /**
-     * <code>._CostumeInfo CostumeInfo = 12;</code>
+     * <code>._CostumeInfo CostumeInfo = 11;</code>
      * @return The costumeInfo.
      */
     emu.grasscutter.net.proto.CostumeInfo._CostumeInfo getCostumeInfo();
     /**
-     * <code>._CostumeInfo CostumeInfo = 12;</code>
+     * <code>._CostumeInfo CostumeInfo = 11;</code>
      */
     emu.grasscutter.net.proto.CostumeInfo._CostumeInfoOrBuilder getCostumeInfoOrBuilder();
 
@@ -157,8 +157,8 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      PRIMITIVEAVATARINFO(8),
-      COSTUMEINFO(12),
+      PRIMITIVEAVATARINFO(6),
+      COSTUMEINFO(11),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -176,8 +176,8 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 8: return PRIMITIVEAVATARINFO;
-          case 12: return COSTUMEINFO;
+          case 6: return PRIMITIVEAVATARINFO;
+          case 11: return COSTUMEINFO;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -193,10 +193,10 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
           detailCase_);
     }
 
-    public static final int PKDHLICMCAM_FIELD_NUMBER = 2;
+    public static final int PKDHLICMCAM_FIELD_NUMBER = 9;
     private int pKDHLICMCAM_ = 0;
     /**
-     * <code>uint32 PKDHLICMCAM = 2;</code>
+     * <code>uint32 PKDHLICMCAM = 9;</code>
      * @return The pKDHLICMCAM.
      */
     @java.lang.Override
@@ -204,10 +204,10 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       return pKDHLICMCAM_;
     }
 
-    public static final int ROT_FIELD_NUMBER = 3;
+    public static final int ROT_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
     /**
-     * <code>.Vector rot = 3;</code>
+     * <code>.Vector rot = 14;</code>
      * @return Whether the rot field is set.
      */
     @java.lang.Override
@@ -215,7 +215,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector rot = 3;</code>
+     * <code>.Vector rot = 14;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -223,17 +223,17 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector rot = 3;</code>
+     * <code>.Vector rot = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
 
-    public static final int POS_FIELD_NUMBER = 5;
+    public static final int POS_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 5;</code>
+     * <code>.Vector pos = 10;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -241,7 +241,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector pos = 5;</code>
+     * <code>.Vector pos = 10;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -249,17 +249,17 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 5;</code>
+     * <code>.Vector pos = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int UID_FIELD_NUMBER = 6;
+    public static final int UID_FIELD_NUMBER = 7;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 6;</code>
+     * <code>uint32 uid = 7;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -267,63 +267,63 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       return uid_;
     }
 
-    public static final int PRIMITIVEAVATARINFO_FIELD_NUMBER = 8;
+    public static final int PRIMITIVEAVATARINFO_FIELD_NUMBER = 6;
     /**
-     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
      * @return Whether the primitiveAvatarInfo field is set.
      */
     @java.lang.Override
     public boolean hasPrimitiveAvatarInfo() {
-      return detailCase_ == 8;
+      return detailCase_ == 6;
     }
     /**
-     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
      * @return The primitiveAvatarInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo getPrimitiveAvatarInfo() {
-      if (detailCase_ == 8) {
+      if (detailCase_ == 6) {
          return (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_;
       }
       return emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.getDefaultInstance();
     }
     /**
-     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+     * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfoOrBuilder getPrimitiveAvatarInfoOrBuilder() {
-      if (detailCase_ == 8) {
+      if (detailCase_ == 6) {
          return (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_;
       }
       return emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.getDefaultInstance();
     }
 
-    public static final int COSTUMEINFO_FIELD_NUMBER = 12;
+    public static final int COSTUMEINFO_FIELD_NUMBER = 11;
     /**
-     * <code>._CostumeInfo CostumeInfo = 12;</code>
+     * <code>._CostumeInfo CostumeInfo = 11;</code>
      * @return Whether the costumeInfo field is set.
      */
     @java.lang.Override
     public boolean hasCostumeInfo() {
-      return detailCase_ == 12;
+      return detailCase_ == 11;
     }
     /**
-     * <code>._CostumeInfo CostumeInfo = 12;</code>
+     * <code>._CostumeInfo CostumeInfo = 11;</code>
      * @return The costumeInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CostumeInfo._CostumeInfo getCostumeInfo() {
-      if (detailCase_ == 12) {
+      if (detailCase_ == 11) {
          return (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_;
       }
       return emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.getDefaultInstance();
     }
     /**
-     * <code>._CostumeInfo CostumeInfo = 12;</code>
+     * <code>._CostumeInfo CostumeInfo = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CostumeInfo._CostumeInfoOrBuilder getCostumeInfoOrBuilder() {
-      if (detailCase_ == 12) {
+      if (detailCase_ == 11) {
          return (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_;
       }
       return emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.getDefaultInstance();
@@ -343,51 +343,51 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pKDHLICMCAM_ != 0) {
-        output.writeUInt32(2, pKDHLICMCAM_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getRot());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(5, getPos());
+      if (detailCase_ == 6) {
+        output.writeMessage(6, (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_);
       }
       if (uid_ != 0) {
-        output.writeUInt32(6, uid_);
+        output.writeUInt32(7, uid_);
       }
-      if (detailCase_ == 8) {
-        output.writeMessage(8, (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_);
+      if (pKDHLICMCAM_ != 0) {
+        output.writeUInt32(9, pKDHLICMCAM_);
       }
-      if (detailCase_ == 12) {
-        output.writeMessage(12, (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(10, getPos());
+      }
+      if (detailCase_ == 11) {
+        output.writeMessage(11, (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(14, getRot());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (pKDHLICMCAM_ != 0) {
+      if (detailCase_ == 6) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, pKDHLICMCAM_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getRot());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getPos());
+          .computeMessageSize(6, (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_);
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, uid_);
+          .computeUInt32Size(7, uid_);
       }
-      if (detailCase_ == 8) {
+      if (pKDHLICMCAM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_);
+          .computeUInt32Size(9, pKDHLICMCAM_);
       }
-      if (detailCase_ == 12) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_);
+          .computeMessageSize(10, getPos());
+      }
+      if (detailCase_ == 11) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, getRot());
       }
       return size;
     }
@@ -429,11 +429,11 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
           != other.getUid()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 8:
+        case 6:
           if (!getPrimitiveAvatarInfo()
               .equals(other.getPrimitiveAvatarInfo())) return false;
           break;
-        case 12:
+        case 11:
           if (!getCostumeInfo()
               .equals(other.getCostumeInfo())) return false;
           break;
@@ -464,11 +464,11 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       hash = (37 * hash) + UID_FIELD_NUMBER;
       hash = (53 * hash) + getUid();
       switch (detailCase_) {
-        case 8:
+        case 6:
           hash = (37 * hash) + PRIMITIVEAVATARINFO_FIELD_NUMBER;
           hash = (53 * hash) + getPrimitiveAvatarInfo().hashCode();
           break;
-        case 12:
+        case 11:
           hash = (37 * hash) + COSTUMEINFO_FIELD_NUMBER;
           hash = (53 * hash) + getCostumeInfo().hashCode();
           break;
@@ -696,11 +696,11 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.DCDBLACLIKFOuterClass.DCDBLACLIKF result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 8 &&
+        if (detailCase_ == 6 &&
             primitiveAvatarInfoBuilder_ != null) {
           result.detail_ = primitiveAvatarInfoBuilder_.build();
         }
-        if (detailCase_ == 12 &&
+        if (detailCase_ == 11 &&
             costumeInfoBuilder_ != null) {
           result.detail_ = costumeInfoBuilder_.build();
         }
@@ -767,44 +767,44 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 50: {
+                input.readMessage(
+                    internalGetPrimitiveAvatarInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 6;
+                break;
+              } // case 50
+              case 56: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 56
+              case 72: {
                 pKDHLICMCAM_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 26: {
-                input.readMessage(
-                    internalGetRotFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 42: {
+              } // case 72
+              case 82: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 42
-              case 48: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 66: {
-                input.readMessage(
-                    internalGetPrimitiveAvatarInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 8;
-                break;
-              } // case 66
-              case 98: {
+              } // case 82
+              case 90: {
                 input.readMessage(
                     internalGetCostumeInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 12;
+                detailCase_ = 11;
                 break;
-              } // case 98
+              } // case 90
+              case 114: {
+                input.readMessage(
+                    internalGetRotFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -839,7 +839,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pKDHLICMCAM_ ;
       /**
-       * <code>uint32 PKDHLICMCAM = 2;</code>
+       * <code>uint32 PKDHLICMCAM = 9;</code>
        * @return The pKDHLICMCAM.
        */
       @java.lang.Override
@@ -847,7 +847,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return pKDHLICMCAM_;
       }
       /**
-       * <code>uint32 PKDHLICMCAM = 2;</code>
+       * <code>uint32 PKDHLICMCAM = 9;</code>
        * @param value The pKDHLICMCAM to set.
        * @return This builder for chaining.
        */
@@ -859,7 +859,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PKDHLICMCAM = 2;</code>
+       * <code>uint32 PKDHLICMCAM = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearPKDHLICMCAM() {
@@ -873,14 +873,14 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -891,7 +891,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -905,7 +905,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -919,7 +919,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -940,7 +940,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        */
       public Builder clearRot() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -953,7 +953,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
         bitField0_ |= 0x00000002;
@@ -961,7 +961,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -972,7 +972,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector rot = 3;</code>
+       * <code>.Vector rot = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -992,14 +992,14 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -1010,7 +1010,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1024,7 +1024,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1038,7 +1038,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1059,7 +1059,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1072,7 +1072,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000004;
@@ -1080,7 +1080,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -1091,7 +1091,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector pos = 5;</code>
+       * <code>.Vector pos = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1109,7 +1109,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 6;</code>
+       * <code>uint32 uid = 7;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -1117,7 +1117,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return uid_;
       }
       /**
-       * <code>uint32 uid = 6;</code>
+       * <code>uint32 uid = 7;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -1129,7 +1129,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 uid = 6;</code>
+       * <code>uint32 uid = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -1142,33 +1142,33 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo, emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.Builder, emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfoOrBuilder> primitiveAvatarInfoBuilder_;
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        * @return Whether the primitiveAvatarInfo field is set.
        */
       @java.lang.Override
       public boolean hasPrimitiveAvatarInfo() {
-        return detailCase_ == 8;
+        return detailCase_ == 6;
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        * @return The primitiveAvatarInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo getPrimitiveAvatarInfo() {
         if (primitiveAvatarInfoBuilder_ == null) {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 6) {
             return (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_;
           }
           return emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 6) {
             return primitiveAvatarInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        */
       public Builder setPrimitiveAvatarInfo(emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo value) {
         if (primitiveAvatarInfoBuilder_ == null) {
@@ -1178,11 +1178,11 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           primitiveAvatarInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 8;
+        detailCase_ = 6;
         return this;
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        */
       public Builder setPrimitiveAvatarInfo(
           emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.Builder builderForValue) {
@@ -1192,15 +1192,15 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           primitiveAvatarInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 8;
+        detailCase_ = 6;
         return this;
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        */
       public Builder mergePrimitiveAvatarInfo(emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo value) {
         if (primitiveAvatarInfoBuilder_ == null) {
-          if (detailCase_ == 8 &&
+          if (detailCase_ == 6 &&
               detail_ != emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.newBuilder((emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1209,27 +1209,27 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 6) {
             primitiveAvatarInfoBuilder_.mergeFrom(value);
           } else {
             primitiveAvatarInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 8;
+        detailCase_ = 6;
         return this;
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        */
       public Builder clearPrimitiveAvatarInfo() {
         if (primitiveAvatarInfoBuilder_ == null) {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 6) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 6) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1238,33 +1238,33 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        */
       public emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.Builder getPrimitiveAvatarInfoBuilder() {
         return internalGetPrimitiveAvatarInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfoOrBuilder getPrimitiveAvatarInfoOrBuilder() {
-        if ((detailCase_ == 8) && (primitiveAvatarInfoBuilder_ != null)) {
+        if ((detailCase_ == 6) && (primitiveAvatarInfoBuilder_ != null)) {
           return primitiveAvatarInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 6) {
             return (emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo) detail_;
           }
           return emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 8;</code>
+       * <code>._PrimitiveAvatarInfo PrimitiveAvatarInfo = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo, emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.Builder, emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfoOrBuilder> 
           internalGetPrimitiveAvatarInfoFieldBuilder() {
         if (primitiveAvatarInfoBuilder_ == null) {
-          if (!(detailCase_ == 8)) {
+          if (!(detailCase_ == 6)) {
             detail_ = emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.getDefaultInstance();
           }
           primitiveAvatarInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1274,7 +1274,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 8;
+        detailCase_ = 6;
         onChanged();
         return primitiveAvatarInfoBuilder_;
       }
@@ -1282,33 +1282,33 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CostumeInfo._CostumeInfo, emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.Builder, emu.grasscutter.net.proto.CostumeInfo._CostumeInfoOrBuilder> costumeInfoBuilder_;
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        * @return Whether the costumeInfo field is set.
        */
       @java.lang.Override
       public boolean hasCostumeInfo() {
-        return detailCase_ == 12;
+        return detailCase_ == 11;
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        * @return The costumeInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CostumeInfo._CostumeInfo getCostumeInfo() {
         if (costumeInfoBuilder_ == null) {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 11) {
             return (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_;
           }
           return emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 11) {
             return costumeInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        */
       public Builder setCostumeInfo(emu.grasscutter.net.proto.CostumeInfo._CostumeInfo value) {
         if (costumeInfoBuilder_ == null) {
@@ -1318,11 +1318,11 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           costumeInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 12;
+        detailCase_ = 11;
         return this;
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        */
       public Builder setCostumeInfo(
           emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.Builder builderForValue) {
@@ -1332,15 +1332,15 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           costumeInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 12;
+        detailCase_ = 11;
         return this;
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        */
       public Builder mergeCostumeInfo(emu.grasscutter.net.proto.CostumeInfo._CostumeInfo value) {
         if (costumeInfoBuilder_ == null) {
-          if (detailCase_ == 12 &&
+          if (detailCase_ == 11 &&
               detail_ != emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.newBuilder((emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1349,27 +1349,27 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 11) {
             costumeInfoBuilder_.mergeFrom(value);
           } else {
             costumeInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 12;
+        detailCase_ = 11;
         return this;
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        */
       public Builder clearCostumeInfo() {
         if (costumeInfoBuilder_ == null) {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 11) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 11) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1378,33 +1378,33 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        */
       public emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.Builder getCostumeInfoBuilder() {
         return internalGetCostumeInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CostumeInfo._CostumeInfoOrBuilder getCostumeInfoOrBuilder() {
-        if ((detailCase_ == 12) && (costumeInfoBuilder_ != null)) {
+        if ((detailCase_ == 11) && (costumeInfoBuilder_ != null)) {
           return costumeInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 11) {
             return (emu.grasscutter.net.proto.CostumeInfo._CostumeInfo) detail_;
           }
           return emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._CostumeInfo CostumeInfo = 12;</code>
+       * <code>._CostumeInfo CostumeInfo = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CostumeInfo._CostumeInfo, emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.Builder, emu.grasscutter.net.proto.CostumeInfo._CostumeInfoOrBuilder> 
           internalGetCostumeInfoFieldBuilder() {
         if (costumeInfoBuilder_ == null) {
-          if (!(detailCase_ == 12)) {
+          if (!(detailCase_ == 11)) {
             detail_ = emu.grasscutter.net.proto.CostumeInfo._CostumeInfo.getDefaultInstance();
           }
           costumeInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1414,7 +1414,7 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 12;
+        detailCase_ = 11;
         onChanged();
         return costumeInfoBuilder_;
       }
@@ -1486,11 +1486,11 @@ public final class DCDBLACLIKFOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021DCDBLACLIKF.proto\032\014Vector.proto\032\022_Cost" +
       "umeInfo.proto\032\032_PrimitiveAvatarInfo.prot" +
-      "o\"\301\001\n\013DCDBLACLIKF\022\023\n\013PKDHLICMCAM\030\002 \001(\r\022\024" +
-      "\n\003rot\030\003 \001(\0132\007.Vector\022\024\n\003pos\030\005 \001(\0132\007.Vect" +
-      "or\022\013\n\003uid\030\006 \001(\r\0224\n\023PrimitiveAvatarInfo\030\010" +
+      "o\"\301\001\n\013DCDBLACLIKF\022\023\n\013PKDHLICMCAM\030\t \001(\r\022\024" +
+      "\n\003rot\030\016 \001(\0132\007.Vector\022\024\n\003pos\030\n \001(\0132\007.Vect" +
+      "or\022\013\n\003uid\030\007 \001(\r\0224\n\023PrimitiveAvatarInfo\030\006" +
       " \001(\0132\025._PrimitiveAvatarInfoH\000\022$\n\013Costume" +
-      "Info\030\014 \001(\0132\r._CostumeInfoH\000B\010\n\006detailB\033\n" +
+      "Info\030\013 \001(\0132\r._CostumeInfoH\000B\010\n\006detailB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -85,17 +85,17 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
     emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.BreakoutSnapShotOrBuilder getBreakoutSnapShotOrBuilder();
 
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
      * @return Whether the iCHAPPFECHA field is set.
      */
     boolean hasICHAPPFECHA();
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
      * @return The iCHAPPFECHA.
      */
     emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo getICHAPPFECHA();
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
      */
     emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder getICHAPPFECHAOrBuilder();
 
@@ -413,10 +413,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       return breakoutSnapShot_ == null ? emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.BreakoutSnapShot.getDefaultInstance() : breakoutSnapShot_;
     }
 
-    public static final int ICHAPPFECHA_FIELD_NUMBER = 9;
+    public static final int ICHAPPFECHA_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo iCHAPPFECHA_;
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
      * @return Whether the iCHAPPFECHA field is set.
      */
     @java.lang.Override
@@ -424,7 +424,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
      * @return The iCHAPPFECHA.
      */
     @java.lang.Override
@@ -432,7 +432,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       return iCHAPPFECHA_ == null ? emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.getDefaultInstance() : iCHAPPFECHA_;
     }
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder getICHAPPFECHAOrBuilder() {
@@ -643,9 +643,6 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(8, getFilmfestBallGameSnapShot());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(9, getICHAPPFECHA());
-      }
       if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
         output.writeEnum(10, fPDAONBEBHK_);
       }
@@ -658,6 +655,9 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       }
       if (infoCase_ == 100) {
         output.writeMessage(100, (emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo) info_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(20001, getICHAPPFECHA());
       }
       getUnknownFields().writeTo(output);
     }
@@ -708,10 +708,6 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(8, getFilmfestBallGameSnapShot());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getICHAPPFECHA());
-      }
       if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(10, fPDAONBEBHK_);
@@ -730,6 +726,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       if (infoCase_ == 100) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(100, (emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo) info_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getICHAPPFECHA());
       }
       return size;
     }
@@ -1306,13 +1306,6 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
                 bitField0_ |= 0x00000001;
                 break;
               } // case 66
-              case 74: {
-                input.readMessage(
-                    internalGetICHAPPFECHAFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 74
               case 80: {
                 fPDAONBEBHK_ = input.readEnum();
                 bitField0_ |= 0x00000080;
@@ -1342,6 +1335,13 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
                 infoCase_ = 100;
                 break;
               } // case 802
+              case 160010: {
+                input.readMessage(
+                    internalGetICHAPPFECHAFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1865,14 +1865,14 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder> iCHAPPFECHABuilder_;
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        * @return Whether the iCHAPPFECHA field is set.
        */
       public boolean hasICHAPPFECHA() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        * @return The iCHAPPFECHA.
        */
       public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo getICHAPPFECHA() {
@@ -1883,7 +1883,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        */
       public Builder setICHAPPFECHA(emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo value) {
         if (iCHAPPFECHABuilder_ == null) {
@@ -1897,7 +1897,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        */
       public Builder setICHAPPFECHA(
           emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder builderForValue) {
@@ -1911,7 +1911,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        */
       public Builder mergeICHAPPFECHA(emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo value) {
         if (iCHAPPFECHABuilder_ == null) {
@@ -1932,7 +1932,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        */
       public Builder clearICHAPPFECHA() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1945,7 +1945,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        */
       public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder getICHAPPFECHABuilder() {
         bitField0_ |= 0x00000008;
@@ -1953,7 +1953,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return internalGetICHAPPFECHAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        */
       public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder getICHAPPFECHAOrBuilder() {
         if (iCHAPPFECHABuilder_ != null) {
@@ -1964,7 +1964,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder> 
@@ -2531,20 +2531,20 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       "tSnapShot.proto\032\021LJGEHMILKEM.proto\032\031Mass" +
       "ivePropSyncInfo.proto\032\036MixinRecoverDrawP" +
       "layInfo.proto\032\023_DrawPlayInfo.proto\032\037_Fil" +
-      "mfestBallGameSnapShot.proto\"\306\003\n\027AbilityM" +
+      "mfestBallGameSnapShot.proto\"\310\003\n\027AbilityM" +
       "ixinRecoverInfo\022A\n\035_filmfest_ball_game_s" +
       "nap_shot\030\010 \001(\0132\032._FilmfestBallGameSnapSh" +
       "ot\022/\n\021massive_prop_list\030\006 \003(\0132\024.MassiveP" +
       "ropSyncInfo\022-\n\022breakout_snap_shot\030\007 \001(\0132" +
-      "\021.BreakoutSnapShot\022.\n\013ICHAPPFECHA\030\t \001(\0132" +
-      "\031.MixinRecoverDrawPlayInfo\022\023\n\013BEGNLOGJPI" +
-      "F\030\013 \003(\002\022\021\n\tdata_list\030\004 \003(\r\022\020\n\010local_id\030\003" +
-      " \001(\r\022!\n\013FPDAONBEBHK\030\n \001(\0162\014.LJGEHMILKEM\022" +
-      "\036\n\024instanced_ability_id\030\001 \001(\rH\000\022\037\n\025insta" +
-      "nced_modifier_id\030\002 \001(\rH\000\022(\n\016draw_play_in" +
-      "fo\030d \001(\0132\016._DrawPlayInfoH\001B\010\n\006sourceB\006\n\004" +
-      "infoB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\021.BreakoutSnapShot\0220\n\013ICHAPPFECHA\030\241\234\001 \001(" +
+      "\0132\031.MixinRecoverDrawPlayInfo\022\023\n\013BEGNLOGJ" +
+      "PIF\030\013 \003(\002\022\021\n\tdata_list\030\004 \003(\r\022\020\n\010local_id" +
+      "\030\003 \001(\r\022!\n\013FPDAONBEBHK\030\n \001(\0162\014.LJGEHMILKE" +
+      "M\022\036\n\024instanced_ability_id\030\001 \001(\rH\000\022\037\n\025ins" +
+      "tanced_modifier_id\030\002 \001(\rH\000\022(\n\016draw_play_" +
+      "info\030d \001(\0132\016._DrawPlayInfoH\001B\010\n\006sourceB\006" +
+      "\n\004infoB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

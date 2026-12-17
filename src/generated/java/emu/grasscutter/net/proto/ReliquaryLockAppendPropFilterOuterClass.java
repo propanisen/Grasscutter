@@ -31,23 +31,23 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 equip_type = 5;</code>
+     * <code>uint32 equip_type = 7;</code>
      * @return The equipType.
      */
     int getEquipType();
 
     /**
-     * <code>repeated uint32 required_append_prop_list = 13;</code>
+     * <code>repeated uint32 required_append_prop_list = 11;</code>
      * @return A list containing the requiredAppendPropList.
      */
     java.util.List<java.lang.Integer> getRequiredAppendPropListList();
     /**
-     * <code>repeated uint32 required_append_prop_list = 13;</code>
+     * <code>repeated uint32 required_append_prop_list = 11;</code>
      * @return The count of requiredAppendPropList.
      */
     int getRequiredAppendPropListCount();
     /**
-     * <code>repeated uint32 required_append_prop_list = 13;</code>
+     * <code>repeated uint32 required_append_prop_list = 11;</code>
      * @param index The index of the element to return.
      * @return The requiredAppendPropList at the given index.
      */
@@ -71,7 +71,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
     int getOptionalAppendPropList(int index);
 
     /**
-     * <code>uint32 min_count = 15;</code>
+     * <code>uint32 min_count = 4;</code>
      * @return The minCount.
      */
     int getMinCount();
@@ -120,10 +120,10 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
               emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class, emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.Builder.class);
     }
 
-    public static final int EQUIP_TYPE_FIELD_NUMBER = 5;
+    public static final int EQUIP_TYPE_FIELD_NUMBER = 7;
     private int equipType_ = 0;
     /**
-     * <code>uint32 equip_type = 5;</code>
+     * <code>uint32 equip_type = 7;</code>
      * @return The equipType.
      */
     @java.lang.Override
@@ -131,12 +131,12 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
       return equipType_;
     }
 
-    public static final int REQUIRED_APPEND_PROP_LIST_FIELD_NUMBER = 13;
+    public static final int REQUIRED_APPEND_PROP_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList requiredAppendPropList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 required_append_prop_list = 13;</code>
+     * <code>repeated uint32 required_append_prop_list = 11;</code>
      * @return A list containing the requiredAppendPropList.
      */
     @java.lang.Override
@@ -145,14 +145,14 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
       return requiredAppendPropList_;
     }
     /**
-     * <code>repeated uint32 required_append_prop_list = 13;</code>
+     * <code>repeated uint32 required_append_prop_list = 11;</code>
      * @return The count of requiredAppendPropList.
      */
     public int getRequiredAppendPropListCount() {
       return requiredAppendPropList_.size();
     }
     /**
-     * <code>repeated uint32 required_append_prop_list = 13;</code>
+     * <code>repeated uint32 required_append_prop_list = 11;</code>
      * @param index The index of the element to return.
      * @return The requiredAppendPropList at the given index.
      */
@@ -191,10 +191,10 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
     }
     private int optionalAppendPropListMemoizedSerializedSize = -1;
 
-    public static final int MIN_COUNT_FIELD_NUMBER = 15;
+    public static final int MIN_COUNT_FIELD_NUMBER = 4;
     private int minCount_ = 0;
     /**
-     * <code>uint32 min_count = 15;</code>
+     * <code>uint32 min_count = 4;</code>
      * @return The minCount.
      */
     @java.lang.Override
@@ -217,11 +217,14 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (minCount_ != 0) {
+        output.writeUInt32(4, minCount_);
+      }
       if (equipType_ != 0) {
-        output.writeUInt32(5, equipType_);
+        output.writeUInt32(7, equipType_);
       }
       if (getRequiredAppendPropListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(requiredAppendPropListMemoizedSerializedSize);
       }
       for (int i = 0; i < requiredAppendPropList_.size(); i++) {
@@ -234,16 +237,17 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
       for (int i = 0; i < optionalAppendPropList_.size(); i++) {
         output.writeUInt32NoTag(optionalAppendPropList_.getInt(i));
       }
-      if (minCount_ != 0) {
-        output.writeUInt32(15, minCount_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (minCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, minCount_);
+      }
       if (equipType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, equipType_);
+          .computeUInt32Size(7, equipType_);
       }
       {
         int dataSize = 0;
@@ -272,10 +276,6 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
               .computeInt32SizeNoTag(dataSize);
         }
         optionalAppendPropListMemoizedSerializedSize = dataSize;
-      }
-      if (minCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, minCount_);
       }
       return size;
     }
@@ -580,18 +580,23 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 32: {
+                minCount_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 56: {
                 equipType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 104: {
+              } // case 56
+              case 88: {
                 int v = input.readUInt32();
                 ensureRequiredAppendPropListIsMutable();
                 requiredAppendPropList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureRequiredAppendPropListIsMutable();
@@ -600,7 +605,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 90
               case 112: {
                 int v = input.readUInt32();
                 ensureOptionalAppendPropListIsMutable();
@@ -617,11 +622,6 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
                 input.popLimit(limit);
                 break;
               } // case 114
-              case 120: {
-                minCount_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -641,7 +641,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
 
       private int equipType_ ;
       /**
-       * <code>uint32 equip_type = 5;</code>
+       * <code>uint32 equip_type = 7;</code>
        * @return The equipType.
        */
       @java.lang.Override
@@ -649,7 +649,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return equipType_;
       }
       /**
-       * <code>uint32 equip_type = 5;</code>
+       * <code>uint32 equip_type = 7;</code>
        * @param value The equipType to set.
        * @return This builder for chaining.
        */
@@ -661,7 +661,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 equip_type = 5;</code>
+       * <code>uint32 equip_type = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipType() {
@@ -679,7 +679,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 required_append_prop_list = 13;</code>
+       * <code>repeated uint32 required_append_prop_list = 11;</code>
        * @return A list containing the requiredAppendPropList.
        */
       public java.util.List<java.lang.Integer>
@@ -688,14 +688,14 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return requiredAppendPropList_;
       }
       /**
-       * <code>repeated uint32 required_append_prop_list = 13;</code>
+       * <code>repeated uint32 required_append_prop_list = 11;</code>
        * @return The count of requiredAppendPropList.
        */
       public int getRequiredAppendPropListCount() {
         return requiredAppendPropList_.size();
       }
       /**
-       * <code>repeated uint32 required_append_prop_list = 13;</code>
+       * <code>repeated uint32 required_append_prop_list = 11;</code>
        * @param index The index of the element to return.
        * @return The requiredAppendPropList at the given index.
        */
@@ -703,7 +703,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return requiredAppendPropList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 required_append_prop_list = 13;</code>
+       * <code>repeated uint32 required_append_prop_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The requiredAppendPropList to set.
        * @return This builder for chaining.
@@ -718,7 +718,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated uint32 required_append_prop_list = 13;</code>
+       * <code>repeated uint32 required_append_prop_list = 11;</code>
        * @param value The requiredAppendPropList to add.
        * @return This builder for chaining.
        */
@@ -731,7 +731,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated uint32 required_append_prop_list = 13;</code>
+       * <code>repeated uint32 required_append_prop_list = 11;</code>
        * @param values The requiredAppendPropList to add.
        * @return This builder for chaining.
        */
@@ -745,7 +745,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated uint32 required_append_prop_list = 13;</code>
+       * <code>repeated uint32 required_append_prop_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRequiredAppendPropList() {
@@ -841,7 +841,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
 
       private int minCount_ ;
       /**
-       * <code>uint32 min_count = 15;</code>
+       * <code>uint32 min_count = 4;</code>
        * @return The minCount.
        */
       @java.lang.Override
@@ -849,7 +849,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return minCount_;
       }
       /**
-       * <code>uint32 min_count = 15;</code>
+       * <code>uint32 min_count = 4;</code>
        * @param value The minCount to set.
        * @return This builder for chaining.
        */
@@ -861,7 +861,7 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 min_count = 15;</code>
+       * <code>uint32 min_count = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMinCount() {
@@ -938,9 +938,9 @@ public final class ReliquaryLockAppendPropFilterOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#ReliquaryLockAppendPropFilter.proto\"\214\001" +
       "\n\035ReliquaryLockAppendPropFilter\022\022\n\nequip" +
-      "_type\030\005 \001(\r\022!\n\031required_append_prop_list" +
-      "\030\r \003(\r\022!\n\031optional_append_prop_list\030\016 \003(" +
-      "\r\022\021\n\tmin_count\030\017 \001(\rB\033\n\031emu.grasscutter." +
+      "_type\030\007 \001(\r\022!\n\031required_append_prop_list" +
+      "\030\013 \003(\r\022!\n\031optional_append_prop_list\030\016 \003(" +
+      "\r\022\021\n\tmin_count\030\004 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

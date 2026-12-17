@@ -6,8 +6,8 @@ import "EntityRendererChangedInfo.proto";
 import "ForwardType.proto";
 
 message EvtEntityRenderersChangedNotify {
-  EntityRendererChangedInfo renderer_changed_info = 4;
+  EntityRendererChangedInfo renderer_changed_info = 13;
   bool is_server_cache = 15;
-  ForwardType forward_type = 11;
-  uint32 entity_id = 3;
+  ForwardType forward_type = 6;
+  uint32 entity_id = 4;
 }

@@ -31,27 +31,27 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilityString MCPNIFKDECF = 11;</code>
+     * <code>.AbilityString MCPNIFKDECF = 13;</code>
      * @return Whether the mCPNIFKDECF field is set.
      */
     boolean hasMCPNIFKDECF();
     /**
-     * <code>.AbilityString MCPNIFKDECF = 11;</code>
+     * <code>.AbilityString MCPNIFKDECF = 13;</code>
      * @return The mCPNIFKDECF.
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getMCPNIFKDECF();
     /**
-     * <code>.AbilityString MCPNIFKDECF = 11;</code>
+     * <code>.AbilityString MCPNIFKDECF = 13;</code>
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getMCPNIFKDECFOrBuilder();
 
     /**
-     * <code>.PlayerDieType die_type = 5;</code>
+     * <code>.PlayerDieType die_type = 3;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     int getDieTypeValue();
     /**
-     * <code>.PlayerDieType die_type = 5;</code>
+     * <code>.PlayerDieType die_type = 3;</code>
      * @return The dieType.
      */
     emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType();
@@ -63,7 +63,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
     int getOBOKABMLGHI();
 
     /**
-     * <code>uint32 murderer_entity_id = 20002;</code>
+     * <code>uint32 murderer_entity_id = 2;</code>
      * @return The murdererEntityId.
      */
     int getMurdererEntityId();
@@ -75,23 +75,23 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
     int getAOMDIHGJMNK();
 
     /**
-     * <code>uint32 gadget_id = 4;</code>
+     * <code>uint32 gadget_id = 10;</code>
      * @return Whether the gadgetId field is set.
      */
     boolean hasGadgetId();
     /**
-     * <code>uint32 gadget_id = 4;</code>
+     * <code>uint32 gadget_id = 10;</code>
      * @return The gadgetId.
      */
     int getGadgetId();
 
     /**
-     * <code>uint32 monster_id = 8;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return Whether the monsterId field is set.
      */
     boolean hasMonsterId();
     /**
-     * <code>uint32 monster_id = 8;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return The monsterId.
      */
     int getMonsterId();
@@ -148,8 +148,8 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
     public enum EntityCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      GADGET_ID(4),
-      MONSTER_ID(8),
+      GADGET_ID(10),
+      MONSTER_ID(12),
       ENTITY_NOT_SET(0);
       private final int value;
       private EntityCase(int value) {
@@ -167,8 +167,8 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
 
       public static EntityCase forNumber(int value) {
         switch (value) {
-          case 4: return GADGET_ID;
-          case 8: return MONSTER_ID;
+          case 10: return GADGET_ID;
+          case 12: return MONSTER_ID;
           case 0: return ENTITY_NOT_SET;
           default: return null;
         }
@@ -184,10 +184,10 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
           entityCase_);
     }
 
-    public static final int MCPNIFKDECF_FIELD_NUMBER = 11;
+    public static final int MCPNIFKDECF_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString mCPNIFKDECF_;
     /**
-     * <code>.AbilityString MCPNIFKDECF = 11;</code>
+     * <code>.AbilityString MCPNIFKDECF = 13;</code>
      * @return Whether the mCPNIFKDECF field is set.
      */
     @java.lang.Override
@@ -195,7 +195,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AbilityString MCPNIFKDECF = 11;</code>
+     * <code>.AbilityString MCPNIFKDECF = 13;</code>
      * @return The mCPNIFKDECF.
      */
     @java.lang.Override
@@ -203,24 +203,24 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       return mCPNIFKDECF_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : mCPNIFKDECF_;
     }
     /**
-     * <code>.AbilityString MCPNIFKDECF = 11;</code>
+     * <code>.AbilityString MCPNIFKDECF = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getMCPNIFKDECFOrBuilder() {
       return mCPNIFKDECF_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : mCPNIFKDECF_;
     }
 
-    public static final int DIE_TYPE_FIELD_NUMBER = 5;
+    public static final int DIE_TYPE_FIELD_NUMBER = 3;
     private int dieType_ = 0;
     /**
-     * <code>.PlayerDieType die_type = 5;</code>
+     * <code>.PlayerDieType die_type = 3;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     @java.lang.Override public int getDieTypeValue() {
       return dieType_;
     }
     /**
-     * <code>.PlayerDieType die_type = 5;</code>
+     * <code>.PlayerDieType die_type = 3;</code>
      * @return The dieType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType() {
@@ -239,10 +239,10 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       return oBOKABMLGHI_;
     }
 
-    public static final int MURDERER_ENTITY_ID_FIELD_NUMBER = 20002;
+    public static final int MURDERER_ENTITY_ID_FIELD_NUMBER = 2;
     private int murdererEntityId_ = 0;
     /**
-     * <code>uint32 murderer_entity_id = 20002;</code>
+     * <code>uint32 murderer_entity_id = 2;</code>
      * @return The murdererEntityId.
      */
     @java.lang.Override
@@ -261,43 +261,43 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       return aOMDIHGJMNK_;
     }
 
-    public static final int GADGET_ID_FIELD_NUMBER = 4;
+    public static final int GADGET_ID_FIELD_NUMBER = 10;
     /**
-     * <code>uint32 gadget_id = 4;</code>
+     * <code>uint32 gadget_id = 10;</code>
      * @return Whether the gadgetId field is set.
      */
     @java.lang.Override
     public boolean hasGadgetId() {
-      return entityCase_ == 4;
+      return entityCase_ == 10;
     }
     /**
-     * <code>uint32 gadget_id = 4;</code>
+     * <code>uint32 gadget_id = 10;</code>
      * @return The gadgetId.
      */
     @java.lang.Override
     public int getGadgetId() {
-      if (entityCase_ == 4) {
+      if (entityCase_ == 10) {
         return (java.lang.Integer) entity_;
       }
       return 0;
     }
 
-    public static final int MONSTER_ID_FIELD_NUMBER = 8;
+    public static final int MONSTER_ID_FIELD_NUMBER = 12;
     /**
-     * <code>uint32 monster_id = 8;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return Whether the monsterId field is set.
      */
     @java.lang.Override
     public boolean hasMonsterId() {
-      return entityCase_ == 8;
+      return entityCase_ == 12;
     }
     /**
-     * <code>uint32 monster_id = 8;</code>
+     * <code>uint32 monster_id = 12;</code>
      * @return The monsterId.
      */
     @java.lang.Override
     public int getMonsterId() {
-      if (entityCase_ == 8) {
+      if (entityCase_ == 12) {
         return (java.lang.Integer) entity_;
       }
       return 0;
@@ -317,25 +317,25 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityCase_ == 4) {
-        output.writeUInt32(
-            4, (int)((java.lang.Integer) entity_));
+      if (murdererEntityId_ != 0) {
+        output.writeUInt32(2, murdererEntityId_);
       }
       if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
-        output.writeEnum(5, dieType_);
+        output.writeEnum(3, dieType_);
       }
-      if (entityCase_ == 8) {
+      if (entityCase_ == 10) {
         output.writeUInt32(
-            8, (int)((java.lang.Integer) entity_));
+            10, (int)((java.lang.Integer) entity_));
+      }
+      if (entityCase_ == 12) {
+        output.writeUInt32(
+            12, (int)((java.lang.Integer) entity_));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getMCPNIFKDECF());
+        output.writeMessage(13, getMCPNIFKDECF());
       }
       if (oBOKABMLGHI_ != 0) {
         output.writeUInt32(20001, oBOKABMLGHI_);
-      }
-      if (murdererEntityId_ != 0) {
-        output.writeUInt32(20002, murdererEntityId_);
       }
       if (aOMDIHGJMNK_ != 0) {
         output.writeUInt32(20003, aOMDIHGJMNK_);
@@ -344,31 +344,31 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityCase_ == 4) {
+      if (murdererEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(
-              4, (int)((java.lang.Integer) entity_));
+          .computeUInt32Size(2, murdererEntityId_);
       }
       if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, dieType_);
+          .computeEnumSize(3, dieType_);
       }
-      if (entityCase_ == 8) {
+      if (entityCase_ == 10) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(
-              8, (int)((java.lang.Integer) entity_));
+              10, (int)((java.lang.Integer) entity_));
+      }
+      if (entityCase_ == 12) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(
+              12, (int)((java.lang.Integer) entity_));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getMCPNIFKDECF());
+          .computeMessageSize(13, getMCPNIFKDECF());
       }
       if (oBOKABMLGHI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20001, oBOKABMLGHI_);
-      }
-      if (murdererEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, murdererEntityId_);
       }
       if (aOMDIHGJMNK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -412,11 +412,11 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
           != other.getAOMDIHGJMNK()) return false;
       if (!getEntityCase().equals(other.getEntityCase())) return false;
       switch (entityCase_) {
-        case 4:
+        case 10:
           if (getGadgetId()
               != other.getGadgetId()) return false;
           break;
-        case 8:
+        case 12:
           if (getMonsterId()
               != other.getMonsterId()) return false;
           break;
@@ -447,11 +447,11 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       hash = (37 * hash) + AOMDIHGJMNK_FIELD_NUMBER;
       hash = (53 * hash) + getAOMDIHGJMNK();
       switch (entityCase_) {
-        case 4:
+        case 10:
           hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
           hash = (53 * hash) + getGadgetId();
           break;
-        case 8:
+        case 12:
           hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
           hash = (53 * hash) + getMonsterId();
           break;
@@ -731,38 +731,38 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 32: {
-                entity_ = input.readUInt32();
-                entityCase_ = 4;
+              case 16: {
+                murdererEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 32
-              case 40: {
+              } // case 16
+              case 24: {
                 dieType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 64: {
+              } // case 24
+              case 80: {
                 entity_ = input.readUInt32();
-                entityCase_ = 8;
+                entityCase_ = 10;
                 break;
-              } // case 64
-              case 90: {
+              } // case 80
+              case 96: {
+                entity_ = input.readUInt32();
+                entityCase_ = 12;
+                break;
+              } // case 96
+              case 106: {
                 input.readMessage(
                     internalGetMCPNIFKDECFFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 106
               case 160008: {
                 oBOKABMLGHI_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 160008
-              case 160016: {
-                murdererEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160016
               case 160024: {
                 aOMDIHGJMNK_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -804,14 +804,14 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> mCPNIFKDECFBuilder_;
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        * @return Whether the mCPNIFKDECF field is set.
        */
       public boolean hasMCPNIFKDECF() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        * @return The mCPNIFKDECF.
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getMCPNIFKDECF() {
@@ -822,7 +822,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        */
       public Builder setMCPNIFKDECF(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (mCPNIFKDECFBuilder_ == null) {
@@ -836,7 +836,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        */
       public Builder setMCPNIFKDECF(
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
@@ -850,7 +850,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        */
       public Builder mergeMCPNIFKDECF(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (mCPNIFKDECFBuilder_ == null) {
@@ -871,7 +871,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        */
       public Builder clearMCPNIFKDECF() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -884,7 +884,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getMCPNIFKDECFBuilder() {
         bitField0_ |= 0x00000001;
@@ -892,7 +892,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return internalGetMCPNIFKDECFFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getMCPNIFKDECFOrBuilder() {
         if (mCPNIFKDECFBuilder_ != null) {
@@ -903,7 +903,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.AbilityString MCPNIFKDECF = 11;</code>
+       * <code>.AbilityString MCPNIFKDECF = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
@@ -921,14 +921,14 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
 
       private int dieType_ = 0;
       /**
-       * <code>.PlayerDieType die_type = 5;</code>
+       * <code>.PlayerDieType die_type = 3;</code>
        * @return The enum numeric value on the wire for dieType.
        */
       @java.lang.Override public int getDieTypeValue() {
         return dieType_;
       }
       /**
-       * <code>.PlayerDieType die_type = 5;</code>
+       * <code>.PlayerDieType die_type = 3;</code>
        * @param value The enum numeric value on the wire for dieType to set.
        * @return This builder for chaining.
        */
@@ -939,7 +939,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.PlayerDieType die_type = 5;</code>
+       * <code>.PlayerDieType die_type = 3;</code>
        * @return The dieType.
        */
       @java.lang.Override
@@ -948,7 +948,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PlayerDieType die_type = 5;</code>
+       * <code>.PlayerDieType die_type = 3;</code>
        * @param value The dieType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -961,7 +961,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.PlayerDieType die_type = 5;</code>
+       * <code>.PlayerDieType die_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearDieType() {
@@ -1005,7 +1005,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
 
       private int murdererEntityId_ ;
       /**
-       * <code>uint32 murderer_entity_id = 20002;</code>
+       * <code>uint32 murderer_entity_id = 2;</code>
        * @return The murdererEntityId.
        */
       @java.lang.Override
@@ -1013,7 +1013,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return murdererEntityId_;
       }
       /**
-       * <code>uint32 murderer_entity_id = 20002;</code>
+       * <code>uint32 murderer_entity_id = 2;</code>
        * @param value The murdererEntityId to set.
        * @return This builder for chaining.
        */
@@ -1025,7 +1025,7 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 murderer_entity_id = 20002;</code>
+       * <code>uint32 murderer_entity_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMurdererEntityId() {
@@ -1068,40 +1068,40 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       }
 
       /**
-       * <code>uint32 gadget_id = 4;</code>
+       * <code>uint32 gadget_id = 10;</code>
        * @return Whether the gadgetId field is set.
        */
       public boolean hasGadgetId() {
-        return entityCase_ == 4;
+        return entityCase_ == 10;
       }
       /**
-       * <code>uint32 gadget_id = 4;</code>
+       * <code>uint32 gadget_id = 10;</code>
        * @return The gadgetId.
        */
       public int getGadgetId() {
-        if (entityCase_ == 4) {
+        if (entityCase_ == 10) {
           return (java.lang.Integer) entity_;
         }
         return 0;
       }
       /**
-       * <code>uint32 gadget_id = 4;</code>
+       * <code>uint32 gadget_id = 10;</code>
        * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
       public Builder setGadgetId(int value) {
 
-        entityCase_ = 4;
+        entityCase_ = 10;
         entity_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 4;</code>
+       * <code>uint32 gadget_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
-        if (entityCase_ == 4) {
+        if (entityCase_ == 10) {
           entityCase_ = 0;
           entity_ = null;
           onChanged();
@@ -1110,40 +1110,40 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
       }
 
       /**
-       * <code>uint32 monster_id = 8;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @return Whether the monsterId field is set.
        */
       public boolean hasMonsterId() {
-        return entityCase_ == 8;
+        return entityCase_ == 12;
       }
       /**
-       * <code>uint32 monster_id = 8;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @return The monsterId.
        */
       public int getMonsterId() {
-        if (entityCase_ == 8) {
+        if (entityCase_ == 12) {
           return (java.lang.Integer) entity_;
         }
         return 0;
       }
       /**
-       * <code>uint32 monster_id = 8;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @param value The monsterId to set.
        * @return This builder for chaining.
        */
       public Builder setMonsterId(int value) {
 
-        entityCase_ = 8;
+        entityCase_ = 12;
         entity_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 monster_id = 8;</code>
+       * <code>uint32 monster_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterId() {
-        if (entityCase_ == 8) {
+        if (entityCase_ == 12) {
           entityCase_ = 0;
           entity_ = null;
           onChanged();
@@ -1217,14 +1217,14 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032WorldPlayerDieNotify.proto\032\023AbilityStr" +
-      "ing.proto\032\023PlayerDieType.proto\"\336\001\n\024World" +
-      "PlayerDieNotify\022#\n\013MCPNIFKDECF\030\013 \001(\0132\016.A" +
-      "bilityString\022 \n\010die_type\030\005 \001(\0162\016.PlayerD" +
-      "ieType\022\025\n\013OBOKABMLGHI\030\241\234\001 \001(\r\022\034\n\022murdere" +
-      "r_entity_id\030\242\234\001 \001(\r\022\025\n\013AOMDIHGJMNK\030\243\234\001 \001" +
-      "(\r\022\023\n\tgadget_id\030\004 \001(\rH\000\022\024\n\nmonster_id\030\010 " +
-      "\001(\rH\000B\010\n\006entityB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "ing.proto\032\023PlayerDieType.proto\"\334\001\n\024World" +
+      "PlayerDieNotify\022#\n\013MCPNIFKDECF\030\r \001(\0132\016.A" +
+      "bilityString\022 \n\010die_type\030\003 \001(\0162\016.PlayerD" +
+      "ieType\022\025\n\013OBOKABMLGHI\030\241\234\001 \001(\r\022\032\n\022murdere" +
+      "r_entity_id\030\002 \001(\r\022\025\n\013AOMDIHGJMNK\030\243\234\001 \001(\r" +
+      "\022\023\n\tgadget_id\030\n \001(\rH\000\022\024\n\nmonster_id\030\014 \001(" +
+      "\rH\000B\010\n\006entityB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

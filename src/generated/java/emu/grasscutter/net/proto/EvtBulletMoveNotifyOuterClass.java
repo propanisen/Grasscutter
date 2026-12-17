@@ -31,39 +31,39 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector cur_pos = 3;</code>
+     * <code>.Vector cur_pos = 15;</code>
      * @return Whether the curPos field is set.
      */
     boolean hasCurPos();
     /**
-     * <code>.Vector cur_pos = 3;</code>
+     * <code>.Vector cur_pos = 15;</code>
      * @return The curPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getCurPos();
     /**
-     * <code>.Vector cur_pos = 3;</code>
+     * <code>.Vector cur_pos = 15;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCurPosOrBuilder();
 
     /**
-     * <code>uint32 entity_id = 2;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
 
     /**
-     * <code>bool EOCBPPKDLBH = 14;</code>
+     * <code>bool EOCBPPKDLBH = 5;</code>
      * @return The eOCBPPKDLBH.
      */
     boolean getEOCBPPKDLBH();
@@ -112,10 +112,10 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int CUR_POS_FIELD_NUMBER = 3;
+    public static final int CUR_POS_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector curPos_;
     /**
-     * <code>.Vector cur_pos = 3;</code>
+     * <code>.Vector cur_pos = 15;</code>
      * @return Whether the curPos field is set.
      */
     @java.lang.Override
@@ -123,7 +123,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector cur_pos = 3;</code>
+     * <code>.Vector cur_pos = 15;</code>
      * @return The curPos.
      */
     @java.lang.Override
@@ -131,17 +131,17 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
       return curPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : curPos_;
     }
     /**
-     * <code>.Vector cur_pos = 3;</code>
+     * <code>.Vector cur_pos = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCurPosOrBuilder() {
       return curPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : curPos_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 2;
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 2;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -149,17 +149,17 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
       return entityId_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 15;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 14;
     private int forwardType_ = 0;
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     @java.lang.Override public int getForwardTypeValue() {
       return forwardType_;
     }
     /**
-     * <code>.ForwardType forward_type = 15;</code>
+     * <code>.ForwardType forward_type = 14;</code>
      * @return The forwardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
@@ -167,10 +167,10 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
       return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
-    public static final int EOCBPPKDLBH_FIELD_NUMBER = 14;
+    public static final int EOCBPPKDLBH_FIELD_NUMBER = 5;
     private boolean eOCBPPKDLBH_ = false;
     /**
-     * <code>bool EOCBPPKDLBH = 14;</code>
+     * <code>bool EOCBPPKDLBH = 5;</code>
      * @return The eOCBPPKDLBH.
      */
     @java.lang.Override
@@ -192,37 +192,37 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(2, entityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getCurPos());
-      }
       if (eOCBPPKDLBH_ != false) {
-        output.writeBool(14, eOCBPPKDLBH_);
+        output.writeBool(5, eOCBPPKDLBH_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(10, entityId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(15, forwardType_);
+        output.writeEnum(14, forwardType_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(15, getCurPos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, entityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getCurPos());
-      }
       if (eOCBPPKDLBH_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, eOCBPPKDLBH_);
+          .computeBoolSize(5, eOCBPPKDLBH_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, entityId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, forwardType_);
+          .computeEnumSize(14, forwardType_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getCurPos());
       }
       return size;
     }
@@ -525,28 +525,28 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 40: {
+                eOCBPPKDLBH_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 80: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 26: {
+              } // case 80
+              case 112: {
+                forwardType_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
+              case 122: {
                 input.readMessage(
                     internalGetCurPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
-              case 112: {
-                eOCBPPKDLBH_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
-              case 120: {
-                forwardType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 120
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -568,14 +568,14 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> curPosBuilder_;
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        * @return Whether the curPos field is set.
        */
       public boolean hasCurPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        * @return The curPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getCurPos() {
@@ -586,7 +586,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        */
       public Builder setCurPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (curPosBuilder_ == null) {
@@ -600,7 +600,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        */
       public Builder setCurPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -614,7 +614,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        */
       public Builder mergeCurPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (curPosBuilder_ == null) {
@@ -635,7 +635,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        */
       public Builder clearCurPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -648,7 +648,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getCurPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -656,7 +656,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return internalGetCurPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCurPosOrBuilder() {
         if (curPosBuilder_ != null) {
@@ -667,7 +667,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector cur_pos = 3;</code>
+       * <code>.Vector cur_pos = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -685,7 +685,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 2;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -693,7 +693,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 2;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -705,7 +705,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 entity_id = 2;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -717,14 +717,14 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
 
       private int forwardType_ = 0;
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @return The enum numeric value on the wire for forwardType.
        */
       @java.lang.Override public int getForwardTypeValue() {
         return forwardType_;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @param value The enum numeric value on the wire for forwardType to set.
        * @return This builder for chaining.
        */
@@ -735,7 +735,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @return The forwardType.
        */
       @java.lang.Override
@@ -744,7 +744,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @param value The forwardType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -757,7 +757,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 15;</code>
+       * <code>.ForwardType forward_type = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearForwardType() {
@@ -769,7 +769,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
 
       private boolean eOCBPPKDLBH_ ;
       /**
-       * <code>bool EOCBPPKDLBH = 14;</code>
+       * <code>bool EOCBPPKDLBH = 5;</code>
        * @return The eOCBPPKDLBH.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return eOCBPPKDLBH_;
       }
       /**
-       * <code>bool EOCBPPKDLBH = 14;</code>
+       * <code>bool EOCBPPKDLBH = 5;</code>
        * @param value The eOCBPPKDLBH to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool EOCBPPKDLBH = 14;</code>
+       * <code>bool EOCBPPKDLBH = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearEOCBPPKDLBH() {
@@ -866,9 +866,9 @@ public final class EvtBulletMoveNotifyOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031EvtBulletMoveNotify.proto\032\021ForwardType" +
       ".proto\032\014Vector.proto\"{\n\023EvtBulletMoveNot" +
-      "ify\022\030\n\007cur_pos\030\003 \001(\0132\007.Vector\022\021\n\tentity_" +
-      "id\030\002 \001(\r\022\"\n\014forward_type\030\017 \001(\0162\014.Forward" +
-      "Type\022\023\n\013EOCBPPKDLBH\030\016 \001(\010B\033\n\031emu.grasscu" +
+      "ify\022\030\n\007cur_pos\030\017 \001(\0132\007.Vector\022\021\n\tentity_" +
+      "id\030\n \001(\r\022\"\n\014forward_type\030\016 \001(\0162\014.Forward" +
+      "Type\022\023\n\013EOCBPPKDLBH\030\005 \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

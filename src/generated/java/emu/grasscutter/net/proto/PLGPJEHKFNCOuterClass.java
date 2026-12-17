@@ -31,13 +31,13 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float max_value = 2;</code>
+     * <code>float max_value = 20000;</code>
      * @return The maxValue.
      */
     float getMaxValue();
 
     /**
-     * <code>float DIFPAGLILPF = 1;</code>
+     * <code>float DIFPAGLILPF = 20001;</code>
      * @return The dIFPAGLILPF.
      */
     float getDIFPAGLILPF();
@@ -84,10 +84,10 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PLGPJEHKFNCOuterClass.PLGPJEHKFNC.class, emu.grasscutter.net.proto.PLGPJEHKFNCOuterClass.PLGPJEHKFNC.Builder.class);
     }
 
-    public static final int MAX_VALUE_FIELD_NUMBER = 2;
+    public static final int MAX_VALUE_FIELD_NUMBER = 20000;
     private float maxValue_ = 0F;
     /**
-     * <code>float max_value = 2;</code>
+     * <code>float max_value = 20000;</code>
      * @return The maxValue.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
       return maxValue_;
     }
 
-    public static final int DIFPAGLILPF_FIELD_NUMBER = 1;
+    public static final int DIFPAGLILPF_FIELD_NUMBER = 20001;
     private float dIFPAGLILPF_ = 0F;
     /**
-     * <code>float DIFPAGLILPF = 1;</code>
+     * <code>float DIFPAGLILPF = 20001;</code>
      * @return The dIFPAGLILPF.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (java.lang.Float.floatToRawIntBits(dIFPAGLILPF_) != 0) {
-        output.writeFloat(1, dIFPAGLILPF_);
-      }
       if (java.lang.Float.floatToRawIntBits(maxValue_) != 0) {
-        output.writeFloat(2, maxValue_);
+        output.writeFloat(20000, maxValue_);
+      }
+      if (java.lang.Float.floatToRawIntBits(dIFPAGLILPF_) != 0) {
+        output.writeFloat(20001, dIFPAGLILPF_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (java.lang.Float.floatToRawIntBits(dIFPAGLILPF_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, dIFPAGLILPF_);
-      }
       if (java.lang.Float.floatToRawIntBits(maxValue_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(2, maxValue_);
+          .computeFloatSize(20000, maxValue_);
+      }
+      if (java.lang.Float.floatToRawIntBits(dIFPAGLILPF_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20001, dIFPAGLILPF_);
       }
       return size;
     }
@@ -401,16 +401,16 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 13: {
-                dIFPAGLILPF_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 13
-              case 21: {
+              case 160005: {
                 maxValue_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 21
+              } // case 160005
+              case 160013: {
+                dIFPAGLILPF_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160013
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -430,7 +430,7 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
 
       private float maxValue_ ;
       /**
-       * <code>float max_value = 2;</code>
+       * <code>float max_value = 20000;</code>
        * @return The maxValue.
        */
       @java.lang.Override
@@ -438,7 +438,7 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
         return maxValue_;
       }
       /**
-       * <code>float max_value = 2;</code>
+       * <code>float max_value = 20000;</code>
        * @param value The maxValue to set.
        * @return This builder for chaining.
        */
@@ -450,7 +450,7 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float max_value = 2;</code>
+       * <code>float max_value = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxValue() {
@@ -462,7 +462,7 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
 
       private float dIFPAGLILPF_ ;
       /**
-       * <code>float DIFPAGLILPF = 1;</code>
+       * <code>float DIFPAGLILPF = 20001;</code>
        * @return The dIFPAGLILPF.
        */
       @java.lang.Override
@@ -470,7 +470,7 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
         return dIFPAGLILPF_;
       }
       /**
-       * <code>float DIFPAGLILPF = 1;</code>
+       * <code>float DIFPAGLILPF = 20001;</code>
        * @param value The dIFPAGLILPF to set.
        * @return This builder for chaining.
        */
@@ -482,7 +482,7 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float DIFPAGLILPF = 1;</code>
+       * <code>float DIFPAGLILPF = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDIFPAGLILPF() {
@@ -557,9 +557,9 @@ public final class PLGPJEHKFNCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PLGPJEHKFNC.proto\"5\n\013PLGPJEHKFNC\022\021\n\tma" +
-      "x_value\030\002 \001(\002\022\023\n\013DIFPAGLILPF\030\001 \001(\002B\033\n\031em" +
-      "u.grasscutter.net.protob\006proto3"
+      "\n\021PLGPJEHKFNC.proto\"9\n\013PLGPJEHKFNC\022\023\n\tma" +
+      "x_value\030\240\234\001 \001(\002\022\025\n\013DIFPAGLILPF\030\241\234\001 \001(\002B\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

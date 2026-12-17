@@ -6,6 +6,6 @@ import "_PlatformKey.proto";
 
 message DICLKEBODEC {
   oneof detail {
-    _PlatformKey platform_key = 8;
+    _PlatformKey platform_key = 20000;
   }
 }

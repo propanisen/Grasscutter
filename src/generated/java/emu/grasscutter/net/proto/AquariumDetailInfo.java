@@ -106,25 +106,25 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         int index);
 
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo> 
         getTaskListList();
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo getTaskList(int index);
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     int getTaskListCount();
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfoOrBuilder> 
         getTaskListOrBuilderList();
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfoOrBuilder getTaskListOrBuilder(
         int index);
@@ -188,25 +188,25 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         int index);
 
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getItemCountListList();
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getItemCountList(int index);
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     int getItemCountListCount();
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getItemCountListOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getItemCountListOrBuilder(
         int index);
@@ -259,7 +259,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
     int getFOPBJKEMJPF();
 
     /**
-     * <code>uint32 stage_id = 1;</code>
+     * <code>uint32 stage_id = 10;</code>
      * @return The stageId.
      */
     int getStageId();
@@ -502,18 +502,18 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
       return fKCIFOHLLBM_.get(index);
     }
 
-    public static final int TASK_LIST_FIELD_NUMBER = 12;
+    public static final int TASK_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo> taskList_;
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo> getTaskListList() {
       return taskList_;
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfoOrBuilder> 
@@ -521,21 +521,21 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
       return taskList_;
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public int getTaskListCount() {
       return taskList_.size();
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo getTaskList(int index) {
       return taskList_.get(index);
     }
     /**
-     * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+     * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfoOrBuilder getTaskListOrBuilder(
@@ -644,18 +644,18 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
       return fLPPKAACIAA_.get(index);
     }
 
-    public static final int ITEM_COUNT_LIST_FIELD_NUMBER = 14;
+    public static final int ITEM_COUNT_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> itemCountList_;
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getItemCountListList() {
       return itemCountList_;
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -663,21 +663,21 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
       return itemCountList_;
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public int getItemCountListCount() {
       return itemCountList_.size();
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getItemCountList(int index) {
       return itemCountList_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair item_count_list = 14;</code>
+     * <code>repeated .Uint32Pair item_count_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getItemCountListOrBuilder(
@@ -767,10 +767,10 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
       return fOPBJKEMJPF_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    public static final int STAGE_ID_FIELD_NUMBER = 10;
     private int stageId_ = 0;
     /**
-     * <code>uint32 stage_id = 1;</code>
+     * <code>uint32 stage_id = 10;</code>
      * @return The stageId.
      */
     @java.lang.Override
@@ -892,14 +892,14 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < itemCountList_.size(); i++) {
+        output.writeMessage(1, itemCountList_.get(i));
+      }
       if (stageId_ != 0) {
-        output.writeUInt32(1, stageId_);
+        output.writeUInt32(10, stageId_);
       }
       for (int i = 0; i < taskList_.size(); i++) {
-        output.writeMessage(12, taskList_.get(i));
-      }
-      for (int i = 0; i < itemCountList_.size(); i++) {
-        output.writeMessage(14, itemCountList_.get(i));
+        output.writeMessage(15, taskList_.get(i));
       }
       if (getMDCCIIFACFKList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -986,9 +986,18 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = itemCountList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(itemCountList_.get(i));
+            }
+            size += 1 * count;
+          }
       if (stageId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, stageId_);
+          .computeUInt32Size(10, stageId_);
       }
 
           {
@@ -996,15 +1005,6 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(taskList_.get(i));
-            }
-            size += 1 * count;
-          }
-
-          {
-            final int count = itemCountList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(itemCountList_.get(i));
             }
             size += 1 * count;
           }
@@ -1897,25 +1897,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 8: {
-                stageId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 8
-              case 98: {
-                emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.parser(),
-                        extensionRegistry);
-                if (taskListBuilder_ == null) {
-                  ensureTaskListIsMutable();
-                  taskList_.add(m);
-                } else {
-                  taskListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 98
-              case 114: {
+              case 10: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -1927,7 +1909,25 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
                   itemCountListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 10
+              case 80: {
+                stageId_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 80
+              case 122: {
+                emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.parser(),
+                        extensionRegistry);
+                if (taskListBuilder_ == null) {
+                  ensureTaskListIsMutable();
+                  taskList_.add(m);
+                } else {
+                  taskListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 122
               case 160000: {
                 int v = input.readUInt32();
                 ensureMDCCIIFACFKIsMutable();
@@ -2629,7 +2629,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
           emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfoOrBuilder> taskListBuilder_;
 
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo> getTaskListList() {
         if (taskListBuilder_ == null) {
@@ -2639,7 +2639,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public int getTaskListCount() {
         if (taskListBuilder_ == null) {
@@ -2649,7 +2649,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo getTaskList(int index) {
         if (taskListBuilder_ == null) {
@@ -2659,7 +2659,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder setTaskList(
           int index, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo value) {
@@ -2674,7 +2674,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder setTaskList(
           int index, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder builderForValue) {
@@ -2688,7 +2688,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo value) {
         if (taskListBuilder_ == null) {
@@ -2702,7 +2702,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(
           int index, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo value) {
@@ -2717,7 +2717,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(
           emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder builderForValue) {
@@ -2731,7 +2731,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addTaskList(
           int index, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder builderForValue) {
@@ -2745,7 +2745,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder addAllTaskList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo> values) {
@@ -2760,7 +2760,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder clearTaskList() {
         if (taskListBuilder_ == null) {
@@ -2773,7 +2773,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public Builder removeTaskList(int index) {
         if (taskListBuilder_ == null) {
@@ -2786,14 +2786,14 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder getTaskListBuilder(
           int index) {
         return internalGetTaskListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfoOrBuilder getTaskListOrBuilder(
           int index) {
@@ -2803,7 +2803,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfoOrBuilder> 
            getTaskListOrBuilderList() {
@@ -2814,14 +2814,14 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder addTaskListBuilder() {
         return internalGetTaskListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder addTaskListBuilder(
           int index) {
@@ -2829,7 +2829,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
             index, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingTaskInfo task_list = 12;</code>
+       * <code>repeated ._AquariumDivingTaskInfo task_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder> 
            getTaskListBuilderList() {
@@ -3265,7 +3265,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> itemCountListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getItemCountListList() {
         if (itemCountListBuilder_ == null) {
@@ -3275,7 +3275,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public int getItemCountListCount() {
         if (itemCountListBuilder_ == null) {
@@ -3285,7 +3285,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getItemCountList(int index) {
         if (itemCountListBuilder_ == null) {
@@ -3295,7 +3295,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder setItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -3310,7 +3310,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder setItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -3324,7 +3324,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (itemCountListBuilder_ == null) {
@@ -3338,7 +3338,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -3353,7 +3353,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -3367,7 +3367,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addItemCountList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -3381,7 +3381,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder addAllItemCountList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -3396,7 +3396,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder clearItemCountList() {
         if (itemCountListBuilder_ == null) {
@@ -3409,7 +3409,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public Builder removeItemCountList(int index) {
         if (itemCountListBuilder_ == null) {
@@ -3422,14 +3422,14 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getItemCountListBuilder(
           int index) {
         return internalGetItemCountListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getItemCountListOrBuilder(
           int index) {
@@ -3439,7 +3439,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getItemCountListOrBuilderList() {
@@ -3450,14 +3450,14 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addItemCountListBuilder() {
         return internalGetItemCountListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addItemCountListBuilder(
           int index) {
@@ -3465,7 +3465,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair item_count_list = 14;</code>
+       * <code>repeated .Uint32Pair item_count_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getItemCountListBuilderList() {
@@ -3838,7 +3838,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
 
       private int stageId_ ;
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 stage_id = 10;</code>
        * @return The stageId.
        */
       @java.lang.Override
@@ -3846,7 +3846,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return stageId_;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 stage_id = 10;</code>
        * @param value The stageId to set.
        * @return This builder for chaining.
        */
@@ -3858,7 +3858,7 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 stage_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
@@ -4227,14 +4227,14 @@ public final class AquariumDetailInfo extends com.google.protobuf.GeneratedFile 
       "fo.proto\"\346\004\n\023_AquariumDetailInfo\022\025\n\013MDCC" +
       "IIFACFK\030\240\234\001 \003(\r\022\025\n\013PMJLEBGOILE\030\241\234\001 \003(\r\022\025" +
       "\n\013HFGLFBIEAAM\030\242\234\001 \003(\r\022\"\n\013FKCIFOHLLBM\030\243\234\001" +
-      " \003(\0132\013.Uint32Pair\022+\n\ttask_list\030\014 \003(\0132\030._" +
+      " \003(\0132\013.Uint32Pair\022+\n\ttask_list\030\017 \003(\0132\030._" +
       "AquariumDivingTaskInfo\022\025\n\013OIECMONFHBM\030\244\234" +
       "\001 \003(\r\022\025\n\013GCCOJAGHNKJ\030\245\234\001 \003(\r\022#\n\013FLPPKAAC" +
       "IAA\030\246\234\001 \003(\0132\014.IIOFHFIDENJ\022$\n\017item_count_" +
-      "list\030\016 \003(\0132\013.Uint32Pair\022\025\n\013PAEGHMOCAME\030\247" +
+      "list\030\001 \003(\0132\013.Uint32Pair\022\025\n\013PAEGHMOCAME\030\247" +
       "\234\001 \003(\r\0221\n\013PCJNHLNMKFL\030\250\234\001 \003(\0132\032._Aquariu" +
       "mDivingLevelEvent\022\025\n\013FOPBJKEMJPF\030\251\234\001 \001(\r" +
-      "\022\020\n\010stage_id\030\001 \001(\r\022\025\n\013DGJCEMANOCM\030\252\234\001 \001(" +
+      "\022\020\n\010stage_id\030\n \001(\r\022\025\n\013DGJCEMANOCM\030\252\234\001 \001(" +
       "\r\022\025\n\013JMBAEDIMHFN\030\253\234\001 \001(\r\022\025\n\013AKNKPOEJHBO\030" +
       "\254\234\001 \001(\010\022\025\n\013LABPMPANIDK\030\255\234\001 \001(\010\022\025\n\013OAOKCC" +
       "GGMGB\030\256\234\001 \001(\010\022\025\n\013PHIFBJJBPLK\030\257\234\001 \001(\010\022\025\n\013" +

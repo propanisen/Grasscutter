@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Achievement.proto";
 
 message AchievementUpdateNotify {
-  repeated Achievement achievement_list = 13;
+  repeated Achievement achievement_list = 4;
 }

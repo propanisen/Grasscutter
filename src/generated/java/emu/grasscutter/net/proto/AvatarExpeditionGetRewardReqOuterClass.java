@@ -31,13 +31,13 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_claim_all = 4;</code>
+     * <code>bool _is_claim_all = 20000;</code>
      * @return The isClaimAll.
      */
     boolean getIsClaimAll();
 
     /**
-     * <code>uint64 avatar_guid = 14;</code>
+     * <code>uint64 avatar_guid = 3;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
@@ -84,10 +84,10 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
               emu.grasscutter.net.proto.AvatarExpeditionGetRewardReqOuterClass.AvatarExpeditionGetRewardReq.class, emu.grasscutter.net.proto.AvatarExpeditionGetRewardReqOuterClass.AvatarExpeditionGetRewardReq.Builder.class);
     }
 
-    public static final int _IS_CLAIM_ALL_FIELD_NUMBER = 4;
+    public static final int _IS_CLAIM_ALL_FIELD_NUMBER = 20000;
     private boolean IsClaimAll_ = false;
     /**
-     * <code>bool _is_claim_all = 4;</code>
+     * <code>bool _is_claim_all = 20000;</code>
      * @return The isClaimAll.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
       return IsClaimAll_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 14;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 3;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 14;</code>
+     * <code>uint64 avatar_guid = 3;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (IsClaimAll_ != false) {
-        output.writeBool(4, IsClaimAll_);
-      }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(14, avatarGuid_);
+        output.writeUInt64(3, avatarGuid_);
+      }
+      if (IsClaimAll_ != false) {
+        output.writeBool(20000, IsClaimAll_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (IsClaimAll_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, IsClaimAll_);
-      }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(14, avatarGuid_);
+          .computeUInt64Size(3, avatarGuid_);
+      }
+      if (IsClaimAll_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20000, IsClaimAll_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 32: {
-                IsClaimAll_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
-              case 112: {
+              case 24: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 24
+              case 160000: {
+                IsClaimAll_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
 
       private boolean IsClaimAll_ ;
       /**
-       * <code>bool _is_claim_all = 4;</code>
+       * <code>bool _is_claim_all = 20000;</code>
        * @return The isClaimAll.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
         return IsClaimAll_;
       }
       /**
-       * <code>bool _is_claim_all = 4;</code>
+       * <code>bool _is_claim_all = 20000;</code>
        * @param value The isClaimAll to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>bool _is_claim_all = 4;</code>
+       * <code>bool _is_claim_all = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsClaimAll() {
@@ -460,7 +460,7 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 14;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 14;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 14;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -555,10 +555,10 @@ public final class AvatarExpeditionGetRewardReqOuterClass extends com.google.pro
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\"AvatarExpeditionGetRewardReq.proto\"J\n\034" +
-      "AvatarExpeditionGetRewardReq\022\025\n\r_is_clai" +
-      "m_all\030\004 \001(\010\022\023\n\013avatar_guid\030\016 \001(\004B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\"AvatarExpeditionGetRewardReq.proto\"L\n\034" +
+      "AvatarExpeditionGetRewardReq\022\027\n\r_is_clai" +
+      "m_all\030\240\234\001 \001(\010\022\023\n\013avatar_guid\030\003 \001(\004B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -4,5 +4,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HomeChooseModuleReq {
-  uint32 module_id = 3;
+  uint32 module_id = 9;
 }

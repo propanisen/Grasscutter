@@ -37,7 +37,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
     int getFKNIADPEMCJ();
 
     /**
-     * <code>uint32 group_id = 12;</code>
+     * <code>uint32 group_id = 15;</code>
      * @return The groupId.
      */
     int getGroupId();
@@ -95,10 +95,10 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       return fKNIADPEMCJ_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 12;
+    public static final int GROUP_ID_FIELD_NUMBER = 15;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 12;</code>
+     * <code>uint32 group_id = 15;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -121,7 +121,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (groupId_ != 0) {
-        output.writeUInt32(12, groupId_);
+        output.writeUInt32(15, groupId_);
       }
       if (fKNIADPEMCJ_ != 0) {
         output.writeUInt32(20000, fKNIADPEMCJ_);
@@ -132,7 +132,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, groupId_);
+          .computeUInt32Size(15, groupId_);
       }
       if (fKNIADPEMCJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -397,11 +397,11 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 120: {
                 groupId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 120
               case 160000: {
                 fKNIADPEMCJ_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -458,7 +458,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 12;</code>
+       * <code>uint32 group_id = 15;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 12;</code>
+       * <code>uint32 group_id = 15;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 group_id = 12;</code>
+       * <code>uint32 group_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -554,7 +554,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\022_PlatformKey.proto\"7\n\014_PlatformKey\022\025\n\013" +
-      "FKNIADPEMCJ\030\240\234\001 \001(\r\022\020\n\010group_id\030\014 \001(\rB\033\n" +
+      "FKNIADPEMCJ\030\240\234\001 \001(\r\022\020\n\010group_id\030\017 \001(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

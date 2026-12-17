@@ -31,31 +31,31 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShareCD._ShareCD> 
         getShareCdListList();
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     emu.grasscutter.net.proto.ShareCD._ShareCD getShareCdList(int index);
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     int getShareCdListCount();
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShareCD._ShareCDOrBuilder> 
         getShareCdListOrBuilderList();
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     emu.grasscutter.net.proto.ShareCD._ShareCDOrBuilder getShareCdListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 share_cd_id = 7;</code>
+     * <code>uint32 share_cd_id = 15;</code>
      * @return The shareCdId.
      */
     int getShareCdId();
@@ -103,18 +103,18 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo.class, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo.Builder.class);
     }
 
-    public static final int _SHARE_CD_LIST_FIELD_NUMBER = 12;
+    public static final int _SHARE_CD_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShareCD._ShareCD> ShareCdList_;
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShareCD._ShareCD> getShareCdListList() {
       return ShareCdList_;
     }
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShareCD._ShareCDOrBuilder> 
@@ -122,21 +122,21 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
       return ShareCdList_;
     }
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     @java.lang.Override
     public int getShareCdListCount() {
       return ShareCdList_.size();
     }
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShareCD._ShareCD getShareCdList(int index) {
       return ShareCdList_.get(index);
     }
     /**
-     * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+     * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShareCD._ShareCDOrBuilder getShareCdListOrBuilder(
@@ -144,10 +144,10 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
       return ShareCdList_.get(index);
     }
 
-    public static final int SHARE_CD_ID_FIELD_NUMBER = 7;
+    public static final int SHARE_CD_ID_FIELD_NUMBER = 15;
     private int shareCdId_ = 0;
     /**
-     * <code>uint32 share_cd_id = 7;</code>
+     * <code>uint32 share_cd_id = 15;</code>
      * @return The shareCdId.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (shareCdId_ != 0) {
-        output.writeUInt32(7, shareCdId_);
+        output.writeUInt32(15, shareCdId_);
       }
       for (int i = 0; i < ShareCdList_.size(); i++) {
-        output.writeMessage(12, ShareCdList_.get(i));
+        output.writeMessage(20000, ShareCdList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +181,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (shareCdId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, shareCdId_);
+          .computeUInt32Size(15, shareCdId_);
       }
 
           {
@@ -190,7 +190,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(ShareCdList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -492,12 +492,12 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 120: {
                 shareCdId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 98: {
+              } // case 120
+              case 160002: {
                 emu.grasscutter.net.proto.ShareCD._ShareCD m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShareCD._ShareCD.parser(),
@@ -509,7 +509,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
                   ShareCdListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ShareCD._ShareCD, emu.grasscutter.net.proto.ShareCD._ShareCD.Builder, emu.grasscutter.net.proto.ShareCD._ShareCDOrBuilder> ShareCdListBuilder_;
 
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShareCD._ShareCD> getShareCdListList() {
         if (ShareCdListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public int getShareCdListCount() {
         if (ShareCdListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ShareCD._ShareCD getShareCdList(int index) {
         if (ShareCdListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder setShareCdList(
           int index, emu.grasscutter.net.proto.ShareCD._ShareCD value) {
@@ -585,7 +585,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder setShareCdList(
           int index, emu.grasscutter.net.proto.ShareCD._ShareCD.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder addShareCdList(emu.grasscutter.net.proto.ShareCD._ShareCD value) {
         if (ShareCdListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder addShareCdList(
           int index, emu.grasscutter.net.proto.ShareCD._ShareCD value) {
@@ -628,7 +628,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder addShareCdList(
           emu.grasscutter.net.proto.ShareCD._ShareCD.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder addShareCdList(
           int index, emu.grasscutter.net.proto.ShareCD._ShareCD.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder addAllShareCdList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShareCD._ShareCD> values) {
@@ -671,7 +671,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder clearShareCdList() {
         if (ShareCdListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public Builder removeShareCdList(int index) {
         if (ShareCdListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ShareCD._ShareCD.Builder getShareCdListBuilder(
           int index) {
         return internalGetShareCdListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ShareCD._ShareCDOrBuilder getShareCdListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShareCD._ShareCDOrBuilder> 
            getShareCdListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ShareCD._ShareCD.Builder addShareCdListBuilder() {
         return internalGetShareCdListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShareCD._ShareCD.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.ShareCD._ShareCD.Builder addShareCdListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ShareCD._ShareCD.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ShareCD _share_cd_list = 12;</code>
+       * <code>repeated ._ShareCD _share_cd_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShareCD._ShareCD.Builder> 
            getShareCdListBuilderList() {
@@ -763,7 +763,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
 
       private int shareCdId_ ;
       /**
-       * <code>uint32 share_cd_id = 7;</code>
+       * <code>uint32 share_cd_id = 15;</code>
        * @return The shareCdId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return shareCdId_;
       }
       /**
-       * <code>uint32 share_cd_id = 7;</code>
+       * <code>uint32 share_cd_id = 15;</code>
        * @param value The shareCdId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 share_cd_id = 7;</code>
+       * <code>uint32 share_cd_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearShareCdId() {
@@ -858,10 +858,10 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021ShareCDInfo.proto\032\016_ShareCD.proto\"E\n\013S" +
-      "hareCDInfo\022!\n\016_share_cd_list\030\014 \003(\0132\t._Sh" +
-      "areCD\022\023\n\013share_cd_id\030\007 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n\021ShareCDInfo.proto\032\016_ShareCD.proto\"G\n\013S" +
+      "hareCDInfo\022#\n\016_share_cd_list\030\240\234\001 \003(\0132\t._" +
+      "ShareCD\022\023\n\013share_cd_id\030\017 \001(\rB\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

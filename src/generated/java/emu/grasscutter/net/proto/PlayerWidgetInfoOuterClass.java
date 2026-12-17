@@ -31,25 +31,25 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> 
         getSlotListList();
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData getSlotList(int index);
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     int getSlotListCount();
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder> 
         getSlotListOrBuilderList();
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder getSlotListOrBuilder(
         int index);
@@ -103,18 +103,18 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder.class);
     }
 
-    public static final int SLOT_LIST_FIELD_NUMBER = 2;
+    public static final int SLOT_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> slotList_;
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> getSlotListList() {
       return slotList_;
     }
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder> 
@@ -122,21 +122,21 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
       return slotList_;
     }
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     @java.lang.Override
     public int getSlotListCount() {
       return slotList_.size();
     }
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData getSlotList(int index) {
       return slotList_.get(index);
     }
     /**
-     * <code>repeated .WidgetSlotData slot_list = 2;</code>
+     * <code>repeated .WidgetSlotData slot_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder getSlotListOrBuilder(
@@ -169,16 +169,20 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < slotList_.size(); i++) {
-        output.writeMessage(2, slotList_.get(i));
-      }
       if (uid_ != 0) {
         output.writeUInt32(7, uid_);
+      }
+      for (int i = 0; i < slotList_.size(); i++) {
+        output.writeMessage(9, slotList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (uid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, uid_);
+      }
 
           {
             final int count = slotList_.size();
@@ -188,10 +192,6 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
             }
             size += 1 * count;
           }
-      if (uid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, uid_);
-      }
       return size;
     }
     @java.lang.Override
@@ -492,7 +492,12 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 56: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 74: {
                 emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.parser(),
@@ -504,12 +509,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
                   slotListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 56: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder> slotListBuilder_;
 
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> getSlotListList() {
         if (slotListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public int getSlotListCount() {
         if (slotListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData getSlotList(int index) {
         if (slotListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder setSlotList(
           int index, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData value) {
@@ -585,7 +585,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder setSlotList(
           int index, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder addSlotList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData value) {
         if (slotListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder addSlotList(
           int index, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData value) {
@@ -628,7 +628,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder addSlotList(
           emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder addSlotList(
           int index, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder addAllSlotList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> values) {
@@ -671,7 +671,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder clearSlotList() {
         if (slotListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public Builder removeSlotList(int index) {
         if (slotListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder getSlotListBuilder(
           int index) {
         return internalGetSlotListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder getSlotListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder> 
            getSlotListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder addSlotListBuilder() {
         return internalGetSlotListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder addSlotListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetSlotData slot_list = 2;</code>
+       * <code>repeated .WidgetSlotData slot_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder> 
            getSlotListBuilderList() {
@@ -860,7 +860,7 @@ public final class PlayerWidgetInfoOuterClass extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n\026PlayerWidgetInfo.proto\032\024WidgetSlotData" +
       ".proto\"C\n\020PlayerWidgetInfo\022\"\n\tslot_list\030" +
-      "\002 \003(\0132\017.WidgetSlotData\022\013\n\003uid\030\007 \001(\rB\033\n\031e" +
+      "\t \003(\0132\017.WidgetSlotData\022\013\n\003uid\030\007 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

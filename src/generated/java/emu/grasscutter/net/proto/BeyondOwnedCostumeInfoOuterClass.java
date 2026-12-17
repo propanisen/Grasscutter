@@ -31,19 +31,19 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 costume_id = 11;</code>
+     * <code>uint32 costume_id = 5;</code>
      * @return The costumeId.
      */
     int getCostumeId();
 
     /**
-     * <code>uint32 expire_time = 12;</code>
+     * <code>uint32 expire_time = 15;</code>
      * @return The expireTime.
      */
     int getExpireTime();
 
     /**
-     * <code>uint32 _obtain_time = 13;</code>
+     * <code>uint32 _obtain_time = 2;</code>
      * @return The obtainTime.
      */
     int getObtainTime();
@@ -94,10 +94,10 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class, emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.Builder.class);
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 11;
+    public static final int COSTUME_ID_FIELD_NUMBER = 5;
     private int costumeId_ = 0;
     /**
-     * <code>uint32 costume_id = 11;</code>
+     * <code>uint32 costume_id = 5;</code>
      * @return The costumeId.
      */
     @java.lang.Override
@@ -105,10 +105,10 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
       return costumeId_;
     }
 
-    public static final int EXPIRE_TIME_FIELD_NUMBER = 12;
+    public static final int EXPIRE_TIME_FIELD_NUMBER = 15;
     private int expireTime_ = 0;
     /**
-     * <code>uint32 expire_time = 12;</code>
+     * <code>uint32 expire_time = 15;</code>
      * @return The expireTime.
      */
     @java.lang.Override
@@ -116,10 +116,10 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
       return expireTime_;
     }
 
-    public static final int _OBTAIN_TIME_FIELD_NUMBER = 13;
+    public static final int _OBTAIN_TIME_FIELD_NUMBER = 2;
     private int ObtainTime_ = 0;
     /**
-     * <code>uint32 _obtain_time = 13;</code>
+     * <code>uint32 _obtain_time = 2;</code>
      * @return The obtainTime.
      */
     @java.lang.Override
@@ -141,30 +141,30 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (ObtainTime_ != 0) {
+        output.writeUInt32(2, ObtainTime_);
+      }
       if (costumeId_ != 0) {
-        output.writeUInt32(11, costumeId_);
+        output.writeUInt32(5, costumeId_);
       }
       if (expireTime_ != 0) {
-        output.writeUInt32(12, expireTime_);
-      }
-      if (ObtainTime_ != 0) {
-        output.writeUInt32(13, ObtainTime_);
+        output.writeUInt32(15, expireTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (ObtainTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, ObtainTime_);
+      }
       if (costumeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, costumeId_);
+          .computeUInt32Size(5, costumeId_);
       }
       if (expireTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, expireTime_);
-      }
-      if (ObtainTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, ObtainTime_);
+          .computeUInt32Size(15, expireTime_);
       }
       return size;
     }
@@ -440,21 +440,21 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 88: {
-                costumeId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 88
-              case 96: {
-                expireTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 104: {
+              case 16: {
                 ObtainTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 16
+              case 40: {
+                costumeId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 120: {
+                expireTime_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -474,7 +474,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
 
       private int costumeId_ ;
       /**
-       * <code>uint32 costume_id = 11;</code>
+       * <code>uint32 costume_id = 5;</code>
        * @return The costumeId.
        */
       @java.lang.Override
@@ -482,7 +482,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
         return costumeId_;
       }
       /**
-       * <code>uint32 costume_id = 11;</code>
+       * <code>uint32 costume_id = 5;</code>
        * @param value The costumeId to set.
        * @return This builder for chaining.
        */
@@ -494,7 +494,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 costume_id = 11;</code>
+       * <code>uint32 costume_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
@@ -506,7 +506,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
 
       private int expireTime_ ;
       /**
-       * <code>uint32 expire_time = 12;</code>
+       * <code>uint32 expire_time = 15;</code>
        * @return The expireTime.
        */
       @java.lang.Override
@@ -514,7 +514,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
         return expireTime_;
       }
       /**
-       * <code>uint32 expire_time = 12;</code>
+       * <code>uint32 expire_time = 15;</code>
        * @param value The expireTime to set.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 expire_time = 12;</code>
+       * <code>uint32 expire_time = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpireTime() {
@@ -538,7 +538,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
 
       private int ObtainTime_ ;
       /**
-       * <code>uint32 _obtain_time = 13;</code>
+       * <code>uint32 _obtain_time = 2;</code>
        * @return The obtainTime.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
         return ObtainTime_;
       }
       /**
-       * <code>uint32 _obtain_time = 13;</code>
+       * <code>uint32 _obtain_time = 2;</code>
        * @param value The obtainTime to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 _obtain_time = 13;</code>
+       * <code>uint32 _obtain_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearObtainTime() {
@@ -634,8 +634,8 @@ public final class BeyondOwnedCostumeInfoOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034BeyondOwnedCostumeInfo.proto\"W\n\026Beyond" +
-      "OwnedCostumeInfo\022\022\n\ncostume_id\030\013 \001(\r\022\023\n\013" +
-      "expire_time\030\014 \001(\r\022\024\n\014_obtain_time\030\r \001(\rB" +
+      "OwnedCostumeInfo\022\022\n\ncostume_id\030\005 \001(\r\022\023\n\013" +
+      "expire_time\030\017 \001(\r\022\024\n\014_obtain_time\030\002 \001(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

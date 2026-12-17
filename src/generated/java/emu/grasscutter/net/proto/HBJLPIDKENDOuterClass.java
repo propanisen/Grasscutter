@@ -31,17 +31,17 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+     * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
      * @return Whether the mKKHNCMBLIG field is set.
      */
     boolean hasMKKHNCMBLIG();
     /**
-     * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+     * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
      * @return The mKKHNCMBLIG.
      */
     emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC getMKKHNCMBLIG();
     /**
-     * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+     * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
      */
     emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGACOrBuilder getMKKHNCMBLIGOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int MKKHNCMBLIG_FIELD_NUMBER = 5;
+    public static final int MKKHNCMBLIG_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC mKKHNCMBLIG_;
     /**
-     * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+     * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
      * @return Whether the mKKHNCMBLIG field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+     * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
      * @return The mKKHNCMBLIG.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
       return mKKHNCMBLIG_ == null ? emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC.getDefaultInstance() : mKKHNCMBLIG_;
     }
     /**
-     * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+     * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGACOrBuilder getMKKHNCMBLIGOrBuilder() {
@@ -129,7 +129,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getMKKHNCMBLIG());
+        output.writeMessage(20000, getMKKHNCMBLIG());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getMKKHNCMBLIG());
+          .computeMessageSize(20000, getMKKHNCMBLIG());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 160002: {
                 input.readMessage(
                     internalGetMKKHNCMBLIGFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 42
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC, emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC.Builder, emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGACOrBuilder> mKKHNCMBLIGBuilder_;
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        * @return Whether the mKKHNCMBLIG field is set.
        */
       public boolean hasMKKHNCMBLIG() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        * @return The mKKHNCMBLIG.
        */
       public emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC getMKKHNCMBLIG() {
@@ -453,7 +453,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        */
       public Builder setMKKHNCMBLIG(emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC value) {
         if (mKKHNCMBLIGBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        */
       public Builder setMKKHNCMBLIG(
           emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        */
       public Builder mergeMKKHNCMBLIG(emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC value) {
         if (mKKHNCMBLIGBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        */
       public Builder clearMKKHNCMBLIG() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        */
       public emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC.Builder getMKKHNCMBLIGBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMKKHNCMBLIGFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        */
       public emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGACOrBuilder getMKKHNCMBLIGOrBuilder() {
         if (mKKHNCMBLIGBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.JJAAPEINGAC MKKHNCMBLIG = 5;</code>
+       * <code>.JJAAPEINGAC MKKHNCMBLIG = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC, emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC.Builder, emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGACOrBuilder> 
@@ -615,10 +615,10 @@ public final class HBJLPIDKENDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HBJLPIDKEND.proto\032\021JJAAPEINGAC.proto\"0" +
-      "\n\013HBJLPIDKEND\022!\n\013MKKHNCMBLIG\030\005 \001(\0132\014.JJA" +
-      "APEINGACB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021HBJLPIDKEND.proto\032\021JJAAPEINGAC.proto\"2" +
+      "\n\013HBJLPIDKEND\022#\n\013MKKHNCMBLIG\030\240\234\001 \001(\0132\014.J" +
+      "JAAPEINGACB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

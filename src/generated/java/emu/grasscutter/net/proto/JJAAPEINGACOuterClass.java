@@ -31,71 +31,71 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+     * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
      * @return A list containing the aJJGPPPBOAB.
      */
     java.util.List<java.lang.Integer> getAJJGPPPBOABList();
     /**
-     * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+     * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
      * @return The count of aJJGPPPBOAB.
      */
     int getAJJGPPPBOABCount();
     /**
-     * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+     * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
      * @param index The index of the element to return.
      * @return The aJJGPPPBOAB at the given index.
      */
     int getAJJGPPPBOAB(int index);
 
     /**
-     * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+     * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
      * @return A list containing the eGLADOIBKMG.
      */
     java.util.List<java.lang.Integer> getEGLADOIBKMGList();
     /**
-     * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+     * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
      * @return The count of eGLADOIBKMG.
      */
     int getEGLADOIBKMGCount();
     /**
-     * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+     * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
      * @param index The index of the element to return.
      * @return The eGLADOIBKMG at the given index.
      */
     int getEGLADOIBKMG(int index);
 
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> 
         getMNIGABGNNBKList();
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo getMNIGABGNNBK(int index);
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     int getMNIGABGNNBKCount();
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfoOrBuilder> 
         getMNIGABGNNBKOrBuilderList();
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfoOrBuilder getMNIGABGNNBKOrBuilder(
         int index);
 
     /**
-     * <code>uint32 NMKGLEHEEIN = 3;</code>
+     * <code>uint32 NMKGLEHEEIN = 20003;</code>
      * @return The nMKGLEHEEIN.
      */
     int getNMKGLEHEEIN();
 
     /**
-     * <code>uint32 FHJEAPIGJLG = 12;</code>
+     * <code>uint32 FHJEAPIGJLG = 20004;</code>
      * @return The fHJEAPIGJLG.
      */
     int getFHJEAPIGJLG();
@@ -145,12 +145,12 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC.class, emu.grasscutter.net.proto.JJAAPEINGACOuterClass.JJAAPEINGAC.Builder.class);
     }
 
-    public static final int AJJGPPPBOAB_FIELD_NUMBER = 2;
+    public static final int AJJGPPPBOAB_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList aJJGPPPBOAB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+     * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
      * @return A list containing the aJJGPPPBOAB.
      */
     @java.lang.Override
@@ -159,14 +159,14 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
       return aJJGPPPBOAB_;
     }
     /**
-     * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+     * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
      * @return The count of aJJGPPPBOAB.
      */
     public int getAJJGPPPBOABCount() {
       return aJJGPPPBOAB_.size();
     }
     /**
-     * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+     * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
      * @param index The index of the element to return.
      * @return The aJJGPPPBOAB at the given index.
      */
@@ -175,12 +175,12 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int aJJGPPPBOABMemoizedSerializedSize = -1;
 
-    public static final int EGLADOIBKMG_FIELD_NUMBER = 1;
+    public static final int EGLADOIBKMG_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList eGLADOIBKMG_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+     * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
      * @return A list containing the eGLADOIBKMG.
      */
     @java.lang.Override
@@ -189,14 +189,14 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
       return eGLADOIBKMG_;
     }
     /**
-     * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+     * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
      * @return The count of eGLADOIBKMG.
      */
     public int getEGLADOIBKMGCount() {
       return eGLADOIBKMG_.size();
     }
     /**
-     * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+     * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
      * @param index The index of the element to return.
      * @return The eGLADOIBKMG at the given index.
      */
@@ -205,18 +205,18 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int eGLADOIBKMGMemoizedSerializedSize = -1;
 
-    public static final int MNIGABGNNBK_FIELD_NUMBER = 8;
+    public static final int MNIGABGNNBK_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> mNIGABGNNBK_;
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> getMNIGABGNNBKList() {
       return mNIGABGNNBK_;
     }
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfoOrBuilder> 
@@ -224,21 +224,21 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
       return mNIGABGNNBK_;
     }
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     @java.lang.Override
     public int getMNIGABGNNBKCount() {
       return mNIGABGNNBK_.size();
     }
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo getMNIGABGNNBK(int index) {
       return mNIGABGNNBK_.get(index);
     }
     /**
-     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+     * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfoOrBuilder getMNIGABGNNBKOrBuilder(
@@ -246,10 +246,10 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
       return mNIGABGNNBK_.get(index);
     }
 
-    public static final int NMKGLEHEEIN_FIELD_NUMBER = 3;
+    public static final int NMKGLEHEEIN_FIELD_NUMBER = 20003;
     private int nMKGLEHEEIN_ = 0;
     /**
-     * <code>uint32 NMKGLEHEEIN = 3;</code>
+     * <code>uint32 NMKGLEHEEIN = 20003;</code>
      * @return The nMKGLEHEEIN.
      */
     @java.lang.Override
@@ -257,10 +257,10 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
       return nMKGLEHEEIN_;
     }
 
-    public static final int FHJEAPIGJLG_FIELD_NUMBER = 12;
+    public static final int FHJEAPIGJLG_FIELD_NUMBER = 20004;
     private int fHJEAPIGJLG_ = 0;
     /**
-     * <code>uint32 FHJEAPIGJLG = 12;</code>
+     * <code>uint32 FHJEAPIGJLG = 20004;</code>
      * @return The fHJEAPIGJLG.
      */
     @java.lang.Override
@@ -283,47 +283,33 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getEGLADOIBKMGList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(eGLADOIBKMGMemoizedSerializedSize);
-      }
-      for (int i = 0; i < eGLADOIBKMG_.size(); i++) {
-        output.writeUInt32NoTag(eGLADOIBKMG_.getInt(i));
-      }
       if (getAJJGPPPBOABList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(aJJGPPPBOABMemoizedSerializedSize);
       }
       for (int i = 0; i < aJJGPPPBOAB_.size(); i++) {
         output.writeUInt32NoTag(aJJGPPPBOAB_.getInt(i));
       }
-      if (nMKGLEHEEIN_ != 0) {
-        output.writeUInt32(3, nMKGLEHEEIN_);
+      if (getEGLADOIBKMGList().size() > 0) {
+        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(eGLADOIBKMGMemoizedSerializedSize);
+      }
+      for (int i = 0; i < eGLADOIBKMG_.size(); i++) {
+        output.writeUInt32NoTag(eGLADOIBKMG_.getInt(i));
       }
       for (int i = 0; i < mNIGABGNNBK_.size(); i++) {
-        output.writeMessage(8, mNIGABGNNBK_.get(i));
+        output.writeMessage(20002, mNIGABGNNBK_.get(i));
+      }
+      if (nMKGLEHEEIN_ != 0) {
+        output.writeUInt32(20003, nMKGLEHEEIN_);
       }
       if (fHJEAPIGJLG_ != 0) {
-        output.writeUInt32(12, fHJEAPIGJLG_);
+        output.writeUInt32(20004, fHJEAPIGJLG_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < eGLADOIBKMG_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(eGLADOIBKMG_.getInt(i));
-        }
-        size += dataSize;
-        if (!getEGLADOIBKMGList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        eGLADOIBKMGMemoizedSerializedSize = dataSize;
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < aJJGPPPBOAB_.size(); i++) {
@@ -332,15 +318,25 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getAJJGPPPBOABList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         aJJGPPPBOABMemoizedSerializedSize = dataSize;
       }
-      if (nMKGLEHEEIN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, nMKGLEHEEIN_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < eGLADOIBKMG_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(eGLADOIBKMG_.getInt(i));
+        }
+        size += dataSize;
+        if (!getEGLADOIBKMGList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        eGLADOIBKMGMemoizedSerializedSize = dataSize;
       }
 
           {
@@ -349,11 +345,15 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(mNIGABGNNBK_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
+      if (nMKGLEHEEIN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, nMKGLEHEEIN_);
+      }
       if (fHJEAPIGJLG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, fHJEAPIGJLG_);
+          .computeUInt32Size(20004, fHJEAPIGJLG_);
       }
       return size;
     }
@@ -710,29 +710,13 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                int v = input.readUInt32();
-                ensureEGLADOIBKMGIsMutable();
-                eGLADOIBKMG_.addInt(v);
-                break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureEGLADOIBKMGIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  eGLADOIBKMG_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 16: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureAJJGPPPBOABIsMutable();
                 aJJGPPPBOAB_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAJJGPPPBOABIsMutable();
@@ -741,13 +725,24 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 24: {
-                nMKGLEHEEIN_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureEGLADOIBKMGIsMutable();
+                eGLADOIBKMG_.addInt(v);
                 break;
-              } // case 24
-              case 66: {
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureEGLADOIBKMGIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  eGLADOIBKMG_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160018: {
                 emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.parser(),
@@ -759,12 +754,17 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
                   mNIGABGNNBKBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 96: {
+              } // case 160018
+              case 160024: {
+                nMKGLEHEEIN_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
                 fHJEAPIGJLG_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 96
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -790,7 +790,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+       * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
        * @return A list containing the aJJGPPPBOAB.
        */
       public java.util.List<java.lang.Integer>
@@ -799,14 +799,14 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return aJJGPPPBOAB_;
       }
       /**
-       * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+       * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
        * @return The count of aJJGPPPBOAB.
        */
       public int getAJJGPPPBOABCount() {
         return aJJGPPPBOAB_.size();
       }
       /**
-       * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+       * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
        * @param index The index of the element to return.
        * @return The aJJGPPPBOAB at the given index.
        */
@@ -814,7 +814,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return aJJGPPPBOAB_.getInt(index);
       }
       /**
-       * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+       * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
        * @param index The index to set the value at.
        * @param value The aJJGPPPBOAB to set.
        * @return This builder for chaining.
@@ -829,7 +829,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+       * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
        * @param value The aJJGPPPBOAB to add.
        * @return This builder for chaining.
        */
@@ -842,7 +842,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+       * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
        * @param values The aJJGPPPBOAB to add.
        * @return This builder for chaining.
        */
@@ -856,7 +856,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AJJGPPPBOAB = 2;</code>
+       * <code>repeated uint32 AJJGPPPBOAB = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAJJGPPPBOAB() {
@@ -874,7 +874,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+       * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
        * @return A list containing the eGLADOIBKMG.
        */
       public java.util.List<java.lang.Integer>
@@ -883,14 +883,14 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return eGLADOIBKMG_;
       }
       /**
-       * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+       * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
        * @return The count of eGLADOIBKMG.
        */
       public int getEGLADOIBKMGCount() {
         return eGLADOIBKMG_.size();
       }
       /**
-       * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+       * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
        * @param index The index of the element to return.
        * @return The eGLADOIBKMG at the given index.
        */
@@ -898,7 +898,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return eGLADOIBKMG_.getInt(index);
       }
       /**
-       * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+       * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
        * @param index The index to set the value at.
        * @param value The eGLADOIBKMG to set.
        * @return This builder for chaining.
@@ -913,7 +913,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+       * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
        * @param value The eGLADOIBKMG to add.
        * @return This builder for chaining.
        */
@@ -926,7 +926,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+       * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
        * @param values The eGLADOIBKMG to add.
        * @return This builder for chaining.
        */
@@ -940,7 +940,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EGLADOIBKMG = 1;</code>
+       * <code>repeated uint32 EGLADOIBKMG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEGLADOIBKMG() {
@@ -963,7 +963,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfoOrBuilder> mNIGABGNNBKBuilder_;
 
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> getMNIGABGNNBKList() {
         if (mNIGABGNNBKBuilder_ == null) {
@@ -973,7 +973,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public int getMNIGABGNNBKCount() {
         if (mNIGABGNNBKBuilder_ == null) {
@@ -983,7 +983,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo getMNIGABGNNBK(int index) {
         if (mNIGABGNNBKBuilder_ == null) {
@@ -993,7 +993,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder setMNIGABGNNBK(
           int index, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo value) {
@@ -1008,7 +1008,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder setMNIGABGNNBK(
           int index, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder builderForValue) {
@@ -1022,7 +1022,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder addMNIGABGNNBK(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo value) {
         if (mNIGABGNNBKBuilder_ == null) {
@@ -1036,7 +1036,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder addMNIGABGNNBK(
           int index, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo value) {
@@ -1051,7 +1051,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder addMNIGABGNNBK(
           emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder builderForValue) {
@@ -1065,7 +1065,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder addMNIGABGNNBK(
           int index, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder builderForValue) {
@@ -1079,7 +1079,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder addAllMNIGABGNNBK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> values) {
@@ -1094,7 +1094,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder clearMNIGABGNNBK() {
         if (mNIGABGNNBKBuilder_ == null) {
@@ -1107,7 +1107,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public Builder removeMNIGABGNNBK(int index) {
         if (mNIGABGNNBKBuilder_ == null) {
@@ -1120,14 +1120,14 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder getMNIGABGNNBKBuilder(
           int index) {
         return internalGetMNIGABGNNBKFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfoOrBuilder getMNIGABGNNBKOrBuilder(
           int index) {
@@ -1137,7 +1137,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfoOrBuilder> 
            getMNIGABGNNBKOrBuilderList() {
@@ -1148,14 +1148,14 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder addMNIGABGNNBKBuilder() {
         return internalGetMNIGABGNNBKFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder addMNIGABGNNBKBuilder(
           int index) {
@@ -1163,7 +1163,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 8;</code>
+       * <code>repeated .GCGPlayCardCostInfo MNIGABGNNBK = 20002;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder> 
            getMNIGABGNNBKBuilderList() {
@@ -1186,7 +1186,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nMKGLEHEEIN_ ;
       /**
-       * <code>uint32 NMKGLEHEEIN = 3;</code>
+       * <code>uint32 NMKGLEHEEIN = 20003;</code>
        * @return The nMKGLEHEEIN.
        */
       @java.lang.Override
@@ -1194,7 +1194,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return nMKGLEHEEIN_;
       }
       /**
-       * <code>uint32 NMKGLEHEEIN = 3;</code>
+       * <code>uint32 NMKGLEHEEIN = 20003;</code>
        * @param value The nMKGLEHEEIN to set.
        * @return This builder for chaining.
        */
@@ -1206,7 +1206,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 NMKGLEHEEIN = 3;</code>
+       * <code>uint32 NMKGLEHEEIN = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearNMKGLEHEEIN() {
@@ -1218,7 +1218,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fHJEAPIGJLG_ ;
       /**
-       * <code>uint32 FHJEAPIGJLG = 12;</code>
+       * <code>uint32 FHJEAPIGJLG = 20004;</code>
        * @return The fHJEAPIGJLG.
        */
       @java.lang.Override
@@ -1226,7 +1226,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return fHJEAPIGJLG_;
       }
       /**
-       * <code>uint32 FHJEAPIGJLG = 12;</code>
+       * <code>uint32 FHJEAPIGJLG = 20004;</code>
        * @param value The fHJEAPIGJLG to set.
        * @return This builder for chaining.
        */
@@ -1238,7 +1238,7 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FHJEAPIGJLG = 12;</code>
+       * <code>uint32 FHJEAPIGJLG = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearFHJEAPIGJLG() {
@@ -1314,11 +1314,11 @@ public final class JJAAPEINGACOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021JJAAPEINGAC.proto\032\031GCGPlayCardCostInfo" +
-      ".proto\"\214\001\n\013JJAAPEINGAC\022\023\n\013AJJGPPPBOAB\030\002 " +
-      "\003(\r\022\023\n\013EGLADOIBKMG\030\001 \003(\r\022)\n\013MNIGABGNNBK\030" +
-      "\010 \003(\0132\024.GCGPlayCardCostInfo\022\023\n\013NMKGLEHEE" +
-      "IN\030\003 \001(\r\022\023\n\013FHJEAPIGJLG\030\014 \001(\rB\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      ".proto\"\226\001\n\013JJAAPEINGAC\022\025\n\013AJJGPPPBOAB\030\240\234" +
+      "\001 \003(\r\022\025\n\013EGLADOIBKMG\030\241\234\001 \003(\r\022+\n\013MNIGABGN" +
+      "NBK\030\242\234\001 \003(\0132\024.GCGPlayCardCostInfo\022\025\n\013NMK" +
+      "GLEHEEIN\030\243\234\001 \001(\r\022\025\n\013FHJEAPIGJLG\030\244\234\001 \001(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

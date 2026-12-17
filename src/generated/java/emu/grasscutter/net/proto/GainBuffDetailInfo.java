@@ -31,31 +31,31 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME> 
         getLevelInfoListList();
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME getLevelInfoList(int index);
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIMEOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIMEOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 difficulty = 8;</code>
+     * <code>uint32 difficulty = 11;</code>
      * @return The difficulty.
      */
     int getDifficulty();
@@ -103,18 +103,18 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.GainBuffDetailInfo._GainBuffDetailInfo.class, emu.grasscutter.net.proto.GainBuffDetailInfo._GainBuffDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 5;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME> levelInfoList_;
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIMEOrBuilder> 
@@ -122,21 +122,21 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
       return levelInfoList_;
     }
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+     * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIMEOrBuilder getLevelInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
       return levelInfoList_.get(index);
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 8;
+    public static final int DIFFICULTY_FIELD_NUMBER = 11;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 8;</code>
+     * <code>uint32 difficulty = 11;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(5, levelInfoList_.get(i));
+        output.writeMessage(10, levelInfoList_.get(i));
       }
       if (difficulty_ != 0) {
-        output.writeUInt32(8, difficulty_);
+        output.writeUInt32(11, difficulty_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +190,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
           }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, difficulty_);
+          .computeUInt32Size(11, difficulty_);
       }
       return size;
     }
@@ -492,7 +492,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 82: {
                 emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.parser(),
@@ -504,12 +504,12 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 64: {
+              } // case 82
+              case 88: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
           emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIMEOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME value) {
@@ -585,7 +585,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME value) {
         if (levelInfoListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME value) {
@@ -628,7 +628,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME> values) {
@@ -671,7 +671,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIMEOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIMEOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.getDefaultInstance());
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder addLevelInfoListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
             index, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.getDefaultInstance());
       }
       /**
-       * <code>repeated .HPIBBLDNIME level_info_list = 5;</code>
+       * <code>repeated .HPIBBLDNIME level_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder> 
            getLevelInfoListBuilderList() {
@@ -763,7 +763,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 8;</code>
+       * <code>uint32 difficulty = 11;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 8;</code>
+       * <code>uint32 difficulty = 11;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 difficulty = 8;</code>
+       * <code>uint32 difficulty = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -860,8 +860,8 @@ public final class GainBuffDetailInfo extends com.google.protobuf.GeneratedFile 
     java.lang.String[] descriptorData = {
       "\n\031_GainBuffDetailInfo.proto\032\021HPIBBLDNIME" +
       ".proto\"P\n\023_GainBuffDetailInfo\022%\n\017level_i" +
-      "nfo_list\030\005 \003(\0132\014.HPIBBLDNIME\022\022\n\ndifficul" +
-      "ty\030\010 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "nfo_list\030\n \003(\0132\014.HPIBBLDNIME\022\022\n\ndifficul" +
+      "ty\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

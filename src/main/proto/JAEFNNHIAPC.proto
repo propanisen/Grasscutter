@@ -7,11 +7,11 @@ import "_GameplayRecommendationElementReliquarySetResponse.proto";
 import "_GameplayRecommendationReliquarySetResponse.proto";
 
 message JAEFNNHIAPC {
-  _GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;
-  int32 retcode = 4;
-  repeated GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;
-  uint32 element_type = 6;
-  _GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;
-  uint32 avatar_id = 9;
-  repeated GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;
+  _GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;
+  int32 retcode = 9;
+  repeated GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;
+  uint32 element_type = 14;
+  _GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;
+  uint32 avatar_id = 7;
+  repeated GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;
 }

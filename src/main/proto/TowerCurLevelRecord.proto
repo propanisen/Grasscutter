@@ -5,10 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "TowerTeam.proto";
 
 message TowerCurLevelRecord {
-  repeated TowerTeam tower_team_list = 1;
-  repeated uint32 buff_id_list = 9;
-  uint32 cur_level_index = 3;
-  uint32 cur_floor_id = 8;
-  bool is_empty = 7;
-  bool is_upper_part = 2;
+  repeated TowerTeam tower_team_list = 8;
+  repeated uint32 buff_id_list = 4;
+  uint32 cur_level_index = 9;
+  uint32 cur_floor_id = 12;
+  bool is_empty = 1;
+  bool is_upper_part = 14;
 }

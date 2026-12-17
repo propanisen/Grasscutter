@@ -31,19 +31,19 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param = 14;</code>
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     int getParam();
 
     /**
-     * <code>uint32 content_type = 8;</code>
+     * <code>uint32 content_type = 14;</code>
      * @return The contentType.
      */
     int getContentType();
 
     /**
-     * <code>uint32 add_progress = 6;</code>
+     * <code>uint32 add_progress = 3;</code>
      * @return The addProgress.
      */
     int getAddProgress();
@@ -90,10 +90,10 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.class, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder.class);
     }
 
-    public static final int PARAM_FIELD_NUMBER = 14;
+    public static final int PARAM_FIELD_NUMBER = 8;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 14;</code>
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       return param_;
     }
 
-    public static final int CONTENT_TYPE_FIELD_NUMBER = 8;
+    public static final int CONTENT_TYPE_FIELD_NUMBER = 14;
     private int contentType_ = 0;
     /**
-     * <code>uint32 content_type = 8;</code>
+     * <code>uint32 content_type = 14;</code>
      * @return The contentType.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       return contentType_;
     }
 
-    public static final int ADD_PROGRESS_FIELD_NUMBER = 6;
+    public static final int ADD_PROGRESS_FIELD_NUMBER = 3;
     private int addProgress_ = 0;
     /**
-     * <code>uint32 add_progress = 6;</code>
+     * <code>uint32 add_progress = 3;</code>
      * @return The addProgress.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (addProgress_ != 0) {
-        output.writeUInt32(6, addProgress_);
-      }
-      if (contentType_ != 0) {
-        output.writeUInt32(8, contentType_);
+        output.writeUInt32(3, addProgress_);
       }
       if (param_ != 0) {
-        output.writeUInt32(14, param_);
+        output.writeUInt32(8, param_);
+      }
+      if (contentType_ != 0) {
+        output.writeUInt32(14, contentType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (addProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, addProgress_);
-      }
-      if (contentType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, contentType_);
+          .computeUInt32Size(3, addProgress_);
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, param_);
+          .computeUInt32Size(8, param_);
+      }
+      if (contentType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, contentType_);
       }
       return size;
     }
@@ -432,19 +432,19 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 24: {
                 addProgress_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
+              } // case 24
               case 64: {
-                contentType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                param_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 64
               case 112: {
-                param_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                contentType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 112
               default: {
@@ -466,7 +466,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
 
       private int param_ ;
       /**
-       * <code>uint32 param = 14;</code>
+       * <code>uint32 param = 8;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
         return param_;
       }
       /**
-       * <code>uint32 param = 14;</code>
+       * <code>uint32 param = 8;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 param = 14;</code>
+       * <code>uint32 param = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -498,7 +498,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
 
       private int contentType_ ;
       /**
-       * <code>uint32 content_type = 8;</code>
+       * <code>uint32 content_type = 14;</code>
        * @return The contentType.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
         return contentType_;
       }
       /**
-       * <code>uint32 content_type = 8;</code>
+       * <code>uint32 content_type = 14;</code>
        * @param value The contentType to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 content_type = 8;</code>
+       * <code>uint32 content_type = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearContentType() {
@@ -530,7 +530,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
 
       private int addProgress_ ;
       /**
-       * <code>uint32 add_progress = 6;</code>
+       * <code>uint32 add_progress = 3;</code>
        * @return The addProgress.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
         return addProgress_;
       }
       /**
-       * <code>uint32 add_progress = 6;</code>
+       * <code>uint32 add_progress = 3;</code>
        * @param value The addProgress to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 add_progress = 6;</code>
+       * <code>uint32 add_progress = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAddProgress() {
@@ -626,8 +626,8 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_QuestProgressInfo.proto\"O\n\022_QuestProg" +
-      "ressInfo\022\r\n\005param\030\016 \001(\r\022\024\n\014content_type\030" +
-      "\010 \001(\r\022\024\n\014add_progress\030\006 \001(\rB\033\n\031emu.grass" +
+      "ressInfo\022\r\n\005param\030\010 \001(\r\022\024\n\014content_type\030" +
+      "\016 \001(\r\022\024\n\014add_progress\030\003 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

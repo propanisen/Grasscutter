@@ -31,17 +31,17 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
      * @return A list containing the nKEIGBLMELD.
      */
     java.util.List<java.lang.Integer> getNKEIGBLMELDList();
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
      * @return The count of nKEIGBLMELD.
      */
     int getNKEIGBLMELDCount();
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
      * @param index The index of the element to return.
      * @return The nKEIGBLMELD at the given index.
      */
@@ -65,12 +65,12 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
     int getRewardCityList(int index);
 
     /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType getType();
@@ -120,12 +120,12 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class, emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.Builder.class);
     }
 
-    public static final int NKEIGBLMELD_FIELD_NUMBER = 5;
+    public static final int NKEIGBLMELD_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList nKEIGBLMELD_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
      * @return A list containing the nKEIGBLMELD.
      */
     @java.lang.Override
@@ -134,14 +134,14 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       return nKEIGBLMELD_;
     }
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
      * @return The count of nKEIGBLMELD.
      */
     public int getNKEIGBLMELDCount() {
       return nKEIGBLMELD_.size();
     }
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
      * @param index The index of the element to return.
      * @return The nKEIGBLMELD at the given index.
      */
@@ -180,17 +180,17 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
     }
     private int rewardCityListMemoizedSerializedSize = -1;
 
-    public static final int TYPE_FIELD_NUMBER = 6;
+    public static final int TYPE_FIELD_NUMBER = 10;
     private int type_ = 0;
     /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType getType() {
@@ -213,15 +213,8 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getNKEIGBLMELDList().size() > 0) {
-        output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(nKEIGBLMELDMemoizedSerializedSize);
-      }
-      for (int i = 0; i < nKEIGBLMELD_.size(); i++) {
-        output.writeUInt32NoTag(nKEIGBLMELD_.getInt(i));
-      }
       if (type_ != emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType._CityReputationRewardType_REPUTATION_REWARD_NONE.getNumber()) {
-        output.writeEnum(6, type_);
+        output.writeEnum(10, type_);
       }
       if (getRewardCityListList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -230,27 +223,20 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       for (int i = 0; i < rewardCityList_.size(); i++) {
         output.writeUInt32NoTag(rewardCityList_.getInt(i));
       }
+      if (getNKEIGBLMELDList().size() > 0) {
+        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(nKEIGBLMELDMemoizedSerializedSize);
+      }
+      for (int i = 0; i < nKEIGBLMELD_.size(); i++) {
+        output.writeUInt32NoTag(nKEIGBLMELD_.getInt(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < nKEIGBLMELD_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(nKEIGBLMELD_.getInt(i));
-        }
-        size += dataSize;
-        if (!getNKEIGBLMELDList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        nKEIGBLMELDMemoizedSerializedSize = dataSize;
-      }
       if (type_ != emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType._CityReputationRewardType_REPUTATION_REWARD_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, type_);
+          .computeEnumSize(10, type_);
       }
       {
         int dataSize = 0;
@@ -265,6 +251,20 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
               .computeInt32SizeNoTag(dataSize);
         }
         rewardCityListMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < nKEIGBLMELD_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(nKEIGBLMELD_.getInt(i));
+        }
+        size += dataSize;
+        if (!getNKEIGBLMELDList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        nKEIGBLMELDMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -557,27 +557,11 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 40: {
-                int v = input.readUInt32();
-                ensureNKEIGBLMELDIsMutable();
-                nKEIGBLMELD_.addInt(v);
-                break;
-              } // case 40
-              case 42: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureNKEIGBLMELDIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  nKEIGBLMELD_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 42
-              case 48: {
+              case 80: {
                 type_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
+              } // case 80
               case 160000: {
                 int v = input.readUInt32();
                 ensureRewardCityListIsMutable();
@@ -594,6 +578,22 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
                 input.popLimit(limit);
                 break;
               } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureNKEIGBLMELDIsMutable();
+                nKEIGBLMELD_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureNKEIGBLMELDIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  nKEIGBLMELD_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -619,7 +619,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
        * @return A list containing the nKEIGBLMELD.
        */
       public java.util.List<java.lang.Integer>
@@ -628,14 +628,14 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return nKEIGBLMELD_;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
        * @return The count of nKEIGBLMELD.
        */
       public int getNKEIGBLMELDCount() {
         return nKEIGBLMELD_.size();
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
        * @param index The index of the element to return.
        * @return The nKEIGBLMELD at the given index.
        */
@@ -643,7 +643,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return nKEIGBLMELD_.getInt(index);
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
        * @param index The index to set the value at.
        * @param value The nKEIGBLMELD to set.
        * @return This builder for chaining.
@@ -658,7 +658,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
        * @param value The nKEIGBLMELD to add.
        * @return This builder for chaining.
        */
@@ -671,7 +671,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
        * @param values The nKEIGBLMELD to add.
        * @return This builder for chaining.
        */
@@ -685,7 +685,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 NKEIGBLMELD = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearNKEIGBLMELD() {
@@ -781,14 +781,14 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
 
       private int type_ = 0;
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
@@ -799,7 +799,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -808,7 +808,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return result == null ? emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @param value The type to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -821,7 +821,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -897,11 +897,11 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\037_CityReputationRewardInfo.proto\032\037_City" +
-      "ReputationRewardType.proto\"v\n\031_CityReput" +
-      "ationRewardInfo\022\023\n\013NKEIGBLMELD\030\005 \003(\r\022\032\n\020" +
-      "reward_city_list\030\240\234\001 \003(\r\022(\n\004type\030\006 \001(\0162\032" +
-      "._CityReputationRewardTypeB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "ReputationRewardType.proto\"x\n\031_CityReput" +
+      "ationRewardInfo\022\025\n\013NKEIGBLMELD\030\241\234\001 \003(\r\022\032" +
+      "\n\020reward_city_list\030\240\234\001 \003(\r\022(\n\004type\030\n \001(\016" +
+      "2\032._CityReputationRewardTypeB\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

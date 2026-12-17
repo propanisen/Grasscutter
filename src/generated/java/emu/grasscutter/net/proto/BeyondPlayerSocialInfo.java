@@ -123,11 +123,11 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
 
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     int getGICOCGACHPFCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     boolean containsGICOCGACHPF(
         int key);
@@ -138,18 +138,18 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGICOCGACHPF();
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGICOCGACHPFMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     int getGICOCGACHPFOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     int getGICOCGACHPFOrThrow(
         int key);
@@ -167,29 +167,29 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         getXboxGamertagBytes();
 
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @return A list containing the bJDNNEJJPOL.
      */
     java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList();
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @return The count of bJDNNEJJPOL.
      */
     int getBJDNNEJJPOLCount();
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @param index The index of the element to return.
      * @return The bJDNNEJJPOL at the given index.
      */
     emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getBJDNNEJJPOL(int index);
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
      */
     java.util.List<java.lang.Integer>
     getBJDNNEJJPOLValueList();
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @param index The index of the value to return.
      * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
      */
@@ -223,37 +223,37 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         getSignatureBytes();
 
     /**
-     * <code>uint32 _total_social_value = 9;</code>
+     * <code>uint32 _total_social_value = 20011;</code>
      * @return The totalSocialValue.
      */
     int getTotalSocialValue();
 
     /**
-     * <code>bool JDPDNEDNAIH = 31;</code>
+     * <code>bool JDPDNEDNAIH = 20012;</code>
      * @return The jDPDNEDNAIH.
      */
     boolean getJDPDNEDNAIH();
 
     /**
-     * <code>bool BOGAIKOCHGM = 11;</code>
+     * <code>bool BOGAIKOCHGM = 20013;</code>
      * @return The bOGAIKOCHGM.
      */
     boolean getBOGAIKOCHGM();
 
     /**
-     * <code>bool HEJPKFEHEAP = 28;</code>
+     * <code>bool HEJPKFEHEAP = 20014;</code>
      * @return The hEJPKFEHEAP.
      */
     boolean getHEJPKFEHEAP();
 
     /**
-     * <code>bool LDKHOKLNEBP = 29;</code>
+     * <code>bool LDKHOKLNEBP = 20015;</code>
      * @return The lDKHOKLNEBP.
      */
     boolean getLDKHOKLNEBP();
 
     /**
-     * <code>uint32 _total_achievement_value = 8;</code>
+     * <code>uint32 _total_achievement_value = 20016;</code>
      * @return The totalAchievementValue.
      */
     int getTotalAchievementValue();
@@ -271,7 +271,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     int getBeyondPlayerLevel();
 
     /**
-     * <code>uint32 NPLALIHOLIA = 20;</code>
+     * <code>uint32 NPLALIHOLIA = 20019;</code>
      * @return The nPLALIHOLIA.
      */
     int getNPLALIHOLIA();
@@ -283,13 +283,13 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     boolean getIsAllowStrangerChat();
 
     /**
-     * <code>bool AHMAALKFPOM = 26;</code>
+     * <code>bool AHMAALKFPOM = 20021;</code>
      * @return The aHMAALKFPOM.
      */
     boolean getAHMAALKFPOM();
 
     /**
-     * <code>bool GPNGHCJDONG = 21;</code>
+     * <code>bool GPNGHCJDONG = 20022;</code>
      * @return The gPNGHCJDONG.
      */
     boolean getGPNGHCJDONG();
@@ -313,7 +313,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     int getUid();
 
     /**
-     * <code>uint32 CDPHMHEIJAH = 24;</code>
+     * <code>uint32 CDPHMHEIJAH = 20026;</code>
      * @return The cDPHMHEIJAH.
      */
     int getCDPHMHEIJAH();
@@ -371,7 +371,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 17:
+        case 20006:
           return internalGetGICOCGACHPF();
         default:
           throw new RuntimeException(
@@ -601,7 +601,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
 
-    public static final int GICOCGACHPF_FIELD_NUMBER = 17;
+    public static final int GICOCGACHPF_FIELD_NUMBER = 20006;
     private static final class GICOCGACHPFDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -628,7 +628,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return internalGetGICOCGACHPF().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     @java.lang.Override
     public boolean containsGICOCGACHPF(
@@ -645,14 +645,14 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return getGICOCGACHPFMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getGICOCGACHPFMap() {
       return internalGetGICOCGACHPF().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     @java.lang.Override
     public int getGICOCGACHPFOrDefault(
@@ -664,7 +664,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
      */
     @java.lang.Override
     public int getGICOCGACHPFOrThrow(
@@ -717,7 +717,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int BJDNNEJJPOL_FIELD_NUMBER = 30;
+    public static final int BJDNNEJJPOL_FIELD_NUMBER = 20008;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList bJDNNEJJPOL_ =
         emptyIntList();
@@ -731,7 +731,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
               }
             };
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @return A list containing the bJDNNEJJPOL.
      */
     @java.lang.Override
@@ -740,7 +740,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(bJDNNEJJPOL_, bJDNNEJJPOL_converter_);
     }
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @return The count of bJDNNEJJPOL.
      */
     @java.lang.Override
@@ -748,7 +748,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return bJDNNEJJPOL_.size();
     }
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @param index The index of the element to return.
      * @return The bJDNNEJJPOL at the given index.
      */
@@ -757,7 +757,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return bJDNNEJJPOL_converter_.convert(bJDNNEJJPOL_.getInt(index));
     }
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
      */
     @java.lang.Override
@@ -766,7 +766,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return bJDNNEJJPOL_;
     }
     /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
      * @param index The index of the value to return.
      * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
      */
@@ -841,10 +841,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int _TOTAL_SOCIAL_VALUE_FIELD_NUMBER = 9;
+    public static final int _TOTAL_SOCIAL_VALUE_FIELD_NUMBER = 20011;
     private int TotalSocialValue_ = 0;
     /**
-     * <code>uint32 _total_social_value = 9;</code>
+     * <code>uint32 _total_social_value = 20011;</code>
      * @return The totalSocialValue.
      */
     @java.lang.Override
@@ -852,10 +852,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return TotalSocialValue_;
     }
 
-    public static final int JDPDNEDNAIH_FIELD_NUMBER = 31;
+    public static final int JDPDNEDNAIH_FIELD_NUMBER = 20012;
     private boolean jDPDNEDNAIH_ = false;
     /**
-     * <code>bool JDPDNEDNAIH = 31;</code>
+     * <code>bool JDPDNEDNAIH = 20012;</code>
      * @return The jDPDNEDNAIH.
      */
     @java.lang.Override
@@ -863,10 +863,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return jDPDNEDNAIH_;
     }
 
-    public static final int BOGAIKOCHGM_FIELD_NUMBER = 11;
+    public static final int BOGAIKOCHGM_FIELD_NUMBER = 20013;
     private boolean bOGAIKOCHGM_ = false;
     /**
-     * <code>bool BOGAIKOCHGM = 11;</code>
+     * <code>bool BOGAIKOCHGM = 20013;</code>
      * @return The bOGAIKOCHGM.
      */
     @java.lang.Override
@@ -874,10 +874,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return bOGAIKOCHGM_;
     }
 
-    public static final int HEJPKFEHEAP_FIELD_NUMBER = 28;
+    public static final int HEJPKFEHEAP_FIELD_NUMBER = 20014;
     private boolean hEJPKFEHEAP_ = false;
     /**
-     * <code>bool HEJPKFEHEAP = 28;</code>
+     * <code>bool HEJPKFEHEAP = 20014;</code>
      * @return The hEJPKFEHEAP.
      */
     @java.lang.Override
@@ -885,10 +885,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return hEJPKFEHEAP_;
     }
 
-    public static final int LDKHOKLNEBP_FIELD_NUMBER = 29;
+    public static final int LDKHOKLNEBP_FIELD_NUMBER = 20015;
     private boolean lDKHOKLNEBP_ = false;
     /**
-     * <code>bool LDKHOKLNEBP = 29;</code>
+     * <code>bool LDKHOKLNEBP = 20015;</code>
      * @return The lDKHOKLNEBP.
      */
     @java.lang.Override
@@ -896,10 +896,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return lDKHOKLNEBP_;
     }
 
-    public static final int _TOTAL_ACHIEVEMENT_VALUE_FIELD_NUMBER = 8;
+    public static final int _TOTAL_ACHIEVEMENT_VALUE_FIELD_NUMBER = 20016;
     private int TotalAchievementValue_ = 0;
     /**
-     * <code>uint32 _total_achievement_value = 8;</code>
+     * <code>uint32 _total_achievement_value = 20016;</code>
      * @return The totalAchievementValue.
      */
     @java.lang.Override
@@ -929,10 +929,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return BeyondPlayerLevel_;
     }
 
-    public static final int NPLALIHOLIA_FIELD_NUMBER = 20;
+    public static final int NPLALIHOLIA_FIELD_NUMBER = 20019;
     private int nPLALIHOLIA_ = 0;
     /**
-     * <code>uint32 NPLALIHOLIA = 20;</code>
+     * <code>uint32 NPLALIHOLIA = 20019;</code>
      * @return The nPLALIHOLIA.
      */
     @java.lang.Override
@@ -951,10 +951,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return IsAllowStrangerChat_;
     }
 
-    public static final int AHMAALKFPOM_FIELD_NUMBER = 26;
+    public static final int AHMAALKFPOM_FIELD_NUMBER = 20021;
     private boolean aHMAALKFPOM_ = false;
     /**
-     * <code>bool AHMAALKFPOM = 26;</code>
+     * <code>bool AHMAALKFPOM = 20021;</code>
      * @return The aHMAALKFPOM.
      */
     @java.lang.Override
@@ -962,10 +962,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return aHMAALKFPOM_;
     }
 
-    public static final int GPNGHCJDONG_FIELD_NUMBER = 21;
+    public static final int GPNGHCJDONG_FIELD_NUMBER = 20022;
     private boolean gPNGHCJDONG_ = false;
     /**
-     * <code>bool GPNGHCJDONG = 21;</code>
+     * <code>bool GPNGHCJDONG = 20022;</code>
      * @return The gPNGHCJDONG.
      */
     @java.lang.Override
@@ -1006,10 +1006,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return uid_;
     }
 
-    public static final int CDPHMHEIJAH_FIELD_NUMBER = 24;
+    public static final int CDPHMHEIJAH_FIELD_NUMBER = 20026;
     private int cDPHMHEIJAH_ = 0;
     /**
-     * <code>uint32 CDPHMHEIJAH = 24;</code>
+     * <code>uint32 CDPHMHEIJAH = 20026;</code>
      * @return The cDPHMHEIJAH.
      */
     @java.lang.Override
@@ -1058,17 +1058,8 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(signature_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 5, signature_);
       }
-      if (TotalAchievementValue_ != 0) {
-        output.writeUInt32(8, TotalAchievementValue_);
-      }
-      if (TotalSocialValue_ != 0) {
-        output.writeUInt32(9, TotalSocialValue_);
-      }
       if (platformType_ != 0) {
         output.writeUInt32(10, platformType_);
-      }
-      if (bOGAIKOCHGM_ != false) {
-        output.writeBool(11, bOGAIKOCHGM_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 12, onlineId_);
@@ -1089,23 +1080,11 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       if (TotalFashionValue_ != 0) {
         output.writeUInt32(16, TotalFashionValue_);
       }
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetGICOCGACHPF(),
-          GICOCGACHPFDefaultEntryHolder.defaultEntry,
-          17);
       if (nameCardId_ != 0) {
         output.writeUInt32(18, nameCardId_);
       }
       for (int i = 0; i < BeyondProfileTagList_.size(); i++) {
         output.writeMessage(19, BeyondProfileTagList_.get(i));
-      }
-      if (nPLALIHOLIA_ != 0) {
-        output.writeUInt32(20, nPLALIHOLIA_);
-      }
-      if (gPNGHCJDONG_ != false) {
-        output.writeBool(21, gPNGHCJDONG_);
       }
       if (CreatorLevel_ != 0) {
         output.writeUInt32(22, CreatorLevel_);
@@ -1113,30 +1092,51 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(23, getProfilePicture());
       }
-      if (cDPHMHEIJAH_ != 0) {
-        output.writeUInt32(24, cDPHMHEIJAH_);
-      }
-      if (aHMAALKFPOM_ != false) {
-        output.writeBool(26, aHMAALKFPOM_);
-      }
       if (IsAllowStrangerChat_ != false) {
         output.writeBool(27, IsAllowStrangerChat_);
       }
-      if (hEJPKFEHEAP_ != false) {
-        output.writeBool(28, hEJPKFEHEAP_);
-      }
-      if (lDKHOKLNEBP_ != false) {
-        output.writeBool(29, lDKHOKLNEBP_);
-      }
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetGICOCGACHPF(),
+          GICOCGACHPFDefaultEntryHolder.defaultEntry,
+          20006);
       if (getBJDNNEJJPOLList().size() > 0) {
-        output.writeUInt32NoTag(242);
+        output.writeUInt32NoTag(160066);
         output.writeUInt32NoTag(bJDNNEJJPOLMemoizedSerializedSize);
       }
       for (int i = 0; i < bJDNNEJJPOL_.size(); i++) {
         output.writeEnumNoTag(bJDNNEJJPOL_.getInt(i));
       }
+      if (TotalSocialValue_ != 0) {
+        output.writeUInt32(20011, TotalSocialValue_);
+      }
       if (jDPDNEDNAIH_ != false) {
-        output.writeBool(31, jDPDNEDNAIH_);
+        output.writeBool(20012, jDPDNEDNAIH_);
+      }
+      if (bOGAIKOCHGM_ != false) {
+        output.writeBool(20013, bOGAIKOCHGM_);
+      }
+      if (hEJPKFEHEAP_ != false) {
+        output.writeBool(20014, hEJPKFEHEAP_);
+      }
+      if (lDKHOKLNEBP_ != false) {
+        output.writeBool(20015, lDKHOKLNEBP_);
+      }
+      if (TotalAchievementValue_ != 0) {
+        output.writeUInt32(20016, TotalAchievementValue_);
+      }
+      if (nPLALIHOLIA_ != 0) {
+        output.writeUInt32(20019, nPLALIHOLIA_);
+      }
+      if (aHMAALKFPOM_ != false) {
+        output.writeBool(20021, aHMAALKFPOM_);
+      }
+      if (gPNGHCJDONG_ != false) {
+        output.writeBool(20022, gPNGHCJDONG_);
+      }
+      if (cDPHMHEIJAH_ != 0) {
+        output.writeUInt32(20026, cDPHMHEIJAH_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1160,21 +1160,9 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(signature_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(5, signature_);
       }
-      if (TotalAchievementValue_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, TotalAchievementValue_);
-      }
-      if (TotalSocialValue_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, TotalSocialValue_);
-      }
       if (platformType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, platformType_);
-      }
-      if (bOGAIKOCHGM_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, bOGAIKOCHGM_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(12, onlineId_);
@@ -1203,16 +1191,6 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(16, TotalFashionValue_);
       }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetGICOCGACHPF().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        gICOCGACHPF__ = GICOCGACHPFDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(17, gICOCGACHPF__);
-      }
       if (nameCardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(18, nameCardId_);
@@ -1226,14 +1204,6 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
             }
             size += 2 * count;
           }
-      if (nPLALIHOLIA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20, nPLALIHOLIA_);
-      }
-      if (gPNGHCJDONG_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(21, gPNGHCJDONG_);
-      }
       if (CreatorLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(22, CreatorLevel_);
@@ -1242,25 +1212,19 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(23, getProfilePicture());
       }
-      if (cDPHMHEIJAH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(24, cDPHMHEIJAH_);
-      }
-      if (aHMAALKFPOM_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(26, aHMAALKFPOM_);
-      }
       if (IsAllowStrangerChat_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(27, IsAllowStrangerChat_);
       }
-      if (hEJPKFEHEAP_ != false) {
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetGICOCGACHPF().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        gICOCGACHPF__ = GICOCGACHPFDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(28, hEJPKFEHEAP_);
-      }
-      if (lDKHOKLNEBP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(29, lDKHOKLNEBP_);
+            .computeMessageSize(20006, gICOCGACHPF__);
       }
       {
         int dataSize = 0;
@@ -1269,14 +1233,50 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
             .computeEnumSizeNoTag(bJDNNEJJPOL_.getInt(i));
         }
         size += dataSize;
-        if (!getBJDNNEJJPOLList().isEmpty()) {  size += 2;
+        if (!getBJDNNEJJPOLList().isEmpty()) {  size += 3;
           size += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(dataSize);
         }bJDNNEJJPOLMemoizedSerializedSize = dataSize;
       }
+      if (TotalSocialValue_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20011, TotalSocialValue_);
+      }
       if (jDPDNEDNAIH_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(31, jDPDNEDNAIH_);
+          .computeBoolSize(20012, jDPDNEDNAIH_);
+      }
+      if (bOGAIKOCHGM_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20013, bOGAIKOCHGM_);
+      }
+      if (hEJPKFEHEAP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20014, hEJPKFEHEAP_);
+      }
+      if (lDKHOKLNEBP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20015, lDKHOKLNEBP_);
+      }
+      if (TotalAchievementValue_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20016, TotalAchievementValue_);
+      }
+      if (nPLALIHOLIA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20019, nPLALIHOLIA_);
+      }
+      if (aHMAALKFPOM_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20021, aHMAALKFPOM_);
+      }
+      if (gPNGHCJDONG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20022, gPNGHCJDONG_);
+      }
+      if (cDPHMHEIJAH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20026, cDPHMHEIJAH_);
       }
       return size;
     }
@@ -1562,7 +1562,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 17:
+          case 20006:
             return internalGetGICOCGACHPF();
           default:
             throw new RuntimeException(
@@ -1573,7 +1573,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 17:
+          case 20006:
             return internalGetMutableGICOCGACHPF();
           default:
             throw new RuntimeException(
@@ -1988,26 +1988,11 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000400;
                 break;
               } // case 42
-              case 64: {
-                TotalAchievementValue_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 64
-              case 72: {
-                TotalSocialValue_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 72
               case 80: {
                 platformType_ = input.readUInt32();
                 bitField0_ |= 0x08000000;
                 break;
               } // case 80
-              case 88: {
-                bOGAIKOCHGM_ = input.readBool();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 88
               case 98: {
                 onlineId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
@@ -2044,15 +2029,6 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x01000000;
                 break;
               } // case 128
-              case 138: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                gICOCGACHPF__ = input.readMessage(
-                    GICOCGACHPFDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableGICOCGACHPF().getMutableMap().put(
-                    gICOCGACHPF__.getKey(), gICOCGACHPF__.getValue());
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 138
               case 144: {
                 nameCardId_ = input.readUInt32();
                 bitField0_ |= 0x00800000;
@@ -2071,16 +2047,6 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
                 }
                 break;
               } // case 154
-              case 160: {
-                nPLALIHOLIA_ = input.readUInt32();
-                bitField0_ |= 0x00080000;
-                break;
-              } // case 160
-              case 168: {
-                gPNGHCJDONG_ = input.readBool();
-                bitField0_ |= 0x00400000;
-                break;
-              } // case 168
               case 176: {
                 CreatorLevel_ = input.readUInt32();
                 bitField0_ |= 0x00020000;
@@ -2093,38 +2059,27 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000020;
                 break;
               } // case 186
-              case 192: {
-                cDPHMHEIJAH_ = input.readUInt32();
-                bitField0_ |= 0x04000000;
-                break;
-              } // case 192
-              case 208: {
-                aHMAALKFPOM_ = input.readBool();
-                bitField0_ |= 0x00200000;
-                break;
-              } // case 208
               case 216: {
                 IsAllowStrangerChat_ = input.readBool();
                 bitField0_ |= 0x00100000;
                 break;
               } // case 216
-              case 224: {
-                hEJPKFEHEAP_ = input.readBool();
-                bitField0_ |= 0x00004000;
+              case 160050: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                gICOCGACHPF__ = input.readMessage(
+                    GICOCGACHPFDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableGICOCGACHPF().getMutableMap().put(
+                    gICOCGACHPF__.getKey(), gICOCGACHPF__.getValue());
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 224
-              case 232: {
-                lDKHOKLNEBP_ = input.readBool();
-                bitField0_ |= 0x00008000;
-                break;
-              } // case 232
-              case 240: {
+              } // case 160050
+              case 160064: {
                 int tmpRaw = input.readEnum();
                 ensureBJDNNEJJPOLIsMutable();
                 bJDNNEJJPOL_.addInt(tmpRaw);
                 break;
-              } // case 240
-              case 242: {
+              } // case 160064
+              case 160066: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBJDNNEJJPOLIsMutable();
@@ -2133,12 +2088,57 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 242
-              case 248: {
+              } // case 160066
+              case 160088: {
+                TotalSocialValue_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 160088
+              case 160096: {
                 jDPDNEDNAIH_ = input.readBool();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 248
+              } // case 160096
+              case 160104: {
+                bOGAIKOCHGM_ = input.readBool();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 160104
+              case 160112: {
+                hEJPKFEHEAP_ = input.readBool();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 160112
+              case 160120: {
+                lDKHOKLNEBP_ = input.readBool();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 160120
+              case 160128: {
+                TotalAchievementValue_ = input.readUInt32();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 160128
+              case 160152: {
+                nPLALIHOLIA_ = input.readUInt32();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 160152
+              case 160168: {
+                aHMAALKFPOM_ = input.readBool();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 160168
+              case 160176: {
+                gPNGHCJDONG_ = input.readBool();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 160176
+              case 160208: {
+                cDPHMHEIJAH_ = input.readUInt32();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 160208
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2836,7 +2836,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return internalGetGICOCGACHPF().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
        */
       @java.lang.Override
       public boolean containsGICOCGACHPF(
@@ -2853,14 +2853,14 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return getGICOCGACHPFMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getGICOCGACHPFMap() {
         return internalGetGICOCGACHPF().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
        */
       @java.lang.Override
       public int getGICOCGACHPFOrDefault(
@@ -2872,7 +2872,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
        */
       @java.lang.Override
       public int getGICOCGACHPFOrThrow(
@@ -2892,7 +2892,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
        */
       public Builder removeGICOCGACHPF(
           int key) {
@@ -2911,7 +2911,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return internalGetMutableGICOCGACHPF().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
        */
       public Builder putGICOCGACHPF(
           int key,
@@ -2924,7 +2924,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 20006;</code>
        */
       public Builder putAllGICOCGACHPF(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -3014,7 +3014,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000100;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @return A list containing the bJDNNEJJPOL.
        */
       public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList() {
@@ -3022,14 +3022,14 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
             emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(bJDNNEJJPOL_, bJDNNEJJPOL_converter_);
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @return The count of bJDNNEJJPOL.
        */
       public int getBJDNNEJJPOLCount() {
         return bJDNNEJJPOL_.size();
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param index The index of the element to return.
        * @return The bJDNNEJJPOL at the given index.
        */
@@ -3037,7 +3037,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return bJDNNEJJPOL_converter_.convert(bJDNNEJJPOL_.getInt(index));
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param index The index to set the value at.
        * @param value The bJDNNEJJPOL to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
@@ -3052,7 +3052,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param value The bJDNNEJJPOL to add.
        * @return This builder for chaining.
        */
@@ -3064,7 +3064,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param values The bJDNNEJJPOL to add.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -3079,7 +3079,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearBJDNNEJJPOL() {
@@ -3089,7 +3089,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
        */
       public java.util.List<java.lang.Integer>
@@ -3098,7 +3098,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return bJDNNEJJPOL_;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param index The index of the value to return.
        * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
        */
@@ -3106,7 +3106,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return bJDNNEJJPOL_.getInt(index);
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param index The index to set the value at.
        * @param value The enum numeric value on the wire for bJDNNEJJPOL to set.
        * @return This builder for chaining.
@@ -3119,7 +3119,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param value The enum numeric value on the wire for bJDNNEJJPOL to add.
        * @return This builder for chaining.
        */
@@ -3130,7 +3130,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
+       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 20008;</code>
        * @param values The enum numeric values on the wire for bJDNNEJJPOL to add.
        * @return This builder for chaining.
        */
@@ -3337,7 +3337,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private int TotalSocialValue_ ;
       /**
-       * <code>uint32 _total_social_value = 9;</code>
+       * <code>uint32 _total_social_value = 20011;</code>
        * @return The totalSocialValue.
        */
       @java.lang.Override
@@ -3345,7 +3345,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return TotalSocialValue_;
       }
       /**
-       * <code>uint32 _total_social_value = 9;</code>
+       * <code>uint32 _total_social_value = 20011;</code>
        * @param value The totalSocialValue to set.
        * @return This builder for chaining.
        */
@@ -3357,7 +3357,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 _total_social_value = 9;</code>
+       * <code>uint32 _total_social_value = 20011;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalSocialValue() {
@@ -3369,7 +3369,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private boolean jDPDNEDNAIH_ ;
       /**
-       * <code>bool JDPDNEDNAIH = 31;</code>
+       * <code>bool JDPDNEDNAIH = 20012;</code>
        * @return The jDPDNEDNAIH.
        */
       @java.lang.Override
@@ -3377,7 +3377,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return jDPDNEDNAIH_;
       }
       /**
-       * <code>bool JDPDNEDNAIH = 31;</code>
+       * <code>bool JDPDNEDNAIH = 20012;</code>
        * @param value The jDPDNEDNAIH to set.
        * @return This builder for chaining.
        */
@@ -3389,7 +3389,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool JDPDNEDNAIH = 31;</code>
+       * <code>bool JDPDNEDNAIH = 20012;</code>
        * @return This builder for chaining.
        */
       public Builder clearJDPDNEDNAIH() {
@@ -3401,7 +3401,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private boolean bOGAIKOCHGM_ ;
       /**
-       * <code>bool BOGAIKOCHGM = 11;</code>
+       * <code>bool BOGAIKOCHGM = 20013;</code>
        * @return The bOGAIKOCHGM.
        */
       @java.lang.Override
@@ -3409,7 +3409,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return bOGAIKOCHGM_;
       }
       /**
-       * <code>bool BOGAIKOCHGM = 11;</code>
+       * <code>bool BOGAIKOCHGM = 20013;</code>
        * @param value The bOGAIKOCHGM to set.
        * @return This builder for chaining.
        */
@@ -3421,7 +3421,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool BOGAIKOCHGM = 11;</code>
+       * <code>bool BOGAIKOCHGM = 20013;</code>
        * @return This builder for chaining.
        */
       public Builder clearBOGAIKOCHGM() {
@@ -3433,7 +3433,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private boolean hEJPKFEHEAP_ ;
       /**
-       * <code>bool HEJPKFEHEAP = 28;</code>
+       * <code>bool HEJPKFEHEAP = 20014;</code>
        * @return The hEJPKFEHEAP.
        */
       @java.lang.Override
@@ -3441,7 +3441,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return hEJPKFEHEAP_;
       }
       /**
-       * <code>bool HEJPKFEHEAP = 28;</code>
+       * <code>bool HEJPKFEHEAP = 20014;</code>
        * @param value The hEJPKFEHEAP to set.
        * @return This builder for chaining.
        */
@@ -3453,7 +3453,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool HEJPKFEHEAP = 28;</code>
+       * <code>bool HEJPKFEHEAP = 20014;</code>
        * @return This builder for chaining.
        */
       public Builder clearHEJPKFEHEAP() {
@@ -3465,7 +3465,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private boolean lDKHOKLNEBP_ ;
       /**
-       * <code>bool LDKHOKLNEBP = 29;</code>
+       * <code>bool LDKHOKLNEBP = 20015;</code>
        * @return The lDKHOKLNEBP.
        */
       @java.lang.Override
@@ -3473,7 +3473,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return lDKHOKLNEBP_;
       }
       /**
-       * <code>bool LDKHOKLNEBP = 29;</code>
+       * <code>bool LDKHOKLNEBP = 20015;</code>
        * @param value The lDKHOKLNEBP to set.
        * @return This builder for chaining.
        */
@@ -3485,7 +3485,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool LDKHOKLNEBP = 29;</code>
+       * <code>bool LDKHOKLNEBP = 20015;</code>
        * @return This builder for chaining.
        */
       public Builder clearLDKHOKLNEBP() {
@@ -3497,7 +3497,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private int TotalAchievementValue_ ;
       /**
-       * <code>uint32 _total_achievement_value = 8;</code>
+       * <code>uint32 _total_achievement_value = 20016;</code>
        * @return The totalAchievementValue.
        */
       @java.lang.Override
@@ -3505,7 +3505,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return TotalAchievementValue_;
       }
       /**
-       * <code>uint32 _total_achievement_value = 8;</code>
+       * <code>uint32 _total_achievement_value = 20016;</code>
        * @param value The totalAchievementValue to set.
        * @return This builder for chaining.
        */
@@ -3517,7 +3517,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 _total_achievement_value = 8;</code>
+       * <code>uint32 _total_achievement_value = 20016;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalAchievementValue() {
@@ -3593,7 +3593,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private int nPLALIHOLIA_ ;
       /**
-       * <code>uint32 NPLALIHOLIA = 20;</code>
+       * <code>uint32 NPLALIHOLIA = 20019;</code>
        * @return The nPLALIHOLIA.
        */
       @java.lang.Override
@@ -3601,7 +3601,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return nPLALIHOLIA_;
       }
       /**
-       * <code>uint32 NPLALIHOLIA = 20;</code>
+       * <code>uint32 NPLALIHOLIA = 20019;</code>
        * @param value The nPLALIHOLIA to set.
        * @return This builder for chaining.
        */
@@ -3613,7 +3613,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 NPLALIHOLIA = 20;</code>
+       * <code>uint32 NPLALIHOLIA = 20019;</code>
        * @return This builder for chaining.
        */
       public Builder clearNPLALIHOLIA() {
@@ -3657,7 +3657,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private boolean aHMAALKFPOM_ ;
       /**
-       * <code>bool AHMAALKFPOM = 26;</code>
+       * <code>bool AHMAALKFPOM = 20021;</code>
        * @return The aHMAALKFPOM.
        */
       @java.lang.Override
@@ -3665,7 +3665,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return aHMAALKFPOM_;
       }
       /**
-       * <code>bool AHMAALKFPOM = 26;</code>
+       * <code>bool AHMAALKFPOM = 20021;</code>
        * @param value The aHMAALKFPOM to set.
        * @return This builder for chaining.
        */
@@ -3677,7 +3677,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool AHMAALKFPOM = 26;</code>
+       * <code>bool AHMAALKFPOM = 20021;</code>
        * @return This builder for chaining.
        */
       public Builder clearAHMAALKFPOM() {
@@ -3689,7 +3689,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private boolean gPNGHCJDONG_ ;
       /**
-       * <code>bool GPNGHCJDONG = 21;</code>
+       * <code>bool GPNGHCJDONG = 20022;</code>
        * @return The gPNGHCJDONG.
        */
       @java.lang.Override
@@ -3697,7 +3697,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return gPNGHCJDONG_;
       }
       /**
-       * <code>bool GPNGHCJDONG = 21;</code>
+       * <code>bool GPNGHCJDONG = 20022;</code>
        * @param value The gPNGHCJDONG to set.
        * @return This builder for chaining.
        */
@@ -3709,7 +3709,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool GPNGHCJDONG = 21;</code>
+       * <code>bool GPNGHCJDONG = 20022;</code>
        * @return This builder for chaining.
        */
       public Builder clearGPNGHCJDONG() {
@@ -3817,7 +3817,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private int cDPHMHEIJAH_ ;
       /**
-       * <code>uint32 CDPHMHEIJAH = 24;</code>
+       * <code>uint32 CDPHMHEIJAH = 20026;</code>
        * @return The cDPHMHEIJAH.
        */
       @java.lang.Override
@@ -3825,7 +3825,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return cDPHMHEIJAH_;
       }
       /**
-       * <code>uint32 CDPHMHEIJAH = 24;</code>
+       * <code>uint32 CDPHMHEIJAH = 20026;</code>
        * @param value The cDPHMHEIJAH to set.
        * @return This builder for chaining.
        */
@@ -3837,7 +3837,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 CDPHMHEIJAH = 24;</code>
+       * <code>uint32 CDPHMHEIJAH = 20026;</code>
        * @return This builder for chaining.
        */
       public Builder clearCDPHMHEIJAH() {
@@ -3952,29 +3952,30 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       "\n\035_BeyondPlayerSocialInfo.proto\032\026Feature" +
       "BlockType.proto\032\024ProfilePicture.proto\032\033_" +
       "BeyondProfilePicture.proto\032\027_BeyondProfi" +
-      "leTag.proto\"\337\006\n\027_BeyondPlayerSocialInfo\022" +
+      "leTag.proto\"\367\006\n\027_BeyondPlayerSocialInfo\022" +
       "\r\n\005_xuid\030\017 \001(\t\022\020\n\010nickname\030\004 \001(\t\0224\n\030_bey" +
       "ond_profile_tag_list\030\023 \003(\0132\022._BeyondProf" +
       "ileTag\022\032\n\022blacklist_uid_list\030\016 \003(\r\022\021\n\ton" +
       "line_id\030\014 \001(\t\022(\n\017profile_picture\030\027 \001(\0132\017" +
-      ".ProfilePicture\022>\n\013GICOCGACHPF\030\021 \003(\0132)._" +
-      "BeyondPlayerSocialInfo.GICOCGACHPFEntry\022" +
-      "\026\n\016_xbox_gamertag\030\r \001(\t\022&\n\013BJDNNEJJPOL\030\036" +
-      " \003(\0162\021.FeatureBlockType\0227\n\027_beyond_profi" +
-      "le_picture\030\003 \001(\0132\026._BeyondProfilePicture" +
-      "\022\021\n\tsignature\030\005 \001(\t\022\033\n\023_total_social_val" +
-      "ue\030\t \001(\r\022\023\n\013JDPDNEDNAIH\030\037 \001(\010\022\023\n\013BOGAIKO" +
-      "CHGM\030\013 \001(\010\022\023\n\013HEJPKFEHEAP\030\034 \001(\010\022\023\n\013LDKHO" +
-      "KLNEBP\030\035 \001(\010\022 \n\030_total_achievement_value" +
-      "\030\010 \001(\r\022\026\n\016_creator_level\030\026 \001(\r\022\034\n\024_beyon" +
-      "d_player_level\030\002 \001(\r\022\023\n\013NPLALIHOLIA\030\024 \001(" +
-      "\r\022\037\n\027_is_allow_stranger_chat\030\033 \001(\010\022\023\n\013AH" +
-      "MAALKFPOM\030\032 \001(\010\022\023\n\013GPNGHCJDONG\030\025 \001(\010\022\024\n\014" +
-      "name_card_id\030\022 \001(\r\022\034\n\024_total_fashion_val" +
-      "ue\030\020 \001(\r\022\013\n\003uid\030\001 \001(\r\022\023\n\013CDPHMHEIJAH\030\030 \001" +
-      "(\r\022\025\n\rplatform_type\030\n \001(\r\0322\n\020GICOCGACHPF" +
-      "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      ".ProfilePicture\022@\n\013GICOCGACHPF\030\246\234\001 \003(\0132)" +
+      "._BeyondPlayerSocialInfo.GICOCGACHPFEntr" +
+      "y\022\026\n\016_xbox_gamertag\030\r \001(\t\022(\n\013BJDNNEJJPOL" +
+      "\030\250\234\001 \003(\0162\021.FeatureBlockType\0227\n\027_beyond_p" +
+      "rofile_picture\030\003 \001(\0132\026._BeyondProfilePic" +
+      "ture\022\021\n\tsignature\030\005 \001(\t\022\035\n\023_total_social" +
+      "_value\030\253\234\001 \001(\r\022\025\n\013JDPDNEDNAIH\030\254\234\001 \001(\010\022\025\n" +
+      "\013BOGAIKOCHGM\030\255\234\001 \001(\010\022\025\n\013HEJPKFEHEAP\030\256\234\001 " +
+      "\001(\010\022\025\n\013LDKHOKLNEBP\030\257\234\001 \001(\010\022\"\n\030_total_ach" +
+      "ievement_value\030\260\234\001 \001(\r\022\026\n\016_creator_level" +
+      "\030\026 \001(\r\022\034\n\024_beyond_player_level\030\002 \001(\r\022\025\n\013" +
+      "NPLALIHOLIA\030\263\234\001 \001(\r\022\037\n\027_is_allow_strange" +
+      "r_chat\030\033 \001(\010\022\025\n\013AHMAALKFPOM\030\265\234\001 \001(\010\022\025\n\013G" +
+      "PNGHCJDONG\030\266\234\001 \001(\010\022\024\n\014name_card_id\030\022 \001(\r" +
+      "\022\034\n\024_total_fashion_value\030\020 \001(\r\022\013\n\003uid\030\001 " +
+      "\001(\r\022\025\n\013CDPHMHEIJAH\030\272\234\001 \001(\r\022\025\n\rplatform_t" +
+      "ype\030\n \001(\r\0322\n\020GICOCGACHPFEntry\022\013\n\003key\030\001 \001" +
+      "(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

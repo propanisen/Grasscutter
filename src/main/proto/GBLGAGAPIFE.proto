@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "ILMONMILAFC.proto";
 
 message GBLGAGAPIFE {
-  repeated ILMONMILAFC avatar_list = 4;
+  repeated ILMONMILAFC avatar_list = 20000;
 }

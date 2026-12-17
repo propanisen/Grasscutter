@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "HHEDHCFPEKM.proto";
 
 message EMCDNJLCAEB {
-  HHEDHCFPEKM NGLCFKKJGFJ = 2;
+  HHEDHCFPEKM NGLCFKKJGFJ = 20000;
   string name = 1;
-  HHEDHCFPEKM NNPNDCFIAMA = 3;
+  HHEDHCFPEKM NNPNDCFIAMA = 20001;
 }

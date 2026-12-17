@@ -48,25 +48,25 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
     int getExceededItemTypeList(int index);
 
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
@@ -89,13 +89,13 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
     int getExceededItemList(int index);
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>bool _is_claim_daily_attendance = 6;</code>
+     * <code>bool _is_claim_daily_attendance = 10;</code>
      * @return The isClaimDailyAttendance.
      */
     boolean getIsClaimDailyAttendance();
@@ -175,18 +175,18 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
     }
     private int exceededItemTypeListMemoizedSerializedSize = -1;
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 12;
+    public static final int ITEM_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -194,21 +194,21 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -246,10 +246,10 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
     }
     private int exceededItemListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -257,10 +257,10 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       return retcode_;
     }
 
-    public static final int _IS_CLAIM_DAILY_ATTENDANCE_FIELD_NUMBER = 6;
+    public static final int _IS_CLAIM_DAILY_ATTENDANCE_FIELD_NUMBER = 10;
     private boolean IsClaimDailyAttendance_ = false;
     /**
-     * <code>bool _is_claim_daily_attendance = 6;</code>
+     * <code>bool _is_claim_daily_attendance = 10;</code>
      * @return The isClaimDailyAttendance.
      */
     @java.lang.Override
@@ -284,13 +284,13 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
                         throws java.io.IOException {
       getSerializedSize();
       if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
-      if (IsClaimDailyAttendance_ != false) {
-        output.writeBool(6, IsClaimDailyAttendance_);
+        output.writeInt32(1, retcode_);
       }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(12, itemList_.get(i));
+        output.writeMessage(6, itemList_.get(i));
+      }
+      if (IsClaimDailyAttendance_ != false) {
+        output.writeBool(10, IsClaimDailyAttendance_);
       }
       if (getExceededItemTypeListList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -312,11 +312,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
-      if (IsClaimDailyAttendance_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, IsClaimDailyAttendance_);
+          .computeInt32Size(1, retcode_);
       }
 
           {
@@ -327,6 +323,10 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
             }
             size += 1 * count;
           }
+      if (IsClaimDailyAttendance_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, IsClaimDailyAttendance_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < exceededItemTypeList_.size(); i++) {
@@ -711,17 +711,12 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 24
-              case 48: {
-                IsClaimDailyAttendance_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 48
-              case 98: {
+              } // case 8
+              case 50: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -733,7 +728,12 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 50
+              case 80: {
+                IsClaimDailyAttendance_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 80
               case 160000: {
                 int v = input.readUInt32();
                 ensureExceededItemTypeListIsMutable();
@@ -880,7 +880,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -890,7 +890,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -900,7 +900,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -910,7 +910,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -925,7 +925,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -939,7 +939,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -953,7 +953,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -968,7 +968,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -982,7 +982,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -996,7 +996,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -1011,7 +1011,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -1024,7 +1024,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1037,14 +1037,14 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -1054,7 +1054,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -1065,14 +1065,14 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -1080,7 +1080,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -1187,7 +1187,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1195,7 +1195,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1207,7 +1207,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1219,7 +1219,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
 
       private boolean IsClaimDailyAttendance_ ;
       /**
-       * <code>bool _is_claim_daily_attendance = 6;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @return The isClaimDailyAttendance.
        */
       @java.lang.Override
@@ -1227,7 +1227,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return IsClaimDailyAttendance_;
       }
       /**
-       * <code>bool _is_claim_daily_attendance = 6;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @param value The isClaimDailyAttendance to set.
        * @return This builder for chaining.
        */
@@ -1239,7 +1239,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool _is_claim_daily_attendance = 6;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsClaimDailyAttendance() {
@@ -1317,9 +1317,9 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       "\n\"_TakeDailyTaskScoreRewardRsp.proto\032\017It" +
       "emParam.proto\"\263\001\n\034_TakeDailyTaskScoreRew" +
       "ardRsp\022!\n\027exceeded_item_type_list\030\240\234\001 \003(" +
-      "\r\022\035\n\titem_list\030\014 \003(\0132\n.ItemParam\022\034\n\022exce" +
-      "eded_item_list\030\241\234\001 \003(\r\022\017\n\007retcode\030\003 \001(\005\022" +
-      "\"\n\032_is_claim_daily_attendance\030\006 \001(\010B\033\n\031e" +
+      "\r\022\035\n\titem_list\030\006 \003(\0132\n.ItemParam\022\034\n\022exce" +
+      "eded_item_list\030\241\234\001 \003(\r\022\017\n\007retcode\030\001 \001(\005\022" +
+      "\"\n\032_is_claim_daily_attendance\030\n \001(\010B\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

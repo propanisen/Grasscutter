@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Retcode.proto";
 
 message BackMyWorldRsp {
-  int32 retcode = 14;
+  int32 retcode = 7;
 }

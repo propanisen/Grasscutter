@@ -35,7 +35,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
      * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
      * </pre>
      *
-     * <code>repeated uint32 special_profile_picture_list = 14;</code>
+     * <code>repeated uint32 special_profile_picture_list = 1;</code>
      * @return A list containing the specialProfilePictureList.
      */
     java.util.List<java.lang.Integer> getSpecialProfilePictureListList();
@@ -44,7 +44,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
      * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
      * </pre>
      *
-     * <code>repeated uint32 special_profile_picture_list = 14;</code>
+     * <code>repeated uint32 special_profile_picture_list = 1;</code>
      * @return The count of specialProfilePictureList.
      */
     int getSpecialProfilePictureListCount();
@@ -53,7 +53,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
      * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
      * </pre>
      *
-     * <code>repeated uint32 special_profile_picture_list = 14;</code>
+     * <code>repeated uint32 special_profile_picture_list = 1;</code>
      * @param index The index of the element to return.
      * @return The specialProfilePictureList at the given index.
      */
@@ -77,7 +77,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
     int getUnlockedProfileFrameList(int index);
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -126,7 +126,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.GetProfilePictureDataRspOuterClass.GetProfilePictureDataRsp.class, emu.grasscutter.net.proto.GetProfilePictureDataRspOuterClass.GetProfilePictureDataRsp.Builder.class);
     }
 
-    public static final int SPECIAL_PROFILE_PICTURE_LIST_FIELD_NUMBER = 14;
+    public static final int SPECIAL_PROFILE_PICTURE_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList specialProfilePictureList_ =
         emptyIntList();
@@ -135,7 +135,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
      * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
      * </pre>
      *
-     * <code>repeated uint32 special_profile_picture_list = 14;</code>
+     * <code>repeated uint32 special_profile_picture_list = 1;</code>
      * @return A list containing the specialProfilePictureList.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
      * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
      * </pre>
      *
-     * <code>repeated uint32 special_profile_picture_list = 14;</code>
+     * <code>repeated uint32 special_profile_picture_list = 1;</code>
      * @return The count of specialProfilePictureList.
      */
     public int getSpecialProfilePictureListCount() {
@@ -159,7 +159,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
      * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
      * </pre>
      *
-     * <code>repeated uint32 special_profile_picture_list = 14;</code>
+     * <code>repeated uint32 special_profile_picture_list = 1;</code>
      * @param index The index of the element to return.
      * @return The specialProfilePictureList at the given index.
      */
@@ -198,10 +198,10 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
     }
     private int unlockedProfileFrameListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -224,6 +224,16 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getSpecialProfilePictureListList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(specialProfilePictureListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < specialProfilePictureList_.size(); i++) {
+        output.writeUInt32NoTag(specialProfilePictureList_.getInt(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(4, retcode_);
+      }
       if (getUnlockedProfileFrameListList().size() > 0) {
         output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(unlockedProfileFrameListMemoizedSerializedSize);
@@ -231,38 +241,10 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
       for (int i = 0; i < unlockedProfileFrameList_.size(); i++) {
         output.writeUInt32NoTag(unlockedProfileFrameList_.getInt(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
-      }
-      if (getSpecialProfilePictureListList().size() > 0) {
-        output.writeUInt32NoTag(114);
-        output.writeUInt32NoTag(specialProfilePictureListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < specialProfilePictureList_.size(); i++) {
-        output.writeUInt32NoTag(specialProfilePictureList_.getInt(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < unlockedProfileFrameList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(unlockedProfileFrameList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getUnlockedProfileFrameListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        unlockedProfileFrameListMemoizedSerializedSize = dataSize;
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < specialProfilePictureList_.size(); i++) {
@@ -276,6 +258,24 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
               .computeInt32SizeNoTag(dataSize);
         }
         specialProfilePictureListMemoizedSerializedSize = dataSize;
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, retcode_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < unlockedProfileFrameList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(unlockedProfileFrameList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getUnlockedProfileFrameListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        unlockedProfileFrameListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -569,6 +569,27 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
+              case 8: {
+                int v = input.readUInt32();
+                ensureSpecialProfilePictureListIsMutable();
+                specialProfilePictureList_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureSpecialProfilePictureListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  specialProfilePictureList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 32: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
               case 40: {
                 int v = input.readUInt32();
                 ensureUnlockedProfileFrameListIsMutable();
@@ -585,27 +606,6 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
                 input.popLimit(limit);
                 break;
               } // case 42
-              case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
-              case 112: {
-                int v = input.readUInt32();
-                ensureSpecialProfilePictureListIsMutable();
-                specialProfilePictureList_.addInt(v);
-                break;
-              } // case 112
-              case 114: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureSpecialProfilePictureListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  specialProfilePictureList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -635,7 +635,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
        * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
        * </pre>
        *
-       * <code>repeated uint32 special_profile_picture_list = 14;</code>
+       * <code>repeated uint32 special_profile_picture_list = 1;</code>
        * @return A list containing the specialProfilePictureList.
        */
       public java.util.List<java.lang.Integer>
@@ -648,7 +648,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
        * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
        * </pre>
        *
-       * <code>repeated uint32 special_profile_picture_list = 14;</code>
+       * <code>repeated uint32 special_profile_picture_list = 1;</code>
        * @return The count of specialProfilePictureList.
        */
       public int getSpecialProfilePictureListCount() {
@@ -659,7 +659,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
        * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
        * </pre>
        *
-       * <code>repeated uint32 special_profile_picture_list = 14;</code>
+       * <code>repeated uint32 special_profile_picture_list = 1;</code>
        * @param index The index of the element to return.
        * @return The specialProfilePictureList at the given index.
        */
@@ -671,7 +671,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
        * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
        * </pre>
        *
-       * <code>repeated uint32 special_profile_picture_list = 14;</code>
+       * <code>repeated uint32 special_profile_picture_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The specialProfilePictureList to set.
        * @return This builder for chaining.
@@ -690,7 +690,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
        * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
        * </pre>
        *
-       * <code>repeated uint32 special_profile_picture_list = 14;</code>
+       * <code>repeated uint32 special_profile_picture_list = 1;</code>
        * @param value The specialProfilePictureList to add.
        * @return This builder for chaining.
        */
@@ -707,7 +707,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
        * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
        * </pre>
        *
-       * <code>repeated uint32 special_profile_picture_list = 14;</code>
+       * <code>repeated uint32 special_profile_picture_list = 1;</code>
        * @param values The specialProfilePictureList to add.
        * @return This builder for chaining.
        */
@@ -725,7 +725,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
        * MCKPIBALIIE: the portrait dialog reads HJBPILJAPFM (+0x20) as pictures.
        * </pre>
        *
-       * <code>repeated uint32 special_profile_picture_list = 14;</code>
+       * <code>repeated uint32 special_profile_picture_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSpecialProfilePictureList() {
@@ -821,7 +821,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -829,7 +829,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -841,7 +841,7 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -918,8 +918,8 @@ public final class GetProfilePictureDataRspOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036GetProfilePictureDataRsp.proto\"v\n\030GetP" +
       "rofilePictureDataRsp\022$\n\034special_profile_" +
-      "picture_list\030\016 \003(\r\022#\n\033unlocked_profile_f" +
-      "rame_list\030\005 \003(\r\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu." +
+      "picture_list\030\001 \003(\r\022#\n\033unlocked_profile_f" +
+      "rame_list\030\005 \003(\r\022\017\n\007retcode\030\004 \001(\005B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

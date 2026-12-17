@@ -31,30 +31,30 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 INLHDNOJOMN = 2;</code>
+     * <code>uint32 INLHDNOJOMN = 15;</code>
      * @return The iNLHDNOJOMN.
      */
     int getINLHDNOJOMN();
 
     /**
-     * <code>repeated uint32 affix_list = 11;</code>
+     * <code>repeated uint32 affix_list = 5;</code>
      * @return A list containing the affixList.
      */
     java.util.List<java.lang.Integer> getAffixListList();
     /**
-     * <code>repeated uint32 affix_list = 11;</code>
+     * <code>repeated uint32 affix_list = 5;</code>
      * @return The count of affixList.
      */
     int getAffixListCount();
     /**
-     * <code>repeated uint32 affix_list = 11;</code>
+     * <code>repeated uint32 affix_list = 5;</code>
      * @param index The index of the element to return.
      * @return The affixList at the given index.
      */
     int getAffixList(int index);
 
     /**
-     * <code>uint32 equip_type = 14;</code>
+     * <code>uint32 equip_type = 7;</code>
      * @return The equipType.
      */
     int getEquipType();
@@ -102,10 +102,10 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.DKBOEFJCLBPOuterClass.DKBOEFJCLBP.class, emu.grasscutter.net.proto.DKBOEFJCLBPOuterClass.DKBOEFJCLBP.Builder.class);
     }
 
-    public static final int INLHDNOJOMN_FIELD_NUMBER = 2;
+    public static final int INLHDNOJOMN_FIELD_NUMBER = 15;
     private int iNLHDNOJOMN_ = 0;
     /**
-     * <code>uint32 INLHDNOJOMN = 2;</code>
+     * <code>uint32 INLHDNOJOMN = 15;</code>
      * @return The iNLHDNOJOMN.
      */
     @java.lang.Override
@@ -113,12 +113,12 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
       return iNLHDNOJOMN_;
     }
 
-    public static final int AFFIX_LIST_FIELD_NUMBER = 11;
+    public static final int AFFIX_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList affixList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 affix_list = 11;</code>
+     * <code>repeated uint32 affix_list = 5;</code>
      * @return A list containing the affixList.
      */
     @java.lang.Override
@@ -127,14 +127,14 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
       return affixList_;
     }
     /**
-     * <code>repeated uint32 affix_list = 11;</code>
+     * <code>repeated uint32 affix_list = 5;</code>
      * @return The count of affixList.
      */
     public int getAffixListCount() {
       return affixList_.size();
     }
     /**
-     * <code>repeated uint32 affix_list = 11;</code>
+     * <code>repeated uint32 affix_list = 5;</code>
      * @param index The index of the element to return.
      * @return The affixList at the given index.
      */
@@ -143,10 +143,10 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int affixListMemoizedSerializedSize = -1;
 
-    public static final int EQUIP_TYPE_FIELD_NUMBER = 14;
+    public static final int EQUIP_TYPE_FIELD_NUMBER = 7;
     private int equipType_ = 0;
     /**
-     * <code>uint32 equip_type = 14;</code>
+     * <code>uint32 equip_type = 7;</code>
      * @return The equipType.
      */
     @java.lang.Override
@@ -169,27 +169,23 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (iNLHDNOJOMN_ != 0) {
-        output.writeUInt32(2, iNLHDNOJOMN_);
-      }
       if (getAffixListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(affixListMemoizedSerializedSize);
       }
       for (int i = 0; i < affixList_.size(); i++) {
         output.writeUInt32NoTag(affixList_.getInt(i));
       }
       if (equipType_ != 0) {
-        output.writeUInt32(14, equipType_);
+        output.writeUInt32(7, equipType_);
+      }
+      if (iNLHDNOJOMN_ != 0) {
+        output.writeUInt32(15, iNLHDNOJOMN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iNLHDNOJOMN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, iNLHDNOJOMN_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < affixList_.size(); i++) {
@@ -206,7 +202,11 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (equipType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, equipType_);
+          .computeUInt32Size(7, equipType_);
+      }
+      if (iNLHDNOJOMN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, iNLHDNOJOMN_);
       }
       return size;
     }
@@ -489,18 +489,13 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                iNLHDNOJOMN_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 88: {
+              case 40: {
                 int v = input.readUInt32();
                 ensureAffixListIsMutable();
                 affixList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 40
+              case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAffixListIsMutable();
@@ -509,12 +504,17 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
-              case 112: {
+              } // case 42
+              case 56: {
                 equipType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 56
+              case 120: {
+                iNLHDNOJOMN_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -534,7 +534,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iNLHDNOJOMN_ ;
       /**
-       * <code>uint32 INLHDNOJOMN = 2;</code>
+       * <code>uint32 INLHDNOJOMN = 15;</code>
        * @return The iNLHDNOJOMN.
        */
       @java.lang.Override
@@ -542,7 +542,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return iNLHDNOJOMN_;
       }
       /**
-       * <code>uint32 INLHDNOJOMN = 2;</code>
+       * <code>uint32 INLHDNOJOMN = 15;</code>
        * @param value The iNLHDNOJOMN to set.
        * @return This builder for chaining.
        */
@@ -554,7 +554,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 INLHDNOJOMN = 2;</code>
+       * <code>uint32 INLHDNOJOMN = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearINLHDNOJOMN() {
@@ -572,7 +572,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 affix_list = 11;</code>
+       * <code>repeated uint32 affix_list = 5;</code>
        * @return A list containing the affixList.
        */
       public java.util.List<java.lang.Integer>
@@ -581,14 +581,14 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return affixList_;
       }
       /**
-       * <code>repeated uint32 affix_list = 11;</code>
+       * <code>repeated uint32 affix_list = 5;</code>
        * @return The count of affixList.
        */
       public int getAffixListCount() {
         return affixList_.size();
       }
       /**
-       * <code>repeated uint32 affix_list = 11;</code>
+       * <code>repeated uint32 affix_list = 5;</code>
        * @param index The index of the element to return.
        * @return The affixList at the given index.
        */
@@ -596,7 +596,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return affixList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 affix_list = 11;</code>
+       * <code>repeated uint32 affix_list = 5;</code>
        * @param index The index to set the value at.
        * @param value The affixList to set.
        * @return This builder for chaining.
@@ -611,7 +611,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 11;</code>
+       * <code>repeated uint32 affix_list = 5;</code>
        * @param value The affixList to add.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 11;</code>
+       * <code>repeated uint32 affix_list = 5;</code>
        * @param values The affixList to add.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 11;</code>
+       * <code>repeated uint32 affix_list = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
@@ -650,7 +650,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int equipType_ ;
       /**
-       * <code>uint32 equip_type = 14;</code>
+       * <code>uint32 equip_type = 7;</code>
        * @return The equipType.
        */
       @java.lang.Override
@@ -658,7 +658,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return equipType_;
       }
       /**
-       * <code>uint32 equip_type = 14;</code>
+       * <code>uint32 equip_type = 7;</code>
        * @param value The equipType to set.
        * @return This builder for chaining.
        */
@@ -670,7 +670,7 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 equip_type = 14;</code>
+       * <code>uint32 equip_type = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipType() {
@@ -746,8 +746,8 @@ public final class DKBOEFJCLBPOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021DKBOEFJCLBP.proto\"J\n\013DKBOEFJCLBP\022\023\n\013IN" +
-      "LHDNOJOMN\030\002 \001(\r\022\022\n\naffix_list\030\013 \003(\r\022\022\n\ne" +
-      "quip_type\030\016 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "LHDNOJOMN\030\017 \001(\r\022\022\n\naffix_list\030\005 \003(\r\022\022\n\ne" +
+      "quip_type\030\007 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

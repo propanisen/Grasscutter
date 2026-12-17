@@ -31,31 +31,31 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP> 
         getLevelInfoListList();
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP getLevelInfoList(int index);
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGPOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGPOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>bool MIPKLFHBMFK = 15;</code>
+     * <code>bool MIPKLFHBMFK = 20001;</code>
      * @return The mIPKLFHBMFK.
      */
     boolean getMIPKLFHBMFK();
@@ -103,18 +103,18 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LPDPPPHCNLAOuterClass.LPDPPPHCNLA.class, emu.grasscutter.net.proto.LPDPPPHCNLAOuterClass.LPDPPPHCNLA.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP> levelInfoList_;
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGPOrBuilder> 
@@ -122,21 +122,21 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_;
     }
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+     * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGPOrBuilder getLevelInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_.get(index);
     }
 
-    public static final int MIPKLFHBMFK_FIELD_NUMBER = 15;
+    public static final int MIPKLFHBMFK_FIELD_NUMBER = 20001;
     private boolean mIPKLFHBMFK_ = false;
     /**
-     * <code>bool MIPKLFHBMFK = 15;</code>
+     * <code>bool MIPKLFHBMFK = 20001;</code>
      * @return The mIPKLFHBMFK.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(1, levelInfoList_.get(i));
+        output.writeMessage(20000, levelInfoList_.get(i));
       }
       if (mIPKLFHBMFK_ != false) {
-        output.writeBool(15, mIPKLFHBMFK_);
+        output.writeBool(20001, mIPKLFHBMFK_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -186,11 +186,11 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(levelInfoList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       if (mIPKLFHBMFK_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, mIPKLFHBMFK_);
+          .computeBoolSize(20001, mIPKLFHBMFK_);
       }
       return size;
     }
@@ -493,7 +493,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.parser(),
@@ -505,12 +505,12 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 120: {
+              } // case 160002
+              case 160008: {
                 mIPKLFHBMFK_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +541,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP, emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder, emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGPOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -551,7 +551,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -561,7 +561,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -571,7 +571,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP value) {
@@ -586,7 +586,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder builderForValue) {
@@ -600,7 +600,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP value) {
         if (levelInfoListBuilder_ == null) {
@@ -614,7 +614,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP value) {
@@ -629,7 +629,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder builderForValue) {
@@ -643,7 +643,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder builderForValue) {
@@ -657,7 +657,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP> values) {
@@ -672,7 +672,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -685,7 +685,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -698,14 +698,14 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGPOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -715,7 +715,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGPOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -726,14 +726,14 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.getDefaultInstance());
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder addLevelInfoListBuilder(
           int index) {
@@ -741,7 +741,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.getDefaultInstance());
       }
       /**
-       * <code>repeated .EAPNMDHADGP level_info_list = 1;</code>
+       * <code>repeated .EAPNMDHADGP level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EAPNMDHADGPOuterClass.EAPNMDHADGP.Builder> 
            getLevelInfoListBuilderList() {
@@ -764,7 +764,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean mIPKLFHBMFK_ ;
       /**
-       * <code>bool MIPKLFHBMFK = 15;</code>
+       * <code>bool MIPKLFHBMFK = 20001;</code>
        * @return The mIPKLFHBMFK.
        */
       @java.lang.Override
@@ -772,7 +772,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return mIPKLFHBMFK_;
       }
       /**
-       * <code>bool MIPKLFHBMFK = 15;</code>
+       * <code>bool MIPKLFHBMFK = 20001;</code>
        * @param value The mIPKLFHBMFK to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool MIPKLFHBMFK = 15;</code>
+       * <code>bool MIPKLFHBMFK = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMIPKLFHBMFK() {
@@ -859,10 +859,10 @@ public final class LPDPPPHCNLAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LPDPPPHCNLA.proto\032\021EAPNMDHADGP.proto\"I" +
-      "\n\013LPDPPPHCNLA\022%\n\017level_info_list\030\001 \003(\0132\014" +
-      ".EAPNMDHADGP\022\023\n\013MIPKLFHBMFK\030\017 \001(\010B\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n\021LPDPPPHCNLA.proto\032\021EAPNMDHADGP.proto\"M" +
+      "\n\013LPDPPPHCNLA\022\'\n\017level_info_list\030\240\234\001 \003(\013" +
+      "2\014.EAPNMDHADGP\022\025\n\013MIPKLFHBMFK\030\241\234\001 \001(\010B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

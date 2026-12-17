@@ -31,17 +31,17 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+     * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
      * @return Whether the cNLCIBODPKN field is set.
      */
     boolean hasCNLCIBODPKN();
     /**
-     * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+     * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
      * @return The cNLCIBODPKN.
      */
     emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG getCNLCIBODPKN();
     /**
-     * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+     * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
      */
     emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLGOrBuilder getCNLCIBODPKNOrBuilder();
   }
@@ -92,10 +92,10 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int CNLCIBODPKN_FIELD_NUMBER = 3;
+    public static final int CNLCIBODPKN_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG cNLCIBODPKN_;
     /**
-     * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+     * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
      * @return Whether the cNLCIBODPKN field is set.
      */
     @java.lang.Override
@@ -103,7 +103,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+     * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
      * @return The cNLCIBODPKN.
      */
     @java.lang.Override
@@ -111,7 +111,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
       return cNLCIBODPKN_ == null ? emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG.getDefaultInstance() : cNLCIBODPKN_;
     }
     /**
-     * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+     * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLGOrBuilder getCNLCIBODPKNOrBuilder() {
@@ -133,7 +133,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getCNLCIBODPKN());
+        output.writeMessage(1, getCNLCIBODPKN());
       }
       getUnknownFields().writeTo(output);
     }
@@ -141,7 +141,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getCNLCIBODPKN());
+          .computeMessageSize(1, getCNLCIBODPKN());
       }
       return size;
     }
@@ -415,13 +415,13 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 10: {
                 input.readMessage(
                     internalGetCNLCIBODPKNFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -443,14 +443,14 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG, emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG.Builder, emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLGOrBuilder> cNLCIBODPKNBuilder_;
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        * @return Whether the cNLCIBODPKN field is set.
        */
       public boolean hasCNLCIBODPKN() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        * @return The cNLCIBODPKN.
        */
       public emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG getCNLCIBODPKN() {
@@ -461,7 +461,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        */
       public Builder setCNLCIBODPKN(emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG value) {
         if (cNLCIBODPKNBuilder_ == null) {
@@ -475,7 +475,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        */
       public Builder setCNLCIBODPKN(
           emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG.Builder builderForValue) {
@@ -489,7 +489,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        */
       public Builder mergeCNLCIBODPKN(emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG value) {
         if (cNLCIBODPKNBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        */
       public Builder clearCNLCIBODPKN() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -523,7 +523,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        */
       public emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG.Builder getCNLCIBODPKNBuilder() {
         bitField0_ |= 0x00000001;
@@ -531,7 +531,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetCNLCIBODPKNFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        */
       public emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLGOrBuilder getCNLCIBODPKNOrBuilder() {
         if (cNLCIBODPKNBuilder_ != null) {
@@ -542,7 +542,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HKBHMENCKLG CNLCIBODPKN = 3;</code>
+       * <code>.HKBHMENCKLG CNLCIBODPKN = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG, emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLG.Builder, emu.grasscutter.net.proto.HKBHMENCKLGOuterClass.HKBHMENCKLGOrBuilder> 
@@ -624,7 +624,7 @@ public final class LFPJDBOHNNFOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021LFPJDBOHNNF.proto\032\021HKBHMENCKLG.proto\"0" +
-      "\n\013LFPJDBOHNNF\022!\n\013CNLCIBODPKN\030\003 \001(\0132\014.HKB" +
+      "\n\013LFPJDBOHNNF\022!\n\013CNLCIBODPKN\030\001 \001(\0132\014.HKB" +
       "HMENCKLGB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };

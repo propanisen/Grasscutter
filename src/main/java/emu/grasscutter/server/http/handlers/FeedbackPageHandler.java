@@ -20,7 +20,7 @@ public final class FeedbackPageHandler implements Router {
             <head>
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width, initial-scale=1">
-            <title>Grasscutter 7.2.0</title>
+            <title>Grasscutter 7.3.0</title>
             <style>
               html, body { margin: 0; height: 100%; }
               body {
@@ -46,7 +46,7 @@ public final class FeedbackPageHandler implements Router {
             <body>
             <main>
               <h1>Thank you for playing!</h1>
-              <p>This server runs <b>Grasscutter 7.2.0</b>, which is free and open source.</p>
+              <p>This server runs <b>Grasscutter 7.3.0</b>, which is free and open source.</p>
               <p>To report a problem or suggest something, open this address in a browser on your
                  computer or phone:</p>
               <div class="address">PROJECT/issues</div>

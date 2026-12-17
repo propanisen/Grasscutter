@@ -31,13 +31,13 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool GADNPJHGAEG = 6;</code>
+     * <code>bool GADNPJHGAEG = 20000;</code>
      * @return The gADNPJHGAEG.
      */
     boolean getGADNPJHGAEG();
 
     /**
-     * <code>uint32 LHNODHIMIFH = 3;</code>
+     * <code>uint32 LHNODHIMIFH = 20001;</code>
      * @return The lHNODHIMIFH.
      */
     int getLHNODHIMIFH();
@@ -84,10 +84,10 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.KANFGENDGJNOuterClass.KANFGENDGJN.class, emu.grasscutter.net.proto.KANFGENDGJNOuterClass.KANFGENDGJN.Builder.class);
     }
 
-    public static final int GADNPJHGAEG_FIELD_NUMBER = 6;
+    public static final int GADNPJHGAEG_FIELD_NUMBER = 20000;
     private boolean gADNPJHGAEG_ = false;
     /**
-     * <code>bool GADNPJHGAEG = 6;</code>
+     * <code>bool GADNPJHGAEG = 20000;</code>
      * @return The gADNPJHGAEG.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
       return gADNPJHGAEG_;
     }
 
-    public static final int LHNODHIMIFH_FIELD_NUMBER = 3;
+    public static final int LHNODHIMIFH_FIELD_NUMBER = 20001;
     private int lHNODHIMIFH_ = 0;
     /**
-     * <code>uint32 LHNODHIMIFH = 3;</code>
+     * <code>uint32 LHNODHIMIFH = 20001;</code>
      * @return The lHNODHIMIFH.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (lHNODHIMIFH_ != 0) {
-        output.writeUInt32(3, lHNODHIMIFH_);
-      }
       if (gADNPJHGAEG_ != false) {
-        output.writeBool(6, gADNPJHGAEG_);
+        output.writeBool(20000, gADNPJHGAEG_);
+      }
+      if (lHNODHIMIFH_ != 0) {
+        output.writeUInt32(20001, lHNODHIMIFH_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lHNODHIMIFH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, lHNODHIMIFH_);
-      }
       if (gADNPJHGAEG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, gADNPJHGAEG_);
+          .computeBoolSize(20000, gADNPJHGAEG_);
+      }
+      if (lHNODHIMIFH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, lHNODHIMIFH_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                lHNODHIMIFH_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 48: {
+              case 160000: {
                 gADNPJHGAEG_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 160000
+              case 160008: {
+                lHNODHIMIFH_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean gADNPJHGAEG_ ;
       /**
-       * <code>bool GADNPJHGAEG = 6;</code>
+       * <code>bool GADNPJHGAEG = 20000;</code>
        * @return The gADNPJHGAEG.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
         return gADNPJHGAEG_;
       }
       /**
-       * <code>bool GADNPJHGAEG = 6;</code>
+       * <code>bool GADNPJHGAEG = 20000;</code>
        * @param value The gADNPJHGAEG to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool GADNPJHGAEG = 6;</code>
+       * <code>bool GADNPJHGAEG = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearGADNPJHGAEG() {
@@ -459,7 +459,7 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lHNODHIMIFH_ ;
       /**
-       * <code>uint32 LHNODHIMIFH = 3;</code>
+       * <code>uint32 LHNODHIMIFH = 20001;</code>
        * @return The lHNODHIMIFH.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
         return lHNODHIMIFH_;
       }
       /**
-       * <code>uint32 LHNODHIMIFH = 3;</code>
+       * <code>uint32 LHNODHIMIFH = 20001;</code>
        * @param value The lHNODHIMIFH to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LHNODHIMIFH = 3;</code>
+       * <code>uint32 LHNODHIMIFH = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLHNODHIMIFH() {
@@ -554,9 +554,9 @@ public final class KANFGENDGJNOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KANFGENDGJN.proto\"7\n\013KANFGENDGJN\022\023\n\013GA" +
-      "DNPJHGAEG\030\006 \001(\010\022\023\n\013LHNODHIMIFH\030\003 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021KANFGENDGJN.proto\";\n\013KANFGENDGJN\022\025\n\013GA" +
+      "DNPJHGAEG\030\240\234\001 \001(\010\022\025\n\013LHNODHIMIFH\030\241\234\001 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

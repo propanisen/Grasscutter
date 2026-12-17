@@ -31,31 +31,31 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> 
         getVarListList();
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar getVarList(int index);
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     int getVarListCount();
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVarOrBuilder> 
         getVarListOrBuilderList();
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVarOrBuilder getVarListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 HNIKLMLMNPA = 8;</code>
+     * <code>uint32 HNIKLMLMNPA = 5;</code>
      * @return The hNIKLMLMNPA.
      */
     int getHNIKLMLMNPA();
@@ -103,18 +103,18 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.class, emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.Builder.class);
     }
 
-    public static final int VAR_LIST_FIELD_NUMBER = 15;
+    public static final int VAR_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> varList_;
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> getVarListList() {
       return varList_;
     }
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVarOrBuilder> 
@@ -122,21 +122,21 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
       return varList_;
     }
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     @java.lang.Override
     public int getVarListCount() {
       return varList_.size();
     }
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar getVarList(int index) {
       return varList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+     * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVarOrBuilder getVarListOrBuilder(
@@ -144,10 +144,10 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
       return varList_.get(index);
     }
 
-    public static final int HNIKLMLMNPA_FIELD_NUMBER = 8;
+    public static final int HNIKLMLMNPA_FIELD_NUMBER = 5;
     private int hNIKLMLMNPA_ = 0;
     /**
-     * <code>uint32 HNIKLMLMNPA = 8;</code>
+     * <code>uint32 HNIKLMLMNPA = 5;</code>
      * @return The hNIKLMLMNPA.
      */
     @java.lang.Override
@@ -169,20 +169,16 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hNIKLMLMNPA_ != 0) {
-        output.writeUInt32(8, hNIKLMLMNPA_);
-      }
       for (int i = 0; i < varList_.size(); i++) {
-        output.writeMessage(15, varList_.get(i));
+        output.writeMessage(2, varList_.get(i));
+      }
+      if (hNIKLMLMNPA_ != 0) {
+        output.writeUInt32(5, hNIKLMLMNPA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hNIKLMLMNPA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, hNIKLMLMNPA_);
-      }
 
           {
             final int count = varList_.size();
@@ -192,6 +188,10 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (hNIKLMLMNPA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, hNIKLMLMNPA_);
+      }
       return size;
     }
     @java.lang.Override
@@ -492,12 +492,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 64: {
-                hNIKLMLMNPA_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 122: {
+              case 18: {
                 emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.parser(),
@@ -509,7 +504,12 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
                   varListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 18
+              case 40: {
+                hNIKLMLMNPA_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVarOrBuilder> varListBuilder_;
 
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> getVarListList() {
         if (varListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public int getVarListCount() {
         if (varListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar getVarList(int index) {
         if (varListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder setVarList(
           int index, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar value) {
@@ -585,7 +585,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder setVarList(
           int index, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder addVarList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar value) {
         if (varListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder addVarList(
           int index, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar value) {
@@ -628,7 +628,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder addVarList(
           emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder addVarList(
           int index, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder addAllVarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> values) {
@@ -671,7 +671,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder clearVarList() {
         if (varListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public Builder removeVarList(int index) {
         if (varListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder getVarListBuilder(
           int index) {
         return internalGetVarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVarOrBuilder getVarListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVarOrBuilder> 
            getVarListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder addVarListBuilder() {
         return internalGetVarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder addVarListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondActivityWatcherVar var_list = 15;</code>
+       * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder> 
            getVarListBuilderList() {
@@ -763,7 +763,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hNIKLMLMNPA_ ;
       /**
-       * <code>uint32 HNIKLMLMNPA = 8;</code>
+       * <code>uint32 HNIKLMLMNPA = 5;</code>
        * @return The hNIKLMLMNPA.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return hNIKLMLMNPA_;
       }
       /**
-       * <code>uint32 HNIKLMLMNPA = 8;</code>
+       * <code>uint32 HNIKLMLMNPA = 5;</code>
        * @param value The hNIKLMLMNPA to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HNIKLMLMNPA = 8;</code>
+       * <code>uint32 HNIKLMLMNPA = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearHNIKLMLMNPA() {
@@ -860,8 +860,8 @@ public final class CBNPFLLFAJGOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021CBNPFLLFAJG.proto\032\037_BeyondActivityWatc" +
       "herVar.proto\"P\n\013CBNPFLLFAJG\022,\n\010var_list\030" +
-      "\017 \003(\0132\032._BeyondActivityWatcherVar\022\023\n\013HNI" +
-      "KLMLMNPA\030\010 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "\002 \003(\0132\032._BeyondActivityWatcherVar\022\023\n\013HNI" +
+      "KLMLMNPA\030\005 \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

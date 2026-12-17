@@ -37,7 +37,7 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
     int getPoseId();
 
     /**
-     * <code>uint32 _obtain_time = 3;</code>
+     * <code>uint32 _obtain_time = 8;</code>
      * @return The obtainTime.
      */
     int getObtainTime();
@@ -99,10 +99,10 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
       return poseId_;
     }
 
-    public static final int _OBTAIN_TIME_FIELD_NUMBER = 3;
+    public static final int _OBTAIN_TIME_FIELD_NUMBER = 8;
     private int ObtainTime_ = 0;
     /**
-     * <code>uint32 _obtain_time = 3;</code>
+     * <code>uint32 _obtain_time = 8;</code>
      * @return The obtainTime.
      */
     @java.lang.Override
@@ -128,7 +128,7 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
         output.writeUInt32(2, poseId_);
       }
       if (ObtainTime_ != 0) {
-        output.writeUInt32(3, ObtainTime_);
+        output.writeUInt32(8, ObtainTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -140,7 +140,7 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (ObtainTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, ObtainTime_);
+          .computeUInt32Size(8, ObtainTime_);
       }
       return size;
     }
@@ -410,11 +410,11 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000001;
                 break;
               } // case 16
-              case 24: {
+              case 64: {
                 ObtainTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ObtainTime_ ;
       /**
-       * <code>uint32 _obtain_time = 3;</code>
+       * <code>uint32 _obtain_time = 8;</code>
        * @return The obtainTime.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
         return ObtainTime_;
       }
       /**
-       * <code>uint32 _obtain_time = 3;</code>
+       * <code>uint32 _obtain_time = 8;</code>
        * @param value The obtainTime to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _obtain_time = 3;</code>
+       * <code>uint32 _obtain_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearObtainTime() {
@@ -562,7 +562,7 @@ public final class BHPINMNMLDIOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021BHPINMNMLDI.proto\"4\n\013BHPINMNMLDI\022\017\n\007po" +
-      "se_id\030\002 \001(\r\022\024\n\014_obtain_time\030\003 \001(\rB\033\n\031emu" +
+      "se_id\030\002 \001(\r\022\024\n\014_obtain_time\030\010 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

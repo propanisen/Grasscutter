@@ -31,38 +31,38 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.PKELGCNBKFJ basic_info = 6;</code>
+     * <code>.PKELGCNBKFJ basic_info = 5;</code>
      * @return Whether the basicInfo field is set.
      */
     boolean hasBasicInfo();
     /**
-     * <code>.PKELGCNBKFJ basic_info = 6;</code>
+     * <code>.PKELGCNBKFJ basic_info = 5;</code>
      * @return The basicInfo.
      */
     emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ getBasicInfo();
     /**
-     * <code>.PKELGCNBKFJ basic_info = 6;</code>
+     * <code>.PKELGCNBKFJ basic_info = 5;</code>
      */
     emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder getBasicInfoOrBuilder();
 
     /**
-     * <code>uint32 CECLOBJMFNG = 13;</code>
+     * <code>uint32 CECLOBJMFNG = 3;</code>
      * @return The cECLOBJMFNG.
      */
     int getCECLOBJMFNG();
 
     /**
-     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
      * @return Whether the hFCPDPKJFIM field is set.
      */
     boolean hasHFCPDPKJFIM();
     /**
-     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
      * @return The hFCPDPKJFIM.
      */
     emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM getHFCPDPKJFIM();
     /**
-     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
      */
     emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAMOrBuilder getHFCPDPKJFIMOrBuilder();
   }
@@ -113,10 +113,10 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int BASIC_INFO_FIELD_NUMBER = 6;
+    public static final int BASIC_INFO_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ basicInfo_;
     /**
-     * <code>.PKELGCNBKFJ basic_info = 6;</code>
+     * <code>.PKELGCNBKFJ basic_info = 5;</code>
      * @return Whether the basicInfo field is set.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.PKELGCNBKFJ basic_info = 6;</code>
+     * <code>.PKELGCNBKFJ basic_info = 5;</code>
      * @return The basicInfo.
      */
     @java.lang.Override
@@ -132,17 +132,17 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       return basicInfo_ == null ? emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.getDefaultInstance() : basicInfo_;
     }
     /**
-     * <code>.PKELGCNBKFJ basic_info = 6;</code>
+     * <code>.PKELGCNBKFJ basic_info = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder getBasicInfoOrBuilder() {
       return basicInfo_ == null ? emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.getDefaultInstance() : basicInfo_;
     }
 
-    public static final int CECLOBJMFNG_FIELD_NUMBER = 13;
+    public static final int CECLOBJMFNG_FIELD_NUMBER = 3;
     private int cECLOBJMFNG_ = 0;
     /**
-     * <code>uint32 CECLOBJMFNG = 13;</code>
+     * <code>uint32 CECLOBJMFNG = 3;</code>
      * @return The cECLOBJMFNG.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       return cECLOBJMFNG_;
     }
 
-    public static final int HFCPDPKJFIM_FIELD_NUMBER = 15;
+    public static final int HFCPDPKJFIM_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM hFCPDPKJFIM_;
     /**
-     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
      * @return Whether the hFCPDPKJFIM field is set.
      */
     @java.lang.Override
@@ -161,7 +161,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
      * @return The hFCPDPKJFIM.
      */
     @java.lang.Override
@@ -169,7 +169,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       return hFCPDPKJFIM_ == null ? emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM.getDefaultInstance() : hFCPDPKJFIM_;
     }
     /**
-     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+     * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAMOrBuilder getHFCPDPKJFIMOrBuilder() {
@@ -190,30 +190,30 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getBasicInfo());
-      }
       if (cECLOBJMFNG_ != 0) {
-        output.writeUInt32(13, cECLOBJMFNG_);
+        output.writeUInt32(3, cECLOBJMFNG_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(5, getBasicInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(15, getHFCPDPKJFIM());
+        output.writeMessage(7, getHFCPDPKJFIM());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getBasicInfo());
-      }
       if (cECLOBJMFNG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, cECLOBJMFNG_);
+          .computeUInt32Size(3, cECLOBJMFNG_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getBasicInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getHFCPDPKJFIM());
+          .computeMessageSize(7, getHFCPDPKJFIM());
       }
       return size;
     }
@@ -522,25 +522,25 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 24: {
+                cECLOBJMFNG_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 42: {
                 input.readMessage(
                     internalGetBasicInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
-              case 104: {
-                cECLOBJMFNG_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
-              case 122: {
+              } // case 42
+              case 58: {
                 input.readMessage(
                     internalGetHFCPDPKJFIMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 122
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -562,14 +562,14 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder> basicInfoBuilder_;
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        * @return Whether the basicInfo field is set.
        */
       public boolean hasBasicInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        * @return The basicInfo.
        */
       public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ getBasicInfo() {
@@ -580,7 +580,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        */
       public Builder setBasicInfo(emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ value) {
         if (basicInfoBuilder_ == null) {
@@ -594,7 +594,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        */
       public Builder setBasicInfo(
           emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder builderForValue) {
@@ -608,7 +608,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        */
       public Builder mergeBasicInfo(emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ value) {
         if (basicInfoBuilder_ == null) {
@@ -629,7 +629,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        */
       public Builder clearBasicInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -642,7 +642,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        */
       public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder getBasicInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -650,7 +650,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetBasicInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        */
       public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder getBasicInfoOrBuilder() {
         if (basicInfoBuilder_ != null) {
@@ -661,7 +661,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 6;</code>
+       * <code>.PKELGCNBKFJ basic_info = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder> 
@@ -679,7 +679,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cECLOBJMFNG_ ;
       /**
-       * <code>uint32 CECLOBJMFNG = 13;</code>
+       * <code>uint32 CECLOBJMFNG = 3;</code>
        * @return The cECLOBJMFNG.
        */
       @java.lang.Override
@@ -687,7 +687,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return cECLOBJMFNG_;
       }
       /**
-       * <code>uint32 CECLOBJMFNG = 13;</code>
+       * <code>uint32 CECLOBJMFNG = 3;</code>
        * @param value The cECLOBJMFNG to set.
        * @return This builder for chaining.
        */
@@ -699,7 +699,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CECLOBJMFNG = 13;</code>
+       * <code>uint32 CECLOBJMFNG = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCECLOBJMFNG() {
@@ -713,14 +713,14 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM, emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM.Builder, emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAMOrBuilder> hFCPDPKJFIMBuilder_;
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        * @return Whether the hFCPDPKJFIM field is set.
        */
       public boolean hasHFCPDPKJFIM() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        * @return The hFCPDPKJFIM.
        */
       public emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM getHFCPDPKJFIM() {
@@ -731,7 +731,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        */
       public Builder setHFCPDPKJFIM(emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM value) {
         if (hFCPDPKJFIMBuilder_ == null) {
@@ -745,7 +745,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        */
       public Builder setHFCPDPKJFIM(
           emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM.Builder builderForValue) {
@@ -759,7 +759,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        */
       public Builder mergeHFCPDPKJFIM(emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM value) {
         if (hFCPDPKJFIMBuilder_ == null) {
@@ -780,7 +780,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        */
       public Builder clearHFCPDPKJFIM() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -793,7 +793,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        */
       public emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM.Builder getHFCPDPKJFIMBuilder() {
         bitField0_ |= 0x00000004;
@@ -801,7 +801,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetHFCPDPKJFIMFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        */
       public emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAMOrBuilder getHFCPDPKJFIMOrBuilder() {
         if (hFCPDPKJFIMBuilder_ != null) {
@@ -812,7 +812,7 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 15;</code>
+       * <code>.CLPHPNPDJAM HFCPDPKJFIM = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM, emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAM.Builder, emu.grasscutter.net.proto.CLPHPNPDJAMOuterClass.CLPHPNPDJAMOrBuilder> 
@@ -895,8 +895,8 @@ public final class BGPMKIPANNHOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021BGPMKIPANNH.proto\032\021CLPHPNPDJAM.proto\032\021" +
       "PKELGCNBKFJ.proto\"g\n\013BGPMKIPANNH\022 \n\nbasi" +
-      "c_info\030\006 \001(\0132\014.PKELGCNBKFJ\022\023\n\013CECLOBJMFN" +
-      "G\030\r \001(\r\022!\n\013HFCPDPKJFIM\030\017 \001(\0132\014.CLPHPNPDJ" +
+      "c_info\030\005 \001(\0132\014.PKELGCNBKFJ\022\023\n\013CECLOBJMFN" +
+      "G\030\003 \001(\r\022!\n\013HFCPDPKJFIM\030\007 \001(\0132\014.CLPHPNPDJ" +
       "AMB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

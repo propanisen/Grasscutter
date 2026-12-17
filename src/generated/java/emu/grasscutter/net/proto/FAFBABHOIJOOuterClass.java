@@ -31,7 +31,7 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 last_difficulty = 11;</code>
+     * <code>uint32 last_difficulty = 20000;</code>
      * @return The lastDifficulty.
      */
     int getLastDifficulty();
@@ -78,10 +78,10 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO.class, emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO.Builder.class);
     }
 
-    public static final int LAST_DIFFICULTY_FIELD_NUMBER = 11;
+    public static final int LAST_DIFFICULTY_FIELD_NUMBER = 20000;
     private int lastDifficulty_ = 0;
     /**
-     * <code>uint32 last_difficulty = 11;</code>
+     * <code>uint32 last_difficulty = 20000;</code>
      * @return The lastDifficulty.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (lastDifficulty_ != 0) {
-        output.writeUInt32(11, lastDifficulty_);
+        output.writeUInt32(20000, lastDifficulty_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (lastDifficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, lastDifficulty_);
+          .computeUInt32Size(20000, lastDifficulty_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 160000: {
                 lastDifficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lastDifficulty_ ;
       /**
-       * <code>uint32 last_difficulty = 11;</code>
+       * <code>uint32 last_difficulty = 20000;</code>
        * @return The lastDifficulty.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
         return lastDifficulty_;
       }
       /**
-       * <code>uint32 last_difficulty = 11;</code>
+       * <code>uint32 last_difficulty = 20000;</code>
        * @param value The lastDifficulty to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 last_difficulty = 11;</code>
+       * <code>uint32 last_difficulty = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLastDifficulty() {
@@ -481,9 +481,9 @@ public final class FAFBABHOIJOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FAFBABHOIJO.proto\"&\n\013FAFBABHOIJO\022\027\n\017la" +
-      "st_difficulty\030\013 \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\n\021FAFBABHOIJO.proto\"(\n\013FAFBABHOIJO\022\031\n\017la" +
+      "st_difficulty\030\240\234\001 \001(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

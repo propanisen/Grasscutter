@@ -31,125 +31,125 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 type = 3;</code>
+     * <code>uint32 type = 6;</code>
      * @return The type.
      */
     int getType();
 
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 14;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+     * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
      * @return Whether the skillResponse field is set.
      */
     boolean hasSkillResponse();
     /**
-     * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+     * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
      * @return The skillResponse.
      */
     emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse getSkillResponse();
     /**
-     * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+     * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponseOrBuilder getSkillResponseOrBuilder();
 
     /**
-     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
      * @return Whether the reliquaryResponse field is set.
      */
     boolean hasReliquaryResponse();
     /**
-     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
      * @return The reliquaryResponse.
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse getReliquaryResponse();
     /**
-     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder getReliquaryResponseOrBuilder();
 
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
      * @return Whether the reliquarySetResponse field is set.
      */
     boolean hasReliquarySetResponse();
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
      * @return The reliquarySetResponse.
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse getReliquarySetResponse();
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder getReliquarySetResponseOrBuilder();
 
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
      * @return Whether the elementReliquarySetResponse field is set.
      */
     boolean hasElementReliquarySetResponse();
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
      * @return The elementReliquarySetResponse.
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse getElementReliquarySetResponse();
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder getElementReliquarySetResponseOrBuilder();
 
     /**
-     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
      * @return Whether the elementReliquaryResponse field is set.
      */
     boolean hasElementReliquaryResponse();
     /**
-     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
      * @return The elementReliquaryResponse.
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse getElementReliquaryResponse();
     /**
-     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder getElementReliquaryResponseOrBuilder();
 
     /**
-     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
      * @return Whether the elementWeaponResponse field is set.
      */
     boolean hasElementWeaponResponse();
     /**
-     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
      * @return The elementWeaponResponse.
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse getElementWeaponResponse();
     /**
-     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponseOrBuilder getElementWeaponResponseOrBuilder();
 
     /**
-     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
      * @return Whether the weaponResponse field is set.
      */
     boolean hasWeaponResponse();
     /**
-     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
      * @return The weaponResponse.
      */
     emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse getWeaponResponse();
     /**
-     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponseOrBuilder getWeaponResponseOrBuilder();
 
@@ -203,13 +203,13 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      SKILLRESPONSE(128),
-      RELIQUARYRESPONSE(148),
-      RELIQUARYSETRESPONSE(492),
-      ELEMENTRELIQUARYSETRESPONSE(776),
-      ELEMENTRELIQUARYRESPONSE(991),
-      ELEMENTWEAPONRESPONSE(1466),
-      WEAPONRESPONSE(1872),
+      SKILLRESPONSE(1792),
+      RELIQUARYRESPONSE(516),
+      RELIQUARYSETRESPONSE(921),
+      ELEMENTRELIQUARYSETRESPONSE(1657),
+      ELEMENTRELIQUARYRESPONSE(1239),
+      ELEMENTWEAPONRESPONSE(72),
+      WEAPONRESPONSE(1060),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -227,13 +227,13 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 128: return SKILLRESPONSE;
-          case 148: return RELIQUARYRESPONSE;
-          case 492: return RELIQUARYSETRESPONSE;
-          case 776: return ELEMENTRELIQUARYSETRESPONSE;
-          case 991: return ELEMENTRELIQUARYRESPONSE;
-          case 1466: return ELEMENTWEAPONRESPONSE;
-          case 1872: return WEAPONRESPONSE;
+          case 1792: return SKILLRESPONSE;
+          case 516: return RELIQUARYRESPONSE;
+          case 921: return RELIQUARYSETRESPONSE;
+          case 1657: return ELEMENTRELIQUARYSETRESPONSE;
+          case 1239: return ELEMENTRELIQUARYRESPONSE;
+          case 72: return ELEMENTWEAPONRESPONSE;
+          case 1060: return WEAPONRESPONSE;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -249,10 +249,10 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           detailCase_);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -260,10 +260,10 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       return retcode_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 3;
+    public static final int TYPE_FIELD_NUMBER = 6;
     private int type_ = 0;
     /**
-     * <code>uint32 type = 3;</code>
+     * <code>uint32 type = 6;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -271,10 +271,10 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       return type_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 9;
+    public static final int AVATAR_ID_FIELD_NUMBER = 14;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 14;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -282,218 +282,218 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       return avatarId_;
     }
 
-    public static final int SKILLRESPONSE_FIELD_NUMBER = 128;
+    public static final int SKILLRESPONSE_FIELD_NUMBER = 1792;
     /**
-     * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+     * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
      * @return Whether the skillResponse field is set.
      */
     @java.lang.Override
     public boolean hasSkillResponse() {
-      return detailCase_ == 128;
+      return detailCase_ == 1792;
     }
     /**
-     * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+     * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
      * @return The skillResponse.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse getSkillResponse() {
-      if (detailCase_ == 128) {
+      if (detailCase_ == 1792) {
          return (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.getDefaultInstance();
     }
     /**
-     * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+     * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponseOrBuilder getSkillResponseOrBuilder() {
-      if (detailCase_ == 128) {
+      if (detailCase_ == 1792) {
          return (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.getDefaultInstance();
     }
 
-    public static final int RELIQUARYRESPONSE_FIELD_NUMBER = 148;
+    public static final int RELIQUARYRESPONSE_FIELD_NUMBER = 516;
     /**
-     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
      * @return Whether the reliquaryResponse field is set.
      */
     @java.lang.Override
     public boolean hasReliquaryResponse() {
-      return detailCase_ == 148;
+      return detailCase_ == 516;
     }
     /**
-     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
      * @return The reliquaryResponse.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse getReliquaryResponse() {
-      if (detailCase_ == 148) {
+      if (detailCase_ == 516) {
          return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance();
     }
     /**
-     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+     * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder getReliquaryResponseOrBuilder() {
-      if (detailCase_ == 148) {
+      if (detailCase_ == 516) {
          return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance();
     }
 
-    public static final int RELIQUARYSETRESPONSE_FIELD_NUMBER = 492;
+    public static final int RELIQUARYSETRESPONSE_FIELD_NUMBER = 921;
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
      * @return Whether the reliquarySetResponse field is set.
      */
     @java.lang.Override
     public boolean hasReliquarySetResponse() {
-      return detailCase_ == 492;
+      return detailCase_ == 921;
     }
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
      * @return The reliquarySetResponse.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse getReliquarySetResponse() {
-      if (detailCase_ == 492) {
+      if (detailCase_ == 921) {
          return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance();
     }
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder getReliquarySetResponseOrBuilder() {
-      if (detailCase_ == 492) {
+      if (detailCase_ == 921) {
          return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance();
     }
 
-    public static final int ELEMENTRELIQUARYSETRESPONSE_FIELD_NUMBER = 776;
+    public static final int ELEMENTRELIQUARYSETRESPONSE_FIELD_NUMBER = 1657;
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
      * @return Whether the elementReliquarySetResponse field is set.
      */
     @java.lang.Override
     public boolean hasElementReliquarySetResponse() {
-      return detailCase_ == 776;
+      return detailCase_ == 1657;
     }
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
      * @return The elementReliquarySetResponse.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse getElementReliquarySetResponse() {
-      if (detailCase_ == 776) {
+      if (detailCase_ == 1657) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance();
     }
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder getElementReliquarySetResponseOrBuilder() {
-      if (detailCase_ == 776) {
+      if (detailCase_ == 1657) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance();
     }
 
-    public static final int ELEMENTRELIQUARYRESPONSE_FIELD_NUMBER = 991;
+    public static final int ELEMENTRELIQUARYRESPONSE_FIELD_NUMBER = 1239;
     /**
-     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
      * @return Whether the elementReliquaryResponse field is set.
      */
     @java.lang.Override
     public boolean hasElementReliquaryResponse() {
-      return detailCase_ == 991;
+      return detailCase_ == 1239;
     }
     /**
-     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
      * @return The elementReliquaryResponse.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse getElementReliquaryResponse() {
-      if (detailCase_ == 991) {
+      if (detailCase_ == 1239) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance();
     }
     /**
-     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+     * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder getElementReliquaryResponseOrBuilder() {
-      if (detailCase_ == 991) {
+      if (detailCase_ == 1239) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance();
     }
 
-    public static final int ELEMENTWEAPONRESPONSE_FIELD_NUMBER = 1466;
+    public static final int ELEMENTWEAPONRESPONSE_FIELD_NUMBER = 72;
     /**
-     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
      * @return Whether the elementWeaponResponse field is set.
      */
     @java.lang.Override
     public boolean hasElementWeaponResponse() {
-      return detailCase_ == 1466;
+      return detailCase_ == 72;
     }
     /**
-     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
      * @return The elementWeaponResponse.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse getElementWeaponResponse() {
-      if (detailCase_ == 1466) {
+      if (detailCase_ == 72) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance();
     }
     /**
-     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+     * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponseOrBuilder getElementWeaponResponseOrBuilder() {
-      if (detailCase_ == 1466) {
+      if (detailCase_ == 72) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance();
     }
 
-    public static final int WEAPONRESPONSE_FIELD_NUMBER = 1872;
+    public static final int WEAPONRESPONSE_FIELD_NUMBER = 1060;
     /**
-     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
      * @return Whether the weaponResponse field is set.
      */
     @java.lang.Override
     public boolean hasWeaponResponse() {
-      return detailCase_ == 1872;
+      return detailCase_ == 1060;
     }
     /**
-     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
      * @return The weaponResponse.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse getWeaponResponse() {
-      if (detailCase_ == 1872) {
+      if (detailCase_ == 1060) {
          return (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.getDefaultInstance();
     }
     /**
-     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+     * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponseOrBuilder getWeaponResponseOrBuilder() {
-      if (detailCase_ == 1872) {
+      if (detailCase_ == 1060) {
          return (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.getDefaultInstance();
@@ -513,79 +513,79 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       if (type_ != 0) {
-        output.writeUInt32(3, type_);
+        output.writeUInt32(6, type_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(9, avatarId_);
+        output.writeUInt32(14, avatarId_);
       }
-      if (detailCase_ == 128) {
-        output.writeMessage(128, (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_);
+      if (detailCase_ == 72) {
+        output.writeMessage(72, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_);
       }
-      if (detailCase_ == 148) {
-        output.writeMessage(148, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_);
+      if (detailCase_ == 516) {
+        output.writeMessage(516, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_);
       }
-      if (detailCase_ == 492) {
-        output.writeMessage(492, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_);
+      if (detailCase_ == 921) {
+        output.writeMessage(921, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_);
       }
-      if (detailCase_ == 776) {
-        output.writeMessage(776, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_);
+      if (detailCase_ == 1060) {
+        output.writeMessage(1060, (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_);
       }
-      if (detailCase_ == 991) {
-        output.writeMessage(991, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_);
+      if (detailCase_ == 1239) {
+        output.writeMessage(1239, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_);
       }
-      if (detailCase_ == 1466) {
-        output.writeMessage(1466, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_);
+      if (detailCase_ == 1657) {
+        output.writeMessage(1657, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_);
       }
-      if (detailCase_ == 1872) {
-        output.writeMessage(1872, (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_);
+      if (detailCase_ == 1792) {
+        output.writeMessage(1792, (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
       if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, type_);
+          .computeUInt32Size(6, type_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, avatarId_);
+          .computeUInt32Size(14, avatarId_);
       }
-      if (detailCase_ == 128) {
+      if (detailCase_ == 72) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(128, (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_);
+          .computeMessageSize(72, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_);
       }
-      if (detailCase_ == 148) {
+      if (detailCase_ == 516) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(148, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_);
+          .computeMessageSize(516, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_);
       }
-      if (detailCase_ == 492) {
+      if (detailCase_ == 921) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(492, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_);
+          .computeMessageSize(921, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_);
       }
-      if (detailCase_ == 776) {
+      if (detailCase_ == 1060) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(776, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_);
+          .computeMessageSize(1060, (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_);
       }
-      if (detailCase_ == 991) {
+      if (detailCase_ == 1239) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(991, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_);
+          .computeMessageSize(1239, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_);
       }
-      if (detailCase_ == 1466) {
+      if (detailCase_ == 1657) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1466, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_);
+          .computeMessageSize(1657, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_);
       }
-      if (detailCase_ == 1872) {
+      if (detailCase_ == 1792) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1872, (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_);
+          .computeMessageSize(1792, (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_);
       }
       return size;
     }
@@ -619,31 +619,31 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           != other.getAvatarId()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 128:
+        case 1792:
           if (!getSkillResponse()
               .equals(other.getSkillResponse())) return false;
           break;
-        case 148:
+        case 516:
           if (!getReliquaryResponse()
               .equals(other.getReliquaryResponse())) return false;
           break;
-        case 492:
+        case 921:
           if (!getReliquarySetResponse()
               .equals(other.getReliquarySetResponse())) return false;
           break;
-        case 776:
+        case 1657:
           if (!getElementReliquarySetResponse()
               .equals(other.getElementReliquarySetResponse())) return false;
           break;
-        case 991:
+        case 1239:
           if (!getElementReliquaryResponse()
               .equals(other.getElementReliquaryResponse())) return false;
           break;
-        case 1466:
+        case 72:
           if (!getElementWeaponResponse()
               .equals(other.getElementWeaponResponse())) return false;
           break;
-        case 1872:
+        case 1060:
           if (!getWeaponResponse()
               .equals(other.getWeaponResponse())) return false;
           break;
@@ -668,31 +668,31 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
       switch (detailCase_) {
-        case 128:
+        case 1792:
           hash = (37 * hash) + SKILLRESPONSE_FIELD_NUMBER;
           hash = (53 * hash) + getSkillResponse().hashCode();
           break;
-        case 148:
+        case 516:
           hash = (37 * hash) + RELIQUARYRESPONSE_FIELD_NUMBER;
           hash = (53 * hash) + getReliquaryResponse().hashCode();
           break;
-        case 492:
+        case 921:
           hash = (37 * hash) + RELIQUARYSETRESPONSE_FIELD_NUMBER;
           hash = (53 * hash) + getReliquarySetResponse().hashCode();
           break;
-        case 776:
+        case 1657:
           hash = (37 * hash) + ELEMENTRELIQUARYSETRESPONSE_FIELD_NUMBER;
           hash = (53 * hash) + getElementReliquarySetResponse().hashCode();
           break;
-        case 991:
+        case 1239:
           hash = (37 * hash) + ELEMENTRELIQUARYRESPONSE_FIELD_NUMBER;
           hash = (53 * hash) + getElementReliquaryResponse().hashCode();
           break;
-        case 1466:
+        case 72:
           hash = (37 * hash) + ELEMENTWEAPONRESPONSE_FIELD_NUMBER;
           hash = (53 * hash) + getElementWeaponResponse().hashCode();
           break;
-        case 1872:
+        case 1060:
           hash = (37 * hash) + WEAPONRESPONSE_FIELD_NUMBER;
           hash = (53 * hash) + getWeaponResponse().hashCode();
           break;
@@ -904,31 +904,31 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private void buildPartialOneofs(emu.grasscutter.net.proto.GetGameplayRecommendationRspOuterClass.GetGameplayRecommendationRsp result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 128 &&
+        if (detailCase_ == 1792 &&
             skillResponseBuilder_ != null) {
           result.detail_ = skillResponseBuilder_.build();
         }
-        if (detailCase_ == 148 &&
+        if (detailCase_ == 516 &&
             reliquaryResponseBuilder_ != null) {
           result.detail_ = reliquaryResponseBuilder_.build();
         }
-        if (detailCase_ == 492 &&
+        if (detailCase_ == 921 &&
             reliquarySetResponseBuilder_ != null) {
           result.detail_ = reliquarySetResponseBuilder_.build();
         }
-        if (detailCase_ == 776 &&
+        if (detailCase_ == 1657 &&
             elementReliquarySetResponseBuilder_ != null) {
           result.detail_ = elementReliquarySetResponseBuilder_.build();
         }
-        if (detailCase_ == 991 &&
+        if (detailCase_ == 1239 &&
             elementReliquaryResponseBuilder_ != null) {
           result.detail_ = elementReliquaryResponseBuilder_.build();
         }
-        if (detailCase_ == 1466 &&
+        if (detailCase_ == 72 &&
             elementWeaponResponseBuilder_ != null) {
           result.detail_ = elementWeaponResponseBuilder_.build();
         }
-        if (detailCase_ == 1872 &&
+        if (detailCase_ == 1060 &&
             weaponResponseBuilder_ != null) {
           result.detail_ = weaponResponseBuilder_.build();
         }
@@ -1012,70 +1012,70 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 16: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 24: {
+              case 48: {
                 type_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 72: {
+              } // case 48
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
+              case 112: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
-              case 1026: {
-                input.readMessage(
-                    internalGetSkillResponseFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 128;
-                break;
-              } // case 1026
-              case 1186: {
-                input.readMessage(
-                    internalGetReliquaryResponseFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 148;
-                break;
-              } // case 1186
-              case 3938: {
-                input.readMessage(
-                    internalGetReliquarySetResponseFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 492;
-                break;
-              } // case 3938
-              case 6210: {
-                input.readMessage(
-                    internalGetElementReliquarySetResponseFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 776;
-                break;
-              } // case 6210
-              case 7930: {
-                input.readMessage(
-                    internalGetElementReliquaryResponseFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 991;
-                break;
-              } // case 7930
-              case 11730: {
+              } // case 112
+              case 578: {
                 input.readMessage(
                     internalGetElementWeaponResponseFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1466;
+                detailCase_ = 72;
                 break;
-              } // case 11730
-              case 14978: {
+              } // case 578
+              case 4130: {
+                input.readMessage(
+                    internalGetReliquaryResponseFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 516;
+                break;
+              } // case 4130
+              case 7370: {
+                input.readMessage(
+                    internalGetReliquarySetResponseFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 921;
+                break;
+              } // case 7370
+              case 8482: {
                 input.readMessage(
                     internalGetWeaponResponseFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1872;
+                detailCase_ = 1060;
                 break;
-              } // case 14978
+              } // case 8482
+              case 9914: {
+                input.readMessage(
+                    internalGetElementReliquaryResponseFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 1239;
+                break;
+              } // case 9914
+              case 13258: {
+                input.readMessage(
+                    internalGetElementReliquarySetResponseFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 1657;
+                break;
+              } // case 13258
+              case 14338: {
+                input.readMessage(
+                    internalGetSkillResponseFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 1792;
+                break;
+              } // case 14338
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1110,7 +1110,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1118,7 +1118,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1130,7 +1130,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1142,7 +1142,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
 
       private int type_ ;
       /**
-       * <code>uint32 type = 3;</code>
+       * <code>uint32 type = 6;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -1150,7 +1150,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return type_;
       }
       /**
-       * <code>uint32 type = 3;</code>
+       * <code>uint32 type = 6;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -1162,7 +1162,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint32 type = 3;</code>
+       * <code>uint32 type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -1174,7 +1174,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -1182,7 +1182,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -1194,7 +1194,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -1207,33 +1207,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse, emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponseOrBuilder> skillResponseBuilder_;
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        * @return Whether the skillResponse field is set.
        */
       @java.lang.Override
       public boolean hasSkillResponse() {
-        return detailCase_ == 128;
+        return detailCase_ == 1792;
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        * @return The skillResponse.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse getSkillResponse() {
         if (skillResponseBuilder_ == null) {
-          if (detailCase_ == 128) {
+          if (detailCase_ == 1792) {
             return (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.getDefaultInstance();
         } else {
-          if (detailCase_ == 128) {
+          if (detailCase_ == 1792) {
             return skillResponseBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        */
       public Builder setSkillResponse(emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse value) {
         if (skillResponseBuilder_ == null) {
@@ -1243,11 +1243,11 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           skillResponseBuilder_.setMessage(value);
         }
-        detailCase_ = 128;
+        detailCase_ = 1792;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        */
       public Builder setSkillResponse(
           emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.Builder builderForValue) {
@@ -1257,15 +1257,15 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           skillResponseBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 128;
+        detailCase_ = 1792;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        */
       public Builder mergeSkillResponse(emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse value) {
         if (skillResponseBuilder_ == null) {
-          if (detailCase_ == 128 &&
+          if (detailCase_ == 1792 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1274,27 +1274,27 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 128) {
+          if (detailCase_ == 1792) {
             skillResponseBuilder_.mergeFrom(value);
           } else {
             skillResponseBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 128;
+        detailCase_ = 1792;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        */
       public Builder clearSkillResponse() {
         if (skillResponseBuilder_ == null) {
-          if (detailCase_ == 128) {
+          if (detailCase_ == 1792) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 128) {
+          if (detailCase_ == 1792) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1303,33 +1303,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.Builder getSkillResponseBuilder() {
         return internalGetSkillResponseFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponseOrBuilder getSkillResponseOrBuilder() {
-        if ((detailCase_ == 128) && (skillResponseBuilder_ != null)) {
+        if ((detailCase_ == 1792) && (skillResponseBuilder_ != null)) {
           return skillResponseBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 128) {
+          if (detailCase_ == 1792) {
             return (emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>.GameplayRecommendationSkillResponse SkillResponse = 128;</code>
+       * <code>.GameplayRecommendationSkillResponse SkillResponse = 1792;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse, emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponseOrBuilder> 
           internalGetSkillResponseFieldBuilder() {
         if (skillResponseBuilder_ == null) {
-          if (!(detailCase_ == 128)) {
+          if (!(detailCase_ == 1792)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationSkillResponseOuterClass.GameplayRecommendationSkillResponse.getDefaultInstance();
           }
           skillResponseBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1339,7 +1339,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 128;
+        detailCase_ = 1792;
         onChanged();
         return skillResponseBuilder_;
       }
@@ -1347,33 +1347,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder> reliquaryResponseBuilder_;
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        * @return Whether the reliquaryResponse field is set.
        */
       @java.lang.Override
       public boolean hasReliquaryResponse() {
-        return detailCase_ == 148;
+        return detailCase_ == 516;
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        * @return The reliquaryResponse.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse getReliquaryResponse() {
         if (reliquaryResponseBuilder_ == null) {
-          if (detailCase_ == 148) {
+          if (detailCase_ == 516) {
             return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance();
         } else {
-          if (detailCase_ == 148) {
+          if (detailCase_ == 516) {
             return reliquaryResponseBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        */
       public Builder setReliquaryResponse(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse value) {
         if (reliquaryResponseBuilder_ == null) {
@@ -1383,11 +1383,11 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           reliquaryResponseBuilder_.setMessage(value);
         }
-        detailCase_ = 148;
+        detailCase_ = 516;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        */
       public Builder setReliquaryResponse(
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder builderForValue) {
@@ -1397,15 +1397,15 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           reliquaryResponseBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 148;
+        detailCase_ = 516;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        */
       public Builder mergeReliquaryResponse(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse value) {
         if (reliquaryResponseBuilder_ == null) {
-          if (detailCase_ == 148 &&
+          if (detailCase_ == 516 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1414,27 +1414,27 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 148) {
+          if (detailCase_ == 516) {
             reliquaryResponseBuilder_.mergeFrom(value);
           } else {
             reliquaryResponseBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 148;
+        detailCase_ = 516;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        */
       public Builder clearReliquaryResponse() {
         if (reliquaryResponseBuilder_ == null) {
-          if (detailCase_ == 148) {
+          if (detailCase_ == 516) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 148) {
+          if (detailCase_ == 516) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1443,33 +1443,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder getReliquaryResponseBuilder() {
         return internalGetReliquaryResponseFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder getReliquaryResponseOrBuilder() {
-        if ((detailCase_ == 148) && (reliquaryResponseBuilder_ != null)) {
+        if ((detailCase_ == 516) && (reliquaryResponseBuilder_ != null)) {
           return reliquaryResponseBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 148) {
+          if (detailCase_ == 516) {
             return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 148;</code>
+       * <code>.GameplayRecommendationReliquaryResponse ReliquaryResponse = 516;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder> 
           internalGetReliquaryResponseFieldBuilder() {
         if (reliquaryResponseBuilder_ == null) {
-          if (!(detailCase_ == 148)) {
+          if (!(detailCase_ == 516)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance();
           }
           reliquaryResponseBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1479,7 +1479,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 148;
+        detailCase_ = 516;
         onChanged();
         return reliquaryResponseBuilder_;
       }
@@ -1487,33 +1487,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder> reliquarySetResponseBuilder_;
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        * @return Whether the reliquarySetResponse field is set.
        */
       @java.lang.Override
       public boolean hasReliquarySetResponse() {
-        return detailCase_ == 492;
+        return detailCase_ == 921;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        * @return The reliquarySetResponse.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse getReliquarySetResponse() {
         if (reliquarySetResponseBuilder_ == null) {
-          if (detailCase_ == 492) {
+          if (detailCase_ == 921) {
             return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance();
         } else {
-          if (detailCase_ == 492) {
+          if (detailCase_ == 921) {
             return reliquarySetResponseBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        */
       public Builder setReliquarySetResponse(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse value) {
         if (reliquarySetResponseBuilder_ == null) {
@@ -1523,11 +1523,11 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           reliquarySetResponseBuilder_.setMessage(value);
         }
-        detailCase_ = 492;
+        detailCase_ = 921;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        */
       public Builder setReliquarySetResponse(
           emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder builderForValue) {
@@ -1537,15 +1537,15 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           reliquarySetResponseBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 492;
+        detailCase_ = 921;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        */
       public Builder mergeReliquarySetResponse(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse value) {
         if (reliquarySetResponseBuilder_ == null) {
-          if (detailCase_ == 492 &&
+          if (detailCase_ == 921 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1554,27 +1554,27 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 492) {
+          if (detailCase_ == 921) {
             reliquarySetResponseBuilder_.mergeFrom(value);
           } else {
             reliquarySetResponseBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 492;
+        detailCase_ = 921;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        */
       public Builder clearReliquarySetResponse() {
         if (reliquarySetResponseBuilder_ == null) {
-          if (detailCase_ == 492) {
+          if (detailCase_ == 921) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 492) {
+          if (detailCase_ == 921) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1583,33 +1583,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder getReliquarySetResponseBuilder() {
         return internalGetReliquarySetResponseFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder getReliquarySetResponseOrBuilder() {
-        if ((detailCase_ == 492) && (reliquarySetResponseBuilder_ != null)) {
+        if ((detailCase_ == 921) && (reliquarySetResponseBuilder_ != null)) {
           return reliquarySetResponseBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 492) {
+          if (detailCase_ == 921) {
             return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 492;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse ReliquarySetResponse = 921;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder> 
           internalGetReliquarySetResponseFieldBuilder() {
         if (reliquarySetResponseBuilder_ == null) {
-          if (!(detailCase_ == 492)) {
+          if (!(detailCase_ == 921)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance();
           }
           reliquarySetResponseBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1619,7 +1619,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 492;
+        detailCase_ = 921;
         onChanged();
         return reliquarySetResponseBuilder_;
       }
@@ -1627,33 +1627,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder> elementReliquarySetResponseBuilder_;
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        * @return Whether the elementReliquarySetResponse field is set.
        */
       @java.lang.Override
       public boolean hasElementReliquarySetResponse() {
-        return detailCase_ == 776;
+        return detailCase_ == 1657;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        * @return The elementReliquarySetResponse.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse getElementReliquarySetResponse() {
         if (elementReliquarySetResponseBuilder_ == null) {
-          if (detailCase_ == 776) {
+          if (detailCase_ == 1657) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance();
         } else {
-          if (detailCase_ == 776) {
+          if (detailCase_ == 1657) {
             return elementReliquarySetResponseBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        */
       public Builder setElementReliquarySetResponse(emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse value) {
         if (elementReliquarySetResponseBuilder_ == null) {
@@ -1663,11 +1663,11 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementReliquarySetResponseBuilder_.setMessage(value);
         }
-        detailCase_ = 776;
+        detailCase_ = 1657;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        */
       public Builder setElementReliquarySetResponse(
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder builderForValue) {
@@ -1677,15 +1677,15 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementReliquarySetResponseBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 776;
+        detailCase_ = 1657;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        */
       public Builder mergeElementReliquarySetResponse(emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse value) {
         if (elementReliquarySetResponseBuilder_ == null) {
-          if (detailCase_ == 776 &&
+          if (detailCase_ == 1657 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1694,27 +1694,27 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 776) {
+          if (detailCase_ == 1657) {
             elementReliquarySetResponseBuilder_.mergeFrom(value);
           } else {
             elementReliquarySetResponseBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 776;
+        detailCase_ = 1657;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        */
       public Builder clearElementReliquarySetResponse() {
         if (elementReliquarySetResponseBuilder_ == null) {
-          if (detailCase_ == 776) {
+          if (detailCase_ == 1657) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 776) {
+          if (detailCase_ == 1657) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1723,33 +1723,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder getElementReliquarySetResponseBuilder() {
         return internalGetElementReliquarySetResponseFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder getElementReliquarySetResponseOrBuilder() {
-        if ((detailCase_ == 776) && (elementReliquarySetResponseBuilder_ != null)) {
+        if ((detailCase_ == 1657) && (elementReliquarySetResponseBuilder_ != null)) {
           return elementReliquarySetResponseBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 776) {
+          if (detailCase_ == 1657) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 776;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse ElementReliquarySetResponse = 1657;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder> 
           internalGetElementReliquarySetResponseFieldBuilder() {
         if (elementReliquarySetResponseBuilder_ == null) {
-          if (!(detailCase_ == 776)) {
+          if (!(detailCase_ == 1657)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance();
           }
           elementReliquarySetResponseBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1759,7 +1759,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 776;
+        detailCase_ = 1657;
         onChanged();
         return elementReliquarySetResponseBuilder_;
       }
@@ -1767,33 +1767,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder> elementReliquaryResponseBuilder_;
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        * @return Whether the elementReliquaryResponse field is set.
        */
       @java.lang.Override
       public boolean hasElementReliquaryResponse() {
-        return detailCase_ == 991;
+        return detailCase_ == 1239;
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        * @return The elementReliquaryResponse.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse getElementReliquaryResponse() {
         if (elementReliquaryResponseBuilder_ == null) {
-          if (detailCase_ == 991) {
+          if (detailCase_ == 1239) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance();
         } else {
-          if (detailCase_ == 991) {
+          if (detailCase_ == 1239) {
             return elementReliquaryResponseBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        */
       public Builder setElementReliquaryResponse(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse value) {
         if (elementReliquaryResponseBuilder_ == null) {
@@ -1803,11 +1803,11 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementReliquaryResponseBuilder_.setMessage(value);
         }
-        detailCase_ = 991;
+        detailCase_ = 1239;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        */
       public Builder setElementReliquaryResponse(
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder builderForValue) {
@@ -1817,15 +1817,15 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementReliquaryResponseBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 991;
+        detailCase_ = 1239;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        */
       public Builder mergeElementReliquaryResponse(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse value) {
         if (elementReliquaryResponseBuilder_ == null) {
-          if (detailCase_ == 991 &&
+          if (detailCase_ == 1239 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1834,27 +1834,27 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 991) {
+          if (detailCase_ == 1239) {
             elementReliquaryResponseBuilder_.mergeFrom(value);
           } else {
             elementReliquaryResponseBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 991;
+        detailCase_ = 1239;
         return this;
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        */
       public Builder clearElementReliquaryResponse() {
         if (elementReliquaryResponseBuilder_ == null) {
-          if (detailCase_ == 991) {
+          if (detailCase_ == 1239) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 991) {
+          if (detailCase_ == 1239) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1863,33 +1863,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder getElementReliquaryResponseBuilder() {
         return internalGetElementReliquaryResponseFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder getElementReliquaryResponseOrBuilder() {
-        if ((detailCase_ == 991) && (elementReliquaryResponseBuilder_ != null)) {
+        if ((detailCase_ == 1239) && (elementReliquaryResponseBuilder_ != null)) {
           return elementReliquaryResponseBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 991) {
+          if (detailCase_ == 1239) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 991;</code>
+       * <code>.GameplayRecommendationElementReliquaryResponse ElementReliquaryResponse = 1239;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder> 
           internalGetElementReliquaryResponseFieldBuilder() {
         if (elementReliquaryResponseBuilder_ == null) {
-          if (!(detailCase_ == 991)) {
+          if (!(detailCase_ == 1239)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance();
           }
           elementReliquaryResponseBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1899,7 +1899,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 991;
+        detailCase_ = 1239;
         onChanged();
         return elementReliquaryResponseBuilder_;
       }
@@ -1907,33 +1907,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponseOrBuilder> elementWeaponResponseBuilder_;
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        * @return Whether the elementWeaponResponse field is set.
        */
       @java.lang.Override
       public boolean hasElementWeaponResponse() {
-        return detailCase_ == 1466;
+        return detailCase_ == 72;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        * @return The elementWeaponResponse.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse getElementWeaponResponse() {
         if (elementWeaponResponseBuilder_ == null) {
-          if (detailCase_ == 1466) {
+          if (detailCase_ == 72) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance();
         } else {
-          if (detailCase_ == 1466) {
+          if (detailCase_ == 72) {
             return elementWeaponResponseBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        */
       public Builder setElementWeaponResponse(emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse value) {
         if (elementWeaponResponseBuilder_ == null) {
@@ -1943,11 +1943,11 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementWeaponResponseBuilder_.setMessage(value);
         }
-        detailCase_ = 1466;
+        detailCase_ = 72;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        */
       public Builder setElementWeaponResponse(
           emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.Builder builderForValue) {
@@ -1957,15 +1957,15 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementWeaponResponseBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1466;
+        detailCase_ = 72;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        */
       public Builder mergeElementWeaponResponse(emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse value) {
         if (elementWeaponResponseBuilder_ == null) {
-          if (detailCase_ == 1466 &&
+          if (detailCase_ == 72 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1974,27 +1974,27 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 1466) {
+          if (detailCase_ == 72) {
             elementWeaponResponseBuilder_.mergeFrom(value);
           } else {
             elementWeaponResponseBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1466;
+        detailCase_ = 72;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        */
       public Builder clearElementWeaponResponse() {
         if (elementWeaponResponseBuilder_ == null) {
-          if (detailCase_ == 1466) {
+          if (detailCase_ == 72) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1466) {
+          if (detailCase_ == 72) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2003,33 +2003,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.Builder getElementWeaponResponseBuilder() {
         return internalGetElementWeaponResponseFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponseOrBuilder getElementWeaponResponseOrBuilder() {
-        if ((detailCase_ == 1466) && (elementWeaponResponseBuilder_ != null)) {
+        if ((detailCase_ == 72) && (elementWeaponResponseBuilder_ != null)) {
           return elementWeaponResponseBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1466) {
+          if (detailCase_ == 72) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 1466;</code>
+       * <code>._GameplayRecommendationElementWeaponResponse ElementWeaponResponse = 72;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponseOrBuilder> 
           internalGetElementWeaponResponseFieldBuilder() {
         if (elementWeaponResponseBuilder_ == null) {
-          if (!(detailCase_ == 1466)) {
+          if (!(detailCase_ == 72)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance();
           }
           elementWeaponResponseBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2039,7 +2039,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1466;
+        detailCase_ = 72;
         onChanged();
         return elementWeaponResponseBuilder_;
       }
@@ -2047,33 +2047,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse, emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponseOrBuilder> weaponResponseBuilder_;
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        * @return Whether the weaponResponse field is set.
        */
       @java.lang.Override
       public boolean hasWeaponResponse() {
-        return detailCase_ == 1872;
+        return detailCase_ == 1060;
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        * @return The weaponResponse.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse getWeaponResponse() {
         if (weaponResponseBuilder_ == null) {
-          if (detailCase_ == 1872) {
+          if (detailCase_ == 1060) {
             return (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.getDefaultInstance();
         } else {
-          if (detailCase_ == 1872) {
+          if (detailCase_ == 1060) {
             return weaponResponseBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        */
       public Builder setWeaponResponse(emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse value) {
         if (weaponResponseBuilder_ == null) {
@@ -2083,11 +2083,11 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           weaponResponseBuilder_.setMessage(value);
         }
-        detailCase_ = 1872;
+        detailCase_ = 1060;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        */
       public Builder setWeaponResponse(
           emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.Builder builderForValue) {
@@ -2097,15 +2097,15 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           weaponResponseBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1872;
+        detailCase_ = 1060;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        */
       public Builder mergeWeaponResponse(emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse value) {
         if (weaponResponseBuilder_ == null) {
-          if (detailCase_ == 1872 &&
+          if (detailCase_ == 1060 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2114,27 +2114,27 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 1872) {
+          if (detailCase_ == 1060) {
             weaponResponseBuilder_.mergeFrom(value);
           } else {
             weaponResponseBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1872;
+        detailCase_ = 1060;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        */
       public Builder clearWeaponResponse() {
         if (weaponResponseBuilder_ == null) {
-          if (detailCase_ == 1872) {
+          if (detailCase_ == 1060) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1872) {
+          if (detailCase_ == 1060) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2143,33 +2143,33 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.Builder getWeaponResponseBuilder() {
         return internalGetWeaponResponseFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponseOrBuilder getWeaponResponseOrBuilder() {
-        if ((detailCase_ == 1872) && (weaponResponseBuilder_ != null)) {
+        if ((detailCase_ == 1060) && (weaponResponseBuilder_ != null)) {
           return weaponResponseBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1872) {
+          if (detailCase_ == 1060) {
             return (emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1872;</code>
+       * <code>._GameplayRecommendationWeaponResponse WeaponResponse = 1060;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse, emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponseOrBuilder> 
           internalGetWeaponResponseFieldBuilder() {
         if (weaponResponseBuilder_ == null) {
-          if (!(detailCase_ == 1872)) {
+          if (!(detailCase_ == 1060)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.getDefaultInstance();
           }
           weaponResponseBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2179,7 +2179,7 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1872;
+        detailCase_ = 1060;
         onChanged();
         return weaponResponseBuilder_;
       }
@@ -2258,24 +2258,24 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
       "_GameplayRecommendationElementWeaponResp" +
       "onse.proto\0321_GameplayRecommendationReliq" +
       "uarySetResponse.proto\032+_GameplayRecommen" +
-      "dationWeaponResponse.proto\"\370\004\n\034GetGamepl" +
-      "ayRecommendationRsp\022\017\n\007retcode\030\002 \001(\005\022\014\n\004" +
-      "type\030\003 \001(\r\022\021\n\tavatar_id\030\t \001(\r\022>\n\rSkillRe" +
-      "sponse\030\200\001 \001(\0132$.GameplayRecommendationSk" +
-      "illResponseH\000\022F\n\021ReliquaryResponse\030\224\001 \001(" +
+      "dationWeaponResponse.proto\"\367\004\n\034GetGamepl" +
+      "ayRecommendationRsp\022\017\n\007retcode\030\014 \001(\005\022\014\n\004" +
+      "type\030\006 \001(\r\022\021\n\tavatar_id\030\016 \001(\r\022>\n\rSkillRe" +
+      "sponse\030\200\016 \001(\0132$.GameplayRecommendationSk" +
+      "illResponseH\000\022F\n\021ReliquaryResponse\030\204\004 \001(" +
       "\0132(.GameplayRecommendationReliquaryRespo" +
-      "nseH\000\022M\n\024ReliquarySetResponse\030\354\003 \001(\0132,._" +
+      "nseH\000\022M\n\024ReliquarySetResponse\030\231\007 \001(\0132,._" +
       "GameplayRecommendationReliquarySetRespon" +
-      "seH\000\022[\n\033ElementReliquarySetResponse\030\210\006 \001" +
+      "seH\000\022[\n\033ElementReliquarySetResponse\030\371\014 \001" +
       "(\01323._GameplayRecommendationElementReliq" +
       "uarySetResponseH\000\022T\n\030ElementReliquaryRes" +
-      "ponse\030\337\007 \001(\0132/.GameplayRecommendationEle" +
-      "mentReliquaryResponseH\000\022O\n\025ElementWeapon" +
-      "Response\030\272\013 \001(\0132-._GameplayRecommendatio" +
-      "nElementWeaponResponseH\000\022A\n\016WeaponRespon" +
-      "se\030\320\016 \001(\0132&._GameplayRecommendationWeapo" +
-      "nResponseH\000B\010\n\006detailB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "ponse\030\327\t \001(\0132/.GameplayRecommendationEle" +
+      "mentReliquaryResponseH\000\022N\n\025ElementWeapon" +
+      "Response\030H \001(\0132-._GameplayRecommendation" +
+      "ElementWeaponResponseH\000\022A\n\016WeaponRespons" +
+      "e\030\244\010 \001(\0132&._GameplayRecommendationWeapon" +
+      "ResponseH\000B\010\n\006detailB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

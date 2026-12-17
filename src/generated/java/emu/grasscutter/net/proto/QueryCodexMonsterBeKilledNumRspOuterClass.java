@@ -31,17 +31,17 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 codex_id_list = 9;</code>
+     * <code>repeated uint32 codex_id_list = 1;</code>
      * @return A list containing the codexIdList.
      */
     java.util.List<java.lang.Integer> getCodexIdListList();
     /**
-     * <code>repeated uint32 codex_id_list = 9;</code>
+     * <code>repeated uint32 codex_id_list = 1;</code>
      * @return The count of codexIdList.
      */
     int getCodexIdListCount();
     /**
-     * <code>repeated uint32 codex_id_list = 9;</code>
+     * <code>repeated uint32 codex_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The codexIdList at the given index.
      */
@@ -82,7 +82,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
     int getBMCNAMPBGAF(int index);
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -132,12 +132,12 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
               emu.grasscutter.net.proto.QueryCodexMonsterBeKilledNumRspOuterClass.QueryCodexMonsterBeKilledNumRsp.class, emu.grasscutter.net.proto.QueryCodexMonsterBeKilledNumRspOuterClass.QueryCodexMonsterBeKilledNumRsp.Builder.class);
     }
 
-    public static final int CODEX_ID_LIST_FIELD_NUMBER = 9;
+    public static final int CODEX_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList codexIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 codex_id_list = 9;</code>
+     * <code>repeated uint32 codex_id_list = 1;</code>
      * @return A list containing the codexIdList.
      */
     @java.lang.Override
@@ -146,14 +146,14 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
       return codexIdList_;
     }
     /**
-     * <code>repeated uint32 codex_id_list = 9;</code>
+     * <code>repeated uint32 codex_id_list = 1;</code>
      * @return The count of codexIdList.
      */
     public int getCodexIdListCount() {
       return codexIdList_.size();
     }
     /**
-     * <code>repeated uint32 codex_id_list = 9;</code>
+     * <code>repeated uint32 codex_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The codexIdList at the given index.
      */
@@ -222,10 +222,10 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
     }
     private int bMCNAMPBGAFMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 14;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -248,15 +248,15 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
-      }
       if (getCodexIdListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(codexIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < codexIdList_.size(); i++) {
         output.writeUInt32NoTag(codexIdList_.getInt(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
       }
       if (getGOIJKJBPKAFList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -276,10 +276,6 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < codexIdList_.size(); i++) {
@@ -293,6 +289,10 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
               .computeInt32SizeNoTag(dataSize);
         }
         codexIdListMemoizedSerializedSize = dataSize;
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, retcode_);
       }
       {
         int dataSize = 0;
@@ -636,18 +636,13 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
               case 0:
                 done = true;
                 break;
-              case 32: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 72: {
+              case 8: {
                 int v = input.readUInt32();
                 ensureCodexIdListIsMutable();
                 codexIdList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureCodexIdListIsMutable();
@@ -656,7 +651,12 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
+              } // case 10
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
               case 160000: {
                 int v = input.readUInt32();
                 ensureGOIJKJBPKAFIsMutable();
@@ -714,7 +714,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 codex_id_list = 9;</code>
+       * <code>repeated uint32 codex_id_list = 1;</code>
        * @return A list containing the codexIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -723,14 +723,14 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         return codexIdList_;
       }
       /**
-       * <code>repeated uint32 codex_id_list = 9;</code>
+       * <code>repeated uint32 codex_id_list = 1;</code>
        * @return The count of codexIdList.
        */
       public int getCodexIdListCount() {
         return codexIdList_.size();
       }
       /**
-       * <code>repeated uint32 codex_id_list = 9;</code>
+       * <code>repeated uint32 codex_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The codexIdList at the given index.
        */
@@ -738,7 +738,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         return codexIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 codex_id_list = 9;</code>
+       * <code>repeated uint32 codex_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The codexIdList to set.
        * @return This builder for chaining.
@@ -753,7 +753,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated uint32 codex_id_list = 9;</code>
+       * <code>repeated uint32 codex_id_list = 1;</code>
        * @param value The codexIdList to add.
        * @return This builder for chaining.
        */
@@ -766,7 +766,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated uint32 codex_id_list = 9;</code>
+       * <code>repeated uint32 codex_id_list = 1;</code>
        * @param values The codexIdList to add.
        * @return This builder for chaining.
        */
@@ -780,7 +780,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated uint32 codex_id_list = 9;</code>
+       * <code>repeated uint32 codex_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCodexIdList() {
@@ -960,7 +960,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -968,7 +968,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -980,7 +980,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1057,8 +1057,8 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
     java.lang.String[] descriptorData = {
       "\n%QueryCodexMonsterBeKilledNumRsp.proto\"" +
       "w\n\037QueryCodexMonsterBeKilledNumRsp\022\025\n\rco" +
-      "dex_id_list\030\t \003(\r\022\025\n\013GOIJKJBPKAF\030\240\234\001 \003(\r" +
-      "\022\025\n\013BMCNAMPBGAF\030\241\234\001 \003(\r\022\017\n\007retcode\030\004 \001(\005" +
+      "dex_id_list\030\001 \003(\r\022\025\n\013GOIJKJBPKAF\030\240\234\001 \003(\r" +
+      "\022\025\n\013BMCNAMPBGAF\030\241\234\001 \003(\r\022\017\n\007retcode\030\016 \001(\005" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

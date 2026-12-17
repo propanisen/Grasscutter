@@ -31,25 +31,25 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> 
         getAchievementListList();
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     emu.grasscutter.net.proto.AchievementOuterClass.Achievement getAchievementList(int index);
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     int getAchievementListCount();
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> 
         getAchievementListOrBuilderList();
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder getAchievementListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.AchievementUpdateNotifyOuterClass.AchievementUpdateNotify.class, emu.grasscutter.net.proto.AchievementUpdateNotifyOuterClass.AchievementUpdateNotify.Builder.class);
     }
 
-    public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 13;
+    public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_;
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> getAchievementListList() {
       return achievementList_;
     }
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> 
@@ -116,21 +116,21 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
       return achievementList_;
     }
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     @java.lang.Override
     public int getAchievementListCount() {
       return achievementList_.size();
     }
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AchievementOuterClass.Achievement getAchievementList(int index) {
       return achievementList_.get(index);
     }
     /**
-     * <code>repeated .Achievement achievement_list = 13;</code>
+     * <code>repeated .Achievement achievement_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder getAchievementListOrBuilder(
@@ -153,7 +153,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < achievementList_.size(); i++) {
-        output.writeMessage(13, achievementList_.get(i));
+        output.writeMessage(4, achievementList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 34: {
                 emu.grasscutter.net.proto.AchievementOuterClass.Achievement m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AchievementOuterClass.Achievement.parser(),
@@ -469,7 +469,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
                   achievementListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.AchievementOuterClass.Achievement, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder, emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> achievementListBuilder_;
 
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> getAchievementListList() {
         if (achievementListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public int getAchievementListCount() {
         if (achievementListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement getAchievementList(int index) {
         if (achievementListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder setAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement value) {
@@ -545,7 +545,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder setAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder addAchievementList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement value) {
         if (achievementListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder addAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement value) {
@@ -588,7 +588,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder addAchievementList(
           emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder addAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder addAllAchievementList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AchievementOuterClass.Achievement> values) {
@@ -631,7 +631,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder clearAchievementList() {
         if (achievementListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public Builder removeAchievementList(int index) {
         if (achievementListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder getAchievementListBuilder(
           int index) {
         return internalGetAchievementListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder getAchievementListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> 
            getAchievementListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder addAchievementListBuilder() {
         return internalGetAchievementListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AchievementOuterClass.Achievement.getDefaultInstance());
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder addAchievementListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.getDefaultInstance());
       }
       /**
-       * <code>repeated .Achievement achievement_list = 13;</code>
+       * <code>repeated .Achievement achievement_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder> 
            getAchievementListBuilderList() {
@@ -788,7 +788,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035AchievementUpdateNotify.proto\032\021Achieve" +
       "ment.proto\"A\n\027AchievementUpdateNotify\022&\n" +
-      "\020achievement_list\030\r \003(\0132\014.AchievementB\033\n" +
+      "\020achievement_list\030\004 \003(\0132\014.AchievementB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

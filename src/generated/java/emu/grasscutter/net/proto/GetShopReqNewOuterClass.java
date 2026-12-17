@@ -31,7 +31,7 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param = 9;</code>
+     * <code>uint32 param = 20000;</code>
      * @return The param.
      */
     int getParam();
@@ -78,10 +78,10 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.GetShopReqNewOuterClass.GetShopReqNew.class, emu.grasscutter.net.proto.GetShopReqNewOuterClass.GetShopReqNew.Builder.class);
     }
 
-    public static final int PARAM_FIELD_NUMBER = 9;
+    public static final int PARAM_FIELD_NUMBER = 20000;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 9;</code>
+     * <code>uint32 param = 20000;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (param_ != 0) {
-        output.writeUInt32(9, param_);
+        output.writeUInt32(20000, param_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
       int size = 0;
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, param_);
+          .computeUInt32Size(20000, param_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 160000: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
 
       private int param_ ;
       /**
-       * <code>uint32 param = 9;</code>
+       * <code>uint32 param = 20000;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
         return param_;
       }
       /**
-       * <code>uint32 param = 9;</code>
+       * <code>uint32 param = 20000;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 param = 9;</code>
+       * <code>uint32 param = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -481,9 +481,9 @@ public final class GetShopReqNewOuterClass extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023GetShopReqNew.proto\"\036\n\rGetShopReqNew\022\r" +
-      "\n\005param\030\t \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\023GetShopReqNew.proto\" \n\rGetShopReqNew\022\017" +
+      "\n\005param\030\240\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

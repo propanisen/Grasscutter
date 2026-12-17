@@ -8,13 +8,13 @@ import "IceCreatureGadgetInfo.proto";
 import "Vector.proto";
 
 message IceCreatureBuildReq {
-  IceCreatureLimitType limit_type = 10;
-  Vector pos = 1;
+  IceCreatureLimitType limit_type = 15;
+  Vector pos = 14;
   repeated AbilityScalarValueEntry global_value_list = 4;
-  uint32 map_layer_id = 8;
-  bool unk_11 = 12;
-  BPAEPJHBOFM build_detail = 2;
-  Vector rot = 9;
-  repeated fixed64 replace_guid_list = 11;
-  uint32 gadget_id = 15;
+  uint32 map_layer_id = 9;
+  bool unk_11 = 2;
+  BPAEPJHBOFM build_detail = 1;
+  Vector rot = 3;
+  repeated fixed64 replace_guid_list = 20000;
+  uint32 gadget_id = 6;
 }

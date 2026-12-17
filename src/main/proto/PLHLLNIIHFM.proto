@@ -3,15 +3,15 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message PLHLLNIIHFM {
-  string name = 1;
-  float DAIKCJKFELO = 9;
-  uint32 FHFLGLCGNGN = 11;
-  int32 type = 2;
-  uint32 AENPIDPILAB = 6;
-  float MBCEBOONOED = 8;
-  bool JAIKAMEDKOB = 7;
-  bool LGHFIJLEMJE = 5;
-  bool is_active = 3;
-  bool is_show = 4;
-  bool CDPCEOCEJGK = 10;
+  string name = 20000;
+  float DAIKCJKFELO = 20001;
+  uint32 FHFLGLCGNGN = 20002;
+  int32 type = 20003;
+  uint32 AENPIDPILAB = 20004;
+  float MBCEBOONOED = 20005;
+  bool JAIKAMEDKOB = 20006;
+  bool LGHFIJLEMJE = 20007;
+  bool is_active = 20008;
+  bool is_show = 20009;
+  bool CDPCEOCEJGK = 20010;
 }

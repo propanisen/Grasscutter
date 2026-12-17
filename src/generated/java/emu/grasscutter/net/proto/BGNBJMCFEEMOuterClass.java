@@ -31,13 +31,13 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool DIANLDINACO = 1;</code>
+     * <code>bool DIANLDINACO = 20000;</code>
      * @return The dIANLDINACO.
      */
     boolean getDIANLDINACO();
 
     /**
-     * <code>float DENEBOMILAI = 2;</code>
+     * <code>float DENEBOMILAI = 20001;</code>
      * @return The dENEBOMILAI.
      */
     float getDENEBOMILAI();
@@ -84,10 +84,10 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM.class, emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM.Builder.class);
     }
 
-    public static final int DIANLDINACO_FIELD_NUMBER = 1;
+    public static final int DIANLDINACO_FIELD_NUMBER = 20000;
     private boolean dIANLDINACO_ = false;
     /**
-     * <code>bool DIANLDINACO = 1;</code>
+     * <code>bool DIANLDINACO = 20000;</code>
      * @return The dIANLDINACO.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
       return dIANLDINACO_;
     }
 
-    public static final int DENEBOMILAI_FIELD_NUMBER = 2;
+    public static final int DENEBOMILAI_FIELD_NUMBER = 20001;
     private float dENEBOMILAI_ = 0F;
     /**
-     * <code>float DENEBOMILAI = 2;</code>
+     * <code>float DENEBOMILAI = 20001;</code>
      * @return The dENEBOMILAI.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (dIANLDINACO_ != false) {
-        output.writeBool(1, dIANLDINACO_);
+        output.writeBool(20000, dIANLDINACO_);
       }
       if (java.lang.Float.floatToRawIntBits(dENEBOMILAI_) != 0) {
-        output.writeFloat(2, dENEBOMILAI_);
+        output.writeFloat(20001, dENEBOMILAI_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (dIANLDINACO_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, dIANLDINACO_);
+          .computeBoolSize(20000, dIANLDINACO_);
       }
       if (java.lang.Float.floatToRawIntBits(dENEBOMILAI_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(2, dENEBOMILAI_);
+          .computeFloatSize(20001, dENEBOMILAI_);
       }
       return size;
     }
@@ -400,16 +400,16 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 dIANLDINACO_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 21: {
+              } // case 160000
+              case 160013: {
                 dENEBOMILAI_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 21
+              } // case 160013
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -429,7 +429,7 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean dIANLDINACO_ ;
       /**
-       * <code>bool DIANLDINACO = 1;</code>
+       * <code>bool DIANLDINACO = 20000;</code>
        * @return The dIANLDINACO.
        */
       @java.lang.Override
@@ -437,7 +437,7 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
         return dIANLDINACO_;
       }
       /**
-       * <code>bool DIANLDINACO = 1;</code>
+       * <code>bool DIANLDINACO = 20000;</code>
        * @param value The dIANLDINACO to set.
        * @return This builder for chaining.
        */
@@ -449,7 +449,7 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool DIANLDINACO = 1;</code>
+       * <code>bool DIANLDINACO = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDIANLDINACO() {
@@ -461,7 +461,7 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
 
       private float dENEBOMILAI_ ;
       /**
-       * <code>float DENEBOMILAI = 2;</code>
+       * <code>float DENEBOMILAI = 20001;</code>
        * @return The dENEBOMILAI.
        */
       @java.lang.Override
@@ -469,7 +469,7 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
         return dENEBOMILAI_;
       }
       /**
-       * <code>float DENEBOMILAI = 2;</code>
+       * <code>float DENEBOMILAI = 20001;</code>
        * @param value The dENEBOMILAI to set.
        * @return This builder for chaining.
        */
@@ -481,7 +481,7 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float DENEBOMILAI = 2;</code>
+       * <code>float DENEBOMILAI = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDENEBOMILAI() {
@@ -556,9 +556,9 @@ public final class BGNBJMCFEEMOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BGNBJMCFEEM.proto\"7\n\013BGNBJMCFEEM\022\023\n\013DI" +
-      "ANLDINACO\030\001 \001(\010\022\023\n\013DENEBOMILAI\030\002 \001(\002B\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021BGNBJMCFEEM.proto\";\n\013BGNBJMCFEEM\022\025\n\013DI" +
+      "ANLDINACO\030\240\234\001 \001(\010\022\025\n\013DENEBOMILAI\030\241\234\001 \001(\002" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

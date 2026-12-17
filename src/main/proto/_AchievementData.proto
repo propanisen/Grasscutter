@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "DBMABEGBDEN.proto";
 
 message _AchievementData {
-  DBMABEGBDEN data = 1;
+  DBMABEGBDEN data = 20000;
 }

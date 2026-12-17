@@ -31,7 +31,7 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 monster_entity_id = 13;</code>
+     * <code>uint32 monster_entity_id = 5;</code>
      * @return The monsterEntityId.
      */
     int getMonsterEntityId();
@@ -78,10 +78,10 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.MonsterForceAlertNotifyOuterClass.MonsterForceAlertNotify.class, emu.grasscutter.net.proto.MonsterForceAlertNotifyOuterClass.MonsterForceAlertNotify.Builder.class);
     }
 
-    public static final int MONSTER_ENTITY_ID_FIELD_NUMBER = 13;
+    public static final int MONSTER_ENTITY_ID_FIELD_NUMBER = 5;
     private int monsterEntityId_ = 0;
     /**
-     * <code>uint32 monster_entity_id = 13;</code>
+     * <code>uint32 monster_entity_id = 5;</code>
      * @return The monsterEntityId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (monsterEntityId_ != 0) {
-        output.writeUInt32(13, monsterEntityId_);
+        output.writeUInt32(5, monsterEntityId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
       int size = 0;
       if (monsterEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, monsterEntityId_);
+          .computeUInt32Size(5, monsterEntityId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 40: {
                 monsterEntityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
 
       private int monsterEntityId_ ;
       /**
-       * <code>uint32 monster_entity_id = 13;</code>
+       * <code>uint32 monster_entity_id = 5;</code>
        * @return The monsterEntityId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
         return monsterEntityId_;
       }
       /**
-       * <code>uint32 monster_entity_id = 13;</code>
+       * <code>uint32 monster_entity_id = 5;</code>
        * @param value The monsterEntityId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 monster_entity_id = 13;</code>
+       * <code>uint32 monster_entity_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterEntityId() {
@@ -483,7 +483,7 @@ public final class MonsterForceAlertNotifyOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035MonsterForceAlertNotify.proto\"4\n\027Monst" +
       "erForceAlertNotify\022\031\n\021monster_entity_id\030" +
-      "\r \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

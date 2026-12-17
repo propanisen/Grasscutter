@@ -31,24 +31,24 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+     * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
      * @return A list containing the eNIINHOKAJO.
      */
     java.util.List<java.lang.Integer> getENIINHOKAJOList();
     /**
-     * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+     * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
      * @return The count of eNIINHOKAJO.
      */
     int getENIINHOKAJOCount();
     /**
-     * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+     * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
      * @param index The index of the element to return.
      * @return The eNIINHOKAJO at the given index.
      */
     int getENIINHOKAJO(int index);
 
     /**
-     * <code>uint32 MMCBCEOJBPB = 1;</code>
+     * <code>uint32 MMCBCEOJBPB = 20001;</code>
      * @return The mMCBCEOJBPB.
      */
     int getMMCBCEOJBPB();
@@ -96,12 +96,12 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.KIGCLNGFMNDOuterClass.KIGCLNGFMND.class, emu.grasscutter.net.proto.KIGCLNGFMNDOuterClass.KIGCLNGFMND.Builder.class);
     }
 
-    public static final int ENIINHOKAJO_FIELD_NUMBER = 2;
+    public static final int ENIINHOKAJO_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList eNIINHOKAJO_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+     * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
      * @return A list containing the eNIINHOKAJO.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
       return eNIINHOKAJO_;
     }
     /**
-     * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+     * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
      * @return The count of eNIINHOKAJO.
      */
     public int getENIINHOKAJOCount() {
       return eNIINHOKAJO_.size();
     }
     /**
-     * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+     * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
      * @param index The index of the element to return.
      * @return The eNIINHOKAJO at the given index.
      */
@@ -126,10 +126,10 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int eNIINHOKAJOMemoizedSerializedSize = -1;
 
-    public static final int MMCBCEOJBPB_FIELD_NUMBER = 1;
+    public static final int MMCBCEOJBPB_FIELD_NUMBER = 20001;
     private int mMCBCEOJBPB_ = 0;
     /**
-     * <code>uint32 MMCBCEOJBPB = 1;</code>
+     * <code>uint32 MMCBCEOJBPB = 20001;</code>
      * @return The mMCBCEOJBPB.
      */
     @java.lang.Override
@@ -152,24 +152,20 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (mMCBCEOJBPB_ != 0) {
-        output.writeUInt32(1, mMCBCEOJBPB_);
-      }
       if (getENIINHOKAJOList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(eNIINHOKAJOMemoizedSerializedSize);
       }
       for (int i = 0; i < eNIINHOKAJO_.size(); i++) {
         output.writeUInt32NoTag(eNIINHOKAJO_.getInt(i));
       }
+      if (mMCBCEOJBPB_ != 0) {
+        output.writeUInt32(20001, mMCBCEOJBPB_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mMCBCEOJBPB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, mMCBCEOJBPB_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < eNIINHOKAJO_.size(); i++) {
@@ -178,11 +174,15 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getENIINHOKAJOList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         eNIINHOKAJOMemoizedSerializedSize = dataSize;
+      }
+      if (mMCBCEOJBPB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, mMCBCEOJBPB_);
       }
       return size;
     }
@@ -454,18 +454,13 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                mMCBCEOJBPB_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureENIINHOKAJOIsMutable();
                 eNIINHOKAJO_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureENIINHOKAJOIsMutable();
@@ -474,7 +469,12 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
+              } // case 160002
+              case 160008: {
+                mMCBCEOJBPB_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+       * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
        * @return A list containing the eNIINHOKAJO.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         return eNIINHOKAJO_;
       }
       /**
-       * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+       * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
        * @return The count of eNIINHOKAJO.
        */
       public int getENIINHOKAJOCount() {
         return eNIINHOKAJO_.size();
       }
       /**
-       * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+       * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
        * @param index The index of the element to return.
        * @return The eNIINHOKAJO at the given index.
        */
@@ -524,7 +524,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         return eNIINHOKAJO_.getInt(index);
       }
       /**
-       * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+       * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
        * @param index The index to set the value at.
        * @param value The eNIINHOKAJO to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+       * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
        * @param value The eNIINHOKAJO to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+       * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
        * @param values The eNIINHOKAJO to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 ENIINHOKAJO = 2;</code>
+       * <code>repeated uint32 ENIINHOKAJO = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearENIINHOKAJO() {
@@ -578,7 +578,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mMCBCEOJBPB_ ;
       /**
-       * <code>uint32 MMCBCEOJBPB = 1;</code>
+       * <code>uint32 MMCBCEOJBPB = 20001;</code>
        * @return The mMCBCEOJBPB.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         return mMCBCEOJBPB_;
       }
       /**
-       * <code>uint32 MMCBCEOJBPB = 1;</code>
+       * <code>uint32 MMCBCEOJBPB = 20001;</code>
        * @param value The mMCBCEOJBPB to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 MMCBCEOJBPB = 1;</code>
+       * <code>uint32 MMCBCEOJBPB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMMCBCEOJBPB() {
@@ -673,9 +673,9 @@ public final class KIGCLNGFMNDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KIGCLNGFMND.proto\"7\n\013KIGCLNGFMND\022\023\n\013EN" +
-      "IINHOKAJO\030\002 \003(\r\022\023\n\013MMCBCEOJBPB\030\001 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021KIGCLNGFMND.proto\";\n\013KIGCLNGFMND\022\025\n\013EN" +
+      "IINHOKAJO\030\240\234\001 \003(\r\022\025\n\013MMCBCEOJBPB\030\241\234\001 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "HomeSceneArrangementInfo.proto";
 
 message HomeGetArrangementInfoRsp {
-  repeated HomeSceneArrangementInfo scene_arrangement_info_list = 13;
-  int32 retcode = 12;
+  repeated HomeSceneArrangementInfo scene_arrangement_info_list = 15;
+  int32 retcode = 1;
 }

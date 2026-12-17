@@ -6,11 +6,11 @@ import "DungeonEntryInfo.proto";
 import "DungeonEntryPointInfo.proto";
 
 message DungeonEntryInfoRsp {
-  repeated DungeonEntryPointInfo dungeon_entry_point_list = 4;
-  repeated DungeonEntryInfo dungeon_entry_list = 13;
-  uint32 recommend_dungeon_id = 7;
-  bool HGBKKNDDABP = 9;
-  uint32 point_id = 12;
-  int32 retcode = 14;
-  uint32 _first_pass_reward_status = 10;
+  repeated DungeonEntryPointInfo dungeon_entry_point_list = 8;
+  repeated DungeonEntryInfo dungeon_entry_list = 5;
+  uint32 recommend_dungeon_id = 10;
+  bool HGBKKNDDABP = 13;
+  uint32 point_id = 4;
+  int32 retcode = 12;
+  uint32 _first_pass_reward_status = 1;
 }

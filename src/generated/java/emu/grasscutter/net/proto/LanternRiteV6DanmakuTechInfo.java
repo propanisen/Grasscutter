@@ -31,54 +31,54 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getTechNodeIdLevelListList();
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTechNodeIdLevelList(int index);
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     int getTechNodeIdLevelListCount();
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getTechNodeIdLevelListOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTechNodeIdLevelListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+     * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
      * @return A list containing the unlockedTechGroupIdList.
      */
     java.util.List<java.lang.Integer> getUnlockedTechGroupIdListList();
     /**
-     * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+     * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
      * @return The count of unlockedTechGroupIdList.
      */
     int getUnlockedTechGroupIdListCount();
     /**
-     * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+     * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The unlockedTechGroupIdList at the given index.
      */
     int getUnlockedTechGroupIdList(int index);
 
     /**
-     * <code>uint32 _boss_coin_num = 15;</code>
+     * <code>uint32 _boss_coin_num = 5;</code>
      * @return The bossCoinNum.
      */
     int getBossCoinNum();
 
     /**
-     * <code>uint32 coin_num = 1;</code>
+     * <code>uint32 coin_num = 3;</code>
      * @return The coinNum.
      */
     int getCoinNum();
@@ -127,18 +127,18 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.class, emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.Builder.class);
     }
 
-    public static final int _TECH_NODE_ID_LEVEL_LIST_FIELD_NUMBER = 13;
+    public static final int _TECH_NODE_ID_LEVEL_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> TechNodeIdLevelList_;
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getTechNodeIdLevelListList() {
       return TechNodeIdLevelList_;
     }
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -146,21 +146,21 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
       return TechNodeIdLevelList_;
     }
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     @java.lang.Override
     public int getTechNodeIdLevelListCount() {
       return TechNodeIdLevelList_.size();
     }
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTechNodeIdLevelList(int index) {
       return TechNodeIdLevelList_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+     * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTechNodeIdLevelListOrBuilder(
@@ -168,12 +168,12 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
       return TechNodeIdLevelList_.get(index);
     }
 
-    public static final int _UNLOCKED_TECH_GROUP_ID_LIST_FIELD_NUMBER = 14;
+    public static final int _UNLOCKED_TECH_GROUP_ID_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList UnlockedTechGroupIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+     * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
      * @return A list containing the unlockedTechGroupIdList.
      */
     @java.lang.Override
@@ -182,14 +182,14 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
       return UnlockedTechGroupIdList_;
     }
     /**
-     * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+     * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
      * @return The count of unlockedTechGroupIdList.
      */
     public int getUnlockedTechGroupIdListCount() {
       return UnlockedTechGroupIdList_.size();
     }
     /**
-     * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+     * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The unlockedTechGroupIdList at the given index.
      */
@@ -198,10 +198,10 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
     }
     private int UnlockedTechGroupIdListMemoizedSerializedSize = -1;
 
-    public static final int _BOSS_COIN_NUM_FIELD_NUMBER = 15;
+    public static final int _BOSS_COIN_NUM_FIELD_NUMBER = 5;
     private int BossCoinNum_ = 0;
     /**
-     * <code>uint32 _boss_coin_num = 15;</code>
+     * <code>uint32 _boss_coin_num = 5;</code>
      * @return The bossCoinNum.
      */
     @java.lang.Override
@@ -209,10 +209,10 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
       return BossCoinNum_;
     }
 
-    public static final int COIN_NUM_FIELD_NUMBER = 1;
+    public static final int COIN_NUM_FIELD_NUMBER = 3;
     private int coinNum_ = 0;
     /**
-     * <code>uint32 coin_num = 1;</code>
+     * <code>uint32 coin_num = 3;</code>
      * @return The coinNum.
      */
     @java.lang.Override
@@ -236,20 +236,20 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
                         throws java.io.IOException {
       getSerializedSize();
       if (coinNum_ != 0) {
-        output.writeUInt32(1, coinNum_);
+        output.writeUInt32(3, coinNum_);
       }
-      for (int i = 0; i < TechNodeIdLevelList_.size(); i++) {
-        output.writeMessage(13, TechNodeIdLevelList_.get(i));
+      if (BossCoinNum_ != 0) {
+        output.writeUInt32(5, BossCoinNum_);
       }
       if (getUnlockedTechGroupIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(UnlockedTechGroupIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < UnlockedTechGroupIdList_.size(); i++) {
         output.writeUInt32NoTag(UnlockedTechGroupIdList_.getInt(i));
       }
-      if (BossCoinNum_ != 0) {
-        output.writeUInt32(15, BossCoinNum_);
+      for (int i = 0; i < TechNodeIdLevelList_.size(); i++) {
+        output.writeMessage(10, TechNodeIdLevelList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -257,17 +257,12 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
       int size = 0;
       if (coinNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, coinNum_);
+          .computeUInt32Size(3, coinNum_);
       }
-
-          {
-            final int count = TechNodeIdLevelList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(TechNodeIdLevelList_.get(i));
-            }
-            size += 1 * count;
-          }
+      if (BossCoinNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, BossCoinNum_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < UnlockedTechGroupIdList_.size(); i++) {
@@ -282,10 +277,15 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         }
         UnlockedTechGroupIdListMemoizedSerializedSize = dataSize;
       }
-      if (BossCoinNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, BossCoinNum_);
-      }
+
+          {
+            final int count = TechNodeIdLevelList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(TechNodeIdLevelList_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -619,12 +619,33 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 24: {
                 coinNum_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 8
-              case 106: {
+              } // case 24
+              case 40: {
+                BossCoinNum_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 72: {
+                int v = input.readUInt32();
+                ensureUnlockedTechGroupIdListIsMutable();
+                UnlockedTechGroupIdList_.addInt(v);
+                break;
+              } // case 72
+              case 74: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUnlockedTechGroupIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  UnlockedTechGroupIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 74
+              case 82: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -636,28 +657,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
                   TechNodeIdLevelListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 112: {
-                int v = input.readUInt32();
-                ensureUnlockedTechGroupIdListIsMutable();
-                UnlockedTechGroupIdList_.addInt(v);
-                break;
-              } // case 112
-              case 114: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureUnlockedTechGroupIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  UnlockedTechGroupIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 114
-              case 120: {
-                BossCoinNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 120
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -688,7 +688,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> TechNodeIdLevelListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getTechNodeIdLevelListList() {
         if (TechNodeIdLevelListBuilder_ == null) {
@@ -698,7 +698,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public int getTechNodeIdLevelListCount() {
         if (TechNodeIdLevelListBuilder_ == null) {
@@ -708,7 +708,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTechNodeIdLevelList(int index) {
         if (TechNodeIdLevelListBuilder_ == null) {
@@ -718,7 +718,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder setTechNodeIdLevelList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -733,7 +733,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder setTechNodeIdLevelList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -747,7 +747,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder addTechNodeIdLevelList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (TechNodeIdLevelListBuilder_ == null) {
@@ -761,7 +761,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder addTechNodeIdLevelList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -776,7 +776,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder addTechNodeIdLevelList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -790,7 +790,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder addTechNodeIdLevelList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -804,7 +804,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder addAllTechNodeIdLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -819,7 +819,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder clearTechNodeIdLevelList() {
         if (TechNodeIdLevelListBuilder_ == null) {
@@ -832,7 +832,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public Builder removeTechNodeIdLevelList(int index) {
         if (TechNodeIdLevelListBuilder_ == null) {
@@ -845,14 +845,14 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getTechNodeIdLevelListBuilder(
           int index) {
         return internalGetTechNodeIdLevelListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTechNodeIdLevelListOrBuilder(
           int index) {
@@ -862,7 +862,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getTechNodeIdLevelListOrBuilderList() {
@@ -873,14 +873,14 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addTechNodeIdLevelListBuilder() {
         return internalGetTechNodeIdLevelListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addTechNodeIdLevelListBuilder(
           int index) {
@@ -888,7 +888,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _tech_node_id_level_list = 13;</code>
+       * <code>repeated .Uint32Pair _tech_node_id_level_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getTechNodeIdLevelListBuilderList() {
@@ -917,7 +917,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+       * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
        * @return A list containing the unlockedTechGroupIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -926,14 +926,14 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return UnlockedTechGroupIdList_;
       }
       /**
-       * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+       * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
        * @return The count of unlockedTechGroupIdList.
        */
       public int getUnlockedTechGroupIdListCount() {
         return UnlockedTechGroupIdList_.size();
       }
       /**
-       * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+       * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
        * @param index The index of the element to return.
        * @return The unlockedTechGroupIdList at the given index.
        */
@@ -941,7 +941,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return UnlockedTechGroupIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+       * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The unlockedTechGroupIdList to set.
        * @return This builder for chaining.
@@ -956,7 +956,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+       * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
        * @param value The unlockedTechGroupIdList to add.
        * @return This builder for chaining.
        */
@@ -969,7 +969,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+       * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
        * @param values The unlockedTechGroupIdList to add.
        * @return This builder for chaining.
        */
@@ -983,7 +983,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 _unlocked_tech_group_id_list = 14;</code>
+       * <code>repeated uint32 _unlocked_tech_group_id_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockedTechGroupIdList() {
@@ -995,7 +995,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
 
       private int BossCoinNum_ ;
       /**
-       * <code>uint32 _boss_coin_num = 15;</code>
+       * <code>uint32 _boss_coin_num = 5;</code>
        * @return The bossCoinNum.
        */
       @java.lang.Override
@@ -1003,7 +1003,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return BossCoinNum_;
       }
       /**
-       * <code>uint32 _boss_coin_num = 15;</code>
+       * <code>uint32 _boss_coin_num = 5;</code>
        * @param value The bossCoinNum to set.
        * @return This builder for chaining.
        */
@@ -1015,7 +1015,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 _boss_coin_num = 15;</code>
+       * <code>uint32 _boss_coin_num = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearBossCoinNum() {
@@ -1027,7 +1027,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
 
       private int coinNum_ ;
       /**
-       * <code>uint32 coin_num = 1;</code>
+       * <code>uint32 coin_num = 3;</code>
        * @return The coinNum.
        */
       @java.lang.Override
@@ -1035,7 +1035,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return coinNum_;
       }
       /**
-       * <code>uint32 coin_num = 1;</code>
+       * <code>uint32 coin_num = 3;</code>
        * @param value The coinNum to set.
        * @return This builder for chaining.
        */
@@ -1047,7 +1047,7 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 coin_num = 1;</code>
+       * <code>uint32 coin_num = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCoinNum() {
@@ -1124,10 +1124,10 @@ public final class LanternRiteV6DanmakuTechInfo extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n#_LanternRiteV6DanmakuTechInfo.proto\032\020U" +
       "int32Pair.proto\"\236\001\n\035_LanternRiteV6Danmak" +
-      "uTechInfo\022-\n\030_tech_node_id_level_list\030\r " +
+      "uTechInfo\022-\n\030_tech_node_id_level_list\030\n " +
       "\003(\0132\013.Uint32Pair\022$\n\034_unlocked_tech_group" +
-      "_id_list\030\016 \003(\r\022\026\n\016_boss_coin_num\030\017 \001(\r\022\020" +
-      "\n\010coin_num\030\001 \001(\rB\033\n\031emu.grasscutter.net." +
+      "_id_list\030\t \003(\r\022\026\n\016_boss_coin_num\030\005 \001(\r\022\020" +
+      "\n\010coin_num\030\003 \001(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

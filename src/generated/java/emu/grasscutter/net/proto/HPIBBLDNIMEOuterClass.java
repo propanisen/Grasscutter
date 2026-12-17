@@ -31,61 +31,61 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> 
         getIHPPKPMKLHNList();
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getIHPPKPMKLHN(int index);
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     int getIHPPKPMKLHNCount();
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
         getIHPPKPMKLHNOrBuilderList();
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getIHPPKPMKLHNOrBuilder(
         int index);
 
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 5;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 1;</code>
+     * <code>bool is_open = 2;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 best_score = 14;</code>
+     * <code>uint32 best_score = 8;</code>
      * @return The bestScore.
      */
     int getBestScore();
 
     /**
-     * <code>uint32 OKBGFHDDKCJ = 9;</code>
+     * <code>uint32 OKBGFHDDKCJ = 20000;</code>
      * @return The oKBGFHDDKCJ.
      */
     int getOKBGFHDDKCJ();
 
     /**
-     * <code>uint32 BOAKDOGPPPG = 5;</code>
+     * <code>uint32 BOAKDOGPPPG = 20001;</code>
      * @return The bOAKDOGPPPG.
      */
     int getBOAKDOGPPPG();
 
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -133,18 +133,18 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.class, emu.grasscutter.net.proto.HPIBBLDNIMEOuterClass.HPIBBLDNIME.Builder.class);
     }
 
-    public static final int IHPPKPMKLHN_FIELD_NUMBER = 12;
+    public static final int IHPPKPMKLHN_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> iHPPKPMKLHN_;
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getIHPPKPMKLHNList() {
       return iHPPKPMKLHN_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
@@ -152,21 +152,21 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       return iHPPKPMKLHN_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     @java.lang.Override
     public int getIHPPKPMKLHNCount() {
       return iHPPKPMKLHN_.size();
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getIHPPKPMKLHN(int index) {
       return iHPPKPMKLHN_.get(index);
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getIHPPKPMKLHNOrBuilder(
@@ -174,10 +174,10 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       return iHPPKPMKLHN_.get(index);
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 3;
+    public static final int IS_FINISH_FIELD_NUMBER = 5;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 5;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -185,10 +185,10 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 1;
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 1;</code>
+     * <code>bool is_open = 2;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -196,10 +196,10 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 14;
+    public static final int BEST_SCORE_FIELD_NUMBER = 8;
     private int bestScore_ = 0;
     /**
-     * <code>uint32 best_score = 14;</code>
+     * <code>uint32 best_score = 8;</code>
      * @return The bestScore.
      */
     @java.lang.Override
@@ -207,10 +207,10 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       return bestScore_;
     }
 
-    public static final int OKBGFHDDKCJ_FIELD_NUMBER = 9;
+    public static final int OKBGFHDDKCJ_FIELD_NUMBER = 20000;
     private int oKBGFHDDKCJ_ = 0;
     /**
-     * <code>uint32 OKBGFHDDKCJ = 9;</code>
+     * <code>uint32 OKBGFHDDKCJ = 20000;</code>
      * @return The oKBGFHDDKCJ.
      */
     @java.lang.Override
@@ -218,10 +218,10 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       return oKBGFHDDKCJ_;
     }
 
-    public static final int BOAKDOGPPPG_FIELD_NUMBER = 5;
+    public static final int BOAKDOGPPPG_FIELD_NUMBER = 20001;
     private int bOAKDOGPPPG_ = 0;
     /**
-     * <code>uint32 BOAKDOGPPPG = 5;</code>
+     * <code>uint32 BOAKDOGPPPG = 20001;</code>
      * @return The bOAKDOGPPPG.
      */
     @java.lang.Override
@@ -229,10 +229,10 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       return bOAKDOGPPPG_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 11;
+    public static final int LEVEL_ID_FIELD_NUMBER = 10;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -255,25 +255,25 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isOpen_ != false) {
-        output.writeBool(1, isOpen_);
+        output.writeBool(2, isOpen_);
       }
       if (isFinish_ != false) {
-        output.writeBool(3, isFinish_);
-      }
-      if (bOAKDOGPPPG_ != 0) {
-        output.writeUInt32(5, bOAKDOGPPPG_);
-      }
-      if (oKBGFHDDKCJ_ != 0) {
-        output.writeUInt32(9, oKBGFHDDKCJ_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(11, levelId_);
-      }
-      for (int i = 0; i < iHPPKPMKLHN_.size(); i++) {
-        output.writeMessage(12, iHPPKPMKLHN_.get(i));
+        output.writeBool(5, isFinish_);
       }
       if (bestScore_ != 0) {
-        output.writeUInt32(14, bestScore_);
+        output.writeUInt32(8, bestScore_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(10, levelId_);
+      }
+      for (int i = 0; i < iHPPKPMKLHN_.size(); i++) {
+        output.writeMessage(14, iHPPKPMKLHN_.get(i));
+      }
+      if (oKBGFHDDKCJ_ != 0) {
+        output.writeUInt32(20000, oKBGFHDDKCJ_);
+      }
+      if (bOAKDOGPPPG_ != 0) {
+        output.writeUInt32(20001, bOAKDOGPPPG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -281,23 +281,19 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isOpen_);
+          .computeBoolSize(2, isOpen_);
       }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isFinish_);
+          .computeBoolSize(5, isFinish_);
       }
-      if (bOAKDOGPPPG_ != 0) {
+      if (bestScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, bOAKDOGPPPG_);
-      }
-      if (oKBGFHDDKCJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, oKBGFHDDKCJ_);
+          .computeUInt32Size(8, bestScore_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, levelId_);
+          .computeUInt32Size(10, levelId_);
       }
 
           {
@@ -308,9 +304,13 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
-      if (bestScore_ != 0) {
+      if (oKBGFHDDKCJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, bestScore_);
+          .computeUInt32Size(20000, oKBGFHDDKCJ_);
+      }
+      if (bOAKDOGPPPG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, bOAKDOGPPPG_);
       }
       return size;
     }
@@ -669,32 +669,27 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 16: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 8
-              case 24: {
+              } // case 16
+              case 40: {
                 isFinish_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 40: {
-                bOAKDOGPPPG_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
               } // case 40
-              case 72: {
-                oKBGFHDDKCJ_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              case 64: {
+                bestScore_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 72
-              case 88: {
+              } // case 64
+              case 80: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 88
-              case 98: {
+              } // case 80
+              case 114: {
                 emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.parser(),
@@ -706,12 +701,17 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
                   iHPPKPMKLHNBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
-              case 112: {
-                bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              } // case 114
+              case 160000: {
+                oKBGFHDDKCJ_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 112
+              } // case 160000
+              case 160008: {
+                bOAKDOGPPPG_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -742,7 +742,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> iHPPKPMKLHNBuilder_;
 
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getIHPPKPMKLHNList() {
         if (iHPPKPMKLHNBuilder_ == null) {
@@ -752,7 +752,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public int getIHPPKPMKLHNCount() {
         if (iHPPKPMKLHNBuilder_ == null) {
@@ -762,7 +762,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getIHPPKPMKLHN(int index) {
         if (iHPPKPMKLHNBuilder_ == null) {
@@ -772,7 +772,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder setIHPPKPMKLHN(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -787,7 +787,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder setIHPPKPMKLHN(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -801,7 +801,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder addIHPPKPMKLHN(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
         if (iHPPKPMKLHNBuilder_ == null) {
@@ -815,7 +815,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder addIHPPKPMKLHN(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -830,7 +830,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder addIHPPKPMKLHN(
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -844,7 +844,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder addIHPPKPMKLHN(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -858,7 +858,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder addAllIHPPKPMKLHN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> values) {
@@ -873,7 +873,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder clearIHPPKPMKLHN() {
         if (iHPPKPMKLHNBuilder_ == null) {
@@ -886,7 +886,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public Builder removeIHPPKPMKLHN(int index) {
         if (iHPPKPMKLHNBuilder_ == null) {
@@ -899,14 +899,14 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder getIHPPKPMKLHNBuilder(
           int index) {
         return internalGetIHPPKPMKLHNFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getIHPPKPMKLHNOrBuilder(
           int index) {
@@ -916,7 +916,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
            getIHPPKPMKLHNOrBuilderList() {
@@ -927,14 +927,14 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addIHPPKPMKLHNBuilder() {
         return internalGetIHPPKPMKLHNFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addIHPPKPMKLHNBuilder(
           int index) {
@@ -942,7 +942,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo IHPPKPMKLHN = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder> 
            getIHPPKPMKLHNBuilderList() {
@@ -965,7 +965,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 5;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -973,7 +973,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 5;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -985,7 +985,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -997,7 +997,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 2;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -1005,7 +1005,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 2;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -1017,7 +1017,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -1029,7 +1029,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bestScore_ ;
       /**
-       * <code>uint32 best_score = 14;</code>
+       * <code>uint32 best_score = 8;</code>
        * @return The bestScore.
        */
       @java.lang.Override
@@ -1037,7 +1037,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return bestScore_;
       }
       /**
-       * <code>uint32 best_score = 14;</code>
+       * <code>uint32 best_score = 8;</code>
        * @param value The bestScore to set.
        * @return This builder for chaining.
        */
@@ -1049,7 +1049,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 best_score = 14;</code>
+       * <code>uint32 best_score = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearBestScore() {
@@ -1061,7 +1061,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int oKBGFHDDKCJ_ ;
       /**
-       * <code>uint32 OKBGFHDDKCJ = 9;</code>
+       * <code>uint32 OKBGFHDDKCJ = 20000;</code>
        * @return The oKBGFHDDKCJ.
        */
       @java.lang.Override
@@ -1069,7 +1069,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return oKBGFHDDKCJ_;
       }
       /**
-       * <code>uint32 OKBGFHDDKCJ = 9;</code>
+       * <code>uint32 OKBGFHDDKCJ = 20000;</code>
        * @param value The oKBGFHDDKCJ to set.
        * @return This builder for chaining.
        */
@@ -1081,7 +1081,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 OKBGFHDDKCJ = 9;</code>
+       * <code>uint32 OKBGFHDDKCJ = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearOKBGFHDDKCJ() {
@@ -1093,7 +1093,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bOAKDOGPPPG_ ;
       /**
-       * <code>uint32 BOAKDOGPPPG = 5;</code>
+       * <code>uint32 BOAKDOGPPPG = 20001;</code>
        * @return The bOAKDOGPPPG.
        */
       @java.lang.Override
@@ -1101,7 +1101,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return bOAKDOGPPPG_;
       }
       /**
-       * <code>uint32 BOAKDOGPPPG = 5;</code>
+       * <code>uint32 BOAKDOGPPPG = 20001;</code>
        * @param value The bOAKDOGPPPG to set.
        * @return This builder for chaining.
        */
@@ -1113,7 +1113,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BOAKDOGPPPG = 5;</code>
+       * <code>uint32 BOAKDOGPPPG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearBOAKDOGPPPG() {
@@ -1125,7 +1125,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 10;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1133,7 +1133,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 10;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1145,7 +1145,7 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1221,12 +1221,12 @@ public final class HPIBBLDNIMEOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021HPIBBLDNIME.proto\032\031_ActivityAvatarInfo" +
-      ".proto\"\254\001\n\013HPIBBLDNIME\022)\n\013IHPPKPMKLHN\030\014 " +
-      "\003(\0132\024._ActivityAvatarInfo\022\021\n\tis_finish\030\003" +
-      " \001(\010\022\017\n\007is_open\030\001 \001(\010\022\022\n\nbest_score\030\016 \001(" +
-      "\r\022\023\n\013OKBGFHDDKCJ\030\t \001(\r\022\023\n\013BOAKDOGPPPG\030\005 " +
-      "\001(\r\022\020\n\010level_id\030\013 \001(\rB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      ".proto\"\260\001\n\013HPIBBLDNIME\022)\n\013IHPPKPMKLHN\030\016 " +
+      "\003(\0132\024._ActivityAvatarInfo\022\021\n\tis_finish\030\005" +
+      " \001(\010\022\017\n\007is_open\030\002 \001(\010\022\022\n\nbest_score\030\010 \001(" +
+      "\r\022\025\n\013OKBGFHDDKCJ\030\240\234\001 \001(\r\022\025\n\013BOAKDOGPPPG\030" +
+      "\241\234\001 \001(\r\022\020\n\010level_id\030\n \001(\rB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -5,9 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "INJNJCALJGD.proto";
 
 message FHNGLNCPHKA {
-  map<uint32, uint32> BMPLOGFCMLG = 5;
-  repeated INJNJCALJGD AEIFJINONJF = 10;
-  uint32 FMMKKONOKML = 9;
-  uint32 BOJCAOCOAJB = 7;
-  uint32 NEPACBNDBOI = 3;
+  map<uint32, uint32> BMPLOGFCMLG = 20000;
+  repeated INJNJCALJGD AEIFJINONJF = 20001;
+  uint32 FMMKKONOKML = 20002;
+  uint32 BOJCAOCOAJB = 20003;
+  uint32 NEPACBNDBOI = 20004;
 }

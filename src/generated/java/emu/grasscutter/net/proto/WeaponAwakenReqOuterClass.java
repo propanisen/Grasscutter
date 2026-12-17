@@ -31,30 +31,30 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 item_guid_list = 8;</code>
+     * <code>repeated uint64 item_guid_list = 12;</code>
      * @return A list containing the itemGuidList.
      */
     java.util.List<java.lang.Long> getItemGuidListList();
     /**
-     * <code>repeated uint64 item_guid_list = 8;</code>
+     * <code>repeated uint64 item_guid_list = 12;</code>
      * @return The count of itemGuidList.
      */
     int getItemGuidListCount();
     /**
-     * <code>repeated uint64 item_guid_list = 8;</code>
+     * <code>repeated uint64 item_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The itemGuidList at the given index.
      */
     long getItemGuidList(int index);
 
     /**
-     * <code>uint64 target_weapon_guid = 3;</code>
+     * <code>uint64 target_weapon_guid = 13;</code>
      * @return The targetWeaponGuid.
      */
     long getTargetWeaponGuid();
 
     /**
-     * <code>uint32 _awaken_material_count = 10;</code>
+     * <code>uint32 _awaken_material_count = 1;</code>
      * @return The awakenMaterialCount.
      */
     int getAwakenMaterialCount();
@@ -102,12 +102,12 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.WeaponAwakenReqOuterClass.WeaponAwakenReq.class, emu.grasscutter.net.proto.WeaponAwakenReqOuterClass.WeaponAwakenReq.Builder.class);
     }
 
-    public static final int ITEM_GUID_LIST_FIELD_NUMBER = 8;
+    public static final int ITEM_GUID_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList itemGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 item_guid_list = 8;</code>
+     * <code>repeated uint64 item_guid_list = 12;</code>
      * @return A list containing the itemGuidList.
      */
     @java.lang.Override
@@ -116,14 +116,14 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
       return itemGuidList_;
     }
     /**
-     * <code>repeated uint64 item_guid_list = 8;</code>
+     * <code>repeated uint64 item_guid_list = 12;</code>
      * @return The count of itemGuidList.
      */
     public int getItemGuidListCount() {
       return itemGuidList_.size();
     }
     /**
-     * <code>repeated uint64 item_guid_list = 8;</code>
+     * <code>repeated uint64 item_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The itemGuidList at the given index.
      */
@@ -132,10 +132,10 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
     }
     private int itemGuidListMemoizedSerializedSize = -1;
 
-    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 3;
+    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 13;
     private long targetWeaponGuid_ = 0L;
     /**
-     * <code>uint64 target_weapon_guid = 3;</code>
+     * <code>uint64 target_weapon_guid = 13;</code>
      * @return The targetWeaponGuid.
      */
     @java.lang.Override
@@ -143,10 +143,10 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
       return targetWeaponGuid_;
     }
 
-    public static final int _AWAKEN_MATERIAL_COUNT_FIELD_NUMBER = 10;
+    public static final int _AWAKEN_MATERIAL_COUNT_FIELD_NUMBER = 1;
     private int AwakenMaterialCount_ = 0;
     /**
-     * <code>uint32 _awaken_material_count = 10;</code>
+     * <code>uint32 _awaken_material_count = 1;</code>
      * @return The awakenMaterialCount.
      */
     @java.lang.Override
@@ -169,26 +169,26 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (targetWeaponGuid_ != 0L) {
-        output.writeUInt64(3, targetWeaponGuid_);
+      if (AwakenMaterialCount_ != 0) {
+        output.writeUInt32(1, AwakenMaterialCount_);
       }
       if (getItemGuidListList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(itemGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < itemGuidList_.size(); i++) {
         output.writeUInt64NoTag(itemGuidList_.getLong(i));
       }
-      if (AwakenMaterialCount_ != 0) {
-        output.writeUInt32(10, AwakenMaterialCount_);
+      if (targetWeaponGuid_ != 0L) {
+        output.writeUInt64(13, targetWeaponGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (targetWeaponGuid_ != 0L) {
+      if (AwakenMaterialCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, targetWeaponGuid_);
+          .computeUInt32Size(1, AwakenMaterialCount_);
       }
       {
         int dataSize = 0;
@@ -204,9 +204,9 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         }
         itemGuidListMemoizedSerializedSize = dataSize;
       }
-      if (AwakenMaterialCount_ != 0) {
+      if (targetWeaponGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, AwakenMaterialCount_);
+          .computeUInt64Size(13, targetWeaponGuid_);
       }
       return size;
     }
@@ -490,18 +490,18 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 24: {
-                targetWeaponGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
+              case 8: {
+                AwakenMaterialCount_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 24
-              case 64: {
+              } // case 8
+              case 96: {
                 long v = input.readUInt64();
                 ensureItemGuidListIsMutable();
                 itemGuidList_.addLong(v);
                 break;
-              } // case 64
-              case 66: {
+              } // case 96
+              case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureItemGuidListIsMutable();
@@ -510,12 +510,12 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 66
-              case 80: {
-                AwakenMaterialCount_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              } // case 98
+              case 104: {
+                targetWeaponGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +541,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 item_guid_list = 8;</code>
+       * <code>repeated uint64 item_guid_list = 12;</code>
        * @return A list containing the itemGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -550,14 +550,14 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return itemGuidList_;
       }
       /**
-       * <code>repeated uint64 item_guid_list = 8;</code>
+       * <code>repeated uint64 item_guid_list = 12;</code>
        * @return The count of itemGuidList.
        */
       public int getItemGuidListCount() {
         return itemGuidList_.size();
       }
       /**
-       * <code>repeated uint64 item_guid_list = 8;</code>
+       * <code>repeated uint64 item_guid_list = 12;</code>
        * @param index The index of the element to return.
        * @return The itemGuidList at the given index.
        */
@@ -565,7 +565,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return itemGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 item_guid_list = 8;</code>
+       * <code>repeated uint64 item_guid_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The itemGuidList to set.
        * @return This builder for chaining.
@@ -580,7 +580,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint64 item_guid_list = 8;</code>
+       * <code>repeated uint64 item_guid_list = 12;</code>
        * @param value The itemGuidList to add.
        * @return This builder for chaining.
        */
@@ -593,7 +593,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint64 item_guid_list = 8;</code>
+       * <code>repeated uint64 item_guid_list = 12;</code>
        * @param values The itemGuidList to add.
        * @return This builder for chaining.
        */
@@ -607,7 +607,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint64 item_guid_list = 8;</code>
+       * <code>repeated uint64 item_guid_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemGuidList() {
@@ -619,7 +619,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
 
       private long targetWeaponGuid_ ;
       /**
-       * <code>uint64 target_weapon_guid = 3;</code>
+       * <code>uint64 target_weapon_guid = 13;</code>
        * @return The targetWeaponGuid.
        */
       @java.lang.Override
@@ -627,7 +627,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return targetWeaponGuid_;
       }
       /**
-       * <code>uint64 target_weapon_guid = 3;</code>
+       * <code>uint64 target_weapon_guid = 13;</code>
        * @param value The targetWeaponGuid to set.
        * @return This builder for chaining.
        */
@@ -639,7 +639,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 target_weapon_guid = 3;</code>
+       * <code>uint64 target_weapon_guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetWeaponGuid() {
@@ -651,7 +651,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
 
       private int AwakenMaterialCount_ ;
       /**
-       * <code>uint32 _awaken_material_count = 10;</code>
+       * <code>uint32 _awaken_material_count = 1;</code>
        * @return The awakenMaterialCount.
        */
       @java.lang.Override
@@ -659,7 +659,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return AwakenMaterialCount_;
       }
       /**
-       * <code>uint32 _awaken_material_count = 10;</code>
+       * <code>uint32 _awaken_material_count = 1;</code>
        * @param value The awakenMaterialCount to set.
        * @return This builder for chaining.
        */
@@ -671,7 +671,7 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 _awaken_material_count = 10;</code>
+       * <code>uint32 _awaken_material_count = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAwakenMaterialCount() {
@@ -747,9 +747,9 @@ public final class WeaponAwakenReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025WeaponAwakenReq.proto\"e\n\017WeaponAwakenR" +
-      "eq\022\026\n\016item_guid_list\030\010 \003(\004\022\032\n\022target_wea" +
-      "pon_guid\030\003 \001(\004\022\036\n\026_awaken_material_count" +
-      "\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "eq\022\026\n\016item_guid_list\030\014 \003(\004\022\032\n\022target_wea" +
+      "pon_guid\030\r \001(\004\022\036\n\026_awaken_material_count" +
+      "\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

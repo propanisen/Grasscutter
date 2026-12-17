@@ -31,40 +31,40 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string owner_nick_name = 9;</code>
+     * <code>string owner_nick_name = 4;</code>
      * @return The ownerNickName.
      */
     java.lang.String getOwnerNickName();
     /**
-     * <code>string owner_nick_name = 9;</code>
+     * <code>string owner_nick_name = 4;</code>
      * @return The bytes for ownerNickName.
      */
     com.google.protobuf.ByteString
         getOwnerNickNameBytes();
 
     /**
-     * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+     * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
      * @return Whether the limitedShopInfo field is set.
      */
     boolean hasLimitedShopInfo();
     /**
-     * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+     * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
      * @return The limitedShopInfo.
      */
     emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo getLimitedShopInfo();
     /**
-     * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+     * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
      */
     emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfoOrBuilder getLimitedShopInfoOrBuilder();
 
     /**
-     * <code>uint32 JDHBFLPNNFK = 12;</code>
+     * <code>uint32 JDHBFLPNNFK = 20000;</code>
      * @return The jDHBFLPNNFK.
      */
     int getJDHBFLPNNFK();
 
     /**
-     * <code>bool is_in_edit_mode = 5;</code>
+     * <code>bool is_in_edit_mode = 10;</code>
      * @return The isInEditMode.
      */
     boolean getIsInEditMode();
@@ -76,7 +76,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     int getHomeOwnerUid();
 
     /**
-     * <code>uint32 level = 10;</code>
+     * <code>uint32 level = 15;</code>
      * @return The level.
      */
     int getLevel();
@@ -88,13 +88,13 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     int getCurModuleId();
 
     /**
-     * <code>uint32 cur_room_scene_id = 15;</code>
+     * <code>uint32 cur_room_scene_id = 1;</code>
      * @return The curRoomSceneId.
      */
     int getCurRoomSceneId();
 
     /**
-     * <code>uint64 exp = 2;</code>
+     * <code>uint64 exp = 5;</code>
      * @return The exp.
      */
     long getExp();
@@ -143,11 +143,11 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     }
 
     private int bitField0_;
-    public static final int OWNER_NICK_NAME_FIELD_NUMBER = 9;
+    public static final int OWNER_NICK_NAME_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object ownerNickName_ = "";
     /**
-     * <code>string owner_nick_name = 9;</code>
+     * <code>string owner_nick_name = 4;</code>
      * @return The ownerNickName.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       }
     }
     /**
-     * <code>string owner_nick_name = 9;</code>
+     * <code>string owner_nick_name = 4;</code>
      * @return The bytes for ownerNickName.
      */
     @java.lang.Override
@@ -182,10 +182,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       }
     }
 
-    public static final int LIMITED_SHOP_INFO_FIELD_NUMBER = 1;
+    public static final int LIMITED_SHOP_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo limitedShopInfo_;
     /**
-     * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+     * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
      * @return Whether the limitedShopInfo field is set.
      */
     @java.lang.Override
@@ -193,7 +193,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+     * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
      * @return The limitedShopInfo.
      */
     @java.lang.Override
@@ -201,17 +201,17 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return limitedShopInfo_ == null ? emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo.getDefaultInstance() : limitedShopInfo_;
     }
     /**
-     * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+     * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfoOrBuilder getLimitedShopInfoOrBuilder() {
       return limitedShopInfo_ == null ? emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo.getDefaultInstance() : limitedShopInfo_;
     }
 
-    public static final int JDHBFLPNNFK_FIELD_NUMBER = 12;
+    public static final int JDHBFLPNNFK_FIELD_NUMBER = 20000;
     private int jDHBFLPNNFK_ = 0;
     /**
-     * <code>uint32 JDHBFLPNNFK = 12;</code>
+     * <code>uint32 JDHBFLPNNFK = 20000;</code>
      * @return The jDHBFLPNNFK.
      */
     @java.lang.Override
@@ -219,10 +219,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return jDHBFLPNNFK_;
     }
 
-    public static final int IS_IN_EDIT_MODE_FIELD_NUMBER = 5;
+    public static final int IS_IN_EDIT_MODE_FIELD_NUMBER = 10;
     private boolean isInEditMode_ = false;
     /**
-     * <code>bool is_in_edit_mode = 5;</code>
+     * <code>bool is_in_edit_mode = 10;</code>
      * @return The isInEditMode.
      */
     @java.lang.Override
@@ -241,10 +241,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return homeOwnerUid_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 10;
+    public static final int LEVEL_FIELD_NUMBER = 15;
     private int level_ = 0;
     /**
-     * <code>uint32 level = 10;</code>
+     * <code>uint32 level = 15;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -263,10 +263,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return curModuleId_;
     }
 
-    public static final int CUR_ROOM_SCENE_ID_FIELD_NUMBER = 15;
+    public static final int CUR_ROOM_SCENE_ID_FIELD_NUMBER = 1;
     private int curRoomSceneId_ = 0;
     /**
-     * <code>uint32 cur_room_scene_id = 15;</code>
+     * <code>uint32 cur_room_scene_id = 1;</code>
      * @return The curRoomSceneId.
      */
     @java.lang.Override
@@ -274,10 +274,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return curRoomSceneId_;
     }
 
-    public static final int EXP_FIELD_NUMBER = 2;
+    public static final int EXP_FIELD_NUMBER = 5;
     private long exp_ = 0L;
     /**
-     * <code>uint64 exp = 2;</code>
+     * <code>uint64 exp = 5;</code>
      * @return The exp.
      */
     @java.lang.Override
@@ -299,71 +299,71 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getLimitedShopInfo());
+      if (curRoomSceneId_ != 0) {
+        output.writeUInt32(1, curRoomSceneId_);
       }
-      if (exp_ != 0L) {
-        output.writeUInt64(2, exp_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(2, getLimitedShopInfo());
       }
       if (curModuleId_ != 0) {
         output.writeUInt32(3, curModuleId_);
       }
-      if (isInEditMode_ != false) {
-        output.writeBool(5, isInEditMode_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(ownerNickName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 9, ownerNickName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, ownerNickName_);
       }
-      if (level_ != 0) {
-        output.writeUInt32(10, level_);
+      if (exp_ != 0L) {
+        output.writeUInt64(5, exp_);
       }
-      if (jDHBFLPNNFK_ != 0) {
-        output.writeUInt32(12, jDHBFLPNNFK_);
+      if (isInEditMode_ != false) {
+        output.writeBool(10, isInEditMode_);
       }
       if (homeOwnerUid_ != 0) {
         output.writeUInt32(13, homeOwnerUid_);
       }
-      if (curRoomSceneId_ != 0) {
-        output.writeUInt32(15, curRoomSceneId_);
+      if (level_ != 0) {
+        output.writeUInt32(15, level_);
+      }
+      if (jDHBFLPNNFK_ != 0) {
+        output.writeUInt32(20000, jDHBFLPNNFK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (curRoomSceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, curRoomSceneId_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getLimitedShopInfo());
-      }
-      if (exp_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, exp_);
+          .computeMessageSize(2, getLimitedShopInfo());
       }
       if (curModuleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, curModuleId_);
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(ownerNickName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, ownerNickName_);
+      }
+      if (exp_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(5, exp_);
+      }
       if (isInEditMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isInEditMode_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(ownerNickName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(9, ownerNickName_);
-      }
-      if (level_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, level_);
-      }
-      if (jDHBFLPNNFK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, jDHBFLPNNFK_);
+          .computeBoolSize(10, isInEditMode_);
       }
       if (homeOwnerUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, homeOwnerUid_);
       }
-      if (curRoomSceneId_ != 0) {
+      if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, curRoomSceneId_);
+          .computeUInt32Size(15, level_);
+      }
+      if (jDHBFLPNNFK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, jDHBFLPNNFK_);
       }
       return size;
     }
@@ -725,53 +725,53 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 8: {
+                curRoomSceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 8
+              case 18: {
                 input.readMessage(
                     internalGetLimitedShopInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 10
-              case 16: {
-                exp_ = input.readUInt64();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 16
+              } // case 18
               case 24: {
                 curModuleId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 24
-              case 40: {
-                isInEditMode_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 74: {
+              case 34: {
                 ownerNickName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 74
+              } // case 34
+              case 40: {
+                exp_ = input.readUInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 40
               case 80: {
-                level_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                isInEditMode_ = input.readBool();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 80
-              case 96: {
-                jDHBFLPNNFK_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
               case 104: {
                 homeOwnerUid_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 104
               case 120: {
-                curRoomSceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                level_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 120
+              case 160000: {
+                jDHBFLPNNFK_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -791,7 +791,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private java.lang.Object ownerNickName_ = "";
       /**
-       * <code>string owner_nick_name = 9;</code>
+       * <code>string owner_nick_name = 4;</code>
        * @return The ownerNickName.
        */
       public java.lang.String getOwnerNickName() {
@@ -807,7 +807,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string owner_nick_name = 9;</code>
+       * <code>string owner_nick_name = 4;</code>
        * @return The bytes for ownerNickName.
        */
       public com.google.protobuf.ByteString
@@ -824,7 +824,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string owner_nick_name = 9;</code>
+       * <code>string owner_nick_name = 4;</code>
        * @param value The ownerNickName to set.
        * @return This builder for chaining.
        */
@@ -837,7 +837,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string owner_nick_name = 9;</code>
+       * <code>string owner_nick_name = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearOwnerNickName() {
@@ -847,7 +847,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string owner_nick_name = 9;</code>
+       * <code>string owner_nick_name = 4;</code>
        * @param value The bytes for ownerNickName to set.
        * @return This builder for chaining.
        */
@@ -865,14 +865,14 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo, emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo.Builder, emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfoOrBuilder> limitedShopInfoBuilder_;
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        * @return Whether the limitedShopInfo field is set.
        */
       public boolean hasLimitedShopInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        * @return The limitedShopInfo.
        */
       public emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo getLimitedShopInfo() {
@@ -883,7 +883,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        */
       public Builder setLimitedShopInfo(emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo value) {
         if (limitedShopInfoBuilder_ == null) {
@@ -897,7 +897,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        */
       public Builder setLimitedShopInfo(
           emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo.Builder builderForValue) {
@@ -911,7 +911,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        */
       public Builder mergeLimitedShopInfo(emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo value) {
         if (limitedShopInfoBuilder_ == null) {
@@ -932,7 +932,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        */
       public Builder clearLimitedShopInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -945,7 +945,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo.Builder getLimitedShopInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -953,7 +953,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return internalGetLimitedShopInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfoOrBuilder getLimitedShopInfoOrBuilder() {
         if (limitedShopInfoBuilder_ != null) {
@@ -964,7 +964,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.HomeLimitedShopInfo limited_shop_info = 1;</code>
+       * <code>.HomeLimitedShopInfo limited_shop_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo, emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo.Builder, emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfoOrBuilder> 
@@ -982,7 +982,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private int jDHBFLPNNFK_ ;
       /**
-       * <code>uint32 JDHBFLPNNFK = 12;</code>
+       * <code>uint32 JDHBFLPNNFK = 20000;</code>
        * @return The jDHBFLPNNFK.
        */
       @java.lang.Override
@@ -990,7 +990,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return jDHBFLPNNFK_;
       }
       /**
-       * <code>uint32 JDHBFLPNNFK = 12;</code>
+       * <code>uint32 JDHBFLPNNFK = 20000;</code>
        * @param value The jDHBFLPNNFK to set.
        * @return This builder for chaining.
        */
@@ -1002,7 +1002,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 JDHBFLPNNFK = 12;</code>
+       * <code>uint32 JDHBFLPNNFK = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearJDHBFLPNNFK() {
@@ -1014,7 +1014,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private boolean isInEditMode_ ;
       /**
-       * <code>bool is_in_edit_mode = 5;</code>
+       * <code>bool is_in_edit_mode = 10;</code>
        * @return The isInEditMode.
        */
       @java.lang.Override
@@ -1022,7 +1022,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return isInEditMode_;
       }
       /**
-       * <code>bool is_in_edit_mode = 5;</code>
+       * <code>bool is_in_edit_mode = 10;</code>
        * @param value The isInEditMode to set.
        * @return This builder for chaining.
        */
@@ -1034,7 +1034,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>bool is_in_edit_mode = 5;</code>
+       * <code>bool is_in_edit_mode = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsInEditMode() {
@@ -1078,7 +1078,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private int level_ ;
       /**
-       * <code>uint32 level = 10;</code>
+       * <code>uint32 level = 15;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -1086,7 +1086,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return level_;
       }
       /**
-       * <code>uint32 level = 10;</code>
+       * <code>uint32 level = 15;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -1098,7 +1098,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 level = 10;</code>
+       * <code>uint32 level = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -1142,7 +1142,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private int curRoomSceneId_ ;
       /**
-       * <code>uint32 cur_room_scene_id = 15;</code>
+       * <code>uint32 cur_room_scene_id = 1;</code>
        * @return The curRoomSceneId.
        */
       @java.lang.Override
@@ -1150,7 +1150,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return curRoomSceneId_;
       }
       /**
-       * <code>uint32 cur_room_scene_id = 15;</code>
+       * <code>uint32 cur_room_scene_id = 1;</code>
        * @param value The curRoomSceneId to set.
        * @return This builder for chaining.
        */
@@ -1162,7 +1162,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 cur_room_scene_id = 15;</code>
+       * <code>uint32 cur_room_scene_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurRoomSceneId() {
@@ -1174,7 +1174,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private long exp_ ;
       /**
-       * <code>uint64 exp = 2;</code>
+       * <code>uint64 exp = 5;</code>
        * @return The exp.
        */
       @java.lang.Override
@@ -1182,7 +1182,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return exp_;
       }
       /**
-       * <code>uint64 exp = 2;</code>
+       * <code>uint64 exp = 5;</code>
        * @param value The exp to set.
        * @return This builder for chaining.
        */
@@ -1194,7 +1194,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint64 exp = 2;</code>
+       * <code>uint64 exp = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearExp() {
@@ -1270,14 +1270,14 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023HomeBasicInfo.proto\032\031HomeLimitedShopIn" +
-      "fo.proto\"\355\001\n\rHomeBasicInfo\022\027\n\017owner_nick" +
-      "_name\030\t \001(\t\022/\n\021limited_shop_info\030\001 \001(\0132\024" +
-      ".HomeLimitedShopInfo\022\023\n\013JDHBFLPNNFK\030\014 \001(" +
-      "\r\022\027\n\017is_in_edit_mode\030\005 \001(\010\022\026\n\016home_owner" +
-      "_uid\030\r \001(\r\022\r\n\005level\030\n \001(\r\022\025\n\rcur_module_" +
-      "id\030\003 \001(\r\022\031\n\021cur_room_scene_id\030\017 \001(\r\022\013\n\003e" +
-      "xp\030\002 \001(\004B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "fo.proto\"\357\001\n\rHomeBasicInfo\022\027\n\017owner_nick" +
+      "_name\030\004 \001(\t\022/\n\021limited_shop_info\030\002 \001(\0132\024" +
+      ".HomeLimitedShopInfo\022\025\n\013JDHBFLPNNFK\030\240\234\001 " +
+      "\001(\r\022\027\n\017is_in_edit_mode\030\n \001(\010\022\026\n\016home_own" +
+      "er_uid\030\r \001(\r\022\r\n\005level\030\017 \001(\r\022\025\n\rcur_modul" +
+      "e_id\030\003 \001(\r\022\031\n\021cur_room_scene_id\030\001 \001(\r\022\013\n" +
+      "\003exp\030\005 \001(\004B\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

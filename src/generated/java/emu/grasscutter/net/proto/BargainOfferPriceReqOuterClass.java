@@ -31,13 +31,13 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 bargain_id = 15;</code>
+     * <code>uint32 bargain_id = 11;</code>
      * @return The bargainId.
      */
     int getBargainId();
 
     /**
-     * <code>uint32 price = 11;</code>
+     * <code>uint32 price = 7;</code>
      * @return The price.
      */
     int getPrice();
@@ -84,10 +84,10 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.BargainOfferPriceReqOuterClass.BargainOfferPriceReq.class, emu.grasscutter.net.proto.BargainOfferPriceReqOuterClass.BargainOfferPriceReq.Builder.class);
     }
 
-    public static final int BARGAIN_ID_FIELD_NUMBER = 15;
+    public static final int BARGAIN_ID_FIELD_NUMBER = 11;
     private int bargainId_ = 0;
     /**
-     * <code>uint32 bargain_id = 15;</code>
+     * <code>uint32 bargain_id = 11;</code>
      * @return The bargainId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
       return bargainId_;
     }
 
-    public static final int PRICE_FIELD_NUMBER = 11;
+    public static final int PRICE_FIELD_NUMBER = 7;
     private int price_ = 0;
     /**
-     * <code>uint32 price = 11;</code>
+     * <code>uint32 price = 7;</code>
      * @return The price.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (price_ != 0) {
-        output.writeUInt32(11, price_);
+        output.writeUInt32(7, price_);
       }
       if (bargainId_ != 0) {
-        output.writeUInt32(15, bargainId_);
+        output.writeUInt32(11, bargainId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (price_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, price_);
+          .computeUInt32Size(7, price_);
       }
       if (bargainId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, bargainId_);
+          .computeUInt32Size(11, bargainId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 56: {
                 price_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 120: {
+              } // case 56
+              case 88: {
                 bargainId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
 
       private int bargainId_ ;
       /**
-       * <code>uint32 bargain_id = 15;</code>
+       * <code>uint32 bargain_id = 11;</code>
        * @return The bargainId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
         return bargainId_;
       }
       /**
-       * <code>uint32 bargain_id = 15;</code>
+       * <code>uint32 bargain_id = 11;</code>
        * @param value The bargainId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 bargain_id = 15;</code>
+       * <code>uint32 bargain_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearBargainId() {
@@ -458,7 +458,7 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
 
       private int price_ ;
       /**
-       * <code>uint32 price = 11;</code>
+       * <code>uint32 price = 7;</code>
        * @return The price.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
         return price_;
       }
       /**
-       * <code>uint32 price = 11;</code>
+       * <code>uint32 price = 7;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 price = 11;</code>
+       * <code>uint32 price = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
@@ -554,8 +554,8 @@ public final class BargainOfferPriceReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032BargainOfferPriceReq.proto\"9\n\024BargainO" +
-      "fferPriceReq\022\022\n\nbargain_id\030\017 \001(\r\022\r\n\005pric" +
-      "e\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "fferPriceReq\022\022\n\nbargain_id\030\013 \001(\r\022\r\n\005pric" +
+      "e\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

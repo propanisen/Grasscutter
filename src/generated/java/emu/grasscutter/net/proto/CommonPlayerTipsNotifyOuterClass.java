@@ -31,24 +31,24 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @return A list containing the textMapIdList.
      */
     java.util.List<java.lang.String>
         getTextMapIdListList();
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @return The count of textMapIdList.
      */
     int getTextMapIdListCount();
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The textMapIdList at the given index.
      */
     java.lang.String getTextMapIdList(int index);
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @param index The index of the value to return.
      * @return The bytes of the textMapIdList at the given index.
      */
@@ -56,7 +56,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         getTextMapIdListBytes(int index);
 
     /**
-     * <code>uint32 notify_type = 2;</code>
+     * <code>uint32 notify_type = 6;</code>
      * @return The notifyType.
      */
     int getNotifyType();
@@ -105,12 +105,12 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.CommonPlayerTipsNotifyOuterClass.CommonPlayerTipsNotify.class, emu.grasscutter.net.proto.CommonPlayerTipsNotifyOuterClass.CommonPlayerTipsNotify.Builder.class);
     }
 
-    public static final int TEXT_MAP_ID_LIST_FIELD_NUMBER = 3;
+    public static final int TEXT_MAP_ID_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList textMapIdList_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @return A list containing the textMapIdList.
      */
     public com.google.protobuf.ProtocolStringList
@@ -118,14 +118,14 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
       return textMapIdList_;
     }
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @return The count of textMapIdList.
      */
     public int getTextMapIdListCount() {
       return textMapIdList_.size();
     }
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The textMapIdList at the given index.
      */
@@ -133,7 +133,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
       return textMapIdList_.get(index);
     }
     /**
-     * <code>repeated string text_map_id_list = 3;</code>
+     * <code>repeated string text_map_id_list = 11;</code>
      * @param index The index of the value to return.
      * @return The bytes of the textMapIdList at the given index.
      */
@@ -142,10 +142,10 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
       return textMapIdList_.getByteString(index);
     }
 
-    public static final int NOTIFY_TYPE_FIELD_NUMBER = 2;
+    public static final int NOTIFY_TYPE_FIELD_NUMBER = 6;
     private int notifyType_ = 0;
     /**
-     * <code>uint32 notify_type = 2;</code>
+     * <code>uint32 notify_type = 6;</code>
      * @return The notifyType.
      */
     @java.lang.Override
@@ -168,10 +168,10 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (notifyType_ != 0) {
-        output.writeUInt32(2, notifyType_);
+        output.writeUInt32(6, notifyType_);
       }
       for (int i = 0; i < textMapIdList_.size(); i++) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, textMapIdList_.getRaw(i));
+        com.google.protobuf.GeneratedMessage.writeString(output, 11, textMapIdList_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -179,7 +179,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
       int size = 0;
       if (notifyType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, notifyType_);
+          .computeUInt32Size(6, notifyType_);
       }
       {
         int dataSize = 0;
@@ -459,16 +459,16 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 48: {
                 notifyType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 26: {
+              } // case 48
+              case 90: {
                 ensureTextMapIdListIsMutable();
                 textMapIdList_.add(input.readStringRequireUtf8());
                 break;
-              } // case 26
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -495,7 +495,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @return A list containing the textMapIdList.
        */
       public com.google.protobuf.ProtocolStringList
@@ -504,14 +504,14 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return textMapIdList_;
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @return The count of textMapIdList.
        */
       public int getTextMapIdListCount() {
         return textMapIdList_.size();
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @param index The index of the element to return.
        * @return The textMapIdList at the given index.
        */
@@ -519,7 +519,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return textMapIdList_.get(index);
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @param index The index of the value to return.
        * @return The bytes of the textMapIdList at the given index.
        */
@@ -528,7 +528,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return textMapIdList_.getByteString(index);
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The textMapIdList to set.
        * @return This builder for chaining.
@@ -543,7 +543,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @param value The textMapIdList to add.
        * @return This builder for chaining.
        */
@@ -557,7 +557,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @param values The textMapIdList to add.
        * @return This builder for chaining.
        */
@@ -571,7 +571,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearTextMapIdList() {
@@ -582,7 +582,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated string text_map_id_list = 3;</code>
+       * <code>repeated string text_map_id_list = 11;</code>
        * @param value The bytes of the textMapIdList to add.
        * @return This builder for chaining.
        */
@@ -599,7 +599,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
 
       private int notifyType_ ;
       /**
-       * <code>uint32 notify_type = 2;</code>
+       * <code>uint32 notify_type = 6;</code>
        * @return The notifyType.
        */
       @java.lang.Override
@@ -607,7 +607,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return notifyType_;
       }
       /**
-       * <code>uint32 notify_type = 2;</code>
+       * <code>uint32 notify_type = 6;</code>
        * @param value The notifyType to set.
        * @return This builder for chaining.
        */
@@ -619,7 +619,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 notify_type = 2;</code>
+       * <code>uint32 notify_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearNotifyType() {
@@ -695,8 +695,8 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034CommonPlayerTipsNotify.proto\"G\n\026Common" +
-      "PlayerTipsNotify\022\030\n\020text_map_id_list\030\003 \003" +
-      "(\t\022\023\n\013notify_type\030\002 \001(\rB\033\n\031emu.grasscutt" +
+      "PlayerTipsNotify\022\030\n\020text_map_id_list\030\013 \003" +
+      "(\t\022\023\n\013notify_type\030\006 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,25 +31,25 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> 
         getLevelInfoListList();
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM getLevelInfoList(int index);
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.class, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 10;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> levelInfoList_;
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> 
@@ -116,21 +116,21 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder getLevelInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(10, levelInfoList_.get(i));
+        output.writeMessage(13, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 106: {
                 emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.parser(),
@@ -469,7 +469,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
           emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM value) {
@@ -545,7 +545,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM value) {
         if (levelInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM value) {
@@ -588,7 +588,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> values) {
@@ -631,7 +631,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.getDefaultInstance());
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder addLevelInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
             index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.getDefaultInstance());
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated .MLHLODGBHKM level_info_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder> 
            getLevelInfoListBuilderList() {
@@ -788,7 +788,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
     java.lang.String[] descriptorData = {
       "\n\037_TowerChallengeDetailInfo.proto\032\021MLHLO" +
       "DGBHKM.proto\"B\n\031_TowerChallengeDetailInf" +
-      "o\022%\n\017level_info_list\030\n \003(\0132\014.MLHLODGBHKM" +
+      "o\022%\n\017level_info_list\030\r \003(\0132\014.MLHLODGBHKM" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

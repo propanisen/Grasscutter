@@ -46,17 +46,17 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
     emu.grasscutter.net.proto.HBJLPIDKENDOuterClass.HBJLPIDKENDOrBuilder getLEGBABJELMFOrBuilder();
 
     /**
-     * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+     * <code>repeated uint32 LIMMJOANIDO = 7;</code>
      * @return A list containing the lIMMJOANIDO.
      */
     java.util.List<java.lang.Integer> getLIMMJOANIDOList();
     /**
-     * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+     * <code>repeated uint32 LIMMJOANIDO = 7;</code>
      * @return The count of lIMMJOANIDO.
      */
     int getLIMMJOANIDOCount();
     /**
-     * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+     * <code>repeated uint32 LIMMJOANIDO = 7;</code>
      * @param index The index of the element to return.
      * @return The lIMMJOANIDO at the given index.
      */
@@ -93,7 +93,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
     emu.grasscutter.net.proto.KBHFBAJNBCGOuterClass.KBHFBAJNBCGOrBuilder getPCCLJJHAJGHOrBuilder();
 
     /**
-     * <code>bool LBCGNOOJDIC = 1;</code>
+     * <code>bool LBCGNOOJDIC = 12;</code>
      * @return The lBCGNOOJDIC.
      */
     boolean getLBCGNOOJDIC();
@@ -168,12 +168,12 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
       return lEGBABJELMF_ == null ? emu.grasscutter.net.proto.HBJLPIDKENDOuterClass.HBJLPIDKEND.getDefaultInstance() : lEGBABJELMF_;
     }
 
-    public static final int LIMMJOANIDO_FIELD_NUMBER = 6;
+    public static final int LIMMJOANIDO_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lIMMJOANIDO_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+     * <code>repeated uint32 LIMMJOANIDO = 7;</code>
      * @return A list containing the lIMMJOANIDO.
      */
     @java.lang.Override
@@ -182,14 +182,14 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
       return lIMMJOANIDO_;
     }
     /**
-     * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+     * <code>repeated uint32 LIMMJOANIDO = 7;</code>
      * @return The count of lIMMJOANIDO.
      */
     public int getLIMMJOANIDOCount() {
       return lIMMJOANIDO_.size();
     }
     /**
-     * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+     * <code>repeated uint32 LIMMJOANIDO = 7;</code>
      * @param index The index of the element to return.
      * @return The lIMMJOANIDO at the given index.
      */
@@ -250,10 +250,10 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
       return pCCLJJHAJGH_ == null ? emu.grasscutter.net.proto.KBHFBAJNBCGOuterClass.KBHFBAJNBCG.getDefaultInstance() : pCCLJJHAJGH_;
     }
 
-    public static final int LBCGNOOJDIC_FIELD_NUMBER = 1;
+    public static final int LBCGNOOJDIC_FIELD_NUMBER = 12;
     private boolean lBCGNOOJDIC_ = false;
     /**
-     * <code>bool LBCGNOOJDIC = 1;</code>
+     * <code>bool LBCGNOOJDIC = 12;</code>
      * @return The lBCGNOOJDIC.
      */
     @java.lang.Override
@@ -276,15 +276,15 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (lBCGNOOJDIC_ != false) {
-        output.writeBool(1, lBCGNOOJDIC_);
-      }
       if (getLIMMJOANIDOList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(lIMMJOANIDOMemoizedSerializedSize);
       }
       for (int i = 0; i < lIMMJOANIDO_.size(); i++) {
         output.writeUInt32NoTag(lIMMJOANIDO_.getInt(i));
+      }
+      if (lBCGNOOJDIC_ != false) {
+        output.writeBool(12, lBCGNOOJDIC_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getLEGBABJELMF());
@@ -299,10 +299,6 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lBCGNOOJDIC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, lBCGNOOJDIC_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < lIMMJOANIDO_.size(); i++) {
@@ -316,6 +312,10 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
               .computeInt32SizeNoTag(dataSize);
         }
         lIMMJOANIDOMemoizedSerializedSize = dataSize;
+      }
+      if (lBCGNOOJDIC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, lBCGNOOJDIC_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -679,18 +679,13 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
-                lBCGNOOJDIC_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 48: {
+              case 56: {
                 int v = input.readUInt32();
                 ensureLIMMJOANIDOIsMutable();
                 lIMMJOANIDO_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLIMMJOANIDOIsMutable();
@@ -699,7 +694,12 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
+              } // case 58
+              case 96: {
+                lBCGNOOJDIC_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               case 160002: {
                 input.readMessage(
                     internalGetLEGBABJELMFFieldBuilder().getBuilder(),
@@ -865,7 +865,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+       * <code>repeated uint32 LIMMJOANIDO = 7;</code>
        * @return A list containing the lIMMJOANIDO.
        */
       public java.util.List<java.lang.Integer>
@@ -874,14 +874,14 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         return lIMMJOANIDO_;
       }
       /**
-       * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+       * <code>repeated uint32 LIMMJOANIDO = 7;</code>
        * @return The count of lIMMJOANIDO.
        */
       public int getLIMMJOANIDOCount() {
         return lIMMJOANIDO_.size();
       }
       /**
-       * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+       * <code>repeated uint32 LIMMJOANIDO = 7;</code>
        * @param index The index of the element to return.
        * @return The lIMMJOANIDO at the given index.
        */
@@ -889,7 +889,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         return lIMMJOANIDO_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+       * <code>repeated uint32 LIMMJOANIDO = 7;</code>
        * @param index The index to set the value at.
        * @param value The lIMMJOANIDO to set.
        * @return This builder for chaining.
@@ -904,7 +904,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+       * <code>repeated uint32 LIMMJOANIDO = 7;</code>
        * @param value The lIMMJOANIDO to add.
        * @return This builder for chaining.
        */
@@ -917,7 +917,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+       * <code>repeated uint32 LIMMJOANIDO = 7;</code>
        * @param values The lIMMJOANIDO to add.
        * @return This builder for chaining.
        */
@@ -931,7 +931,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 LIMMJOANIDO = 6;</code>
+       * <code>repeated uint32 LIMMJOANIDO = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLIMMJOANIDO() {
@@ -1181,7 +1181,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
 
       private boolean lBCGNOOJDIC_ ;
       /**
-       * <code>bool LBCGNOOJDIC = 1;</code>
+       * <code>bool LBCGNOOJDIC = 12;</code>
        * @return The lBCGNOOJDIC.
        */
       @java.lang.Override
@@ -1189,7 +1189,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         return lBCGNOOJDIC_;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 1;</code>
+       * <code>bool LBCGNOOJDIC = 12;</code>
        * @param value The lBCGNOOJDIC to set.
        * @return This builder for chaining.
        */
@@ -1201,7 +1201,7 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 1;</code>
+       * <code>bool LBCGNOOJDIC = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLBCGNOOJDIC() {
@@ -1280,9 +1280,9 @@ public final class GCGAutoBattleCardDetailInfo extends com.google.protobuf.Gener
       "JLPIDKEND.proto\032\021JJAAPEINGAC.proto\032\021KBHF" +
       "BAJNBCG.proto\"\267\001\n\034_GCGAutoBattleCardDeta" +
       "ilInfo\022#\n\013LEGBABJELMF\030\240\234\001 \001(\0132\014.HBJLPIDK" +
-      "END\022\023\n\013LIMMJOANIDO\030\006 \003(\r\022#\n\013DHFAFMNNEOJ\030" +
+      "END\022\023\n\013LIMMJOANIDO\030\007 \003(\r\022#\n\013DHFAFMNNEOJ\030" +
       "\242\234\001 \001(\0132\014.JJAAPEINGAC\022#\n\013PCCLJJHAJGH\030\243\234\001" +
-      " \001(\0132\014.KBHFBAJNBCG\022\023\n\013LBCGNOOJDIC\030\001 \001(\010B" +
+      " \001(\0132\014.KBHFBAJNBCG\022\023\n\013LBCGNOOJDIC\030\014 \001(\010B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

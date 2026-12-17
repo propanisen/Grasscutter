@@ -31,25 +31,25 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 NICLGNCGADF = 11;</code>
+     * <code>uint32 NICLGNCGADF = 20000;</code>
      * @return The nICLGNCGADF.
      */
     int getNICLGNCGADF();
 
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_open = 6;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 min_finish_time = 3;</code>
+     * <code>uint32 min_finish_time = 20003;</code>
      * @return The minFinishTime.
      */
     int getMinFinishTime();
@@ -96,10 +96,10 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CEBBKEOIFGLOuterClass.CEBBKEOIFGL.class, emu.grasscutter.net.proto.CEBBKEOIFGLOuterClass.CEBBKEOIFGL.Builder.class);
     }
 
-    public static final int NICLGNCGADF_FIELD_NUMBER = 11;
+    public static final int NICLGNCGADF_FIELD_NUMBER = 20000;
     private int nICLGNCGADF_ = 0;
     /**
-     * <code>uint32 NICLGNCGADF = 11;</code>
+     * <code>uint32 NICLGNCGADF = 20000;</code>
      * @return The nICLGNCGADF.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
       return nICLGNCGADF_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20001;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 6;
+    public static final int IS_OPEN_FIELD_NUMBER = 20002;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 6;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 3;
+    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 20003;
     private int minFinishTime_ = 0;
     /**
-     * <code>uint32 min_finish_time = 3;</code>
+     * <code>uint32 min_finish_time = 20003;</code>
      * @return The minFinishTime.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(2, levelId_);
+      if (nICLGNCGADF_ != 0) {
+        output.writeUInt32(20000, nICLGNCGADF_);
       }
-      if (minFinishTime_ != 0) {
-        output.writeUInt32(3, minFinishTime_);
+      if (levelId_ != 0) {
+        output.writeUInt32(20001, levelId_);
       }
       if (isOpen_ != false) {
-        output.writeBool(6, isOpen_);
+        output.writeBool(20002, isOpen_);
       }
-      if (nICLGNCGADF_ != 0) {
-        output.writeUInt32(11, nICLGNCGADF_);
+      if (minFinishTime_ != 0) {
+        output.writeUInt32(20003, minFinishTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (nICLGNCGADF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, nICLGNCGADF_);
+      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, levelId_);
-      }
-      if (minFinishTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, minFinishTime_);
+          .computeUInt32Size(20001, levelId_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isOpen_);
+          .computeBoolSize(20002, isOpen_);
       }
-      if (nICLGNCGADF_ != 0) {
+      if (minFinishTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, nICLGNCGADF_);
+          .computeUInt32Size(20003, minFinishTime_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 24: {
-                minFinishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 48: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 48
-              case 88: {
+              case 160000: {
                 nICLGNCGADF_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 160000
+              case 160008: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                minFinishTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nICLGNCGADF_ ;
       /**
-       * <code>uint32 NICLGNCGADF = 11;</code>
+       * <code>uint32 NICLGNCGADF = 20000;</code>
        * @return The nICLGNCGADF.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return nICLGNCGADF_;
       }
       /**
-       * <code>uint32 NICLGNCGADF = 11;</code>
+       * <code>uint32 NICLGNCGADF = 20000;</code>
        * @param value The nICLGNCGADF to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 NICLGNCGADF = 11;</code>
+       * <code>uint32 NICLGNCGADF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearNICLGNCGADF() {
@@ -539,7 +539,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -571,7 +571,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 6;</code>
+       * <code>bool is_open = 20002;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 6;</code>
+       * <code>bool is_open = 20002;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 6;</code>
+       * <code>bool is_open = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -603,7 +603,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int minFinishTime_ ;
       /**
-       * <code>uint32 min_finish_time = 3;</code>
+       * <code>uint32 min_finish_time = 20003;</code>
        * @return The minFinishTime.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return minFinishTime_;
       }
       /**
-       * <code>uint32 min_finish_time = 3;</code>
+       * <code>uint32 min_finish_time = 20003;</code>
        * @param value The minFinishTime to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 min_finish_time = 3;</code>
+       * <code>uint32 min_finish_time = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearMinFinishTime() {
@@ -698,10 +698,10 @@ public final class CEBBKEOIFGLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CEBBKEOIFGL.proto\"^\n\013CEBBKEOIFGL\022\023\n\013NI" +
-      "CLGNCGADF\030\013 \001(\r\022\020\n\010level_id\030\002 \001(\r\022\017\n\007is_" +
-      "open\030\006 \001(\010\022\027\n\017min_finish_time\030\003 \001(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\021CEBBKEOIFGL.proto\"f\n\013CEBBKEOIFGL\022\025\n\013NI" +
+      "CLGNCGADF\030\240\234\001 \001(\r\022\022\n\010level_id\030\241\234\001 \001(\r\022\021\n" +
+      "\007is_open\030\242\234\001 \001(\010\022\031\n\017min_finish_time\030\243\234\001 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

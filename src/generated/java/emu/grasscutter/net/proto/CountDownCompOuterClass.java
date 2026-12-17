@@ -31,25 +31,25 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> 
         getFAMFKPMEOCCList();
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO getFAMFKPMEOCC(int index);
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     int getFAMFKPMEOCCCount();
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> 
         getFAMFKPMEOCCOrBuilderList();
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder getFAMFKPMEOCCOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.class, emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.Builder.class);
     }
 
-    public static final int FAMFKPMEOCC_FIELD_NUMBER = 1;
+    public static final int FAMFKPMEOCC_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> fAMFKPMEOCC_;
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> getFAMFKPMEOCCList() {
       return fAMFKPMEOCC_;
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> 
@@ -116,21 +116,21 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       return fAMFKPMEOCC_;
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     @java.lang.Override
     public int getFAMFKPMEOCCCount() {
       return fAMFKPMEOCC_.size();
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO getFAMFKPMEOCC(int index) {
       return fAMFKPMEOCC_.get(index);
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder getFAMFKPMEOCCOrBuilder(
@@ -153,7 +153,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < fAMFKPMEOCC_.size(); i++) {
-        output.writeMessage(1, fAMFKPMEOCC_.get(i));
+        output.writeMessage(20000, fAMFKPMEOCC_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(fAMFKPMEOCC_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO m =
                     input.readMessage(
                         emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.parser(),
@@ -469,7 +469,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
                   fAMFKPMEOCCBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
           emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> fAMFKPMEOCCBuilder_;
 
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> getFAMFKPMEOCCList() {
         if (fAMFKPMEOCCBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public int getFAMFKPMEOCCCount() {
         if (fAMFKPMEOCCBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO getFAMFKPMEOCC(int index) {
         if (fAMFKPMEOCCBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder setFAMFKPMEOCC(
           int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO value) {
@@ -545,7 +545,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder setFAMFKPMEOCC(
           int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder addFAMFKPMEOCC(emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO value) {
         if (fAMFKPMEOCCBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder addFAMFKPMEOCC(
           int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO value) {
@@ -588,7 +588,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder addFAMFKPMEOCC(
           emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder addFAMFKPMEOCC(
           int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder addAllFAMFKPMEOCC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> values) {
@@ -631,7 +631,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder clearFAMFKPMEOCC() {
         if (fAMFKPMEOCCBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public Builder removeFAMFKPMEOCC(int index) {
         if (fAMFKPMEOCCBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder getFAMFKPMEOCCBuilder(
           int index) {
         return internalGetFAMFKPMEOCCFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder getFAMFKPMEOCCOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> 
            getFAMFKPMEOCCOrBuilderList() {
@@ -685,14 +685,14 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder addFAMFKPMEOCCBuilder() {
         return internalGetFAMFKPMEOCCFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.getDefaultInstance());
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder addFAMFKPMEOCCBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
             index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.getDefaultInstance());
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder> 
            getFAMFKPMEOCCBuilderList() {
@@ -787,9 +787,9 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023CountDownComp.proto\032\021OMIHJKKBJGO.proto" +
-      "\"2\n\rCountDownComp\022!\n\013FAMFKPMEOCC\030\001 \003(\0132\014" +
-      ".OMIHJKKBJGOB\033\n\031emu.grasscutter.net.prot" +
-      "ob\006proto3"
+      "\"4\n\rCountDownComp\022#\n\013FAMFKPMEOCC\030\240\234\001 \003(\013" +
+      "2\014.OMIHJKKBJGOB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

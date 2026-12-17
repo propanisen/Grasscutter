@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message McoinExchangeHcoinRsp {
-  uint32 hcoin = 14;
-  int32 retcode = 4;
-  uint32 mcoin_cost = 1;
+  uint32 hcoin = 6;
+  int32 retcode = 13;
+  uint32 mcoin_cost = 10;
 }

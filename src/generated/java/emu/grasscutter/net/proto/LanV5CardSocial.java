@@ -31,7 +31,7 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 like_num = 12;</code>
+     * <code>uint32 like_num = 9;</code>
      * @return The likeNum.
      */
     int getLikeNum();
@@ -78,10 +78,10 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.class, emu.grasscutter.net.proto.LanV5CardSocial._LanV5CardSocial.Builder.class);
     }
 
-    public static final int LIKE_NUM_FIELD_NUMBER = 12;
+    public static final int LIKE_NUM_FIELD_NUMBER = 9;
     private int likeNum_ = 0;
     /**
-     * <code>uint32 like_num = 12;</code>
+     * <code>uint32 like_num = 9;</code>
      * @return The likeNum.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (likeNum_ != 0) {
-        output.writeUInt32(12, likeNum_);
+        output.writeUInt32(9, likeNum_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (likeNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, likeNum_);
+          .computeUInt32Size(9, likeNum_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 72: {
                 likeNum_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
 
       private int likeNum_ ;
       /**
-       * <code>uint32 like_num = 12;</code>
+       * <code>uint32 like_num = 9;</code>
        * @return The likeNum.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
         return likeNum_;
       }
       /**
-       * <code>uint32 like_num = 12;</code>
+       * <code>uint32 like_num = 9;</code>
        * @param value The likeNum to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 like_num = 12;</code>
+       * <code>uint32 like_num = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLikeNum() {
@@ -482,7 +482,7 @@ public final class LanV5CardSocial extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_LanV5CardSocial.proto\"$\n\020_LanV5CardSo" +
-      "cial\022\020\n\010like_num\030\014 \001(\rB\033\n\031emu.grasscutte" +
+      "cial\022\020\n\010like_num\030\t \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

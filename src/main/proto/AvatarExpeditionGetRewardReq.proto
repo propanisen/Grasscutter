@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AvatarExpeditionGetRewardReq {
-  bool _is_claim_all = 4;
-  uint64 avatar_guid = 14;
+  bool _is_claim_all = 20000;
+  uint64 avatar_guid = 3;
 }

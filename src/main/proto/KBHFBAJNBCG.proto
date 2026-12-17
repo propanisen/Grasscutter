@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "JJAAPEINGAC.proto";
 
 message KBHFBAJNBCG {
-  repeated JJAAPEINGAC ELGHIDOKCBA = 2;
+  repeated JJAAPEINGAC ELGHIDOKCBA = 20000;
 }

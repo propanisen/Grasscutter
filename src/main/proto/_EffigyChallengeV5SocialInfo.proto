@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "GAALHKEALCN.proto";
 
 message _EffigyChallengeV5SocialInfo {
-  repeated GAALHKEALCN level_info_list = 7;
+  repeated GAALHKEALCN level_info_list = 20000;
 }

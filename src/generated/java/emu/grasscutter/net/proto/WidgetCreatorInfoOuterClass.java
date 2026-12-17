@@ -31,33 +31,33 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+     * <code>.WidgetCreateLocationInfo location_info = 9;</code>
      * @return Whether the locationInfo field is set.
      */
     boolean hasLocationInfo();
     /**
-     * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+     * <code>.WidgetCreateLocationInfo location_info = 9;</code>
      * @return The locationInfo.
      */
     emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo getLocationInfo();
     /**
-     * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+     * <code>.WidgetCreateLocationInfo location_info = 9;</code>
      */
     emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfoOrBuilder getLocationInfoOrBuilder();
 
     /**
-     * <code>.WidgetCreatorOpType op_type = 3;</code>
+     * <code>.WidgetCreatorOpType op_type = 4;</code>
      * @return The enum numeric value on the wire for opType.
      */
     int getOpTypeValue();
     /**
-     * <code>.WidgetCreatorOpType op_type = 3;</code>
+     * <code>.WidgetCreatorOpType op_type = 4;</code>
      * @return The opType.
      */
     emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType getOpType();
 
     /**
-     * <code>uint32 entity_id = 10;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -106,10 +106,10 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int LOCATION_INFO_FIELD_NUMBER = 12;
+    public static final int LOCATION_INFO_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo locationInfo_;
     /**
-     * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+     * <code>.WidgetCreateLocationInfo location_info = 9;</code>
      * @return Whether the locationInfo field is set.
      */
     @java.lang.Override
@@ -117,7 +117,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+     * <code>.WidgetCreateLocationInfo location_info = 9;</code>
      * @return The locationInfo.
      */
     @java.lang.Override
@@ -125,24 +125,24 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
       return locationInfo_ == null ? emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo.getDefaultInstance() : locationInfo_;
     }
     /**
-     * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+     * <code>.WidgetCreateLocationInfo location_info = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfoOrBuilder getLocationInfoOrBuilder() {
       return locationInfo_ == null ? emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo.getDefaultInstance() : locationInfo_;
     }
 
-    public static final int OP_TYPE_FIELD_NUMBER = 3;
+    public static final int OP_TYPE_FIELD_NUMBER = 4;
     private int opType_ = 0;
     /**
-     * <code>.WidgetCreatorOpType op_type = 3;</code>
+     * <code>.WidgetCreatorOpType op_type = 4;</code>
      * @return The enum numeric value on the wire for opType.
      */
     @java.lang.Override public int getOpTypeValue() {
       return opType_;
     }
     /**
-     * <code>.WidgetCreatorOpType op_type = 3;</code>
+     * <code>.WidgetCreatorOpType op_type = 4;</code>
      * @return The opType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType getOpType() {
@@ -150,10 +150,10 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
       return result == null ? emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType.UNRECOGNIZED : result;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 10;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 10;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -175,30 +175,30 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (opType_ != emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType.WidgetCreatorOpType_WIDGET_CREATOR_TYPE_NONE.getNumber()) {
-        output.writeEnum(3, opType_);
-      }
       if (entityId_ != 0) {
-        output.writeUInt32(10, entityId_);
+        output.writeUInt32(1, entityId_);
+      }
+      if (opType_ != emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType.WidgetCreatorOpType_WIDGET_CREATOR_TYPE_NONE.getNumber()) {
+        output.writeEnum(4, opType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getLocationInfo());
+        output.writeMessage(9, getLocationInfo());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (opType_ != emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType.WidgetCreatorOpType_WIDGET_CREATOR_TYPE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, opType_);
-      }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, entityId_);
+          .computeUInt32Size(1, entityId_);
+      }
+      if (opType_ != emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType.WidgetCreatorOpType_WIDGET_CREATOR_TYPE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(4, opType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getLocationInfo());
+          .computeMessageSize(9, getLocationInfo());
       }
       return size;
     }
@@ -489,23 +489,23 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 24: {
-                opType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 80: {
+              case 8: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 98: {
+              } // case 8
+              case 32: {
+                opType_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 74: {
                 input.readMessage(
                     internalGetLocationInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,14 +527,14 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo, emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo.Builder, emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfoOrBuilder> locationInfoBuilder_;
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        * @return Whether the locationInfo field is set.
        */
       public boolean hasLocationInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        * @return The locationInfo.
        */
       public emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo getLocationInfo() {
@@ -545,7 +545,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        */
       public Builder setLocationInfo(emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo value) {
         if (locationInfoBuilder_ == null) {
@@ -559,7 +559,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        */
       public Builder setLocationInfo(
           emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo.Builder builderForValue) {
@@ -573,7 +573,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        */
       public Builder mergeLocationInfo(emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo value) {
         if (locationInfoBuilder_ == null) {
@@ -594,7 +594,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        */
       public Builder clearLocationInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -607,7 +607,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        */
       public emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo.Builder getLocationInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -615,7 +615,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return internalGetLocationInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        */
       public emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfoOrBuilder getLocationInfoOrBuilder() {
         if (locationInfoBuilder_ != null) {
@@ -626,7 +626,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.WidgetCreateLocationInfo location_info = 12;</code>
+       * <code>.WidgetCreateLocationInfo location_info = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo, emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfo.Builder, emu.grasscutter.net.proto.WidgetCreateLocationInfoOuterClass.WidgetCreateLocationInfoOrBuilder> 
@@ -644,14 +644,14 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
 
       private int opType_ = 0;
       /**
-       * <code>.WidgetCreatorOpType op_type = 3;</code>
+       * <code>.WidgetCreatorOpType op_type = 4;</code>
        * @return The enum numeric value on the wire for opType.
        */
       @java.lang.Override public int getOpTypeValue() {
         return opType_;
       }
       /**
-       * <code>.WidgetCreatorOpType op_type = 3;</code>
+       * <code>.WidgetCreatorOpType op_type = 4;</code>
        * @param value The enum numeric value on the wire for opType to set.
        * @return This builder for chaining.
        */
@@ -662,7 +662,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.WidgetCreatorOpType op_type = 3;</code>
+       * <code>.WidgetCreatorOpType op_type = 4;</code>
        * @return The opType.
        */
       @java.lang.Override
@@ -671,7 +671,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return result == null ? emu.grasscutter.net.proto.WidgetCreatorOpTypeOuterClass.WidgetCreatorOpType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.WidgetCreatorOpType op_type = 3;</code>
+       * <code>.WidgetCreatorOpType op_type = 4;</code>
        * @param value The opType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -684,7 +684,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.WidgetCreatorOpType op_type = 3;</code>
+       * <code>.WidgetCreatorOpType op_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpType() {
@@ -696,7 +696,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -704,7 +704,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -716,7 +716,7 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -794,9 +794,9 @@ public final class WidgetCreatorInfoOuterClass extends com.google.protobuf.Gener
       "\n\027WidgetCreatorInfo.proto\032\036WidgetCreateL" +
       "ocationInfo.proto\032\031WidgetCreatorOpType.p" +
       "roto\"\177\n\021WidgetCreatorInfo\0220\n\rlocation_in" +
-      "fo\030\014 \001(\0132\031.WidgetCreateLocationInfo\022%\n\007o" +
-      "p_type\030\003 \001(\0162\024.WidgetCreatorOpType\022\021\n\ten" +
-      "tity_id\030\n \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "fo\030\t \001(\0132\031.WidgetCreateLocationInfo\022%\n\007o" +
+      "p_type\030\004 \001(\0162\024.WidgetCreatorOpType\022\021\n\ten" +
+      "tity_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

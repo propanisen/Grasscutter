@@ -31,119 +31,119 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+     * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
      * @return Whether the dNBEJHIILMM field is set.
      */
     boolean hasDNBEJHIILMM();
     /**
-     * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+     * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
      * @return The dNBEJHIILMM.
      */
     emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF getDNBEJHIILMM();
     /**
-     * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+     * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
      */
     emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPFOrBuilder getDNBEJHIILMMOrBuilder();
 
     /**
-     * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+     * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
      * @return A list containing the hDKMGJJKEMA.
      */
     java.util.List<java.lang.Integer> getHDKMGJJKEMAList();
     /**
-     * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+     * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
      * @return The count of hDKMGJJKEMA.
      */
     int getHDKMGJJKEMACount();
     /**
-     * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+     * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
      * @param index The index of the element to return.
      * @return The hDKMGJJKEMA at the given index.
      */
     int getHDKMGJJKEMA(int index);
 
     /**
-     * <code>.Uint32Pair progress = 3;</code>
+     * <code>.Uint32Pair progress = 11;</code>
      * @return Whether the progress field is set.
      */
     boolean hasProgress();
     /**
-     * <code>.Uint32Pair progress = 3;</code>
+     * <code>.Uint32Pair progress = 11;</code>
      * @return The progress.
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getProgress();
     /**
-     * <code>.Uint32Pair progress = 3;</code>
+     * <code>.Uint32Pair progress = 11;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getProgressOrBuilder();
 
     /**
-     * <code>repeated uint32 _artifact_id_list = 15;</code>
+     * <code>repeated uint32 _artifact_id_list = 5;</code>
      * @return A list containing the artifactIdList.
      */
     java.util.List<java.lang.Integer> getArtifactIdListList();
     /**
-     * <code>repeated uint32 _artifact_id_list = 15;</code>
+     * <code>repeated uint32 _artifact_id_list = 5;</code>
      * @return The count of artifactIdList.
      */
     int getArtifactIdListCount();
     /**
-     * <code>repeated uint32 _artifact_id_list = 15;</code>
+     * <code>repeated uint32 _artifact_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The artifactIdList at the given index.
      */
     int getArtifactIdList(int index);
 
     /**
-     * <code>bool NBCEKJJNAHJ = 12;</code>
+     * <code>bool NBCEKJJNAHJ = 3;</code>
      * @return The nBCEKJJNAHJ.
      */
     boolean getNBCEKJJNAHJ();
 
     /**
-     * <code>uint32 hp = 2;</code>
+     * <code>uint32 hp = 1;</code>
      * @return The hp.
      */
     int getHp();
 
     /**
-     * <code>uint32 AFDKEOOHHPA = 8;</code>
+     * <code>uint32 AFDKEOOHHPA = 20002;</code>
      * @return The aFDKEOOHHPA.
      */
     int getAFDKEOOHHPA();
 
     /**
-     * <code>uint32 timestamp = 7;</code>
+     * <code>uint32 timestamp = 15;</code>
      * @return The timestamp.
      */
     int getTimestamp();
 
     /**
-     * <code>uint32 HOAOJBKJFLE = 5;</code>
+     * <code>uint32 HOAOJBKJFLE = 20003;</code>
      * @return The hOAOJBKJFLE.
      */
     int getHOAOJBKJFLE();
 
     /**
-     * <code>uint32 LKPNNFDCJLF = 10;</code>
+     * <code>uint32 LKPNNFDCJLF = 20004;</code>
      * @return The lKPNNFDCJLF.
      */
     int getLKPNNFDCJLF();
 
     /**
-     * <code>uint32 GBAIFJIKOON = 13;</code>
+     * <code>uint32 GBAIFJIKOON = 20005;</code>
      * @return The gBAIFJIKOON.
      */
     int getGBAIFJIKOON();
 
     /**
-     * <code>uint32 max_hp = 11;</code>
+     * <code>uint32 max_hp = 9;</code>
      * @return The maxHp.
      */
     int getMaxHp();
 
     /**
-     * <code>uint32 coin = 14;</code>
+     * <code>uint32 coin = 7;</code>
      * @return The coin.
      */
     int getCoin();
@@ -193,10 +193,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int DNBEJHIILMM_FIELD_NUMBER = 9;
+    public static final int DNBEJHIILMM_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF dNBEJHIILMM_;
     /**
-     * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+     * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
      * @return Whether the dNBEJHIILMM field is set.
      */
     @java.lang.Override
@@ -204,7 +204,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+     * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
      * @return The dNBEJHIILMM.
      */
     @java.lang.Override
@@ -212,19 +212,19 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return dNBEJHIILMM_ == null ? emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF.getDefaultInstance() : dNBEJHIILMM_;
     }
     /**
-     * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+     * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPFOrBuilder getDNBEJHIILMMOrBuilder() {
       return dNBEJHIILMM_ == null ? emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF.getDefaultInstance() : dNBEJHIILMM_;
     }
 
-    public static final int HDKMGJJKEMA_FIELD_NUMBER = 1;
+    public static final int HDKMGJJKEMA_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList hDKMGJJKEMA_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+     * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
      * @return A list containing the hDKMGJJKEMA.
      */
     @java.lang.Override
@@ -233,14 +233,14 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return hDKMGJJKEMA_;
     }
     /**
-     * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+     * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
      * @return The count of hDKMGJJKEMA.
      */
     public int getHDKMGJJKEMACount() {
       return hDKMGJJKEMA_.size();
     }
     /**
-     * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+     * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
      * @param index The index of the element to return.
      * @return The hDKMGJJKEMA at the given index.
      */
@@ -249,10 +249,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
     }
     private int hDKMGJJKEMAMemoizedSerializedSize = -1;
 
-    public static final int PROGRESS_FIELD_NUMBER = 3;
+    public static final int PROGRESS_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair progress_;
     /**
-     * <code>.Uint32Pair progress = 3;</code>
+     * <code>.Uint32Pair progress = 11;</code>
      * @return Whether the progress field is set.
      */
     @java.lang.Override
@@ -260,7 +260,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Uint32Pair progress = 3;</code>
+     * <code>.Uint32Pair progress = 11;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -268,19 +268,19 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return progress_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : progress_;
     }
     /**
-     * <code>.Uint32Pair progress = 3;</code>
+     * <code>.Uint32Pair progress = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getProgressOrBuilder() {
       return progress_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : progress_;
     }
 
-    public static final int _ARTIFACT_ID_LIST_FIELD_NUMBER = 15;
+    public static final int _ARTIFACT_ID_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList ArtifactIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _artifact_id_list = 15;</code>
+     * <code>repeated uint32 _artifact_id_list = 5;</code>
      * @return A list containing the artifactIdList.
      */
     @java.lang.Override
@@ -289,14 +289,14 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return ArtifactIdList_;
     }
     /**
-     * <code>repeated uint32 _artifact_id_list = 15;</code>
+     * <code>repeated uint32 _artifact_id_list = 5;</code>
      * @return The count of artifactIdList.
      */
     public int getArtifactIdListCount() {
       return ArtifactIdList_.size();
     }
     /**
-     * <code>repeated uint32 _artifact_id_list = 15;</code>
+     * <code>repeated uint32 _artifact_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The artifactIdList at the given index.
      */
@@ -305,10 +305,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
     }
     private int ArtifactIdListMemoizedSerializedSize = -1;
 
-    public static final int NBCEKJJNAHJ_FIELD_NUMBER = 12;
+    public static final int NBCEKJJNAHJ_FIELD_NUMBER = 3;
     private boolean nBCEKJJNAHJ_ = false;
     /**
-     * <code>bool NBCEKJJNAHJ = 12;</code>
+     * <code>bool NBCEKJJNAHJ = 3;</code>
      * @return The nBCEKJJNAHJ.
      */
     @java.lang.Override
@@ -316,10 +316,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return nBCEKJJNAHJ_;
     }
 
-    public static final int HP_FIELD_NUMBER = 2;
+    public static final int HP_FIELD_NUMBER = 1;
     private int hp_ = 0;
     /**
-     * <code>uint32 hp = 2;</code>
+     * <code>uint32 hp = 1;</code>
      * @return The hp.
      */
     @java.lang.Override
@@ -327,10 +327,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return hp_;
     }
 
-    public static final int AFDKEOOHHPA_FIELD_NUMBER = 8;
+    public static final int AFDKEOOHHPA_FIELD_NUMBER = 20002;
     private int aFDKEOOHHPA_ = 0;
     /**
-     * <code>uint32 AFDKEOOHHPA = 8;</code>
+     * <code>uint32 AFDKEOOHHPA = 20002;</code>
      * @return The aFDKEOOHHPA.
      */
     @java.lang.Override
@@ -338,10 +338,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return aFDKEOOHHPA_;
     }
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 7;
+    public static final int TIMESTAMP_FIELD_NUMBER = 15;
     private int timestamp_ = 0;
     /**
-     * <code>uint32 timestamp = 7;</code>
+     * <code>uint32 timestamp = 15;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -349,10 +349,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return timestamp_;
     }
 
-    public static final int HOAOJBKJFLE_FIELD_NUMBER = 5;
+    public static final int HOAOJBKJFLE_FIELD_NUMBER = 20003;
     private int hOAOJBKJFLE_ = 0;
     /**
-     * <code>uint32 HOAOJBKJFLE = 5;</code>
+     * <code>uint32 HOAOJBKJFLE = 20003;</code>
      * @return The hOAOJBKJFLE.
      */
     @java.lang.Override
@@ -360,10 +360,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return hOAOJBKJFLE_;
     }
 
-    public static final int LKPNNFDCJLF_FIELD_NUMBER = 10;
+    public static final int LKPNNFDCJLF_FIELD_NUMBER = 20004;
     private int lKPNNFDCJLF_ = 0;
     /**
-     * <code>uint32 LKPNNFDCJLF = 10;</code>
+     * <code>uint32 LKPNNFDCJLF = 20004;</code>
      * @return The lKPNNFDCJLF.
      */
     @java.lang.Override
@@ -371,10 +371,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return lKPNNFDCJLF_;
     }
 
-    public static final int GBAIFJIKOON_FIELD_NUMBER = 13;
+    public static final int GBAIFJIKOON_FIELD_NUMBER = 20005;
     private int gBAIFJIKOON_ = 0;
     /**
-     * <code>uint32 GBAIFJIKOON = 13;</code>
+     * <code>uint32 GBAIFJIKOON = 20005;</code>
      * @return The gBAIFJIKOON.
      */
     @java.lang.Override
@@ -382,10 +382,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return gBAIFJIKOON_;
     }
 
-    public static final int MAX_HP_FIELD_NUMBER = 11;
+    public static final int MAX_HP_FIELD_NUMBER = 9;
     private int maxHp_ = 0;
     /**
-     * <code>uint32 max_hp = 11;</code>
+     * <code>uint32 max_hp = 9;</code>
      * @return The maxHp.
      */
     @java.lang.Override
@@ -393,10 +393,10 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       return maxHp_;
     }
 
-    public static final int COIN_FIELD_NUMBER = 14;
+    public static final int COIN_FIELD_NUMBER = 7;
     private int coin_ = 0;
     /**
-     * <code>uint32 coin = 14;</code>
+     * <code>uint32 coin = 7;</code>
      * @return The coin.
      */
     @java.lang.Override
@@ -419,114 +419,68 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getHDKMGJJKEMAList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(hDKMGJJKEMAMemoizedSerializedSize);
-      }
-      for (int i = 0; i < hDKMGJJKEMA_.size(); i++) {
-        output.writeUInt32NoTag(hDKMGJJKEMA_.getInt(i));
-      }
       if (hp_ != 0) {
-        output.writeUInt32(2, hp_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(3, getProgress());
-      }
-      if (hOAOJBKJFLE_ != 0) {
-        output.writeUInt32(5, hOAOJBKJFLE_);
-      }
-      if (timestamp_ != 0) {
-        output.writeUInt32(7, timestamp_);
-      }
-      if (aFDKEOOHHPA_ != 0) {
-        output.writeUInt32(8, aFDKEOOHHPA_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getDNBEJHIILMM());
-      }
-      if (lKPNNFDCJLF_ != 0) {
-        output.writeUInt32(10, lKPNNFDCJLF_);
-      }
-      if (maxHp_ != 0) {
-        output.writeUInt32(11, maxHp_);
+        output.writeUInt32(1, hp_);
       }
       if (nBCEKJJNAHJ_ != false) {
-        output.writeBool(12, nBCEKJJNAHJ_);
+        output.writeBool(3, nBCEKJJNAHJ_);
       }
-      if (gBAIFJIKOON_ != 0) {
-        output.writeUInt32(13, gBAIFJIKOON_);
-      }
-      if (coin_ != 0) {
-        output.writeUInt32(14, coin_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(4, getDNBEJHIILMM());
       }
       if (getArtifactIdListList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(ArtifactIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < ArtifactIdList_.size(); i++) {
         output.writeUInt32NoTag(ArtifactIdList_.getInt(i));
       }
+      if (coin_ != 0) {
+        output.writeUInt32(7, coin_);
+      }
+      if (maxHp_ != 0) {
+        output.writeUInt32(9, maxHp_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(11, getProgress());
+      }
+      if (timestamp_ != 0) {
+        output.writeUInt32(15, timestamp_);
+      }
+      if (getHDKMGJJKEMAList().size() > 0) {
+        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(hDKMGJJKEMAMemoizedSerializedSize);
+      }
+      for (int i = 0; i < hDKMGJJKEMA_.size(); i++) {
+        output.writeUInt32NoTag(hDKMGJJKEMA_.getInt(i));
+      }
+      if (aFDKEOOHHPA_ != 0) {
+        output.writeUInt32(20002, aFDKEOOHHPA_);
+      }
+      if (hOAOJBKJFLE_ != 0) {
+        output.writeUInt32(20003, hOAOJBKJFLE_);
+      }
+      if (lKPNNFDCJLF_ != 0) {
+        output.writeUInt32(20004, lKPNNFDCJLF_);
+      }
+      if (gBAIFJIKOON_ != 0) {
+        output.writeUInt32(20005, gBAIFJIKOON_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < hDKMGJJKEMA_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hDKMGJJKEMA_.getInt(i));
-        }
-        size += dataSize;
-        if (!getHDKMGJJKEMAList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        hDKMGJJKEMAMemoizedSerializedSize = dataSize;
-      }
       if (hp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, hp_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getProgress());
-      }
-      if (hOAOJBKJFLE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, hOAOJBKJFLE_);
-      }
-      if (timestamp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, timestamp_);
-      }
-      if (aFDKEOOHHPA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, aFDKEOOHHPA_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getDNBEJHIILMM());
-      }
-      if (lKPNNFDCJLF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, lKPNNFDCJLF_);
-      }
-      if (maxHp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, maxHp_);
+          .computeUInt32Size(1, hp_);
       }
       if (nBCEKJJNAHJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, nBCEKJJNAHJ_);
+          .computeBoolSize(3, nBCEKJJNAHJ_);
       }
-      if (gBAIFJIKOON_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, gBAIFJIKOON_);
-      }
-      if (coin_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, coin_);
+          .computeMessageSize(4, getDNBEJHIILMM());
       }
       {
         int dataSize = 0;
@@ -541,6 +495,52 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         ArtifactIdListMemoizedSerializedSize = dataSize;
+      }
+      if (coin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, coin_);
+      }
+      if (maxHp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, maxHp_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getProgress());
+      }
+      if (timestamp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, timestamp_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < hDKMGJJKEMA_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(hDKMGJJKEMA_.getInt(i));
+        }
+        size += dataSize;
+        if (!getHDKMGJJKEMAList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        hDKMGJJKEMAMemoizedSerializedSize = dataSize;
+      }
+      if (aFDKEOOHHPA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, aFDKEOOHHPA_);
+      }
+      if (hOAOJBKJFLE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, hOAOJBKJFLE_);
+      }
+      if (lKPNNFDCJLF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, lKPNNFDCJLF_);
+      }
+      if (gBAIFJIKOON_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, gBAIFJIKOON_);
       }
       return size;
     }
@@ -979,87 +979,29 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
                 done = true;
                 break;
               case 8: {
-                int v = input.readUInt32();
-                ensureHDKMGJJKEMAIsMutable();
-                hDKMGJJKEMA_.addInt(v);
-                break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHDKMGJJKEMAIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hDKMGJJKEMA_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 16: {
                 hp_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 16
-              case 26: {
-                input.readMessage(
-                    internalGetProgressFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
+              } // case 8
+              case 24: {
+                nBCEKJJNAHJ_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 26
-              case 40: {
-                hOAOJBKJFLE_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 40
-              case 56: {
-                timestamp_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 56
-              case 64: {
-                aFDKEOOHHPA_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 64
-              case 74: {
+              } // case 24
+              case 34: {
                 input.readMessage(
                     internalGetDNBEJHIILMMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 74
-              case 80: {
-                lKPNNFDCJLF_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 80
-              case 88: {
-                maxHp_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 88
-              case 96: {
-                nBCEKJJNAHJ_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 104: {
-                gBAIFJIKOON_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 104
-              case 112: {
-                coin_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 112
-              case 120: {
+              } // case 34
+              case 40: {
                 int v = input.readUInt32();
                 ensureArtifactIdListIsMutable();
                 ArtifactIdList_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 40
+              case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureArtifactIdListIsMutable();
@@ -1068,7 +1010,65 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 42
+              case 56: {
+                coin_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 56
+              case 72: {
+                maxHp_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 72
+              case 90: {
+                input.readMessage(
+                    internalGetProgressFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 90
+              case 120: {
+                timestamp_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 120
+              case 160000: {
+                int v = input.readUInt32();
+                ensureHDKMGJJKEMAIsMutable();
+                hDKMGJJKEMA_.addInt(v);
+                break;
+              } // case 160000
+              case 160002: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureHDKMGJJKEMAIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  hDKMGJJKEMA_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160002
+              case 160016: {
+                aFDKEOOHHPA_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160016
+              case 160024: {
+                hOAOJBKJFLE_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160024
+              case 160032: {
+                lKPNNFDCJLF_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 160032
+              case 160040: {
+                gBAIFJIKOON_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1090,14 +1090,14 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF, emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF.Builder, emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPFOrBuilder> dNBEJHIILMMBuilder_;
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        * @return Whether the dNBEJHIILMM field is set.
        */
       public boolean hasDNBEJHIILMM() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        * @return The dNBEJHIILMM.
        */
       public emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF getDNBEJHIILMM() {
@@ -1108,7 +1108,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        */
       public Builder setDNBEJHIILMM(emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF value) {
         if (dNBEJHIILMMBuilder_ == null) {
@@ -1122,7 +1122,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        */
       public Builder setDNBEJHIILMM(
           emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF.Builder builderForValue) {
@@ -1136,7 +1136,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        */
       public Builder mergeDNBEJHIILMM(emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF value) {
         if (dNBEJHIILMMBuilder_ == null) {
@@ -1157,7 +1157,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        */
       public Builder clearDNBEJHIILMM() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1170,7 +1170,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        */
       public emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF.Builder getDNBEJHIILMMBuilder() {
         bitField0_ |= 0x00000001;
@@ -1178,7 +1178,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return internalGetDNBEJHIILMMFieldBuilder().getBuilder();
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        */
       public emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPFOrBuilder getDNBEJHIILMMOrBuilder() {
         if (dNBEJHIILMMBuilder_ != null) {
@@ -1189,7 +1189,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.KHFBAMPCPPF DNBEJHIILMM = 9;</code>
+       * <code>.KHFBAMPCPPF DNBEJHIILMM = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF, emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPF.Builder, emu.grasscutter.net.proto.KHFBAMPCPPFOuterClass.KHFBAMPCPPFOrBuilder> 
@@ -1213,7 +1213,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+       * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
        * @return A list containing the hDKMGJJKEMA.
        */
       public java.util.List<java.lang.Integer>
@@ -1222,14 +1222,14 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return hDKMGJJKEMA_;
       }
       /**
-       * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+       * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
        * @return The count of hDKMGJJKEMA.
        */
       public int getHDKMGJJKEMACount() {
         return hDKMGJJKEMA_.size();
       }
       /**
-       * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+       * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
        * @param index The index of the element to return.
        * @return The hDKMGJJKEMA at the given index.
        */
@@ -1237,7 +1237,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return hDKMGJJKEMA_.getInt(index);
       }
       /**
-       * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+       * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
        * @param index The index to set the value at.
        * @param value The hDKMGJJKEMA to set.
        * @return This builder for chaining.
@@ -1252,7 +1252,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+       * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
        * @param value The hDKMGJJKEMA to add.
        * @return This builder for chaining.
        */
@@ -1265,7 +1265,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+       * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
        * @param values The hDKMGJJKEMA to add.
        * @return This builder for chaining.
        */
@@ -1279,7 +1279,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 HDKMGJJKEMA = 1;</code>
+       * <code>repeated uint32 HDKMGJJKEMA = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearHDKMGJJKEMA() {
@@ -1293,14 +1293,14 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> progressBuilder_;
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        * @return Whether the progress field is set.
        */
       public boolean hasProgress() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        * @return The progress.
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getProgress() {
@@ -1311,7 +1311,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        */
       public Builder setProgress(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (progressBuilder_ == null) {
@@ -1325,7 +1325,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        */
       public Builder setProgress(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -1339,7 +1339,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        */
       public Builder mergeProgress(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (progressBuilder_ == null) {
@@ -1360,7 +1360,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        */
       public Builder clearProgress() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1373,7 +1373,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getProgressBuilder() {
         bitField0_ |= 0x00000004;
@@ -1381,7 +1381,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return internalGetProgressFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getProgressOrBuilder() {
         if (progressBuilder_ != null) {
@@ -1392,7 +1392,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.Uint32Pair progress = 3;</code>
+       * <code>.Uint32Pair progress = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -1416,7 +1416,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 15;</code>
+       * <code>repeated uint32 _artifact_id_list = 5;</code>
        * @return A list containing the artifactIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1425,14 +1425,14 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return ArtifactIdList_;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 15;</code>
+       * <code>repeated uint32 _artifact_id_list = 5;</code>
        * @return The count of artifactIdList.
        */
       public int getArtifactIdListCount() {
         return ArtifactIdList_.size();
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 15;</code>
+       * <code>repeated uint32 _artifact_id_list = 5;</code>
        * @param index The index of the element to return.
        * @return The artifactIdList at the given index.
        */
@@ -1440,7 +1440,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return ArtifactIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 15;</code>
+       * <code>repeated uint32 _artifact_id_list = 5;</code>
        * @param index The index to set the value at.
        * @param value The artifactIdList to set.
        * @return This builder for chaining.
@@ -1455,7 +1455,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 15;</code>
+       * <code>repeated uint32 _artifact_id_list = 5;</code>
        * @param value The artifactIdList to add.
        * @return This builder for chaining.
        */
@@ -1468,7 +1468,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 15;</code>
+       * <code>repeated uint32 _artifact_id_list = 5;</code>
        * @param values The artifactIdList to add.
        * @return This builder for chaining.
        */
@@ -1482,7 +1482,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 _artifact_id_list = 15;</code>
+       * <code>repeated uint32 _artifact_id_list = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearArtifactIdList() {
@@ -1494,7 +1494,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private boolean nBCEKJJNAHJ_ ;
       /**
-       * <code>bool NBCEKJJNAHJ = 12;</code>
+       * <code>bool NBCEKJJNAHJ = 3;</code>
        * @return The nBCEKJJNAHJ.
        */
       @java.lang.Override
@@ -1502,7 +1502,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return nBCEKJJNAHJ_;
       }
       /**
-       * <code>bool NBCEKJJNAHJ = 12;</code>
+       * <code>bool NBCEKJJNAHJ = 3;</code>
        * @param value The nBCEKJJNAHJ to set.
        * @return This builder for chaining.
        */
@@ -1514,7 +1514,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool NBCEKJJNAHJ = 12;</code>
+       * <code>bool NBCEKJJNAHJ = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearNBCEKJJNAHJ() {
@@ -1526,7 +1526,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int hp_ ;
       /**
-       * <code>uint32 hp = 2;</code>
+       * <code>uint32 hp = 1;</code>
        * @return The hp.
        */
       @java.lang.Override
@@ -1534,7 +1534,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return hp_;
       }
       /**
-       * <code>uint32 hp = 2;</code>
+       * <code>uint32 hp = 1;</code>
        * @param value The hp to set.
        * @return This builder for chaining.
        */
@@ -1546,7 +1546,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 hp = 2;</code>
+       * <code>uint32 hp = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearHp() {
@@ -1558,7 +1558,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int aFDKEOOHHPA_ ;
       /**
-       * <code>uint32 AFDKEOOHHPA = 8;</code>
+       * <code>uint32 AFDKEOOHHPA = 20002;</code>
        * @return The aFDKEOOHHPA.
        */
       @java.lang.Override
@@ -1566,7 +1566,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return aFDKEOOHHPA_;
       }
       /**
-       * <code>uint32 AFDKEOOHHPA = 8;</code>
+       * <code>uint32 AFDKEOOHHPA = 20002;</code>
        * @param value The aFDKEOOHHPA to set.
        * @return This builder for chaining.
        */
@@ -1578,7 +1578,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 AFDKEOOHHPA = 8;</code>
+       * <code>uint32 AFDKEOOHHPA = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearAFDKEOOHHPA() {
@@ -1590,7 +1590,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int timestamp_ ;
       /**
-       * <code>uint32 timestamp = 7;</code>
+       * <code>uint32 timestamp = 15;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -1598,7 +1598,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return timestamp_;
       }
       /**
-       * <code>uint32 timestamp = 7;</code>
+       * <code>uint32 timestamp = 15;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -1610,7 +1610,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 timestamp = 7;</code>
+       * <code>uint32 timestamp = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -1622,7 +1622,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int hOAOJBKJFLE_ ;
       /**
-       * <code>uint32 HOAOJBKJFLE = 5;</code>
+       * <code>uint32 HOAOJBKJFLE = 20003;</code>
        * @return The hOAOJBKJFLE.
        */
       @java.lang.Override
@@ -1630,7 +1630,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return hOAOJBKJFLE_;
       }
       /**
-       * <code>uint32 HOAOJBKJFLE = 5;</code>
+       * <code>uint32 HOAOJBKJFLE = 20003;</code>
        * @param value The hOAOJBKJFLE to set.
        * @return This builder for chaining.
        */
@@ -1642,7 +1642,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 HOAOJBKJFLE = 5;</code>
+       * <code>uint32 HOAOJBKJFLE = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearHOAOJBKJFLE() {
@@ -1654,7 +1654,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int lKPNNFDCJLF_ ;
       /**
-       * <code>uint32 LKPNNFDCJLF = 10;</code>
+       * <code>uint32 LKPNNFDCJLF = 20004;</code>
        * @return The lKPNNFDCJLF.
        */
       @java.lang.Override
@@ -1662,7 +1662,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return lKPNNFDCJLF_;
       }
       /**
-       * <code>uint32 LKPNNFDCJLF = 10;</code>
+       * <code>uint32 LKPNNFDCJLF = 20004;</code>
        * @param value The lKPNNFDCJLF to set.
        * @return This builder for chaining.
        */
@@ -1674,7 +1674,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 LKPNNFDCJLF = 10;</code>
+       * <code>uint32 LKPNNFDCJLF = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearLKPNNFDCJLF() {
@@ -1686,7 +1686,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int gBAIFJIKOON_ ;
       /**
-       * <code>uint32 GBAIFJIKOON = 13;</code>
+       * <code>uint32 GBAIFJIKOON = 20005;</code>
        * @return The gBAIFJIKOON.
        */
       @java.lang.Override
@@ -1694,7 +1694,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return gBAIFJIKOON_;
       }
       /**
-       * <code>uint32 GBAIFJIKOON = 13;</code>
+       * <code>uint32 GBAIFJIKOON = 20005;</code>
        * @param value The gBAIFJIKOON to set.
        * @return This builder for chaining.
        */
@@ -1706,7 +1706,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 GBAIFJIKOON = 13;</code>
+       * <code>uint32 GBAIFJIKOON = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBAIFJIKOON() {
@@ -1718,7 +1718,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int maxHp_ ;
       /**
-       * <code>uint32 max_hp = 11;</code>
+       * <code>uint32 max_hp = 9;</code>
        * @return The maxHp.
        */
       @java.lang.Override
@@ -1726,7 +1726,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return maxHp_;
       }
       /**
-       * <code>uint32 max_hp = 11;</code>
+       * <code>uint32 max_hp = 9;</code>
        * @param value The maxHp to set.
        * @return This builder for chaining.
        */
@@ -1738,7 +1738,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 max_hp = 11;</code>
+       * <code>uint32 max_hp = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxHp() {
@@ -1750,7 +1750,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
 
       private int coin_ ;
       /**
-       * <code>uint32 coin = 14;</code>
+       * <code>uint32 coin = 7;</code>
        * @return The coin.
        */
       @java.lang.Override
@@ -1758,7 +1758,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return coin_;
       }
       /**
-       * <code>uint32 coin = 14;</code>
+       * <code>uint32 coin = 7;</code>
        * @param value The coin to set.
        * @return This builder for chaining.
        */
@@ -1770,7 +1770,7 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 coin = 14;</code>
+       * <code>uint32 coin = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCoin() {
@@ -1846,16 +1846,16 @@ public final class AutochessRecordSocialBrief extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n!_AutochessRecordSocialBrief.proto\032\021KHF" +
-      "BAMPCPPF.proto\032\020Uint32Pair.proto\"\265\002\n\033_Au" +
+      "BAMPCPPF.proto\032\020Uint32Pair.proto\"\277\002\n\033_Au" +
       "tochessRecordSocialBrief\022!\n\013DNBEJHIILMM\030" +
-      "\t \001(\0132\014.KHFBAMPCPPF\022\023\n\013HDKMGJJKEMA\030\001 \003(\r" +
-      "\022\035\n\010progress\030\003 \001(\0132\013.Uint32Pair\022\031\n\021_arti" +
-      "fact_id_list\030\017 \003(\r\022\023\n\013NBCEKJJNAHJ\030\014 \001(\010\022" +
-      "\n\n\002hp\030\002 \001(\r\022\023\n\013AFDKEOOHHPA\030\010 \001(\r\022\021\n\ttime" +
-      "stamp\030\007 \001(\r\022\023\n\013HOAOJBKJFLE\030\005 \001(\r\022\023\n\013LKPN" +
-      "NFDCJLF\030\n \001(\r\022\023\n\013GBAIFJIKOON\030\r \001(\r\022\016\n\006ma" +
-      "x_hp\030\013 \001(\r\022\014\n\004coin\030\016 \001(\rB\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "\004 \001(\0132\014.KHFBAMPCPPF\022\025\n\013HDKMGJJKEMA\030\240\234\001 \003" +
+      "(\r\022\035\n\010progress\030\013 \001(\0132\013.Uint32Pair\022\031\n\021_ar" +
+      "tifact_id_list\030\005 \003(\r\022\023\n\013NBCEKJJNAHJ\030\003 \001(" +
+      "\010\022\n\n\002hp\030\001 \001(\r\022\025\n\013AFDKEOOHHPA\030\242\234\001 \001(\r\022\021\n\t" +
+      "timestamp\030\017 \001(\r\022\025\n\013HOAOJBKJFLE\030\243\234\001 \001(\r\022\025" +
+      "\n\013LKPNNFDCJLF\030\244\234\001 \001(\r\022\025\n\013GBAIFJIKOON\030\245\234\001" +
+      " \001(\r\022\016\n\006max_hp\030\t \001(\r\022\014\n\004coin\030\007 \001(\rB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

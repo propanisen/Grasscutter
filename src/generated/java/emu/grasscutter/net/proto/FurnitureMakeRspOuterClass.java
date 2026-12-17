@@ -55,100 +55,100 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         int index);
 
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo> 
         getMakeInfoListList();
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo getMakeInfoList(int index);
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     int getMakeInfoListCount();
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfoOrBuilder> 
         getMakeInfoListOrBuilderList();
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfoOrBuilder getMakeInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData> 
         getHelpedDataListList();
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData getHelpedDataList(int index);
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     int getHelpedDataListCount();
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedDataOrBuilder> 
         getHelpedDataListOrBuilderList();
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedDataOrBuilder getHelpedDataListOrBuilder(
         int index);
 
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
      * @return Whether the furnitureMakeSlot field is set.
      */
     boolean hasFurnitureMakeSlot();
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
      * @return The furnitureMakeSlot.
      */
     emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot getFurnitureMakeSlot();
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder getFurnitureMakeSlotOrBuilder();
 
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData> 
         getHelpDataListList();
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData getHelpDataList(int index);
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     int getHelpDataListCount();
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpDataOrBuilder> 
         getHelpDataListOrBuilderList();
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpDataOrBuilder getHelpDataListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 _furniture_make_slot_num = 2;</code>
+     * <code>uint32 _furniture_make_slot_num = 6;</code>
      * @return The furnitureMakeSlotNum.
      */
     int getFurnitureMakeSlotNum();
@@ -241,18 +241,18 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return nDADFCDJOBK_.get(index);
     }
 
-    public static final int MAKE_INFO_LIST_FIELD_NUMBER = 9;
+    public static final int MAKE_INFO_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo> makeInfoList_;
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo> getMakeInfoListList() {
       return makeInfoList_;
     }
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfoOrBuilder> 
@@ -260,21 +260,21 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return makeInfoList_;
     }
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     @java.lang.Override
     public int getMakeInfoListCount() {
       return makeInfoList_.size();
     }
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo getMakeInfoList(int index) {
       return makeInfoList_.get(index);
     }
     /**
-     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+     * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfoOrBuilder getMakeInfoListOrBuilder(
@@ -282,18 +282,18 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return makeInfoList_.get(index);
     }
 
-    public static final int HELPED_DATA_LIST_FIELD_NUMBER = 13;
+    public static final int HELPED_DATA_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData> helpedDataList_;
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData> getHelpedDataListList() {
       return helpedDataList_;
     }
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedDataOrBuilder> 
@@ -301,21 +301,21 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return helpedDataList_;
     }
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     @java.lang.Override
     public int getHelpedDataListCount() {
       return helpedDataList_.size();
     }
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData getHelpedDataList(int index) {
       return helpedDataList_.get(index);
     }
     /**
-     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+     * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedDataOrBuilder getHelpedDataListOrBuilder(
@@ -323,10 +323,10 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return helpedDataList_.get(index);
     }
 
-    public static final int FURNITURE_MAKE_SLOT_FIELD_NUMBER = 10;
+    public static final int FURNITURE_MAKE_SLOT_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot furnitureMakeSlot_;
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
      * @return Whether the furnitureMakeSlot field is set.
      */
     @java.lang.Override
@@ -334,7 +334,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
      * @return The furnitureMakeSlot.
      */
     @java.lang.Override
@@ -342,25 +342,25 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return furnitureMakeSlot_ == null ? emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.getDefaultInstance() : furnitureMakeSlot_;
     }
     /**
-     * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+     * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder getFurnitureMakeSlotOrBuilder() {
       return furnitureMakeSlot_ == null ? emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.getDefaultInstance() : furnitureMakeSlot_;
     }
 
-    public static final int HELP_DATA_LIST_FIELD_NUMBER = 8;
+    public static final int HELP_DATA_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData> helpDataList_;
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData> getHelpDataListList() {
       return helpDataList_;
     }
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpDataOrBuilder> 
@@ -368,21 +368,21 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return helpDataList_;
     }
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     @java.lang.Override
     public int getHelpDataListCount() {
       return helpDataList_.size();
     }
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData getHelpDataList(int index) {
       return helpDataList_.get(index);
     }
     /**
-     * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+     * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpDataOrBuilder getHelpDataListOrBuilder(
@@ -390,10 +390,10 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return helpDataList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 15;
+    public static final int RETCODE_FIELD_NUMBER = 5;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -401,10 +401,10 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return retcode_;
     }
 
-    public static final int _FURNITURE_MAKE_SLOT_NUM_FIELD_NUMBER = 2;
+    public static final int _FURNITURE_MAKE_SLOT_NUM_FIELD_NUMBER = 6;
     private int FurnitureMakeSlotNum_ = 0;
     /**
-     * <code>uint32 _furniture_make_slot_num = 2;</code>
+     * <code>uint32 _furniture_make_slot_num = 6;</code>
      * @return The furnitureMakeSlotNum.
      */
     @java.lang.Override
@@ -426,44 +426,43 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (FurnitureMakeSlotNum_ != 0) {
-        output.writeUInt32(2, FurnitureMakeSlotNum_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getFurnitureMakeSlot());
       }
-      for (int i = 0; i < helpDataList_.size(); i++) {
-        output.writeMessage(8, helpDataList_.get(i));
+      if (retcode_ != 0) {
+        output.writeInt32(5, retcode_);
+      }
+      if (FurnitureMakeSlotNum_ != 0) {
+        output.writeUInt32(6, FurnitureMakeSlotNum_);
       }
       for (int i = 0; i < makeInfoList_.size(); i++) {
-        output.writeMessage(9, makeInfoList_.get(i));
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getFurnitureMakeSlot());
+        output.writeMessage(8, makeInfoList_.get(i));
       }
       for (int i = 0; i < nDADFCDJOBK_.size(); i++) {
         output.writeMessage(11, nDADFCDJOBK_.get(i));
       }
       for (int i = 0; i < helpedDataList_.size(); i++) {
-        output.writeMessage(13, helpedDataList_.get(i));
+        output.writeMessage(12, helpedDataList_.get(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(15, retcode_);
+      for (int i = 0; i < helpDataList_.size(); i++) {
+        output.writeMessage(15, helpDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getFurnitureMakeSlot());
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, retcode_);
+      }
       if (FurnitureMakeSlotNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, FurnitureMakeSlotNum_);
+          .computeUInt32Size(6, FurnitureMakeSlotNum_);
       }
-
-          {
-            final int count = helpDataList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(helpDataList_.get(i));
-            }
-            size += 1 * count;
-          }
 
           {
             final int count = makeInfoList_.size();
@@ -473,10 +472,6 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getFurnitureMakeSlot());
-      }
 
           {
             final int count = nDADFCDJOBK_.size();
@@ -495,10 +490,15 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
             }
             size += 1 * count;
           }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(15, retcode_);
-      }
+
+          {
+            final int count = helpDataList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(helpDataList_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -989,25 +989,24 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 10: {
+                input.readMessage(
+                    internalGetFurnitureMakeSlotFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 10
+              case 40: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 40
+              case 48: {
                 FurnitureMakeSlotNum_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 16
+              } // case 48
               case 66: {
-                emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.parser(),
-                        extensionRegistry);
-                if (helpDataListBuilder_ == null) {
-                  ensureHelpDataListIsMutable();
-                  helpDataList_.add(m);
-                } else {
-                  helpDataListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 66
-              case 74: {
                 emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.parser(),
@@ -1019,14 +1018,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
                   makeInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
-              case 82: {
-                input.readMessage(
-                    internalGetFurnitureMakeSlotFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 82
+              } // case 66
               case 90: {
                 emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC m =
                     input.readMessage(
@@ -1040,7 +1032,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
                 }
                 break;
               } // case 90
-              case 106: {
+              case 98: {
                 emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.parser(),
@@ -1052,12 +1044,20 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
                   helpedDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 120: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000020;
+              } // case 98
+              case 122: {
+                emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.parser(),
+                        extensionRegistry);
+                if (helpDataListBuilder_ == null) {
+                  ensureHelpDataListIsMutable();
+                  helpDataList_.add(m);
+                } else {
+                  helpDataListBuilder_.addMessage(m);
+                }
                 break;
-              } // case 120
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1322,7 +1322,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfoOrBuilder> makeInfoListBuilder_;
 
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo> getMakeInfoListList() {
         if (makeInfoListBuilder_ == null) {
@@ -1332,7 +1332,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public int getMakeInfoListCount() {
         if (makeInfoListBuilder_ == null) {
@@ -1342,7 +1342,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo getMakeInfoList(int index) {
         if (makeInfoListBuilder_ == null) {
@@ -1352,7 +1352,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder setMakeInfoList(
           int index, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo value) {
@@ -1367,7 +1367,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder setMakeInfoList(
           int index, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder builderForValue) {
@@ -1381,7 +1381,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder addMakeInfoList(emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo value) {
         if (makeInfoListBuilder_ == null) {
@@ -1395,7 +1395,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder addMakeInfoList(
           int index, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo value) {
@@ -1410,7 +1410,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder addMakeInfoList(
           emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder builderForValue) {
@@ -1424,7 +1424,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder addMakeInfoList(
           int index, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder builderForValue) {
@@ -1438,7 +1438,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder addAllMakeInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo> values) {
@@ -1453,7 +1453,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder clearMakeInfoList() {
         if (makeInfoListBuilder_ == null) {
@@ -1466,7 +1466,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public Builder removeMakeInfoList(int index) {
         if (makeInfoListBuilder_ == null) {
@@ -1479,14 +1479,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder getMakeInfoListBuilder(
           int index) {
         return internalGetMakeInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfoOrBuilder getMakeInfoListOrBuilder(
           int index) {
@@ -1496,7 +1496,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfoOrBuilder> 
            getMakeInfoListOrBuilderList() {
@@ -1507,14 +1507,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder addMakeInfoListBuilder() {
         return internalGetMakeInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder addMakeInfoListBuilder(
           int index) {
@@ -1522,7 +1522,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 9;</code>
+       * <code>repeated .FurnitureMakeMakeInfo make_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FurnitureMakeMakeInfoOuterClass.FurnitureMakeMakeInfo.Builder> 
            getMakeInfoListBuilderList() {
@@ -1556,7 +1556,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData, emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder, emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedDataOrBuilder> helpedDataListBuilder_;
 
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData> getHelpedDataListList() {
         if (helpedDataListBuilder_ == null) {
@@ -1566,7 +1566,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public int getHelpedDataListCount() {
         if (helpedDataListBuilder_ == null) {
@@ -1576,7 +1576,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData getHelpedDataList(int index) {
         if (helpedDataListBuilder_ == null) {
@@ -1586,7 +1586,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder setHelpedDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData value) {
@@ -1601,7 +1601,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder setHelpedDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder builderForValue) {
@@ -1615,7 +1615,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder addHelpedDataList(emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData value) {
         if (helpedDataListBuilder_ == null) {
@@ -1629,7 +1629,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder addHelpedDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData value) {
@@ -1644,7 +1644,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder addHelpedDataList(
           emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder builderForValue) {
@@ -1658,7 +1658,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder addHelpedDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder builderForValue) {
@@ -1672,7 +1672,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder addAllHelpedDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData> values) {
@@ -1687,7 +1687,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder clearHelpedDataList() {
         if (helpedDataListBuilder_ == null) {
@@ -1700,7 +1700,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public Builder removeHelpedDataList(int index) {
         if (helpedDataListBuilder_ == null) {
@@ -1713,14 +1713,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder getHelpedDataListBuilder(
           int index) {
         return internalGetHelpedDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedDataOrBuilder getHelpedDataListOrBuilder(
           int index) {
@@ -1730,7 +1730,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedDataOrBuilder> 
            getHelpedDataListOrBuilderList() {
@@ -1741,14 +1741,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder addHelpedDataListBuilder() {
         return internalGetHelpedDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.getDefaultInstance());
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder addHelpedDataListBuilder(
           int index) {
@@ -1756,7 +1756,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.getDefaultInstance());
       }
       /**
-       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 13;</code>
+       * <code>repeated .FurnitureMakeBeHelpedData helped_data_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData.Builder> 
            getHelpedDataListBuilderList() {
@@ -1781,14 +1781,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder> furnitureMakeSlotBuilder_;
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        * @return Whether the furnitureMakeSlot field is set.
        */
       public boolean hasFurnitureMakeSlot() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        * @return The furnitureMakeSlot.
        */
       public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot getFurnitureMakeSlot() {
@@ -1799,7 +1799,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        */
       public Builder setFurnitureMakeSlot(emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot value) {
         if (furnitureMakeSlotBuilder_ == null) {
@@ -1813,7 +1813,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        */
       public Builder setFurnitureMakeSlot(
           emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder builderForValue) {
@@ -1827,7 +1827,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        */
       public Builder mergeFurnitureMakeSlot(emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot value) {
         if (furnitureMakeSlotBuilder_ == null) {
@@ -1848,7 +1848,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        */
       public Builder clearFurnitureMakeSlot() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1861,7 +1861,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder getFurnitureMakeSlotBuilder() {
         bitField0_ |= 0x00000008;
@@ -1869,7 +1869,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return internalGetFurnitureMakeSlotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder getFurnitureMakeSlotOrBuilder() {
         if (furnitureMakeSlotBuilder_ != null) {
@@ -1880,7 +1880,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.FurnitureMakeSlot furniture_make_slot = 10;</code>
+       * <code>.FurnitureMakeSlot furniture_make_slot = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlot.Builder, emu.grasscutter.net.proto.FurnitureMakeSlotOuterClass.FurnitureMakeSlotOrBuilder> 
@@ -1909,7 +1909,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpDataOrBuilder> helpDataListBuilder_;
 
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData> getHelpDataListList() {
         if (helpDataListBuilder_ == null) {
@@ -1919,7 +1919,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public int getHelpDataListCount() {
         if (helpDataListBuilder_ == null) {
@@ -1929,7 +1929,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData getHelpDataList(int index) {
         if (helpDataListBuilder_ == null) {
@@ -1939,7 +1939,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder setHelpDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData value) {
@@ -1954,7 +1954,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder setHelpDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder builderForValue) {
@@ -1968,7 +1968,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder addHelpDataList(emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData value) {
         if (helpDataListBuilder_ == null) {
@@ -1982,7 +1982,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder addHelpDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData value) {
@@ -1997,7 +1997,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder addHelpDataList(
           emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder builderForValue) {
@@ -2011,7 +2011,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder addHelpDataList(
           int index, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder builderForValue) {
@@ -2025,7 +2025,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder addAllHelpDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData> values) {
@@ -2040,7 +2040,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder clearHelpDataList() {
         if (helpDataListBuilder_ == null) {
@@ -2053,7 +2053,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public Builder removeHelpDataList(int index) {
         if (helpDataListBuilder_ == null) {
@@ -2066,14 +2066,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder getHelpDataListBuilder(
           int index) {
         return internalGetHelpDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpDataOrBuilder getHelpDataListOrBuilder(
           int index) {
@@ -2083,7 +2083,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpDataOrBuilder> 
            getHelpDataListOrBuilderList() {
@@ -2094,14 +2094,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder addHelpDataListBuilder() {
         return internalGetHelpDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.getDefaultInstance());
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder addHelpDataListBuilder(
           int index) {
@@ -2109,7 +2109,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.getDefaultInstance());
       }
       /**
-       * <code>repeated .FurnitureMakeHelpData help_data_list = 8;</code>
+       * <code>repeated .FurnitureMakeHelpData help_data_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FurnitureMakeHelpDataOuterClass.FurnitureMakeHelpData.Builder> 
            getHelpDataListBuilderList() {
@@ -2132,7 +2132,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 5;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -2140,7 +2140,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 5;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -2152,7 +2152,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -2164,7 +2164,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
 
       private int FurnitureMakeSlotNum_ ;
       /**
-       * <code>uint32 _furniture_make_slot_num = 2;</code>
+       * <code>uint32 _furniture_make_slot_num = 6;</code>
        * @return The furnitureMakeSlotNum.
        */
       @java.lang.Override
@@ -2172,7 +2172,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return FurnitureMakeSlotNum_;
       }
       /**
-       * <code>uint32 _furniture_make_slot_num = 2;</code>
+       * <code>uint32 _furniture_make_slot_num = 6;</code>
        * @param value The furnitureMakeSlotNum to set.
        * @return This builder for chaining.
        */
@@ -2184,7 +2184,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 _furniture_make_slot_num = 2;</code>
+       * <code>uint32 _furniture_make_slot_num = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearFurnitureMakeSlotNum() {
@@ -2264,13 +2264,13 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       "rnitureMakeHelpData.proto\032\033FurnitureMake" +
       "MakeInfo.proto\032\027FurnitureMakeSlot.proto\"" +
       "\257\002\n\020FurnitureMakeRsp\022!\n\013NDADFCDJOBK\030\013 \003(" +
-      "\0132\014.CEIDAKMCDHC\022.\n\016make_info_list\030\t \003(\0132" +
+      "\0132\014.CEIDAKMCDHC\022.\n\016make_info_list\030\010 \003(\0132" +
       "\026.FurnitureMakeMakeInfo\0224\n\020helped_data_l" +
-      "ist\030\r \003(\0132\032.FurnitureMakeBeHelpedData\022/\n" +
-      "\023furniture_make_slot\030\n \001(\0132\022.FurnitureMa" +
-      "keSlot\022.\n\016help_data_list\030\010 \003(\0132\026.Furnitu" +
-      "reMakeHelpData\022\017\n\007retcode\030\017 \001(\005\022 \n\030_furn" +
-      "iture_make_slot_num\030\002 \001(\rB\033\n\031emu.grasscu" +
+      "ist\030\014 \003(\0132\032.FurnitureMakeBeHelpedData\022/\n" +
+      "\023furniture_make_slot\030\001 \001(\0132\022.FurnitureMa" +
+      "keSlot\022.\n\016help_data_list\030\017 \003(\0132\026.Furnitu" +
+      "reMakeHelpData\022\017\n\007retcode\030\005 \001(\005\022 \n\030_furn" +
+      "iture_make_slot_num\030\006 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

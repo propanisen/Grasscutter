@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HostPlayerNotify {
-  uint32 host_uid = 9;
-  uint32 host_peer_id = 7;
+  uint32 host_uid = 8;
+  uint32 host_peer_id = 9;
 }

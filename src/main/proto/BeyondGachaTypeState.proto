@@ -3,8 +3,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "ItemParam.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message BeyondGachaTypeState {
-  uint32 _beyond_gacha_type = 1;
-  repeated uint32 FECHBOOOGJM = 3;
-  uint32 MJCAEJEEANO = 9;
-  repeated ItemParam IKBAHAHKOBG = 15;
+  uint32 _beyond_gacha_type = 5;
+  repeated uint32 FECHBOOOGJM = 15;
+  uint32 MJCAEJEEANO = 20001;
+  repeated ItemParam IKBAHAHKOBG = 10;
 }

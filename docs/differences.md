@@ -47,7 +47,7 @@ over. All players see the same banner.
 | Paimon menu | every icon | Cloud gaming is hidden by default; any icon in the list can be hidden. | `dispatch.hiddenMenuIcons` |
 | Feedback button | official support page | This server's own `/feedback` page. | `dispatch.feedbackUrl` |
 | Community button | HoYoLAB | This project on GitHub. | `dispatch.communityUrl` |
-| Watermark | none | `Grasscutter 7.2.0 \| UID: <uid>` in the bottom right corner. | |
+| Watermark | none | `Grasscutter 7.3.0 \| UID: <uid>` in the bottom right corner. | |
 
 ## Achievements
 

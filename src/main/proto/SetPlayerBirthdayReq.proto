@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Birthday.proto";
 
 message SetPlayerBirthdayReq {
-  Birthday birthday = 11;
+  Birthday birthday = 5;
 }

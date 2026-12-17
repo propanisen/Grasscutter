@@ -31,19 +31,19 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 BMNOGGNIIFO = 2;</code>
+     * <code>uint32 BMNOGGNIIFO = 20000;</code>
      * @return The bMNOGGNIIFO.
      */
     int getBMNOGGNIIFO();
 
     /**
-     * <code>uint32 MPKGOMIOBOL = 1;</code>
+     * <code>uint32 MPKGOMIOBOL = 20001;</code>
      * @return The mPKGOMIOBOL.
      */
     int getMPKGOMIOBOL();
 
     /**
-     * <code>uint32 AGBBCDCFJIP = 3;</code>
+     * <code>uint32 AGBBCDCFJIP = 20002;</code>
      * @return The aGBBCDCFJIP.
      */
     int getAGBBCDCFJIP();
@@ -90,10 +90,10 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IMPFHAGJHCEOuterClass.IMPFHAGJHCE.class, emu.grasscutter.net.proto.IMPFHAGJHCEOuterClass.IMPFHAGJHCE.Builder.class);
     }
 
-    public static final int BMNOGGNIIFO_FIELD_NUMBER = 2;
+    public static final int BMNOGGNIIFO_FIELD_NUMBER = 20000;
     private int bMNOGGNIIFO_ = 0;
     /**
-     * <code>uint32 BMNOGGNIIFO = 2;</code>
+     * <code>uint32 BMNOGGNIIFO = 20000;</code>
      * @return The bMNOGGNIIFO.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
       return bMNOGGNIIFO_;
     }
 
-    public static final int MPKGOMIOBOL_FIELD_NUMBER = 1;
+    public static final int MPKGOMIOBOL_FIELD_NUMBER = 20001;
     private int mPKGOMIOBOL_ = 0;
     /**
-     * <code>uint32 MPKGOMIOBOL = 1;</code>
+     * <code>uint32 MPKGOMIOBOL = 20001;</code>
      * @return The mPKGOMIOBOL.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
       return mPKGOMIOBOL_;
     }
 
-    public static final int AGBBCDCFJIP_FIELD_NUMBER = 3;
+    public static final int AGBBCDCFJIP_FIELD_NUMBER = 20002;
     private int aGBBCDCFJIP_ = 0;
     /**
-     * <code>uint32 AGBBCDCFJIP = 3;</code>
+     * <code>uint32 AGBBCDCFJIP = 20002;</code>
      * @return The aGBBCDCFJIP.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (mPKGOMIOBOL_ != 0) {
-        output.writeUInt32(1, mPKGOMIOBOL_);
-      }
       if (bMNOGGNIIFO_ != 0) {
-        output.writeUInt32(2, bMNOGGNIIFO_);
+        output.writeUInt32(20000, bMNOGGNIIFO_);
+      }
+      if (mPKGOMIOBOL_ != 0) {
+        output.writeUInt32(20001, mPKGOMIOBOL_);
       }
       if (aGBBCDCFJIP_ != 0) {
-        output.writeUInt32(3, aGBBCDCFJIP_);
+        output.writeUInt32(20002, aGBBCDCFJIP_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mPKGOMIOBOL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, mPKGOMIOBOL_);
-      }
       if (bMNOGGNIIFO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, bMNOGGNIIFO_);
+          .computeUInt32Size(20000, bMNOGGNIIFO_);
+      }
+      if (mPKGOMIOBOL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, mPKGOMIOBOL_);
       }
       if (aGBBCDCFJIP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, aGBBCDCFJIP_);
+          .computeUInt32Size(20002, aGBBCDCFJIP_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                mPKGOMIOBOL_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 bMNOGGNIIFO_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
+              } // case 160000
+              case 160008: {
+                mPKGOMIOBOL_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 aGBBCDCFJIP_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bMNOGGNIIFO_ ;
       /**
-       * <code>uint32 BMNOGGNIIFO = 2;</code>
+       * <code>uint32 BMNOGGNIIFO = 20000;</code>
        * @return The bMNOGGNIIFO.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
         return bMNOGGNIIFO_;
       }
       /**
-       * <code>uint32 BMNOGGNIIFO = 2;</code>
+       * <code>uint32 BMNOGGNIIFO = 20000;</code>
        * @param value The bMNOGGNIIFO to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BMNOGGNIIFO = 2;</code>
+       * <code>uint32 BMNOGGNIIFO = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBMNOGGNIIFO() {
@@ -498,7 +498,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mPKGOMIOBOL_ ;
       /**
-       * <code>uint32 MPKGOMIOBOL = 1;</code>
+       * <code>uint32 MPKGOMIOBOL = 20001;</code>
        * @return The mPKGOMIOBOL.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
         return mPKGOMIOBOL_;
       }
       /**
-       * <code>uint32 MPKGOMIOBOL = 1;</code>
+       * <code>uint32 MPKGOMIOBOL = 20001;</code>
        * @param value The mPKGOMIOBOL to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 MPKGOMIOBOL = 1;</code>
+       * <code>uint32 MPKGOMIOBOL = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMPKGOMIOBOL() {
@@ -530,7 +530,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aGBBCDCFJIP_ ;
       /**
-       * <code>uint32 AGBBCDCFJIP = 3;</code>
+       * <code>uint32 AGBBCDCFJIP = 20002;</code>
        * @return The aGBBCDCFJIP.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
         return aGBBCDCFJIP_;
       }
       /**
-       * <code>uint32 AGBBCDCFJIP = 3;</code>
+       * <code>uint32 AGBBCDCFJIP = 20002;</code>
        * @param value The aGBBCDCFJIP to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 AGBBCDCFJIP = 3;</code>
+       * <code>uint32 AGBBCDCFJIP = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearAGBBCDCFJIP() {
@@ -625,10 +625,10 @@ public final class IMPFHAGJHCEOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021IMPFHAGJHCE.proto\"L\n\013IMPFHAGJHCE\022\023\n\013BM" +
-      "NOGGNIIFO\030\002 \001(\r\022\023\n\013MPKGOMIOBOL\030\001 \001(\r\022\023\n\013" +
-      "AGBBCDCFJIP\030\003 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\021IMPFHAGJHCE.proto\"R\n\013IMPFHAGJHCE\022\025\n\013BM" +
+      "NOGGNIIFO\030\240\234\001 \001(\r\022\025\n\013MPKGOMIOBOL\030\241\234\001 \001(\r" +
+      "\022\025\n\013AGBBCDCFJIP\030\242\234\001 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

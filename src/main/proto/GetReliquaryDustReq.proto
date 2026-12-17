@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message GetReliquaryDustReq {
-  repeated uint32 append_prop_type_list = 10;
-  uint64 guid = 14;
+  repeated uint32 append_prop_type_list = 5;
+  uint64 guid = 15;
 }

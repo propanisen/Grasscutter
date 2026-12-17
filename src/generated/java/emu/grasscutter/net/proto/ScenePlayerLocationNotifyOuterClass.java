@@ -31,55 +31,55 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> 
         getVehicleLocListList();
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo getVehicleLocList(int index);
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     int getVehicleLocListCount();
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfoOrBuilder> 
         getVehicleLocListOrBuilderList();
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfoOrBuilder getVehicleLocListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> 
         getPlayerLocListList();
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo getPlayerLocList(int index);
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     int getPlayerLocListCount();
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfoOrBuilder> 
         getPlayerLocListOrBuilderList();
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfoOrBuilder getPlayerLocListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -128,18 +128,18 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.ScenePlayerLocationNotifyOuterClass.ScenePlayerLocationNotify.class, emu.grasscutter.net.proto.ScenePlayerLocationNotifyOuterClass.ScenePlayerLocationNotify.Builder.class);
     }
 
-    public static final int VEHICLE_LOC_LIST_FIELD_NUMBER = 11;
+    public static final int VEHICLE_LOC_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> vehicleLocList_;
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> getVehicleLocListList() {
       return vehicleLocList_;
     }
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfoOrBuilder> 
@@ -147,21 +147,21 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       return vehicleLocList_;
     }
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     @java.lang.Override
     public int getVehicleLocListCount() {
       return vehicleLocList_.size();
     }
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo getVehicleLocList(int index) {
       return vehicleLocList_.get(index);
     }
     /**
-     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+     * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfoOrBuilder getVehicleLocListOrBuilder(
@@ -169,18 +169,18 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       return vehicleLocList_.get(index);
     }
 
-    public static final int PLAYER_LOC_LIST_FIELD_NUMBER = 4;
+    public static final int PLAYER_LOC_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> playerLocList_;
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> getPlayerLocListList() {
       return playerLocList_;
     }
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfoOrBuilder> 
@@ -188,21 +188,21 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       return playerLocList_;
     }
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     @java.lang.Override
     public int getPlayerLocListCount() {
       return playerLocList_.size();
     }
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo getPlayerLocList(int index) {
       return playerLocList_.get(index);
     }
     /**
-     * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+     * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfoOrBuilder getPlayerLocListOrBuilder(
@@ -210,10 +210,10 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       return playerLocList_.get(index);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 1;
+    public static final int SCENE_ID_FIELD_NUMBER = 11;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 1;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -235,23 +235,19 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (sceneId_ != 0) {
-        output.writeUInt32(1, sceneId_);
-      }
       for (int i = 0; i < playerLocList_.size(); i++) {
-        output.writeMessage(4, playerLocList_.get(i));
+        output.writeMessage(3, playerLocList_.get(i));
       }
       for (int i = 0; i < vehicleLocList_.size(); i++) {
-        output.writeMessage(11, vehicleLocList_.get(i));
+        output.writeMessage(7, vehicleLocList_.get(i));
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(11, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sceneId_);
-      }
 
           {
             final int count = playerLocList_.size();
@@ -270,6 +266,10 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
             }
             size += 1 * count;
           }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, sceneId_);
+      }
       return size;
     }
     @java.lang.Override
@@ -618,12 +618,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 8: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 34: {
+              case 26: {
                 emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.parser(),
@@ -635,8 +630,8 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
                   playerLocListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 90: {
+              } // case 26
+              case 58: {
                 emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.parser(),
@@ -648,7 +643,12 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
                   vehicleLocListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
+              } // case 58
+              case 88: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -679,7 +679,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
           emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo, emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder, emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfoOrBuilder> vehicleLocListBuilder_;
 
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> getVehicleLocListList() {
         if (vehicleLocListBuilder_ == null) {
@@ -689,7 +689,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public int getVehicleLocListCount() {
         if (vehicleLocListBuilder_ == null) {
@@ -699,7 +699,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo getVehicleLocList(int index) {
         if (vehicleLocListBuilder_ == null) {
@@ -709,7 +709,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder setVehicleLocList(
           int index, emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo value) {
@@ -724,7 +724,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder setVehicleLocList(
           int index, emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder builderForValue) {
@@ -738,7 +738,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder addVehicleLocList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo value) {
         if (vehicleLocListBuilder_ == null) {
@@ -752,7 +752,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder addVehicleLocList(
           int index, emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo value) {
@@ -767,7 +767,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder addVehicleLocList(
           emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder builderForValue) {
@@ -781,7 +781,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder addVehicleLocList(
           int index, emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder builderForValue) {
@@ -795,7 +795,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder addAllVehicleLocList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> values) {
@@ -810,7 +810,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder clearVehicleLocList() {
         if (vehicleLocListBuilder_ == null) {
@@ -823,7 +823,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public Builder removeVehicleLocList(int index) {
         if (vehicleLocListBuilder_ == null) {
@@ -836,14 +836,14 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder getVehicleLocListBuilder(
           int index) {
         return internalGetVehicleLocListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfoOrBuilder getVehicleLocListOrBuilder(
           int index) {
@@ -853,7 +853,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfoOrBuilder> 
            getVehicleLocListOrBuilderList() {
@@ -864,14 +864,14 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder addVehicleLocListBuilder() {
         return internalGetVehicleLocListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder addVehicleLocListBuilder(
           int index) {
@@ -879,7 +879,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 11;</code>
+       * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.Builder> 
            getVehicleLocListBuilderList() {
@@ -913,7 +913,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
           emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo, emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder, emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfoOrBuilder> playerLocListBuilder_;
 
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> getPlayerLocListList() {
         if (playerLocListBuilder_ == null) {
@@ -923,7 +923,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public int getPlayerLocListCount() {
         if (playerLocListBuilder_ == null) {
@@ -933,7 +933,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo getPlayerLocList(int index) {
         if (playerLocListBuilder_ == null) {
@@ -943,7 +943,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder setPlayerLocList(
           int index, emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo value) {
@@ -958,7 +958,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder setPlayerLocList(
           int index, emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder builderForValue) {
@@ -972,7 +972,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder addPlayerLocList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo value) {
         if (playerLocListBuilder_ == null) {
@@ -986,7 +986,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder addPlayerLocList(
           int index, emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo value) {
@@ -1001,7 +1001,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder addPlayerLocList(
           emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder builderForValue) {
@@ -1015,7 +1015,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder addPlayerLocList(
           int index, emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder builderForValue) {
@@ -1029,7 +1029,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder addAllPlayerLocList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> values) {
@@ -1044,7 +1044,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder clearPlayerLocList() {
         if (playerLocListBuilder_ == null) {
@@ -1057,7 +1057,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public Builder removePlayerLocList(int index) {
         if (playerLocListBuilder_ == null) {
@@ -1070,14 +1070,14 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder getPlayerLocListBuilder(
           int index) {
         return internalGetPlayerLocListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfoOrBuilder getPlayerLocListOrBuilder(
           int index) {
@@ -1087,7 +1087,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfoOrBuilder> 
            getPlayerLocListOrBuilderList() {
@@ -1098,14 +1098,14 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder addPlayerLocListBuilder() {
         return internalGetPlayerLocListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder addPlayerLocListBuilder(
           int index) {
@@ -1113,7 +1113,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerLocationInfo player_loc_list = 4;</code>
+       * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.Builder> 
            getPlayerLocListBuilderList() {
@@ -1136,7 +1136,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -1144,7 +1144,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -1156,7 +1156,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1234,9 +1234,9 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       "\n\037ScenePlayerLocationNotify.proto\032\030Playe" +
       "rLocationInfo.proto\032\031VehicleLocationInfo" +
       ".proto\"\213\001\n\031ScenePlayerLocationNotify\022.\n\020" +
-      "vehicle_loc_list\030\013 \003(\0132\024.VehicleLocation" +
-      "Info\022,\n\017player_loc_list\030\004 \003(\0132\023.PlayerLo" +
-      "cationInfo\022\020\n\010scene_id\030\001 \001(\rB\033\n\031emu.gras" +
+      "vehicle_loc_list\030\007 \003(\0132\024.VehicleLocation" +
+      "Info\022,\n\017player_loc_list\030\003 \003(\0132\023.PlayerLo" +
+      "cationInfo\022\020\n\010scene_id\030\013 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

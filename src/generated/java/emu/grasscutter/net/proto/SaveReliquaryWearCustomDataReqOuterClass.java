@@ -31,17 +31,17 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+     * <code>.ReliquaryWearCustomData custom_data = 4;</code>
      * @return Whether the customData field is set.
      */
     boolean hasCustomData();
     /**
-     * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+     * <code>.ReliquaryWearCustomData custom_data = 4;</code>
      * @return The customData.
      */
     emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData getCustomData();
     /**
-     * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+     * <code>.ReliquaryWearCustomData custom_data = 4;</code>
      */
     emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder getCustomDataOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
     }
 
     private int bitField0_;
-    public static final int CUSTOM_DATA_FIELD_NUMBER = 1;
+    public static final int CUSTOM_DATA_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData customData_;
     /**
-     * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+     * <code>.ReliquaryWearCustomData custom_data = 4;</code>
      * @return Whether the customData field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+     * <code>.ReliquaryWearCustomData custom_data = 4;</code>
      * @return The customData.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
       return customData_ == null ? emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.getDefaultInstance() : customData_;
     }
     /**
-     * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+     * <code>.ReliquaryWearCustomData custom_data = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder getCustomDataOrBuilder() {
@@ -129,7 +129,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getCustomData());
+        output.writeMessage(4, getCustomData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getCustomData());
+          .computeMessageSize(4, getCustomData());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 34: {
                 input.readMessage(
                     internalGetCustomDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder> customDataBuilder_;
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        * @return Whether the customData field is set.
        */
       public boolean hasCustomData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        * @return The customData.
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData getCustomData() {
@@ -453,7 +453,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
         }
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        */
       public Builder setCustomData(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData value) {
         if (customDataBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        */
       public Builder setCustomData(
           emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        */
       public Builder mergeCustomData(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData value) {
         if (customDataBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        */
       public Builder clearCustomData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder getCustomDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
         return internalGetCustomDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder getCustomDataOrBuilder() {
         if (customDataBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
         }
       }
       /**
-       * <code>.ReliquaryWearCustomData custom_data = 1;</code>
+       * <code>.ReliquaryWearCustomData custom_data = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder> 
@@ -617,7 +617,7 @@ public final class SaveReliquaryWearCustomDataReqOuterClass extends com.google.p
     java.lang.String[] descriptorData = {
       "\n$SaveReliquaryWearCustomDataReq.proto\032\035" +
       "ReliquaryWearCustomData.proto\"O\n\036SaveRel" +
-      "iquaryWearCustomDataReq\022-\n\013custom_data\030\001" +
+      "iquaryWearCustomDataReq\022-\n\013custom_data\030\004" +
       " \001(\0132\030.ReliquaryWearCustomDataB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };

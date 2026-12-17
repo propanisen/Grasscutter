@@ -31,13 +31,13 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 MLCOHNLKLIK = 1;</code>
+     * <code>uint64 MLCOHNLKLIK = 20000;</code>
      * @return The mLCOHNLKLIK.
      */
     long getMLCOHNLKLIK();
 
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -88,10 +88,10 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NJCGFHDEGGOOuterClass.NJCGFHDEGGO.class, emu.grasscutter.net.proto.NJCGFHDEGGOOuterClass.NJCGFHDEGGO.Builder.class);
     }
 
-    public static final int MLCOHNLKLIK_FIELD_NUMBER = 1;
+    public static final int MLCOHNLKLIK_FIELD_NUMBER = 20000;
     private long mLCOHNLKLIK_ = 0L;
     /**
-     * <code>uint64 MLCOHNLKLIK = 1;</code>
+     * <code>uint64 MLCOHNLKLIK = 20000;</code>
      * @return The mLCOHNLKLIK.
      */
     @java.lang.Override
@@ -99,10 +99,10 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
       return mLCOHNLKLIK_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
+    public static final int RETCODE_FIELD_NUMBER = 20001;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -125,10 +125,10 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (mLCOHNLKLIK_ != 0L) {
-        output.writeUInt64(1, mLCOHNLKLIK_);
+        output.writeUInt64(20000, mLCOHNLKLIK_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
+        output.writeInt32(20001, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,11 +136,11 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (mLCOHNLKLIK_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, mLCOHNLKLIK_);
+          .computeUInt64Size(20000, mLCOHNLKLIK_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
+          .computeInt32Size(20001, retcode_);
       }
       return size;
     }
@@ -406,16 +406,16 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 mLCOHNLKLIK_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 72: {
+              } // case 160000
+              case 160008: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,7 +435,7 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
 
       private long mLCOHNLKLIK_ ;
       /**
-       * <code>uint64 MLCOHNLKLIK = 1;</code>
+       * <code>uint64 MLCOHNLKLIK = 20000;</code>
        * @return The mLCOHNLKLIK.
        */
       @java.lang.Override
@@ -443,7 +443,7 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
         return mLCOHNLKLIK_;
       }
       /**
-       * <code>uint64 MLCOHNLKLIK = 1;</code>
+       * <code>uint64 MLCOHNLKLIK = 20000;</code>
        * @param value The mLCOHNLKLIK to set.
        * @return This builder for chaining.
        */
@@ -455,7 +455,7 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 MLCOHNLKLIK = 1;</code>
+       * <code>uint64 MLCOHNLKLIK = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMLCOHNLKLIK() {
@@ -467,7 +467,7 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 20001;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -562,9 +562,9 @@ public final class NJCGFHDEGGOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NJCGFHDEGGO.proto\"3\n\013NJCGFHDEGGO\022\023\n\013ML" +
-      "COHNLKLIK\030\001 \001(\004\022\017\n\007retcode\030\t \001(\005B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\021NJCGFHDEGGO.proto\"7\n\013NJCGFHDEGGO\022\025\n\013ML" +
+      "COHNLKLIK\030\240\234\001 \001(\004\022\021\n\007retcode\030\241\234\001 \001(\005B\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

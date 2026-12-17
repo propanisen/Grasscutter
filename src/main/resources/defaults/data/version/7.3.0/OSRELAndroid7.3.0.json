@@ -1,0 +1,39 @@
+{
+    "RegionInfo": {
+        "ResourceUrl": "{mirror}/client_game_res/7.3_live",
+        "NextResourceUrl": "{mirror}/client_game_res/7.3_live",
+        "ResourceUrlBak": "7.3_live",
+        "ResourceUrlBackup": "",
+        "DataUrl": "{mirror}/client_design_data/7.3_live",
+        "DataUrlBackup": "",
+        "NextResVersionConfig": {
+            "Branch": "7.3_live",
+            "Md5": "0",
+            "ReleaseTotalSize": "0",
+            "Relogin": false,
+            "Version": 0
+        },
+        "ResVersionConfig": {
+            "Branch": "7.3_live",
+            "VersionSuffix": "30cc7b4fba",
+            "Version": 49816948,
+            "ReleaseTotalSize": "0",
+            "Relogin": false,
+            "Md5": "{\"remoteName\": \"res_versions_remote\", \"md5\": \"432528c6daf28159bf847ce245ea42bd\", \"hash\": \"9308aa58cbb5f6ec\", \"fileSize\": 267763}\n{\"remoteName\": \"res_versions_external\", \"md5\": \"432528c6daf28159bf847ce245ea42bd\", \"hash\": \"9308aa58cbb5f6ec\", \"fileSize\": 267763}\n{\"remoteName\": \"base_revision\", \"md5\": \"cf06efbeaf6b866b9be2edccde662854\", \"hash\": \"ff1d5598324546eb\", \"fileSize\": 19}\n{\"remoteName\": \"res_versions_medium\", \"md5\": \"98cc4da9b77dabcbba2cfdaae7fe85b6\", \"hash\": \"9fbe65f3b4df1cc9\", \"fileSize\": 14080}\n{\"remoteName\": \"res_versions_streaming\", \"md5\": \"16f6340308bfca563661f93e83e40842\", \"hash\": \"de088f1beaa7cd9a\", \"fileSize\": 1090}\n{\"remoteName\": \"patch_node_versions\", \"md5\": \"968f920a94a31ccc40cc46d1905bf005\", \"hash\": \"16f383b1b5db2ecb\", \"fileSize\": 7525}"
+        },
+        "GameBiz": "hk4e_global",
+        "AreaType": "OVERSEAS",
+        "ClientDataVersion": 49996788,
+        "ClientDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"9033f043fc47ead45f4d2a39e31e6825\", \"hash\": \"3d55b8144a0de895\", \"fileSize\": 71416}",
+        "ClientSilenceDataVersion": 49994050,
+        "ClientSilenceDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"9919a2ed2aa58aaeaa2b1e1671b0e26a\", \"hash\": \"56c0b4d5cd98a2e0\", \"fileSize\": 521}",
+        "ClientVersionSuffix": "0000000000",
+        "ClientSilenceVersionSuffix": "0000000000",
+        "UseGateserverDomainName": false,
+        "GateserverIp": "127.0.0.1",
+        "GateserverPort": 22102,
+        "PrivacyPolicyUrl": "",
+        "CdkeyUrl": ""
+    },
+    "Retcode": 0
+}

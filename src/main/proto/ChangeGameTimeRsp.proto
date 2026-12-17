@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ChangeGameTimeRsp {
-  uint32 cur_game_time = 6;
-  int32 retcode = 11;
-  uint32 extra_days = 5;
+  uint32 cur_game_time = 1;
+  int32 retcode = 4;
+  uint32 extra_days = 3;
 }

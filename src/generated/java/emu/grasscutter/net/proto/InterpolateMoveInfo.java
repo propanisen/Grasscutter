@@ -46,17 +46,17 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getPosOrBuilder();
 
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
      * @return Whether the gJKJDIEKAOM field is set.
      */
     boolean hasGJKJDIEKAOM();
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
      * @return The gJKJDIEKAOM.
      */
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM();
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
      */
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder();
 
@@ -78,17 +78,17 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     int getParams(int index);
 
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
      * @return Whether the kIDEJAAFALA field is set.
      */
     boolean hasKIDEJAAFALA();
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
      * @return The kIDEJAAFALA.
      */
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA();
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
      */
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder();
 
@@ -213,10 +213,10 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       return pos_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : pos_;
     }
 
-    public static final int GJKJDIEKAOM_FIELD_NUMBER = 9;
+    public static final int GJKJDIEKAOM_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int gJKJDIEKAOM_;
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
      * @return Whether the gJKJDIEKAOM field is set.
      */
     @java.lang.Override
@@ -224,7 +224,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
      * @return The gJKJDIEKAOM.
      */
     @java.lang.Override
@@ -232,7 +232,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       return gJKJDIEKAOM_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
     }
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+     * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder() {
@@ -269,10 +269,10 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     }
     private int paramsMemoizedSerializedSize = -1;
 
-    public static final int KIDEJAAFALA_FIELD_NUMBER = 10;
+    public static final int KIDEJAAFALA_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int kIDEJAAFALA_;
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
      * @return Whether the kIDEJAAFALA field is set.
      */
     @java.lang.Override
@@ -280,7 +280,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
      * @return The kIDEJAAFALA.
      */
     @java.lang.Override
@@ -288,7 +288,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       return kIDEJAAFALA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
     }
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+     * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder() {
@@ -427,10 +427,10 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         output.writeInt32NoTag(params_.getInt(i));
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(9, getGJKJDIEKAOM());
+        output.writeMessage(20000, getGJKJDIEKAOM());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(10, getKIDEJAAFALA());
+        output.writeMessage(20001, getKIDEJAAFALA());
       }
       getUnknownFields().writeTo(output);
     }
@@ -480,11 +480,11 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getGJKJDIEKAOM());
+          .computeMessageSize(20000, getGJKJDIEKAOM());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getKIDEJAAFALA());
+          .computeMessageSize(20001, getKIDEJAAFALA());
       }
       return size;
     }
@@ -957,20 +957,20 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
                 input.popLimit(limit);
                 break;
               } // case 66
-              case 74: {
+              case 160002: {
                 input.readMessage(
                     internalGetGJKJDIEKAOMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 74
-              case 82: {
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetKIDEJAAFALAFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 82
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1111,14 +1111,14 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> gJKJDIEKAOMBuilder_;
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        * @return Whether the gJKJDIEKAOM field is set.
        */
       public boolean hasGJKJDIEKAOM() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        * @return The gJKJDIEKAOM.
        */
       public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM() {
@@ -1129,7 +1129,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        */
       public Builder setGJKJDIEKAOM(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
         if (gJKJDIEKAOMBuilder_ == null) {
@@ -1143,7 +1143,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        */
       public Builder setGJKJDIEKAOM(
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
@@ -1157,7 +1157,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        */
       public Builder mergeGJKJDIEKAOM(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
         if (gJKJDIEKAOMBuilder_ == null) {
@@ -1178,7 +1178,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        */
       public Builder clearGJKJDIEKAOM() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1191,7 +1191,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        */
       public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getGJKJDIEKAOMBuilder() {
         bitField0_ |= 0x00000002;
@@ -1199,7 +1199,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return internalGetGJKJDIEKAOMFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        */
       public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder() {
         if (gJKJDIEKAOMBuilder_ != null) {
@@ -1210,7 +1210,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int GJKJDIEKAOM = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
@@ -1314,14 +1314,14 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> kIDEJAAFALABuilder_;
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        * @return Whether the kIDEJAAFALA field is set.
        */
       public boolean hasKIDEJAAFALA() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        * @return The kIDEJAAFALA.
        */
       public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA() {
@@ -1332,7 +1332,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        */
       public Builder setKIDEJAAFALA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
         if (kIDEJAAFALABuilder_ == null) {
@@ -1346,7 +1346,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        */
       public Builder setKIDEJAAFALA(
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
@@ -1360,7 +1360,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        */
       public Builder mergeKIDEJAAFALA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
         if (kIDEJAAFALABuilder_ == null) {
@@ -1381,7 +1381,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        */
       public Builder clearKIDEJAAFALA() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1394,7 +1394,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        */
       public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getKIDEJAAFALABuilder() {
         bitField0_ |= 0x00000008;
@@ -1402,7 +1402,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return internalGetKIDEJAAFALAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        */
       public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder() {
         if (kIDEJAAFALABuilder_ != null) {
@@ -1413,7 +1413,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+       * <code>.Vector3Int KIDEJAAFALA = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
@@ -1794,15 +1794,15 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_InterpolateMoveInfo.proto\032\021MotionStat" +
-      "e.proto\032\020Vector3Int.proto\"\207\002\n\024_Interpola" +
-      "teMoveInfo\022\030\n\003pos\030\002 \001(\0132\013.Vector3Int\022 \n\013" +
-      "GJKJDIEKAOM\030\t \001(\0132\013.Vector3Int\022\016\n\006params" +
-      "\030\010 \003(\005\022 \n\013KIDEJAAFALA\030\n \001(\0132\013.Vector3Int" +
-      "\022\030\n\003rot\030\003 \001(\0132\013.Vector3Int\022\016\n\006ref_id\030\006 \001" +
-      "(\r\022\033\n\005state\030\004 \001(\0162\014.MotionState\022\022\n\nscene" +
-      "_time\030\005 \001(\r\022\021\n\tentity_id\030\001 \001(\r\022\023\n\013CLALDL" +
-      "OODKP\030\007 \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "e.proto\032\020Vector3Int.proto\"\213\002\n\024_Interpola" +
+      "teMoveInfo\022\030\n\003pos\030\002 \001(\0132\013.Vector3Int\022\"\n\013" +
+      "GJKJDIEKAOM\030\240\234\001 \001(\0132\013.Vector3Int\022\016\n\006para" +
+      "ms\030\010 \003(\005\022\"\n\013KIDEJAAFALA\030\241\234\001 \001(\0132\013.Vector" +
+      "3Int\022\030\n\003rot\030\003 \001(\0132\013.Vector3Int\022\016\n\006ref_id" +
+      "\030\006 \001(\r\022\033\n\005state\030\004 \001(\0162\014.MotionState\022\022\n\ns" +
+      "cene_time\030\005 \001(\r\022\021\n\tentity_id\030\001 \001(\r\022\023\n\013CL" +
+      "ALDLOODKP\030\007 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

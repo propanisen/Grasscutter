@@ -37,7 +37,7 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
     int getSlipRevivePointId();
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -95,10 +95,10 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
       return slipRevivePointId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(7, retcode_);
+      }
       if (slipRevivePointId_ != 0) {
         output.writeUInt32(9, slipRevivePointId_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(7, retcode_);
+      }
       if (slipRevivePointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, slipRevivePointId_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
               case 0:
                 done = true;
                 break;
+              case 56: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
               case 72: {
                 slipRevivePointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 72
-              case 112: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -458,7 +458,7 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -556,7 +556,7 @@ public final class DungeonSlipRevivePointActivateRspOuterClass extends com.googl
       "\n\'DungeonSlipRevivePointActivateRsp.prot" +
       "o\032\rRetcode.proto\"R\n!DungeonSlipRevivePoi" +
       "ntActivateRsp\022\034\n\024slip_revive_point_id\030\t " +
-      "\001(\r\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.grasscutter." +
+      "\001(\r\022\017\n\007retcode\030\007 \001(\005B\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

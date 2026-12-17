@@ -31,13 +31,13 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 enter_scene_token = 1;</code>
+     * <code>uint32 enter_scene_token = 5;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -84,10 +84,10 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.SceneInitFinishRspOuterClass.SceneInitFinishRsp.class, emu.grasscutter.net.proto.SceneInitFinishRspOuterClass.SceneInitFinishRsp.Builder.class);
     }
 
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 1;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 5;
     private int enterSceneToken_ = 0;
     /**
-     * <code>uint32 enter_scene_token = 1;</code>
+     * <code>uint32 enter_scene_token = 5;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
       return enterSceneToken_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(1, enterSceneToken_);
+        output.writeUInt32(5, enterSceneToken_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, enterSceneToken_);
+          .computeUInt32Size(5, enterSceneToken_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 40: {
                 enterSceneToken_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 56: {
+              } // case 40
+              case 120: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
 
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 1;</code>
+       * <code>uint32 enter_scene_token = 5;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 1;</code>
+       * <code>uint32 enter_scene_token = 5;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 1;</code>
+       * <code>uint32 enter_scene_token = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterSceneToken() {
@@ -458,7 +458,7 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -554,8 +554,8 @@ public final class SceneInitFinishRspOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030SceneInitFinishRsp.proto\"@\n\022SceneInitF" +
-      "inishRsp\022\031\n\021enter_scene_token\030\001 \001(\r\022\017\n\007r" +
-      "etcode\030\007 \001(\005B\033\n\031emu.grasscutter.net.prot" +
+      "inishRsp\022\031\n\021enter_scene_token\030\005 \001(\r\022\017\n\007r" +
+      "etcode\030\017 \001(\005B\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

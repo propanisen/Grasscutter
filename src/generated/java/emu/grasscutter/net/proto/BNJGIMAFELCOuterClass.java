@@ -31,40 +31,40 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 11;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 11;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 11;</code>
+     * <code>.Vector pos = 20000;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 gadget_id = 1;</code>
+     * <code>uint32 gadget_id = 20001;</code>
      * @return The gadgetId.
      */
     int getGadgetId();
 
     /**
-     * <code>uint32 group_id = 8;</code>
+     * <code>uint32 group_id = 20002;</code>
      * @return The groupId.
      */
     int getGroupId();
 
     /**
-     * <code>uint32 type = 7;</code>
+     * <code>uint32 type = 20003;</code>
      * @return The type.
      */
     int getType();
 
     /**
-     * <code>uint32 config_id = 4;</code>
+     * <code>uint32 config_id = 20004;</code>
      * @return The configId.
      */
     int getConfigId();
@@ -112,10 +112,10 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 11;
+    public static final int POS_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 11;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -123,7 +123,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector pos = 11;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -131,17 +131,17 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 11;</code>
+     * <code>.Vector pos = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int GADGET_ID_FIELD_NUMBER = 1;
+    public static final int GADGET_ID_FIELD_NUMBER = 20001;
     private int gadgetId_ = 0;
     /**
-     * <code>uint32 gadget_id = 1;</code>
+     * <code>uint32 gadget_id = 20001;</code>
      * @return The gadgetId.
      */
     @java.lang.Override
@@ -149,10 +149,10 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       return gadgetId_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 8;
+    public static final int GROUP_ID_FIELD_NUMBER = 20002;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 8;</code>
+     * <code>uint32 group_id = 20002;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       return groupId_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 7;
+    public static final int TYPE_FIELD_NUMBER = 20003;
     private int type_ = 0;
     /**
-     * <code>uint32 type = 7;</code>
+     * <code>uint32 type = 20003;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -171,10 +171,10 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       return type_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 4;
+    public static final int CONFIG_ID_FIELD_NUMBER = 20004;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 4;</code>
+     * <code>uint32 config_id = 20004;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -196,44 +196,44 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getPos());
+      }
       if (gadgetId_ != 0) {
-        output.writeUInt32(1, gadgetId_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(4, configId_);
-      }
-      if (type_ != 0) {
-        output.writeUInt32(7, type_);
+        output.writeUInt32(20001, gadgetId_);
       }
       if (groupId_ != 0) {
-        output.writeUInt32(8, groupId_);
+        output.writeUInt32(20002, groupId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getPos());
+      if (type_ != 0) {
+        output.writeUInt32(20003, type_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(20004, configId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20000, getPos());
+      }
       if (gadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, gadgetId_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, configId_);
-      }
-      if (type_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, type_);
+          .computeUInt32Size(20001, gadgetId_);
       }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, groupId_);
+          .computeUInt32Size(20002, groupId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getPos());
+          .computeUInt32Size(20003, type_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, configId_);
       }
       return size;
     }
@@ -547,33 +547,33 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                gadgetId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 32: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
-              case 56: {
-                type_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 64: {
-                groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 90: {
+              case 160002: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 160002
+              case 160008: {
+                gadgetId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                groupId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                type_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -595,14 +595,14 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -613,7 +613,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -627,7 +627,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -641,7 +641,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -662,7 +662,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -675,7 +675,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -683,7 +683,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -694,7 +694,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector pos = 11;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -712,7 +712,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int gadgetId_ ;
       /**
-       * <code>uint32 gadget_id = 1;</code>
+       * <code>uint32 gadget_id = 20001;</code>
        * @return The gadgetId.
        */
       @java.lang.Override
@@ -720,7 +720,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return gadgetId_;
       }
       /**
-       * <code>uint32 gadget_id = 1;</code>
+       * <code>uint32 gadget_id = 20001;</code>
        * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
@@ -732,7 +732,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 1;</code>
+       * <code>uint32 gadget_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
@@ -744,7 +744,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 8;</code>
+       * <code>uint32 group_id = 20002;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -752,7 +752,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 8;</code>
+       * <code>uint32 group_id = 20002;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -764,7 +764,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 group_id = 8;</code>
+       * <code>uint32 group_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -776,7 +776,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int type_ ;
       /**
-       * <code>uint32 type = 7;</code>
+       * <code>uint32 type = 20003;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -784,7 +784,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return type_;
       }
       /**
-       * <code>uint32 type = 7;</code>
+       * <code>uint32 type = 20003;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -796,7 +796,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 type = 7;</code>
+       * <code>uint32 type = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -808,7 +808,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 4;</code>
+       * <code>uint32 config_id = 20004;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -816,7 +816,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 4;</code>
+       * <code>uint32 config_id = 20004;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -828,7 +828,7 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 config_id = 4;</code>
+       * <code>uint32 config_id = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -903,11 +903,11 @@ public final class BNJGIMAFELCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BNJGIMAFELC.proto\032\014Vector.proto\"i\n\013BNJ" +
-      "GIMAFELC\022\024\n\003pos\030\013 \001(\0132\007.Vector\022\021\n\tgadget" +
-      "_id\030\001 \001(\r\022\020\n\010group_id\030\010 \001(\r\022\014\n\004type\030\007 \001(" +
-      "\r\022\021\n\tconfig_id\030\004 \001(\rB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\021BNJGIMAFELC.proto\032\014Vector.proto\"s\n\013BNJ" +
+      "GIMAFELC\022\026\n\003pos\030\240\234\001 \001(\0132\007.Vector\022\023\n\tgadg" +
+      "et_id\030\241\234\001 \001(\r\022\022\n\010group_id\030\242\234\001 \001(\r\022\016\n\004typ" +
+      "e\030\243\234\001 \001(\r\022\023\n\tconfig_id\030\244\234\001 \001(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

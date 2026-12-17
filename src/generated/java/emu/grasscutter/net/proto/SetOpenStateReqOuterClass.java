@@ -31,13 +31,13 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 value = 14;</code>
+     * <code>uint32 value = 9;</code>
      * @return The value.
      */
     int getValue();
 
     /**
-     * <code>uint32 key = 11;</code>
+     * <code>uint32 key = 8;</code>
      * @return The key.
      */
     int getKey();
@@ -84,10 +84,10 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.SetOpenStateReqOuterClass.SetOpenStateReq.class, emu.grasscutter.net.proto.SetOpenStateReqOuterClass.SetOpenStateReq.Builder.class);
     }
 
-    public static final int VALUE_FIELD_NUMBER = 14;
+    public static final int VALUE_FIELD_NUMBER = 9;
     private int value_ = 0;
     /**
-     * <code>uint32 value = 14;</code>
+     * <code>uint32 value = 9;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
       return value_;
     }
 
-    public static final int KEY_FIELD_NUMBER = 11;
+    public static final int KEY_FIELD_NUMBER = 8;
     private int key_ = 0;
     /**
-     * <code>uint32 key = 11;</code>
+     * <code>uint32 key = 8;</code>
      * @return The key.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (key_ != 0) {
-        output.writeUInt32(11, key_);
+        output.writeUInt32(8, key_);
       }
       if (value_ != 0) {
-        output.writeUInt32(14, value_);
+        output.writeUInt32(9, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
       int size = 0;
       if (key_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, key_);
+          .computeUInt32Size(8, key_);
       }
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, value_);
+          .computeUInt32Size(9, value_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 64: {
                 key_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 112: {
+              } // case 64
+              case 72: {
                 value_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
 
       private int value_ ;
       /**
-       * <code>uint32 value = 14;</code>
+       * <code>uint32 value = 9;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
         return value_;
       }
       /**
-       * <code>uint32 value = 14;</code>
+       * <code>uint32 value = 9;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 value = 14;</code>
+       * <code>uint32 value = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -458,7 +458,7 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
 
       private int key_ ;
       /**
-       * <code>uint32 key = 11;</code>
+       * <code>uint32 key = 8;</code>
        * @return The key.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
         return key_;
       }
       /**
-       * <code>uint32 key = 11;</code>
+       * <code>uint32 key = 8;</code>
        * @param value The key to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 key = 11;</code>
+       * <code>uint32 key = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearKey() {
@@ -554,7 +554,7 @@ public final class SetOpenStateReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025SetOpenStateReq.proto\"-\n\017SetOpenStateR" +
-      "eq\022\r\n\005value\030\016 \001(\r\022\013\n\003key\030\013 \001(\rB\033\n\031emu.gr" +
+      "eq\022\r\n\005value\030\t \001(\r\022\013\n\003key\030\010 \001(\rB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

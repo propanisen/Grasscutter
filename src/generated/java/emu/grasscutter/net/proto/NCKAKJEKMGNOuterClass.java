@@ -31,88 +31,88 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
      * @return Whether the eHOGLGOAMGJ field is set.
      */
     boolean hasEHOGLGOAMGJ();
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
      * @return The eHOGLGOAMGJ.
      */
     emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO getEHOGLGOAMGJ();
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
      */
     emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder getEHOGLGOAMGJOrBuilder();
 
     /**
-     * <code>.HHEDHCFPEKM offset = 3;</code>
+     * <code>.HHEDHCFPEKM offset = 20001;</code>
      * @return Whether the offset field is set.
      */
     boolean hasOffset();
     /**
-     * <code>.HHEDHCFPEKM offset = 3;</code>
+     * <code>.HHEDHCFPEKM offset = 20001;</code>
      * @return The offset.
      */
     emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getOffset();
     /**
-     * <code>.HHEDHCFPEKM offset = 3;</code>
+     * <code>.HHEDHCFPEKM offset = 20001;</code>
      */
     emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getOffsetOrBuilder();
 
     /**
-     * <code>string BOMAJDALJLC = 2;</code>
+     * <code>string BOMAJDALJLC = 20002;</code>
      * @return The bOMAJDALJLC.
      */
     java.lang.String getBOMAJDALJLC();
     /**
-     * <code>string BOMAJDALJLC = 2;</code>
+     * <code>string BOMAJDALJLC = 20002;</code>
      * @return The bytes for bOMAJDALJLC.
      */
     com.google.protobuf.ByteString
         getBOMAJDALJLCBytes();
 
     /**
-     * <code>.HHEDHCFPEKM rotation = 4;</code>
+     * <code>.HHEDHCFPEKM rotation = 20003;</code>
      * @return Whether the rotation field is set.
      */
     boolean hasRotation();
     /**
-     * <code>.HHEDHCFPEKM rotation = 4;</code>
+     * <code>.HHEDHCFPEKM rotation = 20003;</code>
      * @return The rotation.
      */
     emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getRotation();
     /**
-     * <code>.HHEDHCFPEKM rotation = 4;</code>
+     * <code>.HHEDHCFPEKM rotation = 20003;</code>
      */
     emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getRotationOrBuilder();
 
     /**
-     * <code>float OLIPGCONBJC = 5;</code>
+     * <code>float OLIPGCONBJC = 20004;</code>
      * @return The oLIPGCONBJC.
      */
     float getOLIPGCONBJC();
 
     /**
-     * <code>int32 filter_type = 1;</code>
+     * <code>int32 filter_type = 20005;</code>
      * @return The filterType.
      */
     int getFilterType();
 
     /**
-     * <code>bool MCGOLBFHCJI = 9;</code>
+     * <code>bool MCGOLBFHCJI = 20006;</code>
      * @return The mCGOLBFHCJI.
      */
     boolean getMCGOLBFHCJI();
 
     /**
-     * <code>bool LAINEKLMPKP = 7;</code>
+     * <code>bool LAINEKLMPKP = 20007;</code>
      * @return The lAINEKLMPKP.
      */
     boolean getLAINEKLMPKP();
 
     /**
-     * <code>bool FNBIHPLBKLH = 6;</code>
+     * <code>bool FNBIHPLBKLH = 20008;</code>
      * @return The fNBIHPLBKLH.
      */
     boolean getFNBIHPLBKLH();
@@ -161,10 +161,10 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int EHOGLGOAMGJ_FIELD_NUMBER = 8;
+    public static final int EHOGLGOAMGJ_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO eHOGLGOAMGJ_;
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
      * @return Whether the eHOGLGOAMGJ field is set.
      */
     @java.lang.Override
@@ -172,7 +172,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
      * @return The eHOGLGOAMGJ.
      */
     @java.lang.Override
@@ -180,17 +180,17 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return eHOGLGOAMGJ_ == null ? emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.getDefaultInstance() : eHOGLGOAMGJ_;
     }
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder getEHOGLGOAMGJOrBuilder() {
       return eHOGLGOAMGJ_ == null ? emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.getDefaultInstance() : eHOGLGOAMGJ_;
     }
 
-    public static final int OFFSET_FIELD_NUMBER = 3;
+    public static final int OFFSET_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM offset_;
     /**
-     * <code>.HHEDHCFPEKM offset = 3;</code>
+     * <code>.HHEDHCFPEKM offset = 20001;</code>
      * @return Whether the offset field is set.
      */
     @java.lang.Override
@@ -198,7 +198,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.HHEDHCFPEKM offset = 3;</code>
+     * <code>.HHEDHCFPEKM offset = 20001;</code>
      * @return The offset.
      */
     @java.lang.Override
@@ -206,18 +206,18 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return offset_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : offset_;
     }
     /**
-     * <code>.HHEDHCFPEKM offset = 3;</code>
+     * <code>.HHEDHCFPEKM offset = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getOffsetOrBuilder() {
       return offset_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : offset_;
     }
 
-    public static final int BOMAJDALJLC_FIELD_NUMBER = 2;
+    public static final int BOMAJDALJLC_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bOMAJDALJLC_ = "";
     /**
-     * <code>string BOMAJDALJLC = 2;</code>
+     * <code>string BOMAJDALJLC = 20002;</code>
      * @return The bOMAJDALJLC.
      */
     @java.lang.Override
@@ -234,7 +234,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string BOMAJDALJLC = 2;</code>
+     * <code>string BOMAJDALJLC = 20002;</code>
      * @return The bytes for bOMAJDALJLC.
      */
     @java.lang.Override
@@ -252,10 +252,10 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int ROTATION_FIELD_NUMBER = 4;
+    public static final int ROTATION_FIELD_NUMBER = 20003;
     private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM rotation_;
     /**
-     * <code>.HHEDHCFPEKM rotation = 4;</code>
+     * <code>.HHEDHCFPEKM rotation = 20003;</code>
      * @return Whether the rotation field is set.
      */
     @java.lang.Override
@@ -263,7 +263,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.HHEDHCFPEKM rotation = 4;</code>
+     * <code>.HHEDHCFPEKM rotation = 20003;</code>
      * @return The rotation.
      */
     @java.lang.Override
@@ -271,17 +271,17 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return rotation_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : rotation_;
     }
     /**
-     * <code>.HHEDHCFPEKM rotation = 4;</code>
+     * <code>.HHEDHCFPEKM rotation = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getRotationOrBuilder() {
       return rotation_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : rotation_;
     }
 
-    public static final int OLIPGCONBJC_FIELD_NUMBER = 5;
+    public static final int OLIPGCONBJC_FIELD_NUMBER = 20004;
     private float oLIPGCONBJC_ = 0F;
     /**
-     * <code>float OLIPGCONBJC = 5;</code>
+     * <code>float OLIPGCONBJC = 20004;</code>
      * @return The oLIPGCONBJC.
      */
     @java.lang.Override
@@ -289,10 +289,10 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return oLIPGCONBJC_;
     }
 
-    public static final int FILTER_TYPE_FIELD_NUMBER = 1;
+    public static final int FILTER_TYPE_FIELD_NUMBER = 20005;
     private int filterType_ = 0;
     /**
-     * <code>int32 filter_type = 1;</code>
+     * <code>int32 filter_type = 20005;</code>
      * @return The filterType.
      */
     @java.lang.Override
@@ -300,10 +300,10 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return filterType_;
     }
 
-    public static final int MCGOLBFHCJI_FIELD_NUMBER = 9;
+    public static final int MCGOLBFHCJI_FIELD_NUMBER = 20006;
     private boolean mCGOLBFHCJI_ = false;
     /**
-     * <code>bool MCGOLBFHCJI = 9;</code>
+     * <code>bool MCGOLBFHCJI = 20006;</code>
      * @return The mCGOLBFHCJI.
      */
     @java.lang.Override
@@ -311,10 +311,10 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return mCGOLBFHCJI_;
     }
 
-    public static final int LAINEKLMPKP_FIELD_NUMBER = 7;
+    public static final int LAINEKLMPKP_FIELD_NUMBER = 20007;
     private boolean lAINEKLMPKP_ = false;
     /**
-     * <code>bool LAINEKLMPKP = 7;</code>
+     * <code>bool LAINEKLMPKP = 20007;</code>
      * @return The lAINEKLMPKP.
      */
     @java.lang.Override
@@ -322,10 +322,10 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       return lAINEKLMPKP_;
     }
 
-    public static final int FNBIHPLBKLH_FIELD_NUMBER = 6;
+    public static final int FNBIHPLBKLH_FIELD_NUMBER = 20008;
     private boolean fNBIHPLBKLH_ = false;
     /**
-     * <code>bool FNBIHPLBKLH = 6;</code>
+     * <code>bool FNBIHPLBKLH = 20008;</code>
      * @return The fNBIHPLBKLH.
      */
     @java.lang.Override
@@ -347,71 +347,71 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (filterType_ != 0) {
-        output.writeInt32(1, filterType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bOMAJDALJLC_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, bOMAJDALJLC_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getEHOGLGOAMGJ());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(3, getOffset());
+        output.writeMessage(20001, getOffset());
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bOMAJDALJLC_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20002, bOMAJDALJLC_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(4, getRotation());
+        output.writeMessage(20003, getRotation());
       }
       if (java.lang.Float.floatToRawIntBits(oLIPGCONBJC_) != 0) {
-        output.writeFloat(5, oLIPGCONBJC_);
+        output.writeFloat(20004, oLIPGCONBJC_);
       }
-      if (fNBIHPLBKLH_ != false) {
-        output.writeBool(6, fNBIHPLBKLH_);
-      }
-      if (lAINEKLMPKP_ != false) {
-        output.writeBool(7, lAINEKLMPKP_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getEHOGLGOAMGJ());
+      if (filterType_ != 0) {
+        output.writeInt32(20005, filterType_);
       }
       if (mCGOLBFHCJI_ != false) {
-        output.writeBool(9, mCGOLBFHCJI_);
+        output.writeBool(20006, mCGOLBFHCJI_);
+      }
+      if (lAINEKLMPKP_ != false) {
+        output.writeBool(20007, lAINEKLMPKP_);
+      }
+      if (fNBIHPLBKLH_ != false) {
+        output.writeBool(20008, fNBIHPLBKLH_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (filterType_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, filterType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bOMAJDALJLC_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, bOMAJDALJLC_);
+          .computeMessageSize(20000, getEHOGLGOAMGJ());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getOffset());
+          .computeMessageSize(20001, getOffset());
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bOMAJDALJLC_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, bOMAJDALJLC_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getRotation());
+          .computeMessageSize(20003, getRotation());
       }
       if (java.lang.Float.floatToRawIntBits(oLIPGCONBJC_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, oLIPGCONBJC_);
+          .computeFloatSize(20004, oLIPGCONBJC_);
       }
-      if (fNBIHPLBKLH_ != false) {
+      if (filterType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, fNBIHPLBKLH_);
-      }
-      if (lAINEKLMPKP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, lAINEKLMPKP_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getEHOGLGOAMGJ());
+          .computeInt32Size(20005, filterType_);
       }
       if (mCGOLBFHCJI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, mCGOLBFHCJI_);
+          .computeBoolSize(20006, mCGOLBFHCJI_);
+      }
+      if (lAINEKLMPKP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20007, lAINEKLMPKP_);
+      }
+      if (fNBIHPLBKLH_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20008, fNBIHPLBKLH_);
       }
       return size;
     }
@@ -802,57 +802,57 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                filterType_ = input.readInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 8
-              case 18: {
-                bOMAJDALJLC_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 18
-              case 26: {
-                input.readMessage(
-                    internalGetOffsetFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 34: {
-                input.readMessage(
-                    internalGetRotationFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
-              case 45: {
-                oLIPGCONBJC_ = input.readFloat();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 45
-              case 48: {
-                fNBIHPLBKLH_ = input.readBool();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 48
-              case 56: {
-                lAINEKLMPKP_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 56
-              case 66: {
+              case 160002: {
                 input.readMessage(
                     internalGetEHOGLGOAMGJFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
-              case 72: {
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetOffsetFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
+              case 160018: {
+                bOMAJDALJLC_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160018
+              case 160026: {
+                input.readMessage(
+                    internalGetRotationFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160026
+              case 160037: {
+                oLIPGCONBJC_ = input.readFloat();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160037
+              case 160040: {
+                filterType_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
+              case 160048: {
                 mCGOLBFHCJI_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 72
+              } // case 160048
+              case 160056: {
+                lAINEKLMPKP_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160056
+              case 160064: {
+                fNBIHPLBKLH_ = input.readBool();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160064
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -874,14 +874,14 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder> eHOGLGOAMGJBuilder_;
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        * @return Whether the eHOGLGOAMGJ field is set.
        */
       public boolean hasEHOGLGOAMGJ() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        * @return The eHOGLGOAMGJ.
        */
       public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO getEHOGLGOAMGJ() {
@@ -892,7 +892,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        */
       public Builder setEHOGLGOAMGJ(emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO value) {
         if (eHOGLGOAMGJBuilder_ == null) {
@@ -906,7 +906,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        */
       public Builder setEHOGLGOAMGJ(
           emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder builderForValue) {
@@ -920,7 +920,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        */
       public Builder mergeEHOGLGOAMGJ(emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO value) {
         if (eHOGLGOAMGJBuilder_ == null) {
@@ -941,7 +941,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        */
       public Builder clearEHOGLGOAMGJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -954,7 +954,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder getEHOGLGOAMGJBuilder() {
         bitField0_ |= 0x00000001;
@@ -962,7 +962,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetEHOGLGOAMGJFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder getEHOGLGOAMGJOrBuilder() {
         if (eHOGLGOAMGJBuilder_ != null) {
@@ -973,7 +973,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder> 
@@ -993,14 +993,14 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> offsetBuilder_;
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        * @return Whether the offset field is set.
        */
       public boolean hasOffset() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        * @return The offset.
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getOffset() {
@@ -1011,7 +1011,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        */
       public Builder setOffset(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
         if (offsetBuilder_ == null) {
@@ -1025,7 +1025,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        */
       public Builder setOffset(
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder builderForValue) {
@@ -1039,7 +1039,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        */
       public Builder mergeOffset(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
         if (offsetBuilder_ == null) {
@@ -1060,7 +1060,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        */
       public Builder clearOffset() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1073,7 +1073,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder getOffsetBuilder() {
         bitField0_ |= 0x00000002;
@@ -1081,7 +1081,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetOffsetFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getOffsetOrBuilder() {
         if (offsetBuilder_ != null) {
@@ -1092,7 +1092,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 3;</code>
+       * <code>.HHEDHCFPEKM offset = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> 
@@ -1110,7 +1110,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object bOMAJDALJLC_ = "";
       /**
-       * <code>string BOMAJDALJLC = 2;</code>
+       * <code>string BOMAJDALJLC = 20002;</code>
        * @return The bOMAJDALJLC.
        */
       public java.lang.String getBOMAJDALJLC() {
@@ -1126,7 +1126,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string BOMAJDALJLC = 2;</code>
+       * <code>string BOMAJDALJLC = 20002;</code>
        * @return The bytes for bOMAJDALJLC.
        */
       public com.google.protobuf.ByteString
@@ -1143,7 +1143,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string BOMAJDALJLC = 2;</code>
+       * <code>string BOMAJDALJLC = 20002;</code>
        * @param value The bOMAJDALJLC to set.
        * @return This builder for chaining.
        */
@@ -1156,7 +1156,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string BOMAJDALJLC = 2;</code>
+       * <code>string BOMAJDALJLC = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearBOMAJDALJLC() {
@@ -1166,7 +1166,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string BOMAJDALJLC = 2;</code>
+       * <code>string BOMAJDALJLC = 20002;</code>
        * @param value The bytes for bOMAJDALJLC to set.
        * @return This builder for chaining.
        */
@@ -1184,14 +1184,14 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> rotationBuilder_;
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        * @return Whether the rotation field is set.
        */
       public boolean hasRotation() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        * @return The rotation.
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getRotation() {
@@ -1202,7 +1202,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        */
       public Builder setRotation(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
         if (rotationBuilder_ == null) {
@@ -1216,7 +1216,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        */
       public Builder setRotation(
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder builderForValue) {
@@ -1230,7 +1230,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        */
       public Builder mergeRotation(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
         if (rotationBuilder_ == null) {
@@ -1251,7 +1251,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        */
       public Builder clearRotation() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1264,7 +1264,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder getRotationBuilder() {
         bitField0_ |= 0x00000008;
@@ -1272,7 +1272,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetRotationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getRotationOrBuilder() {
         if (rotationBuilder_ != null) {
@@ -1283,7 +1283,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HHEDHCFPEKM rotation = 4;</code>
+       * <code>.HHEDHCFPEKM rotation = 20003;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> 
@@ -1301,7 +1301,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
 
       private float oLIPGCONBJC_ ;
       /**
-       * <code>float OLIPGCONBJC = 5;</code>
+       * <code>float OLIPGCONBJC = 20004;</code>
        * @return The oLIPGCONBJC.
        */
       @java.lang.Override
@@ -1309,7 +1309,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return oLIPGCONBJC_;
       }
       /**
-       * <code>float OLIPGCONBJC = 5;</code>
+       * <code>float OLIPGCONBJC = 20004;</code>
        * @param value The oLIPGCONBJC to set.
        * @return This builder for chaining.
        */
@@ -1321,7 +1321,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float OLIPGCONBJC = 5;</code>
+       * <code>float OLIPGCONBJC = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearOLIPGCONBJC() {
@@ -1333,7 +1333,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int filterType_ ;
       /**
-       * <code>int32 filter_type = 1;</code>
+       * <code>int32 filter_type = 20005;</code>
        * @return The filterType.
        */
       @java.lang.Override
@@ -1341,7 +1341,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return filterType_;
       }
       /**
-       * <code>int32 filter_type = 1;</code>
+       * <code>int32 filter_type = 20005;</code>
        * @param value The filterType to set.
        * @return This builder for chaining.
        */
@@ -1353,7 +1353,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 filter_type = 1;</code>
+       * <code>int32 filter_type = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearFilterType() {
@@ -1365,7 +1365,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean mCGOLBFHCJI_ ;
       /**
-       * <code>bool MCGOLBFHCJI = 9;</code>
+       * <code>bool MCGOLBFHCJI = 20006;</code>
        * @return The mCGOLBFHCJI.
        */
       @java.lang.Override
@@ -1373,7 +1373,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return mCGOLBFHCJI_;
       }
       /**
-       * <code>bool MCGOLBFHCJI = 9;</code>
+       * <code>bool MCGOLBFHCJI = 20006;</code>
        * @param value The mCGOLBFHCJI to set.
        * @return This builder for chaining.
        */
@@ -1385,7 +1385,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool MCGOLBFHCJI = 9;</code>
+       * <code>bool MCGOLBFHCJI = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearMCGOLBFHCJI() {
@@ -1397,7 +1397,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean lAINEKLMPKP_ ;
       /**
-       * <code>bool LAINEKLMPKP = 7;</code>
+       * <code>bool LAINEKLMPKP = 20007;</code>
        * @return The lAINEKLMPKP.
        */
       @java.lang.Override
@@ -1405,7 +1405,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return lAINEKLMPKP_;
       }
       /**
-       * <code>bool LAINEKLMPKP = 7;</code>
+       * <code>bool LAINEKLMPKP = 20007;</code>
        * @param value The lAINEKLMPKP to set.
        * @return This builder for chaining.
        */
@@ -1417,7 +1417,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool LAINEKLMPKP = 7;</code>
+       * <code>bool LAINEKLMPKP = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearLAINEKLMPKP() {
@@ -1429,7 +1429,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean fNBIHPLBKLH_ ;
       /**
-       * <code>bool FNBIHPLBKLH = 6;</code>
+       * <code>bool FNBIHPLBKLH = 20008;</code>
        * @return The fNBIHPLBKLH.
        */
       @java.lang.Override
@@ -1437,7 +1437,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return fNBIHPLBKLH_;
       }
       /**
-       * <code>bool FNBIHPLBKLH = 6;</code>
+       * <code>bool FNBIHPLBKLH = 20008;</code>
        * @param value The fNBIHPLBKLH to set.
        * @return This builder for chaining.
        */
@@ -1449,7 +1449,7 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool FNBIHPLBKLH = 6;</code>
+       * <code>bool FNBIHPLBKLH = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearFNBIHPLBKLH() {
@@ -1525,14 +1525,14 @@ public final class NCKAKJEKMGNOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021NCKAKJEKMGN.proto\032\021HHEDHCFPEKM.proto\032\021" +
-      "PGDMAIHKGFO.proto\"\354\001\n\013NCKAKJEKMGN\022!\n\013EHO" +
-      "GLGOAMGJ\030\010 \001(\0132\014.PGDMAIHKGFO\022\034\n\006offset\030\003" +
-      " \001(\0132\014.HHEDHCFPEKM\022\023\n\013BOMAJDALJLC\030\002 \001(\t\022" +
-      "\036\n\010rotation\030\004 \001(\0132\014.HHEDHCFPEKM\022\023\n\013OLIPG" +
-      "CONBJC\030\005 \001(\002\022\023\n\013filter_type\030\001 \001(\005\022\023\n\013MCG" +
-      "OLBFHCJI\030\t \001(\010\022\023\n\013LAINEKLMPKP\030\007 \001(\010\022\023\n\013F" +
-      "NBIHPLBKLH\030\006 \001(\010B\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "PGDMAIHKGFO.proto\"\376\001\n\013NCKAKJEKMGN\022#\n\013EHO" +
+      "GLGOAMGJ\030\240\234\001 \001(\0132\014.PGDMAIHKGFO\022\036\n\006offset" +
+      "\030\241\234\001 \001(\0132\014.HHEDHCFPEKM\022\025\n\013BOMAJDALJLC\030\242\234" +
+      "\001 \001(\t\022 \n\010rotation\030\243\234\001 \001(\0132\014.HHEDHCFPEKM\022" +
+      "\025\n\013OLIPGCONBJC\030\244\234\001 \001(\002\022\025\n\013filter_type\030\245\234" +
+      "\001 \001(\005\022\025\n\013MCGOLBFHCJI\030\246\234\001 \001(\010\022\025\n\013LAINEKLM" +
+      "PKP\030\247\234\001 \001(\010\022\025\n\013FNBIHPLBKLH\030\250\234\001 \001(\010B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

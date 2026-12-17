@@ -31,17 +31,17 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+     * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
      * @return Whether the schemeData field is set.
      */
     boolean hasSchemeData();
     /**
-     * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+     * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
      * @return The schemeData.
      */
     emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData getSchemeData();
     /**
-     * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+     * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
      */
     emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder getSchemeDataOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int SCHEME_DATA_FIELD_NUMBER = 10;
+    public static final int SCHEME_DATA_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData schemeData_;
     /**
-     * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+     * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
      * @return Whether the schemeData field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+     * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
      * @return The schemeData.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
       return schemeData_ == null ? emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.getDefaultInstance() : schemeData_;
     }
     /**
-     * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+     * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder getSchemeDataOrBuilder() {
@@ -129,7 +129,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getSchemeData());
+        output.writeMessage(9, getSchemeData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getSchemeData());
+          .computeMessageSize(9, getSchemeData());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 74: {
                 input.readMessage(
                     internalGetSchemeDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder> schemeDataBuilder_;
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        * @return Whether the schemeData field is set.
        */
       public boolean hasSchemeData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        * @return The schemeData.
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData getSchemeData() {
@@ -453,7 +453,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        */
       public Builder setSchemeData(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData value) {
         if (schemeDataBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        */
       public Builder setSchemeData(
           emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        */
       public Builder mergeSchemeData(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData value) {
         if (schemeDataBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        */
       public Builder clearSchemeData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder getSchemeDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
         return internalGetSchemeDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        */
       public emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder getSchemeDataOrBuilder() {
         if (schemeDataBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.FireworksLaunchSchemeData scheme_data = 10;</code>
+       * <code>.FireworksLaunchSchemeData scheme_data = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.Builder, emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeDataOrBuilder> 
@@ -617,7 +617,7 @@ public final class LaunchFireworksReqOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030LaunchFireworksReq.proto\032\037FireworksLau" +
       "nchSchemeData.proto\"E\n\022LaunchFireworksRe" +
-      "q\022/\n\013scheme_data\030\n \001(\0132\032.FireworksLaunch" +
+      "q\022/\n\013scheme_data\030\t \001(\0132\032.FireworksLaunch" +
       "SchemeDataB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };

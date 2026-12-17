@@ -31,19 +31,19 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string avatar_name = 9;</code>
+     * <code>string avatar_name = 10;</code>
      * @return The avatarName.
      */
     java.lang.String getAvatarName();
     /**
-     * <code>string avatar_name = 9;</code>
+     * <code>string avatar_name = 10;</code>
      * @return The bytes for avatarName.
      */
     com.google.protobuf.ByteString
         getAvatarNameBytes();
 
     /**
-     * <code>uint32 avatar_id = 5;</code>
+     * <code>uint32 avatar_id = 8;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -91,11 +91,11 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class, emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.Builder.class);
     }
 
-    public static final int AVATAR_NAME_FIELD_NUMBER = 9;
+    public static final int AVATAR_NAME_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object avatarName_ = "";
     /**
-     * <code>string avatar_name = 9;</code>
+     * <code>string avatar_name = 10;</code>
      * @return The avatarName.
      */
     @java.lang.Override
@@ -112,7 +112,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
       }
     }
     /**
-     * <code>string avatar_name = 9;</code>
+     * <code>string avatar_name = 10;</code>
      * @return The bytes for avatarName.
      */
     @java.lang.Override
@@ -130,10 +130,10 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
       }
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 5;
+    public static final int AVATAR_ID_FIELD_NUMBER = 8;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 5;</code>
+     * <code>uint32 avatar_id = 8;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -156,10 +156,10 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarId_ != 0) {
-        output.writeUInt32(5, avatarId_);
+        output.writeUInt32(8, avatarId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(avatarName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 9, avatarName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 10, avatarName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -167,10 +167,10 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, avatarId_);
+          .computeUInt32Size(8, avatarId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(avatarName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(9, avatarName_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, avatarName_);
       }
       return size;
     }
@@ -433,16 +433,16 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 64: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 74: {
+              } // case 64
+              case 82: {
                 avatarName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 74
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -462,7 +462,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
 
       private java.lang.Object avatarName_ = "";
       /**
-       * <code>string avatar_name = 9;</code>
+       * <code>string avatar_name = 10;</code>
        * @return The avatarName.
        */
       public java.lang.String getAvatarName() {
@@ -478,7 +478,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string avatar_name = 9;</code>
+       * <code>string avatar_name = 10;</code>
        * @return The bytes for avatarName.
        */
       public com.google.protobuf.ByteString
@@ -495,7 +495,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string avatar_name = 9;</code>
+       * <code>string avatar_name = 10;</code>
        * @param value The avatarName to set.
        * @return This builder for chaining.
        */
@@ -508,7 +508,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string avatar_name = 9;</code>
+       * <code>string avatar_name = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarName() {
@@ -518,7 +518,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string avatar_name = 9;</code>
+       * <code>string avatar_name = 10;</code>
        * @param value The bytes for avatarName to set.
        * @return This builder for chaining.
        */
@@ -534,7 +534,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 8;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -542,7 +542,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 8;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -554,7 +554,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 5;</code>
+       * <code>uint32 avatar_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -630,7 +630,7 @@ public final class AvatarRenameInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026AvatarRenameInfo.proto\":\n\020AvatarRename" +
-      "Info\022\023\n\013avatar_name\030\t \001(\t\022\021\n\tavatar_id\030\005" +
+      "Info\022\023\n\013avatar_name\030\n \001(\t\022\021\n\tavatar_id\030\010" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

@@ -31,19 +31,19 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 player_time = 10;</code>
+     * <code>uint64 player_time = 3;</code>
      * @return The playerTime.
      */
     long getPlayerTime();
 
     /**
-     * <code>uint64 server_time = 4;</code>
+     * <code>uint64 server_time = 8;</code>
      * @return The serverTime.
      */
     long getServerTime();
 
     /**
-     * <code>bool is_paused = 13;</code>
+     * <code>bool is_paused = 2;</code>
      * @return The isPaused.
      */
     boolean getIsPaused();
@@ -90,10 +90,10 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.PlayerTimeNotifyOuterClass.PlayerTimeNotify.class, emu.grasscutter.net.proto.PlayerTimeNotifyOuterClass.PlayerTimeNotify.Builder.class);
     }
 
-    public static final int PLAYER_TIME_FIELD_NUMBER = 10;
+    public static final int PLAYER_TIME_FIELD_NUMBER = 3;
     private long playerTime_ = 0L;
     /**
-     * <code>uint64 player_time = 10;</code>
+     * <code>uint64 player_time = 3;</code>
      * @return The playerTime.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
       return playerTime_;
     }
 
-    public static final int SERVER_TIME_FIELD_NUMBER = 4;
+    public static final int SERVER_TIME_FIELD_NUMBER = 8;
     private long serverTime_ = 0L;
     /**
-     * <code>uint64 server_time = 4;</code>
+     * <code>uint64 server_time = 8;</code>
      * @return The serverTime.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
       return serverTime_;
     }
 
-    public static final int IS_PAUSED_FIELD_NUMBER = 13;
+    public static final int IS_PAUSED_FIELD_NUMBER = 2;
     private boolean isPaused_ = false;
     /**
-     * <code>bool is_paused = 13;</code>
+     * <code>bool is_paused = 2;</code>
      * @return The isPaused.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (serverTime_ != 0L) {
-        output.writeUInt64(4, serverTime_);
+      if (isPaused_ != false) {
+        output.writeBool(2, isPaused_);
       }
       if (playerTime_ != 0L) {
-        output.writeUInt64(10, playerTime_);
+        output.writeUInt64(3, playerTime_);
       }
-      if (isPaused_ != false) {
-        output.writeBool(13, isPaused_);
+      if (serverTime_ != 0L) {
+        output.writeUInt64(8, serverTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (serverTime_ != 0L) {
+      if (isPaused_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, serverTime_);
+          .computeBoolSize(2, isPaused_);
       }
       if (playerTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(10, playerTime_);
+          .computeUInt64Size(3, playerTime_);
       }
-      if (isPaused_ != false) {
+      if (serverTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isPaused_);
+          .computeUInt64Size(8, serverTime_);
       }
       return size;
     }
@@ -435,21 +435,21 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 32: {
-                serverTime_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 80: {
-                playerTime_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 80
-              case 104: {
+              case 16: {
                 isPaused_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 16
+              case 24: {
+                playerTime_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
+              case 64: {
+                serverTime_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -469,7 +469,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
 
       private long playerTime_ ;
       /**
-       * <code>uint64 player_time = 10;</code>
+       * <code>uint64 player_time = 3;</code>
        * @return The playerTime.
        */
       @java.lang.Override
@@ -477,7 +477,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
         return playerTime_;
       }
       /**
-       * <code>uint64 player_time = 10;</code>
+       * <code>uint64 player_time = 3;</code>
        * @param value The playerTime to set.
        * @return This builder for chaining.
        */
@@ -489,7 +489,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 player_time = 10;</code>
+       * <code>uint64 player_time = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerTime() {
@@ -501,7 +501,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
 
       private long serverTime_ ;
       /**
-       * <code>uint64 server_time = 4;</code>
+       * <code>uint64 server_time = 8;</code>
        * @return The serverTime.
        */
       @java.lang.Override
@@ -509,7 +509,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
         return serverTime_;
       }
       /**
-       * <code>uint64 server_time = 4;</code>
+       * <code>uint64 server_time = 8;</code>
        * @param value The serverTime to set.
        * @return This builder for chaining.
        */
@@ -521,7 +521,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 server_time = 4;</code>
+       * <code>uint64 server_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearServerTime() {
@@ -533,7 +533,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
 
       private boolean isPaused_ ;
       /**
-       * <code>bool is_paused = 13;</code>
+       * <code>bool is_paused = 2;</code>
        * @return The isPaused.
        */
       @java.lang.Override
@@ -541,7 +541,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
         return isPaused_;
       }
       /**
-       * <code>bool is_paused = 13;</code>
+       * <code>bool is_paused = 2;</code>
        * @param value The isPaused to set.
        * @return This builder for chaining.
        */
@@ -553,7 +553,7 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool is_paused = 13;</code>
+       * <code>bool is_paused = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPaused() {
@@ -629,8 +629,8 @@ public final class PlayerTimeNotifyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026PlayerTimeNotify.proto\"O\n\020PlayerTimeNo" +
-      "tify\022\023\n\013player_time\030\n \001(\004\022\023\n\013server_time" +
-      "\030\004 \001(\004\022\021\n\tis_paused\030\r \001(\010B\033\n\031emu.grasscu" +
+      "tify\022\023\n\013player_time\030\003 \001(\004\022\023\n\013server_time" +
+      "\030\010 \001(\004\022\021\n\tis_paused\030\002 \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

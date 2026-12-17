@@ -31,41 +31,41 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getBGKNOBGMOIPList();
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getBGKNOBGMOIP(int index);
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     int getBGKNOBGMOIPCount();
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getBGKNOBGMOIPOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getBGKNOBGMOIPOrBuilder(
         int index);
 
     /**
-     * <code>.FriendBrief _friend_brief = 1;</code>
+     * <code>.FriendBrief _friend_brief = 11;</code>
      * @return Whether the friendBrief field is set.
      */
     boolean hasFriendBrief();
     /**
-     * <code>.FriendBrief _friend_brief = 1;</code>
+     * <code>.FriendBrief _friend_brief = 11;</code>
      * @return The friendBrief.
      */
     emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief getFriendBrief();
     /**
-     * <code>.FriendBrief _friend_brief = 1;</code>
+     * <code>.FriendBrief _friend_brief = 11;</code>
      */
     emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getFriendBriefOrBuilder();
 
@@ -88,24 +88,24 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
     boolean getJDOMINLKBJH();
 
     /**
-     * <code>uint32 score = 5;</code>
+     * <code>uint32 score = 6;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>.NBKIIACAEDE type = 8;</code>
+     * <code>.NBKIIACAEDE type = 13;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>.NBKIIACAEDE type = 8;</code>
+     * <code>.NBKIIACAEDE type = 13;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.NBKIIACAEDEOuterClass.NBKIIACAEDE getType();
@@ -155,18 +155,18 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int BGKNOBGMOIP_FIELD_NUMBER = 15;
+    public static final int BGKNOBGMOIP_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> bGKNOBGMOIP_;
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getBGKNOBGMOIPList() {
       return bGKNOBGMOIP_;
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -174,21 +174,21 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       return bGKNOBGMOIP_;
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     @java.lang.Override
     public int getBGKNOBGMOIPCount() {
       return bGKNOBGMOIP_.size();
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getBGKNOBGMOIP(int index) {
       return bGKNOBGMOIP_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getBGKNOBGMOIPOrBuilder(
@@ -196,10 +196,10 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       return bGKNOBGMOIP_.get(index);
     }
 
-    public static final int _FRIEND_BRIEF_FIELD_NUMBER = 1;
+    public static final int _FRIEND_BRIEF_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief FriendBrief_;
     /**
-     * <code>.FriendBrief _friend_brief = 1;</code>
+     * <code>.FriendBrief _friend_brief = 11;</code>
      * @return Whether the friendBrief field is set.
      */
     @java.lang.Override
@@ -207,7 +207,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.FriendBrief _friend_brief = 1;</code>
+     * <code>.FriendBrief _friend_brief = 11;</code>
      * @return The friendBrief.
      */
     @java.lang.Override
@@ -215,7 +215,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       return FriendBrief_ == null ? emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.getDefaultInstance() : FriendBrief_;
     }
     /**
-     * <code>.FriendBrief _friend_brief = 1;</code>
+     * <code>.FriendBrief _friend_brief = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getFriendBriefOrBuilder() {
@@ -255,10 +255,10 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       return jDOMINLKBJH_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 5;
+    public static final int SCORE_FIELD_NUMBER = 6;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 5;</code>
+     * <code>uint32 score = 6;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -266,10 +266,10 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       return score_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 14;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -277,17 +277,17 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       return levelId_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 8;
+    public static final int TYPE_FIELD_NUMBER = 13;
     private int type_ = 0;
     /**
-     * <code>.NBKIIACAEDE type = 8;</code>
+     * <code>.NBKIIACAEDE type = 13;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>.NBKIIACAEDE type = 8;</code>
+     * <code>.NBKIIACAEDE type = 13;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.NBKIIACAEDEOuterClass.NBKIIACAEDE getType() {
@@ -309,20 +309,20 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getFriendBrief());
+      for (int i = 0; i < bGKNOBGMOIP_.size(); i++) {
+        output.writeMessage(3, bGKNOBGMOIP_.get(i));
       }
       if (score_ != 0) {
-        output.writeUInt32(5, score_);
+        output.writeUInt32(6, score_);
       }
-      if (type_ != emu.grasscutter.net.proto.NBKIIACAEDEOuterClass.NBKIIACAEDE.NBKIIACAEDE_NONE.getNumber()) {
-        output.writeEnum(8, type_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(11, getFriendBrief());
       }
       if (levelId_ != 0) {
-        output.writeUInt32(14, levelId_);
+        output.writeUInt32(12, levelId_);
       }
-      for (int i = 0; i < bGKNOBGMOIP_.size(); i++) {
-        output.writeMessage(15, bGKNOBGMOIP_.get(i));
+      if (type_ != emu.grasscutter.net.proto.NBKIIACAEDEOuterClass.NBKIIACAEDE.NBKIIACAEDE_NONE.getNumber()) {
+        output.writeEnum(13, type_);
       }
       if (aAPHBOOLCJJ_ != false) {
         output.writeBool(20001, aAPHBOOLCJJ_);
@@ -337,22 +337,6 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getFriendBrief());
-      }
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, score_);
-      }
-      if (type_ != emu.grasscutter.net.proto.NBKIIACAEDEOuterClass.NBKIIACAEDE.NBKIIACAEDE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(8, type_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, levelId_);
-      }
 
           {
             final int count = bGKNOBGMOIP_.size();
@@ -362,6 +346,22 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
             }
             size += 1 * count;
           }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, score_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getFriendBrief());
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, levelId_);
+      }
+      if (type_ != emu.grasscutter.net.proto.NBKIIACAEDEOuterClass.NBKIIACAEDE.NBKIIACAEDE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(13, type_);
+      }
       if (aAPHBOOLCJJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(20001, aAPHBOOLCJJ_);
@@ -763,29 +763,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetFriendBriefFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 40: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 40
-              case 64: {
-                type_ = input.readEnum();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 64
-              case 112: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 112
-              case 122: {
+              case 26: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -797,7 +775,29 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
                   bGKNOBGMOIPBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 26
+              case 48: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 90: {
+                input.readMessage(
+                    internalGetFriendBriefFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 90
+              case 96: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 96
+              case 104: {
+                type_ = input.readEnum();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 104
               case 160008: {
                 aAPHBOOLCJJ_ = input.readBool();
                 bitField0_ |= 0x00000004;
@@ -843,7 +843,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> bGKNOBGMOIPBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getBGKNOBGMOIPList() {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -853,7 +853,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public int getBGKNOBGMOIPCount() {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -863,7 +863,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getBGKNOBGMOIP(int index) {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -873,7 +873,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder setBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -888,7 +888,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder setBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -902,7 +902,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder addBGKNOBGMOIP(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -916,7 +916,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder addBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -931,7 +931,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder addBGKNOBGMOIP(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -945,7 +945,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder addBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -959,7 +959,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder addAllBGKNOBGMOIP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -974,7 +974,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder clearBGKNOBGMOIP() {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -987,7 +987,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public Builder removeBGKNOBGMOIP(int index) {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -1000,14 +1000,14 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getBGKNOBGMOIPBuilder(
           int index) {
         return internalGetBGKNOBGMOIPFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getBGKNOBGMOIPOrBuilder(
           int index) {
@@ -1017,7 +1017,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getBGKNOBGMOIPOrBuilderList() {
@@ -1028,14 +1028,14 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addBGKNOBGMOIPBuilder() {
         return internalGetBGKNOBGMOIPFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addBGKNOBGMOIPBuilder(
           int index) {
@@ -1043,7 +1043,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 15;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getBGKNOBGMOIPBuilderList() {
@@ -1068,14 +1068,14 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> FriendBriefBuilder_;
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        * @return Whether the friendBrief field is set.
        */
       public boolean hasFriendBrief() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        * @return The friendBrief.
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief getFriendBrief() {
@@ -1086,7 +1086,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        */
       public Builder setFriendBrief(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief value) {
         if (FriendBriefBuilder_ == null) {
@@ -1100,7 +1100,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        */
       public Builder setFriendBrief(
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder builderForValue) {
@@ -1114,7 +1114,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        */
       public Builder mergeFriendBrief(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief value) {
         if (FriendBriefBuilder_ == null) {
@@ -1135,7 +1135,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        */
       public Builder clearFriendBrief() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1148,7 +1148,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder getFriendBriefBuilder() {
         bitField0_ |= 0x00000002;
@@ -1156,7 +1156,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return internalGetFriendBriefFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getFriendBriefOrBuilder() {
         if (FriendBriefBuilder_ != null) {
@@ -1167,7 +1167,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.FriendBrief _friend_brief = 1;</code>
+       * <code>.FriendBrief _friend_brief = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> 
@@ -1281,7 +1281,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int score_ ;
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 6;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -1289,7 +1289,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return score_;
       }
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 6;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -1301,7 +1301,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -1313,7 +1313,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1321,7 +1321,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 12;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1333,7 +1333,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1345,14 +1345,14 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int type_ = 0;
       /**
-       * <code>.NBKIIACAEDE type = 8;</code>
+       * <code>.NBKIIACAEDE type = 13;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>.NBKIIACAEDE type = 8;</code>
+       * <code>.NBKIIACAEDE type = 13;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
@@ -1363,7 +1363,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.NBKIIACAEDE type = 8;</code>
+       * <code>.NBKIIACAEDE type = 13;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -1372,7 +1372,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return result == null ? emu.grasscutter.net.proto.NBKIIACAEDEOuterClass.NBKIIACAEDE.UNRECOGNIZED : result;
       }
       /**
-       * <code>.NBKIIACAEDE type = 8;</code>
+       * <code>.NBKIIACAEDE type = 13;</code>
        * @param value The type to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1385,7 +1385,7 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.NBKIIACAEDE type = 8;</code>
+       * <code>.NBKIIACAEDE type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -1463,11 +1463,11 @@ public final class AdShootingSettleInfo extends com.google.protobuf.GeneratedFil
       "\n\033_AdShootingSettleInfo.proto\032\021FriendBri" +
       "ef.proto\032\021NBKIIACAEDE.proto\032\020Uint32Pair." +
       "proto\"\340\001\n\025_AdShootingSettleInfo\022 \n\013BGKNO" +
-      "BGMOIP\030\017 \003(\0132\013.Uint32Pair\022#\n\r_friend_bri" +
-      "ef\030\001 \001(\0132\014.FriendBrief\022\025\n\013AAPHBOOLCJJ\030\241\234" +
+      "BGMOIP\030\003 \003(\0132\013.Uint32Pair\022#\n\r_friend_bri" +
+      "ef\030\013 \001(\0132\014.FriendBrief\022\025\n\013AAPHBOOLCJJ\030\241\234" +
       "\001 \001(\010\022\025\n\013AIMJHJLEPEM\030\242\234\001 \001(\010\022\025\n\013JDOMINLK" +
-      "BJH\030\243\234\001 \001(\010\022\r\n\005score\030\005 \001(\r\022\020\n\010level_id\030\016" +
-      " \001(\r\022\032\n\004type\030\010 \001(\0162\014.NBKIIACAEDEB\033\n\031emu." +
+      "BJH\030\243\234\001 \001(\010\022\r\n\005score\030\006 \001(\r\022\020\n\010level_id\030\014" +
+      " \001(\r\022\032\n\004type\030\r \001(\0162\014.NBKIIACAEDEB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

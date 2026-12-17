@@ -43,31 +43,31 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
     com.google.protobuf.ByteString getMCCPJDKDNMJ();
 
     /**
-     * <code>uint32 _cur_fps = 2;</code>
+     * <code>uint32 _cur_fps = 15;</code>
      * @return The curFps.
      */
     int getCurFps();
 
     /**
-     * <code>uint32 seq = 14;</code>
+     * <code>uint32 seq = 12;</code>
      * @return The seq.
      */
     int getSeq();
 
     /**
-     * <code>uint64 memory_usage = 1;</code>
+     * <code>uint64 memory_usage = 9;</code>
      * @return The memoryUsage.
      */
     long getMemoryUsage();
 
     /**
-     * <code>double total_tick_time = 5;</code>
+     * <code>double total_tick_time = 10;</code>
      * @return The totalTickTime.
      */
     double getTotalTickTime();
 
     /**
-     * <code>float ue_time = 10;</code>
+     * <code>float ue_time = 5;</code>
      * @return The ueTime.
      */
     float getUeTime();
@@ -144,10 +144,10 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return mCCPJDKDNMJ_;
     }
 
-    public static final int _CUR_FPS_FIELD_NUMBER = 2;
+    public static final int _CUR_FPS_FIELD_NUMBER = 15;
     private int CurFps_ = 0;
     /**
-     * <code>uint32 _cur_fps = 2;</code>
+     * <code>uint32 _cur_fps = 15;</code>
      * @return The curFps.
      */
     @java.lang.Override
@@ -155,10 +155,10 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return CurFps_;
     }
 
-    public static final int SEQ_FIELD_NUMBER = 14;
+    public static final int SEQ_FIELD_NUMBER = 12;
     private int seq_ = 0;
     /**
-     * <code>uint32 seq = 14;</code>
+     * <code>uint32 seq = 12;</code>
      * @return The seq.
      */
     @java.lang.Override
@@ -166,10 +166,10 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return seq_;
     }
 
-    public static final int MEMORY_USAGE_FIELD_NUMBER = 1;
+    public static final int MEMORY_USAGE_FIELD_NUMBER = 9;
     private long memoryUsage_ = 0L;
     /**
-     * <code>uint64 memory_usage = 1;</code>
+     * <code>uint64 memory_usage = 9;</code>
      * @return The memoryUsage.
      */
     @java.lang.Override
@@ -177,10 +177,10 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return memoryUsage_;
     }
 
-    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 5;
+    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 10;
     private double totalTickTime_ = 0D;
     /**
-     * <code>double total_tick_time = 5;</code>
+     * <code>double total_tick_time = 10;</code>
      * @return The totalTickTime.
      */
     @java.lang.Override
@@ -188,10 +188,10 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return totalTickTime_;
     }
 
-    public static final int UE_TIME_FIELD_NUMBER = 10;
+    public static final int UE_TIME_FIELD_NUMBER = 5;
     private float ueTime_ = 0F;
     /**
-     * <code>float ue_time = 10;</code>
+     * <code>float ue_time = 5;</code>
      * @return The ueTime.
      */
     @java.lang.Override
@@ -224,23 +224,23 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (memoryUsage_ != 0L) {
-        output.writeUInt64(1, memoryUsage_);
+      if (java.lang.Float.floatToRawIntBits(ueTime_) != 0) {
+        output.writeFloat(5, ueTime_);
       }
-      if (CurFps_ != 0) {
-        output.writeUInt32(2, CurFps_);
+      if (memoryUsage_ != 0L) {
+        output.writeUInt64(9, memoryUsage_);
       }
       if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
-        output.writeDouble(5, totalTickTime_);
+        output.writeDouble(10, totalTickTime_);
       }
-      if (java.lang.Float.floatToRawIntBits(ueTime_) != 0) {
-        output.writeFloat(10, ueTime_);
+      if (seq_ != 0) {
+        output.writeUInt32(12, seq_);
       }
       if (clientTime_ != 0) {
         output.writeUInt32(13, clientTime_);
       }
-      if (seq_ != 0) {
-        output.writeUInt32(14, seq_);
+      if (CurFps_ != 0) {
+        output.writeUInt32(15, CurFps_);
       }
       if (!bLOPFLFBDAE_.isEmpty()) {
         output.writeBytes(20000, bLOPFLFBDAE_);
@@ -252,29 +252,29 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (java.lang.Float.floatToRawIntBits(ueTime_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(5, ueTime_);
+      }
       if (memoryUsage_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, memoryUsage_);
-      }
-      if (CurFps_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, CurFps_);
+          .computeUInt64Size(9, memoryUsage_);
       }
       if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(5, totalTickTime_);
+          .computeDoubleSize(10, totalTickTime_);
       }
-      if (java.lang.Float.floatToRawIntBits(ueTime_) != 0) {
+      if (seq_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(10, ueTime_);
+          .computeUInt32Size(12, seq_);
       }
       if (clientTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, clientTime_);
       }
-      if (seq_ != 0) {
+      if (CurFps_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, seq_);
+          .computeUInt32Size(15, CurFps_);
       }
       if (!bLOPFLFBDAE_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
@@ -614,36 +614,36 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                memoryUsage_ = input.readUInt64();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 16: {
-                CurFps_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 41: {
-                totalTickTime_ = input.readDouble();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 41
-              case 85: {
+              case 45: {
                 ueTime_ = input.readFloat();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 85
+              } // case 45
+              case 72: {
+                memoryUsage_ = input.readUInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
+              case 81: {
+                totalTickTime_ = input.readDouble();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 81
+              case 96: {
+                seq_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 96
               case 104: {
                 clientTime_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 104
-              case 112: {
-                seq_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              case 120: {
+                CurFps_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 120
               case 160002: {
                 bLOPFLFBDAE_ = input.readBytes();
                 bitField0_ |= 0x00000001;
@@ -737,7 +737,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
 
       private int CurFps_ ;
       /**
-       * <code>uint32 _cur_fps = 2;</code>
+       * <code>uint32 _cur_fps = 15;</code>
        * @return The curFps.
        */
       @java.lang.Override
@@ -745,7 +745,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return CurFps_;
       }
       /**
-       * <code>uint32 _cur_fps = 2;</code>
+       * <code>uint32 _cur_fps = 15;</code>
        * @param value The curFps to set.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _cur_fps = 2;</code>
+       * <code>uint32 _cur_fps = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurFps() {
@@ -769,7 +769,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
 
       private int seq_ ;
       /**
-       * <code>uint32 seq = 14;</code>
+       * <code>uint32 seq = 12;</code>
        * @return The seq.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return seq_;
       }
       /**
-       * <code>uint32 seq = 14;</code>
+       * <code>uint32 seq = 12;</code>
        * @param value The seq to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 seq = 14;</code>
+       * <code>uint32 seq = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearSeq() {
@@ -801,7 +801,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
 
       private long memoryUsage_ ;
       /**
-       * <code>uint64 memory_usage = 1;</code>
+       * <code>uint64 memory_usage = 9;</code>
        * @return The memoryUsage.
        */
       @java.lang.Override
@@ -809,7 +809,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return memoryUsage_;
       }
       /**
-       * <code>uint64 memory_usage = 1;</code>
+       * <code>uint64 memory_usage = 9;</code>
        * @param value The memoryUsage to set.
        * @return This builder for chaining.
        */
@@ -821,7 +821,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint64 memory_usage = 1;</code>
+       * <code>uint64 memory_usage = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMemoryUsage() {
@@ -833,7 +833,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
 
       private double totalTickTime_ ;
       /**
-       * <code>double total_tick_time = 5;</code>
+       * <code>double total_tick_time = 10;</code>
        * @return The totalTickTime.
        */
       @java.lang.Override
@@ -841,7 +841,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return totalTickTime_;
       }
       /**
-       * <code>double total_tick_time = 5;</code>
+       * <code>double total_tick_time = 10;</code>
        * @param value The totalTickTime to set.
        * @return This builder for chaining.
        */
@@ -853,7 +853,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>double total_tick_time = 5;</code>
+       * <code>double total_tick_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalTickTime() {
@@ -865,7 +865,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
 
       private float ueTime_ ;
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @return The ueTime.
        */
       @java.lang.Override
@@ -873,7 +873,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return ueTime_;
       }
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @param value The ueTime to set.
        * @return This builder for chaining.
        */
@@ -885,7 +885,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUeTime() {
@@ -994,9 +994,9 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\rPingReq.proto\"\253\001\n\007PingReq\022\025\n\013BLOPFLFBD" +
       "AE\030\240\234\001 \001(\014\022\025\n\013MCCPJDKDNMJ\030\241\234\001 \001(\014\022\020\n\010_cu" +
-      "r_fps\030\002 \001(\r\022\013\n\003seq\030\016 \001(\r\022\024\n\014memory_usage" +
-      "\030\001 \001(\004\022\027\n\017total_tick_time\030\005 \001(\001\022\017\n\007ue_ti" +
-      "me\030\n \001(\002\022\023\n\013client_time\030\r \001(\rB\033\n\031emu.gra" +
+      "r_fps\030\017 \001(\r\022\013\n\003seq\030\014 \001(\r\022\024\n\014memory_usage" +
+      "\030\t \001(\004\022\027\n\017total_tick_time\030\n \001(\001\022\017\n\007ue_ti" +
+      "me\030\005 \001(\002\022\023\n\013client_time\030\r \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -43,7 +43,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
     int getDBMMFDFAHHL();
 
     /**
-     * <code>uint32 _cur_round_num = 2;</code>
+     * <code>uint32 _cur_round_num = 8;</code>
      * @return The curRoundNum.
      */
     int getCurRoundNum();
@@ -61,7 +61,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
     int getBMOMAEIJNKG();
 
     /**
-     * <code>bool _is_infinite = 9;</code>
+     * <code>bool _is_infinite = 5;</code>
      * @return The isInfinite.
      */
     boolean getIsInfinite();
@@ -136,10 +136,10 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
       return dBMMFDFAHHL_;
     }
 
-    public static final int _CUR_ROUND_NUM_FIELD_NUMBER = 2;
+    public static final int _CUR_ROUND_NUM_FIELD_NUMBER = 8;
     private int CurRoundNum_ = 0;
     /**
-     * <code>uint32 _cur_round_num = 2;</code>
+     * <code>uint32 _cur_round_num = 8;</code>
      * @return The curRoundNum.
      */
     @java.lang.Override
@@ -169,10 +169,10 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
       return bMOMAEIJNKG_;
     }
 
-    public static final int _IS_INFINITE_FIELD_NUMBER = 9;
+    public static final int _IS_INFINITE_FIELD_NUMBER = 5;
     private boolean IsInfinite_ = false;
     /**
-     * <code>bool _is_infinite = 9;</code>
+     * <code>bool _is_infinite = 5;</code>
      * @return The isInfinite.
      */
     @java.lang.Override
@@ -205,11 +205,11 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (CurRoundNum_ != 0) {
-        output.writeUInt32(2, CurRoundNum_);
-      }
       if (IsInfinite_ != false) {
-        output.writeBool(9, IsInfinite_);
+        output.writeBool(5, IsInfinite_);
+      }
+      if (CurRoundNum_ != 0) {
+        output.writeUInt32(8, CurRoundNum_);
       }
       if (nOMLLIOOACN_ != 0) {
         output.writeUInt32(20000, nOMLLIOOACN_);
@@ -230,13 +230,13 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (CurRoundNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, CurRoundNum_);
-      }
       if (IsInfinite_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, IsInfinite_);
+          .computeBoolSize(5, IsInfinite_);
+      }
+      if (CurRoundNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, CurRoundNum_);
       }
       if (nOMLLIOOACN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -573,16 +573,16 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
-                CurRoundNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 72: {
+              case 40: {
                 IsInfinite_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 72
+              } // case 40
+              case 64: {
+                CurRoundNum_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
               case 160000: {
                 nOMLLIOOACN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -691,7 +691,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
 
       private int CurRoundNum_ ;
       /**
-       * <code>uint32 _cur_round_num = 2;</code>
+       * <code>uint32 _cur_round_num = 8;</code>
        * @return The curRoundNum.
        */
       @java.lang.Override
@@ -699,7 +699,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
         return CurRoundNum_;
       }
       /**
-       * <code>uint32 _cur_round_num = 2;</code>
+       * <code>uint32 _cur_round_num = 8;</code>
        * @param value The curRoundNum to set.
        * @return This builder for chaining.
        */
@@ -711,7 +711,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 _cur_round_num = 2;</code>
+       * <code>uint32 _cur_round_num = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurRoundNum() {
@@ -787,7 +787,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
 
       private boolean IsInfinite_ ;
       /**
-       * <code>bool _is_infinite = 9;</code>
+       * <code>bool _is_infinite = 5;</code>
        * @return The isInfinite.
        */
       @java.lang.Override
@@ -795,7 +795,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
         return IsInfinite_;
       }
       /**
-       * <code>bool _is_infinite = 9;</code>
+       * <code>bool _is_infinite = 5;</code>
        * @param value The isInfinite to set.
        * @return This builder for chaining.
        */
@@ -807,7 +807,7 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool _is_infinite = 9;</code>
+       * <code>bool _is_infinite = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsInfinite() {
@@ -917,9 +917,9 @@ public final class MonsterChessV2CombatDetail extends com.google.protobuf.Genera
       "\n!_MonsterChessV2CombatDetail.proto\"\276\001\n\033" +
       "_MonsterChessV2CombatDetail\022\025\n\013NOMLLIOOA" +
       "CN\030\240\234\001 \001(\r\022\025\n\013DBMMFDFAHHL\030\241\234\001 \001(\r\022\026\n\016_cu" +
-      "r_round_num\030\002 \001(\r\022\025\n\013MBCDJGNPNIL\030\242\234\001 \001(\r" +
+      "r_round_num\030\010 \001(\r\022\025\n\013MBCDJGNPNIL\030\242\234\001 \001(\r" +
       "\022\025\n\013BMOMAEIJNKG\030\243\234\001 \001(\r\022\024\n\014_is_infinite\030" +
-      "\t \001(\010\022\025\n\013HOBDHKJKLEG\030\244\234\001 \001(\rB\033\n\031emu.gras" +
+      "\005 \001(\010\022\025\n\013HOBDHKJKLEG\030\244\234\001 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

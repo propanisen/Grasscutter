@@ -31,58 +31,58 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CDHMHGIAMGM basic_info = 502;</code>
+     * <code>.CDHMHGIAMGM basic_info = 20000;</code>
      * @return Whether the basicInfo field is set.
      */
     boolean hasBasicInfo();
     /**
-     * <code>.CDHMHGIAMGM basic_info = 502;</code>
+     * <code>.CDHMHGIAMGM basic_info = 20000;</code>
      * @return The basicInfo.
      */
     emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM getBasicInfo();
     /**
-     * <code>.CDHMHGIAMGM basic_info = 502;</code>
+     * <code>.CDHMHGIAMGM basic_info = 20000;</code>
      */
     emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGMOrBuilder getBasicInfoOrBuilder();
 
     /**
-     * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+     * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
      * @return Whether the bPNOIGGADDH field is set.
      */
     boolean hasBPNOIGGADDH();
     /**
-     * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+     * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
      * @return The bPNOIGGADDH.
      */
     emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ getBPNOIGGADDH();
     /**
-     * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+     * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
      */
     emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJOrBuilder getBPNOIGGADDHOrBuilder();
 
     /**
-     * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+     * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
      * @return Whether the iEOFCILLNLM field is set.
      */
     boolean hasIEOFCILLNLM();
     /**
-     * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+     * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
      * @return The iEOFCILLNLM.
      */
     emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL getIEOFCILLNLM();
     /**
-     * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+     * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
      */
     emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAALOrBuilder getIEOFCILLNLMOrBuilder();
 
     /**
-     * <code>uint32 DNCJDAOOGHF = 501;</code>
+     * <code>uint32 DNCJDAOOGHF = 20003;</code>
      * @return The dNCJDAOOGHF.
      */
     int getDNCJDAOOGHF();
 
     /**
-     * <code>uint32 data_version = 505;</code>
+     * <code>uint32 data_version = 20004;</code>
      * @return The dataVersion.
      */
     int getDataVersion();
@@ -130,10 +130,10 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int BASIC_INFO_FIELD_NUMBER = 502;
+    public static final int BASIC_INFO_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM basicInfo_;
     /**
-     * <code>.CDHMHGIAMGM basic_info = 502;</code>
+     * <code>.CDHMHGIAMGM basic_info = 20000;</code>
      * @return Whether the basicInfo field is set.
      */
     @java.lang.Override
@@ -141,7 +141,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.CDHMHGIAMGM basic_info = 502;</code>
+     * <code>.CDHMHGIAMGM basic_info = 20000;</code>
      * @return The basicInfo.
      */
     @java.lang.Override
@@ -149,17 +149,17 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       return basicInfo_ == null ? emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM.getDefaultInstance() : basicInfo_;
     }
     /**
-     * <code>.CDHMHGIAMGM basic_info = 502;</code>
+     * <code>.CDHMHGIAMGM basic_info = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGMOrBuilder getBasicInfoOrBuilder() {
       return basicInfo_ == null ? emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM.getDefaultInstance() : basicInfo_;
     }
 
-    public static final int BPNOIGGADDH_FIELD_NUMBER = 503;
+    public static final int BPNOIGGADDH_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ bPNOIGGADDH_;
     /**
-     * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+     * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
      * @return Whether the bPNOIGGADDH field is set.
      */
     @java.lang.Override
@@ -167,7 +167,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+     * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
      * @return The bPNOIGGADDH.
      */
     @java.lang.Override
@@ -175,17 +175,17 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       return bPNOIGGADDH_ == null ? emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ.getDefaultInstance() : bPNOIGGADDH_;
     }
     /**
-     * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+     * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJOrBuilder getBPNOIGGADDHOrBuilder() {
       return bPNOIGGADDH_ == null ? emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ.getDefaultInstance() : bPNOIGGADDH_;
     }
 
-    public static final int IEOFCILLNLM_FIELD_NUMBER = 504;
+    public static final int IEOFCILLNLM_FIELD_NUMBER = 20002;
     private emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL iEOFCILLNLM_;
     /**
-     * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+     * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
      * @return Whether the iEOFCILLNLM field is set.
      */
     @java.lang.Override
@@ -193,7 +193,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+     * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
      * @return The iEOFCILLNLM.
      */
     @java.lang.Override
@@ -201,17 +201,17 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       return iEOFCILLNLM_ == null ? emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL.getDefaultInstance() : iEOFCILLNLM_;
     }
     /**
-     * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+     * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAALOrBuilder getIEOFCILLNLMOrBuilder() {
       return iEOFCILLNLM_ == null ? emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL.getDefaultInstance() : iEOFCILLNLM_;
     }
 
-    public static final int DNCJDAOOGHF_FIELD_NUMBER = 501;
+    public static final int DNCJDAOOGHF_FIELD_NUMBER = 20003;
     private int dNCJDAOOGHF_ = 0;
     /**
-     * <code>uint32 DNCJDAOOGHF = 501;</code>
+     * <code>uint32 DNCJDAOOGHF = 20003;</code>
      * @return The dNCJDAOOGHF.
      */
     @java.lang.Override
@@ -219,10 +219,10 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       return dNCJDAOOGHF_;
     }
 
-    public static final int DATA_VERSION_FIELD_NUMBER = 505;
+    public static final int DATA_VERSION_FIELD_NUMBER = 20004;
     private int dataVersion_ = 0;
     /**
-     * <code>uint32 data_version = 505;</code>
+     * <code>uint32 data_version = 20004;</code>
      * @return The dataVersion.
      */
     @java.lang.Override
@@ -244,44 +244,44 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (dNCJDAOOGHF_ != 0) {
-        output.writeUInt32(501, dNCJDAOOGHF_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(502, getBasicInfo());
+        output.writeMessage(20000, getBasicInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(503, getBPNOIGGADDH());
+        output.writeMessage(20001, getBPNOIGGADDH());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(504, getIEOFCILLNLM());
+        output.writeMessage(20002, getIEOFCILLNLM());
+      }
+      if (dNCJDAOOGHF_ != 0) {
+        output.writeUInt32(20003, dNCJDAOOGHF_);
       }
       if (dataVersion_ != 0) {
-        output.writeUInt32(505, dataVersion_);
+        output.writeUInt32(20004, dataVersion_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (dNCJDAOOGHF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(501, dNCJDAOOGHF_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(502, getBasicInfo());
+          .computeMessageSize(20000, getBasicInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(503, getBPNOIGGADDH());
+          .computeMessageSize(20001, getBPNOIGGADDH());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(504, getIEOFCILLNLM());
+          .computeMessageSize(20002, getIEOFCILLNLM());
+      }
+      if (dNCJDAOOGHF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, dNCJDAOOGHF_);
       }
       if (dataVersion_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(505, dataVersion_);
+          .computeUInt32Size(20004, dataVersion_);
       }
       return size;
     }
@@ -621,37 +621,37 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 4008: {
-                dNCJDAOOGHF_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 4008
-              case 4018: {
+              case 160002: {
                 input.readMessage(
                     internalGetBasicInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 4018
-              case 4026: {
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetBPNOIGGADDHFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 4026
-              case 4034: {
+              } // case 160010
+              case 160018: {
                 input.readMessage(
                     internalGetIEOFCILLNLMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 4034
-              case 4040: {
+              } // case 160018
+              case 160024: {
+                dNCJDAOOGHF_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
                 dataVersion_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 4040
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -673,14 +673,14 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM, emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM.Builder, emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGMOrBuilder> basicInfoBuilder_;
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        * @return Whether the basicInfo field is set.
        */
       public boolean hasBasicInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        * @return The basicInfo.
        */
       public emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM getBasicInfo() {
@@ -691,7 +691,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        */
       public Builder setBasicInfo(emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM value) {
         if (basicInfoBuilder_ == null) {
@@ -705,7 +705,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        */
       public Builder setBasicInfo(
           emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM.Builder builderForValue) {
@@ -719,7 +719,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        */
       public Builder mergeBasicInfo(emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM value) {
         if (basicInfoBuilder_ == null) {
@@ -740,7 +740,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        */
       public Builder clearBasicInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -753,7 +753,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        */
       public emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM.Builder getBasicInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -761,7 +761,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetBasicInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        */
       public emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGMOrBuilder getBasicInfoOrBuilder() {
         if (basicInfoBuilder_ != null) {
@@ -772,7 +772,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.CDHMHGIAMGM basic_info = 502;</code>
+       * <code>.CDHMHGIAMGM basic_info = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM, emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGM.Builder, emu.grasscutter.net.proto.CDHMHGIAMGMOuterClass.CDHMHGIAMGMOrBuilder> 
@@ -792,14 +792,14 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ, emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ.Builder, emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJOrBuilder> bPNOIGGADDHBuilder_;
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        * @return Whether the bPNOIGGADDH field is set.
        */
       public boolean hasBPNOIGGADDH() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        * @return The bPNOIGGADDH.
        */
       public emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ getBPNOIGGADDH() {
@@ -810,7 +810,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        */
       public Builder setBPNOIGGADDH(emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ value) {
         if (bPNOIGGADDHBuilder_ == null) {
@@ -824,7 +824,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        */
       public Builder setBPNOIGGADDH(
           emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ.Builder builderForValue) {
@@ -838,7 +838,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        */
       public Builder mergeBPNOIGGADDH(emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ value) {
         if (bPNOIGGADDHBuilder_ == null) {
@@ -859,7 +859,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        */
       public Builder clearBPNOIGGADDH() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -872,7 +872,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        */
       public emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ.Builder getBPNOIGGADDHBuilder() {
         bitField0_ |= 0x00000002;
@@ -880,7 +880,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetBPNOIGGADDHFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        */
       public emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJOrBuilder getBPNOIGGADDHOrBuilder() {
         if (bPNOIGGADDHBuilder_ != null) {
@@ -891,7 +891,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.IGMCBGMACEJ BPNOIGGADDH = 503;</code>
+       * <code>.IGMCBGMACEJ BPNOIGGADDH = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ, emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJ.Builder, emu.grasscutter.net.proto.IGMCBGMACEJOuterClass.IGMCBGMACEJOrBuilder> 
@@ -911,14 +911,14 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL, emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL.Builder, emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAALOrBuilder> iEOFCILLNLMBuilder_;
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        * @return Whether the iEOFCILLNLM field is set.
        */
       public boolean hasIEOFCILLNLM() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        * @return The iEOFCILLNLM.
        */
       public emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL getIEOFCILLNLM() {
@@ -929,7 +929,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        */
       public Builder setIEOFCILLNLM(emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL value) {
         if (iEOFCILLNLMBuilder_ == null) {
@@ -943,7 +943,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        */
       public Builder setIEOFCILLNLM(
           emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL.Builder builderForValue) {
@@ -957,7 +957,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        */
       public Builder mergeIEOFCILLNLM(emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL value) {
         if (iEOFCILLNLMBuilder_ == null) {
@@ -978,7 +978,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        */
       public Builder clearIEOFCILLNLM() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -991,7 +991,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        */
       public emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL.Builder getIEOFCILLNLMBuilder() {
         bitField0_ |= 0x00000004;
@@ -999,7 +999,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetIEOFCILLNLMFieldBuilder().getBuilder();
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        */
       public emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAALOrBuilder getIEOFCILLNLMOrBuilder() {
         if (iEOFCILLNLMBuilder_ != null) {
@@ -1010,7 +1010,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.OFBGCMDEAAL IEOFCILLNLM = 504;</code>
+       * <code>.OFBGCMDEAAL IEOFCILLNLM = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL, emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAAL.Builder, emu.grasscutter.net.proto.OFBGCMDEAALOuterClass.OFBGCMDEAALOrBuilder> 
@@ -1028,7 +1028,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dNCJDAOOGHF_ ;
       /**
-       * <code>uint32 DNCJDAOOGHF = 501;</code>
+       * <code>uint32 DNCJDAOOGHF = 20003;</code>
        * @return The dNCJDAOOGHF.
        */
       @java.lang.Override
@@ -1036,7 +1036,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return dNCJDAOOGHF_;
       }
       /**
-       * <code>uint32 DNCJDAOOGHF = 501;</code>
+       * <code>uint32 DNCJDAOOGHF = 20003;</code>
        * @param value The dNCJDAOOGHF to set.
        * @return This builder for chaining.
        */
@@ -1048,7 +1048,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DNCJDAOOGHF = 501;</code>
+       * <code>uint32 DNCJDAOOGHF = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearDNCJDAOOGHF() {
@@ -1060,7 +1060,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dataVersion_ ;
       /**
-       * <code>uint32 data_version = 505;</code>
+       * <code>uint32 data_version = 20004;</code>
        * @return The dataVersion.
        */
       @java.lang.Override
@@ -1068,7 +1068,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return dataVersion_;
       }
       /**
-       * <code>uint32 data_version = 505;</code>
+       * <code>uint32 data_version = 20004;</code>
        * @param value The dataVersion to set.
        * @return This builder for chaining.
        */
@@ -1080,7 +1080,7 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 data_version = 505;</code>
+       * <code>uint32 data_version = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearDataVersion() {
@@ -1156,13 +1156,13 @@ public final class EPNIGNAFAEMOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021EPNIGNAFAEM.proto\032\021CDHMHGIAMGM.proto\032\021" +
-      "IGMCBGMACEJ.proto\032\021OFBGCMDEAAL.proto\"\245\001\n" +
-      "\013EPNIGNAFAEM\022!\n\nbasic_info\030\366\003 \001(\0132\014.CDHM" +
-      "HGIAMGM\022\"\n\013BPNOIGGADDH\030\367\003 \001(\0132\014.IGMCBGMA" +
-      "CEJ\022\"\n\013IEOFCILLNLM\030\370\003 \001(\0132\014.OFBGCMDEAAL\022" +
-      "\024\n\013DNCJDAOOGHF\030\365\003 \001(\r\022\025\n\014data_version\030\371\003" +
-      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "IGMCBGMACEJ.proto\032\021OFBGCMDEAAL.proto\"\252\001\n" +
+      "\013EPNIGNAFAEM\022\"\n\nbasic_info\030\240\234\001 \001(\0132\014.CDH" +
+      "MHGIAMGM\022#\n\013BPNOIGGADDH\030\241\234\001 \001(\0132\014.IGMCBG" +
+      "MACEJ\022#\n\013IEOFCILLNLM\030\242\234\001 \001(\0132\014.OFBGCMDEA" +
+      "AL\022\025\n\013DNCJDAOOGHF\030\243\234\001 \001(\r\022\026\n\014data_versio" +
+      "n\030\244\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

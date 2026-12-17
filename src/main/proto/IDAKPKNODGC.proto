@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message IDAKPKNODGC {
-  uint32 id = 1;
-  float cur_value = 2;
+  uint32 id = 20000;
+  float cur_value = 20001;
 }

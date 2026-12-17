@@ -31,31 +31,31 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 PAGGBIOEHOO = 13;</code>
+     * <code>uint32 PAGGBIOEHOO = 20000;</code>
      * @return The pAGGBIOEHOO.
      */
     int getPAGGBIOEHOO();
 
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>float CJFPPKKJLMK = 15;</code>
+     * <code>float CJFPPKKJLMK = 20002;</code>
      * @return The cJFPPKKJLMK.
      */
     float getCJFPPKKJLMK();
 
     /**
-     * <code>bool is_finish = 12;</code>
+     * <code>bool is_finish = 20003;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 14;</code>
+     * <code>bool is_open = 20004;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
@@ -102,10 +102,10 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NEHIBHKFNEGOuterClass.NEHIBHKFNEG.class, emu.grasscutter.net.proto.NEHIBHKFNEGOuterClass.NEHIBHKFNEG.Builder.class);
     }
 
-    public static final int PAGGBIOEHOO_FIELD_NUMBER = 13;
+    public static final int PAGGBIOEHOO_FIELD_NUMBER = 20000;
     private int pAGGBIOEHOO_ = 0;
     /**
-     * <code>uint32 PAGGBIOEHOO = 13;</code>
+     * <code>uint32 PAGGBIOEHOO = 20000;</code>
      * @return The pAGGBIOEHOO.
      */
     @java.lang.Override
@@ -113,10 +113,10 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
       return pAGGBIOEHOO_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20001;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int CJFPPKKJLMK_FIELD_NUMBER = 15;
+    public static final int CJFPPKKJLMK_FIELD_NUMBER = 20002;
     private float cJFPPKKJLMK_ = 0F;
     /**
-     * <code>float CJFPPKKJLMK = 15;</code>
+     * <code>float CJFPPKKJLMK = 20002;</code>
      * @return The cJFPPKKJLMK.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
       return cJFPPKKJLMK_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 12;
+    public static final int IS_FINISH_FIELD_NUMBER = 20003;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 12;</code>
+     * <code>bool is_finish = 20003;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 14;
+    public static final int IS_OPEN_FIELD_NUMBER = 20004;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 14;</code>
+     * <code>bool is_open = 20004;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -171,44 +171,44 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(2, levelId_);
-      }
-      if (isFinish_ != false) {
-        output.writeBool(12, isFinish_);
-      }
       if (pAGGBIOEHOO_ != 0) {
-        output.writeUInt32(13, pAGGBIOEHOO_);
+        output.writeUInt32(20000, pAGGBIOEHOO_);
       }
-      if (isOpen_ != false) {
-        output.writeBool(14, isOpen_);
+      if (levelId_ != 0) {
+        output.writeUInt32(20001, levelId_);
       }
       if (java.lang.Float.floatToRawIntBits(cJFPPKKJLMK_) != 0) {
-        output.writeFloat(15, cJFPPKKJLMK_);
+        output.writeFloat(20002, cJFPPKKJLMK_);
+      }
+      if (isFinish_ != false) {
+        output.writeBool(20003, isFinish_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(20004, isOpen_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, levelId_);
-      }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isFinish_);
-      }
       if (pAGGBIOEHOO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, pAGGBIOEHOO_);
+          .computeUInt32Size(20000, pAGGBIOEHOO_);
       }
-      if (isOpen_ != false) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isOpen_);
+          .computeUInt32Size(20001, levelId_);
       }
       if (java.lang.Float.floatToRawIntBits(cJFPPKKJLMK_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(15, cJFPPKKJLMK_);
+          .computeFloatSize(20002, cJFPPKKJLMK_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, isFinish_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, isOpen_);
       }
       return size;
     }
@@ -506,31 +506,31 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 96: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 96
-              case 104: {
+              case 160000: {
                 pAGGBIOEHOO_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
-              case 112: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000010;
+              } // case 160000
+              case 160008: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 112
-              case 125: {
+              } // case 160008
+              case 160021: {
                 cJFPPKKJLMK_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 125
+              } // case 160021
+              case 160024: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -550,7 +550,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pAGGBIOEHOO_ ;
       /**
-       * <code>uint32 PAGGBIOEHOO = 13;</code>
+       * <code>uint32 PAGGBIOEHOO = 20000;</code>
        * @return The pAGGBIOEHOO.
        */
       @java.lang.Override
@@ -558,7 +558,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return pAGGBIOEHOO_;
       }
       /**
-       * <code>uint32 PAGGBIOEHOO = 13;</code>
+       * <code>uint32 PAGGBIOEHOO = 20000;</code>
        * @param value The pAGGBIOEHOO to set.
        * @return This builder for chaining.
        */
@@ -570,7 +570,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PAGGBIOEHOO = 13;</code>
+       * <code>uint32 PAGGBIOEHOO = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPAGGBIOEHOO() {
@@ -582,7 +582,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -590,7 +590,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -602,7 +602,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -614,7 +614,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
 
       private float cJFPPKKJLMK_ ;
       /**
-       * <code>float CJFPPKKJLMK = 15;</code>
+       * <code>float CJFPPKKJLMK = 20002;</code>
        * @return The cJFPPKKJLMK.
        */
       @java.lang.Override
@@ -622,7 +622,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return cJFPPKKJLMK_;
       }
       /**
-       * <code>float CJFPPKKJLMK = 15;</code>
+       * <code>float CJFPPKKJLMK = 20002;</code>
        * @param value The cJFPPKKJLMK to set.
        * @return This builder for chaining.
        */
@@ -634,7 +634,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float CJFPPKKJLMK = 15;</code>
+       * <code>float CJFPPKKJLMK = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearCJFPPKKJLMK() {
@@ -646,7 +646,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 12;</code>
+       * <code>bool is_finish = 20003;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -654,7 +654,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 12;</code>
+       * <code>bool is_finish = 20003;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -666,7 +666,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 12;</code>
+       * <code>bool is_finish = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -678,7 +678,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 14;</code>
+       * <code>bool is_open = 20004;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -686,7 +686,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 14;</code>
+       * <code>bool is_open = 20004;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -698,7 +698,7 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 14;</code>
+       * <code>bool is_open = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -773,11 +773,11 @@ public final class NEHIBHKFNEGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NEHIBHKFNEG.proto\"m\n\013NEHIBHKFNEG\022\023\n\013PA" +
-      "GGBIOEHOO\030\r \001(\r\022\020\n\010level_id\030\002 \001(\r\022\023\n\013CJF" +
-      "PPKKJLMK\030\017 \001(\002\022\021\n\tis_finish\030\014 \001(\010\022\017\n\007is_" +
-      "open\030\016 \001(\010B\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\021NEHIBHKFNEG.proto\"w\n\013NEHIBHKFNEG\022\025\n\013PA" +
+      "GGBIOEHOO\030\240\234\001 \001(\r\022\022\n\010level_id\030\241\234\001 \001(\r\022\025\n" +
+      "\013CJFPPKKJLMK\030\242\234\001 \001(\002\022\023\n\tis_finish\030\243\234\001 \001(" +
+      "\010\022\021\n\007is_open\030\244\234\001 \001(\010B\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

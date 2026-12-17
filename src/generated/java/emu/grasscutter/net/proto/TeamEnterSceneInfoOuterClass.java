@@ -31,32 +31,32 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
      * @return Whether the kAHECAKOMLD field is set.
      */
     boolean hasKAHECAKOMLD();
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
      * @return The kAHECAKOMLD.
      */
     emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA getKAHECAKOMLD();
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
      */
     emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKAHECAKOMLDOrBuilder();
 
     /**
-     * <code>.AbilityControlBlock ability_control_block = 1;</code>
+     * <code>.AbilityControlBlock ability_control_block = 5;</code>
      * @return Whether the abilityControlBlock field is set.
      */
     boolean hasAbilityControlBlock();
     /**
-     * <code>.AbilityControlBlock ability_control_block = 1;</code>
+     * <code>.AbilityControlBlock ability_control_block = 5;</code>
      * @return The abilityControlBlock.
      */
     emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock getAbilityControlBlock();
     /**
-     * <code>.AbilityControlBlock ability_control_block = 1;</code>
+     * <code>.AbilityControlBlock ability_control_block = 5;</code>
      */
     emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder();
 
@@ -85,22 +85,22 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         int index);
 
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
      * @return Whether the teamAbilityInfo field is set.
      */
     boolean hasTeamAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
      * @return The teamAbilityInfo.
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getTeamAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getTeamAbilityInfoOrBuilder();
 
     /**
-     * <code>uint32 team_entity_id = 7;</code>
+     * <code>uint32 team_entity_id = 12;</code>
      * @return The teamEntityId.
      */
     int getTeamEntityId();
@@ -155,10 +155,10 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int KAHECAKOMLD_FIELD_NUMBER = 12;
+    public static final int KAHECAKOMLD_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA kAHECAKOMLD_;
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
      * @return Whether the kAHECAKOMLD field is set.
      */
     @java.lang.Override
@@ -166,7 +166,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
      * @return The kAHECAKOMLD.
      */
     @java.lang.Override
@@ -174,17 +174,17 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       return kAHECAKOMLD_ == null ? emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kAHECAKOMLD_;
     }
     /**
-     * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+     * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKAHECAKOMLDOrBuilder() {
       return kAHECAKOMLD_ == null ? emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kAHECAKOMLD_;
     }
 
-    public static final int ABILITY_CONTROL_BLOCK_FIELD_NUMBER = 1;
+    public static final int ABILITY_CONTROL_BLOCK_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock abilityControlBlock_;
     /**
-     * <code>.AbilityControlBlock ability_control_block = 1;</code>
+     * <code>.AbilityControlBlock ability_control_block = 5;</code>
      * @return Whether the abilityControlBlock field is set.
      */
     @java.lang.Override
@@ -192,7 +192,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.AbilityControlBlock ability_control_block = 1;</code>
+     * <code>.AbilityControlBlock ability_control_block = 5;</code>
      * @return The abilityControlBlock.
      */
     @java.lang.Override
@@ -200,7 +200,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       return abilityControlBlock_ == null ? emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.getDefaultInstance() : abilityControlBlock_;
     }
     /**
-     * <code>.AbilityControlBlock ability_control_block = 1;</code>
+     * <code>.AbilityControlBlock ability_control_block = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder() {
@@ -248,10 +248,10 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       return jFAHOBMFLFE_.get(index);
     }
 
-    public static final int TEAM_ABILITY_INFO_FIELD_NUMBER = 4;
+    public static final int TEAM_ABILITY_INFO_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo teamAbilityInfo_;
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
      * @return Whether the teamAbilityInfo field is set.
      */
     @java.lang.Override
@@ -259,7 +259,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
      * @return The teamAbilityInfo.
      */
     @java.lang.Override
@@ -267,17 +267,17 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       return teamAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : teamAbilityInfo_;
     }
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getTeamAbilityInfoOrBuilder() {
       return teamAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : teamAbilityInfo_;
     }
 
-    public static final int TEAM_ENTITY_ID_FIELD_NUMBER = 7;
+    public static final int TEAM_ENTITY_ID_FIELD_NUMBER = 12;
     private int teamEntityId_ = 0;
     /**
-     * <code>uint32 team_entity_id = 7;</code>
+     * <code>uint32 team_entity_id = 12;</code>
      * @return The teamEntityId.
      */
     @java.lang.Override
@@ -310,17 +310,17 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getAbilityControlBlock());
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(4, getKAHECAKOMLD());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(4, getTeamAbilityInfo());
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(5, getAbilityControlBlock());
       }
       if (teamEntityId_ != 0) {
-        output.writeUInt32(7, teamEntityId_);
+        output.writeUInt32(12, teamEntityId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getKAHECAKOMLD());
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(15, getTeamAbilityInfo());
       }
       for (int i = 0; i < jFAHOBMFLFE_.size(); i++) {
         output.writeMessage(20001, jFAHOBMFLFE_.get(i));
@@ -332,21 +332,21 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getKAHECAKOMLD());
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getAbilityControlBlock());
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getTeamAbilityInfo());
+          .computeMessageSize(5, getAbilityControlBlock());
       }
       if (teamEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, teamEntityId_);
+          .computeUInt32Size(12, teamEntityId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getKAHECAKOMLD());
+          .computeMessageSize(15, getTeamAbilityInfo());
       }
 
           {
@@ -754,32 +754,32 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetAbilityControlBlockFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
               case 34: {
-                input.readMessage(
-                    internalGetTeamAbilityInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 34
-              case 56: {
-                teamEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 56
-              case 98: {
                 input.readMessage(
                     internalGetKAHECAKOMLDFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
+              } // case 34
+              case 42: {
+                input.readMessage(
+                    internalGetAbilityControlBlockFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 42
+              case 96: {
+                teamEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
+              case 122: {
+                input.readMessage(
+                    internalGetTeamAbilityInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 122
               case 160010: {
                 emu.grasscutter.net.proto.IDAKPKNODGCOuterClass.IDAKPKNODGC m =
                     input.readMessage(
@@ -819,14 +819,14 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder> kAHECAKOMLDBuilder_;
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        * @return Whether the kAHECAKOMLD field is set.
        */
       public boolean hasKAHECAKOMLD() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        * @return The kAHECAKOMLD.
        */
       public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA getKAHECAKOMLD() {
@@ -837,7 +837,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        */
       public Builder setKAHECAKOMLD(emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA value) {
         if (kAHECAKOMLDBuilder_ == null) {
@@ -851,7 +851,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        */
       public Builder setKAHECAKOMLD(
           emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder builderForValue) {
@@ -865,7 +865,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        */
       public Builder mergeKAHECAKOMLD(emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA value) {
         if (kAHECAKOMLDBuilder_ == null) {
@@ -886,7 +886,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        */
       public Builder clearKAHECAKOMLD() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -899,7 +899,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        */
       public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder getKAHECAKOMLDBuilder() {
         bitField0_ |= 0x00000001;
@@ -907,7 +907,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return internalGetKAHECAKOMLDFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        */
       public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKAHECAKOMLDOrBuilder() {
         if (kAHECAKOMLDBuilder_ != null) {
@@ -918,7 +918,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.ILFPMCGGMOA KAHECAKOMLD = 12;</code>
+       * <code>.ILFPMCGGMOA KAHECAKOMLD = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder> 
@@ -938,14 +938,14 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder> abilityControlBlockBuilder_;
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        * @return Whether the abilityControlBlock field is set.
        */
       public boolean hasAbilityControlBlock() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        * @return The abilityControlBlock.
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock getAbilityControlBlock() {
@@ -956,7 +956,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        */
       public Builder setAbilityControlBlock(emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock value) {
         if (abilityControlBlockBuilder_ == null) {
@@ -970,7 +970,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        */
       public Builder setAbilityControlBlock(
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder builderForValue) {
@@ -984,7 +984,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        */
       public Builder mergeAbilityControlBlock(emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock value) {
         if (abilityControlBlockBuilder_ == null) {
@@ -1005,7 +1005,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        */
       public Builder clearAbilityControlBlock() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1018,7 +1018,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder getAbilityControlBlockBuilder() {
         bitField0_ |= 0x00000002;
@@ -1026,7 +1026,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return internalGetAbilityControlBlockFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder() {
         if (abilityControlBlockBuilder_ != null) {
@@ -1037,7 +1037,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 1;</code>
+       * <code>.AbilityControlBlock ability_control_block = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder> 
@@ -1291,14 +1291,14 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> teamAbilityInfoBuilder_;
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        * @return Whether the teamAbilityInfo field is set.
        */
       public boolean hasTeamAbilityInfo() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        * @return The teamAbilityInfo.
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getTeamAbilityInfo() {
@@ -1309,7 +1309,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        */
       public Builder setTeamAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (teamAbilityInfoBuilder_ == null) {
@@ -1323,7 +1323,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        */
       public Builder setTeamAbilityInfo(
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
@@ -1337,7 +1337,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        */
       public Builder mergeTeamAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (teamAbilityInfoBuilder_ == null) {
@@ -1358,7 +1358,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        */
       public Builder clearTeamAbilityInfo() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1371,7 +1371,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getTeamAbilityInfoBuilder() {
         bitField0_ |= 0x00000008;
@@ -1379,7 +1379,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return internalGetTeamAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getTeamAbilityInfoOrBuilder() {
         if (teamAbilityInfoBuilder_ != null) {
@@ -1390,7 +1390,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 4;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
@@ -1408,7 +1408,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
 
       private int teamEntityId_ ;
       /**
-       * <code>uint32 team_entity_id = 7;</code>
+       * <code>uint32 team_entity_id = 12;</code>
        * @return The teamEntityId.
        */
       @java.lang.Override
@@ -1416,7 +1416,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return teamEntityId_;
       }
       /**
-       * <code>uint32 team_entity_id = 7;</code>
+       * <code>uint32 team_entity_id = 12;</code>
        * @param value The teamEntityId to set.
        * @return This builder for chaining.
        */
@@ -1428,7 +1428,7 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 team_entity_id = 7;</code>
+       * <code>uint32 team_entity_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearTeamEntityId() {
@@ -1538,12 +1538,12 @@ public final class TeamEnterSceneInfoOuterClass extends com.google.protobuf.Gene
       "\n\030TeamEnterSceneInfo.proto\032\031AbilityContr" +
       "olBlock.proto\032\032AbilitySyncStateInfo.prot" +
       "o\032\021IDAKPKNODGC.proto\032\021ILFPMCGGMOA.proto\"" +
-      "\362\001\n\022TeamEnterSceneInfo\022!\n\013KAHECAKOMLD\030\014 " +
+      "\362\001\n\022TeamEnterSceneInfo\022!\n\013KAHECAKOMLD\030\004 " +
       "\001(\0132\014.ILFPMCGGMOA\0223\n\025ability_control_blo" +
-      "ck\030\001 \001(\0132\024.AbilityControlBlock\022#\n\013JFAHOB" +
+      "ck\030\005 \001(\0132\024.AbilityControlBlock\022#\n\013JFAHOB" +
       "MFLFE\030\241\234\001 \003(\0132\014.IDAKPKNODGC\0220\n\021team_abil" +
-      "ity_info\030\004 \001(\0132\025.AbilitySyncStateInfo\022\026\n" +
-      "\016team_entity_id\030\007 \001(\r\022\025\n\013FOMPMBNENPH\030\242\234\001" +
+      "ity_info\030\017 \001(\0132\025.AbilitySyncStateInfo\022\026\n" +
+      "\016team_entity_id\030\014 \001(\r\022\025\n\013FOMPMBNENPH\030\242\234\001" +
       " \001(\002B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

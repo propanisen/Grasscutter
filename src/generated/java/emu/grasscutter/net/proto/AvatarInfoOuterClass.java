@@ -467,7 +467,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     long getGuid();
 
     /**
-     * <code>uint32 LDHKKNPGIMH = 30;</code>
+     * <code>uint32 LDHKKNPGIMH = 20000;</code>
      * @return The lDHKKNPGIMH.
      */
     int getLDHKKNPGIMH();
@@ -532,7 +532,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     int getLifeState();
 
     /**
-     * <code>uint32 JMFFNNBEHGG = 29;</code>
+     * <code>uint32 JMFFNNBEHGG = 20001;</code>
      * @return The jMFFNNBEHGG.
      */
     int getJMFFNNBEHGG();
@@ -1482,10 +1482,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return guid_;
     }
 
-    public static final int LDHKKNPGIMH_FIELD_NUMBER = 30;
+    public static final int LDHKKNPGIMH_FIELD_NUMBER = 20000;
     private int lDHKKNPGIMH_ = 0;
     /**
-     * <code>uint32 LDHKKNPGIMH = 30;</code>
+     * <code>uint32 LDHKKNPGIMH = 20000;</code>
      * @return The lDHKKNPGIMH.
      */
     @java.lang.Override
@@ -1599,10 +1599,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return lifeState_;
     }
 
-    public static final int JMFFNNBEHGG_FIELD_NUMBER = 29;
+    public static final int JMFFNNBEHGG_FIELD_NUMBER = 20001;
     private int jMFFNNBEHGG_ = 0;
     /**
-     * <code>uint32 JMFFNNBEHGG = 29;</code>
+     * <code>uint32 JMFFNNBEHGG = 20001;</code>
      * @return The jMFFNNBEHGG.
      */
     @java.lang.Override
@@ -1752,12 +1752,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(28, getMirrorAvatarInfo());
       }
-      if (jMFFNNBEHGG_ != 0) {
-        output.writeUInt32(29, jMFFNNBEHGG_);
-      }
-      if (lDHKKNPGIMH_ != 0) {
-        output.writeUInt32(30, lDHKKNPGIMH_);
-      }
       if (TraceEffectId_ != 0) {
         output.writeUInt32(31, TraceEffectId_);
       }
@@ -1786,6 +1780,12 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       }
       for (int i = 0; i < tpsWeaponList_.size(); i++) {
         output.writeMessage(37, tpsWeaponList_.get(i));
+      }
+      if (lDHKKNPGIMH_ != 0) {
+        output.writeUInt32(20000, lDHKKNPGIMH_);
+      }
+      if (jMFFNNBEHGG_ != 0) {
+        output.writeUInt32(20001, jMFFNNBEHGG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1984,14 +1984,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(28, getMirrorAvatarInfo());
       }
-      if (jMFFNNBEHGG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(29, jMFFNNBEHGG_);
-      }
-      if (lDHKKNPGIMH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(30, lDHKKNPGIMH_);
-      }
       if (TraceEffectId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(31, TraceEffectId_);
@@ -2004,10 +1996,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(33, getAvatarCostumeSet());
       }
-      return size;
-    }
-    private int computeSerializedSize_1() {
-      int size = 0;
       if (VoiceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(34, VoiceId_);
@@ -2026,6 +2014,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
         SpecialProudSkillListMemoizedSerializedSize = dataSize;
       }
+      return size;
+    }
+    private int computeSerializedSize_1() {
+      int size = 0;
       {
         int dataSize = 0;
         for (int i = 0; i < UnlockedSkillDepotIdList_.size(); i++) {
@@ -2049,6 +2041,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
             }
             size += 2 * count;
           }
+      if (lDHKKNPGIMH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, lDHKKNPGIMH_);
+      }
+      if (jMFFNNBEHGG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, jMFFNNBEHGG_);
+      }
       return size;
     }
     @java.lang.Override
@@ -3196,16 +3196,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 226
-              case 232: {
-                jMFFNNBEHGG_ = input.readUInt32();
-                bitField1_ |= 0x00000004;
-                break;
-              } // case 232
-              case 240: {
-                lDHKKNPGIMH_ = input.readUInt32();
-                bitField0_ |= 0x01000000;
-                break;
-              } // case 240
               case 248: {
                 TraceEffectId_ = input.readUInt32();
                 bitField0_ |= 0x02000000;
@@ -3273,6 +3263,16 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                 }
                 break;
               } // case 298
+              case 160000: {
+                lDHKKNPGIMH_ = input.readUInt32();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 160000
+              case 160008: {
+                jMFFNNBEHGG_ = input.readUInt32();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5787,7 +5787,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       private int lDHKKNPGIMH_ ;
       /**
-       * <code>uint32 LDHKKNPGIMH = 30;</code>
+       * <code>uint32 LDHKKNPGIMH = 20000;</code>
        * @return The lDHKKNPGIMH.
        */
       @java.lang.Override
@@ -5795,7 +5795,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return lDHKKNPGIMH_;
       }
       /**
-       * <code>uint32 LDHKKNPGIMH = 30;</code>
+       * <code>uint32 LDHKKNPGIMH = 20000;</code>
        * @param value The lDHKKNPGIMH to set.
        * @return This builder for chaining.
        */
@@ -5807,7 +5807,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>uint32 LDHKKNPGIMH = 30;</code>
+       * <code>uint32 LDHKKNPGIMH = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLDHKKNPGIMH() {
@@ -6127,7 +6127,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       private int jMFFNNBEHGG_ ;
       /**
-       * <code>uint32 JMFFNNBEHGG = 29;</code>
+       * <code>uint32 JMFFNNBEHGG = 20001;</code>
        * @return The jMFFNNBEHGG.
        */
       @java.lang.Override
@@ -6135,7 +6135,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return jMFFNNBEHGG_;
       }
       /**
-       * <code>uint32 JMFFNNBEHGG = 29;</code>
+       * <code>uint32 JMFFNNBEHGG = 20001;</code>
        * @param value The jMFFNNBEHGG to set.
        * @return This builder for chaining.
        */
@@ -6147,7 +6147,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>uint32 JMFFNNBEHGG = 29;</code>
+       * <code>uint32 JMFFNNBEHGG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJMFFNNBEHGG() {
@@ -6285,7 +6285,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       "to\032\025AvatarSkillInfo.proto\032\026MirrorAvatarI" +
       "nfo.proto\032\017PropValue.proto\032\025SceneWeaponI" +
       "nfo.proto\032\025TrialAvatarInfo.proto\032\033_Beyon" +
-      "dCostumeSetInfo.proto\"\367\013\n\nAvatarInfo\022&\n\013" +
+      "dCostumeSetInfo.proto\"\373\013\n\nAvatarInfo\022&\n\013" +
       "fetter_info\030\014 \001(\0132\021.AvatarFetterInfo\022#\n\033" +
       "pending_promote_reward_list\030\030 \003(\r\022/\n\020equ" +
       "ip_affix_list\030\026 \003(\0132\025.AvatarEquipAffixIn" +
@@ -6308,23 +6308,23 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       "ip_guid_list\030\005 \003(\004\022$\n\nexcel_info\030\032 \001(\0132\020" +
       ".AvatarExcelInfo\022\021\n\tanim_hash\030\033 \001(\r\022\021\n\t_" +
       "voice_id\030\" \001(\r\022\023\n\013avatar_type\030\023 \001(\r\022\020\n\010i" +
-      "s_focus\030\022 \001(\010\022\014\n\004guid\030\002 \001(\004\022\023\n\013LDHKKNPGI" +
-      "MH\030\036 \001(\r\022\030\n\020_trace_effect_id\030\037 \001(\r\022\036\n\026co" +
-      "re_proud_skill_level\030\r \001(\r\022\033\n\023wearing_fl" +
-      "ycloak_id\030\025 \001(\r\022\027\n\017_weapon_skin_id\030  \001(\r" +
-      "\022\026\n\016skill_depot_id\030\013 \001(\r\022\022\n\ncostume_id\030\031" +
-      " \001(\r\022\021\n\tborn_time\030\027 \001(\r\0220\n\020expedition_st" +
-      "ate\030\020 \001(\0162\026.AvatarExpeditionState\022\022\n\nlif" +
-      "e_state\030\004 \001(\r\022\023\n\013JMFFNNBEHGG\030\035 \001(\r\022\021\n\tav" +
-      "atar_id\030\001 \001(\r\032>\n\034ProudSkillExtraLevelMap" +
-      "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\032A\n" +
-      "\rSkillMapEntry\022\013\n\003key\030\001 \001(\r\022\037\n\005value\030\002 \001" +
-      "(\0132\020.AvatarSkillInfo:\0028\001\032:\n\014PropMapEntry" +
-      "\022\013\n\003key\030\001 \001(\r\022\031\n\005value\030\002 \001(\0132\n.PropValue" +
-      ":\0028\001\0324\n\022SkillLevelMapEntry\022\013\n\003key\030\001 \001(\r\022" +
-      "\r\n\005value\030\002 \001(\r:\0028\001\0323\n\021FightPropMapEntry\022" +
-      "\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\002:\0028\001B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "s_focus\030\022 \001(\010\022\014\n\004guid\030\002 \001(\004\022\025\n\013LDHKKNPGI" +
+      "MH\030\240\234\001 \001(\r\022\030\n\020_trace_effect_id\030\037 \001(\r\022\036\n\026" +
+      "core_proud_skill_level\030\r \001(\r\022\033\n\023wearing_" +
+      "flycloak_id\030\025 \001(\r\022\027\n\017_weapon_skin_id\030  \001" +
+      "(\r\022\026\n\016skill_depot_id\030\013 \001(\r\022\022\n\ncostume_id" +
+      "\030\031 \001(\r\022\021\n\tborn_time\030\027 \001(\r\0220\n\020expedition_" +
+      "state\030\020 \001(\0162\026.AvatarExpeditionState\022\022\n\nl" +
+      "ife_state\030\004 \001(\r\022\025\n\013JMFFNNBEHGG\030\241\234\001 \001(\r\022\021" +
+      "\n\tavatar_id\030\001 \001(\r\032>\n\034ProudSkillExtraLeve" +
+      "lMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028" +
+      "\001\032A\n\rSkillMapEntry\022\013\n\003key\030\001 \001(\r\022\037\n\005value" +
+      "\030\002 \001(\0132\020.AvatarSkillInfo:\0028\001\032:\n\014PropMapE" +
+      "ntry\022\013\n\003key\030\001 \001(\r\022\031\n\005value\030\002 \001(\0132\n.PropV" +
+      "alue:\0028\001\0324\n\022SkillLevelMapEntry\022\013\n\003key\030\001 " +
+      "\001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0323\n\021FightPropMapEn" +
+      "try\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\002:\0028\001B\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

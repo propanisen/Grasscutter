@@ -4,5 +4,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 message DPEEOGGEECK {
   uint32 KHJHFLNMNPC = 4;
-  uint32 BLCPLGCJEBJ = 9;
+  uint32 BLCPLGCJEBJ = 2;
 }

@@ -31,13 +31,13 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 1;</code>
+     * <code>uint32 entity_id = 13;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>float cur_stamina = 8;</code>
+     * <code>float cur_stamina = 3;</code>
      * @return The curStamina.
      */
     float getCurStamina();
@@ -84,10 +84,10 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify.class, emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 1;
+    public static final int ENTITY_ID_FIELD_NUMBER = 13;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 1;</code>
+     * <code>uint32 entity_id = 13;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       return entityId_;
     }
 
-    public static final int CUR_STAMINA_FIELD_NUMBER = 8;
+    public static final int CUR_STAMINA_FIELD_NUMBER = 3;
     private float curStamina_ = 0F;
     /**
-     * <code>float cur_stamina = 8;</code>
+     * <code>float cur_stamina = 3;</code>
      * @return The curStamina.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(1, entityId_);
-      }
       if (java.lang.Float.floatToRawIntBits(curStamina_) != 0) {
-        output.writeFloat(8, curStamina_);
+        output.writeFloat(3, curStamina_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(13, entityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, entityId_);
-      }
       if (java.lang.Float.floatToRawIntBits(curStamina_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(8, curStamina_);
+          .computeFloatSize(3, curStamina_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, entityId_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 69: {
+              case 29: {
                 curStamina_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 69
+              } // case 29
+              case 104: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 1;</code>
+       * <code>uint32 entity_id = 13;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 1;</code>
+       * <code>uint32 entity_id = 13;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 entity_id = 1;</code>
+       * <code>uint32 entity_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -460,7 +460,7 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
 
       private float curStamina_ ;
       /**
-       * <code>float cur_stamina = 8;</code>
+       * <code>float cur_stamina = 3;</code>
        * @return The curStamina.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
         return curStamina_;
       }
       /**
-       * <code>float cur_stamina = 8;</code>
+       * <code>float cur_stamina = 3;</code>
        * @param value The curStamina to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>float cur_stamina = 8;</code>
+       * <code>float cur_stamina = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurStamina() {
@@ -556,8 +556,8 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032VehicleStaminaNotify.proto\">\n\024VehicleS" +
-      "taminaNotify\022\021\n\tentity_id\030\001 \001(\r\022\023\n\013cur_s" +
-      "tamina\030\010 \001(\002B\033\n\031emu.grasscutter.net.prot" +
+      "taminaNotify\022\021\n\tentity_id\030\r \001(\r\022\023\n\013cur_s" +
+      "tamina\030\003 \001(\002B\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

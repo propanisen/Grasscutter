@@ -31,7 +31,7 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 offering_id = 3;</code>
+     * <code>uint32 offering_id = 11;</code>
      * @return The offeringId.
      */
     int getOfferingId();
@@ -78,10 +78,10 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.PlayerOfferingReqOuterClass.PlayerOfferingReq.class, emu.grasscutter.net.proto.PlayerOfferingReqOuterClass.PlayerOfferingReq.Builder.class);
     }
 
-    public static final int OFFERING_ID_FIELD_NUMBER = 3;
+    public static final int OFFERING_ID_FIELD_NUMBER = 11;
     private int offeringId_ = 0;
     /**
-     * <code>uint32 offering_id = 3;</code>
+     * <code>uint32 offering_id = 11;</code>
      * @return The offeringId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (offeringId_ != 0) {
-        output.writeUInt32(3, offeringId_);
+        output.writeUInt32(11, offeringId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (offeringId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, offeringId_);
+          .computeUInt32Size(11, offeringId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 88: {
                 offeringId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
 
       private int offeringId_ ;
       /**
-       * <code>uint32 offering_id = 3;</code>
+       * <code>uint32 offering_id = 11;</code>
        * @return The offeringId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
         return offeringId_;
       }
       /**
-       * <code>uint32 offering_id = 3;</code>
+       * <code>uint32 offering_id = 11;</code>
        * @param value The offeringId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 offering_id = 3;</code>
+       * <code>uint32 offering_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearOfferingId() {
@@ -482,7 +482,7 @@ public final class PlayerOfferingReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027PlayerOfferingReq.proto\"(\n\021PlayerOffer" +
-      "ingReq\022\023\n\013offering_id\030\003 \001(\rB\033\n\031emu.grass" +
+      "ingReq\022\023\n\013offering_id\030\013 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

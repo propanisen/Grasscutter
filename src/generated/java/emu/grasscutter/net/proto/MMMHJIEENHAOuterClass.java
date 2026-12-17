@@ -31,47 +31,47 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+     * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
      * @return A list containing the kEENOEEOGBC.
      */
     java.util.List<java.lang.Integer> getKEENOEEOGBCList();
     /**
-     * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+     * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
      * @return The count of kEENOEEOGBC.
      */
     int getKEENOEEOGBCCount();
     /**
-     * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+     * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
      * @param index The index of the element to return.
      * @return The kEENOEEOGBC at the given index.
      */
     int getKEENOEEOGBC(int index);
 
     /**
-     * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+     * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
      * @return A list containing the mJFOJBBAOPB.
      */
     java.util.List<java.lang.Integer> getMJFOJBBAOPBList();
     /**
-     * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+     * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
      * @return The count of mJFOJBBAOPB.
      */
     int getMJFOJBBAOPBCount();
     /**
-     * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+     * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
      * @param index The index of the element to return.
      * @return The mJFOJBBAOPB at the given index.
      */
     int getMJFOJBBAOPB(int index);
 
     /**
-     * <code>bool is_open = 9;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 stage_id = 4;</code>
+     * <code>uint32 stage_id = 20003;</code>
      * @return The stageId.
      */
     int getStageId();
@@ -120,12 +120,12 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MMMHJIEENHAOuterClass.MMMHJIEENHA.class, emu.grasscutter.net.proto.MMMHJIEENHAOuterClass.MMMHJIEENHA.Builder.class);
     }
 
-    public static final int KEENOEEOGBC_FIELD_NUMBER = 12;
+    public static final int KEENOEEOGBC_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList kEENOEEOGBC_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+     * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
      * @return A list containing the kEENOEEOGBC.
      */
     @java.lang.Override
@@ -134,14 +134,14 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
       return kEENOEEOGBC_;
     }
     /**
-     * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+     * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
      * @return The count of kEENOEEOGBC.
      */
     public int getKEENOEEOGBCCount() {
       return kEENOEEOGBC_.size();
     }
     /**
-     * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+     * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
      * @param index The index of the element to return.
      * @return The kEENOEEOGBC at the given index.
      */
@@ -150,12 +150,12 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int kEENOEEOGBCMemoizedSerializedSize = -1;
 
-    public static final int MJFOJBBAOPB_FIELD_NUMBER = 1;
+    public static final int MJFOJBBAOPB_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mJFOJBBAOPB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+     * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
      * @return A list containing the mJFOJBBAOPB.
      */
     @java.lang.Override
@@ -164,14 +164,14 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
       return mJFOJBBAOPB_;
     }
     /**
-     * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+     * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
      * @return The count of mJFOJBBAOPB.
      */
     public int getMJFOJBBAOPBCount() {
       return mJFOJBBAOPB_.size();
     }
     /**
-     * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+     * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
      * @param index The index of the element to return.
      * @return The mJFOJBBAOPB at the given index.
      */
@@ -180,10 +180,10 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int mJFOJBBAOPBMemoizedSerializedSize = -1;
 
-    public static final int IS_OPEN_FIELD_NUMBER = 9;
+    public static final int IS_OPEN_FIELD_NUMBER = 20002;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 9;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -191,10 +191,10 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 4;
+    public static final int STAGE_ID_FIELD_NUMBER = 20003;
     private int stageId_ = 0;
     /**
-     * <code>uint32 stage_id = 4;</code>
+     * <code>uint32 stage_id = 20003;</code>
      * @return The stageId.
      */
     @java.lang.Override
@@ -217,52 +217,30 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getMJFOJBBAOPBList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(mJFOJBBAOPBMemoizedSerializedSize);
-      }
-      for (int i = 0; i < mJFOJBBAOPB_.size(); i++) {
-        output.writeUInt32NoTag(mJFOJBBAOPB_.getInt(i));
-      }
-      if (stageId_ != 0) {
-        output.writeUInt32(4, stageId_);
-      }
-      if (isOpen_ != false) {
-        output.writeBool(9, isOpen_);
-      }
       if (getKEENOEEOGBCList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(kEENOEEOGBCMemoizedSerializedSize);
       }
       for (int i = 0; i < kEENOEEOGBC_.size(); i++) {
         output.writeUInt32NoTag(kEENOEEOGBC_.getInt(i));
       }
+      if (getMJFOJBBAOPBList().size() > 0) {
+        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(mJFOJBBAOPBMemoizedSerializedSize);
+      }
+      for (int i = 0; i < mJFOJBBAOPB_.size(); i++) {
+        output.writeUInt32NoTag(mJFOJBBAOPB_.getInt(i));
+      }
+      if (isOpen_ != false) {
+        output.writeBool(20002, isOpen_);
+      }
+      if (stageId_ != 0) {
+        output.writeUInt32(20003, stageId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < mJFOJBBAOPB_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mJFOJBBAOPB_.getInt(i));
-        }
-        size += dataSize;
-        if (!getMJFOJBBAOPBList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        mJFOJBBAOPBMemoizedSerializedSize = dataSize;
-      }
-      if (stageId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, stageId_);
-      }
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isOpen_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < kEENOEEOGBC_.size(); i++) {
@@ -271,11 +249,33 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getKEENOEEOGBCList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         kEENOEEOGBCMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < mJFOJBBAOPB_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(mJFOJBBAOPB_.getInt(i));
+        }
+        size += dataSize;
+        if (!getMJFOJBBAOPBList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        mJFOJBBAOPBMemoizedSerializedSize = dataSize;
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, isOpen_);
+      }
+      if (stageId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, stageId_);
       }
       return size;
     }
@@ -581,39 +581,13 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                int v = input.readUInt32();
-                ensureMJFOJBBAOPBIsMutable();
-                mJFOJBBAOPB_.addInt(v);
-                break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureMJFOJBBAOPBIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  mJFOJBBAOPB_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 32: {
-                stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 72: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 96: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureKEENOEEOGBCIsMutable();
                 kEENOEEOGBC_.addInt(v);
                 break;
-              } // case 96
-              case 98: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureKEENOEEOGBCIsMutable();
@@ -622,7 +596,33 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 98
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureMJFOJBBAOPBIsMutable();
+                mJFOJBBAOPB_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureMJFOJBBAOPBIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  mJFOJBBAOPB_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                stageId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -648,7 +648,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+       * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
        * @return A list containing the kEENOEEOGBC.
        */
       public java.util.List<java.lang.Integer>
@@ -657,14 +657,14 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return kEENOEEOGBC_;
       }
       /**
-       * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+       * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
        * @return The count of kEENOEEOGBC.
        */
       public int getKEENOEEOGBCCount() {
         return kEENOEEOGBC_.size();
       }
       /**
-       * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+       * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
        * @param index The index of the element to return.
        * @return The kEENOEEOGBC at the given index.
        */
@@ -672,7 +672,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return kEENOEEOGBC_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+       * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
        * @param index The index to set the value at.
        * @param value The kEENOEEOGBC to set.
        * @return This builder for chaining.
@@ -687,7 +687,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+       * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
        * @param value The kEENOEEOGBC to add.
        * @return This builder for chaining.
        */
@@ -700,7 +700,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+       * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
        * @param values The kEENOEEOGBC to add.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KEENOEEOGBC = 12;</code>
+       * <code>repeated uint32 KEENOEEOGBC = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKEENOEEOGBC() {
@@ -732,7 +732,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+       * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
        * @return A list containing the mJFOJBBAOPB.
        */
       public java.util.List<java.lang.Integer>
@@ -741,14 +741,14 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return mJFOJBBAOPB_;
       }
       /**
-       * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+       * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
        * @return The count of mJFOJBBAOPB.
        */
       public int getMJFOJBBAOPBCount() {
         return mJFOJBBAOPB_.size();
       }
       /**
-       * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+       * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
        * @param index The index of the element to return.
        * @return The mJFOJBBAOPB at the given index.
        */
@@ -756,7 +756,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return mJFOJBBAOPB_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+       * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
        * @param index The index to set the value at.
        * @param value The mJFOJBBAOPB to set.
        * @return This builder for chaining.
@@ -771,7 +771,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+       * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
        * @param value The mJFOJBBAOPB to add.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+       * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
        * @param values The mJFOJBBAOPB to add.
        * @return This builder for chaining.
        */
@@ -798,7 +798,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 MJFOJBBAOPB = 1;</code>
+       * <code>repeated uint32 MJFOJBBAOPB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMJFOJBBAOPB() {
@@ -810,7 +810,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 20002;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -818,7 +818,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 20002;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -830,7 +830,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -842,7 +842,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int stageId_ ;
       /**
-       * <code>uint32 stage_id = 4;</code>
+       * <code>uint32 stage_id = 20003;</code>
        * @return The stageId.
        */
       @java.lang.Override
@@ -850,7 +850,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return stageId_;
       }
       /**
-       * <code>uint32 stage_id = 4;</code>
+       * <code>uint32 stage_id = 20003;</code>
        * @param value The stageId to set.
        * @return This builder for chaining.
        */
@@ -862,7 +862,7 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 stage_id = 4;</code>
+       * <code>uint32 stage_id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
@@ -937,10 +937,10 @@ public final class MMMHJIEENHAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MMMHJIEENHA.proto\"Z\n\013MMMHJIEENHA\022\023\n\013KE" +
-      "ENOEEOGBC\030\014 \003(\r\022\023\n\013MJFOJBBAOPB\030\001 \003(\r\022\017\n\007" +
-      "is_open\030\t \001(\010\022\020\n\010stage_id\030\004 \001(\rB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\021MMMHJIEENHA.proto\"b\n\013MMMHJIEENHA\022\025\n\013KE" +
+      "ENOEEOGBC\030\240\234\001 \003(\r\022\025\n\013MJFOJBBAOPB\030\241\234\001 \003(\r" +
+      "\022\021\n\007is_open\030\242\234\001 \001(\010\022\022\n\010stage_id\030\243\234\001 \001(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

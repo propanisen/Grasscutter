@@ -31,13 +31,13 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 20000;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 furniture_type = 5;</code>
+     * <code>uint32 furniture_type = 13;</code>
      * @return The furnitureType.
      */
     int getFurnitureType();
@@ -84,10 +84,10 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.class, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 9;
+    public static final int AVATAR_ID_FIELD_NUMBER = 20000;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 20000;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
       return avatarId_;
     }
 
-    public static final int FURNITURE_TYPE_FIELD_NUMBER = 5;
+    public static final int FURNITURE_TYPE_FIELD_NUMBER = 13;
     private int furnitureType_ = 0;
     /**
-     * <code>uint32 furniture_type = 5;</code>
+     * <code>uint32 furniture_type = 13;</code>
      * @return The furnitureType.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (furnitureType_ != 0) {
-        output.writeUInt32(5, furnitureType_);
+        output.writeUInt32(13, furnitureType_);
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(9, avatarId_);
+        output.writeUInt32(20000, avatarId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (furnitureType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, furnitureType_);
+          .computeUInt32Size(13, furnitureType_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, avatarId_);
+          .computeUInt32Size(20000, avatarId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 104: {
                 furnitureType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 72: {
+              } // case 104
+              case 160000: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -458,7 +458,7 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int furnitureType_ ;
       /**
-       * <code>uint32 furniture_type = 5;</code>
+       * <code>uint32 furniture_type = 13;</code>
        * @return The furnitureType.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
         return furnitureType_;
       }
       /**
-       * <code>uint32 furniture_type = 5;</code>
+       * <code>uint32 furniture_type = 13;</code>
        * @param value The furnitureType to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 furniture_type = 5;</code>
+       * <code>uint32 furniture_type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearFurnitureType() {
@@ -553,9 +553,9 @@ public final class CEIDAKMCDHCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CEIDAKMCDHC.proto\"8\n\013CEIDAKMCDHC\022\021\n\tav" +
-      "atar_id\030\t \001(\r\022\026\n\016furniture_type\030\005 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\021CEIDAKMCDHC.proto\":\n\013CEIDAKMCDHC\022\023\n\tav" +
+      "atar_id\030\240\234\001 \001(\r\022\026\n\016furniture_type\030\r \001(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

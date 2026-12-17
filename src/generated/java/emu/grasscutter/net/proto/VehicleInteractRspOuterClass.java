@@ -31,69 +31,69 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector _vehicle_pos = 2;</code>
+     * <code>.Vector _vehicle_pos = 9;</code>
      * @return Whether the vehiclePos field is set.
      */
     boolean hasVehiclePos();
     /**
-     * <code>.Vector _vehicle_pos = 2;</code>
+     * <code>.Vector _vehicle_pos = 9;</code>
      * @return The vehiclePos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getVehiclePos();
     /**
-     * <code>.Vector _vehicle_pos = 2;</code>
+     * <code>.Vector _vehicle_pos = 9;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehiclePosOrBuilder();
 
     /**
-     * <code>.VehicleMember member = 3;</code>
+     * <code>.VehicleMember member = 6;</code>
      * @return Whether the member field is set.
      */
     boolean hasMember();
     /**
-     * <code>.VehicleMember member = 3;</code>
+     * <code>.VehicleMember member = 6;</code>
      * @return The member.
      */
     emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember getMember();
     /**
-     * <code>.VehicleMember member = 3;</code>
+     * <code>.VehicleMember member = 6;</code>
      */
     emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMemberOrBuilder getMemberOrBuilder();
 
     /**
-     * <code>.Vector _vehicle_rot = 5;</code>
+     * <code>.Vector _vehicle_rot = 2;</code>
      * @return Whether the vehicleRot field is set.
      */
     boolean hasVehicleRot();
     /**
-     * <code>.Vector _vehicle_rot = 5;</code>
+     * <code>.Vector _vehicle_rot = 2;</code>
      * @return The vehicleRot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot();
     /**
-     * <code>.Vector _vehicle_rot = 5;</code>
+     * <code>.Vector _vehicle_rot = 2;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder();
 
     /**
-     * <code>.VehicleInteractType interact_type = 13;</code>
+     * <code>.VehicleInteractType interact_type = 1;</code>
      * @return The enum numeric value on the wire for interactType.
      */
     int getInteractTypeValue();
     /**
-     * <code>.VehicleInteractType interact_type = 13;</code>
+     * <code>.VehicleInteractType interact_type = 1;</code>
      * @return The interactType.
      */
     emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType getInteractType();
 
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 _vehicle_type = 15;</code>
+     * <code>uint32 _vehicle_type = 4;</code>
      * @return The vehicleType.
      */
     int getVehicleType();
@@ -105,18 +105,18 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
     int getGadgetId();
 
     /**
-     * <code>.VehicleInteractReason interact_reason = 1;</code>
+     * <code>.VehicleInteractReason interact_reason = 10;</code>
      * @return The enum numeric value on the wire for interactReason.
      */
     int getInteractReasonValue();
     /**
-     * <code>.VehicleInteractReason interact_reason = 1;</code>
+     * <code>.VehicleInteractReason interact_reason = 10;</code>
      * @return The interactReason.
      */
     emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason getInteractReason();
 
     /**
-     * <code>uint32 entity_id = 9;</code>
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -166,10 +166,10 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int _VEHICLE_POS_FIELD_NUMBER = 2;
+    public static final int _VEHICLE_POS_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector VehiclePos_;
     /**
-     * <code>.Vector _vehicle_pos = 2;</code>
+     * <code>.Vector _vehicle_pos = 9;</code>
      * @return Whether the vehiclePos field is set.
      */
     @java.lang.Override
@@ -177,7 +177,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector _vehicle_pos = 2;</code>
+     * <code>.Vector _vehicle_pos = 9;</code>
      * @return The vehiclePos.
      */
     @java.lang.Override
@@ -185,17 +185,17 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return VehiclePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehiclePos_;
     }
     /**
-     * <code>.Vector _vehicle_pos = 2;</code>
+     * <code>.Vector _vehicle_pos = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehiclePosOrBuilder() {
       return VehiclePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehiclePos_;
     }
 
-    public static final int MEMBER_FIELD_NUMBER = 3;
+    public static final int MEMBER_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember member_;
     /**
-     * <code>.VehicleMember member = 3;</code>
+     * <code>.VehicleMember member = 6;</code>
      * @return Whether the member field is set.
      */
     @java.lang.Override
@@ -203,7 +203,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.VehicleMember member = 3;</code>
+     * <code>.VehicleMember member = 6;</code>
      * @return The member.
      */
     @java.lang.Override
@@ -211,17 +211,17 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return member_ == null ? emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.getDefaultInstance() : member_;
     }
     /**
-     * <code>.VehicleMember member = 3;</code>
+     * <code>.VehicleMember member = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMemberOrBuilder getMemberOrBuilder() {
       return member_ == null ? emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.getDefaultInstance() : member_;
     }
 
-    public static final int _VEHICLE_ROT_FIELD_NUMBER = 5;
+    public static final int _VEHICLE_ROT_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector VehicleRot_;
     /**
-     * <code>.Vector _vehicle_rot = 5;</code>
+     * <code>.Vector _vehicle_rot = 2;</code>
      * @return Whether the vehicleRot field is set.
      */
     @java.lang.Override
@@ -229,7 +229,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.Vector _vehicle_rot = 5;</code>
+     * <code>.Vector _vehicle_rot = 2;</code>
      * @return The vehicleRot.
      */
     @java.lang.Override
@@ -237,24 +237,24 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
     }
     /**
-     * <code>.Vector _vehicle_rot = 5;</code>
+     * <code>.Vector _vehicle_rot = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder() {
       return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
     }
 
-    public static final int INTERACT_TYPE_FIELD_NUMBER = 13;
+    public static final int INTERACT_TYPE_FIELD_NUMBER = 1;
     private int interactType_ = 0;
     /**
-     * <code>.VehicleInteractType interact_type = 13;</code>
+     * <code>.VehicleInteractType interact_type = 1;</code>
      * @return The enum numeric value on the wire for interactType.
      */
     @java.lang.Override public int getInteractTypeValue() {
       return interactType_;
     }
     /**
-     * <code>.VehicleInteractType interact_type = 13;</code>
+     * <code>.VehicleInteractType interact_type = 1;</code>
      * @return The interactType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType getInteractType() {
@@ -262,10 +262,10 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.UNRECOGNIZED : result;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
+    public static final int RETCODE_FIELD_NUMBER = 3;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -273,10 +273,10 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return retcode_;
     }
 
-    public static final int _VEHICLE_TYPE_FIELD_NUMBER = 15;
+    public static final int _VEHICLE_TYPE_FIELD_NUMBER = 4;
     private int VehicleType_ = 0;
     /**
-     * <code>uint32 _vehicle_type = 15;</code>
+     * <code>uint32 _vehicle_type = 4;</code>
      * @return The vehicleType.
      */
     @java.lang.Override
@@ -295,17 +295,17 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return gadgetId_;
     }
 
-    public static final int INTERACT_REASON_FIELD_NUMBER = 1;
+    public static final int INTERACT_REASON_FIELD_NUMBER = 10;
     private int interactReason_ = 0;
     /**
-     * <code>.VehicleInteractReason interact_reason = 1;</code>
+     * <code>.VehicleInteractReason interact_reason = 10;</code>
      * @return The enum numeric value on the wire for interactReason.
      */
     @java.lang.Override public int getInteractReasonValue() {
       return interactReason_;
     }
     /**
-     * <code>.VehicleInteractReason interact_reason = 1;</code>
+     * <code>.VehicleInteractReason interact_reason = 10;</code>
      * @return The interactReason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason getInteractReason() {
@@ -313,10 +313,10 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason.UNRECOGNIZED : result;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 9;
+    public static final int ENTITY_ID_FIELD_NUMBER = 11;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 9;</code>
+     * <code>uint32 entity_id = 11;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -338,72 +338,72 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (interactReason_ != emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason.VehicleInteractReason_NONE.getNumber()) {
-        output.writeEnum(1, interactReason_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getVehiclePos());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(3, getMember());
+      if (interactType_ != emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_NONE.getNumber()) {
+        output.writeEnum(1, interactType_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(5, getVehicleRot());
+        output.writeMessage(2, getVehicleRot());
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(3, retcode_);
+      }
+      if (VehicleType_ != 0) {
+        output.writeUInt32(4, VehicleType_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(6, getMember());
       }
       if (gadgetId_ != 0) {
         output.writeUInt32(7, gadgetId_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(9, getVehiclePos());
+      }
+      if (interactReason_ != emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason.VehicleInteractReason_NONE.getNumber()) {
+        output.writeEnum(10, interactReason_);
+      }
       if (entityId_ != 0) {
-        output.writeUInt32(9, entityId_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
-      }
-      if (interactType_ != emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_NONE.getNumber()) {
-        output.writeEnum(13, interactType_);
-      }
-      if (VehicleType_ != 0) {
-        output.writeUInt32(15, VehicleType_);
+        output.writeUInt32(11, entityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (interactReason_ != emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason.VehicleInteractReason_NONE.getNumber()) {
+      if (interactType_ != emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, interactReason_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getVehiclePos());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getMember());
+          .computeEnumSize(1, interactType_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getVehicleRot());
+          .computeMessageSize(2, getVehicleRot());
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, retcode_);
+      }
+      if (VehicleType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, VehicleType_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, getMember());
       }
       if (gadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, gadgetId_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(9, getVehiclePos());
+      }
+      if (interactReason_ != emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason.VehicleInteractReason_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(10, interactReason_);
+      }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, entityId_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
-      }
-      if (interactType_ != emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, interactType_);
-      }
-      if (VehicleType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, VehicleType_);
+          .computeUInt32Size(11, entityId_);
       }
       return size;
     }
@@ -786,56 +786,56 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
                 done = true;
                 break;
               case 8: {
-                interactReason_ = input.readEnum();
-                bitField0_ |= 0x00000080;
+                interactType_ = input.readEnum();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 8
               case 18: {
-                input.readMessage(
-                    internalGetVehiclePosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 26: {
-                input.readMessage(
-                    internalGetMemberFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 42: {
                 input.readMessage(
                     internalGetVehicleRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 42
+              } // case 18
+              case 24: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 24
+              case 32: {
+                VehicleType_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 32
+              case 50: {
+                input.readMessage(
+                    internalGetMemberFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 50
               case 56: {
                 gadgetId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
-              case 72: {
+              case 74: {
+                input.readMessage(
+                    internalGetVehiclePosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 74
+              case 80: {
+                interactReason_ = input.readEnum();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 80
+              case 88: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 72
-              case 88: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
               } // case 88
-              case 104: {
-                interactType_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 104
-              case 120: {
-                VehicleType_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -857,14 +857,14 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> VehiclePosBuilder_;
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        * @return Whether the vehiclePos field is set.
        */
       public boolean hasVehiclePos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        * @return The vehiclePos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getVehiclePos() {
@@ -875,7 +875,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        */
       public Builder setVehiclePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (VehiclePosBuilder_ == null) {
@@ -889,7 +889,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        */
       public Builder setVehiclePos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -903,7 +903,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        */
       public Builder mergeVehiclePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (VehiclePosBuilder_ == null) {
@@ -924,7 +924,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        */
       public Builder clearVehiclePos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -937,7 +937,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getVehiclePosBuilder() {
         bitField0_ |= 0x00000001;
@@ -945,7 +945,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return internalGetVehiclePosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehiclePosOrBuilder() {
         if (VehiclePosBuilder_ != null) {
@@ -956,7 +956,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector _vehicle_pos = 2;</code>
+       * <code>.Vector _vehicle_pos = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -976,14 +976,14 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember, emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.Builder, emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMemberOrBuilder> memberBuilder_;
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        * @return Whether the member field is set.
        */
       public boolean hasMember() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        * @return The member.
        */
       public emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember getMember() {
@@ -994,7 +994,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        */
       public Builder setMember(emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember value) {
         if (memberBuilder_ == null) {
@@ -1008,7 +1008,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        */
       public Builder setMember(
           emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.Builder builderForValue) {
@@ -1022,7 +1022,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        */
       public Builder mergeMember(emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember value) {
         if (memberBuilder_ == null) {
@@ -1043,7 +1043,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        */
       public Builder clearMember() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1056,7 +1056,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        */
       public emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.Builder getMemberBuilder() {
         bitField0_ |= 0x00000002;
@@ -1064,7 +1064,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return internalGetMemberFieldBuilder().getBuilder();
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        */
       public emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMemberOrBuilder getMemberOrBuilder() {
         if (memberBuilder_ != null) {
@@ -1075,7 +1075,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.VehicleMember member = 3;</code>
+       * <code>.VehicleMember member = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember, emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.Builder, emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMemberOrBuilder> 
@@ -1095,14 +1095,14 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> VehicleRotBuilder_;
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        * @return Whether the vehicleRot field is set.
        */
       public boolean hasVehicleRot() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        * @return The vehicleRot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot() {
@@ -1113,7 +1113,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        */
       public Builder setVehicleRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (VehicleRotBuilder_ == null) {
@@ -1127,7 +1127,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        */
       public Builder setVehicleRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1141,7 +1141,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        */
       public Builder mergeVehicleRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (VehicleRotBuilder_ == null) {
@@ -1162,7 +1162,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        */
       public Builder clearVehicleRot() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1175,7 +1175,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getVehicleRotBuilder() {
         bitField0_ |= 0x00000004;
@@ -1183,7 +1183,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return internalGetVehicleRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder() {
         if (VehicleRotBuilder_ != null) {
@@ -1194,7 +1194,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector _vehicle_rot = 5;</code>
+       * <code>.Vector _vehicle_rot = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1212,14 +1212,14 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
 
       private int interactType_ = 0;
       /**
-       * <code>.VehicleInteractType interact_type = 13;</code>
+       * <code>.VehicleInteractType interact_type = 1;</code>
        * @return The enum numeric value on the wire for interactType.
        */
       @java.lang.Override public int getInteractTypeValue() {
         return interactType_;
       }
       /**
-       * <code>.VehicleInteractType interact_type = 13;</code>
+       * <code>.VehicleInteractType interact_type = 1;</code>
        * @param value The enum numeric value on the wire for interactType to set.
        * @return This builder for chaining.
        */
@@ -1230,7 +1230,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleInteractType interact_type = 13;</code>
+       * <code>.VehicleInteractType interact_type = 1;</code>
        * @return The interactType.
        */
       @java.lang.Override
@@ -1239,7 +1239,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.VehicleInteractType interact_type = 13;</code>
+       * <code>.VehicleInteractType interact_type = 1;</code>
        * @param value The interactType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1252,7 +1252,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleInteractType interact_type = 13;</code>
+       * <code>.VehicleInteractType interact_type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearInteractType() {
@@ -1264,7 +1264,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 3;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1272,7 +1272,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 3;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1284,7 +1284,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1296,7 +1296,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
 
       private int VehicleType_ ;
       /**
-       * <code>uint32 _vehicle_type = 15;</code>
+       * <code>uint32 _vehicle_type = 4;</code>
        * @return The vehicleType.
        */
       @java.lang.Override
@@ -1304,7 +1304,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return VehicleType_;
       }
       /**
-       * <code>uint32 _vehicle_type = 15;</code>
+       * <code>uint32 _vehicle_type = 4;</code>
        * @param value The vehicleType to set.
        * @return This builder for chaining.
        */
@@ -1316,7 +1316,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 _vehicle_type = 15;</code>
+       * <code>uint32 _vehicle_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearVehicleType() {
@@ -1360,14 +1360,14 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
 
       private int interactReason_ = 0;
       /**
-       * <code>.VehicleInteractReason interact_reason = 1;</code>
+       * <code>.VehicleInteractReason interact_reason = 10;</code>
        * @return The enum numeric value on the wire for interactReason.
        */
       @java.lang.Override public int getInteractReasonValue() {
         return interactReason_;
       }
       /**
-       * <code>.VehicleInteractReason interact_reason = 1;</code>
+       * <code>.VehicleInteractReason interact_reason = 10;</code>
        * @param value The enum numeric value on the wire for interactReason to set.
        * @return This builder for chaining.
        */
@@ -1378,7 +1378,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleInteractReason interact_reason = 1;</code>
+       * <code>.VehicleInteractReason interact_reason = 10;</code>
        * @return The interactReason.
        */
       @java.lang.Override
@@ -1387,7 +1387,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.VehicleInteractReasonOuterClass.VehicleInteractReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.VehicleInteractReason interact_reason = 1;</code>
+       * <code>.VehicleInteractReason interact_reason = 10;</code>
        * @param value The interactReason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1400,7 +1400,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.VehicleInteractReason interact_reason = 1;</code>
+       * <code>.VehicleInteractReason interact_reason = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearInteractReason() {
@@ -1412,7 +1412,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -1420,7 +1420,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -1432,7 +1432,7 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -1510,14 +1510,14 @@ public final class VehicleInteractRspOuterClass extends com.google.protobuf.Gene
       "\n\030VehicleInteractRsp.proto\032\014Vector.proto" +
       "\032\033VehicleInteractReason.proto\032\031VehicleIn" +
       "teractType.proto\032\023VehicleMember.proto\"\236\002" +
-      "\n\022VehicleInteractRsp\022\035\n\014_vehicle_pos\030\002 \001" +
-      "(\0132\007.Vector\022\036\n\006member\030\003 \001(\0132\016.VehicleMem" +
-      "ber\022\035\n\014_vehicle_rot\030\005 \001(\0132\007.Vector\022+\n\rin" +
-      "teract_type\030\r \001(\0162\024.VehicleInteractType\022" +
-      "\017\n\007retcode\030\013 \001(\005\022\025\n\r_vehicle_type\030\017 \001(\r\022" +
-      "\021\n\tgadget_id\030\007 \001(\r\022/\n\017interact_reason\030\001 " +
+      "\n\022VehicleInteractRsp\022\035\n\014_vehicle_pos\030\t \001" +
+      "(\0132\007.Vector\022\036\n\006member\030\006 \001(\0132\016.VehicleMem" +
+      "ber\022\035\n\014_vehicle_rot\030\002 \001(\0132\007.Vector\022+\n\rin" +
+      "teract_type\030\001 \001(\0162\024.VehicleInteractType\022" +
+      "\017\n\007retcode\030\003 \001(\005\022\025\n\r_vehicle_type\030\004 \001(\r\022" +
+      "\021\n\tgadget_id\030\007 \001(\r\022/\n\017interact_reason\030\n " +
       "\001(\0162\026.VehicleInteractReason\022\021\n\tentity_id" +
-      "\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

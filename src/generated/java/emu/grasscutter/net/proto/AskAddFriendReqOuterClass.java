@@ -31,13 +31,13 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 4;</code>
+     * <code>uint32 target_uid = 14;</code>
      * @return The targetUid.
      */
     int getTargetUid();
 
     /**
-     * <code>uint32 source_id = 13;</code>
+     * <code>uint32 source_id = 12;</code>
      * @return The sourceId.
      */
     int getSourceId();
@@ -84,10 +84,10 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.AskAddFriendReqOuterClass.AskAddFriendReq.class, emu.grasscutter.net.proto.AskAddFriendReqOuterClass.AskAddFriendReq.Builder.class);
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 4;
+    public static final int TARGET_UID_FIELD_NUMBER = 14;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 4;</code>
+     * <code>uint32 target_uid = 14;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
       return targetUid_;
     }
 
-    public static final int SOURCE_ID_FIELD_NUMBER = 13;
+    public static final int SOURCE_ID_FIELD_NUMBER = 12;
     private int sourceId_ = 0;
     /**
-     * <code>uint32 source_id = 13;</code>
+     * <code>uint32 source_id = 12;</code>
      * @return The sourceId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (targetUid_ != 0) {
-        output.writeUInt32(4, targetUid_);
-      }
       if (sourceId_ != 0) {
-        output.writeUInt32(13, sourceId_);
+        output.writeUInt32(12, sourceId_);
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(14, targetUid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (targetUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, targetUid_);
-      }
       if (sourceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, sourceId_);
+          .computeUInt32Size(12, sourceId_);
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, targetUid_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 32: {
-                targetUid_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
-              case 104: {
+              case 96: {
                 sourceId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 96
+              case 112: {
+                targetUid_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 4;</code>
+       * <code>uint32 target_uid = 14;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 4;</code>
+       * <code>uint32 target_uid = 14;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 target_uid = 4;</code>
+       * <code>uint32 target_uid = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -458,7 +458,7 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
 
       private int sourceId_ ;
       /**
-       * <code>uint32 source_id = 13;</code>
+       * <code>uint32 source_id = 12;</code>
        * @return The sourceId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
         return sourceId_;
       }
       /**
-       * <code>uint32 source_id = 13;</code>
+       * <code>uint32 source_id = 12;</code>
        * @param value The sourceId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 source_id = 13;</code>
+       * <code>uint32 source_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceId() {
@@ -554,7 +554,7 @@ public final class AskAddFriendReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025AskAddFriendReq.proto\"8\n\017AskAddFriendR" +
-      "eq\022\022\n\ntarget_uid\030\004 \001(\r\022\021\n\tsource_id\030\r \001(" +
+      "eq\022\022\n\ntarget_uid\030\016 \001(\r\022\021\n\tsource_id\030\014 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

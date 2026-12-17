@@ -31,31 +31,31 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> 
         getTokenListList();
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG getTokenList(int index);
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     int getTokenListCount();
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> 
         getTokenListOrBuilderList();
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder getTokenListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 card_id = 15;</code>
+     * <code>uint32 card_id = 11;</code>
      * @return The cardId.
      */
     int getCardId();
@@ -103,18 +103,18 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class, emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.Builder.class);
     }
 
-    public static final int TOKEN_LIST_FIELD_NUMBER = 13;
+    public static final int TOKEN_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> tokenList_;
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> getTokenListList() {
       return tokenList_;
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> 
@@ -122,21 +122,21 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
       return tokenList_;
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     @java.lang.Override
     public int getTokenListCount() {
       return tokenList_.size();
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG getTokenList(int index) {
       return tokenList_.get(index);
     }
     /**
-     * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+     * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder getTokenListOrBuilder(
@@ -144,10 +144,10 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
       return tokenList_.get(index);
     }
 
-    public static final int CARD_ID_FIELD_NUMBER = 15;
+    public static final int CARD_ID_FIELD_NUMBER = 11;
     private int cardId_ = 0;
     /**
-     * <code>uint32 card_id = 15;</code>
+     * <code>uint32 card_id = 11;</code>
      * @return The cardId.
      */
     @java.lang.Override
@@ -169,16 +169,20 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < tokenList_.size(); i++) {
-        output.writeMessage(13, tokenList_.get(i));
-      }
       if (cardId_ != 0) {
-        output.writeUInt32(15, cardId_);
+        output.writeUInt32(11, cardId_);
+      }
+      for (int i = 0; i < tokenList_.size(); i++) {
+        output.writeMessage(20000, tokenList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, cardId_);
+      }
 
           {
             final int count = tokenList_.size();
@@ -186,12 +190,8 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(tokenList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
-      if (cardId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, cardId_);
-      }
       return size;
     }
     @java.lang.Override
@@ -492,7 +492,12 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 88: {
+                cardId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
+              case 160002: {
                 emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG m =
                     input.readMessage(
                         emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.parser(),
@@ -504,12 +509,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
                   tokenListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 120: {
-                cardId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 120
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> tokenListBuilder_;
 
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> getTokenListList() {
         if (tokenListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public int getTokenListCount() {
         if (tokenListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG getTokenList(int index) {
         if (tokenListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder setTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG value) {
@@ -585,7 +585,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder setTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder addTokenList(emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG value) {
         if (tokenListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder addTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG value) {
@@ -628,7 +628,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder addTokenList(
           emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder addTokenList(
           int index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder addAllTokenList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG> values) {
@@ -671,7 +671,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder clearTokenList() {
         if (tokenListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public Builder removeTokenList(int index) {
         if (tokenListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder getTokenListBuilder(
           int index) {
         return internalGetTokenListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder getTokenListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGGOrBuilder> 
            getTokenListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder addTokenListBuilder() {
         return internalGetTokenListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.getDefaultInstance());
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder addTokenListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.getDefaultInstance());
       }
       /**
-       * <code>repeated .NAOPGAHKGGG token_list = 13;</code>
+       * <code>repeated .NAOPGAHKGGG token_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.NAOPGAHKGGGOuterClass.NAOPGAHKGGG.Builder> 
            getTokenListBuilderList() {
@@ -763,7 +763,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
 
       private int cardId_ ;
       /**
-       * <code>uint32 card_id = 15;</code>
+       * <code>uint32 card_id = 11;</code>
        * @return The cardId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return cardId_;
       }
       /**
-       * <code>uint32 card_id = 15;</code>
+       * <code>uint32 card_id = 11;</code>
        * @param value The cardId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 card_id = 15;</code>
+       * <code>uint32 card_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardId() {
@@ -859,9 +859,9 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031GCGPlayCardCostInfo.proto\032\021NAOPGAHKGGG" +
-      ".proto\"H\n\023GCGPlayCardCostInfo\022 \n\ntoken_l" +
-      "ist\030\r \003(\0132\014.NAOPGAHKGGG\022\017\n\007card_id\030\017 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      ".proto\"J\n\023GCGPlayCardCostInfo\022\"\n\ntoken_l" +
+      "ist\030\240\234\001 \003(\0132\014.NAOPGAHKGGG\022\017\n\007card_id\030\013 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,13 +31,13 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_open = 1;</code>
+     * <code>bool is_open = 14;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 reliquary_set_id = 7;</code>
+     * <code>uint32 reliquary_set_id = 9;</code>
      * @return The reliquarySetId.
      */
     int getReliquarySetId();
@@ -84,10 +84,10 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
               emu.grasscutter.net.proto.SetReliquaryDefaultSchemeReqOuterClass.SetReliquaryDefaultSchemeReq.class, emu.grasscutter.net.proto.SetReliquaryDefaultSchemeReqOuterClass.SetReliquaryDefaultSchemeReq.Builder.class);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 1;
+    public static final int IS_OPEN_FIELD_NUMBER = 14;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 1;</code>
+     * <code>bool is_open = 14;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
       return isOpen_;
     }
 
-    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 7;
+    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 9;
     private int reliquarySetId_ = 0;
     /**
-     * <code>uint32 reliquary_set_id = 7;</code>
+     * <code>uint32 reliquary_set_id = 9;</code>
      * @return The reliquarySetId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isOpen_ != false) {
-        output.writeBool(1, isOpen_);
-      }
       if (reliquarySetId_ != 0) {
-        output.writeUInt32(7, reliquarySetId_);
+        output.writeUInt32(9, reliquarySetId_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(14, isOpen_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isOpen_);
-      }
       if (reliquarySetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, reliquarySetId_);
+          .computeUInt32Size(9, reliquarySetId_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isOpen_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 56: {
+              case 72: {
                 reliquarySetId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 72
+              case 112: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 14;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 14;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -459,7 +459,7 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
 
       private int reliquarySetId_ ;
       /**
-       * <code>uint32 reliquary_set_id = 7;</code>
+       * <code>uint32 reliquary_set_id = 9;</code>
        * @return The reliquarySetId.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
         return reliquarySetId_;
       }
       /**
-       * <code>uint32 reliquary_set_id = 7;</code>
+       * <code>uint32 reliquary_set_id = 9;</code>
        * @param value The reliquarySetId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint32 reliquary_set_id = 7;</code>
+       * <code>uint32 reliquary_set_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearReliquarySetId() {
@@ -556,7 +556,7 @@ public final class SetReliquaryDefaultSchemeReqOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"SetReliquaryDefaultSchemeReq.proto\"I\n\034" +
       "SetReliquaryDefaultSchemeReq\022\017\n\007is_open\030" +
-      "\001 \001(\010\022\030\n\020reliquary_set_id\030\007 \001(\rB\033\n\031emu.g" +
+      "\016 \001(\010\022\030\n\020reliquary_set_id\030\t \001(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,13 +31,13 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cur_world_level = 15;</code>
+     * <code>uint32 cur_world_level = 4;</code>
      * @return The curWorldLevel.
      */
     int getCurWorldLevel();
 
     /**
-     * <code>uint32 expect_world_level = 1;</code>
+     * <code>uint32 expect_world_level = 5;</code>
      * @return The expectWorldLevel.
      */
     int getExpectWorldLevel();
@@ -88,10 +88,10 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.AdjustWorldLevelReqOuterClass.AdjustWorldLevelReq.class, emu.grasscutter.net.proto.AdjustWorldLevelReqOuterClass.AdjustWorldLevelReq.Builder.class);
     }
 
-    public static final int CUR_WORLD_LEVEL_FIELD_NUMBER = 15;
+    public static final int CUR_WORLD_LEVEL_FIELD_NUMBER = 4;
     private int curWorldLevel_ = 0;
     /**
-     * <code>uint32 cur_world_level = 15;</code>
+     * <code>uint32 cur_world_level = 4;</code>
      * @return The curWorldLevel.
      */
     @java.lang.Override
@@ -99,10 +99,10 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
       return curWorldLevel_;
     }
 
-    public static final int EXPECT_WORLD_LEVEL_FIELD_NUMBER = 1;
+    public static final int EXPECT_WORLD_LEVEL_FIELD_NUMBER = 5;
     private int expectWorldLevel_ = 0;
     /**
-     * <code>uint32 expect_world_level = 1;</code>
+     * <code>uint32 expect_world_level = 5;</code>
      * @return The expectWorldLevel.
      */
     @java.lang.Override
@@ -124,23 +124,23 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (expectWorldLevel_ != 0) {
-        output.writeUInt32(1, expectWorldLevel_);
-      }
       if (curWorldLevel_ != 0) {
-        output.writeUInt32(15, curWorldLevel_);
+        output.writeUInt32(4, curWorldLevel_);
+      }
+      if (expectWorldLevel_ != 0) {
+        output.writeUInt32(5, expectWorldLevel_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (expectWorldLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, expectWorldLevel_);
-      }
       if (curWorldLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, curWorldLevel_);
+          .computeUInt32Size(4, curWorldLevel_);
+      }
+      if (expectWorldLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, expectWorldLevel_);
       }
       return size;
     }
@@ -405,16 +405,16 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 8: {
-                expectWorldLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 120: {
+              case 32: {
                 curWorldLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 32
+              case 40: {
+                expectWorldLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -434,7 +434,7 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
 
       private int curWorldLevel_ ;
       /**
-       * <code>uint32 cur_world_level = 15;</code>
+       * <code>uint32 cur_world_level = 4;</code>
        * @return The curWorldLevel.
        */
       @java.lang.Override
@@ -442,7 +442,7 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
         return curWorldLevel_;
       }
       /**
-       * <code>uint32 cur_world_level = 15;</code>
+       * <code>uint32 cur_world_level = 4;</code>
        * @param value The curWorldLevel to set.
        * @return This builder for chaining.
        */
@@ -454,7 +454,7 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 cur_world_level = 15;</code>
+       * <code>uint32 cur_world_level = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurWorldLevel() {
@@ -466,7 +466,7 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
 
       private int expectWorldLevel_ ;
       /**
-       * <code>uint32 expect_world_level = 1;</code>
+       * <code>uint32 expect_world_level = 5;</code>
        * @return The expectWorldLevel.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
         return expectWorldLevel_;
       }
       /**
-       * <code>uint32 expect_world_level = 1;</code>
+       * <code>uint32 expect_world_level = 5;</code>
        * @param value The expectWorldLevel to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 expect_world_level = 1;</code>
+       * <code>uint32 expect_world_level = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpectWorldLevel() {
@@ -562,8 +562,8 @@ public final class AdjustWorldLevelReqOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031AdjustWorldLevelReq.proto\"J\n\023AdjustWor" +
-      "ldLevelReq\022\027\n\017cur_world_level\030\017 \001(\r\022\032\n\022e" +
-      "xpect_world_level\030\001 \001(\rB\033\n\031emu.grasscutt" +
+      "ldLevelReq\022\027\n\017cur_world_level\030\004 \001(\r\022\032\n\022e" +
+      "xpect_world_level\030\005 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

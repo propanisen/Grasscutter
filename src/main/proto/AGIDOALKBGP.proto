@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 // Pinned 7.2 reference; unresolved field names retained.
 message AGIDOALKBGP {
-  uint32 CKOMAKMKPCH = 9;
-  string FGPPFLHBCHC = 11;
+  uint32 CKOMAKMKPCH = 20000;
+  string FGPPFLHBCHC = 20001;
 }

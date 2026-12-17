@@ -31,13 +31,13 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 progress = 5;</code>
+     * <code>uint32 progress = 9;</code>
      * @return The progress.
      */
     int getProgress();
 
     /**
-     * <code>bool NHLOILJDDIP = 6;</code>
+     * <code>bool NHLOILJDDIP = 20001;</code>
      * @return The nHLOILJDDIP.
      */
     boolean getNHLOILJDDIP();
@@ -84,10 +84,10 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
               emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.class, emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.Builder.class);
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 5;
+    public static final int PROGRESS_FIELD_NUMBER = 9;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 5;</code>
+     * <code>uint32 progress = 9;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       return progress_;
     }
 
-    public static final int NHLOILJDDIP_FIELD_NUMBER = 6;
+    public static final int NHLOILJDDIP_FIELD_NUMBER = 20001;
     private boolean nHLOILJDDIP_ = false;
     /**
-     * <code>bool NHLOILJDDIP = 6;</code>
+     * <code>bool NHLOILJDDIP = 20001;</code>
      * @return The nHLOILJDDIP.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (progress_ != 0) {
-        output.writeUInt32(5, progress_);
+        output.writeUInt32(9, progress_);
       }
       if (nHLOILJDDIP_ != false) {
-        output.writeBool(6, nHLOILJDDIP_);
+        output.writeBool(20001, nHLOILJDDIP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       int size = 0;
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, progress_);
+          .computeUInt32Size(9, progress_);
       }
       if (nHLOILJDDIP_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, nHLOILJDDIP_);
+          .computeBoolSize(20001, nHLOILJDDIP_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 72: {
                 progress_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 48: {
+              } // case 72
+              case 160008: {
                 nHLOILJDDIP_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 5;</code>
+       * <code>uint32 progress = 9;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
         return progress_;
       }
       /**
-       * <code>uint32 progress = 5;</code>
+       * <code>uint32 progress = 9;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 progress = 5;</code>
+       * <code>uint32 progress = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -459,7 +459,7 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
 
       private boolean nHLOILJDDIP_ ;
       /**
-       * <code>bool NHLOILJDDIP = 6;</code>
+       * <code>bool NHLOILJDDIP = 20001;</code>
        * @return The nHLOILJDDIP.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
         return nHLOILJDDIP_;
       }
       /**
-       * <code>bool NHLOILJDDIP = 6;</code>
+       * <code>bool NHLOILJDDIP = 20001;</code>
        * @param value The nHLOILJDDIP to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>bool NHLOILJDDIP = 6;</code>
+       * <code>bool NHLOILJDDIP = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearNHLOILJDDIP() {
@@ -555,10 +555,10 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
   static {
     java.lang.String[] descriptorData = {
       "\n,_NoQuestApCostAfterQuestFinishBuffInfo" +
-      ".proto\"O\n&_NoQuestApCostAfterQuestFinish" +
-      "BuffInfo\022\020\n\010progress\030\005 \001(\r\022\023\n\013NHLOILJDDI" +
-      "P\030\006 \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      ".proto\"Q\n&_NoQuestApCostAfterQuestFinish" +
+      "BuffInfo\022\020\n\010progress\030\t \001(\r\022\025\n\013NHLOILJDDI" +
+      "P\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

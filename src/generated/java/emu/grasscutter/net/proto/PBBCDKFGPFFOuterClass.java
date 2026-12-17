@@ -31,31 +31,31 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 best_score = 12;</code>
+     * <code>uint32 best_score = 20000;</code>
      * @return The bestScore.
      */
     int getBestScore();
 
     /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_open = 9;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool is_succ = 7;</code>
+     * <code>bool is_succ = 20003;</code>
      * @return The isSucc.
      */
     boolean getIsSucc();
 
     /**
-     * <code>bool is_finish = 15;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
@@ -102,10 +102,10 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PBBCDKFGPFFOuterClass.PBBCDKFGPFF.class, emu.grasscutter.net.proto.PBBCDKFGPFFOuterClass.PBBCDKFGPFF.Builder.class);
     }
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 12;
+    public static final int BEST_SCORE_FIELD_NUMBER = 20000;
     private int bestScore_ = 0;
     /**
-     * <code>uint32 best_score = 12;</code>
+     * <code>uint32 best_score = 20000;</code>
      * @return The bestScore.
      */
     @java.lang.Override
@@ -113,10 +113,10 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
       return bestScore_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 5;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20001;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 9;
+    public static final int IS_OPEN_FIELD_NUMBER = 20002;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 9;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int IS_SUCC_FIELD_NUMBER = 7;
+    public static final int IS_SUCC_FIELD_NUMBER = 20003;
     private boolean isSucc_ = false;
     /**
-     * <code>bool is_succ = 7;</code>
+     * <code>bool is_succ = 20003;</code>
      * @return The isSucc.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
       return isSucc_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 15;
+    public static final int IS_FINISH_FIELD_NUMBER = 20004;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 15;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -171,44 +171,44 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(5, levelId_);
+      if (bestScore_ != 0) {
+        output.writeUInt32(20000, bestScore_);
       }
-      if (isSucc_ != false) {
-        output.writeBool(7, isSucc_);
+      if (levelId_ != 0) {
+        output.writeUInt32(20001, levelId_);
       }
       if (isOpen_ != false) {
-        output.writeBool(9, isOpen_);
+        output.writeBool(20002, isOpen_);
       }
-      if (bestScore_ != 0) {
-        output.writeUInt32(12, bestScore_);
+      if (isSucc_ != false) {
+        output.writeBool(20003, isSucc_);
       }
       if (isFinish_ != false) {
-        output.writeBool(15, isFinish_);
+        output.writeBool(20004, isFinish_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (bestScore_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, bestScore_);
+      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, levelId_);
-      }
-      if (isSucc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isSucc_);
+          .computeUInt32Size(20001, levelId_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isOpen_);
+          .computeBoolSize(20002, isOpen_);
       }
-      if (bestScore_ != 0) {
+      if (isSucc_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, bestScore_);
+          .computeBoolSize(20003, isSucc_);
       }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isFinish_);
+          .computeBoolSize(20004, isFinish_);
       }
       return size;
     }
@@ -505,31 +505,31 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 56: {
-                isSucc_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 72: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 96: {
+              case 160000: {
                 bestScore_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
-              case 120: {
+              } // case 160000
+              case 160008: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                isSucc_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
                 isFinish_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 120
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -549,7 +549,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bestScore_ ;
       /**
-       * <code>uint32 best_score = 12;</code>
+       * <code>uint32 best_score = 20000;</code>
        * @return The bestScore.
        */
       @java.lang.Override
@@ -557,7 +557,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return bestScore_;
       }
       /**
-       * <code>uint32 best_score = 12;</code>
+       * <code>uint32 best_score = 20000;</code>
        * @param value The bestScore to set.
        * @return This builder for chaining.
        */
@@ -569,7 +569,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 best_score = 12;</code>
+       * <code>uint32 best_score = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBestScore() {
@@ -581,7 +581,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -589,7 +589,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -601,7 +601,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -613,7 +613,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 20002;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -621,7 +621,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 20002;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -633,7 +633,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -645,7 +645,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isSucc_ ;
       /**
-       * <code>bool is_succ = 7;</code>
+       * <code>bool is_succ = 20003;</code>
        * @return The isSucc.
        */
       @java.lang.Override
@@ -653,7 +653,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return isSucc_;
       }
       /**
-       * <code>bool is_succ = 7;</code>
+       * <code>bool is_succ = 20003;</code>
        * @param value The isSucc to set.
        * @return This builder for chaining.
        */
@@ -665,7 +665,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_succ = 7;</code>
+       * <code>bool is_succ = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSucc() {
@@ -677,7 +677,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 15;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -685,7 +685,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 15;</code>
+       * <code>bool is_finish = 20004;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -697,7 +697,7 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 15;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -772,11 +772,11 @@ public final class PBBCDKFGPFFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PBBCDKFGPFF.proto\"h\n\013PBBCDKFGPFF\022\022\n\nbe" +
-      "st_score\030\014 \001(\r\022\020\n\010level_id\030\005 \001(\r\022\017\n\007is_o" +
-      "pen\030\t \001(\010\022\017\n\007is_succ\030\007 \001(\010\022\021\n\tis_finish\030" +
-      "\017 \001(\010B\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "\n\021PBBCDKFGPFF.proto\"r\n\013PBBCDKFGPFF\022\024\n\nbe" +
+      "st_score\030\240\234\001 \001(\r\022\022\n\010level_id\030\241\234\001 \001(\r\022\021\n\007" +
+      "is_open\030\242\234\001 \001(\010\022\021\n\007is_succ\030\243\234\001 \001(\010\022\023\n\tis" +
+      "_finish\030\244\234\001 \001(\010B\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

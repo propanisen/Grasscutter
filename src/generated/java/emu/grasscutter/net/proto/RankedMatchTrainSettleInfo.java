@@ -31,7 +31,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 item_num = 5;</code>
+     * <code>uint32 item_num = 10;</code>
      * @return The itemNum.
      */
     int getItemNum();
@@ -54,25 +54,25 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>uint32 score = 13;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>bool is_new_record = 2;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 DPFLJBCLGDJ = 11;</code>
+     * <code>uint32 DPFLJBCLGDJ = 7;</code>
      * @return The dPFLJBCLGDJ.
      */
     int getDPFLJBCLGDJ();
 
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -120,10 +120,10 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.RankedMatchTrainSettleInfo._RankedMatchTrainSettleInfo.class, emu.grasscutter.net.proto.RankedMatchTrainSettleInfo._RankedMatchTrainSettleInfo.Builder.class);
     }
 
-    public static final int ITEM_NUM_FIELD_NUMBER = 5;
+    public static final int ITEM_NUM_FIELD_NUMBER = 10;
     private int itemNum_ = 0;
     /**
-     * <code>uint32 item_num = 5;</code>
+     * <code>uint32 item_num = 10;</code>
      * @return The itemNum.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 13;
+    public static final int SCORE_FIELD_NUMBER = 2;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 13;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -171,10 +171,10 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
       return score_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 2;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 2;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -182,10 +182,10 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
       return isNewRecord_;
     }
 
-    public static final int DPFLJBCLGDJ_FIELD_NUMBER = 11;
+    public static final int DPFLJBCLGDJ_FIELD_NUMBER = 7;
     private int dPFLJBCLGDJ_ = 0;
     /**
-     * <code>uint32 DPFLJBCLGDJ = 11;</code>
+     * <code>uint32 DPFLJBCLGDJ = 7;</code>
      * @return The dPFLJBCLGDJ.
      */
     @java.lang.Override
@@ -193,10 +193,10 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
       return dPFLJBCLGDJ_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 7;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -218,58 +218,58 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isNewRecord_ != false) {
-        output.writeBool(2, isNewRecord_);
+      if (score_ != 0) {
+        output.writeUInt32(2, score_);
       }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         output.writeEnum(4, reason_);
       }
-      if (itemNum_ != 0) {
-        output.writeUInt32(5, itemNum_);
+      if (dPFLJBCLGDJ_ != 0) {
+        output.writeUInt32(7, dPFLJBCLGDJ_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(7, levelId_);
+      if (isNewRecord_ != false) {
+        output.writeBool(8, isNewRecord_);
       }
       if (useTime_ != 0) {
         output.writeUInt32(9, useTime_);
       }
-      if (dPFLJBCLGDJ_ != 0) {
-        output.writeUInt32(11, dPFLJBCLGDJ_);
+      if (itemNum_ != 0) {
+        output.writeUInt32(10, itemNum_);
       }
-      if (score_ != 0) {
-        output.writeUInt32(13, score_);
+      if (levelId_ != 0) {
+        output.writeUInt32(12, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isNewRecord_ != false) {
+      if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isNewRecord_);
+          .computeUInt32Size(2, score_);
       }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(4, reason_);
       }
-      if (itemNum_ != 0) {
+      if (dPFLJBCLGDJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, itemNum_);
+          .computeUInt32Size(7, dPFLJBCLGDJ_);
       }
-      if (levelId_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, levelId_);
+          .computeBoolSize(8, isNewRecord_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, useTime_);
       }
-      if (dPFLJBCLGDJ_ != 0) {
+      if (itemNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, dPFLJBCLGDJ_);
+          .computeUInt32Size(10, itemNum_);
       }
-      if (score_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, score_);
+          .computeUInt32Size(12, levelId_);
       }
       return size;
     }
@@ -586,8 +586,8 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
                 done = true;
                 break;
               case 16: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 16
               case 32: {
@@ -595,31 +595,31 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
                 bitField0_ |= 0x00000004;
                 break;
               } // case 32
-              case 40: {
-                itemNum_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
               case 56: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                dPFLJBCLGDJ_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 56
+              case 64: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 64
               case 72: {
                 useTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 72
-              case 88: {
-                dPFLJBCLGDJ_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+              case 80: {
+                itemNum_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 88
-              case 104: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              } // case 80
+              case 96: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 104
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -639,7 +639,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
 
       private int itemNum_ ;
       /**
-       * <code>uint32 item_num = 5;</code>
+       * <code>uint32 item_num = 10;</code>
        * @return The itemNum.
        */
       @java.lang.Override
@@ -647,7 +647,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return itemNum_;
       }
       /**
-       * <code>uint32 item_num = 5;</code>
+       * <code>uint32 item_num = 10;</code>
        * @param value The itemNum to set.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 item_num = 5;</code>
+       * <code>uint32 item_num = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemNum() {
@@ -755,7 +755,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
 
       private int score_ ;
       /**
-       * <code>uint32 score = 13;</code>
+       * <code>uint32 score = 2;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -763,7 +763,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return score_;
       }
       /**
-       * <code>uint32 score = 13;</code>
+       * <code>uint32 score = 2;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -775,7 +775,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 score = 13;</code>
+       * <code>uint32 score = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -787,7 +787,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -795,7 +795,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 8;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -807,7 +807,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -819,7 +819,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
 
       private int dPFLJBCLGDJ_ ;
       /**
-       * <code>uint32 DPFLJBCLGDJ = 11;</code>
+       * <code>uint32 DPFLJBCLGDJ = 7;</code>
        * @return The dPFLJBCLGDJ.
        */
       @java.lang.Override
@@ -827,7 +827,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return dPFLJBCLGDJ_;
       }
       /**
-       * <code>uint32 DPFLJBCLGDJ = 11;</code>
+       * <code>uint32 DPFLJBCLGDJ = 7;</code>
        * @param value The dPFLJBCLGDJ to set.
        * @return This builder for chaining.
        */
@@ -839,7 +839,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 DPFLJBCLGDJ = 11;</code>
+       * <code>uint32 DPFLJBCLGDJ = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearDPFLJBCLGDJ() {
@@ -851,7 +851,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -859,7 +859,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 12;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -871,7 +871,7 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -948,10 +948,10 @@ public final class RankedMatchTrainSettleInfo extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_RankedMatchTrainSettleInfo.proto\032\027Gal" +
       "leryStopReason.proto\"\262\001\n\033_RankedMatchTra" +
-      "inSettleInfo\022\020\n\010item_num\030\005 \001(\r\022\020\n\010use_ti" +
+      "inSettleInfo\022\020\n\010item_num\030\n \001(\r\022\020\n\010use_ti" +
       "me\030\t \001(\r\022\"\n\006reason\030\004 \001(\0162\022.GalleryStopRe" +
-      "ason\022\r\n\005score\030\r \001(\r\022\025\n\ris_new_record\030\002 \001" +
-      "(\010\022\023\n\013DPFLJBCLGDJ\030\013 \001(\r\022\020\n\010level_id\030\007 \001(" +
+      "ason\022\r\n\005score\030\002 \001(\r\022\025\n\ris_new_record\030\010 \001" +
+      "(\010\022\023\n\013DPFLJBCLGDJ\030\007 \001(\r\022\020\n\010level_id\030\014 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

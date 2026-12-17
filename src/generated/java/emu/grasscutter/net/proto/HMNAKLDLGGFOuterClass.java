@@ -31,48 +31,48 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP> 
         getNNJAEBPGEBDList();
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP getNNJAEBPGEBD(int index);
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     int getNNJAEBPGEBDCount();
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCPOrBuilder> 
         getNNJAEBPGEBDOrBuilderList();
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCPOrBuilder getNNJAEBPGEBDOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+     * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
      * @return A list containing the oPCJALLNAGK.
      */
     java.util.List<java.lang.Integer> getOPCJALLNAGKList();
     /**
-     * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+     * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
      * @return The count of oPCJALLNAGK.
      */
     int getOPCJALLNAGKCount();
     /**
-     * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+     * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
      * @param index The index of the element to return.
      * @return The oPCJALLNAGK at the given index.
      */
     int getOPCJALLNAGK(int index);
 
     /**
-     * <code>uint32 LLKBGEFIHAL = 3;</code>
+     * <code>uint32 LLKBGEFIHAL = 20002;</code>
      * @return The lLKBGEFIHAL.
      */
     int getLLKBGEFIHAL();
@@ -121,18 +121,18 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HMNAKLDLGGFOuterClass.HMNAKLDLGGF.class, emu.grasscutter.net.proto.HMNAKLDLGGFOuterClass.HMNAKLDLGGF.Builder.class);
     }
 
-    public static final int NNJAEBPGEBD_FIELD_NUMBER = 6;
+    public static final int NNJAEBPGEBD_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP> nNJAEBPGEBD_;
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP> getNNJAEBPGEBDList() {
       return nNJAEBPGEBD_;
     }
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCPOrBuilder> 
@@ -140,21 +140,21 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
       return nNJAEBPGEBD_;
     }
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     @java.lang.Override
     public int getNNJAEBPGEBDCount() {
       return nNJAEBPGEBD_.size();
     }
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP getNNJAEBPGEBD(int index) {
       return nNJAEBPGEBD_.get(index);
     }
     /**
-     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+     * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCPOrBuilder getNNJAEBPGEBDOrBuilder(
@@ -162,12 +162,12 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
       return nNJAEBPGEBD_.get(index);
     }
 
-    public static final int OPCJALLNAGK_FIELD_NUMBER = 10;
+    public static final int OPCJALLNAGK_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList oPCJALLNAGK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+     * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
      * @return A list containing the oPCJALLNAGK.
      */
     @java.lang.Override
@@ -176,14 +176,14 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
       return oPCJALLNAGK_;
     }
     /**
-     * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+     * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
      * @return The count of oPCJALLNAGK.
      */
     public int getOPCJALLNAGKCount() {
       return oPCJALLNAGK_.size();
     }
     /**
-     * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+     * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
      * @param index The index of the element to return.
      * @return The oPCJALLNAGK at the given index.
      */
@@ -192,10 +192,10 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int oPCJALLNAGKMemoizedSerializedSize = -1;
 
-    public static final int LLKBGEFIHAL_FIELD_NUMBER = 3;
+    public static final int LLKBGEFIHAL_FIELD_NUMBER = 20002;
     private int lLKBGEFIHAL_ = 0;
     /**
-     * <code>uint32 LLKBGEFIHAL = 3;</code>
+     * <code>uint32 LLKBGEFIHAL = 20002;</code>
      * @return The lLKBGEFIHAL.
      */
     @java.lang.Override
@@ -218,27 +218,23 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (lLKBGEFIHAL_ != 0) {
-        output.writeUInt32(3, lLKBGEFIHAL_);
-      }
       for (int i = 0; i < nNJAEBPGEBD_.size(); i++) {
-        output.writeMessage(6, nNJAEBPGEBD_.get(i));
+        output.writeMessage(20000, nNJAEBPGEBD_.get(i));
       }
       if (getOPCJALLNAGKList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(oPCJALLNAGKMemoizedSerializedSize);
       }
       for (int i = 0; i < oPCJALLNAGK_.size(); i++) {
         output.writeUInt32NoTag(oPCJALLNAGK_.getInt(i));
       }
+      if (lLKBGEFIHAL_ != 0) {
+        output.writeUInt32(20002, lLKBGEFIHAL_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lLKBGEFIHAL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, lLKBGEFIHAL_);
-      }
 
           {
             final int count = nNJAEBPGEBD_.size();
@@ -246,7 +242,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(nNJAEBPGEBD_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       {
         int dataSize = 0;
@@ -256,11 +252,15 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getOPCJALLNAGKList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         oPCJALLNAGKMemoizedSerializedSize = dataSize;
+      }
+      if (lLKBGEFIHAL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, lLKBGEFIHAL_);
       }
       return size;
     }
@@ -584,12 +584,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                lLKBGEFIHAL_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 50: {
+              case 160002: {
                 emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP m =
                     input.readMessage(
                         emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.parser(),
@@ -601,14 +596,14 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
                   nNJAEBPGEBDBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 80: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
                 ensureOPCJALLNAGKIsMutable();
                 oPCJALLNAGK_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureOPCJALLNAGKIsMutable();
@@ -617,7 +612,12 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
+              } // case 160010
+              case 160016: {
+                lLKBGEFIHAL_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -648,7 +648,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCPOrBuilder> nNJAEBPGEBDBuilder_;
 
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP> getNNJAEBPGEBDList() {
         if (nNJAEBPGEBDBuilder_ == null) {
@@ -658,7 +658,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public int getNNJAEBPGEBDCount() {
         if (nNJAEBPGEBDBuilder_ == null) {
@@ -668,7 +668,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP getNNJAEBPGEBD(int index) {
         if (nNJAEBPGEBDBuilder_ == null) {
@@ -678,7 +678,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder setNNJAEBPGEBD(
           int index, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP value) {
@@ -693,7 +693,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder setNNJAEBPGEBD(
           int index, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder builderForValue) {
@@ -707,7 +707,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder addNNJAEBPGEBD(emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP value) {
         if (nNJAEBPGEBDBuilder_ == null) {
@@ -721,7 +721,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder addNNJAEBPGEBD(
           int index, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP value) {
@@ -736,7 +736,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder addNNJAEBPGEBD(
           emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder builderForValue) {
@@ -750,7 +750,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder addNNJAEBPGEBD(
           int index, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder builderForValue) {
@@ -764,7 +764,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder addAllNNJAEBPGEBD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP> values) {
@@ -779,7 +779,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder clearNNJAEBPGEBD() {
         if (nNJAEBPGEBDBuilder_ == null) {
@@ -792,7 +792,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public Builder removeNNJAEBPGEBD(int index) {
         if (nNJAEBPGEBDBuilder_ == null) {
@@ -805,14 +805,14 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder getNNJAEBPGEBDBuilder(
           int index) {
         return internalGetNNJAEBPGEBDFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCPOrBuilder getNNJAEBPGEBDOrBuilder(
           int index) {
@@ -822,7 +822,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCPOrBuilder> 
            getNNJAEBPGEBDOrBuilderList() {
@@ -833,14 +833,14 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder addNNJAEBPGEBDBuilder() {
         return internalGetNNJAEBPGEBDFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.getDefaultInstance());
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder addNNJAEBPGEBDBuilder(
           int index) {
@@ -848,7 +848,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.getDefaultInstance());
       }
       /**
-       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 6;</code>
+       * <code>repeated .CADPEFKILCP NNJAEBPGEBD = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder> 
            getNNJAEBPGEBDBuilderList() {
@@ -877,7 +877,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+       * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
        * @return A list containing the oPCJALLNAGK.
        */
       public java.util.List<java.lang.Integer>
@@ -886,14 +886,14 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return oPCJALLNAGK_;
       }
       /**
-       * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+       * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
        * @return The count of oPCJALLNAGK.
        */
       public int getOPCJALLNAGKCount() {
         return oPCJALLNAGK_.size();
       }
       /**
-       * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+       * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
        * @param index The index of the element to return.
        * @return The oPCJALLNAGK at the given index.
        */
@@ -901,7 +901,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return oPCJALLNAGK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+       * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
        * @param index The index to set the value at.
        * @param value The oPCJALLNAGK to set.
        * @return This builder for chaining.
@@ -916,7 +916,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+       * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
        * @param value The oPCJALLNAGK to add.
        * @return This builder for chaining.
        */
@@ -929,7 +929,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+       * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
        * @param values The oPCJALLNAGK to add.
        * @return This builder for chaining.
        */
@@ -943,7 +943,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 OPCJALLNAGK = 10;</code>
+       * <code>repeated uint32 OPCJALLNAGK = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearOPCJALLNAGK() {
@@ -955,7 +955,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lLKBGEFIHAL_ ;
       /**
-       * <code>uint32 LLKBGEFIHAL = 3;</code>
+       * <code>uint32 LLKBGEFIHAL = 20002;</code>
        * @return The lLKBGEFIHAL.
        */
       @java.lang.Override
@@ -963,7 +963,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return lLKBGEFIHAL_;
       }
       /**
-       * <code>uint32 LLKBGEFIHAL = 3;</code>
+       * <code>uint32 LLKBGEFIHAL = 20002;</code>
        * @param value The lLKBGEFIHAL to set.
        * @return This builder for chaining.
        */
@@ -975,7 +975,7 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LLKBGEFIHAL = 3;</code>
+       * <code>uint32 LLKBGEFIHAL = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLLKBGEFIHAL() {
@@ -1050,11 +1050,11 @@ public final class HMNAKLDLGGFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HMNAKLDLGGF.proto\032\021CADPEFKILCP.proto\"Z" +
-      "\n\013HMNAKLDLGGF\022!\n\013NNJAEBPGEBD\030\006 \003(\0132\014.CAD" +
-      "PEFKILCP\022\023\n\013OPCJALLNAGK\030\n \003(\r\022\023\n\013LLKBGEF" +
-      "IHAL\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\021HMNAKLDLGGF.proto\032\021CADPEFKILCP.proto\"`" +
+      "\n\013HMNAKLDLGGF\022#\n\013NNJAEBPGEBD\030\240\234\001 \003(\0132\014.C" +
+      "ADPEFKILCP\022\025\n\013OPCJALLNAGK\030\241\234\001 \003(\r\022\025\n\013LLK" +
+      "BGEFIHAL\030\242\234\001 \001(\rB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

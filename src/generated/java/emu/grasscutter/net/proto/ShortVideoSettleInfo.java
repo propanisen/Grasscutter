@@ -31,24 +31,24 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 5;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 use_time = 2;</code>
+     * <code>uint32 use_time = 12;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>.GalleryStopReason reason = 15;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.GalleryStopReason reason = 15;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
@@ -96,10 +96,10 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.ShortVideoSettleInfo._ShortVideoSettleInfo.class, emu.grasscutter.net.proto.ShortVideoSettleInfo._ShortVideoSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
+    public static final int LEVEL_ID_FIELD_NUMBER = 5;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 5;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
       return levelId_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 2;
+    public static final int USE_TIME_FIELD_NUMBER = 12;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 2;</code>
+     * <code>uint32 use_time = 12;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -118,17 +118,17 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
       return useTime_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 15;
+    public static final int REASON_FIELD_NUMBER = 4;
     private int reason_ = 0;
     /**
-     * <code>.GalleryStopReason reason = 15;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.GalleryStopReason reason = 15;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
@@ -150,30 +150,30 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (useTime_ != 0) {
-        output.writeUInt32(2, useTime_);
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+        output.writeEnum(4, reason_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
+        output.writeUInt32(5, levelId_);
       }
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        output.writeEnum(15, reason_);
+      if (useTime_ != 0) {
+        output.writeUInt32(12, useTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (useTime_ != 0) {
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, useTime_);
+          .computeEnumSize(4, reason_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
+          .computeUInt32Size(5, levelId_);
       }
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+      if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, reason_);
+          .computeUInt32Size(12, useTime_);
       }
       return size;
     }
@@ -444,21 +444,21 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 16: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 48: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 48
-              case 120: {
+              case 32: {
                 reason_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 32
+              case 40: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 96: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -478,7 +478,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 5;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -486,7 +486,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 5;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -498,7 +498,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -510,7 +510,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 2;</code>
+       * <code>uint32 use_time = 12;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -518,7 +518,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 2;</code>
+       * <code>uint32 use_time = 12;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -530,7 +530,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 use_time = 2;</code>
+       * <code>uint32 use_time = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -542,14 +542,14 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int reason_ = 0;
       /**
-       * <code>.GalleryStopReason reason = 15;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.GalleryStopReason reason = 15;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 15;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
         return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GalleryStopReason reason = 15;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -582,7 +582,7 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 15;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -659,8 +659,8 @@ public final class ShortVideoSettleInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_ShortVideoSettleInfo.proto\032\027GallerySt" +
       "opReason.proto\"_\n\025_ShortVideoSettleInfo\022" +
-      "\020\n\010level_id\030\006 \001(\r\022\020\n\010use_time\030\002 \001(\r\022\"\n\006r" +
-      "eason\030\017 \001(\0162\022.GalleryStopReasonB\033\n\031emu.g" +
+      "\020\n\010level_id\030\005 \001(\r\022\020\n\010use_time\030\014 \001(\r\022\"\n\006r" +
+      "eason\030\004 \001(\0162\022.GalleryStopReasonB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

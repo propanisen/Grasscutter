@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message LIEDMPJGMED {
-  float MMAFKIIIHGC = 3;
-  float PFJKCFCGGGE = 2;
-  uint32 FAICONIIIAN = 1;
+  float MMAFKIIIHGC = 20000;
+  float PFJKCFCGGGE = 20001;
+  uint32 FAICONIIIAN = 20002;
 }

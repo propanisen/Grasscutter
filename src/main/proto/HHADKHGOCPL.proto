@@ -5,9 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "EMOLMHKIMBE.proto";
 
 message HHADKHGOCPL {
-  EMOLMHKIMBE NCGIMFGDIPG = 505;
-  int32 IDCCGKLBMHL = 503;
-  int32 EJANIOOPFHP = 504;
-  float ECCLIIIBOLE = 502;
-  bool HMOFNODLMBL = 501;
+  EMOLMHKIMBE NCGIMFGDIPG = 20000;
+  int32 IDCCGKLBMHL = 20001;
+  int32 EJANIOOPFHP = 20002;
+  float ECCLIIIBOLE = 20003;
+  bool HMOFNODLMBL = 20004;
 }

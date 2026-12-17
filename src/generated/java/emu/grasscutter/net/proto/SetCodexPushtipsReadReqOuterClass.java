@@ -31,13 +31,13 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 codex_id = 5;</code>
+     * <code>uint32 codex_id = 15;</code>
      * @return The codexId.
      */
     int getCodexId();
 
     /**
-     * <code>uint32 type_id = 14;</code>
+     * <code>uint32 type_id = 4;</code>
      * @return The typeId.
      */
     int getTypeId();
@@ -84,10 +84,10 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.SetCodexPushtipsReadReqOuterClass.SetCodexPushtipsReadReq.class, emu.grasscutter.net.proto.SetCodexPushtipsReadReqOuterClass.SetCodexPushtipsReadReq.Builder.class);
     }
 
-    public static final int CODEX_ID_FIELD_NUMBER = 5;
+    public static final int CODEX_ID_FIELD_NUMBER = 15;
     private int codexId_ = 0;
     /**
-     * <code>uint32 codex_id = 5;</code>
+     * <code>uint32 codex_id = 15;</code>
      * @return The codexId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
       return codexId_;
     }
 
-    public static final int TYPE_ID_FIELD_NUMBER = 14;
+    public static final int TYPE_ID_FIELD_NUMBER = 4;
     private int typeId_ = 0;
     /**
-     * <code>uint32 type_id = 14;</code>
+     * <code>uint32 type_id = 4;</code>
      * @return The typeId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (codexId_ != 0) {
-        output.writeUInt32(5, codexId_);
-      }
       if (typeId_ != 0) {
-        output.writeUInt32(14, typeId_);
+        output.writeUInt32(4, typeId_);
+      }
+      if (codexId_ != 0) {
+        output.writeUInt32(15, codexId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (codexId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, codexId_);
-      }
       if (typeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, typeId_);
+          .computeUInt32Size(4, typeId_);
+      }
+      if (codexId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, codexId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 40: {
-                codexId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
-              case 112: {
+              case 32: {
                 typeId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 32
+              case 120: {
+                codexId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
 
       private int codexId_ ;
       /**
-       * <code>uint32 codex_id = 5;</code>
+       * <code>uint32 codex_id = 15;</code>
        * @return The codexId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
         return codexId_;
       }
       /**
-       * <code>uint32 codex_id = 5;</code>
+       * <code>uint32 codex_id = 15;</code>
        * @param value The codexId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 codex_id = 5;</code>
+       * <code>uint32 codex_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCodexId() {
@@ -458,7 +458,7 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
 
       private int typeId_ ;
       /**
-       * <code>uint32 type_id = 14;</code>
+       * <code>uint32 type_id = 4;</code>
        * @return The typeId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
         return typeId_;
       }
       /**
-       * <code>uint32 type_id = 14;</code>
+       * <code>uint32 type_id = 4;</code>
        * @param value The typeId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 type_id = 14;</code>
+       * <code>uint32 type_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearTypeId() {
@@ -554,8 +554,8 @@ public final class SetCodexPushtipsReadReqOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035SetCodexPushtipsReadReq.proto\"<\n\027SetCo" +
-      "dexPushtipsReadReq\022\020\n\010codex_id\030\005 \001(\r\022\017\n\007" +
-      "type_id\030\016 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "dexPushtipsReadReq\022\020\n\010codex_id\030\017 \001(\r\022\017\n\007" +
+      "type_id\030\004 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,254 +31,254 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool OJPHIPCONHJ = 2;</code>
+     * <code>bool OJPHIPCONHJ = 20000;</code>
      * @return The oJPHIPCONHJ.
      */
     boolean getOJPHIPCONHJ();
 
     /**
-     * <code>int32 AKHGCHLPBOE = 1;</code>
+     * <code>int32 AKHGCHLPBOE = 20001;</code>
      * @return The aKHGCHLPBOE.
      */
     int getAKHGCHLPBOE();
 
     /**
-     * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+     * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
      * @return Whether the attachEffect field is set.
      */
     boolean hasAttachEffect();
     /**
-     * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+     * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
      * @return The attachEffect.
      */
     emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN getAttachEffect();
     /**
-     * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+     * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
      */
     emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGNOrBuilder getAttachEffectOrBuilder();
 
     /**
-     * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+     * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
      * @return Whether the avatarLevitate field is set.
      */
     boolean hasAvatarLevitate();
     /**
-     * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+     * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
      * @return The avatarLevitate.
      */
     emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO getAvatarLevitate();
     /**
-     * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+     * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
      */
     emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCOOrBuilder getAvatarLevitateOrBuilder();
 
     /**
-     * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+     * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
      * @return Whether the avatarSteerByCamera field is set.
      */
     boolean hasAvatarSteerByCamera();
     /**
-     * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+     * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
      * @return The avatarSteerByCamera.
      */
     emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD getAvatarSteerByCamera();
     /**
-     * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+     * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
      */
     emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPDOrBuilder getAvatarSteerByCameraOrBuilder();
 
     /**
-     * <code>._CancelInterval cancel_interval = 14;</code>
+     * <code>._CancelInterval cancel_interval = 20005;</code>
      * @return Whether the cancelInterval field is set.
      */
     boolean hasCancelInterval();
     /**
-     * <code>._CancelInterval cancel_interval = 14;</code>
+     * <code>._CancelInterval cancel_interval = 20005;</code>
      * @return The cancelInterval.
      */
     emu.grasscutter.net.proto.CancelInterval._CancelInterval getCancelInterval();
     /**
-     * <code>._CancelInterval cancel_interval = 14;</code>
+     * <code>._CancelInterval cancel_interval = 20005;</code>
      */
     emu.grasscutter.net.proto.CancelInterval._CancelIntervalOrBuilder getCancelIntervalOrBuilder();
 
     /**
-     * <code>._CanDoSkill can_do_skill = 15;</code>
+     * <code>._CanDoSkill can_do_skill = 20006;</code>
      * @return Whether the canDoSkill field is set.
      */
     boolean hasCanDoSkill();
     /**
-     * <code>._CanDoSkill can_do_skill = 15;</code>
+     * <code>._CanDoSkill can_do_skill = 20006;</code>
      * @return The canDoSkill.
      */
     emu.grasscutter.net.proto.CanDoSkill._CanDoSkill getCanDoSkill();
     /**
-     * <code>._CanDoSkill can_do_skill = 15;</code>
+     * <code>._CanDoSkill can_do_skill = 20006;</code>
      */
     emu.grasscutter.net.proto.CanDoSkill._CanDoSkillOrBuilder getCanDoSkillOrBuilder();
 
     /**
-     * <code>._BranchJump branch_jump = 16;</code>
+     * <code>._BranchJump branch_jump = 20007;</code>
      * @return Whether the branchJump field is set.
      */
     boolean hasBranchJump();
     /**
-     * <code>._BranchJump branch_jump = 16;</code>
+     * <code>._BranchJump branch_jump = 20007;</code>
      * @return The branchJump.
      */
     emu.grasscutter.net.proto.BranchJump._BranchJump getBranchJump();
     /**
-     * <code>._BranchJump branch_jump = 16;</code>
+     * <code>._BranchJump branch_jump = 20007;</code>
      */
     emu.grasscutter.net.proto.BranchJump._BranchJumpOrBuilder getBranchJumpOrBuilder();
 
     /**
-     * <code>._ComboJump combo_jump = 17;</code>
+     * <code>._ComboJump combo_jump = 20008;</code>
      * @return Whether the comboJump field is set.
      */
     boolean hasComboJump();
     /**
-     * <code>._ComboJump combo_jump = 17;</code>
+     * <code>._ComboJump combo_jump = 20008;</code>
      * @return The comboJump.
      */
     emu.grasscutter.net.proto.ComboJump._ComboJump getComboJump();
     /**
-     * <code>._ComboJump combo_jump = 17;</code>
+     * <code>._ComboJump combo_jump = 20008;</code>
      */
     emu.grasscutter.net.proto.ComboJump._ComboJumpOrBuilder getComboJumpOrBuilder();
 
     /**
-     * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+     * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
      * @return Whether the avatarEnterFocus field is set.
      */
     boolean hasAvatarEnterFocus();
     /**
-     * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+     * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
      * @return The avatarEnterFocus.
      */
     emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus getAvatarEnterFocus();
     /**
-     * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+     * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
      */
     emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocusOrBuilder getAvatarEnterFocusOrBuilder();
 
     /**
-     * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+     * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
      * @return Whether the aimUi field is set.
      */
     boolean hasAimUi();
     /**
-     * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+     * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
      * @return The aimUi.
      */
     emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG getAimUi();
     /**
-     * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+     * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
      */
     emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCGOrBuilder getAimUiOrBuilder();
 
     /**
-     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
      * @return Whether the attachShootHelperBydeffect field is set.
      */
     boolean hasAttachShootHelperBydeffect();
     /**
-     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
      * @return The attachShootHelperBydeffect.
      */
     emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect getAttachShootHelperBydeffect();
     /**
-     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
      */
     emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffectOrBuilder getAttachShootHelperBydeffectOrBuilder();
 
     /**
-     * <code>._MonsterSteer monster_steer = 21;</code>
+     * <code>._MonsterSteer monster_steer = 20012;</code>
      * @return Whether the monsterSteer field is set.
      */
     boolean hasMonsterSteer();
     /**
-     * <code>._MonsterSteer monster_steer = 21;</code>
+     * <code>._MonsterSteer monster_steer = 20012;</code>
      * @return The monsterSteer.
      */
     emu.grasscutter.net.proto.MonsterSteer._MonsterSteer getMonsterSteer();
     /**
-     * <code>._MonsterSteer monster_steer = 21;</code>
+     * <code>._MonsterSteer monster_steer = 20012;</code>
      */
     emu.grasscutter.net.proto.MonsterSteer._MonsterSteerOrBuilder getMonsterSteerOrBuilder();
 
     /**
-     * <code>._AirBranchJump air_branch_jump = 22;</code>
+     * <code>._AirBranchJump air_branch_jump = 20013;</code>
      * @return Whether the airBranchJump field is set.
      */
     boolean hasAirBranchJump();
     /**
-     * <code>._AirBranchJump air_branch_jump = 22;</code>
+     * <code>._AirBranchJump air_branch_jump = 20013;</code>
      * @return The airBranchJump.
      */
     emu.grasscutter.net.proto.AirBranchJump._AirBranchJump getAirBranchJump();
     /**
-     * <code>._AirBranchJump air_branch_jump = 22;</code>
+     * <code>._AirBranchJump air_branch_jump = 20013;</code>
      */
     emu.grasscutter.net.proto.AirBranchJump._AirBranchJumpOrBuilder getAirBranchJumpOrBuilder();
 
     /**
-     * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+     * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
      * @return Whether the specialStateDoSkill field is set.
      */
     boolean hasSpecialStateDoSkill();
     /**
-     * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+     * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
      * @return The specialStateDoSkill.
      */
     emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill getSpecialStateDoSkill();
     /**
-     * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+     * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
      */
     emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkillOrBuilder getSpecialStateDoSkillOrBuilder();
 
     /**
-     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
      * @return Whether the modifyCastSpeedRatio field is set.
      */
     boolean hasModifyCastSpeedRatio();
     /**
-     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
      * @return The modifyCastSpeedRatio.
      */
     emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP getModifyCastSpeedRatio();
     /**
-     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
      */
     emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLPOrBuilder getModifyCastSpeedRatioOrBuilder();
 
     /**
-     * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+     * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
      * @return Whether the abilityDragForce field is set.
      */
     boolean hasAbilityDragForce();
     /**
-     * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+     * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
      * @return The abilityDragForce.
      */
     emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN getAbilityDragForce();
     /**
-     * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+     * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
      */
     emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEINOrBuilder getAbilityDragForceOrBuilder();
 
     /**
-     * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+     * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
      * @return Whether the preTargeting field is set.
      */
     boolean hasPreTargeting();
     /**
-     * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+     * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
      * @return The preTargeting.
      */
     emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC getPreTargeting();
     /**
-     * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+     * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
      */
     emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOCOrBuilder getPreTargetingOrBuilder();
 
@@ -332,22 +332,22 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      ATTACH_EFFECT(11),
-      AVATAR_LEVITATE(12),
-      AVATAR_STEER_BY_CAMERA(13),
-      CANCEL_INTERVAL(14),
-      CAN_DO_SKILL(15),
-      BRANCH_JUMP(16),
-      COMBO_JUMP(17),
-      AVATAR_ENTER_FOCUS(18),
-      AIM_UI(19),
-      ATTACH_SHOOT_HELPER_BYDEFFECT(20),
-      MONSTER_STEER(21),
-      AIR_BRANCH_JUMP(22),
-      SPECIAL_STATE_DO_SKILL(23),
-      MODIFY_CAST_SPEED_RATIO(24),
-      ABILITY_DRAG_FORCE(25),
-      PRE_TARGETING(26),
+      ATTACH_EFFECT(20002),
+      AVATAR_LEVITATE(20003),
+      AVATAR_STEER_BY_CAMERA(20004),
+      CANCEL_INTERVAL(20005),
+      CAN_DO_SKILL(20006),
+      BRANCH_JUMP(20007),
+      COMBO_JUMP(20008),
+      AVATAR_ENTER_FOCUS(20009),
+      AIM_UI(20010),
+      ATTACH_SHOOT_HELPER_BYDEFFECT(20011),
+      MONSTER_STEER(20012),
+      AIR_BRANCH_JUMP(20013),
+      SPECIAL_STATE_DO_SKILL(20014),
+      MODIFY_CAST_SPEED_RATIO(20015),
+      ABILITY_DRAG_FORCE(20016),
+      PRE_TARGETING(20017),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -365,22 +365,22 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 11: return ATTACH_EFFECT;
-          case 12: return AVATAR_LEVITATE;
-          case 13: return AVATAR_STEER_BY_CAMERA;
-          case 14: return CANCEL_INTERVAL;
-          case 15: return CAN_DO_SKILL;
-          case 16: return BRANCH_JUMP;
-          case 17: return COMBO_JUMP;
-          case 18: return AVATAR_ENTER_FOCUS;
-          case 19: return AIM_UI;
-          case 20: return ATTACH_SHOOT_HELPER_BYDEFFECT;
-          case 21: return MONSTER_STEER;
-          case 22: return AIR_BRANCH_JUMP;
-          case 23: return SPECIAL_STATE_DO_SKILL;
-          case 24: return MODIFY_CAST_SPEED_RATIO;
-          case 25: return ABILITY_DRAG_FORCE;
-          case 26: return PRE_TARGETING;
+          case 20002: return ATTACH_EFFECT;
+          case 20003: return AVATAR_LEVITATE;
+          case 20004: return AVATAR_STEER_BY_CAMERA;
+          case 20005: return CANCEL_INTERVAL;
+          case 20006: return CAN_DO_SKILL;
+          case 20007: return BRANCH_JUMP;
+          case 20008: return COMBO_JUMP;
+          case 20009: return AVATAR_ENTER_FOCUS;
+          case 20010: return AIM_UI;
+          case 20011: return ATTACH_SHOOT_HELPER_BYDEFFECT;
+          case 20012: return MONSTER_STEER;
+          case 20013: return AIR_BRANCH_JUMP;
+          case 20014: return SPECIAL_STATE_DO_SKILL;
+          case 20015: return MODIFY_CAST_SPEED_RATIO;
+          case 20016: return ABILITY_DRAG_FORCE;
+          case 20017: return PRE_TARGETING;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -396,10 +396,10 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           detailCase_);
     }
 
-    public static final int OJPHIPCONHJ_FIELD_NUMBER = 2;
+    public static final int OJPHIPCONHJ_FIELD_NUMBER = 20000;
     private boolean oJPHIPCONHJ_ = false;
     /**
-     * <code>bool OJPHIPCONHJ = 2;</code>
+     * <code>bool OJPHIPCONHJ = 20000;</code>
      * @return The oJPHIPCONHJ.
      */
     @java.lang.Override
@@ -407,10 +407,10 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       return oJPHIPCONHJ_;
     }
 
-    public static final int AKHGCHLPBOE_FIELD_NUMBER = 1;
+    public static final int AKHGCHLPBOE_FIELD_NUMBER = 20001;
     private int aKHGCHLPBOE_ = 0;
     /**
-     * <code>int32 AKHGCHLPBOE = 1;</code>
+     * <code>int32 AKHGCHLPBOE = 20001;</code>
      * @return The aKHGCHLPBOE.
      */
     @java.lang.Override
@@ -418,497 +418,497 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       return aKHGCHLPBOE_;
     }
 
-    public static final int ATTACH_EFFECT_FIELD_NUMBER = 11;
+    public static final int ATTACH_EFFECT_FIELD_NUMBER = 20002;
     /**
-     * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+     * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
      * @return Whether the attachEffect field is set.
      */
     @java.lang.Override
     public boolean hasAttachEffect() {
-      return detailCase_ == 11;
+      return detailCase_ == 20002;
     }
     /**
-     * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+     * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
      * @return The attachEffect.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN getAttachEffect() {
-      if (detailCase_ == 11) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_;
       }
       return emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.getDefaultInstance();
     }
     /**
-     * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+     * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGNOrBuilder getAttachEffectOrBuilder() {
-      if (detailCase_ == 11) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_;
       }
       return emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.getDefaultInstance();
     }
 
-    public static final int AVATAR_LEVITATE_FIELD_NUMBER = 12;
+    public static final int AVATAR_LEVITATE_FIELD_NUMBER = 20003;
     /**
-     * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+     * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
      * @return Whether the avatarLevitate field is set.
      */
     @java.lang.Override
     public boolean hasAvatarLevitate() {
-      return detailCase_ == 12;
+      return detailCase_ == 20003;
     }
     /**
-     * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+     * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
      * @return The avatarLevitate.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO getAvatarLevitate() {
-      if (detailCase_ == 12) {
+      if (detailCase_ == 20003) {
          return (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_;
       }
       return emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.getDefaultInstance();
     }
     /**
-     * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+     * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCOOrBuilder getAvatarLevitateOrBuilder() {
-      if (detailCase_ == 12) {
+      if (detailCase_ == 20003) {
          return (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_;
       }
       return emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.getDefaultInstance();
     }
 
-    public static final int AVATAR_STEER_BY_CAMERA_FIELD_NUMBER = 13;
+    public static final int AVATAR_STEER_BY_CAMERA_FIELD_NUMBER = 20004;
     /**
-     * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+     * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
      * @return Whether the avatarSteerByCamera field is set.
      */
     @java.lang.Override
     public boolean hasAvatarSteerByCamera() {
-      return detailCase_ == 13;
+      return detailCase_ == 20004;
     }
     /**
-     * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+     * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
      * @return The avatarSteerByCamera.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD getAvatarSteerByCamera() {
-      if (detailCase_ == 13) {
+      if (detailCase_ == 20004) {
          return (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_;
       }
       return emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.getDefaultInstance();
     }
     /**
-     * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+     * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPDOrBuilder getAvatarSteerByCameraOrBuilder() {
-      if (detailCase_ == 13) {
+      if (detailCase_ == 20004) {
          return (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_;
       }
       return emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.getDefaultInstance();
     }
 
-    public static final int CANCEL_INTERVAL_FIELD_NUMBER = 14;
+    public static final int CANCEL_INTERVAL_FIELD_NUMBER = 20005;
     /**
-     * <code>._CancelInterval cancel_interval = 14;</code>
+     * <code>._CancelInterval cancel_interval = 20005;</code>
      * @return Whether the cancelInterval field is set.
      */
     @java.lang.Override
     public boolean hasCancelInterval() {
-      return detailCase_ == 14;
+      return detailCase_ == 20005;
     }
     /**
-     * <code>._CancelInterval cancel_interval = 14;</code>
+     * <code>._CancelInterval cancel_interval = 20005;</code>
      * @return The cancelInterval.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CancelInterval._CancelInterval getCancelInterval() {
-      if (detailCase_ == 14) {
+      if (detailCase_ == 20005) {
          return (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_;
       }
       return emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance();
     }
     /**
-     * <code>._CancelInterval cancel_interval = 14;</code>
+     * <code>._CancelInterval cancel_interval = 20005;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CancelInterval._CancelIntervalOrBuilder getCancelIntervalOrBuilder() {
-      if (detailCase_ == 14) {
+      if (detailCase_ == 20005) {
          return (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_;
       }
       return emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance();
     }
 
-    public static final int CAN_DO_SKILL_FIELD_NUMBER = 15;
+    public static final int CAN_DO_SKILL_FIELD_NUMBER = 20006;
     /**
-     * <code>._CanDoSkill can_do_skill = 15;</code>
+     * <code>._CanDoSkill can_do_skill = 20006;</code>
      * @return Whether the canDoSkill field is set.
      */
     @java.lang.Override
     public boolean hasCanDoSkill() {
-      return detailCase_ == 15;
+      return detailCase_ == 20006;
     }
     /**
-     * <code>._CanDoSkill can_do_skill = 15;</code>
+     * <code>._CanDoSkill can_do_skill = 20006;</code>
      * @return The canDoSkill.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CanDoSkill._CanDoSkill getCanDoSkill() {
-      if (detailCase_ == 15) {
+      if (detailCase_ == 20006) {
          return (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_;
       }
       return emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.getDefaultInstance();
     }
     /**
-     * <code>._CanDoSkill can_do_skill = 15;</code>
+     * <code>._CanDoSkill can_do_skill = 20006;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CanDoSkill._CanDoSkillOrBuilder getCanDoSkillOrBuilder() {
-      if (detailCase_ == 15) {
+      if (detailCase_ == 20006) {
          return (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_;
       }
       return emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.getDefaultInstance();
     }
 
-    public static final int BRANCH_JUMP_FIELD_NUMBER = 16;
+    public static final int BRANCH_JUMP_FIELD_NUMBER = 20007;
     /**
-     * <code>._BranchJump branch_jump = 16;</code>
+     * <code>._BranchJump branch_jump = 20007;</code>
      * @return Whether the branchJump field is set.
      */
     @java.lang.Override
     public boolean hasBranchJump() {
-      return detailCase_ == 16;
+      return detailCase_ == 20007;
     }
     /**
-     * <code>._BranchJump branch_jump = 16;</code>
+     * <code>._BranchJump branch_jump = 20007;</code>
      * @return The branchJump.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BranchJump._BranchJump getBranchJump() {
-      if (detailCase_ == 16) {
+      if (detailCase_ == 20007) {
          return (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_;
       }
       return emu.grasscutter.net.proto.BranchJump._BranchJump.getDefaultInstance();
     }
     /**
-     * <code>._BranchJump branch_jump = 16;</code>
+     * <code>._BranchJump branch_jump = 20007;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BranchJump._BranchJumpOrBuilder getBranchJumpOrBuilder() {
-      if (detailCase_ == 16) {
+      if (detailCase_ == 20007) {
          return (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_;
       }
       return emu.grasscutter.net.proto.BranchJump._BranchJump.getDefaultInstance();
     }
 
-    public static final int COMBO_JUMP_FIELD_NUMBER = 17;
+    public static final int COMBO_JUMP_FIELD_NUMBER = 20008;
     /**
-     * <code>._ComboJump combo_jump = 17;</code>
+     * <code>._ComboJump combo_jump = 20008;</code>
      * @return Whether the comboJump field is set.
      */
     @java.lang.Override
     public boolean hasComboJump() {
-      return detailCase_ == 17;
+      return detailCase_ == 20008;
     }
     /**
-     * <code>._ComboJump combo_jump = 17;</code>
+     * <code>._ComboJump combo_jump = 20008;</code>
      * @return The comboJump.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ComboJump._ComboJump getComboJump() {
-      if (detailCase_ == 17) {
+      if (detailCase_ == 20008) {
          return (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_;
       }
       return emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance();
     }
     /**
-     * <code>._ComboJump combo_jump = 17;</code>
+     * <code>._ComboJump combo_jump = 20008;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ComboJump._ComboJumpOrBuilder getComboJumpOrBuilder() {
-      if (detailCase_ == 17) {
+      if (detailCase_ == 20008) {
          return (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_;
       }
       return emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance();
     }
 
-    public static final int AVATAR_ENTER_FOCUS_FIELD_NUMBER = 18;
+    public static final int AVATAR_ENTER_FOCUS_FIELD_NUMBER = 20009;
     /**
-     * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+     * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
      * @return Whether the avatarEnterFocus field is set.
      */
     @java.lang.Override
     public boolean hasAvatarEnterFocus() {
-      return detailCase_ == 18;
+      return detailCase_ == 20009;
     }
     /**
-     * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+     * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
      * @return The avatarEnterFocus.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus getAvatarEnterFocus() {
-      if (detailCase_ == 18) {
+      if (detailCase_ == 20009) {
          return (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_;
       }
       return emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.getDefaultInstance();
     }
     /**
-     * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+     * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocusOrBuilder getAvatarEnterFocusOrBuilder() {
-      if (detailCase_ == 18) {
+      if (detailCase_ == 20009) {
          return (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_;
       }
       return emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.getDefaultInstance();
     }
 
-    public static final int AIM_UI_FIELD_NUMBER = 19;
+    public static final int AIM_UI_FIELD_NUMBER = 20010;
     /**
-     * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+     * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
      * @return Whether the aimUi field is set.
      */
     @java.lang.Override
     public boolean hasAimUi() {
-      return detailCase_ == 19;
+      return detailCase_ == 20010;
     }
     /**
-     * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+     * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
      * @return The aimUi.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG getAimUi() {
-      if (detailCase_ == 19) {
+      if (detailCase_ == 20010) {
          return (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_;
       }
       return emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.getDefaultInstance();
     }
     /**
-     * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+     * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCGOrBuilder getAimUiOrBuilder() {
-      if (detailCase_ == 19) {
+      if (detailCase_ == 20010) {
          return (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_;
       }
       return emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.getDefaultInstance();
     }
 
-    public static final int ATTACH_SHOOT_HELPER_BYDEFFECT_FIELD_NUMBER = 20;
+    public static final int ATTACH_SHOOT_HELPER_BYDEFFECT_FIELD_NUMBER = 20011;
     /**
-     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
      * @return Whether the attachShootHelperBydeffect field is set.
      */
     @java.lang.Override
     public boolean hasAttachShootHelperBydeffect() {
-      return detailCase_ == 20;
+      return detailCase_ == 20011;
     }
     /**
-     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
      * @return The attachShootHelperBydeffect.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect getAttachShootHelperBydeffect() {
-      if (detailCase_ == 20) {
+      if (detailCase_ == 20011) {
          return (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_;
       }
       return emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance();
     }
     /**
-     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+     * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffectOrBuilder getAttachShootHelperBydeffectOrBuilder() {
-      if (detailCase_ == 20) {
+      if (detailCase_ == 20011) {
          return (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_;
       }
       return emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance();
     }
 
-    public static final int MONSTER_STEER_FIELD_NUMBER = 21;
+    public static final int MONSTER_STEER_FIELD_NUMBER = 20012;
     /**
-     * <code>._MonsterSteer monster_steer = 21;</code>
+     * <code>._MonsterSteer monster_steer = 20012;</code>
      * @return Whether the monsterSteer field is set.
      */
     @java.lang.Override
     public boolean hasMonsterSteer() {
-      return detailCase_ == 21;
+      return detailCase_ == 20012;
     }
     /**
-     * <code>._MonsterSteer monster_steer = 21;</code>
+     * <code>._MonsterSteer monster_steer = 20012;</code>
      * @return The monsterSteer.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterSteer._MonsterSteer getMonsterSteer() {
-      if (detailCase_ == 21) {
+      if (detailCase_ == 20012) {
          return (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_;
       }
       return emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance();
     }
     /**
-     * <code>._MonsterSteer monster_steer = 21;</code>
+     * <code>._MonsterSteer monster_steer = 20012;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterSteer._MonsterSteerOrBuilder getMonsterSteerOrBuilder() {
-      if (detailCase_ == 21) {
+      if (detailCase_ == 20012) {
          return (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_;
       }
       return emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance();
     }
 
-    public static final int AIR_BRANCH_JUMP_FIELD_NUMBER = 22;
+    public static final int AIR_BRANCH_JUMP_FIELD_NUMBER = 20013;
     /**
-     * <code>._AirBranchJump air_branch_jump = 22;</code>
+     * <code>._AirBranchJump air_branch_jump = 20013;</code>
      * @return Whether the airBranchJump field is set.
      */
     @java.lang.Override
     public boolean hasAirBranchJump() {
-      return detailCase_ == 22;
+      return detailCase_ == 20013;
     }
     /**
-     * <code>._AirBranchJump air_branch_jump = 22;</code>
+     * <code>._AirBranchJump air_branch_jump = 20013;</code>
      * @return The airBranchJump.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AirBranchJump._AirBranchJump getAirBranchJump() {
-      if (detailCase_ == 22) {
+      if (detailCase_ == 20013) {
          return (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_;
       }
       return emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.getDefaultInstance();
     }
     /**
-     * <code>._AirBranchJump air_branch_jump = 22;</code>
+     * <code>._AirBranchJump air_branch_jump = 20013;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AirBranchJump._AirBranchJumpOrBuilder getAirBranchJumpOrBuilder() {
-      if (detailCase_ == 22) {
+      if (detailCase_ == 20013) {
          return (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_;
       }
       return emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.getDefaultInstance();
     }
 
-    public static final int SPECIAL_STATE_DO_SKILL_FIELD_NUMBER = 23;
+    public static final int SPECIAL_STATE_DO_SKILL_FIELD_NUMBER = 20014;
     /**
-     * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+     * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
      * @return Whether the specialStateDoSkill field is set.
      */
     @java.lang.Override
     public boolean hasSpecialStateDoSkill() {
-      return detailCase_ == 23;
+      return detailCase_ == 20014;
     }
     /**
-     * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+     * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
      * @return The specialStateDoSkill.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill getSpecialStateDoSkill() {
-      if (detailCase_ == 23) {
+      if (detailCase_ == 20014) {
          return (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_;
       }
       return emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance();
     }
     /**
-     * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+     * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkillOrBuilder getSpecialStateDoSkillOrBuilder() {
-      if (detailCase_ == 23) {
+      if (detailCase_ == 20014) {
          return (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_;
       }
       return emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance();
     }
 
-    public static final int MODIFY_CAST_SPEED_RATIO_FIELD_NUMBER = 24;
+    public static final int MODIFY_CAST_SPEED_RATIO_FIELD_NUMBER = 20015;
     /**
-     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
      * @return Whether the modifyCastSpeedRatio field is set.
      */
     @java.lang.Override
     public boolean hasModifyCastSpeedRatio() {
-      return detailCase_ == 24;
+      return detailCase_ == 20015;
     }
     /**
-     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
      * @return The modifyCastSpeedRatio.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP getModifyCastSpeedRatio() {
-      if (detailCase_ == 24) {
+      if (detailCase_ == 20015) {
          return (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_;
       }
       return emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.getDefaultInstance();
     }
     /**
-     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+     * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLPOrBuilder getModifyCastSpeedRatioOrBuilder() {
-      if (detailCase_ == 24) {
+      if (detailCase_ == 20015) {
          return (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_;
       }
       return emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.getDefaultInstance();
     }
 
-    public static final int ABILITY_DRAG_FORCE_FIELD_NUMBER = 25;
+    public static final int ABILITY_DRAG_FORCE_FIELD_NUMBER = 20016;
     /**
-     * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+     * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
      * @return Whether the abilityDragForce field is set.
      */
     @java.lang.Override
     public boolean hasAbilityDragForce() {
-      return detailCase_ == 25;
+      return detailCase_ == 20016;
     }
     /**
-     * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+     * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
      * @return The abilityDragForce.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN getAbilityDragForce() {
-      if (detailCase_ == 25) {
+      if (detailCase_ == 20016) {
          return (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_;
       }
       return emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.getDefaultInstance();
     }
     /**
-     * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+     * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEINOrBuilder getAbilityDragForceOrBuilder() {
-      if (detailCase_ == 25) {
+      if (detailCase_ == 20016) {
          return (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_;
       }
       return emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.getDefaultInstance();
     }
 
-    public static final int PRE_TARGETING_FIELD_NUMBER = 26;
+    public static final int PRE_TARGETING_FIELD_NUMBER = 20017;
     /**
-     * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+     * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
      * @return Whether the preTargeting field is set.
      */
     @java.lang.Override
     public boolean hasPreTargeting() {
-      return detailCase_ == 26;
+      return detailCase_ == 20017;
     }
     /**
-     * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+     * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
      * @return The preTargeting.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC getPreTargeting() {
-      if (detailCase_ == 26) {
+      if (detailCase_ == 20017) {
          return (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_;
       }
       return emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.getDefaultInstance();
     }
     /**
-     * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+     * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOCOrBuilder getPreTargetingOrBuilder() {
-      if (detailCase_ == 26) {
+      if (detailCase_ == 20017) {
          return (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_;
       }
       return emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.getDefaultInstance();
@@ -928,135 +928,135 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (aKHGCHLPBOE_ != 0) {
-        output.writeInt32(1, aKHGCHLPBOE_);
-      }
       if (oJPHIPCONHJ_ != false) {
-        output.writeBool(2, oJPHIPCONHJ_);
+        output.writeBool(20000, oJPHIPCONHJ_);
       }
-      if (detailCase_ == 11) {
-        output.writeMessage(11, (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_);
+      if (aKHGCHLPBOE_ != 0) {
+        output.writeInt32(20001, aKHGCHLPBOE_);
       }
-      if (detailCase_ == 12) {
-        output.writeMessage(12, (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_);
+      if (detailCase_ == 20002) {
+        output.writeMessage(20002, (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_);
       }
-      if (detailCase_ == 13) {
-        output.writeMessage(13, (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_);
+      if (detailCase_ == 20003) {
+        output.writeMessage(20003, (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_);
       }
-      if (detailCase_ == 14) {
-        output.writeMessage(14, (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_);
+      if (detailCase_ == 20004) {
+        output.writeMessage(20004, (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_);
       }
-      if (detailCase_ == 15) {
-        output.writeMessage(15, (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_);
+      if (detailCase_ == 20005) {
+        output.writeMessage(20005, (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_);
       }
-      if (detailCase_ == 16) {
-        output.writeMessage(16, (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_);
+      if (detailCase_ == 20006) {
+        output.writeMessage(20006, (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_);
       }
-      if (detailCase_ == 17) {
-        output.writeMessage(17, (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_);
+      if (detailCase_ == 20007) {
+        output.writeMessage(20007, (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_);
       }
-      if (detailCase_ == 18) {
-        output.writeMessage(18, (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_);
+      if (detailCase_ == 20008) {
+        output.writeMessage(20008, (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_);
       }
-      if (detailCase_ == 19) {
-        output.writeMessage(19, (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_);
+      if (detailCase_ == 20009) {
+        output.writeMessage(20009, (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_);
       }
-      if (detailCase_ == 20) {
-        output.writeMessage(20, (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_);
+      if (detailCase_ == 20010) {
+        output.writeMessage(20010, (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_);
       }
-      if (detailCase_ == 21) {
-        output.writeMessage(21, (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_);
+      if (detailCase_ == 20011) {
+        output.writeMessage(20011, (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_);
       }
-      if (detailCase_ == 22) {
-        output.writeMessage(22, (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_);
+      if (detailCase_ == 20012) {
+        output.writeMessage(20012, (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_);
       }
-      if (detailCase_ == 23) {
-        output.writeMessage(23, (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_);
+      if (detailCase_ == 20013) {
+        output.writeMessage(20013, (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_);
       }
-      if (detailCase_ == 24) {
-        output.writeMessage(24, (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_);
+      if (detailCase_ == 20014) {
+        output.writeMessage(20014, (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_);
       }
-      if (detailCase_ == 25) {
-        output.writeMessage(25, (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_);
+      if (detailCase_ == 20015) {
+        output.writeMessage(20015, (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_);
       }
-      if (detailCase_ == 26) {
-        output.writeMessage(26, (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_);
+      if (detailCase_ == 20016) {
+        output.writeMessage(20016, (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_);
+      }
+      if (detailCase_ == 20017) {
+        output.writeMessage(20017, (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (aKHGCHLPBOE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, aKHGCHLPBOE_);
-      }
       if (oJPHIPCONHJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, oJPHIPCONHJ_);
+          .computeBoolSize(20000, oJPHIPCONHJ_);
       }
-      if (detailCase_ == 11) {
+      if (aKHGCHLPBOE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_);
+          .computeInt32Size(20001, aKHGCHLPBOE_);
       }
-      if (detailCase_ == 12) {
+      if (detailCase_ == 20002) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_);
+          .computeMessageSize(20002, (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_);
       }
-      if (detailCase_ == 13) {
+      if (detailCase_ == 20003) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_);
+          .computeMessageSize(20003, (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_);
       }
-      if (detailCase_ == 14) {
+      if (detailCase_ == 20004) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_);
+          .computeMessageSize(20004, (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_);
       }
-      if (detailCase_ == 15) {
+      if (detailCase_ == 20005) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_);
+          .computeMessageSize(20005, (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_);
       }
-      if (detailCase_ == 16) {
+      if (detailCase_ == 20006) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(16, (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_);
+          .computeMessageSize(20006, (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_);
       }
-      if (detailCase_ == 17) {
+      if (detailCase_ == 20007) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(17, (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_);
+          .computeMessageSize(20007, (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_);
       }
-      if (detailCase_ == 18) {
+      if (detailCase_ == 20008) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(18, (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_);
+          .computeMessageSize(20008, (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_);
       }
-      if (detailCase_ == 19) {
+      if (detailCase_ == 20009) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(19, (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_);
+          .computeMessageSize(20009, (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_);
       }
-      if (detailCase_ == 20) {
+      if (detailCase_ == 20010) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20, (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_);
+          .computeMessageSize(20010, (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_);
       }
-      if (detailCase_ == 21) {
+      if (detailCase_ == 20011) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(21, (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_);
+          .computeMessageSize(20011, (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_);
       }
-      if (detailCase_ == 22) {
+      if (detailCase_ == 20012) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(22, (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_);
+          .computeMessageSize(20012, (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_);
       }
-      if (detailCase_ == 23) {
+      if (detailCase_ == 20013) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(23, (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_);
+          .computeMessageSize(20013, (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_);
       }
-      if (detailCase_ == 24) {
+      if (detailCase_ == 20014) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(24, (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_);
+          .computeMessageSize(20014, (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_);
       }
-      if (detailCase_ == 25) {
+      if (detailCase_ == 20015) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(25, (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_);
+          .computeMessageSize(20015, (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_);
       }
-      if (detailCase_ == 26) {
+      if (detailCase_ == 20016) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(26, (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_);
+          .computeMessageSize(20016, (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_);
+      }
+      if (detailCase_ == 20017) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20017, (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_);
       }
       return size;
     }
@@ -1088,67 +1088,67 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           != other.getAKHGCHLPBOE()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 11:
+        case 20002:
           if (!getAttachEffect()
               .equals(other.getAttachEffect())) return false;
           break;
-        case 12:
+        case 20003:
           if (!getAvatarLevitate()
               .equals(other.getAvatarLevitate())) return false;
           break;
-        case 13:
+        case 20004:
           if (!getAvatarSteerByCamera()
               .equals(other.getAvatarSteerByCamera())) return false;
           break;
-        case 14:
+        case 20005:
           if (!getCancelInterval()
               .equals(other.getCancelInterval())) return false;
           break;
-        case 15:
+        case 20006:
           if (!getCanDoSkill()
               .equals(other.getCanDoSkill())) return false;
           break;
-        case 16:
+        case 20007:
           if (!getBranchJump()
               .equals(other.getBranchJump())) return false;
           break;
-        case 17:
+        case 20008:
           if (!getComboJump()
               .equals(other.getComboJump())) return false;
           break;
-        case 18:
+        case 20009:
           if (!getAvatarEnterFocus()
               .equals(other.getAvatarEnterFocus())) return false;
           break;
-        case 19:
+        case 20010:
           if (!getAimUi()
               .equals(other.getAimUi())) return false;
           break;
-        case 20:
+        case 20011:
           if (!getAttachShootHelperBydeffect()
               .equals(other.getAttachShootHelperBydeffect())) return false;
           break;
-        case 21:
+        case 20012:
           if (!getMonsterSteer()
               .equals(other.getMonsterSteer())) return false;
           break;
-        case 22:
+        case 20013:
           if (!getAirBranchJump()
               .equals(other.getAirBranchJump())) return false;
           break;
-        case 23:
+        case 20014:
           if (!getSpecialStateDoSkill()
               .equals(other.getSpecialStateDoSkill())) return false;
           break;
-        case 24:
+        case 20015:
           if (!getModifyCastSpeedRatio()
               .equals(other.getModifyCastSpeedRatio())) return false;
           break;
-        case 25:
+        case 20016:
           if (!getAbilityDragForce()
               .equals(other.getAbilityDragForce())) return false;
           break;
-        case 26:
+        case 20017:
           if (!getPreTargeting()
               .equals(other.getPreTargeting())) return false;
           break;
@@ -1172,67 +1172,67 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       hash = (37 * hash) + AKHGCHLPBOE_FIELD_NUMBER;
       hash = (53 * hash) + getAKHGCHLPBOE();
       switch (detailCase_) {
-        case 11:
+        case 20002:
           hash = (37 * hash) + ATTACH_EFFECT_FIELD_NUMBER;
           hash = (53 * hash) + getAttachEffect().hashCode();
           break;
-        case 12:
+        case 20003:
           hash = (37 * hash) + AVATAR_LEVITATE_FIELD_NUMBER;
           hash = (53 * hash) + getAvatarLevitate().hashCode();
           break;
-        case 13:
+        case 20004:
           hash = (37 * hash) + AVATAR_STEER_BY_CAMERA_FIELD_NUMBER;
           hash = (53 * hash) + getAvatarSteerByCamera().hashCode();
           break;
-        case 14:
+        case 20005:
           hash = (37 * hash) + CANCEL_INTERVAL_FIELD_NUMBER;
           hash = (53 * hash) + getCancelInterval().hashCode();
           break;
-        case 15:
+        case 20006:
           hash = (37 * hash) + CAN_DO_SKILL_FIELD_NUMBER;
           hash = (53 * hash) + getCanDoSkill().hashCode();
           break;
-        case 16:
+        case 20007:
           hash = (37 * hash) + BRANCH_JUMP_FIELD_NUMBER;
           hash = (53 * hash) + getBranchJump().hashCode();
           break;
-        case 17:
+        case 20008:
           hash = (37 * hash) + COMBO_JUMP_FIELD_NUMBER;
           hash = (53 * hash) + getComboJump().hashCode();
           break;
-        case 18:
+        case 20009:
           hash = (37 * hash) + AVATAR_ENTER_FOCUS_FIELD_NUMBER;
           hash = (53 * hash) + getAvatarEnterFocus().hashCode();
           break;
-        case 19:
+        case 20010:
           hash = (37 * hash) + AIM_UI_FIELD_NUMBER;
           hash = (53 * hash) + getAimUi().hashCode();
           break;
-        case 20:
+        case 20011:
           hash = (37 * hash) + ATTACH_SHOOT_HELPER_BYDEFFECT_FIELD_NUMBER;
           hash = (53 * hash) + getAttachShootHelperBydeffect().hashCode();
           break;
-        case 21:
+        case 20012:
           hash = (37 * hash) + MONSTER_STEER_FIELD_NUMBER;
           hash = (53 * hash) + getMonsterSteer().hashCode();
           break;
-        case 22:
+        case 20013:
           hash = (37 * hash) + AIR_BRANCH_JUMP_FIELD_NUMBER;
           hash = (53 * hash) + getAirBranchJump().hashCode();
           break;
-        case 23:
+        case 20014:
           hash = (37 * hash) + SPECIAL_STATE_DO_SKILL_FIELD_NUMBER;
           hash = (53 * hash) + getSpecialStateDoSkill().hashCode();
           break;
-        case 24:
+        case 20015:
           hash = (37 * hash) + MODIFY_CAST_SPEED_RATIO_FIELD_NUMBER;
           hash = (53 * hash) + getModifyCastSpeedRatio().hashCode();
           break;
-        case 25:
+        case 20016:
           hash = (37 * hash) + ABILITY_DRAG_FORCE_FIELD_NUMBER;
           hash = (53 * hash) + getAbilityDragForce().hashCode();
           break;
-        case 26:
+        case 20017:
           hash = (37 * hash) + PRE_TARGETING_FIELD_NUMBER;
           hash = (53 * hash) + getPreTargeting().hashCode();
           break;
@@ -1467,67 +1467,67 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 11 &&
+        if (detailCase_ == 20002 &&
             attachEffectBuilder_ != null) {
           result.detail_ = attachEffectBuilder_.build();
         }
-        if (detailCase_ == 12 &&
+        if (detailCase_ == 20003 &&
             avatarLevitateBuilder_ != null) {
           result.detail_ = avatarLevitateBuilder_.build();
         }
-        if (detailCase_ == 13 &&
+        if (detailCase_ == 20004 &&
             avatarSteerByCameraBuilder_ != null) {
           result.detail_ = avatarSteerByCameraBuilder_.build();
         }
-        if (detailCase_ == 14 &&
+        if (detailCase_ == 20005 &&
             cancelIntervalBuilder_ != null) {
           result.detail_ = cancelIntervalBuilder_.build();
         }
-        if (detailCase_ == 15 &&
+        if (detailCase_ == 20006 &&
             canDoSkillBuilder_ != null) {
           result.detail_ = canDoSkillBuilder_.build();
         }
-        if (detailCase_ == 16 &&
+        if (detailCase_ == 20007 &&
             branchJumpBuilder_ != null) {
           result.detail_ = branchJumpBuilder_.build();
         }
-        if (detailCase_ == 17 &&
+        if (detailCase_ == 20008 &&
             comboJumpBuilder_ != null) {
           result.detail_ = comboJumpBuilder_.build();
         }
-        if (detailCase_ == 18 &&
+        if (detailCase_ == 20009 &&
             avatarEnterFocusBuilder_ != null) {
           result.detail_ = avatarEnterFocusBuilder_.build();
         }
-        if (detailCase_ == 19 &&
+        if (detailCase_ == 20010 &&
             aimUiBuilder_ != null) {
           result.detail_ = aimUiBuilder_.build();
         }
-        if (detailCase_ == 20 &&
+        if (detailCase_ == 20011 &&
             attachShootHelperBydeffectBuilder_ != null) {
           result.detail_ = attachShootHelperBydeffectBuilder_.build();
         }
-        if (detailCase_ == 21 &&
+        if (detailCase_ == 20012 &&
             monsterSteerBuilder_ != null) {
           result.detail_ = monsterSteerBuilder_.build();
         }
-        if (detailCase_ == 22 &&
+        if (detailCase_ == 20013 &&
             airBranchJumpBuilder_ != null) {
           result.detail_ = airBranchJumpBuilder_.build();
         }
-        if (detailCase_ == 23 &&
+        if (detailCase_ == 20014 &&
             specialStateDoSkillBuilder_ != null) {
           result.detail_ = specialStateDoSkillBuilder_.build();
         }
-        if (detailCase_ == 24 &&
+        if (detailCase_ == 20015 &&
             modifyCastSpeedRatioBuilder_ != null) {
           result.detail_ = modifyCastSpeedRatioBuilder_.build();
         }
-        if (detailCase_ == 25 &&
+        if (detailCase_ == 20016 &&
             abilityDragForceBuilder_ != null) {
           result.detail_ = abilityDragForceBuilder_.build();
         }
-        if (detailCase_ == 26 &&
+        if (detailCase_ == 20017 &&
             preTargetingBuilder_ != null) {
           result.detail_ = preTargetingBuilder_.build();
         }
@@ -1644,128 +1644,128 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                aKHGCHLPBOE_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 oJPHIPCONHJ_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 90: {
+              } // case 160000
+              case 160008: {
+                aKHGCHLPBOE_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160018: {
                 input.readMessage(
                     internalGetAttachEffectFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 11;
+                detailCase_ = 20002;
                 break;
-              } // case 90
-              case 98: {
+              } // case 160018
+              case 160026: {
                 input.readMessage(
                     internalGetAvatarLevitateFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 12;
+                detailCase_ = 20003;
                 break;
-              } // case 98
-              case 106: {
+              } // case 160026
+              case 160034: {
                 input.readMessage(
                     internalGetAvatarSteerByCameraFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 13;
+                detailCase_ = 20004;
                 break;
-              } // case 106
-              case 114: {
+              } // case 160034
+              case 160042: {
                 input.readMessage(
                     internalGetCancelIntervalFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 14;
+                detailCase_ = 20005;
                 break;
-              } // case 114
-              case 122: {
+              } // case 160042
+              case 160050: {
                 input.readMessage(
                     internalGetCanDoSkillFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 15;
+                detailCase_ = 20006;
                 break;
-              } // case 122
-              case 130: {
+              } // case 160050
+              case 160058: {
                 input.readMessage(
                     internalGetBranchJumpFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 16;
+                detailCase_ = 20007;
                 break;
-              } // case 130
-              case 138: {
+              } // case 160058
+              case 160066: {
                 input.readMessage(
                     internalGetComboJumpFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 17;
+                detailCase_ = 20008;
                 break;
-              } // case 138
-              case 146: {
+              } // case 160066
+              case 160074: {
                 input.readMessage(
                     internalGetAvatarEnterFocusFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 18;
+                detailCase_ = 20009;
                 break;
-              } // case 146
-              case 154: {
+              } // case 160074
+              case 160082: {
                 input.readMessage(
                     internalGetAimUiFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 19;
+                detailCase_ = 20010;
                 break;
-              } // case 154
-              case 162: {
+              } // case 160082
+              case 160090: {
                 input.readMessage(
                     internalGetAttachShootHelperBydeffectFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 20;
+                detailCase_ = 20011;
                 break;
-              } // case 162
-              case 170: {
+              } // case 160090
+              case 160098: {
                 input.readMessage(
                     internalGetMonsterSteerFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 21;
+                detailCase_ = 20012;
                 break;
-              } // case 170
-              case 178: {
+              } // case 160098
+              case 160106: {
                 input.readMessage(
                     internalGetAirBranchJumpFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 22;
+                detailCase_ = 20013;
                 break;
-              } // case 178
-              case 186: {
+              } // case 160106
+              case 160114: {
                 input.readMessage(
                     internalGetSpecialStateDoSkillFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 23;
+                detailCase_ = 20014;
                 break;
-              } // case 186
-              case 194: {
+              } // case 160114
+              case 160122: {
                 input.readMessage(
                     internalGetModifyCastSpeedRatioFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 24;
+                detailCase_ = 20015;
                 break;
-              } // case 194
-              case 202: {
+              } // case 160122
+              case 160130: {
                 input.readMessage(
                     internalGetAbilityDragForceFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 25;
+                detailCase_ = 20016;
                 break;
-              } // case 202
-              case 210: {
+              } // case 160130
+              case 160138: {
                 input.readMessage(
                     internalGetPreTargetingFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 26;
+                detailCase_ = 20017;
                 break;
-              } // case 210
+              } // case 160138
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1800,7 +1800,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean oJPHIPCONHJ_ ;
       /**
-       * <code>bool OJPHIPCONHJ = 2;</code>
+       * <code>bool OJPHIPCONHJ = 20000;</code>
        * @return The oJPHIPCONHJ.
        */
       @java.lang.Override
@@ -1808,7 +1808,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return oJPHIPCONHJ_;
       }
       /**
-       * <code>bool OJPHIPCONHJ = 2;</code>
+       * <code>bool OJPHIPCONHJ = 20000;</code>
        * @param value The oJPHIPCONHJ to set.
        * @return This builder for chaining.
        */
@@ -1820,7 +1820,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool OJPHIPCONHJ = 2;</code>
+       * <code>bool OJPHIPCONHJ = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearOJPHIPCONHJ() {
@@ -1832,7 +1832,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aKHGCHLPBOE_ ;
       /**
-       * <code>int32 AKHGCHLPBOE = 1;</code>
+       * <code>int32 AKHGCHLPBOE = 20001;</code>
        * @return The aKHGCHLPBOE.
        */
       @java.lang.Override
@@ -1840,7 +1840,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return aKHGCHLPBOE_;
       }
       /**
-       * <code>int32 AKHGCHLPBOE = 1;</code>
+       * <code>int32 AKHGCHLPBOE = 20001;</code>
        * @param value The aKHGCHLPBOE to set.
        * @return This builder for chaining.
        */
@@ -1852,7 +1852,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 AKHGCHLPBOE = 1;</code>
+       * <code>int32 AKHGCHLPBOE = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearAKHGCHLPBOE() {
@@ -1865,33 +1865,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN, emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.Builder, emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGNOrBuilder> attachEffectBuilder_;
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        * @return Whether the attachEffect field is set.
        */
       @java.lang.Override
       public boolean hasAttachEffect() {
-        return detailCase_ == 11;
+        return detailCase_ == 20002;
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        * @return The attachEffect.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN getAttachEffect() {
         if (attachEffectBuilder_ == null) {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_;
           }
           return emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.getDefaultInstance();
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             return attachEffectBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.getDefaultInstance();
         }
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        */
       public Builder setAttachEffect(emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN value) {
         if (attachEffectBuilder_ == null) {
@@ -1901,11 +1901,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           attachEffectBuilder_.setMessage(value);
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        */
       public Builder setAttachEffect(
           emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.Builder builderForValue) {
@@ -1915,15 +1915,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           attachEffectBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        */
       public Builder mergeAttachEffect(emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN value) {
         if (attachEffectBuilder_ == null) {
-          if (detailCase_ == 11 &&
+          if (detailCase_ == 20002 &&
               detail_ != emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.newBuilder((emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1932,27 +1932,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             attachEffectBuilder_.mergeFrom(value);
           } else {
             attachEffectBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        */
       public Builder clearAttachEffect() {
         if (attachEffectBuilder_ == null) {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1961,33 +1961,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        */
       public emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.Builder getAttachEffectBuilder() {
         return internalGetAttachEffectFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGNOrBuilder getAttachEffectOrBuilder() {
-        if ((detailCase_ == 11) && (attachEffectBuilder_ != null)) {
+        if ((detailCase_ == 20002) && (attachEffectBuilder_ != null)) {
           return attachEffectBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN) detail_;
           }
           return emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.getDefaultInstance();
         }
       }
       /**
-       * <code>.NCKAKJEKMGN attach_effect = 11;</code>
+       * <code>.NCKAKJEKMGN attach_effect = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN, emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.Builder, emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGNOrBuilder> 
           internalGetAttachEffectFieldBuilder() {
         if (attachEffectBuilder_ == null) {
-          if (!(detailCase_ == 11)) {
+          if (!(detailCase_ == 20002)) {
             detail_ = emu.grasscutter.net.proto.NCKAKJEKMGNOuterClass.NCKAKJEKMGN.getDefaultInstance();
           }
           attachEffectBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1997,7 +1997,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         onChanged();
         return attachEffectBuilder_;
       }
@@ -2005,33 +2005,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO, emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.Builder, emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCOOrBuilder> avatarLevitateBuilder_;
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        * @return Whether the avatarLevitate field is set.
        */
       @java.lang.Override
       public boolean hasAvatarLevitate() {
-        return detailCase_ == 12;
+        return detailCase_ == 20003;
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        * @return The avatarLevitate.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO getAvatarLevitate() {
         if (avatarLevitateBuilder_ == null) {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 20003) {
             return (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_;
           }
           return emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.getDefaultInstance();
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 20003) {
             return avatarLevitateBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.getDefaultInstance();
         }
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        */
       public Builder setAvatarLevitate(emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO value) {
         if (avatarLevitateBuilder_ == null) {
@@ -2041,11 +2041,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarLevitateBuilder_.setMessage(value);
         }
-        detailCase_ = 12;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        */
       public Builder setAvatarLevitate(
           emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.Builder builderForValue) {
@@ -2055,15 +2055,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarLevitateBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 12;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        */
       public Builder mergeAvatarLevitate(emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO value) {
         if (avatarLevitateBuilder_ == null) {
-          if (detailCase_ == 12 &&
+          if (detailCase_ == 20003 &&
               detail_ != emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.newBuilder((emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2072,27 +2072,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 20003) {
             avatarLevitateBuilder_.mergeFrom(value);
           } else {
             avatarLevitateBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 12;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        */
       public Builder clearAvatarLevitate() {
         if (avatarLevitateBuilder_ == null) {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 20003) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 20003) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2101,33 +2101,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        */
       public emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.Builder getAvatarLevitateBuilder() {
         return internalGetAvatarLevitateFieldBuilder().getBuilder();
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCOOrBuilder getAvatarLevitateOrBuilder() {
-        if ((detailCase_ == 12) && (avatarLevitateBuilder_ != null)) {
+        if ((detailCase_ == 20003) && (avatarLevitateBuilder_ != null)) {
           return avatarLevitateBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 12) {
+          if (detailCase_ == 20003) {
             return (emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO) detail_;
           }
           return emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.getDefaultInstance();
         }
       }
       /**
-       * <code>.LAHCJMJCHCO avatar_levitate = 12;</code>
+       * <code>.LAHCJMJCHCO avatar_levitate = 20003;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO, emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.Builder, emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCOOrBuilder> 
           internalGetAvatarLevitateFieldBuilder() {
         if (avatarLevitateBuilder_ == null) {
-          if (!(detailCase_ == 12)) {
+          if (!(detailCase_ == 20003)) {
             detail_ = emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.getDefaultInstance();
           }
           avatarLevitateBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2137,7 +2137,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 12;
+        detailCase_ = 20003;
         onChanged();
         return avatarLevitateBuilder_;
       }
@@ -2145,33 +2145,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD, emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.Builder, emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPDOrBuilder> avatarSteerByCameraBuilder_;
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        * @return Whether the avatarSteerByCamera field is set.
        */
       @java.lang.Override
       public boolean hasAvatarSteerByCamera() {
-        return detailCase_ == 13;
+        return detailCase_ == 20004;
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        * @return The avatarSteerByCamera.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD getAvatarSteerByCamera() {
         if (avatarSteerByCameraBuilder_ == null) {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20004) {
             return (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_;
           }
           return emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.getDefaultInstance();
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20004) {
             return avatarSteerByCameraBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.getDefaultInstance();
         }
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        */
       public Builder setAvatarSteerByCamera(emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD value) {
         if (avatarSteerByCameraBuilder_ == null) {
@@ -2181,11 +2181,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarSteerByCameraBuilder_.setMessage(value);
         }
-        detailCase_ = 13;
+        detailCase_ = 20004;
         return this;
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        */
       public Builder setAvatarSteerByCamera(
           emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.Builder builderForValue) {
@@ -2195,15 +2195,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarSteerByCameraBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 13;
+        detailCase_ = 20004;
         return this;
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        */
       public Builder mergeAvatarSteerByCamera(emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD value) {
         if (avatarSteerByCameraBuilder_ == null) {
-          if (detailCase_ == 13 &&
+          if (detailCase_ == 20004 &&
               detail_ != emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.newBuilder((emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2212,27 +2212,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20004) {
             avatarSteerByCameraBuilder_.mergeFrom(value);
           } else {
             avatarSteerByCameraBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 13;
+        detailCase_ = 20004;
         return this;
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        */
       public Builder clearAvatarSteerByCamera() {
         if (avatarSteerByCameraBuilder_ == null) {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20004) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20004) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2241,33 +2241,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        */
       public emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.Builder getAvatarSteerByCameraBuilder() {
         return internalGetAvatarSteerByCameraFieldBuilder().getBuilder();
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPDOrBuilder getAvatarSteerByCameraOrBuilder() {
-        if ((detailCase_ == 13) && (avatarSteerByCameraBuilder_ != null)) {
+        if ((detailCase_ == 20004) && (avatarSteerByCameraBuilder_ != null)) {
           return avatarSteerByCameraBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20004) {
             return (emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD) detail_;
           }
           return emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.getDefaultInstance();
         }
       }
       /**
-       * <code>.KELLGDNEKPD avatar_steer_by_camera = 13;</code>
+       * <code>.KELLGDNEKPD avatar_steer_by_camera = 20004;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD, emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.Builder, emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPDOrBuilder> 
           internalGetAvatarSteerByCameraFieldBuilder() {
         if (avatarSteerByCameraBuilder_ == null) {
-          if (!(detailCase_ == 13)) {
+          if (!(detailCase_ == 20004)) {
             detail_ = emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.getDefaultInstance();
           }
           avatarSteerByCameraBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2277,7 +2277,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 13;
+        detailCase_ = 20004;
         onChanged();
         return avatarSteerByCameraBuilder_;
       }
@@ -2285,33 +2285,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CancelInterval._CancelInterval, emu.grasscutter.net.proto.CancelInterval._CancelInterval.Builder, emu.grasscutter.net.proto.CancelInterval._CancelIntervalOrBuilder> cancelIntervalBuilder_;
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        * @return Whether the cancelInterval field is set.
        */
       @java.lang.Override
       public boolean hasCancelInterval() {
-        return detailCase_ == 14;
+        return detailCase_ == 20005;
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        * @return The cancelInterval.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CancelInterval._CancelInterval getCancelInterval() {
         if (cancelIntervalBuilder_ == null) {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20005) {
             return (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_;
           }
           return emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance();
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20005) {
             return cancelIntervalBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance();
         }
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        */
       public Builder setCancelInterval(emu.grasscutter.net.proto.CancelInterval._CancelInterval value) {
         if (cancelIntervalBuilder_ == null) {
@@ -2321,11 +2321,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           cancelIntervalBuilder_.setMessage(value);
         }
-        detailCase_ = 14;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        */
       public Builder setCancelInterval(
           emu.grasscutter.net.proto.CancelInterval._CancelInterval.Builder builderForValue) {
@@ -2335,15 +2335,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           cancelIntervalBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 14;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        */
       public Builder mergeCancelInterval(emu.grasscutter.net.proto.CancelInterval._CancelInterval value) {
         if (cancelIntervalBuilder_ == null) {
-          if (detailCase_ == 14 &&
+          if (detailCase_ == 20005 &&
               detail_ != emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CancelInterval._CancelInterval.newBuilder((emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2352,27 +2352,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20005) {
             cancelIntervalBuilder_.mergeFrom(value);
           } else {
             cancelIntervalBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 14;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        */
       public Builder clearCancelInterval() {
         if (cancelIntervalBuilder_ == null) {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20005) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20005) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2381,33 +2381,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        */
       public emu.grasscutter.net.proto.CancelInterval._CancelInterval.Builder getCancelIntervalBuilder() {
         return internalGetCancelIntervalFieldBuilder().getBuilder();
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CancelInterval._CancelIntervalOrBuilder getCancelIntervalOrBuilder() {
-        if ((detailCase_ == 14) && (cancelIntervalBuilder_ != null)) {
+        if ((detailCase_ == 20005) && (cancelIntervalBuilder_ != null)) {
           return cancelIntervalBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20005) {
             return (emu.grasscutter.net.proto.CancelInterval._CancelInterval) detail_;
           }
           return emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance();
         }
       }
       /**
-       * <code>._CancelInterval cancel_interval = 14;</code>
+       * <code>._CancelInterval cancel_interval = 20005;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CancelInterval._CancelInterval, emu.grasscutter.net.proto.CancelInterval._CancelInterval.Builder, emu.grasscutter.net.proto.CancelInterval._CancelIntervalOrBuilder> 
           internalGetCancelIntervalFieldBuilder() {
         if (cancelIntervalBuilder_ == null) {
-          if (!(detailCase_ == 14)) {
+          if (!(detailCase_ == 20005)) {
             detail_ = emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance();
           }
           cancelIntervalBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2417,7 +2417,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 14;
+        detailCase_ = 20005;
         onChanged();
         return cancelIntervalBuilder_;
       }
@@ -2425,33 +2425,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CanDoSkill._CanDoSkill, emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.Builder, emu.grasscutter.net.proto.CanDoSkill._CanDoSkillOrBuilder> canDoSkillBuilder_;
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        * @return Whether the canDoSkill field is set.
        */
       @java.lang.Override
       public boolean hasCanDoSkill() {
-        return detailCase_ == 15;
+        return detailCase_ == 20006;
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        * @return The canDoSkill.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CanDoSkill._CanDoSkill getCanDoSkill() {
         if (canDoSkillBuilder_ == null) {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20006) {
             return (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_;
           }
           return emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.getDefaultInstance();
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20006) {
             return canDoSkillBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.getDefaultInstance();
         }
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        */
       public Builder setCanDoSkill(emu.grasscutter.net.proto.CanDoSkill._CanDoSkill value) {
         if (canDoSkillBuilder_ == null) {
@@ -2461,11 +2461,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           canDoSkillBuilder_.setMessage(value);
         }
-        detailCase_ = 15;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        */
       public Builder setCanDoSkill(
           emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.Builder builderForValue) {
@@ -2475,15 +2475,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           canDoSkillBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 15;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        */
       public Builder mergeCanDoSkill(emu.grasscutter.net.proto.CanDoSkill._CanDoSkill value) {
         if (canDoSkillBuilder_ == null) {
-          if (detailCase_ == 15 &&
+          if (detailCase_ == 20006 &&
               detail_ != emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.newBuilder((emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2492,27 +2492,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20006) {
             canDoSkillBuilder_.mergeFrom(value);
           } else {
             canDoSkillBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 15;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        */
       public Builder clearCanDoSkill() {
         if (canDoSkillBuilder_ == null) {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20006) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20006) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2521,33 +2521,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        */
       public emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.Builder getCanDoSkillBuilder() {
         return internalGetCanDoSkillFieldBuilder().getBuilder();
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CanDoSkill._CanDoSkillOrBuilder getCanDoSkillOrBuilder() {
-        if ((detailCase_ == 15) && (canDoSkillBuilder_ != null)) {
+        if ((detailCase_ == 20006) && (canDoSkillBuilder_ != null)) {
           return canDoSkillBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20006) {
             return (emu.grasscutter.net.proto.CanDoSkill._CanDoSkill) detail_;
           }
           return emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.getDefaultInstance();
         }
       }
       /**
-       * <code>._CanDoSkill can_do_skill = 15;</code>
+       * <code>._CanDoSkill can_do_skill = 20006;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CanDoSkill._CanDoSkill, emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.Builder, emu.grasscutter.net.proto.CanDoSkill._CanDoSkillOrBuilder> 
           internalGetCanDoSkillFieldBuilder() {
         if (canDoSkillBuilder_ == null) {
-          if (!(detailCase_ == 15)) {
+          if (!(detailCase_ == 20006)) {
             detail_ = emu.grasscutter.net.proto.CanDoSkill._CanDoSkill.getDefaultInstance();
           }
           canDoSkillBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2557,7 +2557,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 15;
+        detailCase_ = 20006;
         onChanged();
         return canDoSkillBuilder_;
       }
@@ -2565,33 +2565,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BranchJump._BranchJump, emu.grasscutter.net.proto.BranchJump._BranchJump.Builder, emu.grasscutter.net.proto.BranchJump._BranchJumpOrBuilder> branchJumpBuilder_;
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        * @return Whether the branchJump field is set.
        */
       @java.lang.Override
       public boolean hasBranchJump() {
-        return detailCase_ == 16;
+        return detailCase_ == 20007;
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        * @return The branchJump.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BranchJump._BranchJump getBranchJump() {
         if (branchJumpBuilder_ == null) {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20007) {
             return (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_;
           }
           return emu.grasscutter.net.proto.BranchJump._BranchJump.getDefaultInstance();
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20007) {
             return branchJumpBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.BranchJump._BranchJump.getDefaultInstance();
         }
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        */
       public Builder setBranchJump(emu.grasscutter.net.proto.BranchJump._BranchJump value) {
         if (branchJumpBuilder_ == null) {
@@ -2601,11 +2601,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           branchJumpBuilder_.setMessage(value);
         }
-        detailCase_ = 16;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        */
       public Builder setBranchJump(
           emu.grasscutter.net.proto.BranchJump._BranchJump.Builder builderForValue) {
@@ -2615,15 +2615,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           branchJumpBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 16;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        */
       public Builder mergeBranchJump(emu.grasscutter.net.proto.BranchJump._BranchJump value) {
         if (branchJumpBuilder_ == null) {
-          if (detailCase_ == 16 &&
+          if (detailCase_ == 20007 &&
               detail_ != emu.grasscutter.net.proto.BranchJump._BranchJump.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.BranchJump._BranchJump.newBuilder((emu.grasscutter.net.proto.BranchJump._BranchJump) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2632,27 +2632,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20007) {
             branchJumpBuilder_.mergeFrom(value);
           } else {
             branchJumpBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 16;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        */
       public Builder clearBranchJump() {
         if (branchJumpBuilder_ == null) {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20007) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20007) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2661,33 +2661,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        */
       public emu.grasscutter.net.proto.BranchJump._BranchJump.Builder getBranchJumpBuilder() {
         return internalGetBranchJumpFieldBuilder().getBuilder();
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BranchJump._BranchJumpOrBuilder getBranchJumpOrBuilder() {
-        if ((detailCase_ == 16) && (branchJumpBuilder_ != null)) {
+        if ((detailCase_ == 20007) && (branchJumpBuilder_ != null)) {
           return branchJumpBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20007) {
             return (emu.grasscutter.net.proto.BranchJump._BranchJump) detail_;
           }
           return emu.grasscutter.net.proto.BranchJump._BranchJump.getDefaultInstance();
         }
       }
       /**
-       * <code>._BranchJump branch_jump = 16;</code>
+       * <code>._BranchJump branch_jump = 20007;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BranchJump._BranchJump, emu.grasscutter.net.proto.BranchJump._BranchJump.Builder, emu.grasscutter.net.proto.BranchJump._BranchJumpOrBuilder> 
           internalGetBranchJumpFieldBuilder() {
         if (branchJumpBuilder_ == null) {
-          if (!(detailCase_ == 16)) {
+          if (!(detailCase_ == 20007)) {
             detail_ = emu.grasscutter.net.proto.BranchJump._BranchJump.getDefaultInstance();
           }
           branchJumpBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2697,7 +2697,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 16;
+        detailCase_ = 20007;
         onChanged();
         return branchJumpBuilder_;
       }
@@ -2705,33 +2705,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ComboJump._ComboJump, emu.grasscutter.net.proto.ComboJump._ComboJump.Builder, emu.grasscutter.net.proto.ComboJump._ComboJumpOrBuilder> comboJumpBuilder_;
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        * @return Whether the comboJump field is set.
        */
       @java.lang.Override
       public boolean hasComboJump() {
-        return detailCase_ == 17;
+        return detailCase_ == 20008;
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        * @return The comboJump.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ComboJump._ComboJump getComboJump() {
         if (comboJumpBuilder_ == null) {
-          if (detailCase_ == 17) {
+          if (detailCase_ == 20008) {
             return (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_;
           }
           return emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance();
         } else {
-          if (detailCase_ == 17) {
+          if (detailCase_ == 20008) {
             return comboJumpBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance();
         }
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        */
       public Builder setComboJump(emu.grasscutter.net.proto.ComboJump._ComboJump value) {
         if (comboJumpBuilder_ == null) {
@@ -2741,11 +2741,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           comboJumpBuilder_.setMessage(value);
         }
-        detailCase_ = 17;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        */
       public Builder setComboJump(
           emu.grasscutter.net.proto.ComboJump._ComboJump.Builder builderForValue) {
@@ -2755,15 +2755,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           comboJumpBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 17;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        */
       public Builder mergeComboJump(emu.grasscutter.net.proto.ComboJump._ComboJump value) {
         if (comboJumpBuilder_ == null) {
-          if (detailCase_ == 17 &&
+          if (detailCase_ == 20008 &&
               detail_ != emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ComboJump._ComboJump.newBuilder((emu.grasscutter.net.proto.ComboJump._ComboJump) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2772,27 +2772,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 17) {
+          if (detailCase_ == 20008) {
             comboJumpBuilder_.mergeFrom(value);
           } else {
             comboJumpBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 17;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        */
       public Builder clearComboJump() {
         if (comboJumpBuilder_ == null) {
-          if (detailCase_ == 17) {
+          if (detailCase_ == 20008) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 17) {
+          if (detailCase_ == 20008) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2801,33 +2801,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        */
       public emu.grasscutter.net.proto.ComboJump._ComboJump.Builder getComboJumpBuilder() {
         return internalGetComboJumpFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ComboJump._ComboJumpOrBuilder getComboJumpOrBuilder() {
-        if ((detailCase_ == 17) && (comboJumpBuilder_ != null)) {
+        if ((detailCase_ == 20008) && (comboJumpBuilder_ != null)) {
           return comboJumpBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 17) {
+          if (detailCase_ == 20008) {
             return (emu.grasscutter.net.proto.ComboJump._ComboJump) detail_;
           }
           return emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance();
         }
       }
       /**
-       * <code>._ComboJump combo_jump = 17;</code>
+       * <code>._ComboJump combo_jump = 20008;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ComboJump._ComboJump, emu.grasscutter.net.proto.ComboJump._ComboJump.Builder, emu.grasscutter.net.proto.ComboJump._ComboJumpOrBuilder> 
           internalGetComboJumpFieldBuilder() {
         if (comboJumpBuilder_ == null) {
-          if (!(detailCase_ == 17)) {
+          if (!(detailCase_ == 20008)) {
             detail_ = emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance();
           }
           comboJumpBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2837,7 +2837,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 17;
+        detailCase_ = 20008;
         onChanged();
         return comboJumpBuilder_;
       }
@@ -2845,33 +2845,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus, emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.Builder, emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocusOrBuilder> avatarEnterFocusBuilder_;
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        * @return Whether the avatarEnterFocus field is set.
        */
       @java.lang.Override
       public boolean hasAvatarEnterFocus() {
-        return detailCase_ == 18;
+        return detailCase_ == 20009;
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        * @return The avatarEnterFocus.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus getAvatarEnterFocus() {
         if (avatarEnterFocusBuilder_ == null) {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20009) {
             return (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_;
           }
           return emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.getDefaultInstance();
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20009) {
             return avatarEnterFocusBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.getDefaultInstance();
         }
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        */
       public Builder setAvatarEnterFocus(emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus value) {
         if (avatarEnterFocusBuilder_ == null) {
@@ -2881,11 +2881,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarEnterFocusBuilder_.setMessage(value);
         }
-        detailCase_ = 18;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        */
       public Builder setAvatarEnterFocus(
           emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.Builder builderForValue) {
@@ -2895,15 +2895,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarEnterFocusBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 18;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        */
       public Builder mergeAvatarEnterFocus(emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus value) {
         if (avatarEnterFocusBuilder_ == null) {
-          if (detailCase_ == 18 &&
+          if (detailCase_ == 20009 &&
               detail_ != emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.newBuilder((emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2912,27 +2912,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20009) {
             avatarEnterFocusBuilder_.mergeFrom(value);
           } else {
             avatarEnterFocusBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 18;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        */
       public Builder clearAvatarEnterFocus() {
         if (avatarEnterFocusBuilder_ == null) {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20009) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20009) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2941,33 +2941,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        */
       public emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.Builder getAvatarEnterFocusBuilder() {
         return internalGetAvatarEnterFocusFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocusOrBuilder getAvatarEnterFocusOrBuilder() {
-        if ((detailCase_ == 18) && (avatarEnterFocusBuilder_ != null)) {
+        if ((detailCase_ == 20009) && (avatarEnterFocusBuilder_ != null)) {
           return avatarEnterFocusBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20009) {
             return (emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus) detail_;
           }
           return emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.getDefaultInstance();
         }
       }
       /**
-       * <code>._AvatarEnterFocus avatar_enter_focus = 18;</code>
+       * <code>._AvatarEnterFocus avatar_enter_focus = 20009;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus, emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.Builder, emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocusOrBuilder> 
           internalGetAvatarEnterFocusFieldBuilder() {
         if (avatarEnterFocusBuilder_ == null) {
-          if (!(detailCase_ == 18)) {
+          if (!(detailCase_ == 20009)) {
             detail_ = emu.grasscutter.net.proto.AvatarEnterFocus._AvatarEnterFocus.getDefaultInstance();
           }
           avatarEnterFocusBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2977,7 +2977,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 18;
+        detailCase_ = 20009;
         onChanged();
         return avatarEnterFocusBuilder_;
       }
@@ -2985,33 +2985,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG, emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.Builder, emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCGOrBuilder> aimUiBuilder_;
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        * @return Whether the aimUi field is set.
        */
       @java.lang.Override
       public boolean hasAimUi() {
-        return detailCase_ == 19;
+        return detailCase_ == 20010;
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        * @return The aimUi.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG getAimUi() {
         if (aimUiBuilder_ == null) {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20010) {
             return (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_;
           }
           return emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.getDefaultInstance();
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20010) {
             return aimUiBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.getDefaultInstance();
         }
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        */
       public Builder setAimUi(emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG value) {
         if (aimUiBuilder_ == null) {
@@ -3021,11 +3021,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           aimUiBuilder_.setMessage(value);
         }
-        detailCase_ = 19;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        */
       public Builder setAimUi(
           emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.Builder builderForValue) {
@@ -3035,15 +3035,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           aimUiBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 19;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        */
       public Builder mergeAimUi(emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG value) {
         if (aimUiBuilder_ == null) {
-          if (detailCase_ == 19 &&
+          if (detailCase_ == 20010 &&
               detail_ != emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.newBuilder((emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3052,27 +3052,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20010) {
             aimUiBuilder_.mergeFrom(value);
           } else {
             aimUiBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 19;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        */
       public Builder clearAimUi() {
         if (aimUiBuilder_ == null) {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20010) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20010) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3081,33 +3081,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        */
       public emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.Builder getAimUiBuilder() {
         return internalGetAimUiFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCGOrBuilder getAimUiOrBuilder() {
-        if ((detailCase_ == 19) && (aimUiBuilder_ != null)) {
+        if ((detailCase_ == 20010) && (aimUiBuilder_ != null)) {
           return aimUiBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20010) {
             return (emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG) detail_;
           }
           return emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.getDefaultInstance();
         }
       }
       /**
-       * <code>.AGFPHAHBDCG aim_ui = 19;</code>
+       * <code>.AGFPHAHBDCG aim_ui = 20010;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG, emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.Builder, emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCGOrBuilder> 
           internalGetAimUiFieldBuilder() {
         if (aimUiBuilder_ == null) {
-          if (!(detailCase_ == 19)) {
+          if (!(detailCase_ == 20010)) {
             detail_ = emu.grasscutter.net.proto.AGFPHAHBDCGOuterClass.AGFPHAHBDCG.getDefaultInstance();
           }
           aimUiBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3117,7 +3117,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 19;
+        detailCase_ = 20010;
         onChanged();
         return aimUiBuilder_;
       }
@@ -3125,33 +3125,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect, emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.Builder, emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffectOrBuilder> attachShootHelperBydeffectBuilder_;
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        * @return Whether the attachShootHelperBydeffect field is set.
        */
       @java.lang.Override
       public boolean hasAttachShootHelperBydeffect() {
-        return detailCase_ == 20;
+        return detailCase_ == 20011;
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        * @return The attachShootHelperBydeffect.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect getAttachShootHelperBydeffect() {
         if (attachShootHelperBydeffectBuilder_ == null) {
-          if (detailCase_ == 20) {
+          if (detailCase_ == 20011) {
             return (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_;
           }
           return emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance();
         } else {
-          if (detailCase_ == 20) {
+          if (detailCase_ == 20011) {
             return attachShootHelperBydeffectBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance();
         }
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        */
       public Builder setAttachShootHelperBydeffect(emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect value) {
         if (attachShootHelperBydeffectBuilder_ == null) {
@@ -3161,11 +3161,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           attachShootHelperBydeffectBuilder_.setMessage(value);
         }
-        detailCase_ = 20;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        */
       public Builder setAttachShootHelperBydeffect(
           emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.Builder builderForValue) {
@@ -3175,15 +3175,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           attachShootHelperBydeffectBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 20;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        */
       public Builder mergeAttachShootHelperBydeffect(emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect value) {
         if (attachShootHelperBydeffectBuilder_ == null) {
-          if (detailCase_ == 20 &&
+          if (detailCase_ == 20011 &&
               detail_ != emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.newBuilder((emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3192,27 +3192,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 20) {
+          if (detailCase_ == 20011) {
             attachShootHelperBydeffectBuilder_.mergeFrom(value);
           } else {
             attachShootHelperBydeffectBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 20;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        */
       public Builder clearAttachShootHelperBydeffect() {
         if (attachShootHelperBydeffectBuilder_ == null) {
-          if (detailCase_ == 20) {
+          if (detailCase_ == 20011) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 20) {
+          if (detailCase_ == 20011) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3221,33 +3221,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        */
       public emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.Builder getAttachShootHelperBydeffectBuilder() {
         return internalGetAttachShootHelperBydeffectFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffectOrBuilder getAttachShootHelperBydeffectOrBuilder() {
-        if ((detailCase_ == 20) && (attachShootHelperBydeffectBuilder_ != null)) {
+        if ((detailCase_ == 20011) && (attachShootHelperBydeffectBuilder_ != null)) {
           return attachShootHelperBydeffectBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 20) {
+          if (detailCase_ == 20011) {
             return (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) detail_;
           }
           return emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance();
         }
       }
       /**
-       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;</code>
+       * <code>._AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect, emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.Builder, emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffectOrBuilder> 
           internalGetAttachShootHelperBydeffectFieldBuilder() {
         if (attachShootHelperBydeffectBuilder_ == null) {
-          if (!(detailCase_ == 20)) {
+          if (!(detailCase_ == 20011)) {
             detail_ = emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance();
           }
           attachShootHelperBydeffectBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3257,7 +3257,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 20;
+        detailCase_ = 20011;
         onChanged();
         return attachShootHelperBydeffectBuilder_;
       }
@@ -3265,33 +3265,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MonsterSteer._MonsterSteer, emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.Builder, emu.grasscutter.net.proto.MonsterSteer._MonsterSteerOrBuilder> monsterSteerBuilder_;
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        * @return Whether the monsterSteer field is set.
        */
       @java.lang.Override
       public boolean hasMonsterSteer() {
-        return detailCase_ == 21;
+        return detailCase_ == 20012;
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        * @return The monsterSteer.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MonsterSteer._MonsterSteer getMonsterSteer() {
         if (monsterSteerBuilder_ == null) {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20012) {
             return (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_;
           }
           return emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance();
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20012) {
             return monsterSteerBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance();
         }
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        */
       public Builder setMonsterSteer(emu.grasscutter.net.proto.MonsterSteer._MonsterSteer value) {
         if (monsterSteerBuilder_ == null) {
@@ -3301,11 +3301,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           monsterSteerBuilder_.setMessage(value);
         }
-        detailCase_ = 21;
+        detailCase_ = 20012;
         return this;
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        */
       public Builder setMonsterSteer(
           emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.Builder builderForValue) {
@@ -3315,15 +3315,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           monsterSteerBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 21;
+        detailCase_ = 20012;
         return this;
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        */
       public Builder mergeMonsterSteer(emu.grasscutter.net.proto.MonsterSteer._MonsterSteer value) {
         if (monsterSteerBuilder_ == null) {
-          if (detailCase_ == 21 &&
+          if (detailCase_ == 20012 &&
               detail_ != emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.newBuilder((emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3332,27 +3332,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20012) {
             monsterSteerBuilder_.mergeFrom(value);
           } else {
             monsterSteerBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 21;
+        detailCase_ = 20012;
         return this;
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        */
       public Builder clearMonsterSteer() {
         if (monsterSteerBuilder_ == null) {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20012) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20012) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3361,33 +3361,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        */
       public emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.Builder getMonsterSteerBuilder() {
         return internalGetMonsterSteerFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MonsterSteer._MonsterSteerOrBuilder getMonsterSteerOrBuilder() {
-        if ((detailCase_ == 21) && (monsterSteerBuilder_ != null)) {
+        if ((detailCase_ == 20012) && (monsterSteerBuilder_ != null)) {
           return monsterSteerBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20012) {
             return (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) detail_;
           }
           return emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance();
         }
       }
       /**
-       * <code>._MonsterSteer monster_steer = 21;</code>
+       * <code>._MonsterSteer monster_steer = 20012;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MonsterSteer._MonsterSteer, emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.Builder, emu.grasscutter.net.proto.MonsterSteer._MonsterSteerOrBuilder> 
           internalGetMonsterSteerFieldBuilder() {
         if (monsterSteerBuilder_ == null) {
-          if (!(detailCase_ == 21)) {
+          if (!(detailCase_ == 20012)) {
             detail_ = emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance();
           }
           monsterSteerBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3397,7 +3397,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 21;
+        detailCase_ = 20012;
         onChanged();
         return monsterSteerBuilder_;
       }
@@ -3405,33 +3405,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AirBranchJump._AirBranchJump, emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.Builder, emu.grasscutter.net.proto.AirBranchJump._AirBranchJumpOrBuilder> airBranchJumpBuilder_;
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        * @return Whether the airBranchJump field is set.
        */
       @java.lang.Override
       public boolean hasAirBranchJump() {
-        return detailCase_ == 22;
+        return detailCase_ == 20013;
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        * @return The airBranchJump.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AirBranchJump._AirBranchJump getAirBranchJump() {
         if (airBranchJumpBuilder_ == null) {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20013) {
             return (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_;
           }
           return emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.getDefaultInstance();
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20013) {
             return airBranchJumpBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.getDefaultInstance();
         }
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        */
       public Builder setAirBranchJump(emu.grasscutter.net.proto.AirBranchJump._AirBranchJump value) {
         if (airBranchJumpBuilder_ == null) {
@@ -3441,11 +3441,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           airBranchJumpBuilder_.setMessage(value);
         }
-        detailCase_ = 22;
+        detailCase_ = 20013;
         return this;
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        */
       public Builder setAirBranchJump(
           emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.Builder builderForValue) {
@@ -3455,15 +3455,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           airBranchJumpBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 22;
+        detailCase_ = 20013;
         return this;
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        */
       public Builder mergeAirBranchJump(emu.grasscutter.net.proto.AirBranchJump._AirBranchJump value) {
         if (airBranchJumpBuilder_ == null) {
-          if (detailCase_ == 22 &&
+          if (detailCase_ == 20013 &&
               detail_ != emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.newBuilder((emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3472,27 +3472,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20013) {
             airBranchJumpBuilder_.mergeFrom(value);
           } else {
             airBranchJumpBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 22;
+        detailCase_ = 20013;
         return this;
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        */
       public Builder clearAirBranchJump() {
         if (airBranchJumpBuilder_ == null) {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20013) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20013) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3501,33 +3501,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        */
       public emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.Builder getAirBranchJumpBuilder() {
         return internalGetAirBranchJumpFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AirBranchJump._AirBranchJumpOrBuilder getAirBranchJumpOrBuilder() {
-        if ((detailCase_ == 22) && (airBranchJumpBuilder_ != null)) {
+        if ((detailCase_ == 20013) && (airBranchJumpBuilder_ != null)) {
           return airBranchJumpBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20013) {
             return (emu.grasscutter.net.proto.AirBranchJump._AirBranchJump) detail_;
           }
           return emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.getDefaultInstance();
         }
       }
       /**
-       * <code>._AirBranchJump air_branch_jump = 22;</code>
+       * <code>._AirBranchJump air_branch_jump = 20013;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AirBranchJump._AirBranchJump, emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.Builder, emu.grasscutter.net.proto.AirBranchJump._AirBranchJumpOrBuilder> 
           internalGetAirBranchJumpFieldBuilder() {
         if (airBranchJumpBuilder_ == null) {
-          if (!(detailCase_ == 22)) {
+          if (!(detailCase_ == 20013)) {
             detail_ = emu.grasscutter.net.proto.AirBranchJump._AirBranchJump.getDefaultInstance();
           }
           airBranchJumpBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3537,7 +3537,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 22;
+        detailCase_ = 20013;
         onChanged();
         return airBranchJumpBuilder_;
       }
@@ -3545,33 +3545,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill, emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.Builder, emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkillOrBuilder> specialStateDoSkillBuilder_;
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        * @return Whether the specialStateDoSkill field is set.
        */
       @java.lang.Override
       public boolean hasSpecialStateDoSkill() {
-        return detailCase_ == 23;
+        return detailCase_ == 20014;
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        * @return The specialStateDoSkill.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill getSpecialStateDoSkill() {
         if (specialStateDoSkillBuilder_ == null) {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20014) {
             return (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_;
           }
           return emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance();
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20014) {
             return specialStateDoSkillBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance();
         }
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        */
       public Builder setSpecialStateDoSkill(emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill value) {
         if (specialStateDoSkillBuilder_ == null) {
@@ -3581,11 +3581,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           specialStateDoSkillBuilder_.setMessage(value);
         }
-        detailCase_ = 23;
+        detailCase_ = 20014;
         return this;
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        */
       public Builder setSpecialStateDoSkill(
           emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.Builder builderForValue) {
@@ -3595,15 +3595,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           specialStateDoSkillBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 23;
+        detailCase_ = 20014;
         return this;
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        */
       public Builder mergeSpecialStateDoSkill(emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill value) {
         if (specialStateDoSkillBuilder_ == null) {
-          if (detailCase_ == 23 &&
+          if (detailCase_ == 20014 &&
               detail_ != emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.newBuilder((emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3612,27 +3612,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20014) {
             specialStateDoSkillBuilder_.mergeFrom(value);
           } else {
             specialStateDoSkillBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 23;
+        detailCase_ = 20014;
         return this;
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        */
       public Builder clearSpecialStateDoSkill() {
         if (specialStateDoSkillBuilder_ == null) {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20014) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20014) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3641,33 +3641,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        */
       public emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.Builder getSpecialStateDoSkillBuilder() {
         return internalGetSpecialStateDoSkillFieldBuilder().getBuilder();
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkillOrBuilder getSpecialStateDoSkillOrBuilder() {
-        if ((detailCase_ == 23) && (specialStateDoSkillBuilder_ != null)) {
+        if ((detailCase_ == 20014) && (specialStateDoSkillBuilder_ != null)) {
           return specialStateDoSkillBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20014) {
             return (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) detail_;
           }
           return emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance();
         }
       }
       /**
-       * <code>._SpecialStateDoSkill special_state_do_skill = 23;</code>
+       * <code>._SpecialStateDoSkill special_state_do_skill = 20014;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill, emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.Builder, emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkillOrBuilder> 
           internalGetSpecialStateDoSkillFieldBuilder() {
         if (specialStateDoSkillBuilder_ == null) {
-          if (!(detailCase_ == 23)) {
+          if (!(detailCase_ == 20014)) {
             detail_ = emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance();
           }
           specialStateDoSkillBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3677,7 +3677,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 23;
+        detailCase_ = 20014;
         onChanged();
         return specialStateDoSkillBuilder_;
       }
@@ -3685,33 +3685,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP, emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.Builder, emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLPOrBuilder> modifyCastSpeedRatioBuilder_;
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        * @return Whether the modifyCastSpeedRatio field is set.
        */
       @java.lang.Override
       public boolean hasModifyCastSpeedRatio() {
-        return detailCase_ == 24;
+        return detailCase_ == 20015;
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        * @return The modifyCastSpeedRatio.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP getModifyCastSpeedRatio() {
         if (modifyCastSpeedRatioBuilder_ == null) {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20015) {
             return (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_;
           }
           return emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.getDefaultInstance();
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20015) {
             return modifyCastSpeedRatioBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.getDefaultInstance();
         }
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        */
       public Builder setModifyCastSpeedRatio(emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP value) {
         if (modifyCastSpeedRatioBuilder_ == null) {
@@ -3721,11 +3721,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           modifyCastSpeedRatioBuilder_.setMessage(value);
         }
-        detailCase_ = 24;
+        detailCase_ = 20015;
         return this;
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        */
       public Builder setModifyCastSpeedRatio(
           emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.Builder builderForValue) {
@@ -3735,15 +3735,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           modifyCastSpeedRatioBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 24;
+        detailCase_ = 20015;
         return this;
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        */
       public Builder mergeModifyCastSpeedRatio(emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP value) {
         if (modifyCastSpeedRatioBuilder_ == null) {
-          if (detailCase_ == 24 &&
+          if (detailCase_ == 20015 &&
               detail_ != emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.newBuilder((emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3752,27 +3752,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20015) {
             modifyCastSpeedRatioBuilder_.mergeFrom(value);
           } else {
             modifyCastSpeedRatioBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 24;
+        detailCase_ = 20015;
         return this;
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        */
       public Builder clearModifyCastSpeedRatio() {
         if (modifyCastSpeedRatioBuilder_ == null) {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20015) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20015) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3781,33 +3781,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        */
       public emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.Builder getModifyCastSpeedRatioBuilder() {
         return internalGetModifyCastSpeedRatioFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLPOrBuilder getModifyCastSpeedRatioOrBuilder() {
-        if ((detailCase_ == 24) && (modifyCastSpeedRatioBuilder_ != null)) {
+        if ((detailCase_ == 20015) && (modifyCastSpeedRatioBuilder_ != null)) {
           return modifyCastSpeedRatioBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20015) {
             return (emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP) detail_;
           }
           return emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.getDefaultInstance();
         }
       }
       /**
-       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 24;</code>
+       * <code>.HOBFDAJFJLP modify_cast_speed_ratio = 20015;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP, emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.Builder, emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLPOrBuilder> 
           internalGetModifyCastSpeedRatioFieldBuilder() {
         if (modifyCastSpeedRatioBuilder_ == null) {
-          if (!(detailCase_ == 24)) {
+          if (!(detailCase_ == 20015)) {
             detail_ = emu.grasscutter.net.proto.HOBFDAJFJLPOuterClass.HOBFDAJFJLP.getDefaultInstance();
           }
           modifyCastSpeedRatioBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3817,7 +3817,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 24;
+        detailCase_ = 20015;
         onChanged();
         return modifyCastSpeedRatioBuilder_;
       }
@@ -3825,33 +3825,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN, emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.Builder, emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEINOrBuilder> abilityDragForceBuilder_;
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        * @return Whether the abilityDragForce field is set.
        */
       @java.lang.Override
       public boolean hasAbilityDragForce() {
-        return detailCase_ == 25;
+        return detailCase_ == 20016;
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        * @return The abilityDragForce.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN getAbilityDragForce() {
         if (abilityDragForceBuilder_ == null) {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20016) {
             return (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_;
           }
           return emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.getDefaultInstance();
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20016) {
             return abilityDragForceBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.getDefaultInstance();
         }
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        */
       public Builder setAbilityDragForce(emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN value) {
         if (abilityDragForceBuilder_ == null) {
@@ -3861,11 +3861,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           abilityDragForceBuilder_.setMessage(value);
         }
-        detailCase_ = 25;
+        detailCase_ = 20016;
         return this;
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        */
       public Builder setAbilityDragForce(
           emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.Builder builderForValue) {
@@ -3875,15 +3875,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           abilityDragForceBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 25;
+        detailCase_ = 20016;
         return this;
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        */
       public Builder mergeAbilityDragForce(emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN value) {
         if (abilityDragForceBuilder_ == null) {
-          if (detailCase_ == 25 &&
+          if (detailCase_ == 20016 &&
               detail_ != emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.newBuilder((emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3892,27 +3892,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20016) {
             abilityDragForceBuilder_.mergeFrom(value);
           } else {
             abilityDragForceBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 25;
+        detailCase_ = 20016;
         return this;
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        */
       public Builder clearAbilityDragForce() {
         if (abilityDragForceBuilder_ == null) {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20016) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20016) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3921,33 +3921,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        */
       public emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.Builder getAbilityDragForceBuilder() {
         return internalGetAbilityDragForceFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEINOrBuilder getAbilityDragForceOrBuilder() {
-        if ((detailCase_ == 25) && (abilityDragForceBuilder_ != null)) {
+        if ((detailCase_ == 20016) && (abilityDragForceBuilder_ != null)) {
           return abilityDragForceBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20016) {
             return (emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN) detail_;
           }
           return emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.getDefaultInstance();
         }
       }
       /**
-       * <code>.MLNJNMGHEIN ability_drag_force = 25;</code>
+       * <code>.MLNJNMGHEIN ability_drag_force = 20016;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN, emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.Builder, emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEINOrBuilder> 
           internalGetAbilityDragForceFieldBuilder() {
         if (abilityDragForceBuilder_ == null) {
-          if (!(detailCase_ == 25)) {
+          if (!(detailCase_ == 20016)) {
             detail_ = emu.grasscutter.net.proto.MLNJNMGHEINOuterClass.MLNJNMGHEIN.getDefaultInstance();
           }
           abilityDragForceBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3957,7 +3957,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 25;
+        detailCase_ = 20016;
         onChanged();
         return abilityDragForceBuilder_;
       }
@@ -3965,33 +3965,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC, emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.Builder, emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOCOrBuilder> preTargetingBuilder_;
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        * @return Whether the preTargeting field is set.
        */
       @java.lang.Override
       public boolean hasPreTargeting() {
-        return detailCase_ == 26;
+        return detailCase_ == 20017;
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        * @return The preTargeting.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC getPreTargeting() {
         if (preTargetingBuilder_ == null) {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20017) {
             return (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_;
           }
           return emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.getDefaultInstance();
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20017) {
             return preTargetingBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.getDefaultInstance();
         }
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        */
       public Builder setPreTargeting(emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC value) {
         if (preTargetingBuilder_ == null) {
@@ -4001,11 +4001,11 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           preTargetingBuilder_.setMessage(value);
         }
-        detailCase_ = 26;
+        detailCase_ = 20017;
         return this;
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        */
       public Builder setPreTargeting(
           emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.Builder builderForValue) {
@@ -4015,15 +4015,15 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           preTargetingBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 26;
+        detailCase_ = 20017;
         return this;
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        */
       public Builder mergePreTargeting(emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC value) {
         if (preTargetingBuilder_ == null) {
-          if (detailCase_ == 26 &&
+          if (detailCase_ == 20017 &&
               detail_ != emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.newBuilder((emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4032,27 +4032,27 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20017) {
             preTargetingBuilder_.mergeFrom(value);
           } else {
             preTargetingBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 26;
+        detailCase_ = 20017;
         return this;
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        */
       public Builder clearPreTargeting() {
         if (preTargetingBuilder_ == null) {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20017) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20017) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4061,33 +4061,33 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        */
       public emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.Builder getPreTargetingBuilder() {
         return internalGetPreTargetingFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOCOrBuilder getPreTargetingOrBuilder() {
-        if ((detailCase_ == 26) && (preTargetingBuilder_ != null)) {
+        if ((detailCase_ == 20017) && (preTargetingBuilder_ != null)) {
           return preTargetingBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20017) {
             return (emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC) detail_;
           }
           return emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.getDefaultInstance();
         }
       }
       /**
-       * <code>.MCMHHFNNGOC pre_targeting = 26;</code>
+       * <code>.MCMHHFNNGOC pre_targeting = 20017;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC, emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.Builder, emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOCOrBuilder> 
           internalGetPreTargetingFieldBuilder() {
         if (preTargetingBuilder_ == null) {
-          if (!(detailCase_ == 26)) {
+          if (!(detailCase_ == 20017)) {
             detail_ = emu.grasscutter.net.proto.MCMHHFNNGOCOuterClass.MCMHHFNNGOC.getDefaultInstance();
           }
           preTargetingBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4097,7 +4097,7 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 26;
+        detailCase_ = 20017;
         onChanged();
         return preTargetingBuilder_;
       }
@@ -4176,27 +4176,28 @@ public final class IBBBCHHJLOAOuterClass extends com.google.protobuf.GeneratedFi
       "nchJump.proto\032\021_CanDoSkill.proto\032\025_Cance" +
       "lInterval.proto\032\020_ComboJump.proto\032\023_Mons" +
       "terSteer.proto\032\032_SpecialStateDoSkill.pro" +
-      "to\"\207\006\n\013IBBBCHHJLOA\022\023\n\013OJPHIPCONHJ\030\002 \001(\010\022" +
-      "\023\n\013AKHGCHLPBOE\030\001 \001(\005\022%\n\rattach_effect\030\013 " +
-      "\001(\0132\014.NCKAKJEKMGNH\000\022\'\n\017avatar_levitate\030\014" +
-      " \001(\0132\014.LAHCJMJCHCOH\000\022.\n\026avatar_steer_by_" +
-      "camera\030\r \001(\0132\014.KELLGDNEKPDH\000\022+\n\017cancel_i" +
-      "nterval\030\016 \001(\0132\020._CancelIntervalH\000\022$\n\014can" +
-      "_do_skill\030\017 \001(\0132\014._CanDoSkillH\000\022#\n\013branc" +
-      "h_jump\030\020 \001(\0132\014._BranchJumpH\000\022!\n\ncombo_ju" +
-      "mp\030\021 \001(\0132\013._ComboJumpH\000\0220\n\022avatar_enter_" +
-      "focus\030\022 \001(\0132\022._AvatarEnterFocusH\000\022\036\n\006aim" +
-      "_ui\030\023 \001(\0132\014.AGFPHAHBDCGH\000\022E\n\035attach_shoo" +
-      "t_helper_bydeffect\030\024 \001(\0132\034._AttachShootH" +
-      "elperBydeffectH\000\022\'\n\rmonster_steer\030\025 \001(\0132" +
-      "\016._MonsterSteerH\000\022*\n\017air_branch_jump\030\026 \001" +
-      "(\0132\017._AirBranchJumpH\000\0227\n\026special_state_d" +
-      "o_skill\030\027 \001(\0132\025._SpecialStateDoSkillH\000\022/" +
-      "\n\027modify_cast_speed_ratio\030\030 \001(\0132\014.HOBFDA" +
-      "JFJLPH\000\022*\n\022ability_drag_force\030\031 \001(\0132\014.ML" +
-      "NJNMGHEINH\000\022%\n\rpre_targeting\030\032 \001(\0132\014.MCM" +
-      "HHFNNGOCH\000B\010\n\006detailB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "to\"\253\006\n\013IBBBCHHJLOA\022\025\n\013OJPHIPCONHJ\030\240\234\001 \001(" +
+      "\010\022\025\n\013AKHGCHLPBOE\030\241\234\001 \001(\005\022\'\n\rattach_effec" +
+      "t\030\242\234\001 \001(\0132\014.NCKAKJEKMGNH\000\022)\n\017avatar_levi" +
+      "tate\030\243\234\001 \001(\0132\014.LAHCJMJCHCOH\000\0220\n\026avatar_s" +
+      "teer_by_camera\030\244\234\001 \001(\0132\014.KELLGDNEKPDH\000\022-" +
+      "\n\017cancel_interval\030\245\234\001 \001(\0132\020._CancelInter" +
+      "valH\000\022&\n\014can_do_skill\030\246\234\001 \001(\0132\014._CanDoSk" +
+      "illH\000\022%\n\013branch_jump\030\247\234\001 \001(\0132\014._BranchJu" +
+      "mpH\000\022#\n\ncombo_jump\030\250\234\001 \001(\0132\013._ComboJumpH" +
+      "\000\0222\n\022avatar_enter_focus\030\251\234\001 \001(\0132\022._Avata" +
+      "rEnterFocusH\000\022 \n\006aim_ui\030\252\234\001 \001(\0132\014.AGFPHA" +
+      "HBDCGH\000\022G\n\035attach_shoot_helper_bydeffect" +
+      "\030\253\234\001 \001(\0132\034._AttachShootHelperBydeffectH\000" +
+      "\022)\n\rmonster_steer\030\254\234\001 \001(\0132\016._MonsterStee" +
+      "rH\000\022,\n\017air_branch_jump\030\255\234\001 \001(\0132\017._AirBra" +
+      "nchJumpH\000\0229\n\026special_state_do_skill\030\256\234\001 " +
+      "\001(\0132\025._SpecialStateDoSkillH\000\0221\n\027modify_c" +
+      "ast_speed_ratio\030\257\234\001 \001(\0132\014.HOBFDAJFJLPH\000\022" +
+      ",\n\022ability_drag_force\030\260\234\001 \001(\0132\014.MLNJNMGH" +
+      "EINH\000\022\'\n\rpre_targeting\030\261\234\001 \001(\0132\014.MCMHHFN" +
+      "NGOCH\000B\010\n\006detailB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

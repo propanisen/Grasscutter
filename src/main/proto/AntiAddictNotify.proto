@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AntiAddictNotify {
-  string msg = 12;
-  string level = 5;
-  int32 msg_type = 8;
+  string msg = 4;
+  string level = 7;
+  int32 msg_type = 11;
 }

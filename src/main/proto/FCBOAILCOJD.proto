@@ -5,13 +5,13 @@ option java_package = "emu.grasscutter.net.proto";
 import "IBBBCHHJLOA.proto";
 
 message FCBOAILCOJD {
-  IBBBCHHJLOA FHPGHEEEFOK = 21;
-  string AAIDBMEOLNM = 2;
-  uint32 AENPIDPILAB = 6;
-  uint32 IPFBNDPBJMB = 7;
-  float DJHMPDJCLGI = 4;
-  uint32 config_id = 5;
-  int32 IAHEMLEBGPH = 1;
-  uint32 DKFKKAPOECB = 8;
-  float LGGICGBDDFO = 3;
+  IBBBCHHJLOA FHPGHEEEFOK = 20000;
+  string AAIDBMEOLNM = 20001;
+  uint32 AENPIDPILAB = 20002;
+  uint32 IPFBNDPBJMB = 20003;
+  float DJHMPDJCLGI = 20004;
+  uint32 config_id = 20005;
+  int32 IAHEMLEBGPH = 20006;
+  uint32 DKFKKAPOECB = 20007;
+  float LGGICGBDDFO = 20008;
 }

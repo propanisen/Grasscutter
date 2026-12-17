@@ -31,43 +31,43 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string product_id = 4;</code>
+     * <code>string product_id = 10;</code>
      * @return The productId.
      */
     java.lang.String getProductId();
     /**
-     * <code>string product_id = 4;</code>
+     * <code>string product_id = 10;</code>
      * @return The bytes for productId.
      */
     com.google.protobuf.ByteString
         getProductIdBytes();
 
     /**
-     * <code>string price_tier = 9;</code>
+     * <code>string price_tier = 14;</code>
      * @return The priceTier.
      */
     java.lang.String getPriceTier();
     /**
-     * <code>string price_tier = 9;</code>
+     * <code>string price_tier = 14;</code>
      * @return The bytes for priceTier.
      */
     com.google.protobuf.ByteString
         getPriceTierBytes();
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 battle_pass_product_play_type = 1;</code>
+     * <code>uint32 battle_pass_product_play_type = 6;</code>
      * @return The battlePassProductPlayType.
      */
     int getBattlePassProductPlayType();
 
     /**
-     * <code>uint32 cur_schedule_id = 15;</code>
+     * <code>uint32 cur_schedule_id = 1;</code>
      * @return The curScheduleId.
      */
     int getCurScheduleId();
@@ -116,11 +116,11 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GetBattlePassProductRspOuterClass.GetBattlePassProductRsp.class, emu.grasscutter.net.proto.GetBattlePassProductRspOuterClass.GetBattlePassProductRsp.Builder.class);
     }
 
-    public static final int PRODUCT_ID_FIELD_NUMBER = 4;
+    public static final int PRODUCT_ID_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object productId_ = "";
     /**
-     * <code>string product_id = 4;</code>
+     * <code>string product_id = 10;</code>
      * @return The productId.
      */
     @java.lang.Override
@@ -137,7 +137,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
       }
     }
     /**
-     * <code>string product_id = 4;</code>
+     * <code>string product_id = 10;</code>
      * @return The bytes for productId.
      */
     @java.lang.Override
@@ -155,11 +155,11 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
       }
     }
 
-    public static final int PRICE_TIER_FIELD_NUMBER = 9;
+    public static final int PRICE_TIER_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object priceTier_ = "";
     /**
-     * <code>string price_tier = 9;</code>
+     * <code>string price_tier = 14;</code>
      * @return The priceTier.
      */
     @java.lang.Override
@@ -176,7 +176,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
       }
     }
     /**
-     * <code>string price_tier = 9;</code>
+     * <code>string price_tier = 14;</code>
      * @return The bytes for priceTier.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
       }
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -205,10 +205,10 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
       return retcode_;
     }
 
-    public static final int BATTLE_PASS_PRODUCT_PLAY_TYPE_FIELD_NUMBER = 1;
+    public static final int BATTLE_PASS_PRODUCT_PLAY_TYPE_FIELD_NUMBER = 6;
     private int battlePassProductPlayType_ = 0;
     /**
-     * <code>uint32 battle_pass_product_play_type = 1;</code>
+     * <code>uint32 battle_pass_product_play_type = 6;</code>
      * @return The battlePassProductPlayType.
      */
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
       return battlePassProductPlayType_;
     }
 
-    public static final int CUR_SCHEDULE_ID_FIELD_NUMBER = 15;
+    public static final int CUR_SCHEDULE_ID_FIELD_NUMBER = 1;
     private int curScheduleId_ = 0;
     /**
-     * <code>uint32 cur_schedule_id = 15;</code>
+     * <code>uint32 cur_schedule_id = 1;</code>
      * @return The curScheduleId.
      */
     @java.lang.Override
@@ -241,42 +241,42 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (curScheduleId_ != 0) {
+        output.writeUInt32(1, curScheduleId_);
+      }
       if (battlePassProductPlayType_ != 0) {
-        output.writeUInt32(1, battlePassProductPlayType_);
+        output.writeUInt32(6, battlePassProductPlayType_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 4, productId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 10, productId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
+        output.writeInt32(11, retcode_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(priceTier_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 9, priceTier_);
-      }
-      if (curScheduleId_ != 0) {
-        output.writeUInt32(15, curScheduleId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 14, priceTier_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (curScheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, curScheduleId_);
+      }
       if (battlePassProductPlayType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, battlePassProductPlayType_);
+          .computeUInt32Size(6, battlePassProductPlayType_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, productId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, productId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
+          .computeInt32Size(11, retcode_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(priceTier_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(9, priceTier_);
-      }
-      if (curScheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, curScheduleId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, priceTier_);
       }
       return size;
     }
@@ -575,30 +575,30 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
                 done = true;
                 break;
               case 8: {
-                battlePassProductPlayType_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 34: {
-                productId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 34
-              case 56: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 74: {
-                priceTier_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 74
-              case 120: {
                 curScheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 120
+              } // case 8
+              case 48: {
+                battlePassProductPlayType_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 48
+              case 82: {
+                productId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 82
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 114: {
+                priceTier_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -618,7 +618,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
 
       private java.lang.Object productId_ = "";
       /**
-       * <code>string product_id = 4;</code>
+       * <code>string product_id = 10;</code>
        * @return The productId.
        */
       public java.lang.String getProductId() {
@@ -634,7 +634,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>string product_id = 4;</code>
+       * <code>string product_id = 10;</code>
        * @return The bytes for productId.
        */
       public com.google.protobuf.ByteString
@@ -651,7 +651,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>string product_id = 4;</code>
+       * <code>string product_id = 10;</code>
        * @param value The productId to set.
        * @return This builder for chaining.
        */
@@ -664,7 +664,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>string product_id = 4;</code>
+       * <code>string product_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearProductId() {
@@ -674,7 +674,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>string product_id = 4;</code>
+       * <code>string product_id = 10;</code>
        * @param value The bytes for productId to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
 
       private java.lang.Object priceTier_ = "";
       /**
-       * <code>string price_tier = 9;</code>
+       * <code>string price_tier = 14;</code>
        * @return The priceTier.
        */
       public java.lang.String getPriceTier() {
@@ -706,7 +706,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>string price_tier = 9;</code>
+       * <code>string price_tier = 14;</code>
        * @return The bytes for priceTier.
        */
       public com.google.protobuf.ByteString
@@ -723,7 +723,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>string price_tier = 9;</code>
+       * <code>string price_tier = 14;</code>
        * @param value The priceTier to set.
        * @return This builder for chaining.
        */
@@ -736,7 +736,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>string price_tier = 9;</code>
+       * <code>string price_tier = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPriceTier() {
@@ -746,7 +746,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>string price_tier = 9;</code>
+       * <code>string price_tier = 14;</code>
        * @param value The bytes for priceTier to set.
        * @return This builder for chaining.
        */
@@ -762,7 +762,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -770,7 +770,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -782,7 +782,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -794,7 +794,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
 
       private int battlePassProductPlayType_ ;
       /**
-       * <code>uint32 battle_pass_product_play_type = 1;</code>
+       * <code>uint32 battle_pass_product_play_type = 6;</code>
        * @return The battlePassProductPlayType.
        */
       @java.lang.Override
@@ -802,7 +802,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return battlePassProductPlayType_;
       }
       /**
-       * <code>uint32 battle_pass_product_play_type = 1;</code>
+       * <code>uint32 battle_pass_product_play_type = 6;</code>
        * @param value The battlePassProductPlayType to set.
        * @return This builder for chaining.
        */
@@ -814,7 +814,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 battle_pass_product_play_type = 1;</code>
+       * <code>uint32 battle_pass_product_play_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassProductPlayType() {
@@ -826,7 +826,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
 
       private int curScheduleId_ ;
       /**
-       * <code>uint32 cur_schedule_id = 15;</code>
+       * <code>uint32 cur_schedule_id = 1;</code>
        * @return The curScheduleId.
        */
       @java.lang.Override
@@ -834,7 +834,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return curScheduleId_;
       }
       /**
-       * <code>uint32 cur_schedule_id = 15;</code>
+       * <code>uint32 cur_schedule_id = 1;</code>
        * @param value The curScheduleId to set.
        * @return This builder for chaining.
        */
@@ -846,7 +846,7 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 cur_schedule_id = 15;</code>
+       * <code>uint32 cur_schedule_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurScheduleId() {
@@ -922,10 +922,10 @@ public final class GetBattlePassProductRspOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GetBattlePassProductRsp.proto\"\222\001\n\027GetB" +
-      "attlePassProductRsp\022\022\n\nproduct_id\030\004 \001(\t\022" +
-      "\022\n\nprice_tier\030\t \001(\t\022\017\n\007retcode\030\007 \001(\005\022%\n\035" +
-      "battle_pass_product_play_type\030\001 \001(\r\022\027\n\017c" +
-      "ur_schedule_id\030\017 \001(\rB\033\n\031emu.grasscutter." +
+      "attlePassProductRsp\022\022\n\nproduct_id\030\n \001(\t\022" +
+      "\022\n\nprice_tier\030\016 \001(\t\022\017\n\007retcode\030\013 \001(\005\022%\n\035" +
+      "battle_pass_product_play_type\030\006 \001(\r\022\027\n\017c" +
+      "ur_schedule_id\030\001 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

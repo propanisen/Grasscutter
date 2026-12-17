@@ -31,66 +31,66 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 AGILCKGHLME = 13;</code>
+     * <code>repeated uint32 AGILCKGHLME = 20000;</code>
      * @return A list containing the aGILCKGHLME.
      */
     java.util.List<java.lang.Integer> getAGILCKGHLMEList();
     /**
-     * <code>repeated uint32 AGILCKGHLME = 13;</code>
+     * <code>repeated uint32 AGILCKGHLME = 20000;</code>
      * @return The count of aGILCKGHLME.
      */
     int getAGILCKGHLMECount();
     /**
-     * <code>repeated uint32 AGILCKGHLME = 13;</code>
+     * <code>repeated uint32 AGILCKGHLME = 20000;</code>
      * @param index The index of the element to return.
      * @return The aGILCKGHLME at the given index.
      */
     int getAGILCKGHLME(int index);
 
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> 
         getAvatarListList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index);
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     int getAvatarListCount();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
         getAvatarListOrBuilderList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
         int index);
 
     /**
-     * <code>bool is_finish = 9;</code>
+     * <code>bool is_finish = 20002;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 7;</code>
+     * <code>bool is_open = 20003;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 max_score = 4;</code>
+     * <code>uint32 max_score = 20004;</code>
      * @return The maxScore.
      */
     int getMaxScore();
 
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 20005;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -139,12 +139,12 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.class, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder.class);
     }
 
-    public static final int AGILCKGHLME_FIELD_NUMBER = 13;
+    public static final int AGILCKGHLME_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList aGILCKGHLME_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 AGILCKGHLME = 13;</code>
+     * <code>repeated uint32 AGILCKGHLME = 20000;</code>
      * @return A list containing the aGILCKGHLME.
      */
     @java.lang.Override
@@ -153,14 +153,14 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
       return aGILCKGHLME_;
     }
     /**
-     * <code>repeated uint32 AGILCKGHLME = 13;</code>
+     * <code>repeated uint32 AGILCKGHLME = 20000;</code>
      * @return The count of aGILCKGHLME.
      */
     public int getAGILCKGHLMECount() {
       return aGILCKGHLME_.size();
     }
     /**
-     * <code>repeated uint32 AGILCKGHLME = 13;</code>
+     * <code>repeated uint32 AGILCKGHLME = 20000;</code>
      * @param index The index of the element to return.
      * @return The aGILCKGHLME at the given index.
      */
@@ -169,18 +169,18 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int aGILCKGHLMEMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_LIST_FIELD_NUMBER = 12;
+    public static final int AVATAR_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarList_;
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
@@ -188,21 +188,21 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     @java.lang.Override
     public int getAvatarListCount() {
       return avatarList_.size();
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
       return avatarList_.get(index);
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
@@ -210,10 +210,10 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
       return avatarList_.get(index);
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 9;
+    public static final int IS_FINISH_FIELD_NUMBER = 20002;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 9;</code>
+     * <code>bool is_finish = 20002;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -221,10 +221,10 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 7;
+    public static final int IS_OPEN_FIELD_NUMBER = 20003;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 7;</code>
+     * <code>bool is_open = 20003;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -232,10 +232,10 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 4;
+    public static final int MAX_SCORE_FIELD_NUMBER = 20004;
     private int maxScore_ = 0;
     /**
-     * <code>uint32 max_score = 4;</code>
+     * <code>uint32 max_score = 20004;</code>
      * @return The maxScore.
      */
     @java.lang.Override
@@ -243,10 +243,10 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
       return maxScore_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20005;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 20005;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -269,57 +269,32 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (levelId_ != 0) {
-        output.writeUInt32(2, levelId_);
-      }
-      if (maxScore_ != 0) {
-        output.writeUInt32(4, maxScore_);
-      }
-      if (isOpen_ != false) {
-        output.writeBool(7, isOpen_);
-      }
-      if (isFinish_ != false) {
-        output.writeBool(9, isFinish_);
-      }
-      for (int i = 0; i < avatarList_.size(); i++) {
-        output.writeMessage(12, avatarList_.get(i));
-      }
       if (getAGILCKGHLMEList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(aGILCKGHLMEMemoizedSerializedSize);
       }
       for (int i = 0; i < aGILCKGHLME_.size(); i++) {
         output.writeUInt32NoTag(aGILCKGHLME_.getInt(i));
       }
+      for (int i = 0; i < avatarList_.size(); i++) {
+        output.writeMessage(20001, avatarList_.get(i));
+      }
+      if (isFinish_ != false) {
+        output.writeBool(20002, isFinish_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(20003, isOpen_);
+      }
+      if (maxScore_ != 0) {
+        output.writeUInt32(20004, maxScore_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(20005, levelId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, levelId_);
-      }
-      if (maxScore_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, maxScore_);
-      }
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isOpen_);
-      }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isFinish_);
-      }
-
-          {
-            final int count = avatarList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(avatarList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < aGILCKGHLME_.size(); i++) {
@@ -328,11 +303,36 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getAGILCKGHLMEList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         aGILCKGHLMEMemoizedSerializedSize = dataSize;
+      }
+
+          {
+            final int count = avatarList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(avatarList_.get(i));
+            }
+            size += 3 * count;
+          }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, isFinish_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, isOpen_);
+      }
+      if (maxScore_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, maxScore_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, levelId_);
       }
       return size;
     }
@@ -691,27 +691,23 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+              case 160000: {
+                int v = input.readUInt32();
+                ensureAGILCKGHLMEIsMutable();
+                aGILCKGHLME_.addInt(v);
                 break;
-              } // case 16
-              case 32: {
-                maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 160000
+              case 160002: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureAGILCKGHLMEIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  aGILCKGHLME_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
                 break;
-              } // case 32
-              case 56: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 72: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 98: {
+              } // case 160002
+              case 160010: {
                 emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.parser(),
@@ -723,23 +719,27 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
                   avatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
-              case 104: {
-                int v = input.readUInt32();
-                ensureAGILCKGHLMEIsMutable();
-                aGILCKGHLME_.addInt(v);
+              } // case 160010
+              case 160016: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 104
-              case 106: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureAGILCKGHLMEIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  aGILCKGHLME_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
+              } // case 160016
+              case 160024: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 106
+              } // case 160024
+              case 160032: {
+                maxScore_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -765,7 +765,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 AGILCKGHLME = 13;</code>
+       * <code>repeated uint32 AGILCKGHLME = 20000;</code>
        * @return A list containing the aGILCKGHLME.
        */
       public java.util.List<java.lang.Integer>
@@ -774,14 +774,14 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return aGILCKGHLME_;
       }
       /**
-       * <code>repeated uint32 AGILCKGHLME = 13;</code>
+       * <code>repeated uint32 AGILCKGHLME = 20000;</code>
        * @return The count of aGILCKGHLME.
        */
       public int getAGILCKGHLMECount() {
         return aGILCKGHLME_.size();
       }
       /**
-       * <code>repeated uint32 AGILCKGHLME = 13;</code>
+       * <code>repeated uint32 AGILCKGHLME = 20000;</code>
        * @param index The index of the element to return.
        * @return The aGILCKGHLME at the given index.
        */
@@ -789,7 +789,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return aGILCKGHLME_.getInt(index);
       }
       /**
-       * <code>repeated uint32 AGILCKGHLME = 13;</code>
+       * <code>repeated uint32 AGILCKGHLME = 20000;</code>
        * @param index The index to set the value at.
        * @param value The aGILCKGHLME to set.
        * @return This builder for chaining.
@@ -804,7 +804,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AGILCKGHLME = 13;</code>
+       * <code>repeated uint32 AGILCKGHLME = 20000;</code>
        * @param value The aGILCKGHLME to add.
        * @return This builder for chaining.
        */
@@ -817,7 +817,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AGILCKGHLME = 13;</code>
+       * <code>repeated uint32 AGILCKGHLME = 20000;</code>
        * @param values The aGILCKGHLME to add.
        * @return This builder for chaining.
        */
@@ -831,7 +831,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AGILCKGHLME = 13;</code>
+       * <code>repeated uint32 AGILCKGHLME = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAGILCKGHLME() {
@@ -854,7 +854,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> avatarListBuilder_;
 
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
         if (avatarListBuilder_ == null) {
@@ -864,7 +864,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public int getAvatarListCount() {
         if (avatarListBuilder_ == null) {
@@ -874,7 +874,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -884,7 +884,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -899,7 +899,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -913,7 +913,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder addAvatarList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
         if (avatarListBuilder_ == null) {
@@ -927,7 +927,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -942,7 +942,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder addAvatarList(
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -956,7 +956,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -970,7 +970,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> values) {
@@ -985,7 +985,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
@@ -998,7 +998,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public Builder removeAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -1011,14 +1011,14 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder getAvatarListBuilder(
           int index) {
         return internalGetAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
           int index) {
@@ -1028,7 +1028,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
            getAvatarListOrBuilderList() {
@@ -1039,14 +1039,14 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder() {
         return internalGetAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder(
           int index) {
@@ -1054,7 +1054,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder> 
            getAvatarListBuilderList() {
@@ -1077,7 +1077,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 9;</code>
+       * <code>bool is_finish = 20002;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -1085,7 +1085,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 9;</code>
+       * <code>bool is_finish = 20002;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -1097,7 +1097,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 9;</code>
+       * <code>bool is_finish = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -1109,7 +1109,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 20003;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -1117,7 +1117,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 20003;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -1129,7 +1129,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -1141,7 +1141,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int maxScore_ ;
       /**
-       * <code>uint32 max_score = 4;</code>
+       * <code>uint32 max_score = 20004;</code>
        * @return The maxScore.
        */
       @java.lang.Override
@@ -1149,7 +1149,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return maxScore_;
       }
       /**
-       * <code>uint32 max_score = 4;</code>
+       * <code>uint32 max_score = 20004;</code>
        * @param value The maxScore to set.
        * @return This builder for chaining.
        */
@@ -1161,7 +1161,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 max_score = 4;</code>
+       * <code>uint32 max_score = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
@@ -1173,7 +1173,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20005;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1181,7 +1181,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20005;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1193,7 +1193,7 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1269,11 +1269,12 @@ public final class IEDPGJDEMAJOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021IEDPGJDEMAJ.proto\032\031_ActivityAvatarInfo" +
-      ".proto\"\226\001\n\013IEDPGJDEMAJ\022\023\n\013AGILCKGHLME\030\r " +
-      "\003(\r\022)\n\013avatar_list\030\014 \003(\0132\024._ActivityAvat" +
-      "arInfo\022\021\n\tis_finish\030\t \001(\010\022\017\n\007is_open\030\007 \001" +
-      "(\010\022\021\n\tmax_score\030\004 \001(\r\022\020\n\010level_id\030\002 \001(\rB" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      ".proto\"\242\001\n\013IEDPGJDEMAJ\022\025\n\013AGILCKGHLME\030\240\234" +
+      "\001 \003(\r\022+\n\013avatar_list\030\241\234\001 \003(\0132\024._Activity" +
+      "AvatarInfo\022\023\n\tis_finish\030\242\234\001 \001(\010\022\021\n\007is_op" +
+      "en\030\243\234\001 \001(\010\022\023\n\tmax_score\030\244\234\001 \001(\r\022\022\n\010level" +
+      "_id\030\245\234\001 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

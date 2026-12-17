@@ -238,7 +238,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     int getFinishAchievementNum();
 
     /**
-     * <code>uint32 OMGDPJCAAAI = 44;</code>
+     * <code>uint32 OMGDPJCAAAI = 20000;</code>
      * @return The oMGDPJCAAAI.
      */
     int getOMGDPJCAAAI();
@@ -279,7 +279,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType getDataVersion();
 
     /**
-     * <code>uint32 EBHKKOIGCAO = 41;</code>
+     * <code>uint32 EBHKKOIGCAO = 20001;</code>
      * @return The eBHKKOIGCAO.
      */
     int getEBHKKOIGCAO();
@@ -402,7 +402,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     int getUid();
 
     /**
-     * <code>bool LDKHOKLNEBP = 42;</code>
+     * <code>bool LDKHOKLNEBP = 20002;</code>
      * @return The lDKHOKLNEBP.
      */
     boolean getLDKHOKLNEBP();
@@ -420,7 +420,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     boolean getIsShowConstellationNum();
 
     /**
-     * <code>bool LMBOLJGNPMP = 40;</code>
+     * <code>bool LMBOLJGNPMP = 20003;</code>
      * @return The lMBOLJGNPMP.
      */
     boolean getLMBOLJGNPMP();
@@ -1117,10 +1117,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       return finishAchievementNum_;
     }
 
-    public static final int OMGDPJCAAAI_FIELD_NUMBER = 44;
+    public static final int OMGDPJCAAAI_FIELD_NUMBER = 20000;
     private int oMGDPJCAAAI_ = 0;
     /**
-     * <code>uint32 OMGDPJCAAAI = 44;</code>
+     * <code>uint32 OMGDPJCAAAI = 20000;</code>
      * @return The oMGDPJCAAAI.
      */
     @java.lang.Override
@@ -1190,10 +1190,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       return result == null ? emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail._DetailVersionType.UNRECOGNIZED : result;
     }
 
-    public static final int EBHKKOIGCAO_FIELD_NUMBER = 41;
+    public static final int EBHKKOIGCAO_FIELD_NUMBER = 20001;
     private int eBHKKOIGCAO_ = 0;
     /**
-     * <code>uint32 EBHKKOIGCAO = 41;</code>
+     * <code>uint32 EBHKKOIGCAO = 20001;</code>
      * @return The eBHKKOIGCAO.
      */
     @java.lang.Override
@@ -1409,10 +1409,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       return uid_;
     }
 
-    public static final int LDKHOKLNEBP_FIELD_NUMBER = 42;
+    public static final int LDKHOKLNEBP_FIELD_NUMBER = 20002;
     private boolean lDKHOKLNEBP_ = false;
     /**
-     * <code>bool LDKHOKLNEBP = 42;</code>
+     * <code>bool LDKHOKLNEBP = 20002;</code>
      * @return The lDKHOKLNEBP.
      */
     @java.lang.Override
@@ -1442,10 +1442,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       return IsShowConstellationNum_;
     }
 
-    public static final int LMBOLJGNPMP_FIELD_NUMBER = 40;
+    public static final int LMBOLJGNPMP_FIELD_NUMBER = 20003;
     private boolean lMBOLJGNPMP_ = false;
     /**
-     * <code>bool LMBOLJGNPMP = 40;</code>
+     * <code>bool LMBOLJGNPMP = 20003;</code>
      * @return The lMBOLJGNPMP.
      */
     @java.lang.Override
@@ -1615,15 +1615,6 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       if (LeyLineChallengeLastScheduleId_ != 0) {
         output.writeUInt32(39, LeyLineChallengeLastScheduleId_);
       }
-      if (lMBOLJGNPMP_ != false) {
-        output.writeBool(40, lMBOLJGNPMP_);
-      }
-      if (eBHKKOIGCAO_ != 0) {
-        output.writeUInt32(41, eBHKKOIGCAO_);
-      }
-      if (lDKHOKLNEBP_ != false) {
-        output.writeBool(42, lDKHOKLNEBP_);
-      }
       if (getBJDNNEJJPOLList().size() > 0) {
         output.writeUInt32NoTag(346);
         output.writeUInt32NoTag(bJDNNEJJPOLMemoizedSerializedSize);
@@ -1632,7 +1623,16 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         output.writeEnumNoTag(bJDNNEJJPOL_.getInt(i));
       }
       if (oMGDPJCAAAI_ != 0) {
-        output.writeUInt32(44, oMGDPJCAAAI_);
+        output.writeUInt32(20000, oMGDPJCAAAI_);
+      }
+      if (eBHKKOIGCAO_ != 0) {
+        output.writeUInt32(20001, eBHKKOIGCAO_);
+      }
+      if (lDKHOKLNEBP_ != false) {
+        output.writeBool(20002, lDKHOKLNEBP_);
+      }
+      if (lMBOLJGNPMP_ != false) {
+        output.writeBool(20003, lMBOLJGNPMP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1816,18 +1816,6 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(39, LeyLineChallengeLastScheduleId_);
       }
-      if (lMBOLJGNPMP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(40, lMBOLJGNPMP_);
-      }
-      if (eBHKKOIGCAO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(41, eBHKKOIGCAO_);
-      }
-      if (lDKHOKLNEBP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(42, lDKHOKLNEBP_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < bJDNNEJJPOL_.size(); i++) {
@@ -1842,7 +1830,19 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       }
       if (oMGDPJCAAAI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(44, oMGDPJCAAAI_);
+          .computeUInt32Size(20000, oMGDPJCAAAI_);
+      }
+      if (eBHKKOIGCAO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, eBHKKOIGCAO_);
+      }
+      if (lDKHOKLNEBP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, lDKHOKLNEBP_);
+      }
+      if (lMBOLJGNPMP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, lMBOLJGNPMP_);
       }
       return size;
     }
@@ -2926,21 +2926,6 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
                 bitField1_ |= 0x00000008;
                 break;
               } // case 312
-              case 320: {
-                lMBOLJGNPMP_ = input.readBool();
-                bitField1_ |= 0x00000200;
-                break;
-              } // case 320
-              case 328: {
-                eBHKKOIGCAO_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
-                break;
-              } // case 328
-              case 336: {
-                lDKHOKLNEBP_ = input.readBool();
-                bitField1_ |= 0x00000040;
-                break;
-              } // case 336
               case 344: {
                 int tmpRaw = input.readEnum();
                 ensureBJDNNEJJPOLIsMutable();
@@ -2957,11 +2942,26 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
                 input.popLimit(limit);
                 break;
               } // case 346
-              case 352: {
+              case 160000: {
                 oMGDPJCAAAI_ = input.readUInt32();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 352
+              } // case 160000
+              case 160008: {
+                eBHKKOIGCAO_ = input.readUInt32();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 160008
+              case 160016: {
+                lDKHOKLNEBP_ = input.readBool();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 160016
+              case 160024: {
+                lMBOLJGNPMP_ = input.readBool();
+                bitField1_ |= 0x00000200;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4296,7 +4296,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
       private int oMGDPJCAAAI_ ;
       /**
-       * <code>uint32 OMGDPJCAAAI = 44;</code>
+       * <code>uint32 OMGDPJCAAAI = 20000;</code>
        * @return The oMGDPJCAAAI.
        */
       @java.lang.Override
@@ -4304,7 +4304,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return oMGDPJCAAAI_;
       }
       /**
-       * <code>uint32 OMGDPJCAAAI = 44;</code>
+       * <code>uint32 OMGDPJCAAAI = 20000;</code>
        * @param value The oMGDPJCAAAI to set.
        * @return This builder for chaining.
        */
@@ -4316,7 +4316,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 OMGDPJCAAAI = 44;</code>
+       * <code>uint32 OMGDPJCAAAI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearOMGDPJCAAAI() {
@@ -4508,7 +4508,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
       private int eBHKKOIGCAO_ ;
       /**
-       * <code>uint32 EBHKKOIGCAO = 41;</code>
+       * <code>uint32 EBHKKOIGCAO = 20001;</code>
        * @return The eBHKKOIGCAO.
        */
       @java.lang.Override
@@ -4516,7 +4516,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return eBHKKOIGCAO_;
       }
       /**
-       * <code>uint32 EBHKKOIGCAO = 41;</code>
+       * <code>uint32 EBHKKOIGCAO = 20001;</code>
        * @param value The eBHKKOIGCAO to set.
        * @return This builder for chaining.
        */
@@ -4528,7 +4528,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 EBHKKOIGCAO = 41;</code>
+       * <code>uint32 EBHKKOIGCAO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEBHKKOIGCAO() {
@@ -5144,7 +5144,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean lDKHOKLNEBP_ ;
       /**
-       * <code>bool LDKHOKLNEBP = 42;</code>
+       * <code>bool LDKHOKLNEBP = 20002;</code>
        * @return The lDKHOKLNEBP.
        */
       @java.lang.Override
@@ -5152,7 +5152,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return lDKHOKLNEBP_;
       }
       /**
-       * <code>bool LDKHOKLNEBP = 42;</code>
+       * <code>bool LDKHOKLNEBP = 20002;</code>
        * @param value The lDKHOKLNEBP to set.
        * @return This builder for chaining.
        */
@@ -5164,7 +5164,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool LDKHOKLNEBP = 42;</code>
+       * <code>bool LDKHOKLNEBP = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLDKHOKLNEBP() {
@@ -5240,7 +5240,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean lMBOLJGNPMP_ ;
       /**
-       * <code>bool LMBOLJGNPMP = 40;</code>
+       * <code>bool LMBOLJGNPMP = 20003;</code>
        * @return The lMBOLJGNPMP.
        */
       @java.lang.Override
@@ -5248,7 +5248,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return lMBOLJGNPMP_;
       }
       /**
-       * <code>bool LMBOLJGNPMP = 40;</code>
+       * <code>bool LMBOLJGNPMP = 20003;</code>
        * @param value The lMBOLJGNPMP to set.
        * @return This builder for chaining.
        */
@@ -5260,7 +5260,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool LMBOLJGNPMP = 40;</code>
+       * <code>bool LMBOLJGNPMP = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearLMBOLJGNPMP() {
@@ -5403,7 +5403,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       "atureBlockType.proto\032\033FriendEnterHomeOpt" +
       "ion.proto\032\027FriendOnlineState.proto\032\022Plat" +
       "formType.proto\032\024ProfilePicture.proto\032\032So" +
-      "cialShowAvatarInfo.proto\"\373\n\n\014SocialDetai" +
+      "cialShowAvatarInfo.proto\"\203\013\n\014SocialDetai" +
       "l\022\017\n\007ip_code\030\032 \001(\t\022\021\n\tsignature\030\005 \001(\t\022\r\n" +
       "\005_xuid\030\036 \001(\t\022\025\n\rreserved_list\030\010 \003(\r\022\023\n\013r" +
       "emark_name\030\021 \001(\t\022\026\n\016_xbox_gamertag\030\035 \001(\t" +
@@ -5413,33 +5413,33 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       "\003(\r\022&\n\013BJDNNEJJPOL\030+ \003(\0162\021.FeatureBlockT" +
       "ype\022\033\n\010birthday\030\006 \001(\0132\t.Birthday\022(\n\017prof" +
       "ile_picture\030\031 \001(\0132\017.ProfilePicture\022\036\n\026fi" +
-      "nish_achievement_num\030\022 \001(\r\022\023\n\013OMGDPJCAAA" +
-      "I\030, \001(\r\022\032\n\022is_chat_no_disturb\030\020 \001(\010\022\027\n\017i" +
-      "s_in_blacklist\030\017 \001(\010\022\026\n\016is_show_avatar\030\025" +
-      " \001(\010\022\034\n\024is_mp_mode_available\030\014 \001(\010\0226\n\014da" +
-      "ta_version\030$ \001(\0162 .SocialDetail._DetailV" +
-      "ersionType\022\023\n\013EBHKKOIGCAO\030) \001(\r\022*\n\"_ley_" +
-      "line_challenge_last_best_time\030& \001(\r\022\032\n\022_" +
-      "role_combat_round\030\033 \001(\r\022\024\n\014name_card_id\030" +
-      "\016 \001(\r\022(\n\014online_state\030\t \001(\0162\022.FriendOnli" +
-      "neState\022\r\n\005level\030\003 \001(\r\022\r\n\005param\030\n \001(\r\022\031\n" +
-      "\021tower_level_index\030\024 \001(\r\022+\n#_ley_line_ch" +
-      "allenge_last_difficulty\030% \001(\r\022\"\n\032_role_c" +
-      "ombat_difficulty_id\030\034 \001(\r\022\031\n\021tower_floor" +
-      "_index\030\023 \001(\r\022\035\n\025_friendship_max_count\030\" " +
-      "\001(\r\0228\n\030friend_enter_home_option\030\030 \001(\0162\026." +
-      "FriendEnterHomeOption\022\023\n\013world_level\030\007 \001" +
-      "(\r\022\031\n\021_tower_star_count\030# \001(\r\022,\n$_ley_li" +
-      "ne_challenge_last_schedule_id\030\' \001(\r\022$\n\rp" +
-      "latform_type\030\037 \001(\0162\r.PlatformType\022\013\n\003uid" +
-      "\030\001 \001(\r\022\023\n\013LDKHOKLNEBP\030* \001(\010\022\021\n\tis_friend" +
-      "\030\013 \001(\010\022\"\n\032_is_show_constellation_num\030! \001" +
-      "(\010\022\023\n\013LMBOLJGNPMP\030( \001(\010\022\021\n\tavatar_id\030\004 \001" +
-      "(\r\022\035\n\025_role_combat_star_num\030  \001(\r\"s\n\022_De" +
-      "tailVersionType\022#\n\037_DetailVersionType_VE" +
-      "RSION_NONE\020\000\022\033\n\027_DetailVersionType_V_50\020" +
-      "\001\022\033\n\027_DetailVersionType_V_57\020\002B\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "nish_achievement_num\030\022 \001(\r\022\025\n\013OMGDPJCAAA" +
+      "I\030\240\234\001 \001(\r\022\032\n\022is_chat_no_disturb\030\020 \001(\010\022\027\n" +
+      "\017is_in_blacklist\030\017 \001(\010\022\026\n\016is_show_avatar" +
+      "\030\025 \001(\010\022\034\n\024is_mp_mode_available\030\014 \001(\010\0226\n\014" +
+      "data_version\030$ \001(\0162 .SocialDetail._Detai" +
+      "lVersionType\022\025\n\013EBHKKOIGCAO\030\241\234\001 \001(\r\022*\n\"_" +
+      "ley_line_challenge_last_best_time\030& \001(\r\022" +
+      "\032\n\022_role_combat_round\030\033 \001(\r\022\024\n\014name_card" +
+      "_id\030\016 \001(\r\022(\n\014online_state\030\t \001(\0162\022.Friend" +
+      "OnlineState\022\r\n\005level\030\003 \001(\r\022\r\n\005param\030\n \001(" +
+      "\r\022\031\n\021tower_level_index\030\024 \001(\r\022+\n#_ley_lin" +
+      "e_challenge_last_difficulty\030% \001(\r\022\"\n\032_ro" +
+      "le_combat_difficulty_id\030\034 \001(\r\022\031\n\021tower_f" +
+      "loor_index\030\023 \001(\r\022\035\n\025_friendship_max_coun" +
+      "t\030\" \001(\r\0228\n\030friend_enter_home_option\030\030 \001(" +
+      "\0162\026.FriendEnterHomeOption\022\023\n\013world_level" +
+      "\030\007 \001(\r\022\031\n\021_tower_star_count\030# \001(\r\022,\n$_le" +
+      "y_line_challenge_last_schedule_id\030\' \001(\r\022" +
+      "$\n\rplatform_type\030\037 \001(\0162\r.PlatformType\022\013\n" +
+      "\003uid\030\001 \001(\r\022\025\n\013LDKHOKLNEBP\030\242\234\001 \001(\010\022\021\n\tis_" +
+      "friend\030\013 \001(\010\022\"\n\032_is_show_constellation_n" +
+      "um\030! \001(\010\022\025\n\013LMBOLJGNPMP\030\243\234\001 \001(\010\022\021\n\tavata" +
+      "r_id\030\004 \001(\r\022\035\n\025_role_combat_star_num\030  \001(" +
+      "\r\"s\n\022_DetailVersionType\022#\n\037_DetailVersio" +
+      "nType_VERSION_NONE\020\000\022\033\n\027_DetailVersionTy" +
+      "pe_V_50\020\001\022\033\n\027_DetailVersionType_V_57\020\002B\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

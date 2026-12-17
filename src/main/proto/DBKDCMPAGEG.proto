@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "LEEAPMKHDJK.proto";
 
 message DBKDCMPAGEG {
-  repeated LEEAPMKHDJK team_list = 5;
+  repeated LEEAPMKHDJK team_list = 20000;
   uint32 BOJBEECJFDL = 3;
-  uint32 difficulty = 2;
-  uint32 ONEMANNIKIH = 7;
+  uint32 difficulty = 20001;
+  uint32 ONEMANNIKIH = 20002;
 }

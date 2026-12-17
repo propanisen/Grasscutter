@@ -31,66 +31,66 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> 
         getADBGKEMOLNJList();
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM getADBGKEMOLNJ(int index);
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     int getADBGKEMOLNJCount();
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> 
         getADBGKEMOLNJOrBuilderList();
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder getADBGKEMOLNJOrBuilder(
         int index);
 
     /**
-     * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+     * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
      * @return A list containing the jJMIKFGBIOM.
      */
     java.util.List<java.lang.Integer> getJJMIKFGBIOMList();
     /**
-     * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+     * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
      * @return The count of jJMIKFGBIOM.
      */
     int getJJMIKFGBIOMCount();
     /**
-     * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+     * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
      * @param index The index of the element to return.
      * @return The jJMIKFGBIOM at the given index.
      */
     int getJJMIKFGBIOM(int index);
 
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> 
         getIPLOPAOAFLIList();
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM getIPLOPAOAFLI(int index);
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     int getIPLOPAOAFLICount();
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> 
         getIPLOPAOAFLIOrBuilderList();
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder getIPLOPAOAFLIOrBuilder(
         int index);
@@ -140,18 +140,18 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.class, emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.Builder.class);
     }
 
-    public static final int ADBGKEMOLNJ_FIELD_NUMBER = 2;
+    public static final int ADBGKEMOLNJ_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> aDBGKEMOLNJ_;
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> getADBGKEMOLNJList() {
       return aDBGKEMOLNJ_;
     }
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> 
@@ -159,21 +159,21 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
       return aDBGKEMOLNJ_;
     }
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     @java.lang.Override
     public int getADBGKEMOLNJCount() {
       return aDBGKEMOLNJ_.size();
     }
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM getADBGKEMOLNJ(int index) {
       return aDBGKEMOLNJ_.get(index);
     }
     /**
-     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+     * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder getADBGKEMOLNJOrBuilder(
@@ -181,12 +181,12 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
       return aDBGKEMOLNJ_.get(index);
     }
 
-    public static final int JJMIKFGBIOM_FIELD_NUMBER = 3;
+    public static final int JJMIKFGBIOM_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jJMIKFGBIOM_ =
         emptyIntList();
     /**
-     * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+     * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
      * @return A list containing the jJMIKFGBIOM.
      */
     @java.lang.Override
@@ -195,14 +195,14 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
       return jJMIKFGBIOM_;
     }
     /**
-     * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+     * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
      * @return The count of jJMIKFGBIOM.
      */
     public int getJJMIKFGBIOMCount() {
       return jJMIKFGBIOM_.size();
     }
     /**
-     * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+     * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
      * @param index The index of the element to return.
      * @return The jJMIKFGBIOM at the given index.
      */
@@ -211,18 +211,18 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
     }
     private int jJMIKFGBIOMMemoizedSerializedSize = -1;
 
-    public static final int IPLOPAOAFLI_FIELD_NUMBER = 1;
+    public static final int IPLOPAOAFLI_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> iPLOPAOAFLI_;
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> getIPLOPAOAFLIList() {
       return iPLOPAOAFLI_;
     }
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> 
@@ -230,21 +230,21 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
       return iPLOPAOAFLI_;
     }
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     @java.lang.Override
     public int getIPLOPAOAFLICount() {
       return iPLOPAOAFLI_.size();
     }
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM getIPLOPAOAFLI(int index) {
       return iPLOPAOAFLI_.get(index);
     }
     /**
-     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+     * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder getIPLOPAOAFLIOrBuilder(
@@ -267,18 +267,18 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < iPLOPAOAFLI_.size(); i++) {
-        output.writeMessage(1, iPLOPAOAFLI_.get(i));
-      }
       for (int i = 0; i < aDBGKEMOLNJ_.size(); i++) {
-        output.writeMessage(2, aDBGKEMOLNJ_.get(i));
+        output.writeMessage(20000, aDBGKEMOLNJ_.get(i));
       }
       if (getJJMIKFGBIOMList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(jJMIKFGBIOMMemoizedSerializedSize);
       }
       for (int i = 0; i < jJMIKFGBIOM_.size(); i++) {
         output.writeInt32NoTag(jJMIKFGBIOM_.getInt(i));
+      }
+      for (int i = 0; i < iPLOPAOAFLI_.size(); i++) {
+        output.writeMessage(20002, iPLOPAOAFLI_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -286,21 +286,12 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
       int size = 0;
 
           {
-            final int count = iPLOPAOAFLI_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(iPLOPAOAFLI_.get(i));
-            }
-            size += 1 * count;
-          }
-
-          {
             final int count = aDBGKEMOLNJ_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(aDBGKEMOLNJ_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       {
         int dataSize = 0;
@@ -310,12 +301,21 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
         size += dataSize;
         if (!getJJMIKFGBIOMList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         jJMIKFGBIOMMemoizedSerializedSize = dataSize;
       }
+
+          {
+            final int count = iPLOPAOAFLI_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(iPLOPAOAFLI_.get(i));
+            }
+            size += 3 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -675,20 +675,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 10: {
-                emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.parser(),
-                        extensionRegistry);
-                if (iPLOPAOAFLIBuilder_ == null) {
-                  ensureIPLOPAOAFLIIsMutable();
-                  iPLOPAOAFLI_.add(m);
-                } else {
-                  iPLOPAOAFLIBuilder_.addMessage(m);
-                }
-                break;
-              } // case 10
-              case 18: {
+              case 160002: {
                 emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.parser(),
@@ -700,14 +687,14 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
                   aDBGKEMOLNJBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 24: {
+              } // case 160002
+              case 160008: {
                 int v = input.readInt32();
                 ensureJJMIKFGBIOMIsMutable();
                 jJMIKFGBIOM_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureJJMIKFGBIOMIsMutable();
@@ -716,7 +703,20 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
+              } // case 160010
+              case 160018: {
+                emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.parser(),
+                        extensionRegistry);
+                if (iPLOPAOAFLIBuilder_ == null) {
+                  ensureIPLOPAOAFLIIsMutable();
+                  iPLOPAOAFLI_.add(m);
+                } else {
+                  iPLOPAOAFLIBuilder_.addMessage(m);
+                }
+                break;
+              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -747,7 +747,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
           emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> aDBGKEMOLNJBuilder_;
 
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> getADBGKEMOLNJList() {
         if (aDBGKEMOLNJBuilder_ == null) {
@@ -757,7 +757,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public int getADBGKEMOLNJCount() {
         if (aDBGKEMOLNJBuilder_ == null) {
@@ -767,7 +767,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM getADBGKEMOLNJ(int index) {
         if (aDBGKEMOLNJBuilder_ == null) {
@@ -777,7 +777,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder setADBGKEMOLNJ(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM value) {
@@ -792,7 +792,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder setADBGKEMOLNJ(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder builderForValue) {
@@ -806,7 +806,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder addADBGKEMOLNJ(emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM value) {
         if (aDBGKEMOLNJBuilder_ == null) {
@@ -820,7 +820,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder addADBGKEMOLNJ(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM value) {
@@ -835,7 +835,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder addADBGKEMOLNJ(
           emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder builderForValue) {
@@ -849,7 +849,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder addADBGKEMOLNJ(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder builderForValue) {
@@ -863,7 +863,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder addAllADBGKEMOLNJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> values) {
@@ -878,7 +878,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder clearADBGKEMOLNJ() {
         if (aDBGKEMOLNJBuilder_ == null) {
@@ -891,7 +891,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public Builder removeADBGKEMOLNJ(int index) {
         if (aDBGKEMOLNJBuilder_ == null) {
@@ -904,14 +904,14 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder getADBGKEMOLNJBuilder(
           int index) {
         return internalGetADBGKEMOLNJFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder getADBGKEMOLNJOrBuilder(
           int index) {
@@ -921,7 +921,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> 
            getADBGKEMOLNJOrBuilderList() {
@@ -932,14 +932,14 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder addADBGKEMOLNJBuilder() {
         return internalGetADBGKEMOLNJFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.getDefaultInstance());
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder addADBGKEMOLNJBuilder(
           int index) {
@@ -947,7 +947,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
             index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.getDefaultInstance());
       }
       /**
-       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 2;</code>
+       * <code>repeated .BACMNHCJNEM ADBGKEMOLNJ = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder> 
            getADBGKEMOLNJBuilderList() {
@@ -976,7 +976,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+       * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
        * @return A list containing the jJMIKFGBIOM.
        */
       public java.util.List<java.lang.Integer>
@@ -985,14 +985,14 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return jJMIKFGBIOM_;
       }
       /**
-       * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+       * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
        * @return The count of jJMIKFGBIOM.
        */
       public int getJJMIKFGBIOMCount() {
         return jJMIKFGBIOM_.size();
       }
       /**
-       * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+       * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
        * @param index The index of the element to return.
        * @return The jJMIKFGBIOM at the given index.
        */
@@ -1000,7 +1000,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return jJMIKFGBIOM_.getInt(index);
       }
       /**
-       * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+       * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
        * @param index The index to set the value at.
        * @param value The jJMIKFGBIOM to set.
        * @return This builder for chaining.
@@ -1015,7 +1015,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+       * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
        * @param value The jJMIKFGBIOM to add.
        * @return This builder for chaining.
        */
@@ -1028,7 +1028,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+       * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
        * @param values The jJMIKFGBIOM to add.
        * @return This builder for chaining.
        */
@@ -1042,7 +1042,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated int32 JJMIKFGBIOM = 3;</code>
+       * <code>repeated int32 JJMIKFGBIOM = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJJMIKFGBIOM() {
@@ -1065,7 +1065,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
           emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> iPLOPAOAFLIBuilder_;
 
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> getIPLOPAOAFLIList() {
         if (iPLOPAOAFLIBuilder_ == null) {
@@ -1075,7 +1075,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public int getIPLOPAOAFLICount() {
         if (iPLOPAOAFLIBuilder_ == null) {
@@ -1085,7 +1085,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM getIPLOPAOAFLI(int index) {
         if (iPLOPAOAFLIBuilder_ == null) {
@@ -1095,7 +1095,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder setIPLOPAOAFLI(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM value) {
@@ -1110,7 +1110,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder setIPLOPAOAFLI(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder builderForValue) {
@@ -1124,7 +1124,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder addIPLOPAOAFLI(emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM value) {
         if (iPLOPAOAFLIBuilder_ == null) {
@@ -1138,7 +1138,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder addIPLOPAOAFLI(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM value) {
@@ -1153,7 +1153,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder addIPLOPAOAFLI(
           emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder builderForValue) {
@@ -1167,7 +1167,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder addIPLOPAOAFLI(
           int index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder builderForValue) {
@@ -1181,7 +1181,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder addAllIPLOPAOAFLI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM> values) {
@@ -1196,7 +1196,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder clearIPLOPAOAFLI() {
         if (iPLOPAOAFLIBuilder_ == null) {
@@ -1209,7 +1209,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public Builder removeIPLOPAOAFLI(int index) {
         if (iPLOPAOAFLIBuilder_ == null) {
@@ -1222,14 +1222,14 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder getIPLOPAOAFLIBuilder(
           int index) {
         return internalGetIPLOPAOAFLIFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder getIPLOPAOAFLIOrBuilder(
           int index) {
@@ -1239,7 +1239,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEMOrBuilder> 
            getIPLOPAOAFLIOrBuilderList() {
@@ -1250,14 +1250,14 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder addIPLOPAOAFLIBuilder() {
         return internalGetIPLOPAOAFLIFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.getDefaultInstance());
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder addIPLOPAOAFLIBuilder(
           int index) {
@@ -1265,7 +1265,7 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
             index, emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.getDefaultInstance());
       }
       /**
-       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 1;</code>
+       * <code>repeated .BACMNHCJNEM IPLOPAOAFLI = 20002;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BACMNHCJNEMOuterClass.BACMNHCJNEM.Builder> 
            getIPLOPAOAFLIBuilderList() {
@@ -1352,10 +1352,10 @@ public final class CustomSkillCompOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025CustomSkillComp.proto\032\021BACMNHCJNEM.pro" +
-      "to\"l\n\017CustomSkillComp\022!\n\013ADBGKEMOLNJ\030\002 \003" +
-      "(\0132\014.BACMNHCJNEM\022\023\n\013JJMIKFGBIOM\030\003 \003(\005\022!\n" +
-      "\013IPLOPAOAFLI\030\001 \003(\0132\014.BACMNHCJNEMB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "to\"r\n\017CustomSkillComp\022#\n\013ADBGKEMOLNJ\030\240\234\001" +
+      " \003(\0132\014.BACMNHCJNEM\022\025\n\013JJMIKFGBIOM\030\241\234\001 \003(" +
+      "\005\022#\n\013IPLOPAOAFLI\030\242\234\001 \003(\0132\014.BACMNHCJNEMB\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

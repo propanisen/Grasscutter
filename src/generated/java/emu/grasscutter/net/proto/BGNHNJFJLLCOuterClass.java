@@ -31,37 +31,37 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string name = 2;</code>
+     * <code>string name = 20000;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
-     * <code>string name = 2;</code>
+     * <code>string name = 20000;</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
         getNameBytes();
 
     /**
-     * <code>int32 index = 5;</code>
+     * <code>int32 index = 20001;</code>
      * @return The index.
      */
     int getIndex();
 
     /**
-     * <code>uint32 AENPIDPILAB = 1;</code>
+     * <code>uint32 AENPIDPILAB = 20002;</code>
      * @return The aENPIDPILAB.
      */
     int getAENPIDPILAB();
 
     /**
-     * <code>int32 slot_count = 4;</code>
+     * <code>int32 slot_count = 20003;</code>
      * @return The slotCount.
      */
     int getSlotCount();
 
     /**
-     * <code>uint32 config_id = 3;</code>
+     * <code>uint32 config_id = 20004;</code>
      * @return The configId.
      */
     int getConfigId();
@@ -109,11 +109,11 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BGNHNJFJLLCOuterClass.BGNHNJFJLLC.class, emu.grasscutter.net.proto.BGNHNJFJLLCOuterClass.BGNHNJFJLLC.Builder.class);
     }
 
-    public static final int NAME_FIELD_NUMBER = 2;
+    public static final int NAME_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
-     * <code>string name = 2;</code>
+     * <code>string name = 20000;</code>
      * @return The name.
      */
     @java.lang.Override
@@ -130,7 +130,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string name = 2;</code>
+     * <code>string name = 20000;</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -148,10 +148,10 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int INDEX_FIELD_NUMBER = 5;
+    public static final int INDEX_FIELD_NUMBER = 20001;
     private int index_ = 0;
     /**
-     * <code>int32 index = 5;</code>
+     * <code>int32 index = 20001;</code>
      * @return The index.
      */
     @java.lang.Override
@@ -159,10 +159,10 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
       return index_;
     }
 
-    public static final int AENPIDPILAB_FIELD_NUMBER = 1;
+    public static final int AENPIDPILAB_FIELD_NUMBER = 20002;
     private int aENPIDPILAB_ = 0;
     /**
-     * <code>uint32 AENPIDPILAB = 1;</code>
+     * <code>uint32 AENPIDPILAB = 20002;</code>
      * @return The aENPIDPILAB.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
       return aENPIDPILAB_;
     }
 
-    public static final int SLOT_COUNT_FIELD_NUMBER = 4;
+    public static final int SLOT_COUNT_FIELD_NUMBER = 20003;
     private int slotCount_ = 0;
     /**
-     * <code>int32 slot_count = 4;</code>
+     * <code>int32 slot_count = 20003;</code>
      * @return The slotCount.
      */
     @java.lang.Override
@@ -181,10 +181,10 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
       return slotCount_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 3;
+    public static final int CONFIG_ID_FIELD_NUMBER = 20004;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 3;</code>
+     * <code>uint32 config_id = 20004;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -206,43 +206,43 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (aENPIDPILAB_ != 0) {
-        output.writeUInt32(1, aENPIDPILAB_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, name_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(3, configId_);
-      }
-      if (slotCount_ != 0) {
-        output.writeInt32(4, slotCount_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, name_);
       }
       if (index_ != 0) {
-        output.writeInt32(5, index_);
+        output.writeInt32(20001, index_);
+      }
+      if (aENPIDPILAB_ != 0) {
+        output.writeUInt32(20002, aENPIDPILAB_);
+      }
+      if (slotCount_ != 0) {
+        output.writeInt32(20003, slotCount_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(20004, configId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (aENPIDPILAB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, aENPIDPILAB_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, name_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, configId_);
-      }
-      if (slotCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, slotCount_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, name_);
       }
       if (index_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, index_);
+          .computeInt32Size(20001, index_);
+      }
+      if (aENPIDPILAB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, aENPIDPILAB_);
+      }
+      if (slotCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20003, slotCount_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, configId_);
       }
       return size;
     }
@@ -538,31 +538,31 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                aENPIDPILAB_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 18: {
+              case 160002: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 24: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 32: {
-                slotCount_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 40: {
+              } // case 160002
+              case 160008: {
                 index_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 160008
+              case 160016: {
+                aENPIDPILAB_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                slotCount_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -582,7 +582,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object name_ = "";
       /**
-       * <code>string name = 2;</code>
+       * <code>string name = 20000;</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -598,7 +598,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string name = 2;</code>
+       * <code>string name = 20000;</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -615,7 +615,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string name = 2;</code>
+       * <code>string name = 20000;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -628,7 +628,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string name = 2;</code>
+       * <code>string name = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
@@ -638,7 +638,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string name = 2;</code>
+       * <code>string name = 20000;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -654,7 +654,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int index_ ;
       /**
-       * <code>int32 index = 5;</code>
+       * <code>int32 index = 20001;</code>
        * @return The index.
        */
       @java.lang.Override
@@ -662,7 +662,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return index_;
       }
       /**
-       * <code>int32 index = 5;</code>
+       * <code>int32 index = 20001;</code>
        * @param value The index to set.
        * @return This builder for chaining.
        */
@@ -674,7 +674,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 index = 5;</code>
+       * <code>int32 index = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
@@ -686,7 +686,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aENPIDPILAB_ ;
       /**
-       * <code>uint32 AENPIDPILAB = 1;</code>
+       * <code>uint32 AENPIDPILAB = 20002;</code>
        * @return The aENPIDPILAB.
        */
       @java.lang.Override
@@ -694,7 +694,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return aENPIDPILAB_;
       }
       /**
-       * <code>uint32 AENPIDPILAB = 1;</code>
+       * <code>uint32 AENPIDPILAB = 20002;</code>
        * @param value The aENPIDPILAB to set.
        * @return This builder for chaining.
        */
@@ -706,7 +706,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 AENPIDPILAB = 1;</code>
+       * <code>uint32 AENPIDPILAB = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearAENPIDPILAB() {
@@ -718,7 +718,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int slotCount_ ;
       /**
-       * <code>int32 slot_count = 4;</code>
+       * <code>int32 slot_count = 20003;</code>
        * @return The slotCount.
        */
       @java.lang.Override
@@ -726,7 +726,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return slotCount_;
       }
       /**
-       * <code>int32 slot_count = 4;</code>
+       * <code>int32 slot_count = 20003;</code>
        * @param value The slotCount to set.
        * @return This builder for chaining.
        */
@@ -738,7 +738,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 slot_count = 4;</code>
+       * <code>int32 slot_count = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearSlotCount() {
@@ -750,7 +750,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 3;</code>
+       * <code>uint32 config_id = 20004;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -758,7 +758,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 3;</code>
+       * <code>uint32 config_id = 20004;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -770,7 +770,7 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 config_id = 3;</code>
+       * <code>uint32 config_id = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -845,10 +845,11 @@ public final class BGNHNJFJLLCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BGNHNJFJLLC.proto\"f\n\013BGNHNJFJLLC\022\014\n\004na" +
-      "me\030\002 \001(\t\022\r\n\005index\030\005 \001(\005\022\023\n\013AENPIDPILAB\030\001" +
-      " \001(\r\022\022\n\nslot_count\030\004 \001(\005\022\021\n\tconfig_id\030\003 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021BGNHNJFJLLC.proto\"p\n\013BGNHNJFJLLC\022\016\n\004na" +
+      "me\030\240\234\001 \001(\t\022\017\n\005index\030\241\234\001 \001(\005\022\025\n\013AENPIDPIL" +
+      "AB\030\242\234\001 \001(\r\022\024\n\nslot_count\030\243\234\001 \001(\005\022\023\n\tconf" +
+      "ig_id\030\244\234\001 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

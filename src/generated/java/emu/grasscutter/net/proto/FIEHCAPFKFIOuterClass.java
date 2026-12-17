@@ -31,7 +31,7 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 npc_id = 10;</code>
+     * <code>uint32 npc_id = 20000;</code>
      * @return The npcId.
      */
     int getNpcId();
@@ -78,10 +78,10 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.class, emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.Builder.class);
     }
 
-    public static final int NPC_ID_FIELD_NUMBER = 10;
+    public static final int NPC_ID_FIELD_NUMBER = 20000;
     private int npcId_ = 0;
     /**
-     * <code>uint32 npc_id = 10;</code>
+     * <code>uint32 npc_id = 20000;</code>
      * @return The npcId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (npcId_ != 0) {
-        output.writeUInt32(10, npcId_);
+        output.writeUInt32(20000, npcId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (npcId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, npcId_);
+          .computeUInt32Size(20000, npcId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 160000: {
                 npcId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
 
       private int npcId_ ;
       /**
-       * <code>uint32 npc_id = 10;</code>
+       * <code>uint32 npc_id = 20000;</code>
        * @return The npcId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
         return npcId_;
       }
       /**
-       * <code>uint32 npc_id = 10;</code>
+       * <code>uint32 npc_id = 20000;</code>
        * @param value The npcId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 npc_id = 10;</code>
+       * <code>uint32 npc_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearNpcId() {
@@ -481,9 +481,9 @@ public final class FIEHCAPFKFIOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FIEHCAPFKFI.proto\"\035\n\013FIEHCAPFKFI\022\016\n\006np" +
-      "c_id\030\n \001(\rB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\021FIEHCAPFKFI.proto\"\037\n\013FIEHCAPFKFI\022\020\n\006np" +
+      "c_id\030\240\234\001 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

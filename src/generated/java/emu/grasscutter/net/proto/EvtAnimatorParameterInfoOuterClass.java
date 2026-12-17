@@ -31,34 +31,34 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AnimatorParameterValueInfo value = 9;</code>
+     * <code>.AnimatorParameterValueInfo value = 15;</code>
      * @return Whether the value field is set.
      */
     boolean hasValue();
     /**
-     * <code>.AnimatorParameterValueInfo value = 9;</code>
+     * <code>.AnimatorParameterValueInfo value = 15;</code>
      * @return The value.
      */
     emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo getValue();
     /**
-     * <code>.AnimatorParameterValueInfo value = 9;</code>
+     * <code>.AnimatorParameterValueInfo value = 15;</code>
      */
     emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder getValueOrBuilder();
 
     /**
-     * <code>int32 name_id = 2;</code>
+     * <code>int32 name_id = 12;</code>
      * @return The nameId.
      */
     int getNameId();
 
     /**
-     * <code>uint32 entity_id = 7;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>bool is_server_cache = 10;</code>
+     * <code>bool is_server_cache = 13;</code>
      * @return The isServerCache.
      */
     boolean getIsServerCache();
@@ -106,10 +106,10 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
     }
 
     private int bitField0_;
-    public static final int VALUE_FIELD_NUMBER = 9;
+    public static final int VALUE_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo value_;
     /**
-     * <code>.AnimatorParameterValueInfo value = 9;</code>
+     * <code>.AnimatorParameterValueInfo value = 15;</code>
      * @return Whether the value field is set.
      */
     @java.lang.Override
@@ -117,7 +117,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AnimatorParameterValueInfo value = 9;</code>
+     * <code>.AnimatorParameterValueInfo value = 15;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -125,17 +125,17 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
       return value_ == null ? emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.getDefaultInstance() : value_;
     }
     /**
-     * <code>.AnimatorParameterValueInfo value = 9;</code>
+     * <code>.AnimatorParameterValueInfo value = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder getValueOrBuilder() {
       return value_ == null ? emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.getDefaultInstance() : value_;
     }
 
-    public static final int NAME_ID_FIELD_NUMBER = 2;
+    public static final int NAME_ID_FIELD_NUMBER = 12;
     private int nameId_ = 0;
     /**
-     * <code>int32 name_id = 2;</code>
+     * <code>int32 name_id = 12;</code>
      * @return The nameId.
      */
     @java.lang.Override
@@ -143,10 +143,10 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
       return nameId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 7;
+    public static final int ENTITY_ID_FIELD_NUMBER = 6;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 7;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
       return entityId_;
     }
 
-    public static final int IS_SERVER_CACHE_FIELD_NUMBER = 10;
+    public static final int IS_SERVER_CACHE_FIELD_NUMBER = 13;
     private boolean isServerCache_ = false;
     /**
-     * <code>bool is_server_cache = 10;</code>
+     * <code>bool is_server_cache = 13;</code>
      * @return The isServerCache.
      */
     @java.lang.Override
@@ -179,37 +179,37 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nameId_ != 0) {
-        output.writeInt32(2, nameId_);
-      }
       if (entityId_ != 0) {
-        output.writeUInt32(7, entityId_);
+        output.writeUInt32(6, entityId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getValue());
+      if (nameId_ != 0) {
+        output.writeInt32(12, nameId_);
       }
       if (isServerCache_ != false) {
-        output.writeBool(10, isServerCache_);
+        output.writeBool(13, isServerCache_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(15, getValue());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (nameId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, nameId_);
-      }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, entityId_);
+          .computeUInt32Size(6, entityId_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (nameId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getValue());
+          .computeInt32Size(12, nameId_);
       }
       if (isServerCache_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isServerCache_);
+          .computeBoolSize(13, isServerCache_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getValue());
       }
       return size;
     }
@@ -513,28 +513,28 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 16: {
-                nameId_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 56: {
+              case 48: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 56
-              case 74: {
+              } // case 48
+              case 96: {
+                nameId_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
+              case 104: {
+                isServerCache_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
+              case 122: {
                 input.readMessage(
                     internalGetValueFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 74
-              case 80: {
-                isServerCache_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -556,14 +556,14 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo, emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.Builder, emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder> valueBuilder_;
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        * @return Whether the value field is set.
        */
       public boolean hasValue() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        * @return The value.
        */
       public emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo getValue() {
@@ -574,7 +574,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        */
       public Builder setValue(emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo value) {
         if (valueBuilder_ == null) {
@@ -588,7 +588,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        */
       public Builder setValue(
           emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        */
       public Builder mergeValue(emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo value) {
         if (valueBuilder_ == null) {
@@ -623,7 +623,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        */
       public Builder clearValue() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -636,7 +636,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        */
       public emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.Builder getValueBuilder() {
         bitField0_ |= 0x00000001;
@@ -644,7 +644,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return internalGetValueFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        */
       public emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder getValueOrBuilder() {
         if (valueBuilder_ != null) {
@@ -655,7 +655,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.AnimatorParameterValueInfo value = 9;</code>
+       * <code>.AnimatorParameterValueInfo value = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo, emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.Builder, emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder> 
@@ -673,7 +673,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
 
       private int nameId_ ;
       /**
-       * <code>int32 name_id = 2;</code>
+       * <code>int32 name_id = 12;</code>
        * @return The nameId.
        */
       @java.lang.Override
@@ -681,7 +681,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return nameId_;
       }
       /**
-       * <code>int32 name_id = 2;</code>
+       * <code>int32 name_id = 12;</code>
        * @param value The nameId to set.
        * @return This builder for chaining.
        */
@@ -693,7 +693,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>int32 name_id = 2;</code>
+       * <code>int32 name_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearNameId() {
@@ -705,7 +705,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -713,7 +713,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -725,7 +725,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -737,7 +737,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
 
       private boolean isServerCache_ ;
       /**
-       * <code>bool is_server_cache = 10;</code>
+       * <code>bool is_server_cache = 13;</code>
        * @return The isServerCache.
        */
       @java.lang.Override
@@ -745,7 +745,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return isServerCache_;
       }
       /**
-       * <code>bool is_server_cache = 10;</code>
+       * <code>bool is_server_cache = 13;</code>
        * @param value The isServerCache to set.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>bool is_server_cache = 10;</code>
+       * <code>bool is_server_cache = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsServerCache() {
@@ -834,9 +834,9 @@ public final class EvtAnimatorParameterInfoOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036EvtAnimatorParameterInfo.proto\032 Animat" +
       "orParameterValueInfo.proto\"\203\001\n\030EvtAnimat" +
-      "orParameterInfo\022*\n\005value\030\t \001(\0132\033.Animato" +
-      "rParameterValueInfo\022\017\n\007name_id\030\002 \001(\005\022\021\n\t" +
-      "entity_id\030\007 \001(\r\022\027\n\017is_server_cache\030\n \001(\010" +
+      "orParameterInfo\022*\n\005value\030\017 \001(\0132\033.Animato" +
+      "rParameterValueInfo\022\017\n\007name_id\030\014 \001(\005\022\021\n\t" +
+      "entity_id\030\006 \001(\r\022\027\n\017is_server_cache\030\r \001(\010" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

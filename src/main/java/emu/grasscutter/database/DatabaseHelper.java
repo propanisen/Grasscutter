@@ -813,6 +813,16 @@ public final class DatabaseHelper {
         DatabaseHelper.saveGameAsync(character);
     }
 
+    /**
+     * Saves the player now and returns when the write is done. For a session that is replaced by a
+     * new login: the new login reads the player from the database right after, and an asynchronous
+     * save still queued then would let it load the old position and state.
+     */
+    public static void savePlayerNow(Player character) {
+        if (character == null) return;
+        runSynchronousDatabaseWrite(() -> saveWithRetry(character));
+    }
+
     public static void saveAvatar(Avatar avatar) {
         if (!avatar.isTrialAvatar()) DatabaseHelper.saveGameAsync(avatar);
     }

@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message GameplayRecommendationElementReliquaryRequest {
-  uint32 element_type = 7;
-  uint32 equip_type = 12;
+  uint32 element_type = 3;
+  uint32 equip_type = 6;
 }

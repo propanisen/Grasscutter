@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HomeAvatarSummonEventRsp {
-  uint32 event_id = 4;
-  int32 retcode = 7;
+  uint32 event_id = 10;
+  int32 retcode = 13;
 }

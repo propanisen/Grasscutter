@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message LLAKPLJOMGE {
-  string tag = 1;
+  string tag = 20000;
 }

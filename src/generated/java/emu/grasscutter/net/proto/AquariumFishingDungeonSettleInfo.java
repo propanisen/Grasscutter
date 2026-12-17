@@ -31,31 +31,31 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo> 
         getFishingItemInfoListList();
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo getFishingItemInfoList(int index);
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     int getFishingItemInfoListCount();
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfoOrBuilder> 
         getFishingItemInfoListOrBuilderList();
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfoOrBuilder getFishingItemInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 parent_quest_id = 1;</code>
+     * <code>uint32 parent_quest_id = 4;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
@@ -103,18 +103,18 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
               emu.grasscutter.net.proto.AquariumFishingDungeonSettleInfo._AquariumFishingDungeonSettleInfo.class, emu.grasscutter.net.proto.AquariumFishingDungeonSettleInfo._AquariumFishingDungeonSettleInfo.Builder.class);
     }
 
-    public static final int _FISHING_ITEM_INFO_LIST_FIELD_NUMBER = 4;
+    public static final int _FISHING_ITEM_INFO_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo> FishingItemInfoList_;
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo> getFishingItemInfoListList() {
       return FishingItemInfoList_;
     }
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfoOrBuilder> 
@@ -122,21 +122,21 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
       return FishingItemInfoList_;
     }
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     @java.lang.Override
     public int getFishingItemInfoListCount() {
       return FishingItemInfoList_.size();
     }
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo getFishingItemInfoList(int index) {
       return FishingItemInfoList_.get(index);
     }
     /**
-     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+     * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfoOrBuilder getFishingItemInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
       return FishingItemInfoList_.get(index);
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 1;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 4;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 1;</code>
+     * <code>uint32 parent_quest_id = 4;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (parentQuestId_ != 0) {
-        output.writeUInt32(1, parentQuestId_);
+        output.writeUInt32(4, parentQuestId_);
       }
       for (int i = 0; i < FishingItemInfoList_.size(); i++) {
-        output.writeMessage(4, FishingItemInfoList_.get(i));
+        output.writeMessage(9, FishingItemInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +181,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
       int size = 0;
       if (parentQuestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, parentQuestId_);
+          .computeUInt32Size(4, parentQuestId_);
       }
 
           {
@@ -492,12 +492,12 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 32: {
                 parentQuestId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 8
-              case 34: {
+              } // case 32
+              case 74: {
                 emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.parser(),
@@ -509,7 +509,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
                   FishingItemInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
           emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfoOrBuilder> FishingItemInfoListBuilder_;
 
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo> getFishingItemInfoListList() {
         if (FishingItemInfoListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public int getFishingItemInfoListCount() {
         if (FishingItemInfoListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo getFishingItemInfoList(int index) {
         if (FishingItemInfoListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder setFishingItemInfoList(
           int index, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo value) {
@@ -585,7 +585,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder setFishingItemInfoList(
           int index, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder addFishingItemInfoList(emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo value) {
         if (FishingItemInfoListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder addFishingItemInfoList(
           int index, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo value) {
@@ -628,7 +628,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder addFishingItemInfoList(
           emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder addFishingItemInfoList(
           int index, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder addAllFishingItemInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo> values) {
@@ -671,7 +671,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder clearFishingItemInfoList() {
         if (FishingItemInfoListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public Builder removeFishingItemInfoList(int index) {
         if (FishingItemInfoListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder getFishingItemInfoListBuilder(
           int index) {
         return internalGetFishingItemInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfoOrBuilder getFishingItemInfoListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfoOrBuilder> 
            getFishingItemInfoListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder addFishingItemInfoListBuilder() {
         return internalGetFishingItemInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder addFishingItemInfoListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
             index, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 4;</code>
+       * <code>repeated ._AquariumFishingItemInfo _fishing_item_info_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder> 
            getFishingItemInfoListBuilderList() {
@@ -763,7 +763,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 1;</code>
+       * <code>uint32 parent_quest_id = 4;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 1;</code>
+       * <code>uint32 parent_quest_id = 4;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 1;</code>
+       * <code>uint32 parent_quest_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -861,8 +861,8 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
       "\n\'_AquariumFishingDungeonSettleInfo.prot" +
       "o\032\036_AquariumFishingItemInfo.proto\"x\n!_Aq" +
       "uariumFishingDungeonSettleInfo\022:\n\027_fishi" +
-      "ng_item_info_list\030\004 \003(\0132\031._AquariumFishi" +
-      "ngItemInfo\022\027\n\017parent_quest_id\030\001 \001(\rB\033\n\031e" +
+      "ng_item_info_list\030\t \003(\0132\031._AquariumFishi" +
+      "ngItemInfo\022\027\n\017parent_quest_id\030\004 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

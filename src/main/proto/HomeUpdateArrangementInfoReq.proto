@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "HomeSceneArrangementInfo.proto";
 
 message HomeUpdateArrangementInfoReq {
-  HomeSceneArrangementInfo scene_arrangement_info = 10;
+  HomeSceneArrangementInfo scene_arrangement_info = 2;
 }

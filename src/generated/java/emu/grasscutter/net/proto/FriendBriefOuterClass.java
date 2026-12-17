@@ -260,7 +260,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
     boolean getIsChatNoDisturb();
 
     /**
-     * <code>bool IDMOJMKNNGO = 30;</code>
+     * <code>bool IDMOJMKNNGO = 20001;</code>
      * @return The iDMOJMKNNGO.
      */
     boolean getIDMOJMKNNGO();
@@ -842,10 +842,10 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       return isChatNoDisturb_;
     }
 
-    public static final int IDMOJMKNNGO_FIELD_NUMBER = 30;
+    public static final int IDMOJMKNNGO_FIELD_NUMBER = 20001;
     private boolean iDMOJMKNNGO_ = false;
     /**
-     * <code>bool IDMOJMKNNGO = 30;</code>
+     * <code>bool IDMOJMKNNGO = 20001;</code>
      * @return The iDMOJMKNNGO.
      */
     @java.lang.Override
@@ -957,9 +957,6 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       if (IsDuelObservable_ != false) {
         output.writeBool(29, IsDuelObservable_);
       }
-      if (iDMOJMKNNGO_ != false) {
-        output.writeBool(30, iDMOJMKNNGO_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 31, XboxGamertag_);
       }
@@ -968,6 +965,9 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (IsInBeyond_ != false) {
         output.writeBool(33, IsInBeyond_);
+      }
+      if (iDMOJMKNNGO_ != false) {
+        output.writeBool(20001, iDMOJMKNNGO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1070,10 +1070,6 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(29, IsDuelObservable_);
       }
-      if (iDMOJMKNNGO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(30, iDMOJMKNNGO_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(31, XboxGamertag_);
       }
@@ -1083,6 +1079,10 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       if (IsInBeyond_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(33, IsInBeyond_);
+      }
+      if (iDMOJMKNNGO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, iDMOJMKNNGO_);
       }
       return size;
     }
@@ -1838,11 +1838,6 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00100000;
                 break;
               } // case 232
-              case 240: {
-                iDMOJMKNNGO_ = input.readBool();
-                bitField0_ |= 0x04000000;
-                break;
-              } // case 240
               case 250: {
                 XboxGamertag_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
@@ -1858,6 +1853,11 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00200000;
                 break;
               } // case 264
+              case 160008: {
+                iDMOJMKNNGO_ = input.readBool();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3278,7 +3278,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean iDMOJMKNNGO_ ;
       /**
-       * <code>bool IDMOJMKNNGO = 30;</code>
+       * <code>bool IDMOJMKNNGO = 20001;</code>
        * @return The iDMOJMKNNGO.
        */
       @java.lang.Override
@@ -3286,7 +3286,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
         return iDMOJMKNNGO_;
       }
       /**
-       * <code>bool IDMOJMKNNGO = 30;</code>
+       * <code>bool IDMOJMKNNGO = 20001;</code>
        * @param value The iDMOJMKNNGO to set.
        * @return This builder for chaining.
        */
@@ -3298,7 +3298,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool IDMOJMKNNGO = 30;</code>
+       * <code>bool IDMOJMKNNGO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIDMOJMKNNGO() {
@@ -3428,7 +3428,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       "\n\021FriendBrief.proto\032\033FriendEnterHomeOpti" +
       "on.proto\032\027FriendOnlineState.proto\032\022Platf" +
       "ormType.proto\032\024ProfilePicture.proto\032\032Soc" +
-      "ialShowAvatarInfo.proto\"\343\005\n\013FriendBrief\022" +
+      "ialShowAvatarInfo.proto\"\345\005\n\013FriendBrief\022" +
       "(\n\017profile_picture\030\030 \001(\0132\017.ProfilePictur" +
       "e\022\021\n\tonline_id\030\013 \001(\t\022\r\n\005_xuid\030  \001(\t\0224\n\025s" +
       "how_avatar_info_list\030\026 \003(\0132\025.SocialShowA" +
@@ -3445,10 +3445,10 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       "\022\025\n\r_is_in_beyond\030! \001(\010\022\023\n\013_is_in_duel\030\034" +
       " \001(\010\022\026\n\016is_game_source\030\031 \001(\010\022\034\n\024is_mp_mo" +
       "de_available\030\n \001(\010\022\032\n\022is_chat_no_disturb" +
-      "\030\017 \001(\010\022\023\n\013IDMOJMKNNGO\030\036 \001(\010\0228\n\030friend_en" +
-      "ter_home_option\030\027 \001(\0162\026.FriendEnterHomeO" +
-      "ptionB\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "\030\017 \001(\010\022\025\n\013IDMOJMKNNGO\030\241\234\001 \001(\010\0228\n\030friend_" +
+      "enter_home_option\030\027 \001(\0162\026.FriendEnterHom" +
+      "eOptionB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

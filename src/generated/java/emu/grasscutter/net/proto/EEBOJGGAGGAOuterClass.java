@@ -31,13 +31,13 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 LIGGJOPGIHJ = 9;</code>
+     * <code>uint32 LIGGJOPGIHJ = 20000;</code>
      * @return The lIGGJOPGIHJ.
      */
     int getLIGGJOPGIHJ();
 
     /**
-     * <code>bool CPBOLCNDBBF = 10;</code>
+     * <code>bool CPBOLCNDBBF = 20001;</code>
      * @return The cPBOLCNDBBF.
      */
     boolean getCPBOLCNDBBF();
@@ -84,10 +84,10 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.EEBOJGGAGGAOuterClass.EEBOJGGAGGA.class, emu.grasscutter.net.proto.EEBOJGGAGGAOuterClass.EEBOJGGAGGA.Builder.class);
     }
 
-    public static final int LIGGJOPGIHJ_FIELD_NUMBER = 9;
+    public static final int LIGGJOPGIHJ_FIELD_NUMBER = 20000;
     private int lIGGJOPGIHJ_ = 0;
     /**
-     * <code>uint32 LIGGJOPGIHJ = 9;</code>
+     * <code>uint32 LIGGJOPGIHJ = 20000;</code>
      * @return The lIGGJOPGIHJ.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
       return lIGGJOPGIHJ_;
     }
 
-    public static final int CPBOLCNDBBF_FIELD_NUMBER = 10;
+    public static final int CPBOLCNDBBF_FIELD_NUMBER = 20001;
     private boolean cPBOLCNDBBF_ = false;
     /**
-     * <code>bool CPBOLCNDBBF = 10;</code>
+     * <code>bool CPBOLCNDBBF = 20001;</code>
      * @return The cPBOLCNDBBF.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (lIGGJOPGIHJ_ != 0) {
-        output.writeUInt32(9, lIGGJOPGIHJ_);
+        output.writeUInt32(20000, lIGGJOPGIHJ_);
       }
       if (cPBOLCNDBBF_ != false) {
-        output.writeBool(10, cPBOLCNDBBF_);
+        output.writeBool(20001, cPBOLCNDBBF_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (lIGGJOPGIHJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, lIGGJOPGIHJ_);
+          .computeUInt32Size(20000, lIGGJOPGIHJ_);
       }
       if (cPBOLCNDBBF_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, cPBOLCNDBBF_);
+          .computeBoolSize(20001, cPBOLCNDBBF_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 160000: {
                 lIGGJOPGIHJ_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 80: {
+              } // case 160000
+              case 160008: {
                 cPBOLCNDBBF_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lIGGJOPGIHJ_ ;
       /**
-       * <code>uint32 LIGGJOPGIHJ = 9;</code>
+       * <code>uint32 LIGGJOPGIHJ = 20000;</code>
        * @return The lIGGJOPGIHJ.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
         return lIGGJOPGIHJ_;
       }
       /**
-       * <code>uint32 LIGGJOPGIHJ = 9;</code>
+       * <code>uint32 LIGGJOPGIHJ = 20000;</code>
        * @param value The lIGGJOPGIHJ to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LIGGJOPGIHJ = 9;</code>
+       * <code>uint32 LIGGJOPGIHJ = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLIGGJOPGIHJ() {
@@ -459,7 +459,7 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean cPBOLCNDBBF_ ;
       /**
-       * <code>bool CPBOLCNDBBF = 10;</code>
+       * <code>bool CPBOLCNDBBF = 20001;</code>
        * @return The cPBOLCNDBBF.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
         return cPBOLCNDBBF_;
       }
       /**
-       * <code>bool CPBOLCNDBBF = 10;</code>
+       * <code>bool CPBOLCNDBBF = 20001;</code>
        * @param value The cPBOLCNDBBF to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool CPBOLCNDBBF = 10;</code>
+       * <code>bool CPBOLCNDBBF = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCPBOLCNDBBF() {
@@ -554,9 +554,9 @@ public final class EEBOJGGAGGAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021EEBOJGGAGGA.proto\"7\n\013EEBOJGGAGGA\022\023\n\013LI" +
-      "GGJOPGIHJ\030\t \001(\r\022\023\n\013CPBOLCNDBBF\030\n \001(\010B\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021EEBOJGGAGGA.proto\";\n\013EEBOJGGAGGA\022\025\n\013LI" +
+      "GGJOPGIHJ\030\240\234\001 \001(\r\022\025\n\013CPBOLCNDBBF\030\241\234\001 \001(\010" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

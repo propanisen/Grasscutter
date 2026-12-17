@@ -31,55 +31,55 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float NBAIIIHMLBM = 8;</code>
+     * <code>float NBAIIIHMLBM = 20000;</code>
      * @return The nBAIIIHMLBM.
      */
     float getNBAIIIHMLBM();
 
     /**
-     * <code>float IJIKPELECDF = 7;</code>
+     * <code>float IJIKPELECDF = 20001;</code>
      * @return The iJIKPELECDF.
      */
     float getIJIKPELECDF();
 
     /**
-     * <code>uint32 IMMEPCFDIGL = 2;</code>
+     * <code>uint32 IMMEPCFDIGL = 20002;</code>
      * @return The iMMEPCFDIGL.
      */
     int getIMMEPCFDIGL();
 
     /**
-     * <code>uint32 AENPIDPILAB = 6;</code>
+     * <code>uint32 AENPIDPILAB = 20003;</code>
      * @return The aENPIDPILAB.
      */
     int getAENPIDPILAB();
 
     /**
-     * <code>int32 IAHEMLEBGPH = 1;</code>
+     * <code>int32 IAHEMLEBGPH = 20004;</code>
      * @return The iAHEMLEBGPH.
      */
     int getIAHEMLEBGPH();
 
     /**
-     * <code>uint32 NAEIBHKMMCK = 5;</code>
+     * <code>uint32 NAEIBHKMMCK = 20005;</code>
      * @return The nAEIBHKMMCK.
      */
     int getNAEIBHKMMCK();
 
     /**
-     * <code>bool LGHFIJLEMJE = 4;</code>
+     * <code>bool LGHFIJLEMJE = 20006;</code>
      * @return The lGHFIJLEMJE.
      */
     boolean getLGHFIJLEMJE();
 
     /**
-     * <code>bool NPPDMOIDCAL = 9;</code>
+     * <code>bool NPPDMOIDCAL = 20007;</code>
      * @return The nPPDMOIDCAL.
      */
     boolean getNPPDMOIDCAL();
 
     /**
-     * <code>float FHFLGLCGNGN = 3;</code>
+     * <code>float FHFLGLCGNGN = 20008;</code>
      * @return The fHFLGLCGNGN.
      */
     float getFHFLGLCGNGN();
@@ -126,10 +126,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HAECOBPCFPLOuterClass.HAECOBPCFPL.class, emu.grasscutter.net.proto.HAECOBPCFPLOuterClass.HAECOBPCFPL.Builder.class);
     }
 
-    public static final int NBAIIIHMLBM_FIELD_NUMBER = 8;
+    public static final int NBAIIIHMLBM_FIELD_NUMBER = 20000;
     private float nBAIIIHMLBM_ = 0F;
     /**
-     * <code>float NBAIIIHMLBM = 8;</code>
+     * <code>float NBAIIIHMLBM = 20000;</code>
      * @return The nBAIIIHMLBM.
      */
     @java.lang.Override
@@ -137,10 +137,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return nBAIIIHMLBM_;
     }
 
-    public static final int IJIKPELECDF_FIELD_NUMBER = 7;
+    public static final int IJIKPELECDF_FIELD_NUMBER = 20001;
     private float iJIKPELECDF_ = 0F;
     /**
-     * <code>float IJIKPELECDF = 7;</code>
+     * <code>float IJIKPELECDF = 20001;</code>
      * @return The iJIKPELECDF.
      */
     @java.lang.Override
@@ -148,10 +148,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return iJIKPELECDF_;
     }
 
-    public static final int IMMEPCFDIGL_FIELD_NUMBER = 2;
+    public static final int IMMEPCFDIGL_FIELD_NUMBER = 20002;
     private int iMMEPCFDIGL_ = 0;
     /**
-     * <code>uint32 IMMEPCFDIGL = 2;</code>
+     * <code>uint32 IMMEPCFDIGL = 20002;</code>
      * @return The iMMEPCFDIGL.
      */
     @java.lang.Override
@@ -159,10 +159,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return iMMEPCFDIGL_;
     }
 
-    public static final int AENPIDPILAB_FIELD_NUMBER = 6;
+    public static final int AENPIDPILAB_FIELD_NUMBER = 20003;
     private int aENPIDPILAB_ = 0;
     /**
-     * <code>uint32 AENPIDPILAB = 6;</code>
+     * <code>uint32 AENPIDPILAB = 20003;</code>
      * @return The aENPIDPILAB.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return aENPIDPILAB_;
     }
 
-    public static final int IAHEMLEBGPH_FIELD_NUMBER = 1;
+    public static final int IAHEMLEBGPH_FIELD_NUMBER = 20004;
     private int iAHEMLEBGPH_ = 0;
     /**
-     * <code>int32 IAHEMLEBGPH = 1;</code>
+     * <code>int32 IAHEMLEBGPH = 20004;</code>
      * @return The iAHEMLEBGPH.
      */
     @java.lang.Override
@@ -181,10 +181,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return iAHEMLEBGPH_;
     }
 
-    public static final int NAEIBHKMMCK_FIELD_NUMBER = 5;
+    public static final int NAEIBHKMMCK_FIELD_NUMBER = 20005;
     private int nAEIBHKMMCK_ = 0;
     /**
-     * <code>uint32 NAEIBHKMMCK = 5;</code>
+     * <code>uint32 NAEIBHKMMCK = 20005;</code>
      * @return The nAEIBHKMMCK.
      */
     @java.lang.Override
@@ -192,10 +192,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return nAEIBHKMMCK_;
     }
 
-    public static final int LGHFIJLEMJE_FIELD_NUMBER = 4;
+    public static final int LGHFIJLEMJE_FIELD_NUMBER = 20006;
     private boolean lGHFIJLEMJE_ = false;
     /**
-     * <code>bool LGHFIJLEMJE = 4;</code>
+     * <code>bool LGHFIJLEMJE = 20006;</code>
      * @return The lGHFIJLEMJE.
      */
     @java.lang.Override
@@ -203,10 +203,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return lGHFIJLEMJE_;
     }
 
-    public static final int NPPDMOIDCAL_FIELD_NUMBER = 9;
+    public static final int NPPDMOIDCAL_FIELD_NUMBER = 20007;
     private boolean nPPDMOIDCAL_ = false;
     /**
-     * <code>bool NPPDMOIDCAL = 9;</code>
+     * <code>bool NPPDMOIDCAL = 20007;</code>
      * @return The nPPDMOIDCAL.
      */
     @java.lang.Override
@@ -214,10 +214,10 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       return nPPDMOIDCAL_;
     }
 
-    public static final int FHFLGLCGNGN_FIELD_NUMBER = 3;
+    public static final int FHFLGLCGNGN_FIELD_NUMBER = 20008;
     private float fHFLGLCGNGN_ = 0F;
     /**
-     * <code>float FHFLGLCGNGN = 3;</code>
+     * <code>float FHFLGLCGNGN = 20008;</code>
      * @return The fHFLGLCGNGN.
      */
     @java.lang.Override
@@ -239,72 +239,72 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iAHEMLEBGPH_ != 0) {
-        output.writeInt32(1, iAHEMLEBGPH_);
-      }
-      if (iMMEPCFDIGL_ != 0) {
-        output.writeUInt32(2, iMMEPCFDIGL_);
-      }
-      if (java.lang.Float.floatToRawIntBits(fHFLGLCGNGN_) != 0) {
-        output.writeFloat(3, fHFLGLCGNGN_);
-      }
-      if (lGHFIJLEMJE_ != false) {
-        output.writeBool(4, lGHFIJLEMJE_);
-      }
-      if (nAEIBHKMMCK_ != 0) {
-        output.writeUInt32(5, nAEIBHKMMCK_);
-      }
-      if (aENPIDPILAB_ != 0) {
-        output.writeUInt32(6, aENPIDPILAB_);
+      if (java.lang.Float.floatToRawIntBits(nBAIIIHMLBM_) != 0) {
+        output.writeFloat(20000, nBAIIIHMLBM_);
       }
       if (java.lang.Float.floatToRawIntBits(iJIKPELECDF_) != 0) {
-        output.writeFloat(7, iJIKPELECDF_);
+        output.writeFloat(20001, iJIKPELECDF_);
       }
-      if (java.lang.Float.floatToRawIntBits(nBAIIIHMLBM_) != 0) {
-        output.writeFloat(8, nBAIIIHMLBM_);
+      if (iMMEPCFDIGL_ != 0) {
+        output.writeUInt32(20002, iMMEPCFDIGL_);
+      }
+      if (aENPIDPILAB_ != 0) {
+        output.writeUInt32(20003, aENPIDPILAB_);
+      }
+      if (iAHEMLEBGPH_ != 0) {
+        output.writeInt32(20004, iAHEMLEBGPH_);
+      }
+      if (nAEIBHKMMCK_ != 0) {
+        output.writeUInt32(20005, nAEIBHKMMCK_);
+      }
+      if (lGHFIJLEMJE_ != false) {
+        output.writeBool(20006, lGHFIJLEMJE_);
       }
       if (nPPDMOIDCAL_ != false) {
-        output.writeBool(9, nPPDMOIDCAL_);
+        output.writeBool(20007, nPPDMOIDCAL_);
+      }
+      if (java.lang.Float.floatToRawIntBits(fHFLGLCGNGN_) != 0) {
+        output.writeFloat(20008, fHFLGLCGNGN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iAHEMLEBGPH_ != 0) {
+      if (java.lang.Float.floatToRawIntBits(nBAIIIHMLBM_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, iAHEMLEBGPH_);
-      }
-      if (iMMEPCFDIGL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, iMMEPCFDIGL_);
-      }
-      if (java.lang.Float.floatToRawIntBits(fHFLGLCGNGN_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, fHFLGLCGNGN_);
-      }
-      if (lGHFIJLEMJE_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, lGHFIJLEMJE_);
-      }
-      if (nAEIBHKMMCK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, nAEIBHKMMCK_);
-      }
-      if (aENPIDPILAB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, aENPIDPILAB_);
+          .computeFloatSize(20000, nBAIIIHMLBM_);
       }
       if (java.lang.Float.floatToRawIntBits(iJIKPELECDF_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(7, iJIKPELECDF_);
+          .computeFloatSize(20001, iJIKPELECDF_);
       }
-      if (java.lang.Float.floatToRawIntBits(nBAIIIHMLBM_) != 0) {
+      if (iMMEPCFDIGL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(8, nBAIIIHMLBM_);
+          .computeUInt32Size(20002, iMMEPCFDIGL_);
+      }
+      if (aENPIDPILAB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, aENPIDPILAB_);
+      }
+      if (iAHEMLEBGPH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20004, iAHEMLEBGPH_);
+      }
+      if (nAEIBHKMMCK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, nAEIBHKMMCK_);
+      }
+      if (lGHFIJLEMJE_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20006, lGHFIJLEMJE_);
       }
       if (nPPDMOIDCAL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, nPPDMOIDCAL_);
+          .computeBoolSize(20007, nPPDMOIDCAL_);
+      }
+      if (java.lang.Float.floatToRawIntBits(fHFLGLCGNGN_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20008, fHFLGLCGNGN_);
       }
       return size;
     }
@@ -650,51 +650,51 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                iAHEMLEBGPH_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 16: {
-                iMMEPCFDIGL_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 29: {
-                fHFLGLCGNGN_ = input.readFloat();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 29
-              case 32: {
-                lGHFIJLEMJE_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 32
-              case 40: {
-                nAEIBHKMMCK_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 40
-              case 48: {
-                aENPIDPILAB_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 61: {
-                iJIKPELECDF_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 61
-              case 69: {
+              case 160005: {
                 nBAIIIHMLBM_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 69
-              case 72: {
+              } // case 160005
+              case 160013: {
+                iJIKPELECDF_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160013
+              case 160016: {
+                iMMEPCFDIGL_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                aENPIDPILAB_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                iAHEMLEBGPH_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                nAEIBHKMMCK_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
+              case 160048: {
+                lGHFIJLEMJE_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160048
+              case 160056: {
                 nPPDMOIDCAL_ = input.readBool();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 72
+              } // case 160056
+              case 160069: {
+                fHFLGLCGNGN_ = input.readFloat();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160069
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -714,7 +714,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private float nBAIIIHMLBM_ ;
       /**
-       * <code>float NBAIIIHMLBM = 8;</code>
+       * <code>float NBAIIIHMLBM = 20000;</code>
        * @return The nBAIIIHMLBM.
        */
       @java.lang.Override
@@ -722,7 +722,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return nBAIIIHMLBM_;
       }
       /**
-       * <code>float NBAIIIHMLBM = 8;</code>
+       * <code>float NBAIIIHMLBM = 20000;</code>
        * @param value The nBAIIIHMLBM to set.
        * @return This builder for chaining.
        */
@@ -734,7 +734,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float NBAIIIHMLBM = 8;</code>
+       * <code>float NBAIIIHMLBM = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearNBAIIIHMLBM() {
@@ -746,7 +746,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private float iJIKPELECDF_ ;
       /**
-       * <code>float IJIKPELECDF = 7;</code>
+       * <code>float IJIKPELECDF = 20001;</code>
        * @return The iJIKPELECDF.
        */
       @java.lang.Override
@@ -754,7 +754,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return iJIKPELECDF_;
       }
       /**
-       * <code>float IJIKPELECDF = 7;</code>
+       * <code>float IJIKPELECDF = 20001;</code>
        * @param value The iJIKPELECDF to set.
        * @return This builder for chaining.
        */
@@ -766,7 +766,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float IJIKPELECDF = 7;</code>
+       * <code>float IJIKPELECDF = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIJIKPELECDF() {
@@ -778,7 +778,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iMMEPCFDIGL_ ;
       /**
-       * <code>uint32 IMMEPCFDIGL = 2;</code>
+       * <code>uint32 IMMEPCFDIGL = 20002;</code>
        * @return The iMMEPCFDIGL.
        */
       @java.lang.Override
@@ -786,7 +786,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return iMMEPCFDIGL_;
       }
       /**
-       * <code>uint32 IMMEPCFDIGL = 2;</code>
+       * <code>uint32 IMMEPCFDIGL = 20002;</code>
        * @param value The iMMEPCFDIGL to set.
        * @return This builder for chaining.
        */
@@ -798,7 +798,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IMMEPCFDIGL = 2;</code>
+       * <code>uint32 IMMEPCFDIGL = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIMMEPCFDIGL() {
@@ -810,7 +810,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aENPIDPILAB_ ;
       /**
-       * <code>uint32 AENPIDPILAB = 6;</code>
+       * <code>uint32 AENPIDPILAB = 20003;</code>
        * @return The aENPIDPILAB.
        */
       @java.lang.Override
@@ -818,7 +818,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return aENPIDPILAB_;
       }
       /**
-       * <code>uint32 AENPIDPILAB = 6;</code>
+       * <code>uint32 AENPIDPILAB = 20003;</code>
        * @param value The aENPIDPILAB to set.
        * @return This builder for chaining.
        */
@@ -830,7 +830,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 AENPIDPILAB = 6;</code>
+       * <code>uint32 AENPIDPILAB = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearAENPIDPILAB() {
@@ -842,7 +842,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iAHEMLEBGPH_ ;
       /**
-       * <code>int32 IAHEMLEBGPH = 1;</code>
+       * <code>int32 IAHEMLEBGPH = 20004;</code>
        * @return The iAHEMLEBGPH.
        */
       @java.lang.Override
@@ -850,7 +850,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return iAHEMLEBGPH_;
       }
       /**
-       * <code>int32 IAHEMLEBGPH = 1;</code>
+       * <code>int32 IAHEMLEBGPH = 20004;</code>
        * @param value The iAHEMLEBGPH to set.
        * @return This builder for chaining.
        */
@@ -862,7 +862,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 IAHEMLEBGPH = 1;</code>
+       * <code>int32 IAHEMLEBGPH = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIAHEMLEBGPH() {
@@ -874,7 +874,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nAEIBHKMMCK_ ;
       /**
-       * <code>uint32 NAEIBHKMMCK = 5;</code>
+       * <code>uint32 NAEIBHKMMCK = 20005;</code>
        * @return The nAEIBHKMMCK.
        */
       @java.lang.Override
@@ -882,7 +882,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return nAEIBHKMMCK_;
       }
       /**
-       * <code>uint32 NAEIBHKMMCK = 5;</code>
+       * <code>uint32 NAEIBHKMMCK = 20005;</code>
        * @param value The nAEIBHKMMCK to set.
        * @return This builder for chaining.
        */
@@ -894,7 +894,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 NAEIBHKMMCK = 5;</code>
+       * <code>uint32 NAEIBHKMMCK = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearNAEIBHKMMCK() {
@@ -906,7 +906,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean lGHFIJLEMJE_ ;
       /**
-       * <code>bool LGHFIJLEMJE = 4;</code>
+       * <code>bool LGHFIJLEMJE = 20006;</code>
        * @return The lGHFIJLEMJE.
        */
       @java.lang.Override
@@ -914,7 +914,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return lGHFIJLEMJE_;
       }
       /**
-       * <code>bool LGHFIJLEMJE = 4;</code>
+       * <code>bool LGHFIJLEMJE = 20006;</code>
        * @param value The lGHFIJLEMJE to set.
        * @return This builder for chaining.
        */
@@ -926,7 +926,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool LGHFIJLEMJE = 4;</code>
+       * <code>bool LGHFIJLEMJE = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearLGHFIJLEMJE() {
@@ -938,7 +938,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean nPPDMOIDCAL_ ;
       /**
-       * <code>bool NPPDMOIDCAL = 9;</code>
+       * <code>bool NPPDMOIDCAL = 20007;</code>
        * @return The nPPDMOIDCAL.
        */
       @java.lang.Override
@@ -946,7 +946,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return nPPDMOIDCAL_;
       }
       /**
-       * <code>bool NPPDMOIDCAL = 9;</code>
+       * <code>bool NPPDMOIDCAL = 20007;</code>
        * @param value The nPPDMOIDCAL to set.
        * @return This builder for chaining.
        */
@@ -958,7 +958,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool NPPDMOIDCAL = 9;</code>
+       * <code>bool NPPDMOIDCAL = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearNPPDMOIDCAL() {
@@ -970,7 +970,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private float fHFLGLCGNGN_ ;
       /**
-       * <code>float FHFLGLCGNGN = 3;</code>
+       * <code>float FHFLGLCGNGN = 20008;</code>
        * @return The fHFLGLCGNGN.
        */
       @java.lang.Override
@@ -978,7 +978,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return fHFLGLCGNGN_;
       }
       /**
-       * <code>float FHFLGLCGNGN = 3;</code>
+       * <code>float FHFLGLCGNGN = 20008;</code>
        * @param value The fHFLGLCGNGN to set.
        * @return This builder for chaining.
        */
@@ -990,7 +990,7 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float FHFLGLCGNGN = 3;</code>
+       * <code>float FHFLGLCGNGN = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearFHFLGLCGNGN() {
@@ -1065,13 +1065,13 @@ public final class HAECOBPCFPLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HAECOBPCFPL.proto\"\312\001\n\013HAECOBPCFPL\022\023\n\013N" +
-      "BAIIIHMLBM\030\010 \001(\002\022\023\n\013IJIKPELECDF\030\007 \001(\002\022\023\n" +
-      "\013IMMEPCFDIGL\030\002 \001(\r\022\023\n\013AENPIDPILAB\030\006 \001(\r\022" +
-      "\023\n\013IAHEMLEBGPH\030\001 \001(\005\022\023\n\013NAEIBHKMMCK\030\005 \001(" +
-      "\r\022\023\n\013LGHFIJLEMJE\030\004 \001(\010\022\023\n\013NPPDMOIDCAL\030\t " +
-      "\001(\010\022\023\n\013FHFLGLCGNGN\030\003 \001(\002B\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "\n\021HAECOBPCFPL.proto\"\334\001\n\013HAECOBPCFPL\022\025\n\013N" +
+      "BAIIIHMLBM\030\240\234\001 \001(\002\022\025\n\013IJIKPELECDF\030\241\234\001 \001(" +
+      "\002\022\025\n\013IMMEPCFDIGL\030\242\234\001 \001(\r\022\025\n\013AENPIDPILAB\030" +
+      "\243\234\001 \001(\r\022\025\n\013IAHEMLEBGPH\030\244\234\001 \001(\005\022\025\n\013NAEIBH" +
+      "KMMCK\030\245\234\001 \001(\r\022\025\n\013LGHFIJLEMJE\030\246\234\001 \001(\010\022\025\n\013" +
+      "NPPDMOIDCAL\030\247\234\001 \001(\010\022\025\n\013FHFLGLCGNGN\030\250\234\001 \001" +
+      "(\002B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "PushTipsData.proto";
 
 message PushTipsAllDataNotify {
-  repeated PushTipsData push_tips_list = 3;
+  repeated PushTipsData push_tips_list = 10;
 }

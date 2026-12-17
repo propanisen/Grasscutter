@@ -31,37 +31,37 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> 
         getAvatarListList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index);
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     int getAvatarListCount();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
         getAvatarListOrBuilderList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 DEADDOKKEHM = 6;</code>
+     * <code>uint32 DEADDOKKEHM = 13;</code>
      * @return The dEADDOKKEHM.
      */
     int getDEADDOKKEHM();
 
     /**
-     * <code>uint32 PHICBDKBDDH = 9;</code>
+     * <code>uint32 PHICBDKBDDH = 7;</code>
      * @return The pHICBDKBDDH.
      */
     int getPHICBDKBDDH();
@@ -109,18 +109,18 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.class, emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.Builder.class);
     }
 
-    public static final int AVATAR_LIST_FIELD_NUMBER = 2;
+    public static final int AVATAR_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarList_;
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
@@ -128,21 +128,21 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     @java.lang.Override
     public int getAvatarListCount() {
       return avatarList_.size();
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
       return avatarList_.get(index);
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
@@ -150,10 +150,10 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
       return avatarList_.get(index);
     }
 
-    public static final int DEADDOKKEHM_FIELD_NUMBER = 6;
+    public static final int DEADDOKKEHM_FIELD_NUMBER = 13;
     private int dEADDOKKEHM_ = 0;
     /**
-     * <code>uint32 DEADDOKKEHM = 6;</code>
+     * <code>uint32 DEADDOKKEHM = 13;</code>
      * @return The dEADDOKKEHM.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
       return dEADDOKKEHM_;
     }
 
-    public static final int PHICBDKBDDH_FIELD_NUMBER = 9;
+    public static final int PHICBDKBDDH_FIELD_NUMBER = 7;
     private int pHICBDKBDDH_ = 0;
     /**
-     * <code>uint32 PHICBDKBDDH = 9;</code>
+     * <code>uint32 PHICBDKBDDH = 7;</code>
      * @return The pHICBDKBDDH.
      */
     @java.lang.Override
@@ -187,13 +187,13 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < avatarList_.size(); i++) {
-        output.writeMessage(2, avatarList_.get(i));
-      }
-      if (dEADDOKKEHM_ != 0) {
-        output.writeUInt32(6, dEADDOKKEHM_);
+        output.writeMessage(1, avatarList_.get(i));
       }
       if (pHICBDKBDDH_ != 0) {
-        output.writeUInt32(9, pHICBDKBDDH_);
+        output.writeUInt32(7, pHICBDKBDDH_);
+      }
+      if (dEADDOKKEHM_ != 0) {
+        output.writeUInt32(13, dEADDOKKEHM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -208,13 +208,13 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
-      if (dEADDOKKEHM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, dEADDOKKEHM_);
-      }
       if (pHICBDKBDDH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, pHICBDKBDDH_);
+          .computeUInt32Size(7, pHICBDKBDDH_);
+      }
+      if (dEADDOKKEHM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, dEADDOKKEHM_);
       }
       return size;
     }
@@ -527,7 +527,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 10: {
                 emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.parser(),
@@ -539,17 +539,17 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
                   avatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 48: {
-                dEADDOKKEHM_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 72: {
+              } // case 10
+              case 56: {
                 pHICBDKBDDH_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
+              } // case 56
+              case 104: {
+                dEADDOKKEHM_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> avatarListBuilder_;
 
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
         if (avatarListBuilder_ == null) {
@@ -590,7 +590,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public int getAvatarListCount() {
         if (avatarListBuilder_ == null) {
@@ -600,7 +600,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -610,7 +610,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -625,7 +625,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder addAvatarList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
         if (avatarListBuilder_ == null) {
@@ -653,7 +653,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -668,7 +668,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder addAvatarList(
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -682,7 +682,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -696,7 +696,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> values) {
@@ -711,7 +711,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
@@ -724,7 +724,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public Builder removeAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -737,14 +737,14 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder getAvatarListBuilder(
           int index) {
         return internalGetAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
           int index) {
@@ -754,7 +754,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
            getAvatarListOrBuilderList() {
@@ -765,14 +765,14 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder() {
         return internalGetAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder(
           int index) {
@@ -780,7 +780,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 2;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder> 
            getAvatarListBuilderList() {
@@ -803,7 +803,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
 
       private int dEADDOKKEHM_ ;
       /**
-       * <code>uint32 DEADDOKKEHM = 6;</code>
+       * <code>uint32 DEADDOKKEHM = 13;</code>
        * @return The dEADDOKKEHM.
        */
       @java.lang.Override
@@ -811,7 +811,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return dEADDOKKEHM_;
       }
       /**
-       * <code>uint32 DEADDOKKEHM = 6;</code>
+       * <code>uint32 DEADDOKKEHM = 13;</code>
        * @param value The dEADDOKKEHM to set.
        * @return This builder for chaining.
        */
@@ -823,7 +823,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DEADDOKKEHM = 6;</code>
+       * <code>uint32 DEADDOKKEHM = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearDEADDOKKEHM() {
@@ -835,7 +835,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
 
       private int pHICBDKBDDH_ ;
       /**
-       * <code>uint32 PHICBDKBDDH = 9;</code>
+       * <code>uint32 PHICBDKBDDH = 7;</code>
        * @return The pHICBDKBDDH.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return pHICBDKBDDH_;
       }
       /**
-       * <code>uint32 PHICBDKBDDH = 9;</code>
+       * <code>uint32 PHICBDKBDDH = 7;</code>
        * @param value The pHICBDKBDDH to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PHICBDKBDDH = 9;</code>
+       * <code>uint32 PHICBDKBDDH = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPHICBDKBDDH() {
@@ -932,9 +932,9 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\034_SummonBattleLevelInfo.proto\032\031_Activit" +
       "yAvatarInfo.proto\"m\n\026_SummonBattleLevelI" +
-      "nfo\022)\n\013avatar_list\030\002 \003(\0132\024._ActivityAvat" +
-      "arInfo\022\023\n\013DEADDOKKEHM\030\006 \001(\r\022\023\n\013PHICBDKBD" +
-      "DH\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "nfo\022)\n\013avatar_list\030\001 \003(\0132\024._ActivityAvat" +
+      "arInfo\022\023\n\013DEADDOKKEHM\030\r \001(\r\022\023\n\013PHICBDKBD" +
+      "DH\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

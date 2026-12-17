@@ -31,11 +31,11 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     int getPMIOEBCNJFMCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     boolean containsPMIOEBCNJFM(
         int key);
@@ -46,34 +46,34 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getPMIOEBCNJFM();
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getPMIOEBCNJFMMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     int getPMIOEBCNJFMOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     int getPMIOEBCNJFMOrThrow(
         int key);
 
     /**
-     * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+     * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
      * @return A list containing the bECCPHJPFIG.
      */
     java.util.List<java.lang.Integer> getBECCPHJPFIGList();
     /**
-     * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+     * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
      * @return The count of bECCPHJPFIG.
      */
     int getBECCPHJPFIGCount();
     /**
-     * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+     * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
      * @param index The index of the element to return.
      * @return The bECCPHJPFIG at the given index.
      */
@@ -97,17 +97,17 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
     int getLackedPlaceList(int index);
 
     /**
-     * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+     * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
      * @return A list containing the cDJKFNKOLPB.
      */
     java.util.List<java.lang.Integer> getCDJKFNKOLPBList();
     /**
-     * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+     * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
      * @return The count of cDJKFNKOLPB.
      */
     int getCDJKFNKOLPBCount();
     /**
-     * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+     * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
      * @param index The index of the element to return.
      * @return The cDJKFNKOLPB at the given index.
      */
@@ -195,11 +195,11 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
     int getFocusedParentQuestIdList(int index);
 
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     int getLAMMLKHEHIICount();
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     boolean containsLAMMLKHEHII(
         int key);
@@ -210,34 +210,34 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getLAMMLKHEHII();
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getLAMMLKHEHIIMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     int getLAMMLKHEHIIOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     int getLAMMLKHEHIIOrThrow(
         int key);
 
     /**
-     * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+     * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
      * @return A list containing the bKGDGIMBLJM.
      */
     java.util.List<java.lang.Integer> getBKGDGIMBLJMList();
     /**
-     * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+     * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
      * @return The count of bKGDGIMBLJM.
      */
     int getBKGDGIMBLJMCount();
     /**
-     * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+     * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
      * @param index The index of the element to return.
      * @return The bKGDGIMBLJM at the given index.
      */
@@ -311,13 +311,13 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 6:
+        case 20000:
           return internalGetPMIOEBCNJFM();
         case 4:
           return internalGetLackedPlaceMap();
         case 2:
           return internalGetLackedNpcMap();
-        case 11:
+        case 20003:
           return internalGetLAMMLKHEHII();
         default:
           throw new RuntimeException(
@@ -332,7 +332,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfo.class, emu.grasscutter.net.proto.LackingResourceInfo._LackingResourceInfo.Builder.class);
     }
 
-    public static final int PMIOEBCNJFM_FIELD_NUMBER = 6;
+    public static final int PMIOEBCNJFM_FIELD_NUMBER = 20000;
     private static final class PMIOEBCNJFMDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -359,7 +359,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return internalGetPMIOEBCNJFM().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     @java.lang.Override
     public boolean containsPMIOEBCNJFM(
@@ -376,14 +376,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return getPMIOEBCNJFMMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getPMIOEBCNJFMMap() {
       return internalGetPMIOEBCNJFM().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     @java.lang.Override
     public int getPMIOEBCNJFMOrDefault(
@@ -395,7 +395,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+     * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
      */
     @java.lang.Override
     public int getPMIOEBCNJFMOrThrow(
@@ -409,12 +409,12 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return map.get(key);
     }
 
-    public static final int BECCPHJPFIG_FIELD_NUMBER = 7;
+    public static final int BECCPHJPFIG_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList bECCPHJPFIG_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+     * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
      * @return A list containing the bECCPHJPFIG.
      */
     @java.lang.Override
@@ -423,14 +423,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return bECCPHJPFIG_;
     }
     /**
-     * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+     * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
      * @return The count of bECCPHJPFIG.
      */
     public int getBECCPHJPFIGCount() {
       return bECCPHJPFIG_.size();
     }
     /**
-     * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+     * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
      * @param index The index of the element to return.
      * @return The bECCPHJPFIG at the given index.
      */
@@ -469,12 +469,12 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
     }
     private int lackedPlaceListMemoizedSerializedSize = -1;
 
-    public static final int CDJKFNKOLPB_FIELD_NUMBER = 5;
+    public static final int CDJKFNKOLPB_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList cDJKFNKOLPB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+     * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
      * @return A list containing the cDJKFNKOLPB.
      */
     @java.lang.Override
@@ -483,14 +483,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return cDJKFNKOLPB_;
     }
     /**
-     * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+     * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
      * @return The count of cDJKFNKOLPB.
      */
     public int getCDJKFNKOLPBCount() {
       return cDJKFNKOLPB_.size();
     }
     /**
-     * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+     * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
      * @param index The index of the element to return.
      * @return The cDJKFNKOLPB at the given index.
      */
@@ -683,7 +683,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
     }
     private int FocusedParentQuestIdListMemoizedSerializedSize = -1;
 
-    public static final int LAMMLKHEHII_FIELD_NUMBER = 11;
+    public static final int LAMMLKHEHII_FIELD_NUMBER = 20003;
     private static final class LAMMLKHEHIIDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -710,7 +710,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return internalGetLAMMLKHEHII().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     @java.lang.Override
     public boolean containsLAMMLKHEHII(
@@ -727,14 +727,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return getLAMMLKHEHIIMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getLAMMLKHEHIIMap() {
       return internalGetLAMMLKHEHII().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     @java.lang.Override
     public int getLAMMLKHEHIIOrDefault(
@@ -746,7 +746,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
      */
     @java.lang.Override
     public int getLAMMLKHEHIIOrThrow(
@@ -760,12 +760,12 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return map.get(key);
     }
 
-    public static final int BKGDGIMBLJM_FIELD_NUMBER = 8;
+    public static final int BKGDGIMBLJM_FIELD_NUMBER = 20004;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList bKGDGIMBLJM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+     * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
      * @return A list containing the bKGDGIMBLJM.
      */
     @java.lang.Override
@@ -774,14 +774,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       return bKGDGIMBLJM_;
     }
     /**
-     * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+     * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
      * @return The count of bKGDGIMBLJM.
      */
     public int getBKGDGIMBLJMCount() {
       return bKGDGIMBLJM_.size();
     }
     /**
-     * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+     * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
      * @param index The index of the element to return.
      * @return The bKGDGIMBLJM at the given index.
      */
@@ -872,33 +872,6 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
           internalGetLackedPlaceMap(),
           LackedPlaceMapDefaultEntryHolder.defaultEntry,
           4);
-      if (getCDJKFNKOLPBList().size() > 0) {
-        output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(cDJKFNKOLPBMemoizedSerializedSize);
-      }
-      for (int i = 0; i < cDJKFNKOLPB_.size(); i++) {
-        output.writeUInt32NoTag(cDJKFNKOLPB_.getInt(i));
-      }
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetPMIOEBCNJFM(),
-          PMIOEBCNJFMDefaultEntryHolder.defaultEntry,
-          6);
-      if (getBECCPHJPFIGList().size() > 0) {
-        output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(bECCPHJPFIGMemoizedSerializedSize);
-      }
-      for (int i = 0; i < bECCPHJPFIG_.size(); i++) {
-        output.writeUInt32NoTag(bECCPHJPFIG_.getInt(i));
-      }
-      if (getBKGDGIMBLJMList().size() > 0) {
-        output.writeUInt32NoTag(66);
-        output.writeUInt32NoTag(bKGDGIMBLJMMemoizedSerializedSize);
-      }
-      for (int i = 0; i < bKGDGIMBLJM_.size(); i++) {
-        output.writeUInt32NoTag(bKGDGIMBLJM_.getInt(i));
-      }
       if (getFocusedParentQuestIdListList().size() > 0) {
         output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(FocusedParentQuestIdListMemoizedSerializedSize);
@@ -912,9 +885,36 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
+          internalGetPMIOEBCNJFM(),
+          PMIOEBCNJFMDefaultEntryHolder.defaultEntry,
+          20000);
+      if (getBECCPHJPFIGList().size() > 0) {
+        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(bECCPHJPFIGMemoizedSerializedSize);
+      }
+      for (int i = 0; i < bECCPHJPFIG_.size(); i++) {
+        output.writeUInt32NoTag(bECCPHJPFIG_.getInt(i));
+      }
+      if (getCDJKFNKOLPBList().size() > 0) {
+        output.writeUInt32NoTag(160018);
+        output.writeUInt32NoTag(cDJKFNKOLPBMemoizedSerializedSize);
+      }
+      for (int i = 0; i < cDJKFNKOLPB_.size(); i++) {
+        output.writeUInt32NoTag(cDJKFNKOLPB_.getInt(i));
+      }
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
           internalGetLAMMLKHEHII(),
           LAMMLKHEHIIDefaultEntryHolder.defaultEntry,
-          11);
+          20003);
+      if (getBKGDGIMBLJMList().size() > 0) {
+        output.writeUInt32NoTag(160034);
+        output.writeUInt32NoTag(bKGDGIMBLJMMemoizedSerializedSize);
+      }
+      for (int i = 0; i < bKGDGIMBLJM_.size(); i++) {
+        output.writeUInt32NoTag(bKGDGIMBLJM_.getInt(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -969,58 +969,6 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < cDJKFNKOLPB_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cDJKFNKOLPB_.getInt(i));
-        }
-        size += dataSize;
-        if (!getCDJKFNKOLPBList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        cDJKFNKOLPBMemoizedSerializedSize = dataSize;
-      }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetPMIOEBCNJFM().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        pMIOEBCNJFM__ = PMIOEBCNJFMDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(6, pMIOEBCNJFM__);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < bECCPHJPFIG_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(bECCPHJPFIG_.getInt(i));
-        }
-        size += dataSize;
-        if (!getBECCPHJPFIGList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        bECCPHJPFIGMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < bKGDGIMBLJM_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(bKGDGIMBLJM_.getInt(i));
-        }
-        size += dataSize;
-        if (!getBKGDGIMBLJMList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        bKGDGIMBLJMMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
         for (int i = 0; i < FocusedParentQuestIdList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(FocusedParentQuestIdList_.getInt(i));
@@ -1038,6 +986,44 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
           .computeUInt32Size(10, pOMNBEBGIEM_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetPMIOEBCNJFM().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        pMIOEBCNJFM__ = PMIOEBCNJFMDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(20000, pMIOEBCNJFM__);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < bECCPHJPFIG_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(bECCPHJPFIG_.getInt(i));
+        }
+        size += dataSize;
+        if (!getBECCPHJPFIGList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        bECCPHJPFIGMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < cDJKFNKOLPB_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(cDJKFNKOLPB_.getInt(i));
+        }
+        size += dataSize;
+        if (!getCDJKFNKOLPBList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        cDJKFNKOLPBMemoizedSerializedSize = dataSize;
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetLAMMLKHEHII().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
         lAMMLKHEHII__ = LAMMLKHEHIIDefaultEntryHolder.defaultEntry.newBuilderForType()
@@ -1045,7 +1031,21 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(11, lAMMLKHEHII__);
+            .computeMessageSize(20003, lAMMLKHEHII__);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < bKGDGIMBLJM_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(bKGDGIMBLJM_.getInt(i));
+        }
+        size += dataSize;
+        if (!getBKGDGIMBLJMList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        bKGDGIMBLJMMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -1259,13 +1259,13 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 6:
+          case 20000:
             return internalGetPMIOEBCNJFM();
           case 4:
             return internalGetLackedPlaceMap();
           case 2:
             return internalGetLackedNpcMap();
-          case 11:
+          case 20003:
             return internalGetLAMMLKHEHII();
           default:
             throw new RuntimeException(
@@ -1276,13 +1276,13 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 6:
+          case 20000:
             return internalGetMutablePMIOEBCNJFM();
           case 4:
             return internalGetMutableLackedPlaceMap();
           case 2:
             return internalGetMutableLackedNpcMap();
-          case 11:
+          case 20003:
             return internalGetMutableLAMMLKHEHII();
           default:
             throw new RuntimeException(
@@ -1567,63 +1567,6 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000010;
                 break;
               } // case 34
-              case 40: {
-                int v = input.readUInt32();
-                ensureCDJKFNKOLPBIsMutable();
-                cDJKFNKOLPB_.addInt(v);
-                break;
-              } // case 40
-              case 42: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureCDJKFNKOLPBIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  cDJKFNKOLPB_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 42
-              case 50: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                pMIOEBCNJFM__ = input.readMessage(
-                    PMIOEBCNJFMDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutablePMIOEBCNJFM().getMutableMap().put(
-                    pMIOEBCNJFM__.getKey(), pMIOEBCNJFM__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 50
-              case 56: {
-                int v = input.readUInt32();
-                ensureBECCPHJPFIGIsMutable();
-                bECCPHJPFIG_.addInt(v);
-                break;
-              } // case 56
-              case 58: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureBECCPHJPFIGIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  bECCPHJPFIG_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 58
-              case 64: {
-                int v = input.readUInt32();
-                ensureBKGDGIMBLJMIsMutable();
-                bKGDGIMBLJM_.addInt(v);
-                break;
-              } // case 64
-              case 66: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureBKGDGIMBLJMIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  bKGDGIMBLJM_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 66
               case 72: {
                 int v = input.readUInt32();
                 ensureFocusedParentQuestIdListIsMutable();
@@ -1645,7 +1588,48 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000400;
                 break;
               } // case 80
-              case 90: {
+              case 160002: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                pMIOEBCNJFM__ = input.readMessage(
+                    PMIOEBCNJFMDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutablePMIOEBCNJFM().getMutableMap().put(
+                    pMIOEBCNJFM__.getKey(), pMIOEBCNJFM__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureBECCPHJPFIGIsMutable();
+                bECCPHJPFIG_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBECCPHJPFIGIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  bECCPHJPFIG_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                int v = input.readUInt32();
+                ensureCDJKFNKOLPBIsMutable();
+                cDJKFNKOLPB_.addInt(v);
+                break;
+              } // case 160016
+              case 160018: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureCDJKFNKOLPBIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  cDJKFNKOLPB_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160018
+              case 160026: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 lAMMLKHEHII__ = input.readMessage(
                     LAMMLKHEHIIDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -1653,7 +1637,23 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
                     lAMMLKHEHII__.getKey(), lAMMLKHEHII__.getValue());
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 90
+              } // case 160026
+              case 160032: {
+                int v = input.readUInt32();
+                ensureBKGDGIMBLJMIsMutable();
+                bKGDGIMBLJM_.addInt(v);
+                break;
+              } // case 160032
+              case 160034: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBKGDGIMBLJMIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  bKGDGIMBLJM_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160034
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1698,7 +1698,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return internalGetPMIOEBCNJFM().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
        */
       @java.lang.Override
       public boolean containsPMIOEBCNJFM(
@@ -1715,14 +1715,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return getPMIOEBCNJFMMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getPMIOEBCNJFMMap() {
         return internalGetPMIOEBCNJFM().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
        */
       @java.lang.Override
       public int getPMIOEBCNJFMOrDefault(
@@ -1734,7 +1734,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
        */
       @java.lang.Override
       public int getPMIOEBCNJFMOrThrow(
@@ -1754,7 +1754,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
        */
       public Builder removePMIOEBCNJFM(
           int key) {
@@ -1773,7 +1773,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return internalGetMutablePMIOEBCNJFM().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
        */
       public Builder putPMIOEBCNJFM(
           int key,
@@ -1786,7 +1786,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 6;</code>
+       * <code>map&lt;uint32, uint32&gt; PMIOEBCNJFM = 20000;</code>
        */
       public Builder putAllPMIOEBCNJFM(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -1804,7 +1804,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+       * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
        * @return A list containing the bECCPHJPFIG.
        */
       public java.util.List<java.lang.Integer>
@@ -1813,14 +1813,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return bECCPHJPFIG_;
       }
       /**
-       * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+       * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
        * @return The count of bECCPHJPFIG.
        */
       public int getBECCPHJPFIGCount() {
         return bECCPHJPFIG_.size();
       }
       /**
-       * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+       * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
        * @param index The index of the element to return.
        * @return The bECCPHJPFIG at the given index.
        */
@@ -1828,7 +1828,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return bECCPHJPFIG_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+       * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
        * @param index The index to set the value at.
        * @param value The bECCPHJPFIG to set.
        * @return This builder for chaining.
@@ -1843,7 +1843,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+       * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
        * @param value The bECCPHJPFIG to add.
        * @return This builder for chaining.
        */
@@ -1856,7 +1856,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+       * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
        * @param values The bECCPHJPFIG to add.
        * @return This builder for chaining.
        */
@@ -1870,7 +1870,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 BECCPHJPFIG = 7;</code>
+       * <code>repeated uint32 BECCPHJPFIG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearBECCPHJPFIG() {
@@ -1972,7 +1972,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+       * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
        * @return A list containing the cDJKFNKOLPB.
        */
       public java.util.List<java.lang.Integer>
@@ -1981,14 +1981,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return cDJKFNKOLPB_;
       }
       /**
-       * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+       * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
        * @return The count of cDJKFNKOLPB.
        */
       public int getCDJKFNKOLPBCount() {
         return cDJKFNKOLPB_.size();
       }
       /**
-       * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+       * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
        * @param index The index of the element to return.
        * @return The cDJKFNKOLPB at the given index.
        */
@@ -1996,7 +1996,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return cDJKFNKOLPB_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+       * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
        * @param index The index to set the value at.
        * @param value The cDJKFNKOLPB to set.
        * @return This builder for chaining.
@@ -2011,7 +2011,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+       * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
        * @param value The cDJKFNKOLPB to add.
        * @return This builder for chaining.
        */
@@ -2024,7 +2024,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+       * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
        * @param values The cDJKFNKOLPB to add.
        * @return This builder for chaining.
        */
@@ -2038,7 +2038,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 CDJKFNKOLPB = 5;</code>
+       * <code>repeated uint32 CDJKFNKOLPB = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearCDJKFNKOLPB() {
@@ -2409,7 +2409,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return internalGetLAMMLKHEHII().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
        */
       @java.lang.Override
       public boolean containsLAMMLKHEHII(
@@ -2426,14 +2426,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return getLAMMLKHEHIIMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getLAMMLKHEHIIMap() {
         return internalGetLAMMLKHEHII().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
        */
       @java.lang.Override
       public int getLAMMLKHEHIIOrDefault(
@@ -2445,7 +2445,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
        */
       @java.lang.Override
       public int getLAMMLKHEHIIOrThrow(
@@ -2465,7 +2465,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
        */
       public Builder removeLAMMLKHEHII(
           int key) {
@@ -2484,7 +2484,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return internalGetMutableLAMMLKHEHII().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
        */
       public Builder putLAMMLKHEHII(
           int key,
@@ -2497,7 +2497,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; LAMMLKHEHII = 20003;</code>
        */
       public Builder putAllLAMMLKHEHII(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -2515,7 +2515,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000100;
       }
       /**
-       * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+       * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
        * @return A list containing the bKGDGIMBLJM.
        */
       public java.util.List<java.lang.Integer>
@@ -2524,14 +2524,14 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return bKGDGIMBLJM_;
       }
       /**
-       * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+       * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
        * @return The count of bKGDGIMBLJM.
        */
       public int getBKGDGIMBLJMCount() {
         return bKGDGIMBLJM_.size();
       }
       /**
-       * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+       * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
        * @param index The index of the element to return.
        * @return The bKGDGIMBLJM at the given index.
        */
@@ -2539,7 +2539,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return bKGDGIMBLJM_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+       * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
        * @param index The index to set the value at.
        * @param value The bKGDGIMBLJM to set.
        * @return This builder for chaining.
@@ -2554,7 +2554,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+       * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
        * @param value The bKGDGIMBLJM to add.
        * @return This builder for chaining.
        */
@@ -2567,7 +2567,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+       * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
        * @param values The bKGDGIMBLJM to add.
        * @return This builder for chaining.
        */
@@ -2581,7 +2581,7 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint32 BKGDGIMBLJM = 8;</code>
+       * <code>repeated uint32 BKGDGIMBLJM = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearBKGDGIMBLJM() {
@@ -2792,25 +2792,25 @@ public final class LackingResourceInfo extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032_LackingResourceInfo.proto\"\231\005\n\024_Lackin" +
-      "gResourceInfo\022;\n\013PMIOEBCNJFM\030\006 \003(\0132&._La" +
-      "ckingResourceInfo.PMIOEBCNJFMEntry\022\023\n\013BE" +
-      "CCPHJPFIG\030\007 \003(\r\022\031\n\021lacked_place_list\030\003 \003" +
-      "(\r\022\023\n\013CDJKFNKOLPB\030\005 \003(\r\022C\n\020lacked_place_" +
-      "map\030\004 \003(\0132)._LackingResourceInfo.LackedP" +
-      "laceMapEntry\022?\n\016lacked_npc_map\030\002 \003(\0132\'._" +
-      "LackingResourceInfo.LackedNpcMapEntry\022%\n" +
-      "\035_focused_parent_quest_id_list\030\t \003(\r\022;\n\013" +
-      "LAMMLKHEHII\030\013 \003(\0132&._LackingResourceInfo" +
-      ".LAMMLKHEHIIEntry\022\023\n\013BKGDGIMBLJM\030\010 \003(\r\022\027" +
-      "\n\017lacked_npc_list\030\001 \003(\r\022\023\n\013POMNBEBGIEM\030\n" +
-      " \001(\r\0322\n\020PMIOEBCNJFMEntry\022\013\n\003key\030\001 \001(\r\022\r\n" +
-      "\005value\030\002 \001(\r:\0028\001\0325\n\023LackedPlaceMapEntry\022" +
-      "\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0323\n\021Lacke" +
-      "dNpcMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r" +
-      ":\0028\001\0322\n\020LAMMLKHEHIIEntry\022\013\n\003key\030\001 \001(\r\022\r\n" +
-      "\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\032_LackingResourceInfo.proto\"\243\005\n\024_Lackin" +
+      "gResourceInfo\022=\n\013PMIOEBCNJFM\030\240\234\001 \003(\0132&._" +
+      "LackingResourceInfo.PMIOEBCNJFMEntry\022\025\n\013" +
+      "BECCPHJPFIG\030\241\234\001 \003(\r\022\031\n\021lacked_place_list" +
+      "\030\003 \003(\r\022\025\n\013CDJKFNKOLPB\030\242\234\001 \003(\r\022C\n\020lacked_" +
+      "place_map\030\004 \003(\0132)._LackingResourceInfo.L" +
+      "ackedPlaceMapEntry\022?\n\016lacked_npc_map\030\002 \003" +
+      "(\0132\'._LackingResourceInfo.LackedNpcMapEn" +
+      "try\022%\n\035_focused_parent_quest_id_list\030\t \003" +
+      "(\r\022=\n\013LAMMLKHEHII\030\243\234\001 \003(\0132&._LackingReso" +
+      "urceInfo.LAMMLKHEHIIEntry\022\025\n\013BKGDGIMBLJM" +
+      "\030\244\234\001 \003(\r\022\027\n\017lacked_npc_list\030\001 \003(\r\022\023\n\013POM" +
+      "NBEBGIEM\030\n \001(\r\0322\n\020PMIOEBCNJFMEntry\022\013\n\003ke" +
+      "y\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0325\n\023LackedPlac" +
+      "eMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028" +
+      "\001\0323\n\021LackedNpcMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005v" +
+      "alue\030\002 \001(\r:\0028\001\0322\n\020LAMMLKHEHIIEntry\022\013\n\003ke" +
+      "y\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -4,8 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "ItemParam.proto";
 
 message GetReliquaryOfferingRsp {
-  uint32 schedule_id = 4;
-  repeated ItemParam item_list = 7;
-  repeated uint64 reliquary_guid_list = 14;
-  int32 retcode = 15;
+  uint32 schedule_id = 13;
+  repeated ItemParam item_list = 1;
+  repeated uint64 reliquary_guid_list = 9;
+  int32 retcode = 4;
 }

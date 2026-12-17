@@ -31,32 +31,32 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
      * @return Whether the gLGMMOMNFJG field is set.
      */
     boolean hasGLGMMOMNFJG();
     /**
-     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
      * @return The gLGMMOMNFJG.
      */
     emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP getGLGMMOMNFJG();
     /**
-     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
      */
     emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHPOrBuilder getGLGMMOMNFJGOrBuilder();
 
     /**
-     * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+     * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
      * @return Whether the nBEAAGGCFHC field is set.
      */
     boolean hasNBEAAGGCFHC();
     /**
-     * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+     * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
      * @return The nBEAAGGCFHC.
      */
     emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK getNBEAAGGCFHC();
     /**
-     * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+     * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
      */
     emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPKOrBuilder getNBEAAGGCFHCOrBuilder();
   }
@@ -103,10 +103,10 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
-    public static final int GLGMMOMNFJG_FIELD_NUMBER = 2;
+    public static final int GLGMMOMNFJG_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP gLGMMOMNFJG_;
     /**
-     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
      * @return Whether the gLGMMOMNFJG field is set.
      */
     @java.lang.Override
@@ -114,7 +114,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
      * @return The gLGMMOMNFJG.
      */
     @java.lang.Override
@@ -122,17 +122,17 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
       return gLGMMOMNFJG_ == null ? emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP.getDefaultInstance() : gLGMMOMNFJG_;
     }
     /**
-     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+     * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHPOrBuilder getGLGMMOMNFJGOrBuilder() {
       return gLGMMOMNFJG_ == null ? emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP.getDefaultInstance() : gLGMMOMNFJG_;
     }
 
-    public static final int NBEAAGGCFHC_FIELD_NUMBER = 1;
+    public static final int NBEAAGGCFHC_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK nBEAAGGCFHC_;
     /**
-     * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+     * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
      * @return Whether the nBEAAGGCFHC field is set.
      */
     @java.lang.Override
@@ -140,7 +140,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+     * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
      * @return The nBEAAGGCFHC.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
       return nBEAAGGCFHC_ == null ? emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK.getDefaultInstance() : nBEAAGGCFHC_;
     }
     /**
-     * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+     * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPKOrBuilder getNBEAAGGCFHCOrBuilder() {
@@ -169,23 +169,23 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getNBEAAGGCFHC());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getGLGMMOMNFJG());
+        output.writeMessage(20000, getGLGMMOMNFJG());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(20001, getNBEAAGGCFHC());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getNBEAAGGCFHC());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getGLGMMOMNFJG());
+          .computeMessageSize(20000, getGLGMMOMNFJG());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getNBEAAGGCFHC());
       }
       return size;
     }
@@ -479,20 +479,20 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetNBEAAGGCFHCFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 18: {
+              case 160002: {
                 input.readMessage(
                     internalGetGLGMMOMNFJGFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetNBEAAGGCFHCFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,14 +514,14 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP, emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP.Builder, emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHPOrBuilder> gLGMMOMNFJGBuilder_;
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        * @return Whether the gLGMMOMNFJG field is set.
        */
       public boolean hasGLGMMOMNFJG() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        * @return The gLGMMOMNFJG.
        */
       public emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP getGLGMMOMNFJG() {
@@ -532,7 +532,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        */
       public Builder setGLGMMOMNFJG(emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP value) {
         if (gLGMMOMNFJGBuilder_ == null) {
@@ -546,7 +546,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        */
       public Builder setGLGMMOMNFJG(
           emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP.Builder builderForValue) {
@@ -560,7 +560,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        */
       public Builder mergeGLGMMOMNFJG(emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP value) {
         if (gLGMMOMNFJGBuilder_ == null) {
@@ -581,7 +581,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        */
       public Builder clearGLGMMOMNFJG() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -594,7 +594,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        */
       public emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP.Builder getGLGMMOMNFJGBuilder() {
         bitField0_ |= 0x00000001;
@@ -602,7 +602,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return internalGetGLGMMOMNFJGFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        */
       public emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHPOrBuilder getGLGMMOMNFJGOrBuilder() {
         if (gLGMMOMNFJGBuilder_ != null) {
@@ -613,7 +613,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 2;</code>
+       * <code>.EMPEPKOOJHP GLGMMOMNFJG = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP, emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHP.Builder, emu.grasscutter.net.proto.EMPEPKOOJHPOuterClass.EMPEPKOOJHPOrBuilder> 
@@ -633,14 +633,14 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK, emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK.Builder, emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPKOrBuilder> nBEAAGGCFHCBuilder_;
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        * @return Whether the nBEAAGGCFHC field is set.
        */
       public boolean hasNBEAAGGCFHC() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        * @return The nBEAAGGCFHC.
        */
       public emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK getNBEAAGGCFHC() {
@@ -651,7 +651,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        */
       public Builder setNBEAAGGCFHC(emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK value) {
         if (nBEAAGGCFHCBuilder_ == null) {
@@ -665,7 +665,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        */
       public Builder setNBEAAGGCFHC(
           emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        */
       public Builder mergeNBEAAGGCFHC(emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK value) {
         if (nBEAAGGCFHCBuilder_ == null) {
@@ -700,7 +700,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        */
       public Builder clearNBEAAGGCFHC() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -713,7 +713,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        */
       public emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK.Builder getNBEAAGGCFHCBuilder() {
         bitField0_ |= 0x00000002;
@@ -721,7 +721,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         return internalGetNBEAAGGCFHCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        */
       public emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPKOrBuilder getNBEAAGGCFHCOrBuilder() {
         if (nBEAAGGCFHCBuilder_ != null) {
@@ -732,7 +732,7 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.JEDABPPFPPK NBEAAGGCFHC = 1;</code>
+       * <code>.JEDABPPFPPK NBEAAGGCFHC = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK, emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPK.Builder, emu.grasscutter.net.proto.JEDABPPFPPKOuterClass.JEDABPPFPPKOrBuilder> 
@@ -814,10 +814,10 @@ public final class DropGatherCompOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024DropGatherComp.proto\032\021EMPEPKOOJHP.prot" +
-      "o\032\021JEDABPPFPPK.proto\"V\n\016DropGatherComp\022!" +
-      "\n\013GLGMMOMNFJG\030\002 \001(\0132\014.EMPEPKOOJHP\022!\n\013NBE" +
-      "AAGGCFHC\030\001 \001(\0132\014.JEDABPPFPPKB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "o\032\021JEDABPPFPPK.proto\"Z\n\016DropGatherComp\022#" +
+      "\n\013GLGMMOMNFJG\030\240\234\001 \001(\0132\014.EMPEPKOOJHP\022#\n\013N" +
+      "BEAAGGCFHC\030\241\234\001 \001(\0132\014.JEDABPPFPPKB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

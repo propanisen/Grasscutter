@@ -31,32 +31,32 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
      * @return Whether the pIGGDMDEKBO field is set.
      */
     boolean hasPIGGDMDEKBO();
     /**
-     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
      * @return The pIGGDMDEKBO.
      */
     emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA getPIGGDMDEKBO();
     /**
-     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
      */
     emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIAOrBuilder getPIGGDMDEKBOOrBuilder();
 
     /**
-     * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+     * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
      * @return Whether the jMKHDDLKDBL field is set.
      */
     boolean hasJMKHDDLKDBL();
     /**
-     * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+     * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
      * @return The jMKHDDLKDBL.
      */
     emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH getJMKHDDLKDBL();
     /**
-     * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+     * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
      */
     emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNHOrBuilder getJMKHDDLKDBLOrBuilder();
   }
@@ -103,10 +103,10 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int PIGGDMDEKBO_FIELD_NUMBER = 502;
+    public static final int PIGGDMDEKBO_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA pIGGDMDEKBO_;
     /**
-     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
      * @return Whether the pIGGDMDEKBO field is set.
      */
     @java.lang.Override
@@ -114,7 +114,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
      * @return The pIGGDMDEKBO.
      */
     @java.lang.Override
@@ -122,17 +122,17 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
       return pIGGDMDEKBO_ == null ? emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA.getDefaultInstance() : pIGGDMDEKBO_;
     }
     /**
-     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+     * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIAOrBuilder getPIGGDMDEKBOOrBuilder() {
       return pIGGDMDEKBO_ == null ? emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA.getDefaultInstance() : pIGGDMDEKBO_;
     }
 
-    public static final int JMKHDDLKDBL_FIELD_NUMBER = 501;
+    public static final int JMKHDDLKDBL_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH jMKHDDLKDBL_;
     /**
-     * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+     * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
      * @return Whether the jMKHDDLKDBL field is set.
      */
     @java.lang.Override
@@ -140,7 +140,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+     * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
      * @return The jMKHDDLKDBL.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
       return jMKHDDLKDBL_ == null ? emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH.getDefaultInstance() : jMKHDDLKDBL_;
     }
     /**
-     * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+     * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNHOrBuilder getJMKHDDLKDBLOrBuilder() {
@@ -169,23 +169,23 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(501, getJMKHDDLKDBL());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(502, getPIGGDMDEKBO());
+        output.writeMessage(20000, getPIGGDMDEKBO());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(20001, getJMKHDDLKDBL());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(501, getJMKHDDLKDBL());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(502, getPIGGDMDEKBO());
+          .computeMessageSize(20000, getPIGGDMDEKBO());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getJMKHDDLKDBL());
       }
       return size;
     }
@@ -479,20 +479,20 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 4010: {
-                input.readMessage(
-                    internalGetJMKHDDLKDBLFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 4010
-              case 4018: {
+              case 160002: {
                 input.readMessage(
                     internalGetPIGGDMDEKBOFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 4018
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetJMKHDDLKDBLFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,14 +514,14 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA, emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA.Builder, emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIAOrBuilder> pIGGDMDEKBOBuilder_;
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        * @return Whether the pIGGDMDEKBO field is set.
        */
       public boolean hasPIGGDMDEKBO() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        * @return The pIGGDMDEKBO.
        */
       public emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA getPIGGDMDEKBO() {
@@ -532,7 +532,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        */
       public Builder setPIGGDMDEKBO(emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA value) {
         if (pIGGDMDEKBOBuilder_ == null) {
@@ -546,7 +546,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        */
       public Builder setPIGGDMDEKBO(
           emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA.Builder builderForValue) {
@@ -560,7 +560,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        */
       public Builder mergePIGGDMDEKBO(emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA value) {
         if (pIGGDMDEKBOBuilder_ == null) {
@@ -581,7 +581,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        */
       public Builder clearPIGGDMDEKBO() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -594,7 +594,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        */
       public emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA.Builder getPIGGDMDEKBOBuilder() {
         bitField0_ |= 0x00000001;
@@ -602,7 +602,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetPIGGDMDEKBOFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        */
       public emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIAOrBuilder getPIGGDMDEKBOOrBuilder() {
         if (pIGGDMDEKBOBuilder_ != null) {
@@ -613,7 +613,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 502;</code>
+       * <code>.NAMGKHFEHIA PIGGDMDEKBO = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA, emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIA.Builder, emu.grasscutter.net.proto.NAMGKHFEHIAOuterClass.NAMGKHFEHIAOrBuilder> 
@@ -633,14 +633,14 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH, emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH.Builder, emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNHOrBuilder> jMKHDDLKDBLBuilder_;
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        * @return Whether the jMKHDDLKDBL field is set.
        */
       public boolean hasJMKHDDLKDBL() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        * @return The jMKHDDLKDBL.
        */
       public emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH getJMKHDDLKDBL() {
@@ -651,7 +651,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        */
       public Builder setJMKHDDLKDBL(emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH value) {
         if (jMKHDDLKDBLBuilder_ == null) {
@@ -665,7 +665,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        */
       public Builder setJMKHDDLKDBL(
           emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        */
       public Builder mergeJMKHDDLKDBL(emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH value) {
         if (jMKHDDLKDBLBuilder_ == null) {
@@ -700,7 +700,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        */
       public Builder clearJMKHDDLKDBL() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -713,7 +713,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        */
       public emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH.Builder getJMKHDDLKDBLBuilder() {
         bitField0_ |= 0x00000002;
@@ -721,7 +721,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetJMKHDDLKDBLFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        */
       public emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNHOrBuilder getJMKHDDLKDBLOrBuilder() {
         if (jMKHDDLKDBLBuilder_ != null) {
@@ -732,7 +732,7 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.NCEPICHGNNH JMKHDDLKDBL = 501;</code>
+       * <code>.NCEPICHGNNH JMKHDDLKDBL = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH, emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNH.Builder, emu.grasscutter.net.proto.NCEPICHGNNHOuterClass.NCEPICHGNNHOrBuilder> 
@@ -814,10 +814,10 @@ public final class IGMCBGMACEJOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021IGMCBGMACEJ.proto\032\021NAMGKHFEHIA.proto\032\021" +
-      "NCEPICHGNNH.proto\"U\n\013IGMCBGMACEJ\022\"\n\013PIGG" +
-      "DMDEKBO\030\366\003 \001(\0132\014.NAMGKHFEHIA\022\"\n\013JMKHDDLK" +
-      "DBL\030\365\003 \001(\0132\014.NCEPICHGNNHB\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "NCEPICHGNNH.proto\"W\n\013IGMCBGMACEJ\022#\n\013PIGG" +
+      "DMDEKBO\030\240\234\001 \001(\0132\014.NAMGKHFEHIA\022#\n\013JMKHDDL" +
+      "KDBL\030\241\234\001 \001(\0132\014.NCEPICHGNNHB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

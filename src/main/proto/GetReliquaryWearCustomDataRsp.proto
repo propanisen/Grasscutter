@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "ReliquaryWearCustomData.proto";
 
 message GetReliquaryWearCustomDataRsp {
-  int32 retcode = 5;
-  repeated ReliquaryWearCustomData custom_data_list = 7;
+  int32 retcode = 6;
+  repeated ReliquaryWearCustomData custom_data_list = 11;
 }

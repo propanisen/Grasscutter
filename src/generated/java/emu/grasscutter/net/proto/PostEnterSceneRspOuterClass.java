@@ -31,13 +31,13 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 enter_scene_token = 2;</code>
+     * <code>uint32 enter_scene_token = 10;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -84,10 +84,10 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.PostEnterSceneRspOuterClass.PostEnterSceneRsp.class, emu.grasscutter.net.proto.PostEnterSceneRspOuterClass.PostEnterSceneRsp.Builder.class);
     }
 
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 2;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 10;
     private int enterSceneToken_ = 0;
     /**
-     * <code>uint32 enter_scene_token = 2;</code>
+     * <code>uint32 enter_scene_token = 10;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
       return enterSceneToken_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (enterSceneToken_ != 0) {
-        output.writeUInt32(2, enterSceneToken_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
+        output.writeInt32(7, retcode_);
+      }
+      if (enterSceneToken_ != 0) {
+        output.writeUInt32(10, enterSceneToken_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (enterSceneToken_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, enterSceneToken_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
+          .computeInt32Size(7, retcode_);
+      }
+      if (enterSceneToken_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, enterSceneToken_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
-                enterSceneToken_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 48: {
+              case 56: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 56
+              case 80: {
+                enterSceneToken_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
 
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 2;</code>
+       * <code>uint32 enter_scene_token = 10;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 2;</code>
+       * <code>uint32 enter_scene_token = 10;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 2;</code>
+       * <code>uint32 enter_scene_token = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterSceneToken() {
@@ -458,7 +458,7 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -554,8 +554,8 @@ public final class PostEnterSceneRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027PostEnterSceneRsp.proto\"?\n\021PostEnterSc" +
-      "eneRsp\022\031\n\021enter_scene_token\030\002 \001(\r\022\017\n\007ret" +
-      "code\030\006 \001(\005B\033\n\031emu.grasscutter.net.protob" +
+      "eneRsp\022\031\n\021enter_scene_token\030\n \001(\r\022\017\n\007ret" +
+      "code\030\007 \001(\005B\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

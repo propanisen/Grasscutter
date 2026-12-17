@@ -31,7 +31,7 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 20000;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -78,10 +78,10 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BDIEPNMGNIBOuterClass.BDIEPNMGNIB.class, emu.grasscutter.net.proto.BDIEPNMGNIBOuterClass.BDIEPNMGNIB.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 20000;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 20000;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
+        output.writeInt32(20000, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
+          .computeInt32Size(20000, retcode_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 20000;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 20000;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -481,9 +481,9 @@ public final class BDIEPNMGNIBOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BDIEPNMGNIB.proto\"\036\n\013BDIEPNMGNIB\022\017\n\007re" +
-      "tcode\030\001 \001(\005B\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "\n\021BDIEPNMGNIB.proto\" \n\013BDIEPNMGNIB\022\021\n\007re" +
+      "tcode\030\240\234\001 \001(\005B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

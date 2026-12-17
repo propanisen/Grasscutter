@@ -31,43 +31,43 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getFinishedUidDailyTaskListList();
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFinishedUidDailyTaskList(int index);
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     int getFinishedUidDailyTaskListCount();
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getFinishedUidDailyTaskListOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFinishedUidDailyTaskListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 score_reward_id = 4;</code>
+     * <code>uint32 score_reward_id = 8;</code>
      * @return The scoreRewardId.
      */
     int getScoreRewardId();
 
     /**
-     * <code>uint32 finished_num = 6;</code>
+     * <code>uint32 finished_num = 2;</code>
      * @return The finishedNum.
      */
     int getFinishedNum();
 
     /**
-     * <code>bool is_taken_score_reward = 2;</code>
+     * <code>bool is_taken_score_reward = 3;</code>
      * @return The isTakenScoreReward.
      */
     boolean getIsTakenScoreReward();
@@ -115,18 +115,18 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.DailyTaskDataNotifyOuterClass.DailyTaskDataNotify.class, emu.grasscutter.net.proto.DailyTaskDataNotifyOuterClass.DailyTaskDataNotify.Builder.class);
     }
 
-    public static final int _FINISHED_UID_DAILY_TASK_LIST_FIELD_NUMBER = 12;
+    public static final int _FINISHED_UID_DAILY_TASK_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> FinishedUidDailyTaskList_;
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getFinishedUidDailyTaskListList() {
       return FinishedUidDailyTaskList_;
     }
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -134,21 +134,21 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
       return FinishedUidDailyTaskList_;
     }
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     @java.lang.Override
     public int getFinishedUidDailyTaskListCount() {
       return FinishedUidDailyTaskList_.size();
     }
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFinishedUidDailyTaskList(int index) {
       return FinishedUidDailyTaskList_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+     * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFinishedUidDailyTaskListOrBuilder(
@@ -156,10 +156,10 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
       return FinishedUidDailyTaskList_.get(index);
     }
 
-    public static final int SCORE_REWARD_ID_FIELD_NUMBER = 4;
+    public static final int SCORE_REWARD_ID_FIELD_NUMBER = 8;
     private int scoreRewardId_ = 0;
     /**
-     * <code>uint32 score_reward_id = 4;</code>
+     * <code>uint32 score_reward_id = 8;</code>
      * @return The scoreRewardId.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
       return scoreRewardId_;
     }
 
-    public static final int FINISHED_NUM_FIELD_NUMBER = 6;
+    public static final int FINISHED_NUM_FIELD_NUMBER = 2;
     private int finishedNum_ = 0;
     /**
-     * <code>uint32 finished_num = 6;</code>
+     * <code>uint32 finished_num = 2;</code>
      * @return The finishedNum.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
       return finishedNum_;
     }
 
-    public static final int IS_TAKEN_SCORE_REWARD_FIELD_NUMBER = 2;
+    public static final int IS_TAKEN_SCORE_REWARD_FIELD_NUMBER = 3;
     private boolean isTakenScoreReward_ = false;
     /**
-     * <code>bool is_taken_score_reward = 2;</code>
+     * <code>bool is_taken_score_reward = 3;</code>
      * @return The isTakenScoreReward.
      */
     @java.lang.Override
@@ -203,33 +203,33 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (finishedNum_ != 0) {
+        output.writeUInt32(2, finishedNum_);
+      }
       if (isTakenScoreReward_ != false) {
-        output.writeBool(2, isTakenScoreReward_);
+        output.writeBool(3, isTakenScoreReward_);
       }
       if (scoreRewardId_ != 0) {
-        output.writeUInt32(4, scoreRewardId_);
-      }
-      if (finishedNum_ != 0) {
-        output.writeUInt32(6, finishedNum_);
+        output.writeUInt32(8, scoreRewardId_);
       }
       for (int i = 0; i < FinishedUidDailyTaskList_.size(); i++) {
-        output.writeMessage(12, FinishedUidDailyTaskList_.get(i));
+        output.writeMessage(15, FinishedUidDailyTaskList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (finishedNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, finishedNum_);
+      }
       if (isTakenScoreReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isTakenScoreReward_);
+          .computeBoolSize(3, isTakenScoreReward_);
       }
       if (scoreRewardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, scoreRewardId_);
-      }
-      if (finishedNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, finishedNum_);
+          .computeUInt32Size(8, scoreRewardId_);
       }
 
           {
@@ -564,21 +564,21 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
                 done = true;
                 break;
               case 16: {
-                isTakenScoreReward_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 32: {
-                scoreRewardId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 48: {
                 finishedNum_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
-              case 98: {
+              } // case 16
+              case 24: {
+                isTakenScoreReward_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 24
+              case 64: {
+                scoreRewardId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              case 122: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -590,7 +590,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
                   FinishedUidDailyTaskListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -621,7 +621,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> FinishedUidDailyTaskListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getFinishedUidDailyTaskListList() {
         if (FinishedUidDailyTaskListBuilder_ == null) {
@@ -631,7 +631,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public int getFinishedUidDailyTaskListCount() {
         if (FinishedUidDailyTaskListBuilder_ == null) {
@@ -641,7 +641,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getFinishedUidDailyTaskList(int index) {
         if (FinishedUidDailyTaskListBuilder_ == null) {
@@ -651,7 +651,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder setFinishedUidDailyTaskList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -666,7 +666,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder setFinishedUidDailyTaskList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -680,7 +680,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder addFinishedUidDailyTaskList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (FinishedUidDailyTaskListBuilder_ == null) {
@@ -694,7 +694,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder addFinishedUidDailyTaskList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -709,7 +709,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder addFinishedUidDailyTaskList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -723,7 +723,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder addFinishedUidDailyTaskList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -737,7 +737,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder addAllFinishedUidDailyTaskList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -752,7 +752,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder clearFinishedUidDailyTaskList() {
         if (FinishedUidDailyTaskListBuilder_ == null) {
@@ -765,7 +765,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public Builder removeFinishedUidDailyTaskList(int index) {
         if (FinishedUidDailyTaskListBuilder_ == null) {
@@ -778,14 +778,14 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getFinishedUidDailyTaskListBuilder(
           int index) {
         return internalGetFinishedUidDailyTaskListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getFinishedUidDailyTaskListOrBuilder(
           int index) {
@@ -795,7 +795,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getFinishedUidDailyTaskListOrBuilderList() {
@@ -806,14 +806,14 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addFinishedUidDailyTaskListBuilder() {
         return internalGetFinishedUidDailyTaskListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addFinishedUidDailyTaskListBuilder(
           int index) {
@@ -821,7 +821,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 12;</code>
+       * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getFinishedUidDailyTaskListBuilderList() {
@@ -844,7 +844,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
 
       private int scoreRewardId_ ;
       /**
-       * <code>uint32 score_reward_id = 4;</code>
+       * <code>uint32 score_reward_id = 8;</code>
        * @return The scoreRewardId.
        */
       @java.lang.Override
@@ -852,7 +852,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return scoreRewardId_;
       }
       /**
-       * <code>uint32 score_reward_id = 4;</code>
+       * <code>uint32 score_reward_id = 8;</code>
        * @param value The scoreRewardId to set.
        * @return This builder for chaining.
        */
@@ -864,7 +864,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 score_reward_id = 4;</code>
+       * <code>uint32 score_reward_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearScoreRewardId() {
@@ -876,7 +876,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
 
       private int finishedNum_ ;
       /**
-       * <code>uint32 finished_num = 6;</code>
+       * <code>uint32 finished_num = 2;</code>
        * @return The finishedNum.
        */
       @java.lang.Override
@@ -884,7 +884,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return finishedNum_;
       }
       /**
-       * <code>uint32 finished_num = 6;</code>
+       * <code>uint32 finished_num = 2;</code>
        * @param value The finishedNum to set.
        * @return This builder for chaining.
        */
@@ -896,7 +896,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 finished_num = 6;</code>
+       * <code>uint32 finished_num = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishedNum() {
@@ -908,7 +908,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
 
       private boolean isTakenScoreReward_ ;
       /**
-       * <code>bool is_taken_score_reward = 2;</code>
+       * <code>bool is_taken_score_reward = 3;</code>
        * @return The isTakenScoreReward.
        */
       @java.lang.Override
@@ -916,7 +916,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return isTakenScoreReward_;
       }
       /**
-       * <code>bool is_taken_score_reward = 2;</code>
+       * <code>bool is_taken_score_reward = 3;</code>
        * @param value The isTakenScoreReward to set.
        * @return This builder for chaining.
        */
@@ -928,7 +928,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool is_taken_score_reward = 2;</code>
+       * <code>bool is_taken_score_reward = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTakenScoreReward() {
@@ -1005,9 +1005,9 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031DailyTaskDataNotify.proto\032\020Uint32Pair." +
       "proto\"\227\001\n\023DailyTaskDataNotify\0222\n\035_finish" +
-      "ed_uid_daily_task_list\030\014 \003(\0132\013.Uint32Pai" +
-      "r\022\027\n\017score_reward_id\030\004 \001(\r\022\024\n\014finished_n" +
-      "um\030\006 \001(\r\022\035\n\025is_taken_score_reward\030\002 \001(\010B" +
+      "ed_uid_daily_task_list\030\017 \003(\0132\013.Uint32Pai" +
+      "r\022\027\n\017score_reward_id\030\010 \001(\r\022\024\n\014finished_n" +
+      "um\030\002 \001(\r\022\035\n\025is_taken_score_reward\030\003 \001(\010B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

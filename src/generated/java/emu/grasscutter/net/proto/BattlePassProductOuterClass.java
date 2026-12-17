@@ -31,60 +31,60 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string LJKGANJLFNJ = 8;</code>
+     * <code>string LJKGANJLFNJ = 20000;</code>
      * @return The lJKGANJLFNJ.
      */
     java.lang.String getLJKGANJLFNJ();
     /**
-     * <code>string LJKGANJLFNJ = 8;</code>
+     * <code>string LJKGANJLFNJ = 20000;</code>
      * @return The bytes for lJKGANJLFNJ.
      */
     com.google.protobuf.ByteString
         getLJKGANJLFNJBytes();
 
     /**
-     * <code>string normal_product_id = 7;</code>
+     * <code>string normal_product_id = 14;</code>
      * @return The normalProductId.
      */
     java.lang.String getNormalProductId();
     /**
-     * <code>string normal_product_id = 7;</code>
+     * <code>string normal_product_id = 14;</code>
      * @return The bytes for normalProductId.
      */
     com.google.protobuf.ByteString
         getNormalProductIdBytes();
 
     /**
-     * <code>string LGOGOFAFJBK = 4;</code>
+     * <code>string LGOGOFAFJBK = 20002;</code>
      * @return The lGOGOFAFJBK.
      */
     java.lang.String getLGOGOFAFJBK();
     /**
-     * <code>string LGOGOFAFJBK = 4;</code>
+     * <code>string LGOGOFAFJBK = 20002;</code>
      * @return The bytes for lGOGOFAFJBK.
      */
     com.google.protobuf.ByteString
         getLGOGOFAFJBKBytes();
 
     /**
-     * <code>string upgrade_product_id = 1;</code>
+     * <code>string upgrade_product_id = 7;</code>
      * @return The upgradeProductId.
      */
     java.lang.String getUpgradeProductId();
     /**
-     * <code>string upgrade_product_id = 1;</code>
+     * <code>string upgrade_product_id = 7;</code>
      * @return The bytes for upgradeProductId.
      */
     com.google.protobuf.ByteString
         getUpgradeProductIdBytes();
 
     /**
-     * <code>string extra_product_id = 5;</code>
+     * <code>string extra_product_id = 6;</code>
      * @return The extraProductId.
      */
     java.lang.String getExtraProductId();
     /**
-     * <code>string extra_product_id = 5;</code>
+     * <code>string extra_product_id = 6;</code>
      * @return The bytes for extraProductId.
      */
     com.google.protobuf.ByteString
@@ -137,11 +137,11 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.class, emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.Builder.class);
     }
 
-    public static final int LJKGANJLFNJ_FIELD_NUMBER = 8;
+    public static final int LJKGANJLFNJ_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object lJKGANJLFNJ_ = "";
     /**
-     * <code>string LJKGANJLFNJ = 8;</code>
+     * <code>string LJKGANJLFNJ = 20000;</code>
      * @return The lJKGANJLFNJ.
      */
     @java.lang.Override
@@ -158,7 +158,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string LJKGANJLFNJ = 8;</code>
+     * <code>string LJKGANJLFNJ = 20000;</code>
      * @return The bytes for lJKGANJLFNJ.
      */
     @java.lang.Override
@@ -176,11 +176,11 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int NORMAL_PRODUCT_ID_FIELD_NUMBER = 7;
+    public static final int NORMAL_PRODUCT_ID_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object normalProductId_ = "";
     /**
-     * <code>string normal_product_id = 7;</code>
+     * <code>string normal_product_id = 14;</code>
      * @return The normalProductId.
      */
     @java.lang.Override
@@ -197,7 +197,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string normal_product_id = 7;</code>
+     * <code>string normal_product_id = 14;</code>
      * @return The bytes for normalProductId.
      */
     @java.lang.Override
@@ -215,11 +215,11 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int LGOGOFAFJBK_FIELD_NUMBER = 4;
+    public static final int LGOGOFAFJBK_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private volatile java.lang.Object lGOGOFAFJBK_ = "";
     /**
-     * <code>string LGOGOFAFJBK = 4;</code>
+     * <code>string LGOGOFAFJBK = 20002;</code>
      * @return The lGOGOFAFJBK.
      */
     @java.lang.Override
@@ -236,7 +236,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string LGOGOFAFJBK = 4;</code>
+     * <code>string LGOGOFAFJBK = 20002;</code>
      * @return The bytes for lGOGOFAFJBK.
      */
     @java.lang.Override
@@ -254,11 +254,11 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int UPGRADE_PRODUCT_ID_FIELD_NUMBER = 1;
+    public static final int UPGRADE_PRODUCT_ID_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object upgradeProductId_ = "";
     /**
-     * <code>string upgrade_product_id = 1;</code>
+     * <code>string upgrade_product_id = 7;</code>
      * @return The upgradeProductId.
      */
     @java.lang.Override
@@ -275,7 +275,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string upgrade_product_id = 1;</code>
+     * <code>string upgrade_product_id = 7;</code>
      * @return The bytes for upgradeProductId.
      */
     @java.lang.Override
@@ -293,11 +293,11 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int EXTRA_PRODUCT_ID_FIELD_NUMBER = 5;
+    public static final int EXTRA_PRODUCT_ID_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object extraProductId_ = "";
     /**
-     * <code>string extra_product_id = 5;</code>
+     * <code>string extra_product_id = 6;</code>
      * @return The extraProductId.
      */
     @java.lang.Override
@@ -314,7 +314,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string extra_product_id = 5;</code>
+     * <code>string extra_product_id = 6;</code>
      * @return The bytes for extraProductId.
      */
     @java.lang.Override
@@ -346,39 +346,39 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1, upgradeProductId_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lGOGOFAFJBK_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 4, lGOGOFAFJBK_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(extraProductId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 5, extraProductId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 6, extraProductId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 7, upgradeProductId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(normalProductId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, normalProductId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 14, normalProductId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lJKGANJLFNJ_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, lJKGANJLFNJ_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, lJKGANJLFNJ_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lGOGOFAFJBK_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20002, lGOGOFAFJBK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, upgradeProductId_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lGOGOFAFJBK_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, lGOGOFAFJBK_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(extraProductId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, extraProductId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, extraProductId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, upgradeProductId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(normalProductId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, normalProductId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, normalProductId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lJKGANJLFNJ_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, lJKGANJLFNJ_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, lJKGANJLFNJ_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lGOGOFAFJBK_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, lGOGOFAFJBK_);
       }
       return size;
     }
@@ -682,31 +682,31 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 10: {
-                upgradeProductId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 10
-              case 34: {
-                lGOGOFAFJBK_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 34
-              case 42: {
+              case 50: {
                 extraProductId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 50
               case 58: {
+                upgradeProductId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 58
+              case 114: {
                 normalProductId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 58
-              case 66: {
+              } // case 114
+              case 160002: {
                 lJKGANJLFNJ_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
+              } // case 160002
+              case 160018: {
+                lGOGOFAFJBK_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -726,7 +726,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object lJKGANJLFNJ_ = "";
       /**
-       * <code>string LJKGANJLFNJ = 8;</code>
+       * <code>string LJKGANJLFNJ = 20000;</code>
        * @return The lJKGANJLFNJ.
        */
       public java.lang.String getLJKGANJLFNJ() {
@@ -742,7 +742,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string LJKGANJLFNJ = 8;</code>
+       * <code>string LJKGANJLFNJ = 20000;</code>
        * @return The bytes for lJKGANJLFNJ.
        */
       public com.google.protobuf.ByteString
@@ -759,7 +759,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string LJKGANJLFNJ = 8;</code>
+       * <code>string LJKGANJLFNJ = 20000;</code>
        * @param value The lJKGANJLFNJ to set.
        * @return This builder for chaining.
        */
@@ -772,7 +772,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string LJKGANJLFNJ = 8;</code>
+       * <code>string LJKGANJLFNJ = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLJKGANJLFNJ() {
@@ -782,7 +782,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string LJKGANJLFNJ = 8;</code>
+       * <code>string LJKGANJLFNJ = 20000;</code>
        * @param value The bytes for lJKGANJLFNJ to set.
        * @return This builder for chaining.
        */
@@ -798,7 +798,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object normalProductId_ = "";
       /**
-       * <code>string normal_product_id = 7;</code>
+       * <code>string normal_product_id = 14;</code>
        * @return The normalProductId.
        */
       public java.lang.String getNormalProductId() {
@@ -814,7 +814,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string normal_product_id = 7;</code>
+       * <code>string normal_product_id = 14;</code>
        * @return The bytes for normalProductId.
        */
       public com.google.protobuf.ByteString
@@ -831,7 +831,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string normal_product_id = 7;</code>
+       * <code>string normal_product_id = 14;</code>
        * @param value The normalProductId to set.
        * @return This builder for chaining.
        */
@@ -844,7 +844,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string normal_product_id = 7;</code>
+       * <code>string normal_product_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearNormalProductId() {
@@ -854,7 +854,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string normal_product_id = 7;</code>
+       * <code>string normal_product_id = 14;</code>
        * @param value The bytes for normalProductId to set.
        * @return This builder for chaining.
        */
@@ -870,7 +870,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object lGOGOFAFJBK_ = "";
       /**
-       * <code>string LGOGOFAFJBK = 4;</code>
+       * <code>string LGOGOFAFJBK = 20002;</code>
        * @return The lGOGOFAFJBK.
        */
       public java.lang.String getLGOGOFAFJBK() {
@@ -886,7 +886,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string LGOGOFAFJBK = 4;</code>
+       * <code>string LGOGOFAFJBK = 20002;</code>
        * @return The bytes for lGOGOFAFJBK.
        */
       public com.google.protobuf.ByteString
@@ -903,7 +903,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string LGOGOFAFJBK = 4;</code>
+       * <code>string LGOGOFAFJBK = 20002;</code>
        * @param value The lGOGOFAFJBK to set.
        * @return This builder for chaining.
        */
@@ -916,7 +916,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string LGOGOFAFJBK = 4;</code>
+       * <code>string LGOGOFAFJBK = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLGOGOFAFJBK() {
@@ -926,7 +926,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string LGOGOFAFJBK = 4;</code>
+       * <code>string LGOGOFAFJBK = 20002;</code>
        * @param value The bytes for lGOGOFAFJBK to set.
        * @return This builder for chaining.
        */
@@ -942,7 +942,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object upgradeProductId_ = "";
       /**
-       * <code>string upgrade_product_id = 1;</code>
+       * <code>string upgrade_product_id = 7;</code>
        * @return The upgradeProductId.
        */
       public java.lang.String getUpgradeProductId() {
@@ -958,7 +958,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string upgrade_product_id = 1;</code>
+       * <code>string upgrade_product_id = 7;</code>
        * @return The bytes for upgradeProductId.
        */
       public com.google.protobuf.ByteString
@@ -975,7 +975,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string upgrade_product_id = 1;</code>
+       * <code>string upgrade_product_id = 7;</code>
        * @param value The upgradeProductId to set.
        * @return This builder for chaining.
        */
@@ -988,7 +988,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string upgrade_product_id = 1;</code>
+       * <code>string upgrade_product_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpgradeProductId() {
@@ -998,7 +998,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string upgrade_product_id = 1;</code>
+       * <code>string upgrade_product_id = 7;</code>
        * @param value The bytes for upgradeProductId to set.
        * @return This builder for chaining.
        */
@@ -1014,7 +1014,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object extraProductId_ = "";
       /**
-       * <code>string extra_product_id = 5;</code>
+       * <code>string extra_product_id = 6;</code>
        * @return The extraProductId.
        */
       public java.lang.String getExtraProductId() {
@@ -1030,7 +1030,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string extra_product_id = 5;</code>
+       * <code>string extra_product_id = 6;</code>
        * @return The bytes for extraProductId.
        */
       public com.google.protobuf.ByteString
@@ -1047,7 +1047,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string extra_product_id = 5;</code>
+       * <code>string extra_product_id = 6;</code>
        * @param value The extraProductId to set.
        * @return This builder for chaining.
        */
@@ -1060,7 +1060,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string extra_product_id = 5;</code>
+       * <code>string extra_product_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearExtraProductId() {
@@ -1070,7 +1070,7 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string extra_product_id = 5;</code>
+       * <code>string extra_product_id = 6;</code>
        * @param value The bytes for extraProductId to set.
        * @return This builder for chaining.
        */
@@ -1149,12 +1149,12 @@ public final class BattlePassProductOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027BattlePassProduct.proto\"\216\001\n\021BattlePass" +
-      "Product\022\023\n\013LJKGANJLFNJ\030\010 \001(\t\022\031\n\021normal_p" +
-      "roduct_id\030\007 \001(\t\022\023\n\013LGOGOFAFJBK\030\004 \001(\t\022\032\n\022" +
-      "upgrade_product_id\030\001 \001(\t\022\030\n\020extra_produc" +
-      "t_id\030\005 \001(\tB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\027BattlePassProduct.proto\"\222\001\n\021BattlePass" +
+      "Product\022\025\n\013LJKGANJLFNJ\030\240\234\001 \001(\t\022\031\n\021normal" +
+      "_product_id\030\016 \001(\t\022\025\n\013LGOGOFAFJBK\030\242\234\001 \001(\t" +
+      "\022\032\n\022upgrade_product_id\030\007 \001(\t\022\030\n\020extra_pr" +
+      "oduct_id\030\006 \001(\tB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

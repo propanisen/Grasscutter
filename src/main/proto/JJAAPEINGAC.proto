@@ -5,9 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "GCGPlayCardCostInfo.proto";
 
 message JJAAPEINGAC {
-  repeated uint32 AJJGPPPBOAB = 2;
-  repeated uint32 EGLADOIBKMG = 1;
-  repeated GCGPlayCardCostInfo MNIGABGNNBK = 8;
-  uint32 NMKGLEHEEIN = 3;
-  uint32 FHJEAPIGJLG = 12;
+  repeated uint32 AJJGPPPBOAB = 20000;
+  repeated uint32 EGLADOIBKMG = 20001;
+  repeated GCGPlayCardCostInfo MNIGABGNNBK = 20002;
+  uint32 NMKGLEHEEIN = 20003;
+  uint32 FHJEAPIGJLG = 20004;
 }

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "AvatarInfo.proto";
 
 message AvatarAddNotify {
-  AvatarInfo avatar = 4;
-  bool is_in_team = 6;
+  AvatarInfo avatar = 11;
+  bool is_in_team = 5;
 }

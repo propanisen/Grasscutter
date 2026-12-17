@@ -31,7 +31,7 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 route_id = 1;</code>
+     * <code>int32 route_id = 20000;</code>
      * @return The routeId.
      */
     int getRouteId();
@@ -78,10 +78,10 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.class, emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.Builder.class);
     }
 
-    public static final int ROUTE_ID_FIELD_NUMBER = 1;
+    public static final int ROUTE_ID_FIELD_NUMBER = 20000;
     private int routeId_ = 0;
     /**
-     * <code>int32 route_id = 1;</code>
+     * <code>int32 route_id = 20000;</code>
      * @return The routeId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (routeId_ != 0) {
-        output.writeInt32(1, routeId_);
+        output.writeInt32(20000, routeId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (routeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, routeId_);
+          .computeInt32Size(20000, routeId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 routeId_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int routeId_ ;
       /**
-       * <code>int32 route_id = 1;</code>
+       * <code>int32 route_id = 20000;</code>
        * @return The routeId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
         return routeId_;
       }
       /**
-       * <code>int32 route_id = 1;</code>
+       * <code>int32 route_id = 20000;</code>
        * @param value The routeId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 route_id = 1;</code>
+       * <code>int32 route_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearRouteId() {
@@ -481,9 +481,9 @@ public final class HPPHAPGKFNPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HPPHAPGKFNP.proto\"\037\n\013HPPHAPGKFNP\022\020\n\010ro" +
-      "ute_id\030\001 \001(\005B\033\n\031emu.grasscutter.net.prot" +
-      "ob\006proto3"
+      "\n\021HPPHAPGKFNP.proto\"!\n\013HPPHAPGKFNP\022\022\n\010ro" +
+      "ute_id\030\240\234\001 \001(\005B\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

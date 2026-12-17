@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message BKNLEJAHPKD {
-  int32 GFIOCBDAHFE = 3;
-  int32 NCGPNAAHOEP = 2;
-  bool KHEJLNDOHPI = 1;
-  bool HOIOBBJGJCP = 4;
+  int32 GFIOCBDAHFE = 20000;
+  int32 NCGPNAAHOEP = 20001;
+  bool KHEJLNDOHPI = 20002;
+  bool HOIOBBJGJCP = 20003;
 }

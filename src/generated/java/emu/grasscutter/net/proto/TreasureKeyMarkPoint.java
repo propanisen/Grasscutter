@@ -31,52 +31,52 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector _mark_pos = 15;</code>
+     * <code>.Vector _mark_pos = 11;</code>
      * @return Whether the markPos field is set.
      */
     boolean hasMarkPos();
     /**
-     * <code>.Vector _mark_pos = 15;</code>
+     * <code>.Vector _mark_pos = 11;</code>
      * @return The markPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getMarkPos();
     /**
-     * <code>.Vector _mark_pos = 15;</code>
+     * <code>.Vector _mark_pos = 11;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMarkPosOrBuilder();
 
     /**
-     * <code>uint32 material_id = 13;</code>
+     * <code>uint32 material_id = 5;</code>
      * @return The materialId.
      */
     int getMaterialId();
 
     /**
-     * <code>uint32 _mark_scene_id = 3;</code>
+     * <code>uint32 _mark_scene_id = 6;</code>
      * @return The markSceneId.
      */
     int getMarkSceneId();
 
     /**
-     * <code>uint32 group_id = 9;</code>
+     * <code>uint32 group_id = 14;</code>
      * @return The groupId.
      */
     int getGroupId();
 
     /**
-     * <code>uint32 _mark_map_layer_id = 12;</code>
+     * <code>uint32 _mark_map_layer_id = 4;</code>
      * @return The markMapLayerId.
      */
     int getMarkMapLayerId();
 
     /**
-     * <code>bool is_active = 14;</code>
+     * <code>bool is_active = 9;</code>
      * @return The isActive.
      */
     boolean getIsActive();
 
     /**
-     * <code>uint32 config_id = 8;</code>
+     * <code>uint32 config_id = 7;</code>
      * @return The configId.
      */
     int getConfigId();
@@ -124,10 +124,10 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int _MARK_POS_FIELD_NUMBER = 15;
+    public static final int _MARK_POS_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector MarkPos_;
     /**
-     * <code>.Vector _mark_pos = 15;</code>
+     * <code>.Vector _mark_pos = 11;</code>
      * @return Whether the markPos field is set.
      */
     @java.lang.Override
@@ -135,7 +135,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector _mark_pos = 15;</code>
+     * <code>.Vector _mark_pos = 11;</code>
      * @return The markPos.
      */
     @java.lang.Override
@@ -143,17 +143,17 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       return MarkPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : MarkPos_;
     }
     /**
-     * <code>.Vector _mark_pos = 15;</code>
+     * <code>.Vector _mark_pos = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMarkPosOrBuilder() {
       return MarkPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : MarkPos_;
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 13;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 5;
     private int materialId_ = 0;
     /**
-     * <code>uint32 material_id = 13;</code>
+     * <code>uint32 material_id = 5;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       return materialId_;
     }
 
-    public static final int _MARK_SCENE_ID_FIELD_NUMBER = 3;
+    public static final int _MARK_SCENE_ID_FIELD_NUMBER = 6;
     private int MarkSceneId_ = 0;
     /**
-     * <code>uint32 _mark_scene_id = 3;</code>
+     * <code>uint32 _mark_scene_id = 6;</code>
      * @return The markSceneId.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       return MarkSceneId_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 9;
+    public static final int GROUP_ID_FIELD_NUMBER = 14;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 9;</code>
+     * <code>uint32 group_id = 14;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       return groupId_;
     }
 
-    public static final int _MARK_MAP_LAYER_ID_FIELD_NUMBER = 12;
+    public static final int _MARK_MAP_LAYER_ID_FIELD_NUMBER = 4;
     private int MarkMapLayerId_ = 0;
     /**
-     * <code>uint32 _mark_map_layer_id = 12;</code>
+     * <code>uint32 _mark_map_layer_id = 4;</code>
      * @return The markMapLayerId.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       return MarkMapLayerId_;
     }
 
-    public static final int IS_ACTIVE_FIELD_NUMBER = 14;
+    public static final int IS_ACTIVE_FIELD_NUMBER = 9;
     private boolean isActive_ = false;
     /**
-     * <code>bool is_active = 14;</code>
+     * <code>bool is_active = 9;</code>
      * @return The isActive.
      */
     @java.lang.Override
@@ -205,10 +205,10 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       return isActive_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 8;
+    public static final int CONFIG_ID_FIELD_NUMBER = 7;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 8;</code>
+     * <code>uint32 config_id = 7;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -230,58 +230,58 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (MarkSceneId_ != 0) {
-        output.writeUInt32(3, MarkSceneId_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(8, configId_);
-      }
-      if (groupId_ != 0) {
-        output.writeUInt32(9, groupId_);
-      }
       if (MarkMapLayerId_ != 0) {
-        output.writeUInt32(12, MarkMapLayerId_);
+        output.writeUInt32(4, MarkMapLayerId_);
       }
       if (materialId_ != 0) {
-        output.writeUInt32(13, materialId_);
+        output.writeUInt32(5, materialId_);
+      }
+      if (MarkSceneId_ != 0) {
+        output.writeUInt32(6, MarkSceneId_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(7, configId_);
       }
       if (isActive_ != false) {
-        output.writeBool(14, isActive_);
+        output.writeBool(9, isActive_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getMarkPos());
+        output.writeMessage(11, getMarkPos());
+      }
+      if (groupId_ != 0) {
+        output.writeUInt32(14, groupId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (MarkSceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, MarkSceneId_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, configId_);
-      }
-      if (groupId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, groupId_);
-      }
       if (MarkMapLayerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, MarkMapLayerId_);
+          .computeUInt32Size(4, MarkMapLayerId_);
       }
       if (materialId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, materialId_);
+          .computeUInt32Size(5, materialId_);
+      }
+      if (MarkSceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, MarkSceneId_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, configId_);
       }
       if (isActive_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isActive_);
+          .computeBoolSize(9, isActive_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getMarkPos());
+          .computeMessageSize(11, getMarkPos());
+      }
+      if (groupId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, groupId_);
       }
       return size;
     }
@@ -618,43 +618,43 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 24: {
-                MarkSceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 64: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 64
-              case 72: {
-                groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
-              case 96: {
+              case 32: {
                 MarkMapLayerId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 96
-              case 104: {
+              } // case 32
+              case 40: {
                 materialId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
-              case 112: {
+              } // case 40
+              case 48: {
+                MarkSceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 56: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 72: {
                 isActive_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 112
-              case 122: {
+              } // case 72
+              case 90: {
                 input.readMessage(
                     internalGetMarkPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 90
+              case 112: {
+                groupId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -676,14 +676,14 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> MarkPosBuilder_;
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        * @return Whether the markPos field is set.
        */
       public boolean hasMarkPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        * @return The markPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getMarkPos() {
@@ -694,7 +694,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        */
       public Builder setMarkPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (MarkPosBuilder_ == null) {
@@ -708,7 +708,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        */
       public Builder setMarkPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        */
       public Builder mergeMarkPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (MarkPosBuilder_ == null) {
@@ -743,7 +743,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        */
       public Builder clearMarkPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -756,7 +756,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getMarkPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -764,7 +764,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return internalGetMarkPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMarkPosOrBuilder() {
         if (MarkPosBuilder_ != null) {
@@ -775,7 +775,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.Vector _mark_pos = 15;</code>
+       * <code>.Vector _mark_pos = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -793,7 +793,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 13;</code>
+       * <code>uint32 material_id = 5;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -801,7 +801,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 13;</code>
+       * <code>uint32 material_id = 5;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -813,7 +813,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 material_id = 13;</code>
+       * <code>uint32 material_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -825,7 +825,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
 
       private int MarkSceneId_ ;
       /**
-       * <code>uint32 _mark_scene_id = 3;</code>
+       * <code>uint32 _mark_scene_id = 6;</code>
        * @return The markSceneId.
        */
       @java.lang.Override
@@ -833,7 +833,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return MarkSceneId_;
       }
       /**
-       * <code>uint32 _mark_scene_id = 3;</code>
+       * <code>uint32 _mark_scene_id = 6;</code>
        * @param value The markSceneId to set.
        * @return This builder for chaining.
        */
@@ -845,7 +845,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 _mark_scene_id = 3;</code>
+       * <code>uint32 _mark_scene_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearMarkSceneId() {
@@ -857,7 +857,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 9;</code>
+       * <code>uint32 group_id = 14;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -865,7 +865,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 9;</code>
+       * <code>uint32 group_id = 14;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -877,7 +877,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 group_id = 9;</code>
+       * <code>uint32 group_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -889,7 +889,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
 
       private int MarkMapLayerId_ ;
       /**
-       * <code>uint32 _mark_map_layer_id = 12;</code>
+       * <code>uint32 _mark_map_layer_id = 4;</code>
        * @return The markMapLayerId.
        */
       @java.lang.Override
@@ -897,7 +897,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return MarkMapLayerId_;
       }
       /**
-       * <code>uint32 _mark_map_layer_id = 12;</code>
+       * <code>uint32 _mark_map_layer_id = 4;</code>
        * @param value The markMapLayerId to set.
        * @return This builder for chaining.
        */
@@ -909,7 +909,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 _mark_map_layer_id = 12;</code>
+       * <code>uint32 _mark_map_layer_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMarkMapLayerId() {
@@ -921,7 +921,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
 
       private boolean isActive_ ;
       /**
-       * <code>bool is_active = 14;</code>
+       * <code>bool is_active = 9;</code>
        * @return The isActive.
        */
       @java.lang.Override
@@ -929,7 +929,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return isActive_;
       }
       /**
-       * <code>bool is_active = 14;</code>
+       * <code>bool is_active = 9;</code>
        * @param value The isActive to set.
        * @return This builder for chaining.
        */
@@ -941,7 +941,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool is_active = 14;</code>
+       * <code>bool is_active = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsActive() {
@@ -953,7 +953,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 8;</code>
+       * <code>uint32 config_id = 7;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -961,7 +961,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 8;</code>
+       * <code>uint32 config_id = 7;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -973,7 +973,7 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 config_id = 8;</code>
+       * <code>uint32 config_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -1050,10 +1050,10 @@ public final class TreasureKeyMarkPoint extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_TreasureKeyMarkPoint.proto\032\014Vector.pr" +
       "oto\"\264\001\n\025_TreasureKeyMarkPoint\022\032\n\t_mark_p" +
-      "os\030\017 \001(\0132\007.Vector\022\023\n\013material_id\030\r \001(\r\022\026" +
-      "\n\016_mark_scene_id\030\003 \001(\r\022\020\n\010group_id\030\t \001(\r" +
-      "\022\032\n\022_mark_map_layer_id\030\014 \001(\r\022\021\n\tis_activ" +
-      "e\030\016 \001(\010\022\021\n\tconfig_id\030\010 \001(\rB\033\n\031emu.grassc" +
+      "os\030\013 \001(\0132\007.Vector\022\023\n\013material_id\030\005 \001(\r\022\026" +
+      "\n\016_mark_scene_id\030\006 \001(\r\022\020\n\010group_id\030\016 \001(\r" +
+      "\022\032\n\022_mark_map_layer_id\030\004 \001(\r\022\021\n\tis_activ" +
+      "e\030\t \001(\010\022\021\n\tconfig_id\030\007 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

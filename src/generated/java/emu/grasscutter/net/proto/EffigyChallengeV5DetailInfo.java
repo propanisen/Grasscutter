@@ -31,31 +31,31 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN> 
         getLevelInfoListList();
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN getLevelInfoList(int index);
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCNOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCNOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>bool MBDHOOMBAMG = 13;</code>
+     * <code>bool MBDHOOMBAMG = 1;</code>
      * @return The mBDHOOMBAMG.
      */
     boolean getMBDHOOMBAMG();
@@ -103,18 +103,18 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.EffigyChallengeV5DetailInfo._EffigyChallengeV5DetailInfo.class, emu.grasscutter.net.proto.EffigyChallengeV5DetailInfo._EffigyChallengeV5DetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 15;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN> levelInfoList_;
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCNOrBuilder> 
@@ -122,21 +122,21 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
       return levelInfoList_;
     }
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+     * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCNOrBuilder getLevelInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
       return levelInfoList_.get(index);
     }
 
-    public static final int MBDHOOMBAMG_FIELD_NUMBER = 13;
+    public static final int MBDHOOMBAMG_FIELD_NUMBER = 1;
     private boolean mBDHOOMBAMG_ = false;
     /**
-     * <code>bool MBDHOOMBAMG = 13;</code>
+     * <code>bool MBDHOOMBAMG = 1;</code>
      * @return The mBDHOOMBAMG.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (mBDHOOMBAMG_ != false) {
-        output.writeBool(13, mBDHOOMBAMG_);
+        output.writeBool(1, mBDHOOMBAMG_);
       }
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(15, levelInfoList_.get(i));
+        output.writeMessage(8, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +181,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
       int size = 0;
       if (mBDHOOMBAMG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, mBDHOOMBAMG_);
+          .computeBoolSize(1, mBDHOOMBAMG_);
       }
 
           {
@@ -493,12 +493,12 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 8: {
                 mBDHOOMBAMG_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
-              case 122: {
+              } // case 8
+              case 66: {
                 emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.parser(),
@@ -510,7 +510,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +541,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN, emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder, emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCNOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -551,7 +551,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -561,7 +561,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -571,7 +571,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN value) {
@@ -586,7 +586,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder builderForValue) {
@@ -600,7 +600,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN value) {
         if (levelInfoListBuilder_ == null) {
@@ -614,7 +614,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN value) {
@@ -629,7 +629,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder builderForValue) {
@@ -643,7 +643,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder builderForValue) {
@@ -657,7 +657,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN> values) {
@@ -672,7 +672,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -685,7 +685,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -698,14 +698,14 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCNOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -715,7 +715,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCNOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -726,14 +726,14 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.getDefaultInstance());
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder addLevelInfoListBuilder(
           int index) {
@@ -741,7 +741,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.getDefaultInstance());
       }
       /**
-       * <code>repeated .GAALHKEALCN level_info_list = 15;</code>
+       * <code>repeated .GAALHKEALCN level_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN.Builder> 
            getLevelInfoListBuilderList() {
@@ -764,7 +764,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
 
       private boolean mBDHOOMBAMG_ ;
       /**
-       * <code>bool MBDHOOMBAMG = 13;</code>
+       * <code>bool MBDHOOMBAMG = 1;</code>
        * @return The mBDHOOMBAMG.
        */
       @java.lang.Override
@@ -772,7 +772,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return mBDHOOMBAMG_;
       }
       /**
-       * <code>bool MBDHOOMBAMG = 13;</code>
+       * <code>bool MBDHOOMBAMG = 1;</code>
        * @param value The mBDHOOMBAMG to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool MBDHOOMBAMG = 13;</code>
+       * <code>bool MBDHOOMBAMG = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearMBDHOOMBAMG() {
@@ -861,8 +861,8 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\"_EffigyChallengeV5DetailInfo.proto\032\021GA" +
       "ALHKEALCN.proto\"Z\n\034_EffigyChallengeV5Det" +
-      "ailInfo\022%\n\017level_info_list\030\017 \003(\0132\014.GAALH" +
-      "KEALCN\022\023\n\013MBDHOOMBAMG\030\r \001(\010B\033\n\031emu.grass" +
+      "ailInfo\022%\n\017level_info_list\030\010 \003(\0132\014.GAALH" +
+      "KEALCN\022\023\n\013MBDHOOMBAMG\030\001 \001(\010B\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

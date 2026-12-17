@@ -3,5 +3,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message GOHGOEGPIAC {
-  map<uint32, uint32> OCLELJGDKOL = 3;
+  map<uint32, uint32> OCLELJGDKOL = 10;
 }

@@ -31,17 +31,17 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 area_id_list = 4;</code>
+     * <code>repeated uint32 area_id_list = 12;</code>
      * @return A list containing the areaIdList.
      */
     java.util.List<java.lang.Integer> getAreaIdListList();
     /**
-     * <code>repeated uint32 area_id_list = 4;</code>
+     * <code>repeated uint32 area_id_list = 12;</code>
      * @return The count of areaIdList.
      */
     int getAreaIdListCount();
     /**
-     * <code>repeated uint32 area_id_list = 4;</code>
+     * <code>repeated uint32 area_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The areaIdList at the given index.
      */
@@ -90,12 +90,12 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.GetAreaExplorePointReqOuterClass.GetAreaExplorePointReq.class, emu.grasscutter.net.proto.GetAreaExplorePointReqOuterClass.GetAreaExplorePointReq.Builder.class);
     }
 
-    public static final int AREA_ID_LIST_FIELD_NUMBER = 4;
+    public static final int AREA_ID_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList areaIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 area_id_list = 4;</code>
+     * <code>repeated uint32 area_id_list = 12;</code>
      * @return A list containing the areaIdList.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
       return areaIdList_;
     }
     /**
-     * <code>repeated uint32 area_id_list = 4;</code>
+     * <code>repeated uint32 area_id_list = 12;</code>
      * @return The count of areaIdList.
      */
     public int getAreaIdListCount() {
       return areaIdList_.size();
     }
     /**
-     * <code>repeated uint32 area_id_list = 4;</code>
+     * <code>repeated uint32 area_id_list = 12;</code>
      * @param index The index of the element to return.
      * @return The areaIdList at the given index.
      */
@@ -136,7 +136,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
                         throws java.io.IOException {
       getSerializedSize();
       if (getAreaIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(areaIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < areaIdList_.size(); i++) {
@@ -419,13 +419,13 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 96: {
                 int v = input.readUInt32();
                 ensureAreaIdListIsMutable();
                 areaIdList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 96
+              case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAreaIdListIsMutable();
@@ -434,7 +434,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +460,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 area_id_list = 4;</code>
+       * <code>repeated uint32 area_id_list = 12;</code>
        * @return A list containing the areaIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +469,14 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
         return areaIdList_;
       }
       /**
-       * <code>repeated uint32 area_id_list = 4;</code>
+       * <code>repeated uint32 area_id_list = 12;</code>
        * @return The count of areaIdList.
        */
       public int getAreaIdListCount() {
         return areaIdList_.size();
       }
       /**
-       * <code>repeated uint32 area_id_list = 4;</code>
+       * <code>repeated uint32 area_id_list = 12;</code>
        * @param index The index of the element to return.
        * @return The areaIdList at the given index.
        */
@@ -484,7 +484,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
         return areaIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 area_id_list = 4;</code>
+       * <code>repeated uint32 area_id_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The areaIdList to set.
        * @return This builder for chaining.
@@ -499,7 +499,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 area_id_list = 4;</code>
+       * <code>repeated uint32 area_id_list = 12;</code>
        * @param value The areaIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 area_id_list = 4;</code>
+       * <code>repeated uint32 area_id_list = 12;</code>
        * @param values The areaIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 area_id_list = 4;</code>
+       * <code>repeated uint32 area_id_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaIdList() {
@@ -602,7 +602,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034GetAreaExplorePointReq.proto\".\n\026GetAre" +
-      "aExplorePointReq\022\024\n\014area_id_list\030\004 \003(\rB\033" +
+      "aExplorePointReq\022\024\n\014area_id_list\030\014 \003(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

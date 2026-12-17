@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message GetAllMailNotify {
-  bool is_collected = 1;
+  bool is_collected = 8;
 }

@@ -31,7 +31,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 bought_num = 15;</code>
+     * <code>uint32 bought_num = 10;</code>
      * @return The boughtNum.
      */
     int getBoughtNum();
@@ -54,58 +54,58 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getMEODDILKAAD(int index);
 
     /**
-     * <code>.ItemParam goods_item = 13;</code>
+     * <code>.ItemParam goods_item = 9;</code>
      * @return Whether the goodsItem field is set.
      */
     boolean hasGoodsItem();
     /**
-     * <code>.ItemParam goods_item = 13;</code>
+     * <code>.ItemParam goods_item = 9;</code>
      * @return The goodsItem.
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getGoodsItem();
     /**
-     * <code>.ItemParam goods_item = 13;</code>
+     * <code>.ItemParam goods_item = 9;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getGoodsItemOrBuilder();
 
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getCostItemListList();
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getCostItemList(int index);
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     int getCostItemListCount();
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getCostItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getCostItemListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 goods_id = 1;</code>
+     * <code>uint32 goods_id = 3;</code>
      * @return The goodsId.
      */
     int getGoodsId();
 
     /**
-     * <code>uint32 min_level = 4;</code>
+     * <code>uint32 min_level = 2;</code>
      * @return The minLevel.
      */
     int getMinLevel();
 
     /**
-     * <code>uint32 max_level = 12;</code>
+     * <code>uint32 max_level = 5;</code>
      * @return The maxLevel.
      */
     int getMaxLevel();
@@ -117,43 +117,43 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getELPGDNACFOA();
 
     /**
-     * <code>uint32 next_refresh_time = 3;</code>
+     * <code>uint32 next_refresh_time = 15;</code>
      * @return The nextRefreshTime.
      */
     int getNextRefreshTime();
 
     /**
-     * <code>uint32 end_time = 6;</code>
+     * <code>uint32 end_time = 11;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>uint32 mcoin = 20002;</code>
+     * <code>uint32 mcoin = 6;</code>
      * @return The mcoin.
      */
     int getMcoin();
 
     /**
-     * <code>uint32 hcoin = 2;</code>
+     * <code>uint32 hcoin = 8;</code>
      * @return The hcoin.
      */
     int getHcoin();
 
     /**
-     * <code>uint32 buy_limit = 11;</code>
+     * <code>uint32 buy_limit = 4;</code>
      * @return The buyLimit.
      */
     int getBuyLimit();
 
     /**
-     * <code>uint32 scoin = 20004;</code>
+     * <code>uint32 scoin = 7;</code>
      * @return The scoin.
      */
     int getScoin();
 
     /**
-     * <code>uint32 begin_time = 7;</code>
+     * <code>uint32 begin_time = 13;</code>
      * @return The beginTime.
      */
     int getBeginTime();
@@ -165,7 +165,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getHBFOJABHIND();
 
     /**
-     * <code>uint32 discount_begin_time = 984;</code>
+     * <code>uint32 discount_begin_time = 1611;</code>
      * @return The discountBeginTime.
      */
     int getDiscountBeginTime();
@@ -177,7 +177,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getAJCBLGEDLFK();
 
     /**
-     * <code>uint32 single_limit = 1983;</code>
+     * <code>uint32 single_limit = 14;</code>
      * @return The singleLimit.
      */
     int getSingleLimit();
@@ -235,25 +235,25 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getEKBHAAKJINF();
 
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> 
         getKAGKMENGAFHList();
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH getKAGKMENGAFH(int index);
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     int getKAGKMENGAFHCount();
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> 
         getKAGKMENGAFHOrBuilderList();
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder getKAGKMENGAFHOrBuilder(
         int index);
@@ -265,7 +265,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     boolean getMBMIKDBJNAN();
 
     /**
-     * <code>uint32 discount_end_time = 478;</code>
+     * <code>uint32 discount_end_time = 420;</code>
      * @return The discountEndTime.
      */
     int getDiscountEndTime();
@@ -324,10 +324,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     private int bitField0_;
-    public static final int BOUGHT_NUM_FIELD_NUMBER = 15;
+    public static final int BOUGHT_NUM_FIELD_NUMBER = 10;
     private int boughtNum_ = 0;
     /**
-     * <code>uint32 bought_num = 15;</code>
+     * <code>uint32 bought_num = 10;</code>
      * @return The boughtNum.
      */
     @java.lang.Override
@@ -365,10 +365,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int mEODDILKAADMemoizedSerializedSize = -1;
 
-    public static final int GOODS_ITEM_FIELD_NUMBER = 13;
+    public static final int GOODS_ITEM_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam goodsItem_;
     /**
-     * <code>.ItemParam goods_item = 13;</code>
+     * <code>.ItemParam goods_item = 9;</code>
      * @return Whether the goodsItem field is set.
      */
     @java.lang.Override
@@ -376,7 +376,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ItemParam goods_item = 13;</code>
+     * <code>.ItemParam goods_item = 9;</code>
      * @return The goodsItem.
      */
     @java.lang.Override
@@ -384,25 +384,25 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return goodsItem_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : goodsItem_;
     }
     /**
-     * <code>.ItemParam goods_item = 13;</code>
+     * <code>.ItemParam goods_item = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getGoodsItemOrBuilder() {
       return goodsItem_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : goodsItem_;
     }
 
-    public static final int COST_ITEM_LIST_FIELD_NUMBER = 5;
+    public static final int COST_ITEM_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_;
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getCostItemListList() {
       return costItemList_;
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -410,21 +410,21 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return costItemList_;
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     @java.lang.Override
     public int getCostItemListCount() {
       return costItemList_.size();
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getCostItemList(int index) {
       return costItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam cost_item_list = 5;</code>
+     * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getCostItemListOrBuilder(
@@ -432,10 +432,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return costItemList_.get(index);
     }
 
-    public static final int GOODS_ID_FIELD_NUMBER = 1;
+    public static final int GOODS_ID_FIELD_NUMBER = 3;
     private int goodsId_ = 0;
     /**
-     * <code>uint32 goods_id = 1;</code>
+     * <code>uint32 goods_id = 3;</code>
      * @return The goodsId.
      */
     @java.lang.Override
@@ -443,10 +443,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return goodsId_;
     }
 
-    public static final int MIN_LEVEL_FIELD_NUMBER = 4;
+    public static final int MIN_LEVEL_FIELD_NUMBER = 2;
     private int minLevel_ = 0;
     /**
-     * <code>uint32 min_level = 4;</code>
+     * <code>uint32 min_level = 2;</code>
      * @return The minLevel.
      */
     @java.lang.Override
@@ -454,10 +454,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return minLevel_;
     }
 
-    public static final int MAX_LEVEL_FIELD_NUMBER = 12;
+    public static final int MAX_LEVEL_FIELD_NUMBER = 5;
     private int maxLevel_ = 0;
     /**
-     * <code>uint32 max_level = 12;</code>
+     * <code>uint32 max_level = 5;</code>
      * @return The maxLevel.
      */
     @java.lang.Override
@@ -476,10 +476,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return eLPGDNACFOA_;
     }
 
-    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 3;
+    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 15;
     private int nextRefreshTime_ = 0;
     /**
-     * <code>uint32 next_refresh_time = 3;</code>
+     * <code>uint32 next_refresh_time = 15;</code>
      * @return The nextRefreshTime.
      */
     @java.lang.Override
@@ -487,10 +487,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return nextRefreshTime_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 6;
+    public static final int END_TIME_FIELD_NUMBER = 11;
     private int endTime_ = 0;
     /**
-     * <code>uint32 end_time = 6;</code>
+     * <code>uint32 end_time = 11;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -498,10 +498,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return endTime_;
     }
 
-    public static final int MCOIN_FIELD_NUMBER = 20002;
+    public static final int MCOIN_FIELD_NUMBER = 6;
     private int mcoin_ = 0;
     /**
-     * <code>uint32 mcoin = 20002;</code>
+     * <code>uint32 mcoin = 6;</code>
      * @return The mcoin.
      */
     @java.lang.Override
@@ -509,10 +509,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return mcoin_;
     }
 
-    public static final int HCOIN_FIELD_NUMBER = 2;
+    public static final int HCOIN_FIELD_NUMBER = 8;
     private int hcoin_ = 0;
     /**
-     * <code>uint32 hcoin = 2;</code>
+     * <code>uint32 hcoin = 8;</code>
      * @return The hcoin.
      */
     @java.lang.Override
@@ -520,10 +520,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return hcoin_;
     }
 
-    public static final int BUY_LIMIT_FIELD_NUMBER = 11;
+    public static final int BUY_LIMIT_FIELD_NUMBER = 4;
     private int buyLimit_ = 0;
     /**
-     * <code>uint32 buy_limit = 11;</code>
+     * <code>uint32 buy_limit = 4;</code>
      * @return The buyLimit.
      */
     @java.lang.Override
@@ -531,10 +531,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return buyLimit_;
     }
 
-    public static final int SCOIN_FIELD_NUMBER = 20004;
+    public static final int SCOIN_FIELD_NUMBER = 7;
     private int scoin_ = 0;
     /**
-     * <code>uint32 scoin = 20004;</code>
+     * <code>uint32 scoin = 7;</code>
      * @return The scoin.
      */
     @java.lang.Override
@@ -542,10 +542,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return scoin_;
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 7;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 13;
     private int beginTime_ = 0;
     /**
-     * <code>uint32 begin_time = 7;</code>
+     * <code>uint32 begin_time = 13;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -564,10 +564,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return hBFOJABHIND_;
     }
 
-    public static final int DISCOUNT_BEGIN_TIME_FIELD_NUMBER = 984;
+    public static final int DISCOUNT_BEGIN_TIME_FIELD_NUMBER = 1611;
     private int discountBeginTime_ = 0;
     /**
-     * <code>uint32 discount_begin_time = 984;</code>
+     * <code>uint32 discount_begin_time = 1611;</code>
      * @return The discountBeginTime.
      */
     @java.lang.Override
@@ -586,10 +586,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return aJCBLGEDLFK_;
     }
 
-    public static final int SINGLE_LIMIT_FIELD_NUMBER = 1983;
+    public static final int SINGLE_LIMIT_FIELD_NUMBER = 14;
     private int singleLimit_ = 0;
     /**
-     * <code>uint32 single_limit = 1983;</code>
+     * <code>uint32 single_limit = 14;</code>
      * @return The singleLimit.
      */
     @java.lang.Override
@@ -690,18 +690,18 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return eKBHAAKJINF_;
     }
 
-    public static final int KAGKMENGAFH_FIELD_NUMBER = 1055;
+    public static final int KAGKMENGAFH_FIELD_NUMBER = 1131;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> kAGKMENGAFH_;
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> getKAGKMENGAFHList() {
       return kAGKMENGAFH_;
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> 
@@ -709,21 +709,21 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return kAGKMENGAFH_;
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     @java.lang.Override
     public int getKAGKMENGAFHCount() {
       return kAGKMENGAFH_.size();
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH getKAGKMENGAFH(int index) {
       return kAGKMENGAFH_.get(index);
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder getKAGKMENGAFHOrBuilder(
@@ -742,10 +742,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return mBMIKDBJNAN_;
     }
 
-    public static final int DISCOUNT_END_TIME_FIELD_NUMBER = 478;
+    public static final int DISCOUNT_END_TIME_FIELD_NUMBER = 420;
     private int discountEndTime_ = 0;
     /**
-     * <code>uint32 discount_end_time = 478;</code>
+     * <code>uint32 discount_end_time = 420;</code>
      * @return The discountEndTime.
      */
     @java.lang.Override
@@ -779,50 +779,56 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (goodsId_ != 0) {
-        output.writeUInt32(1, goodsId_);
-      }
-      if (hcoin_ != 0) {
-        output.writeUInt32(2, hcoin_);
-      }
-      if (nextRefreshTime_ != 0) {
-        output.writeUInt32(3, nextRefreshTime_);
+      for (int i = 0; i < costItemList_.size(); i++) {
+        output.writeMessage(1, costItemList_.get(i));
       }
       if (minLevel_ != 0) {
-        output.writeUInt32(4, minLevel_);
+        output.writeUInt32(2, minLevel_);
       }
-      for (int i = 0; i < costItemList_.size(); i++) {
-        output.writeMessage(5, costItemList_.get(i));
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(6, endTime_);
-      }
-      if (beginTime_ != 0) {
-        output.writeUInt32(7, beginTime_);
+      if (goodsId_ != 0) {
+        output.writeUInt32(3, goodsId_);
       }
       if (buyLimit_ != 0) {
-        output.writeUInt32(11, buyLimit_);
+        output.writeUInt32(4, buyLimit_);
       }
       if (maxLevel_ != 0) {
-        output.writeUInt32(12, maxLevel_);
+        output.writeUInt32(5, maxLevel_);
+      }
+      if (mcoin_ != 0) {
+        output.writeUInt32(6, mcoin_);
+      }
+      if (scoin_ != 0) {
+        output.writeUInt32(7, scoin_);
+      }
+      if (hcoin_ != 0) {
+        output.writeUInt32(8, hcoin_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getGoodsItem());
+        output.writeMessage(9, getGoodsItem());
       }
       if (boughtNum_ != 0) {
-        output.writeUInt32(15, boughtNum_);
+        output.writeUInt32(10, boughtNum_);
       }
-      if (discountEndTime_ != 0) {
-        output.writeUInt32(478, discountEndTime_);
+      if (endTime_ != 0) {
+        output.writeUInt32(11, endTime_);
       }
-      if (discountBeginTime_ != 0) {
-        output.writeUInt32(984, discountBeginTime_);
-      }
-      for (int i = 0; i < kAGKMENGAFH_.size(); i++) {
-        output.writeMessage(1055, kAGKMENGAFH_.get(i));
+      if (beginTime_ != 0) {
+        output.writeUInt32(13, beginTime_);
       }
       if (singleLimit_ != 0) {
-        output.writeUInt32(1983, singleLimit_);
+        output.writeUInt32(14, singleLimit_);
+      }
+      if (nextRefreshTime_ != 0) {
+        output.writeUInt32(15, nextRefreshTime_);
+      }
+      if (discountEndTime_ != 0) {
+        output.writeUInt32(420, discountEndTime_);
+      }
+      for (int i = 0; i < kAGKMENGAFH_.size(); i++) {
+        output.writeMessage(1131, kAGKMENGAFH_.get(i));
+      }
+      if (discountBeginTime_ != 0) {
+        output.writeUInt32(1611, discountBeginTime_);
       }
       if (getMEODDILKAADList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -833,12 +839,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       }
       if (eLPGDNACFOA_ != 0) {
         output.writeUInt32(20001, eLPGDNACFOA_);
-      }
-      if (mcoin_ != 0) {
-        output.writeUInt32(20002, mcoin_);
-      }
-      if (scoin_ != 0) {
-        output.writeUInt32(20004, scoin_);
       }
       if (hBFOJABHIND_ != 0) {
         output.writeUInt32(20005, hBFOJABHIND_);
@@ -879,22 +879,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (goodsId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, goodsId_);
-      }
-      if (hcoin_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, hcoin_);
-      }
-      if (nextRefreshTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, nextRefreshTime_);
-      }
-      if (minLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, minLevel_);
-      }
 
           {
             final int count = costItemList_.size();
@@ -904,37 +888,61 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
             }
             size += 1 * count;
           }
-      if (endTime_ != 0) {
+      if (minLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, endTime_);
+          .computeUInt32Size(2, minLevel_);
       }
-      if (beginTime_ != 0) {
+      if (goodsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, beginTime_);
+          .computeUInt32Size(3, goodsId_);
       }
       if (buyLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, buyLimit_);
+          .computeUInt32Size(4, buyLimit_);
       }
       if (maxLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, maxLevel_);
+          .computeUInt32Size(5, maxLevel_);
+      }
+      if (mcoin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, mcoin_);
+      }
+      if (scoin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, scoin_);
+      }
+      if (hcoin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, hcoin_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getGoodsItem());
+          .computeMessageSize(9, getGoodsItem());
       }
       if (boughtNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, boughtNum_);
+          .computeUInt32Size(10, boughtNum_);
+      }
+      if (endTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, endTime_);
+      }
+      if (beginTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, beginTime_);
+      }
+      if (singleLimit_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, singleLimit_);
+      }
+      if (nextRefreshTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, nextRefreshTime_);
       }
       if (discountEndTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(478, discountEndTime_);
-      }
-      if (discountBeginTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(984, discountBeginTime_);
+          .computeUInt32Size(420, discountEndTime_);
       }
 
           {
@@ -945,9 +953,9 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
             }
             size += 2 * count;
           }
-      if (singleLimit_ != 0) {
+      if (discountBeginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1983, singleLimit_);
+          .computeUInt32Size(1611, discountBeginTime_);
       }
       {
         int dataSize = 0;
@@ -966,14 +974,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (eLPGDNACFOA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20001, eLPGDNACFOA_);
-      }
-      if (mcoin_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, mcoin_);
-      }
-      if (scoin_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, scoin_);
       }
       if (hBFOJABHIND_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1711,27 +1711,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 8: {
-                goodsId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 16: {
-                hcoin_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 16
-              case 24: {
-                nextRefreshTime_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 24
-              case 32: {
-                minLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 32
-              case 42: {
+              case 10: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -1743,50 +1723,80 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                   costItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 48: {
-                endTime_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+              } // case 10
+              case 16: {
+                minLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 48
-              case 56: {
-                beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+              } // case 16
+              case 24: {
+                goodsId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 56
-              case 88: {
+              } // case 24
+              case 32: {
                 buyLimit_ = input.readUInt32();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 88
-              case 96: {
+              } // case 32
+              case 40: {
                 maxLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 96
-              case 106: {
+              } // case 40
+              case 48: {
+                mcoin_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 48
+              case 56: {
+                scoin_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 56
+              case 64: {
+                hcoin_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 64
+              case 74: {
                 input.readMessage(
                     internalGetGoodsItemFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 106
-              case 120: {
+              } // case 74
+              case 80: {
                 boughtNum_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
+              } // case 80
+              case 88: {
+                endTime_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 88
+              case 104: {
+                beginTime_ = input.readUInt32();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 104
+              case 112: {
+                singleLimit_ = input.readUInt32();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 112
+              case 120: {
+                nextRefreshTime_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
               } // case 120
-              case 3824: {
+              case 3360: {
                 discountEndTime_ = input.readUInt32();
                 bitField0_ |= 0x04000000;
                 break;
-              } // case 3824
-              case 7872: {
-                discountBeginTime_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 7872
-              case 8442: {
+              } // case 3360
+              case 9050: {
                 emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.parser(),
@@ -1798,12 +1808,12 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                   kAGKMENGAFHBuilder_.addMessage(m);
                 }
                 break;
-              } // case 8442
-              case 15864: {
-                singleLimit_ = input.readUInt32();
-                bitField0_ |= 0x00040000;
+              } // case 9050
+              case 12888: {
+                discountBeginTime_ = input.readUInt32();
+                bitField0_ |= 0x00010000;
                 break;
-              } // case 15864
+              } // case 12888
               case 160000: {
                 int v = input.readUInt32();
                 ensureMEODDILKAADIsMutable();
@@ -1825,16 +1835,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000080;
                 break;
               } // case 160008
-              case 160016: {
-                mcoin_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 160016
-              case 160032: {
-                scoin_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 160032
               case 160040: {
                 hBFOJABHIND_ = input.readUInt32();
                 bitField0_ |= 0x00008000;
@@ -1921,7 +1921,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int boughtNum_ ;
       /**
-       * <code>uint32 bought_num = 15;</code>
+       * <code>uint32 bought_num = 10;</code>
        * @return The boughtNum.
        */
       @java.lang.Override
@@ -1929,7 +1929,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return boughtNum_;
       }
       /**
-       * <code>uint32 bought_num = 15;</code>
+       * <code>uint32 bought_num = 10;</code>
        * @param value The boughtNum to set.
        * @return This builder for chaining.
        */
@@ -1941,7 +1941,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 bought_num = 15;</code>
+       * <code>uint32 bought_num = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearBoughtNum() {
@@ -2039,14 +2039,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> goodsItemBuilder_;
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        * @return Whether the goodsItem field is set.
        */
       public boolean hasGoodsItem() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        * @return The goodsItem.
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getGoodsItem() {
@@ -2057,7 +2057,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        */
       public Builder setGoodsItem(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (goodsItemBuilder_ == null) {
@@ -2071,7 +2071,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        */
       public Builder setGoodsItem(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2085,7 +2085,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        */
       public Builder mergeGoodsItem(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (goodsItemBuilder_ == null) {
@@ -2106,7 +2106,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        */
       public Builder clearGoodsItem() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -2119,7 +2119,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getGoodsItemBuilder() {
         bitField0_ |= 0x00000004;
@@ -2127,7 +2127,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return internalGetGoodsItemFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getGoodsItemOrBuilder() {
         if (goodsItemBuilder_ != null) {
@@ -2138,7 +2138,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>.ItemParam goods_item = 13;</code>
+       * <code>.ItemParam goods_item = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -2167,7 +2167,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> costItemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getCostItemListList() {
         if (costItemListBuilder_ == null) {
@@ -2177,7 +2177,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public int getCostItemListCount() {
         if (costItemListBuilder_ == null) {
@@ -2187,7 +2187,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getCostItemList(int index) {
         if (costItemListBuilder_ == null) {
@@ -2197,7 +2197,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder setCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -2212,7 +2212,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder setCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2226,7 +2226,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder addCostItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (costItemListBuilder_ == null) {
@@ -2240,7 +2240,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder addCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -2255,7 +2255,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder addCostItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2269,7 +2269,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder addCostItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -2283,7 +2283,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder addAllCostItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -2298,7 +2298,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder clearCostItemList() {
         if (costItemListBuilder_ == null) {
@@ -2311,7 +2311,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public Builder removeCostItemList(int index) {
         if (costItemListBuilder_ == null) {
@@ -2324,14 +2324,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getCostItemListBuilder(
           int index) {
         return internalGetCostItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getCostItemListOrBuilder(
           int index) {
@@ -2341,7 +2341,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getCostItemListOrBuilderList() {
@@ -2352,14 +2352,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addCostItemListBuilder() {
         return internalGetCostItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addCostItemListBuilder(
           int index) {
@@ -2367,7 +2367,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam cost_item_list = 5;</code>
+       * <code>repeated .ItemParam cost_item_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getCostItemListBuilderList() {
@@ -2390,7 +2390,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int goodsId_ ;
       /**
-       * <code>uint32 goods_id = 1;</code>
+       * <code>uint32 goods_id = 3;</code>
        * @return The goodsId.
        */
       @java.lang.Override
@@ -2398,7 +2398,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return goodsId_;
       }
       /**
-       * <code>uint32 goods_id = 1;</code>
+       * <code>uint32 goods_id = 3;</code>
        * @param value The goodsId to set.
        * @return This builder for chaining.
        */
@@ -2410,7 +2410,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 goods_id = 1;</code>
+       * <code>uint32 goods_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearGoodsId() {
@@ -2422,7 +2422,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int minLevel_ ;
       /**
-       * <code>uint32 min_level = 4;</code>
+       * <code>uint32 min_level = 2;</code>
        * @return The minLevel.
        */
       @java.lang.Override
@@ -2430,7 +2430,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return minLevel_;
       }
       /**
-       * <code>uint32 min_level = 4;</code>
+       * <code>uint32 min_level = 2;</code>
        * @param value The minLevel to set.
        * @return This builder for chaining.
        */
@@ -2442,7 +2442,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 min_level = 4;</code>
+       * <code>uint32 min_level = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMinLevel() {
@@ -2454,7 +2454,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int maxLevel_ ;
       /**
-       * <code>uint32 max_level = 12;</code>
+       * <code>uint32 max_level = 5;</code>
        * @return The maxLevel.
        */
       @java.lang.Override
@@ -2462,7 +2462,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return maxLevel_;
       }
       /**
-       * <code>uint32 max_level = 12;</code>
+       * <code>uint32 max_level = 5;</code>
        * @param value The maxLevel to set.
        * @return This builder for chaining.
        */
@@ -2474,7 +2474,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 max_level = 12;</code>
+       * <code>uint32 max_level = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxLevel() {
@@ -2518,7 +2518,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int nextRefreshTime_ ;
       /**
-       * <code>uint32 next_refresh_time = 3;</code>
+       * <code>uint32 next_refresh_time = 15;</code>
        * @return The nextRefreshTime.
        */
       @java.lang.Override
@@ -2526,7 +2526,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return nextRefreshTime_;
       }
       /**
-       * <code>uint32 next_refresh_time = 3;</code>
+       * <code>uint32 next_refresh_time = 15;</code>
        * @param value The nextRefreshTime to set.
        * @return This builder for chaining.
        */
@@ -2538,7 +2538,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 next_refresh_time = 3;</code>
+       * <code>uint32 next_refresh_time = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
@@ -2550,7 +2550,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 6;</code>
+       * <code>uint32 end_time = 11;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -2558,7 +2558,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 6;</code>
+       * <code>uint32 end_time = 11;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -2570,7 +2570,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 end_time = 6;</code>
+       * <code>uint32 end_time = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -2582,7 +2582,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int mcoin_ ;
       /**
-       * <code>uint32 mcoin = 20002;</code>
+       * <code>uint32 mcoin = 6;</code>
        * @return The mcoin.
        */
       @java.lang.Override
@@ -2590,7 +2590,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return mcoin_;
       }
       /**
-       * <code>uint32 mcoin = 20002;</code>
+       * <code>uint32 mcoin = 6;</code>
        * @param value The mcoin to set.
        * @return This builder for chaining.
        */
@@ -2602,7 +2602,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 mcoin = 20002;</code>
+       * <code>uint32 mcoin = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearMcoin() {
@@ -2614,7 +2614,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int hcoin_ ;
       /**
-       * <code>uint32 hcoin = 2;</code>
+       * <code>uint32 hcoin = 8;</code>
        * @return The hcoin.
        */
       @java.lang.Override
@@ -2622,7 +2622,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return hcoin_;
       }
       /**
-       * <code>uint32 hcoin = 2;</code>
+       * <code>uint32 hcoin = 8;</code>
        * @param value The hcoin to set.
        * @return This builder for chaining.
        */
@@ -2634,7 +2634,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 hcoin = 2;</code>
+       * <code>uint32 hcoin = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearHcoin() {
@@ -2646,7 +2646,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int buyLimit_ ;
       /**
-       * <code>uint32 buy_limit = 11;</code>
+       * <code>uint32 buy_limit = 4;</code>
        * @return The buyLimit.
        */
       @java.lang.Override
@@ -2654,7 +2654,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return buyLimit_;
       }
       /**
-       * <code>uint32 buy_limit = 11;</code>
+       * <code>uint32 buy_limit = 4;</code>
        * @param value The buyLimit to set.
        * @return This builder for chaining.
        */
@@ -2666,7 +2666,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 buy_limit = 11;</code>
+       * <code>uint32 buy_limit = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearBuyLimit() {
@@ -2678,7 +2678,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int scoin_ ;
       /**
-       * <code>uint32 scoin = 20004;</code>
+       * <code>uint32 scoin = 7;</code>
        * @return The scoin.
        */
       @java.lang.Override
@@ -2686,7 +2686,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return scoin_;
       }
       /**
-       * <code>uint32 scoin = 20004;</code>
+       * <code>uint32 scoin = 7;</code>
        * @param value The scoin to set.
        * @return This builder for chaining.
        */
@@ -2698,7 +2698,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 scoin = 20004;</code>
+       * <code>uint32 scoin = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearScoin() {
@@ -2710,7 +2710,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 7;</code>
+       * <code>uint32 begin_time = 13;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -2718,7 +2718,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 7;</code>
+       * <code>uint32 begin_time = 13;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -2730,7 +2730,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 begin_time = 7;</code>
+       * <code>uint32 begin_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -2774,7 +2774,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int discountBeginTime_ ;
       /**
-       * <code>uint32 discount_begin_time = 984;</code>
+       * <code>uint32 discount_begin_time = 1611;</code>
        * @return The discountBeginTime.
        */
       @java.lang.Override
@@ -2782,7 +2782,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return discountBeginTime_;
       }
       /**
-       * <code>uint32 discount_begin_time = 984;</code>
+       * <code>uint32 discount_begin_time = 1611;</code>
        * @param value The discountBeginTime to set.
        * @return This builder for chaining.
        */
@@ -2794,7 +2794,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 discount_begin_time = 984;</code>
+       * <code>uint32 discount_begin_time = 1611;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiscountBeginTime() {
@@ -2838,7 +2838,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int singleLimit_ ;
       /**
-       * <code>uint32 single_limit = 1983;</code>
+       * <code>uint32 single_limit = 14;</code>
        * @return The singleLimit.
        */
       @java.lang.Override
@@ -2846,7 +2846,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return singleLimit_;
       }
       /**
-       * <code>uint32 single_limit = 1983;</code>
+       * <code>uint32 single_limit = 14;</code>
        * @param value The singleLimit to set.
        * @return This builder for chaining.
        */
@@ -2858,7 +2858,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 single_limit = 1983;</code>
+       * <code>uint32 single_limit = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSingleLimit() {
@@ -3145,7 +3145,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
           emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> kAGKMENGAFHBuilder_;
 
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> getKAGKMENGAFHList() {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3155,7 +3155,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public int getKAGKMENGAFHCount() {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3165,7 +3165,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH getKAGKMENGAFH(int index) {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3175,7 +3175,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder setKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH value) {
@@ -3190,7 +3190,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder setKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder builderForValue) {
@@ -3204,7 +3204,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder addKAGKMENGAFH(emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH value) {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3218,7 +3218,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder addKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH value) {
@@ -3233,7 +3233,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder addKAGKMENGAFH(
           emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder builderForValue) {
@@ -3247,7 +3247,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder addKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder builderForValue) {
@@ -3261,7 +3261,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder addAllKAGKMENGAFH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> values) {
@@ -3276,7 +3276,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder clearKAGKMENGAFH() {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3289,7 +3289,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public Builder removeKAGKMENGAFH(int index) {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3302,14 +3302,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder getKAGKMENGAFHBuilder(
           int index) {
         return internalGetKAGKMENGAFHFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder getKAGKMENGAFHOrBuilder(
           int index) {
@@ -3319,7 +3319,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> 
            getKAGKMENGAFHOrBuilderList() {
@@ -3330,14 +3330,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder addKAGKMENGAFHBuilder() {
         return internalGetKAGKMENGAFHFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.getDefaultInstance());
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder addKAGKMENGAFHBuilder(
           int index) {
@@ -3345,7 +3345,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
             index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.getDefaultInstance());
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1131;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder> 
            getKAGKMENGAFHBuilderList() {
@@ -3400,7 +3400,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
       private int discountEndTime_ ;
       /**
-       * <code>uint32 discount_end_time = 478;</code>
+       * <code>uint32 discount_end_time = 420;</code>
        * @return The discountEndTime.
        */
       @java.lang.Override
@@ -3408,7 +3408,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return discountEndTime_;
       }
       /**
-       * <code>uint32 discount_end_time = 478;</code>
+       * <code>uint32 discount_end_time = 420;</code>
        * @param value The discountEndTime to set.
        * @return This builder for chaining.
        */
@@ -3420,7 +3420,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 discount_end_time = 478;</code>
+       * <code>uint32 discount_end_time = 420;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiscountEndTime() {
@@ -3528,25 +3528,25 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\017ShopGoods.proto\032\021AOGBDADBNNH.proto\032\017It" +
-      "emParam.proto\"\222\005\n\tShopGoods\022\022\n\nbought_nu" +
-      "m\030\017 \001(\r\022\025\n\013MEODDILKAAD\030\240\234\001 \003(\r\022\036\n\ngoods_" +
-      "item\030\r \001(\0132\n.ItemParam\022\"\n\016cost_item_list" +
-      "\030\005 \003(\0132\n.ItemParam\022\020\n\010goods_id\030\001 \001(\r\022\021\n\t" +
-      "min_level\030\004 \001(\r\022\021\n\tmax_level\030\014 \001(\r\022\025\n\013EL" +
-      "PGDNACFOA\030\241\234\001 \001(\r\022\031\n\021next_refresh_time\030\003" +
-      " \001(\r\022\020\n\010end_time\030\006 \001(\r\022\017\n\005mcoin\030\242\234\001 \001(\r\022" +
-      "\r\n\005hcoin\030\002 \001(\r\022\021\n\tbuy_limit\030\013 \001(\r\022\017\n\005sco" +
-      "in\030\244\234\001 \001(\r\022\022\n\nbegin_time\030\007 \001(\r\022\025\n\013HBFOJA" +
-      "BHIND\030\245\234\001 \001(\r\022\034\n\023discount_begin_time\030\330\007 " +
-      "\001(\r\022\025\n\013AJCBLGEDLFK\030\246\234\001 \001(\r\022\025\n\014single_lim" +
-      "it\030\277\017 \001(\r\022\025\n\013NGPHJJIEDEH\030\250\234\001 \001(\010\022\025\n\013MMMF" +
-      "LNHEDNI\030\251\234\001 \003(\r\022\025\n\013LDCJFLOPNMP\030\252\234\001 \001(\r\022\025" +
-      "\n\013AIALJDFIEAI\030\253\234\001 \003(\r\022\025\n\013EKBHAAKJINF\030\254\234\001" +
-      " \001(\r\022\"\n\013KAGKMENGAFH\030\237\010 \003(\0132\014.AOGBDADBNNH" +
-      "\022\025\n\013MBMIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021discount_end_" +
-      "time\030\336\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257\234\001 \001(\rB0\n\031em" +
-      "u.grasscutter.net.protoB\023ShopGoodsOuterC" +
-      "lassb\006proto3"
+      "emParam.proto\"\215\005\n\tShopGoods\022\022\n\nbought_nu" +
+      "m\030\n \001(\r\022\025\n\013MEODDILKAAD\030\240\234\001 \003(\r\022\036\n\ngoods_" +
+      "item\030\t \001(\0132\n.ItemParam\022\"\n\016cost_item_list" +
+      "\030\001 \003(\0132\n.ItemParam\022\020\n\010goods_id\030\003 \001(\r\022\021\n\t" +
+      "min_level\030\002 \001(\r\022\021\n\tmax_level\030\005 \001(\r\022\025\n\013EL" +
+      "PGDNACFOA\030\241\234\001 \001(\r\022\031\n\021next_refresh_time\030\017" +
+      " \001(\r\022\020\n\010end_time\030\013 \001(\r\022\r\n\005mcoin\030\006 \001(\r\022\r\n" +
+      "\005hcoin\030\010 \001(\r\022\021\n\tbuy_limit\030\004 \001(\r\022\r\n\005scoin" +
+      "\030\007 \001(\r\022\022\n\nbegin_time\030\r \001(\r\022\025\n\013HBFOJABHIN" +
+      "D\030\245\234\001 \001(\r\022\034\n\023discount_begin_time\030\313\014 \001(\r\022" +
+      "\025\n\013AJCBLGEDLFK\030\246\234\001 \001(\r\022\024\n\014single_limit\030\016" +
+      " \001(\r\022\025\n\013NGPHJJIEDEH\030\250\234\001 \001(\010\022\025\n\013MMMFLNHED" +
+      "NI\030\251\234\001 \003(\r\022\025\n\013LDCJFLOPNMP\030\252\234\001 \001(\r\022\025\n\013AIA" +
+      "LJDFIEAI\030\253\234\001 \003(\r\022\025\n\013EKBHAAKJINF\030\254\234\001 \001(\r\022" +
+      "\"\n\013KAGKMENGAFH\030\353\010 \003(\0132\014.AOGBDADBNNH\022\025\n\013M" +
+      "BMIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021discount_end_time\030" +
+      "\244\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257\234\001 \001(\rB0\n\031emu.gra" +
+      "sscutter.net.protoB\023ShopGoodsOuterClassb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

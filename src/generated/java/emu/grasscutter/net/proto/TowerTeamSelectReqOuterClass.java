@@ -31,31 +31,31 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> 
         getTowerTeamListList();
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam getTowerTeamList(int index);
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     int getTowerTeamListCount();
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> 
         getTowerTeamListOrBuilderList();
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder getTowerTeamListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 floor_id = 11;</code>
+     * <code>uint32 floor_id = 2;</code>
      * @return The floorId.
      */
     int getFloorId();
@@ -103,18 +103,18 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.TowerTeamSelectReqOuterClass.TowerTeamSelectReq.class, emu.grasscutter.net.proto.TowerTeamSelectReqOuterClass.TowerTeamSelectReq.Builder.class);
     }
 
-    public static final int TOWER_TEAM_LIST_FIELD_NUMBER = 1;
+    public static final int TOWER_TEAM_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> towerTeamList_;
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> getTowerTeamListList() {
       return towerTeamList_;
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> 
@@ -122,21 +122,21 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
       return towerTeamList_;
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     @java.lang.Override
     public int getTowerTeamListCount() {
       return towerTeamList_.size();
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam getTowerTeamList(int index) {
       return towerTeamList_.get(index);
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder getTowerTeamListOrBuilder(
@@ -144,10 +144,10 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
       return towerTeamList_.get(index);
     }
 
-    public static final int FLOOR_ID_FIELD_NUMBER = 11;
+    public static final int FLOOR_ID_FIELD_NUMBER = 2;
     private int floorId_ = 0;
     /**
-     * <code>uint32 floor_id = 11;</code>
+     * <code>uint32 floor_id = 2;</code>
      * @return The floorId.
      */
     @java.lang.Override
@@ -169,16 +169,20 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < towerTeamList_.size(); i++) {
-        output.writeMessage(1, towerTeamList_.get(i));
-      }
       if (floorId_ != 0) {
-        output.writeUInt32(11, floorId_);
+        output.writeUInt32(2, floorId_);
+      }
+      for (int i = 0; i < towerTeamList_.size(); i++) {
+        output.writeMessage(3, towerTeamList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (floorId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, floorId_);
+      }
 
           {
             final int count = towerTeamList_.size();
@@ -188,10 +192,6 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
             }
             size += 1 * count;
           }
-      if (floorId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, floorId_);
-      }
       return size;
     }
     @java.lang.Override
@@ -492,7 +492,12 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 16: {
+                floorId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
                 emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.parser(),
@@ -504,12 +509,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
                   towerTeamListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 88: {
-                floorId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> towerTeamListBuilder_;
 
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> getTowerTeamListList() {
         if (towerTeamListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public int getTowerTeamListCount() {
         if (towerTeamListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam getTowerTeamList(int index) {
         if (towerTeamListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder setTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam value) {
@@ -585,7 +585,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder setTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder addTowerTeamList(emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam value) {
         if (towerTeamListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder addTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam value) {
@@ -628,7 +628,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder addTowerTeamList(
           emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder addTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder addAllTowerTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> values) {
@@ -671,7 +671,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder clearTowerTeamList() {
         if (towerTeamListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public Builder removeTowerTeamList(int index) {
         if (towerTeamListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder getTowerTeamListBuilder(
           int index) {
         return internalGetTowerTeamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder getTowerTeamListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> 
            getTowerTeamListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder addTowerTeamListBuilder() {
         return internalGetTowerTeamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder addTowerTeamListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder> 
            getTowerTeamListBuilderList() {
@@ -763,7 +763,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
 
       private int floorId_ ;
       /**
-       * <code>uint32 floor_id = 11;</code>
+       * <code>uint32 floor_id = 2;</code>
        * @return The floorId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return floorId_;
       }
       /**
-       * <code>uint32 floor_id = 11;</code>
+       * <code>uint32 floor_id = 2;</code>
        * @param value The floorId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 floor_id = 11;</code>
+       * <code>uint32 floor_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearFloorId() {
@@ -860,7 +860,7 @@ public final class TowerTeamSelectReqOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030TowerTeamSelectReq.proto\032\017TowerTeam.pr" +
       "oto\"K\n\022TowerTeamSelectReq\022#\n\017tower_team_" +
-      "list\030\001 \003(\0132\n.TowerTeam\022\020\n\010floor_id\030\013 \001(\r" +
+      "list\030\003 \003(\0132\n.TowerTeam\022\020\n\010floor_id\030\002 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

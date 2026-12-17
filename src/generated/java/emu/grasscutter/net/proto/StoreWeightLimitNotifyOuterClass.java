@@ -35,48 +35,48 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
      * Verified native 7.2 fields. Per-category semantic names remain unresolved.
      * </pre>
      *
-     * <code>uint32 PHDOBIIMHLB = 1;</code>
+     * <code>uint32 PHDOBIIMHLB = 8;</code>
      * @return The pHDOBIIMHLB.
      */
     int getPHDOBIIMHLB();
 
     /**
-     * <code>uint32 ADCHFHMCOJG = 4;</code>
+     * <code>uint32 ADCHFHMCOJG = 1;</code>
      * @return The aDCHFHMCOJG.
      */
     int getADCHFHMCOJG();
 
     /**
-     * <code>uint32 NAEDDJBKCFC = 5;</code>
+     * <code>uint32 NAEDDJBKCFC = 3;</code>
      * @return The nAEDDJBKCFC.
      */
     int getNAEDDJBKCFC();
 
     /**
-     * <code>uint32 DECHDEGPBOE = 7;</code>
+     * <code>uint32 DECHDEGPBOE = 11;</code>
      * @return The dECHDEGPBOE.
      */
     int getDECHDEGPBOE();
 
     /**
-     * <code>uint32 CKHIAGMBNCC = 9;</code>
+     * <code>uint32 CKHIAGMBNCC = 14;</code>
      * @return The cKHIAGMBNCC.
      */
     int getCKHIAGMBNCC();
 
     /**
-     * <code>uint32 GGGJAGOKMCI = 14;</code>
+     * <code>uint32 GGGJAGOKMCI = 9;</code>
      * @return The gGGJAGOKMCI.
      */
     int getGGGJAGOKMCI();
 
     /**
-     * <code>.StoreType store_type = 6;</code>
+     * <code>.StoreType store_type = 12;</code>
      * @return The enum numeric value on the wire for storeType.
      */
     int getStoreTypeValue();
     /**
-     * <code>.StoreType store_type = 6;</code>
+     * <code>.StoreType store_type = 12;</code>
      * @return The storeType.
      */
     emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType();
@@ -130,14 +130,14 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.class, emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.Builder.class);
     }
 
-    public static final int PHDOBIIMHLB_FIELD_NUMBER = 1;
+    public static final int PHDOBIIMHLB_FIELD_NUMBER = 8;
     private int pHDOBIIMHLB_ = 0;
     /**
      * <pre>
      * Verified native 7.2 fields. Per-category semantic names remain unresolved.
      * </pre>
      *
-     * <code>uint32 PHDOBIIMHLB = 1;</code>
+     * <code>uint32 PHDOBIIMHLB = 8;</code>
      * @return The pHDOBIIMHLB.
      */
     @java.lang.Override
@@ -145,10 +145,10 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       return pHDOBIIMHLB_;
     }
 
-    public static final int ADCHFHMCOJG_FIELD_NUMBER = 4;
+    public static final int ADCHFHMCOJG_FIELD_NUMBER = 1;
     private int aDCHFHMCOJG_ = 0;
     /**
-     * <code>uint32 ADCHFHMCOJG = 4;</code>
+     * <code>uint32 ADCHFHMCOJG = 1;</code>
      * @return The aDCHFHMCOJG.
      */
     @java.lang.Override
@@ -156,10 +156,10 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       return aDCHFHMCOJG_;
     }
 
-    public static final int NAEDDJBKCFC_FIELD_NUMBER = 5;
+    public static final int NAEDDJBKCFC_FIELD_NUMBER = 3;
     private int nAEDDJBKCFC_ = 0;
     /**
-     * <code>uint32 NAEDDJBKCFC = 5;</code>
+     * <code>uint32 NAEDDJBKCFC = 3;</code>
      * @return The nAEDDJBKCFC.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       return nAEDDJBKCFC_;
     }
 
-    public static final int DECHDEGPBOE_FIELD_NUMBER = 7;
+    public static final int DECHDEGPBOE_FIELD_NUMBER = 11;
     private int dECHDEGPBOE_ = 0;
     /**
-     * <code>uint32 DECHDEGPBOE = 7;</code>
+     * <code>uint32 DECHDEGPBOE = 11;</code>
      * @return The dECHDEGPBOE.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       return dECHDEGPBOE_;
     }
 
-    public static final int CKHIAGMBNCC_FIELD_NUMBER = 9;
+    public static final int CKHIAGMBNCC_FIELD_NUMBER = 14;
     private int cKHIAGMBNCC_ = 0;
     /**
-     * <code>uint32 CKHIAGMBNCC = 9;</code>
+     * <code>uint32 CKHIAGMBNCC = 14;</code>
      * @return The cKHIAGMBNCC.
      */
     @java.lang.Override
@@ -189,10 +189,10 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       return cKHIAGMBNCC_;
     }
 
-    public static final int GGGJAGOKMCI_FIELD_NUMBER = 14;
+    public static final int GGGJAGOKMCI_FIELD_NUMBER = 9;
     private int gGGJAGOKMCI_ = 0;
     /**
-     * <code>uint32 GGGJAGOKMCI = 14;</code>
+     * <code>uint32 GGGJAGOKMCI = 9;</code>
      * @return The gGGJAGOKMCI.
      */
     @java.lang.Override
@@ -200,17 +200,17 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       return gGGJAGOKMCI_;
     }
 
-    public static final int STORE_TYPE_FIELD_NUMBER = 6;
+    public static final int STORE_TYPE_FIELD_NUMBER = 12;
     private int storeType_ = 0;
     /**
-     * <code>.StoreType store_type = 6;</code>
+     * <code>.StoreType store_type = 12;</code>
      * @return The enum numeric value on the wire for storeType.
      */
     @java.lang.Override public int getStoreTypeValue() {
       return storeType_;
     }
     /**
-     * <code>.StoreType store_type = 6;</code>
+     * <code>.StoreType store_type = 12;</code>
      * @return The storeType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
@@ -243,65 +243,65 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pHDOBIIMHLB_ != 0) {
-        output.writeUInt32(1, pHDOBIIMHLB_);
+      if (aDCHFHMCOJG_ != 0) {
+        output.writeUInt32(1, aDCHFHMCOJG_);
       }
       if (weightLimit_ != 0) {
         output.writeUInt32(2, weightLimit_);
       }
-      if (aDCHFHMCOJG_ != 0) {
-        output.writeUInt32(4, aDCHFHMCOJG_);
-      }
       if (nAEDDJBKCFC_ != 0) {
-        output.writeUInt32(5, nAEDDJBKCFC_);
+        output.writeUInt32(3, nAEDDJBKCFC_);
       }
-      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        output.writeEnum(6, storeType_);
-      }
-      if (dECHDEGPBOE_ != 0) {
-        output.writeUInt32(7, dECHDEGPBOE_);
-      }
-      if (cKHIAGMBNCC_ != 0) {
-        output.writeUInt32(9, cKHIAGMBNCC_);
+      if (pHDOBIIMHLB_ != 0) {
+        output.writeUInt32(8, pHDOBIIMHLB_);
       }
       if (gGGJAGOKMCI_ != 0) {
-        output.writeUInt32(14, gGGJAGOKMCI_);
+        output.writeUInt32(9, gGGJAGOKMCI_);
+      }
+      if (dECHDEGPBOE_ != 0) {
+        output.writeUInt32(11, dECHDEGPBOE_);
+      }
+      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+        output.writeEnum(12, storeType_);
+      }
+      if (cKHIAGMBNCC_ != 0) {
+        output.writeUInt32(14, cKHIAGMBNCC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (pHDOBIIMHLB_ != 0) {
+      if (aDCHFHMCOJG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, pHDOBIIMHLB_);
+          .computeUInt32Size(1, aDCHFHMCOJG_);
       }
       if (weightLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, weightLimit_);
       }
-      if (aDCHFHMCOJG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, aDCHFHMCOJG_);
-      }
       if (nAEDDJBKCFC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, nAEDDJBKCFC_);
+          .computeUInt32Size(3, nAEDDJBKCFC_);
       }
-      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+      if (pHDOBIIMHLB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, storeType_);
-      }
-      if (dECHDEGPBOE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, dECHDEGPBOE_);
-      }
-      if (cKHIAGMBNCC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, cKHIAGMBNCC_);
+          .computeUInt32Size(8, pHDOBIIMHLB_);
       }
       if (gGGJAGOKMCI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, gGGJAGOKMCI_);
+          .computeUInt32Size(9, gGGJAGOKMCI_);
+      }
+      if (dECHDEGPBOE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, dECHDEGPBOE_);
+      }
+      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(12, storeType_);
+      }
+      if (cKHIAGMBNCC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, cKHIAGMBNCC_);
       }
       return size;
     }
@@ -628,8 +628,8 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 8: {
-                pHDOBIIMHLB_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                aDCHFHMCOJG_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 8
               case 16: {
@@ -637,34 +637,34 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
                 bitField0_ |= 0x00000080;
                 break;
               } // case 16
-              case 32: {
-                aDCHFHMCOJG_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 40: {
+              case 24: {
                 nAEDDJBKCFC_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 40
-              case 48: {
-                storeType_ = input.readEnum();
-                bitField0_ |= 0x00000040;
+              } // case 24
+              case 64: {
+                pHDOBIIMHLB_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 56: {
+              } // case 64
+              case 72: {
+                gGGJAGOKMCI_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 72
+              case 88: {
                 dECHDEGPBOE_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 56
-              case 72: {
+              } // case 88
+              case 96: {
+                storeType_ = input.readEnum();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 96
+              case 112: {
                 cKHIAGMBNCC_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
-                break;
-              } // case 72
-              case 112: {
-                gGGJAGOKMCI_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
                 break;
               } // case 112
               default: {
@@ -690,7 +690,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
        * Verified native 7.2 fields. Per-category semantic names remain unresolved.
        * </pre>
        *
-       * <code>uint32 PHDOBIIMHLB = 1;</code>
+       * <code>uint32 PHDOBIIMHLB = 8;</code>
        * @return The pHDOBIIMHLB.
        */
       @java.lang.Override
@@ -702,7 +702,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
        * Verified native 7.2 fields. Per-category semantic names remain unresolved.
        * </pre>
        *
-       * <code>uint32 PHDOBIIMHLB = 1;</code>
+       * <code>uint32 PHDOBIIMHLB = 8;</code>
        * @param value The pHDOBIIMHLB to set.
        * @return This builder for chaining.
        */
@@ -718,7 +718,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
        * Verified native 7.2 fields. Per-category semantic names remain unresolved.
        * </pre>
        *
-       * <code>uint32 PHDOBIIMHLB = 1;</code>
+       * <code>uint32 PHDOBIIMHLB = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearPHDOBIIMHLB() {
@@ -730,7 +730,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       private int aDCHFHMCOJG_ ;
       /**
-       * <code>uint32 ADCHFHMCOJG = 4;</code>
+       * <code>uint32 ADCHFHMCOJG = 1;</code>
        * @return The aDCHFHMCOJG.
        */
       @java.lang.Override
@@ -738,7 +738,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return aDCHFHMCOJG_;
       }
       /**
-       * <code>uint32 ADCHFHMCOJG = 4;</code>
+       * <code>uint32 ADCHFHMCOJG = 1;</code>
        * @param value The aDCHFHMCOJG to set.
        * @return This builder for chaining.
        */
@@ -750,7 +750,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 ADCHFHMCOJG = 4;</code>
+       * <code>uint32 ADCHFHMCOJG = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearADCHFHMCOJG() {
@@ -762,7 +762,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       private int nAEDDJBKCFC_ ;
       /**
-       * <code>uint32 NAEDDJBKCFC = 5;</code>
+       * <code>uint32 NAEDDJBKCFC = 3;</code>
        * @return The nAEDDJBKCFC.
        */
       @java.lang.Override
@@ -770,7 +770,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return nAEDDJBKCFC_;
       }
       /**
-       * <code>uint32 NAEDDJBKCFC = 5;</code>
+       * <code>uint32 NAEDDJBKCFC = 3;</code>
        * @param value The nAEDDJBKCFC to set.
        * @return This builder for chaining.
        */
@@ -782,7 +782,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 NAEDDJBKCFC = 5;</code>
+       * <code>uint32 NAEDDJBKCFC = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearNAEDDJBKCFC() {
@@ -794,7 +794,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       private int dECHDEGPBOE_ ;
       /**
-       * <code>uint32 DECHDEGPBOE = 7;</code>
+       * <code>uint32 DECHDEGPBOE = 11;</code>
        * @return The dECHDEGPBOE.
        */
       @java.lang.Override
@@ -802,7 +802,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return dECHDEGPBOE_;
       }
       /**
-       * <code>uint32 DECHDEGPBOE = 7;</code>
+       * <code>uint32 DECHDEGPBOE = 11;</code>
        * @param value The dECHDEGPBOE to set.
        * @return This builder for chaining.
        */
@@ -814,7 +814,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 DECHDEGPBOE = 7;</code>
+       * <code>uint32 DECHDEGPBOE = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDECHDEGPBOE() {
@@ -826,7 +826,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       private int cKHIAGMBNCC_ ;
       /**
-       * <code>uint32 CKHIAGMBNCC = 9;</code>
+       * <code>uint32 CKHIAGMBNCC = 14;</code>
        * @return The cKHIAGMBNCC.
        */
       @java.lang.Override
@@ -834,7 +834,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return cKHIAGMBNCC_;
       }
       /**
-       * <code>uint32 CKHIAGMBNCC = 9;</code>
+       * <code>uint32 CKHIAGMBNCC = 14;</code>
        * @param value The cKHIAGMBNCC to set.
        * @return This builder for chaining.
        */
@@ -846,7 +846,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 CKHIAGMBNCC = 9;</code>
+       * <code>uint32 CKHIAGMBNCC = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKHIAGMBNCC() {
@@ -858,7 +858,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       private int gGGJAGOKMCI_ ;
       /**
-       * <code>uint32 GGGJAGOKMCI = 14;</code>
+       * <code>uint32 GGGJAGOKMCI = 9;</code>
        * @return The gGGJAGOKMCI.
        */
       @java.lang.Override
@@ -866,7 +866,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return gGGJAGOKMCI_;
       }
       /**
-       * <code>uint32 GGGJAGOKMCI = 14;</code>
+       * <code>uint32 GGGJAGOKMCI = 9;</code>
        * @param value The gGGJAGOKMCI to set.
        * @return This builder for chaining.
        */
@@ -878,7 +878,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 GGGJAGOKMCI = 14;</code>
+       * <code>uint32 GGGJAGOKMCI = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearGGGJAGOKMCI() {
@@ -890,14 +890,14 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       private int storeType_ = 0;
       /**
-       * <code>.StoreType store_type = 6;</code>
+       * <code>.StoreType store_type = 12;</code>
        * @return The enum numeric value on the wire for storeType.
        */
       @java.lang.Override public int getStoreTypeValue() {
         return storeType_;
       }
       /**
-       * <code>.StoreType store_type = 6;</code>
+       * <code>.StoreType store_type = 12;</code>
        * @param value The enum numeric value on the wire for storeType to set.
        * @return This builder for chaining.
        */
@@ -908,7 +908,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.StoreType store_type = 6;</code>
+       * <code>.StoreType store_type = 12;</code>
        * @return The storeType.
        */
       @java.lang.Override
@@ -917,7 +917,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.StoreType store_type = 6;</code>
+       * <code>.StoreType store_type = 12;</code>
        * @param value The storeType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -930,7 +930,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.StoreType store_type = 6;</code>
+       * <code>.StoreType store_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearStoreType() {
@@ -1039,10 +1039,10 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034StoreWeightLimitNotify.proto\032\017StoreTyp" +
       "e.proto\"\314\001\n\026StoreWeightLimitNotify\022\023\n\013PH" +
-      "DOBIIMHLB\030\001 \001(\r\022\023\n\013ADCHFHMCOJG\030\004 \001(\r\022\023\n\013" +
-      "NAEDDJBKCFC\030\005 \001(\r\022\023\n\013DECHDEGPBOE\030\007 \001(\r\022\023" +
-      "\n\013CKHIAGMBNCC\030\t \001(\r\022\023\n\013GGGJAGOKMCI\030\016 \001(\r" +
-      "\022\036\n\nstore_type\030\006 \001(\0162\n.StoreType\022\024\n\014weig" +
+      "DOBIIMHLB\030\010 \001(\r\022\023\n\013ADCHFHMCOJG\030\001 \001(\r\022\023\n\013" +
+      "NAEDDJBKCFC\030\003 \001(\r\022\023\n\013DECHDEGPBOE\030\013 \001(\r\022\023" +
+      "\n\013CKHIAGMBNCC\030\016 \001(\r\022\023\n\013GGGJAGOKMCI\030\t \001(\r" +
+      "\022\036\n\nstore_type\030\014 \001(\0162\n.StoreType\022\024\n\014weig" +
       "ht_limit\030\002 \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };

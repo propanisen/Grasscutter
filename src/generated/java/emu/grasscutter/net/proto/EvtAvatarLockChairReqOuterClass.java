@@ -31,28 +31,28 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 15;</code>
      * @return Whether the position field is set.
      */
     boolean hasPosition();
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 15;</code>
      * @return The position.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition();
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 15;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder();
 
     /**
-     * <code>uint64 chair_id = 13;</code>
+     * <code>uint64 chair_id = 12;</code>
      * @return The chairId.
      */
     long getChairId();
 
     /**
-     * <code>int32 direction = 11;</code>
+     * <code>int32 direction = 8;</code>
      * @return The direction.
      */
     int getDirection();
@@ -100,10 +100,10 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int POSITION_FIELD_NUMBER = 7;
+    public static final int POSITION_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 15;</code>
      * @return Whether the position field is set.
      */
     @java.lang.Override
@@ -111,7 +111,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 15;</code>
      * @return The position.
      */
     @java.lang.Override
@@ -119,17 +119,17 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
       return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
     }
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
       return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
     }
 
-    public static final int CHAIR_ID_FIELD_NUMBER = 13;
+    public static final int CHAIR_ID_FIELD_NUMBER = 12;
     private long chairId_ = 0L;
     /**
-     * <code>uint64 chair_id = 13;</code>
+     * <code>uint64 chair_id = 12;</code>
      * @return The chairId.
      */
     @java.lang.Override
@@ -137,10 +137,10 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
       return chairId_;
     }
 
-    public static final int DIRECTION_FIELD_NUMBER = 11;
+    public static final int DIRECTION_FIELD_NUMBER = 8;
     private int direction_ = 0;
     /**
-     * <code>int32 direction = 11;</code>
+     * <code>int32 direction = 8;</code>
      * @return The direction.
      */
     @java.lang.Override
@@ -162,30 +162,30 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(7, getPosition());
-      }
       if (direction_ != 0) {
-        output.writeInt32(11, direction_);
+        output.writeInt32(8, direction_);
       }
       if (chairId_ != 0L) {
-        output.writeUInt64(13, chairId_);
+        output.writeUInt64(12, chairId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(15, getPosition());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getPosition());
-      }
       if (direction_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, direction_);
+          .computeInt32Size(8, direction_);
       }
       if (chairId_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, chairId_);
+          .computeUInt64Size(12, chairId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getPosition());
       }
       return size;
     }
@@ -478,23 +478,23 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 58: {
+              case 64: {
+                direction_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 96: {
+                chairId_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
+              case 122: {
                 input.readMessage(
                     internalGetPositionFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 58
-              case 88: {
-                direction_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 104: {
-                chairId_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -516,14 +516,14 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> positionBuilder_;
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        * @return Whether the position field is set.
        */
       public boolean hasPosition() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        * @return The position.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition() {
@@ -534,7 +534,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        */
       public Builder setPosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (positionBuilder_ == null) {
@@ -548,7 +548,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        */
       public Builder setPosition(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -562,7 +562,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        */
       public Builder mergePosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (positionBuilder_ == null) {
@@ -583,7 +583,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        */
       public Builder clearPosition() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -596,7 +596,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPositionBuilder() {
         bitField0_ |= 0x00000001;
@@ -604,7 +604,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return internalGetPositionFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
         if (positionBuilder_ != null) {
@@ -615,7 +615,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -633,7 +633,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
 
       private long chairId_ ;
       /**
-       * <code>uint64 chair_id = 13;</code>
+       * <code>uint64 chair_id = 12;</code>
        * @return The chairId.
        */
       @java.lang.Override
@@ -641,7 +641,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return chairId_;
       }
       /**
-       * <code>uint64 chair_id = 13;</code>
+       * <code>uint64 chair_id = 12;</code>
        * @param value The chairId to set.
        * @return This builder for chaining.
        */
@@ -653,7 +653,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint64 chair_id = 13;</code>
+       * <code>uint64 chair_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearChairId() {
@@ -665,7 +665,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
 
       private int direction_ ;
       /**
-       * <code>int32 direction = 11;</code>
+       * <code>int32 direction = 8;</code>
        * @return The direction.
        */
       @java.lang.Override
@@ -673,7 +673,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return direction_;
       }
       /**
-       * <code>int32 direction = 11;</code>
+       * <code>int32 direction = 8;</code>
        * @param value The direction to set.
        * @return This builder for chaining.
        */
@@ -685,7 +685,7 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 direction = 11;</code>
+       * <code>int32 direction = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDirection() {
@@ -762,8 +762,8 @@ public final class EvtAvatarLockChairReqOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033EvtAvatarLockChairReq.proto\032\014Vector.pr" +
       "oto\"W\n\025EvtAvatarLockChairReq\022\031\n\010position" +
-      "\030\007 \001(\0132\007.Vector\022\020\n\010chair_id\030\r \001(\004\022\021\n\tdir" +
-      "ection\030\013 \001(\005B\033\n\031emu.grasscutter.net.prot" +
+      "\030\017 \001(\0132\007.Vector\022\020\n\010chair_id\030\014 \001(\004\022\021\n\tdir" +
+      "ection\030\010 \001(\005B\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

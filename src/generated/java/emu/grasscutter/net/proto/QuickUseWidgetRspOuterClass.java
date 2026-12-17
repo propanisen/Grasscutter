@@ -31,80 +31,80 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 material_id = 9;</code>
+     * <code>uint32 material_id = 7;</code>
      * @return The materialId.
      */
     int getMaterialId();
 
     /**
-     * <code>uint32 KHEMKPBBNHC = 4;</code>
+     * <code>uint32 KHEMKPBBNHC = 12;</code>
      * @return The kHEMKPBBNHC.
      */
     int getKHEMKPBBNHC();
 
     /**
-     * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+     * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
      * @return Whether the detectorData field is set.
      */
     boolean hasDetectorData();
     /**
-     * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+     * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
      * @return The detectorData.
      */
     emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getDetectorData();
     /**
-     * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+     * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
      */
     emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getDetectorDataOrBuilder();
 
     /**
-     * <code>.ClientCollectorData client_collector_data = 1;</code>
+     * <code>.ClientCollectorData client_collector_data = 10;</code>
      * @return Whether the clientCollectorData field is set.
      */
     boolean hasClientCollectorData();
     /**
-     * <code>.ClientCollectorData client_collector_data = 1;</code>
+     * <code>.ClientCollectorData client_collector_data = 10;</code>
      * @return The clientCollectorData.
      */
     emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData getClientCollectorData();
     /**
-     * <code>.ClientCollectorData client_collector_data = 1;</code>
+     * <code>.ClientCollectorData client_collector_data = 10;</code>
      */
     emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder getClientCollectorDataOrBuilder();
 
     /**
-     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
      * @return Whether the skyCrystalDetectorQuickUseResult field is set.
      */
     boolean hasSkyCrystalDetectorQuickUseResult();
     /**
-     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
      * @return The skyCrystalDetectorQuickUseResult.
      */
     emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult getSkyCrystalDetectorQuickUseResult();
     /**
-     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
      */
     emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResultOrBuilder getSkyCrystalDetectorQuickUseResultOrBuilder();
 
     /**
-     * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+     * <code>._ClientDetectorResult client_detector_result = 6380;</code>
      * @return Whether the clientDetectorResult field is set.
      */
     boolean hasClientDetectorResult();
     /**
-     * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+     * <code>._ClientDetectorResult client_detector_result = 6380;</code>
      * @return The clientDetectorResult.
      */
     emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult getClientDetectorResult();
     /**
-     * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+     * <code>._ClientDetectorResult client_detector_result = 6380;</code>
      */
     emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResultOrBuilder getClientDetectorResultOrBuilder();
 
@@ -158,10 +158,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
     public enum ParamCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      DETECTOR_DATA(11),
-      CLIENT_COLLECTOR_DATA(1),
-      SKY_CRYSTAL_DETECTOR_QUICK_USE_RESULT(2168),
-      CLIENT_DETECTOR_RESULT(9577),
+      DETECTOR_DATA(15),
+      CLIENT_COLLECTOR_DATA(10),
+      SKY_CRYSTAL_DETECTOR_QUICK_USE_RESULT(17587),
+      CLIENT_DETECTOR_RESULT(6380),
       PARAM_NOT_SET(0);
       private final int value;
       private ParamCase(int value) {
@@ -179,10 +179,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
 
       public static ParamCase forNumber(int value) {
         switch (value) {
-          case 11: return DETECTOR_DATA;
-          case 1: return CLIENT_COLLECTOR_DATA;
-          case 2168: return SKY_CRYSTAL_DETECTOR_QUICK_USE_RESULT;
-          case 9577: return CLIENT_DETECTOR_RESULT;
+          case 15: return DETECTOR_DATA;
+          case 10: return CLIENT_COLLECTOR_DATA;
+          case 17587: return SKY_CRYSTAL_DETECTOR_QUICK_USE_RESULT;
+          case 6380: return CLIENT_DETECTOR_RESULT;
           case 0: return PARAM_NOT_SET;
           default: return null;
         }
@@ -198,10 +198,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
           paramCase_);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -209,10 +209,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       return retcode_;
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 9;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 7;
     private int materialId_ = 0;
     /**
-     * <code>uint32 material_id = 9;</code>
+     * <code>uint32 material_id = 7;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -220,10 +220,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       return materialId_;
     }
 
-    public static final int KHEMKPBBNHC_FIELD_NUMBER = 4;
+    public static final int KHEMKPBBNHC_FIELD_NUMBER = 12;
     private int kHEMKPBBNHC_ = 0;
     /**
-     * <code>uint32 KHEMKPBBNHC = 4;</code>
+     * <code>uint32 KHEMKPBBNHC = 12;</code>
      * @return The kHEMKPBBNHC.
      */
     @java.lang.Override
@@ -231,125 +231,125 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       return kHEMKPBBNHC_;
     }
 
-    public static final int DETECTOR_DATA_FIELD_NUMBER = 11;
+    public static final int DETECTOR_DATA_FIELD_NUMBER = 15;
     /**
-     * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+     * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
      * @return Whether the detectorData field is set.
      */
     @java.lang.Override
     public boolean hasDetectorData() {
-      return paramCase_ == 11;
+      return paramCase_ == 15;
     }
     /**
-     * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+     * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
      * @return The detectorData.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getDetectorData() {
-      if (paramCase_ == 11) {
+      if (paramCase_ == 15) {
          return (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_;
       }
       return emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance();
     }
     /**
-     * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+     * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getDetectorDataOrBuilder() {
-      if (paramCase_ == 11) {
+      if (paramCase_ == 15) {
          return (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_;
       }
       return emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance();
     }
 
-    public static final int CLIENT_COLLECTOR_DATA_FIELD_NUMBER = 1;
+    public static final int CLIENT_COLLECTOR_DATA_FIELD_NUMBER = 10;
     /**
-     * <code>.ClientCollectorData client_collector_data = 1;</code>
+     * <code>.ClientCollectorData client_collector_data = 10;</code>
      * @return Whether the clientCollectorData field is set.
      */
     @java.lang.Override
     public boolean hasClientCollectorData() {
-      return paramCase_ == 1;
+      return paramCase_ == 10;
     }
     /**
-     * <code>.ClientCollectorData client_collector_data = 1;</code>
+     * <code>.ClientCollectorData client_collector_data = 10;</code>
      * @return The clientCollectorData.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData getClientCollectorData() {
-      if (paramCase_ == 1) {
+      if (paramCase_ == 10) {
          return (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_;
       }
       return emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance();
     }
     /**
-     * <code>.ClientCollectorData client_collector_data = 1;</code>
+     * <code>.ClientCollectorData client_collector_data = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder getClientCollectorDataOrBuilder() {
-      if (paramCase_ == 1) {
+      if (paramCase_ == 10) {
          return (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_;
       }
       return emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance();
     }
 
-    public static final int SKY_CRYSTAL_DETECTOR_QUICK_USE_RESULT_FIELD_NUMBER = 2168;
+    public static final int SKY_CRYSTAL_DETECTOR_QUICK_USE_RESULT_FIELD_NUMBER = 17587;
     /**
-     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
      * @return Whether the skyCrystalDetectorQuickUseResult field is set.
      */
     @java.lang.Override
     public boolean hasSkyCrystalDetectorQuickUseResult() {
-      return paramCase_ == 2168;
+      return paramCase_ == 17587;
     }
     /**
-     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
      * @return The skyCrystalDetectorQuickUseResult.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult getSkyCrystalDetectorQuickUseResult() {
-      if (paramCase_ == 2168) {
+      if (paramCase_ == 17587) {
          return (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_;
       }
       return emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.getDefaultInstance();
     }
     /**
-     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+     * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResultOrBuilder getSkyCrystalDetectorQuickUseResultOrBuilder() {
-      if (paramCase_ == 2168) {
+      if (paramCase_ == 17587) {
          return (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_;
       }
       return emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.getDefaultInstance();
     }
 
-    public static final int CLIENT_DETECTOR_RESULT_FIELD_NUMBER = 9577;
+    public static final int CLIENT_DETECTOR_RESULT_FIELD_NUMBER = 6380;
     /**
-     * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+     * <code>._ClientDetectorResult client_detector_result = 6380;</code>
      * @return Whether the clientDetectorResult field is set.
      */
     @java.lang.Override
     public boolean hasClientDetectorResult() {
-      return paramCase_ == 9577;
+      return paramCase_ == 6380;
     }
     /**
-     * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+     * <code>._ClientDetectorResult client_detector_result = 6380;</code>
      * @return The clientDetectorResult.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult getClientDetectorResult() {
-      if (paramCase_ == 9577) {
+      if (paramCase_ == 6380) {
          return (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_;
       }
       return emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance();
     }
     /**
-     * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+     * <code>._ClientDetectorResult client_detector_result = 6380;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResultOrBuilder getClientDetectorResultOrBuilder() {
-      if (paramCase_ == 9577) {
+      if (paramCase_ == 6380) {
          return (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_;
       }
       return emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance();
@@ -369,58 +369,58 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (paramCase_ == 1) {
-        output.writeMessage(1, (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_);
-      }
-      if (kHEMKPBBNHC_ != 0) {
-        output.writeUInt32(4, kHEMKPBBNHC_);
+      if (retcode_ != 0) {
+        output.writeInt32(4, retcode_);
       }
       if (materialId_ != 0) {
-        output.writeUInt32(9, materialId_);
+        output.writeUInt32(7, materialId_);
       }
-      if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+      if (paramCase_ == 10) {
+        output.writeMessage(10, (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_);
       }
-      if (paramCase_ == 11) {
-        output.writeMessage(11, (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_);
+      if (kHEMKPBBNHC_ != 0) {
+        output.writeUInt32(12, kHEMKPBBNHC_);
       }
-      if (paramCase_ == 2168) {
-        output.writeMessage(2168, (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_);
+      if (paramCase_ == 15) {
+        output.writeMessage(15, (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_);
       }
-      if (paramCase_ == 9577) {
-        output.writeMessage(9577, (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_);
+      if (paramCase_ == 6380) {
+        output.writeMessage(6380, (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_);
+      }
+      if (paramCase_ == 17587) {
+        output.writeMessage(17587, (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (paramCase_ == 1) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_);
-      }
-      if (kHEMKPBBNHC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, kHEMKPBBNHC_);
+          .computeInt32Size(4, retcode_);
       }
       if (materialId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, materialId_);
+          .computeUInt32Size(7, materialId_);
       }
-      if (retcode_ != 0) {
+      if (paramCase_ == 10) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
+          .computeMessageSize(10, (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_);
       }
-      if (paramCase_ == 11) {
+      if (kHEMKPBBNHC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_);
+          .computeUInt32Size(12, kHEMKPBBNHC_);
       }
-      if (paramCase_ == 2168) {
+      if (paramCase_ == 15) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2168, (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_);
+          .computeMessageSize(15, (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_);
       }
-      if (paramCase_ == 9577) {
+      if (paramCase_ == 6380) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9577, (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_);
+          .computeMessageSize(6380, (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_);
+      }
+      if (paramCase_ == 17587) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(17587, (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_);
       }
       return size;
     }
@@ -454,19 +454,19 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
           != other.getKHEMKPBBNHC()) return false;
       if (!getParamCase().equals(other.getParamCase())) return false;
       switch (paramCase_) {
-        case 11:
+        case 15:
           if (!getDetectorData()
               .equals(other.getDetectorData())) return false;
           break;
-        case 1:
+        case 10:
           if (!getClientCollectorData()
               .equals(other.getClientCollectorData())) return false;
           break;
-        case 2168:
+        case 17587:
           if (!getSkyCrystalDetectorQuickUseResult()
               .equals(other.getSkyCrystalDetectorQuickUseResult())) return false;
           break;
-        case 9577:
+        case 6380:
           if (!getClientDetectorResult()
               .equals(other.getClientDetectorResult())) return false;
           break;
@@ -491,19 +491,19 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       hash = (37 * hash) + KHEMKPBBNHC_FIELD_NUMBER;
       hash = (53 * hash) + getKHEMKPBBNHC();
       switch (paramCase_) {
-        case 11:
+        case 15:
           hash = (37 * hash) + DETECTOR_DATA_FIELD_NUMBER;
           hash = (53 * hash) + getDetectorData().hashCode();
           break;
-        case 1:
+        case 10:
           hash = (37 * hash) + CLIENT_COLLECTOR_DATA_FIELD_NUMBER;
           hash = (53 * hash) + getClientCollectorData().hashCode();
           break;
-        case 2168:
+        case 17587:
           hash = (37 * hash) + SKY_CRYSTAL_DETECTOR_QUICK_USE_RESULT_FIELD_NUMBER;
           hash = (53 * hash) + getSkyCrystalDetectorQuickUseResult().hashCode();
           break;
-        case 9577:
+        case 6380:
           hash = (37 * hash) + CLIENT_DETECTOR_RESULT_FIELD_NUMBER;
           hash = (53 * hash) + getClientDetectorResult().hashCode();
           break;
@@ -706,19 +706,19 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       private void buildPartialOneofs(emu.grasscutter.net.proto.QuickUseWidgetRspOuterClass.QuickUseWidgetRsp result) {
         result.paramCase_ = paramCase_;
         result.param_ = this.param_;
-        if (paramCase_ == 11 &&
+        if (paramCase_ == 15 &&
             detectorDataBuilder_ != null) {
           result.param_ = detectorDataBuilder_.build();
         }
-        if (paramCase_ == 1 &&
+        if (paramCase_ == 10 &&
             clientCollectorDataBuilder_ != null) {
           result.param_ = clientCollectorDataBuilder_.build();
         }
-        if (paramCase_ == 2168 &&
+        if (paramCase_ == 17587 &&
             skyCrystalDetectorQuickUseResultBuilder_ != null) {
           result.param_ = skyCrystalDetectorQuickUseResultBuilder_.build();
         }
-        if (paramCase_ == 9577 &&
+        if (paramCase_ == 6380 &&
             clientDetectorResultBuilder_ != null) {
           result.param_ = clientDetectorResultBuilder_.build();
         }
@@ -790,49 +790,49 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetClientCollectorDataFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                paramCase_ = 1;
-                break;
-              } // case 10
               case 32: {
-                kHEMKPBBNHC_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 72: {
-                materialId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 80: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 90: {
+              } // case 32
+              case 56: {
+                materialId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 82: {
+                input.readMessage(
+                    internalGetClientCollectorDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                paramCase_ = 10;
+                break;
+              } // case 82
+              case 96: {
+                kHEMKPBBNHC_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 122: {
                 input.readMessage(
                     internalGetDetectorDataFieldBuilder().getBuilder(),
                     extensionRegistry);
-                paramCase_ = 11;
+                paramCase_ = 15;
                 break;
-              } // case 90
-              case 17346: {
-                input.readMessage(
-                    internalGetSkyCrystalDetectorQuickUseResultFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                paramCase_ = 2168;
-                break;
-              } // case 17346
-              case 76618: {
+              } // case 122
+              case 51042: {
                 input.readMessage(
                     internalGetClientDetectorResultFieldBuilder().getBuilder(),
                     extensionRegistry);
-                paramCase_ = 9577;
+                paramCase_ = 6380;
                 break;
-              } // case 76618
+              } // case 51042
+              case 140698: {
+                input.readMessage(
+                    internalGetSkyCrystalDetectorQuickUseResultFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                paramCase_ = 17587;
+                break;
+              } // case 140698
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -867,7 +867,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -875,7 +875,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -887,7 +887,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -899,7 +899,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 9;</code>
+       * <code>uint32 material_id = 7;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -907,7 +907,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 9;</code>
+       * <code>uint32 material_id = 7;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -919,7 +919,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 material_id = 9;</code>
+       * <code>uint32 material_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -931,7 +931,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
 
       private int kHEMKPBBNHC_ ;
       /**
-       * <code>uint32 KHEMKPBBNHC = 4;</code>
+       * <code>uint32 KHEMKPBBNHC = 12;</code>
        * @return The kHEMKPBBNHC.
        */
       @java.lang.Override
@@ -939,7 +939,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return kHEMKPBBNHC_;
       }
       /**
-       * <code>uint32 KHEMKPBBNHC = 4;</code>
+       * <code>uint32 KHEMKPBBNHC = 12;</code>
        * @param value The kHEMKPBBNHC to set.
        * @return This builder for chaining.
        */
@@ -951,7 +951,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 KHEMKPBBNHC = 4;</code>
+       * <code>uint32 KHEMKPBBNHC = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearKHEMKPBBNHC() {
@@ -964,33 +964,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> detectorDataBuilder_;
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        * @return Whether the detectorData field is set.
        */
       @java.lang.Override
       public boolean hasDetectorData() {
-        return paramCase_ == 11;
+        return paramCase_ == 15;
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        * @return The detectorData.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getDetectorData() {
         if (detectorDataBuilder_ == null) {
-          if (paramCase_ == 11) {
+          if (paramCase_ == 15) {
             return (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_;
           }
           return emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance();
         } else {
-          if (paramCase_ == 11) {
+          if (paramCase_ == 15) {
             return detectorDataBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance();
         }
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        */
       public Builder setDetectorData(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
         if (detectorDataBuilder_ == null) {
@@ -1000,11 +1000,11 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           detectorDataBuilder_.setMessage(value);
         }
-        paramCase_ = 11;
+        paramCase_ = 15;
         return this;
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        */
       public Builder setDetectorData(
           emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder builderForValue) {
@@ -1014,15 +1014,15 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           detectorDataBuilder_.setMessage(builderForValue.build());
         }
-        paramCase_ = 11;
+        paramCase_ = 15;
         return this;
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        */
       public Builder mergeDetectorData(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
         if (detectorDataBuilder_ == null) {
-          if (paramCase_ == 11 &&
+          if (paramCase_ == 15 &&
               param_ != emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance()) {
             param_ = emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.newBuilder((emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_)
                 .mergeFrom(value).buildPartial();
@@ -1031,27 +1031,27 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
           }
           onChanged();
         } else {
-          if (paramCase_ == 11) {
+          if (paramCase_ == 15) {
             detectorDataBuilder_.mergeFrom(value);
           } else {
             detectorDataBuilder_.setMessage(value);
           }
         }
-        paramCase_ = 11;
+        paramCase_ = 15;
         return this;
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        */
       public Builder clearDetectorData() {
         if (detectorDataBuilder_ == null) {
-          if (paramCase_ == 11) {
+          if (paramCase_ == 15) {
             paramCase_ = 0;
             param_ = null;
             onChanged();
           }
         } else {
-          if (paramCase_ == 11) {
+          if (paramCase_ == 15) {
             paramCase_ = 0;
             param_ = null;
           }
@@ -1060,33 +1060,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        */
       public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder getDetectorDataBuilder() {
         return internalGetDetectorDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getDetectorDataOrBuilder() {
-        if ((paramCase_ == 11) && (detectorDataBuilder_ != null)) {
+        if ((paramCase_ == 15) && (detectorDataBuilder_ != null)) {
           return detectorDataBuilder_.getMessageOrBuilder();
         } else {
-          if (paramCase_ == 11) {
+          if (paramCase_ == 15) {
             return (emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData) param_;
           }
           return emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance();
         }
       }
       /**
-       * <code>.OneoffGatherPointDetectorData detector_data = 11;</code>
+       * <code>.OneoffGatherPointDetectorData detector_data = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
           internalGetDetectorDataFieldBuilder() {
         if (detectorDataBuilder_ == null) {
-          if (!(paramCase_ == 11)) {
+          if (!(paramCase_ == 15)) {
             param_ = emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance();
           }
           detectorDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1096,7 +1096,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        paramCase_ = 11;
+        paramCase_ = 15;
         onChanged();
         return detectorDataBuilder_;
       }
@@ -1104,33 +1104,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder> clientCollectorDataBuilder_;
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        * @return Whether the clientCollectorData field is set.
        */
       @java.lang.Override
       public boolean hasClientCollectorData() {
-        return paramCase_ == 1;
+        return paramCase_ == 10;
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        * @return The clientCollectorData.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData getClientCollectorData() {
         if (clientCollectorDataBuilder_ == null) {
-          if (paramCase_ == 1) {
+          if (paramCase_ == 10) {
             return (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_;
           }
           return emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance();
         } else {
-          if (paramCase_ == 1) {
+          if (paramCase_ == 10) {
             return clientCollectorDataBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance();
         }
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        */
       public Builder setClientCollectorData(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData value) {
         if (clientCollectorDataBuilder_ == null) {
@@ -1140,11 +1140,11 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           clientCollectorDataBuilder_.setMessage(value);
         }
-        paramCase_ = 1;
+        paramCase_ = 10;
         return this;
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        */
       public Builder setClientCollectorData(
           emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder builderForValue) {
@@ -1154,15 +1154,15 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           clientCollectorDataBuilder_.setMessage(builderForValue.build());
         }
-        paramCase_ = 1;
+        paramCase_ = 10;
         return this;
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        */
       public Builder mergeClientCollectorData(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData value) {
         if (clientCollectorDataBuilder_ == null) {
-          if (paramCase_ == 1 &&
+          if (paramCase_ == 10 &&
               param_ != emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance()) {
             param_ = emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.newBuilder((emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_)
                 .mergeFrom(value).buildPartial();
@@ -1171,27 +1171,27 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
           }
           onChanged();
         } else {
-          if (paramCase_ == 1) {
+          if (paramCase_ == 10) {
             clientCollectorDataBuilder_.mergeFrom(value);
           } else {
             clientCollectorDataBuilder_.setMessage(value);
           }
         }
-        paramCase_ = 1;
+        paramCase_ = 10;
         return this;
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        */
       public Builder clearClientCollectorData() {
         if (clientCollectorDataBuilder_ == null) {
-          if (paramCase_ == 1) {
+          if (paramCase_ == 10) {
             paramCase_ = 0;
             param_ = null;
             onChanged();
           }
         } else {
-          if (paramCase_ == 1) {
+          if (paramCase_ == 10) {
             paramCase_ = 0;
             param_ = null;
           }
@@ -1200,33 +1200,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        */
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder getClientCollectorDataBuilder() {
         return internalGetClientCollectorDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder getClientCollectorDataOrBuilder() {
-        if ((paramCase_ == 1) && (clientCollectorDataBuilder_ != null)) {
+        if ((paramCase_ == 10) && (clientCollectorDataBuilder_ != null)) {
           return clientCollectorDataBuilder_.getMessageOrBuilder();
         } else {
-          if (paramCase_ == 1) {
+          if (paramCase_ == 10) {
             return (emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData) param_;
           }
           return emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance();
         }
       }
       /**
-       * <code>.ClientCollectorData client_collector_data = 1;</code>
+       * <code>.ClientCollectorData client_collector_data = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder> 
           internalGetClientCollectorDataFieldBuilder() {
         if (clientCollectorDataBuilder_ == null) {
-          if (!(paramCase_ == 1)) {
+          if (!(paramCase_ == 10)) {
             param_ = emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance();
           }
           clientCollectorDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1236,7 +1236,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        paramCase_ = 1;
+        paramCase_ = 10;
         onChanged();
         return clientCollectorDataBuilder_;
       }
@@ -1244,33 +1244,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult, emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.Builder, emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResultOrBuilder> skyCrystalDetectorQuickUseResultBuilder_;
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        * @return Whether the skyCrystalDetectorQuickUseResult field is set.
        */
       @java.lang.Override
       public boolean hasSkyCrystalDetectorQuickUseResult() {
-        return paramCase_ == 2168;
+        return paramCase_ == 17587;
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        * @return The skyCrystalDetectorQuickUseResult.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult getSkyCrystalDetectorQuickUseResult() {
         if (skyCrystalDetectorQuickUseResultBuilder_ == null) {
-          if (paramCase_ == 2168) {
+          if (paramCase_ == 17587) {
             return (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_;
           }
           return emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.getDefaultInstance();
         } else {
-          if (paramCase_ == 2168) {
+          if (paramCase_ == 17587) {
             return skyCrystalDetectorQuickUseResultBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.getDefaultInstance();
         }
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        */
       public Builder setSkyCrystalDetectorQuickUseResult(emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult value) {
         if (skyCrystalDetectorQuickUseResultBuilder_ == null) {
@@ -1280,11 +1280,11 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           skyCrystalDetectorQuickUseResultBuilder_.setMessage(value);
         }
-        paramCase_ = 2168;
+        paramCase_ = 17587;
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        */
       public Builder setSkyCrystalDetectorQuickUseResult(
           emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.Builder builderForValue) {
@@ -1294,15 +1294,15 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           skyCrystalDetectorQuickUseResultBuilder_.setMessage(builderForValue.build());
         }
-        paramCase_ = 2168;
+        paramCase_ = 17587;
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        */
       public Builder mergeSkyCrystalDetectorQuickUseResult(emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult value) {
         if (skyCrystalDetectorQuickUseResultBuilder_ == null) {
-          if (paramCase_ == 2168 &&
+          if (paramCase_ == 17587 &&
               param_ != emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.getDefaultInstance()) {
             param_ = emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.newBuilder((emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_)
                 .mergeFrom(value).buildPartial();
@@ -1311,27 +1311,27 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
           }
           onChanged();
         } else {
-          if (paramCase_ == 2168) {
+          if (paramCase_ == 17587) {
             skyCrystalDetectorQuickUseResultBuilder_.mergeFrom(value);
           } else {
             skyCrystalDetectorQuickUseResultBuilder_.setMessage(value);
           }
         }
-        paramCase_ = 2168;
+        paramCase_ = 17587;
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        */
       public Builder clearSkyCrystalDetectorQuickUseResult() {
         if (skyCrystalDetectorQuickUseResultBuilder_ == null) {
-          if (paramCase_ == 2168) {
+          if (paramCase_ == 17587) {
             paramCase_ = 0;
             param_ = null;
             onChanged();
           }
         } else {
-          if (paramCase_ == 2168) {
+          if (paramCase_ == 17587) {
             paramCase_ = 0;
             param_ = null;
           }
@@ -1340,33 +1340,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        */
       public emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.Builder getSkyCrystalDetectorQuickUseResultBuilder() {
         return internalGetSkyCrystalDetectorQuickUseResultFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResultOrBuilder getSkyCrystalDetectorQuickUseResultOrBuilder() {
-        if ((paramCase_ == 2168) && (skyCrystalDetectorQuickUseResultBuilder_ != null)) {
+        if ((paramCase_ == 17587) && (skyCrystalDetectorQuickUseResultBuilder_ != null)) {
           return skyCrystalDetectorQuickUseResultBuilder_.getMessageOrBuilder();
         } else {
-          if (paramCase_ == 2168) {
+          if (paramCase_ == 17587) {
             return (emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult) param_;
           }
           return emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.getDefaultInstance();
         }
       }
       /**
-       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;</code>
+       * <code>.SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult, emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.Builder, emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResultOrBuilder> 
           internalGetSkyCrystalDetectorQuickUseResultFieldBuilder() {
         if (skyCrystalDetectorQuickUseResultBuilder_ == null) {
-          if (!(paramCase_ == 2168)) {
+          if (!(paramCase_ == 17587)) {
             param_ = emu.grasscutter.net.proto.SkyCrystalDetectorQuickUseResultOuterClass.SkyCrystalDetectorQuickUseResult.getDefaultInstance();
           }
           skyCrystalDetectorQuickUseResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1376,7 +1376,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        paramCase_ = 2168;
+        paramCase_ = 17587;
         onChanged();
         return skyCrystalDetectorQuickUseResultBuilder_;
       }
@@ -1384,33 +1384,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult, emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.Builder, emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResultOrBuilder> clientDetectorResultBuilder_;
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        * @return Whether the clientDetectorResult field is set.
        */
       @java.lang.Override
       public boolean hasClientDetectorResult() {
-        return paramCase_ == 9577;
+        return paramCase_ == 6380;
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        * @return The clientDetectorResult.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult getClientDetectorResult() {
         if (clientDetectorResultBuilder_ == null) {
-          if (paramCase_ == 9577) {
+          if (paramCase_ == 6380) {
             return (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_;
           }
           return emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance();
         } else {
-          if (paramCase_ == 9577) {
+          if (paramCase_ == 6380) {
             return clientDetectorResultBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance();
         }
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        */
       public Builder setClientDetectorResult(emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult value) {
         if (clientDetectorResultBuilder_ == null) {
@@ -1420,11 +1420,11 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           clientDetectorResultBuilder_.setMessage(value);
         }
-        paramCase_ = 9577;
+        paramCase_ = 6380;
         return this;
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        */
       public Builder setClientDetectorResult(
           emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.Builder builderForValue) {
@@ -1434,15 +1434,15 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           clientDetectorResultBuilder_.setMessage(builderForValue.build());
         }
-        paramCase_ = 9577;
+        paramCase_ = 6380;
         return this;
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        */
       public Builder mergeClientDetectorResult(emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult value) {
         if (clientDetectorResultBuilder_ == null) {
-          if (paramCase_ == 9577 &&
+          if (paramCase_ == 6380 &&
               param_ != emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance()) {
             param_ = emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.newBuilder((emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_)
                 .mergeFrom(value).buildPartial();
@@ -1451,27 +1451,27 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
           }
           onChanged();
         } else {
-          if (paramCase_ == 9577) {
+          if (paramCase_ == 6380) {
             clientDetectorResultBuilder_.mergeFrom(value);
           } else {
             clientDetectorResultBuilder_.setMessage(value);
           }
         }
-        paramCase_ = 9577;
+        paramCase_ = 6380;
         return this;
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        */
       public Builder clearClientDetectorResult() {
         if (clientDetectorResultBuilder_ == null) {
-          if (paramCase_ == 9577) {
+          if (paramCase_ == 6380) {
             paramCase_ = 0;
             param_ = null;
             onChanged();
           }
         } else {
-          if (paramCase_ == 9577) {
+          if (paramCase_ == 6380) {
             paramCase_ = 0;
             param_ = null;
           }
@@ -1480,33 +1480,33 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        */
       public emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.Builder getClientDetectorResultBuilder() {
         return internalGetClientDetectorResultFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResultOrBuilder getClientDetectorResultOrBuilder() {
-        if ((paramCase_ == 9577) && (clientDetectorResultBuilder_ != null)) {
+        if ((paramCase_ == 6380) && (clientDetectorResultBuilder_ != null)) {
           return clientDetectorResultBuilder_.getMessageOrBuilder();
         } else {
-          if (paramCase_ == 9577) {
+          if (paramCase_ == 6380) {
             return (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) param_;
           }
           return emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance();
         }
       }
       /**
-       * <code>._ClientDetectorResult client_detector_result = 9577;</code>
+       * <code>._ClientDetectorResult client_detector_result = 6380;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult, emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.Builder, emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResultOrBuilder> 
           internalGetClientDetectorResultFieldBuilder() {
         if (clientDetectorResultBuilder_ == null) {
-          if (!(paramCase_ == 9577)) {
+          if (!(paramCase_ == 6380)) {
             param_ = emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance();
           }
           clientDetectorResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1516,7 +1516,7 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        paramCase_ = 9577;
+        paramCase_ = 6380;
         onChanged();
         return clientDetectorResultBuilder_;
       }
@@ -1589,17 +1589,17 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
       "\n\027QuickUseWidgetRsp.proto\032\031ClientCollect" +
       "orData.proto\032#OneoffGatherPointDetectorD" +
       "ata.proto\032&SkyCrystalDetectorQuickUseRes" +
-      "ult.proto\032\033_ClientDetectorResult.proto\"\327" +
-      "\002\n\021QuickUseWidgetRsp\022\017\n\007retcode\030\n \001(\005\022\023\n" +
-      "\013material_id\030\t \001(\r\022\023\n\013KHEMKPBBNHC\030\004 \001(\r\022" +
-      "7\n\rdetector_data\030\013 \001(\0132\036.OneoffGatherPoi" +
+      "ult.proto\032\033_ClientDetectorResult.proto\"\330" +
+      "\002\n\021QuickUseWidgetRsp\022\017\n\007retcode\030\004 \001(\005\022\023\n" +
+      "\013material_id\030\007 \001(\r\022\023\n\013KHEMKPBBNHC\030\014 \001(\r\022" +
+      "7\n\rdetector_data\030\017 \001(\0132\036.OneoffGatherPoi" +
       "ntDetectorDataH\000\0225\n\025client_collector_dat" +
-      "a\030\001 \001(\0132\024.ClientCollectorDataH\000\022S\n%sky_c" +
-      "rystal_detector_quick_use_result\030\370\020 \001(\0132" +
-      "!.SkyCrystalDetectorQuickUseResultH\000\0229\n\026" +
-      "client_detector_result\030\351J \001(\0132\026._ClientD" +
-      "etectorResultH\000B\007\n\005paramB\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "a\030\n \001(\0132\024.ClientCollectorDataH\000\022T\n%sky_c" +
+      "rystal_detector_quick_use_result\030\263\211\001 \001(\013" +
+      "2!.SkyCrystalDetectorQuickUseResultH\000\0229\n" +
+      "\026client_detector_result\030\3541 \001(\0132\026._Client" +
+      "DetectorResultH\000B\007\n\005paramB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

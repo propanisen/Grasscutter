@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "_GameplayRecommendationWeaponUseData.proto";
 
 message _GameplayRecommendationElementWeaponResponse {
-  uint32 element_type = 4;
+  uint32 element_type = 8;
   repeated _GameplayRecommendationWeaponUseData weapon_list = 6;
 }

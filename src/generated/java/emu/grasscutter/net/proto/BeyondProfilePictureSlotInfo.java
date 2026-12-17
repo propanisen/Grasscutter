@@ -37,24 +37,24 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
     int getIndex();
 
     /**
-     * <code>string image_key = 2;</code>
+     * <code>string image_key = 20000;</code>
      * @return The imageKey.
      */
     java.lang.String getImageKey();
     /**
-     * <code>string image_key = 2;</code>
+     * <code>string image_key = 20000;</code>
      * @return The bytes for imageKey.
      */
     com.google.protobuf.ByteString
         getImageKeyBytes();
 
     /**
-     * <code>string thumbnail_image_key = 3;</code>
+     * <code>string thumbnail_image_key = 20001;</code>
      * @return The thumbnailImageKey.
      */
     java.lang.String getThumbnailImageKey();
     /**
-     * <code>string thumbnail_image_key = 3;</code>
+     * <code>string thumbnail_image_key = 20001;</code>
      * @return The bytes for thumbnailImageKey.
      */
     com.google.protobuf.ByteString
@@ -127,11 +127,11 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
       return index_;
     }
 
-    public static final int IMAGE_KEY_FIELD_NUMBER = 2;
+    public static final int IMAGE_KEY_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object imageKey_ = "";
     /**
-     * <code>string image_key = 2;</code>
+     * <code>string image_key = 20000;</code>
      * @return The imageKey.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
       }
     }
     /**
-     * <code>string image_key = 2;</code>
+     * <code>string image_key = 20000;</code>
      * @return The bytes for imageKey.
      */
     @java.lang.Override
@@ -166,11 +166,11 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
       }
     }
 
-    public static final int THUMBNAIL_IMAGE_KEY_FIELD_NUMBER = 3;
+    public static final int THUMBNAIL_IMAGE_KEY_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private volatile java.lang.Object thumbnailImageKey_ = "";
     /**
-     * <code>string thumbnail_image_key = 3;</code>
+     * <code>string thumbnail_image_key = 20001;</code>
      * @return The thumbnailImageKey.
      */
     @java.lang.Override
@@ -187,7 +187,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
       }
     }
     /**
-     * <code>string thumbnail_image_key = 3;</code>
+     * <code>string thumbnail_image_key = 20001;</code>
      * @return The bytes for thumbnailImageKey.
      */
     @java.lang.Override
@@ -244,17 +244,17 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
       if (index_ != 0) {
         output.writeUInt32(1, index_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(imageKey_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, imageKey_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(thumbnailImageKey_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, thumbnailImageKey_);
-      }
       if (cBEBPHHOEEG_ != 0) {
         output.writeUInt32(4, cBEBPHHOEEG_);
       }
       if (hEMLOGOEFCH_ != false) {
         output.writeBool(5, hEMLOGOEFCH_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(imageKey_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, imageKey_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(thumbnailImageKey_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20001, thumbnailImageKey_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -264,12 +264,6 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, index_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(imageKey_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, imageKey_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(thumbnailImageKey_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, thumbnailImageKey_);
-      }
       if (cBEBPHHOEEG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, cBEBPHHOEEG_);
@@ -277,6 +271,12 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
       if (hEMLOGOEFCH_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(5, hEMLOGOEFCH_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(imageKey_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, imageKey_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(thumbnailImageKey_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20001, thumbnailImageKey_);
       }
       return size;
     }
@@ -580,16 +580,6 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 18: {
-                imageKey_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 26: {
-                thumbnailImageKey_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 26
               case 32: {
                 cBEBPHHOEEG_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
@@ -600,6 +590,16 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
+              case 160002: {
+                imageKey_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160002
+              case 160010: {
+                thumbnailImageKey_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -651,7 +651,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
 
       private java.lang.Object imageKey_ = "";
       /**
-       * <code>string image_key = 2;</code>
+       * <code>string image_key = 20000;</code>
        * @return The imageKey.
        */
       public java.lang.String getImageKey() {
@@ -667,7 +667,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>string image_key = 2;</code>
+       * <code>string image_key = 20000;</code>
        * @return The bytes for imageKey.
        */
       public com.google.protobuf.ByteString
@@ -684,7 +684,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>string image_key = 2;</code>
+       * <code>string image_key = 20000;</code>
        * @param value The imageKey to set.
        * @return This builder for chaining.
        */
@@ -697,7 +697,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>string image_key = 2;</code>
+       * <code>string image_key = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearImageKey() {
@@ -707,7 +707,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>string image_key = 2;</code>
+       * <code>string image_key = 20000;</code>
        * @param value The bytes for imageKey to set.
        * @return This builder for chaining.
        */
@@ -723,7 +723,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
 
       private java.lang.Object thumbnailImageKey_ = "";
       /**
-       * <code>string thumbnail_image_key = 3;</code>
+       * <code>string thumbnail_image_key = 20001;</code>
        * @return The thumbnailImageKey.
        */
       public java.lang.String getThumbnailImageKey() {
@@ -739,7 +739,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>string thumbnail_image_key = 3;</code>
+       * <code>string thumbnail_image_key = 20001;</code>
        * @return The bytes for thumbnailImageKey.
        */
       public com.google.protobuf.ByteString
@@ -756,7 +756,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>string thumbnail_image_key = 3;</code>
+       * <code>string thumbnail_image_key = 20001;</code>
        * @param value The thumbnailImageKey to set.
        * @return This builder for chaining.
        */
@@ -769,7 +769,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>string thumbnail_image_key = 3;</code>
+       * <code>string thumbnail_image_key = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearThumbnailImageKey() {
@@ -779,7 +779,7 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>string thumbnail_image_key = 3;</code>
+       * <code>string thumbnail_image_key = 20001;</code>
        * @param value The bytes for thumbnailImageKey to set.
        * @return This builder for chaining.
        */
@@ -922,12 +922,12 @@ public final class BeyondProfilePictureSlotInfo extends com.google.protobuf.Gene
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n#_BeyondProfilePictureSlotInfo.proto\"\210\001" +
+      "\n#_BeyondProfilePictureSlotInfo.proto\"\214\001" +
       "\n\035_BeyondProfilePictureSlotInfo\022\r\n\005index" +
-      "\030\001 \001(\r\022\021\n\timage_key\030\002 \001(\t\022\033\n\023thumbnail_i" +
-      "mage_key\030\003 \001(\t\022\023\n\013CBEBPHHOEEG\030\004 \001(\r\022\023\n\013H" +
-      "EMLOGOEFCH\030\005 \001(\010B\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\030\001 \001(\r\022\023\n\timage_key\030\240\234\001 \001(\t\022\035\n\023thumbnail" +
+      "_image_key\030\241\234\001 \001(\t\022\023\n\013CBEBPHHOEEG\030\004 \001(\r\022" +
+      "\023\n\013HEMLOGOEFCH\030\005 \001(\010B\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,7 +31,7 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cutscene_id = 7;</code>
+     * <code>uint32 cutscene_id = 3;</code>
      * @return The cutsceneId.
      */
     int getCutsceneId();
@@ -78,10 +78,10 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.CutSceneFinishNotifyOuterClass.CutSceneFinishNotify.class, emu.grasscutter.net.proto.CutSceneFinishNotifyOuterClass.CutSceneFinishNotify.Builder.class);
     }
 
-    public static final int CUTSCENE_ID_FIELD_NUMBER = 7;
+    public static final int CUTSCENE_ID_FIELD_NUMBER = 3;
     private int cutsceneId_ = 0;
     /**
-     * <code>uint32 cutscene_id = 7;</code>
+     * <code>uint32 cutscene_id = 3;</code>
      * @return The cutsceneId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (cutsceneId_ != 0) {
-        output.writeUInt32(7, cutsceneId_);
+        output.writeUInt32(3, cutsceneId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (cutsceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, cutsceneId_);
+          .computeUInt32Size(3, cutsceneId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 24: {
                 cutsceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
 
       private int cutsceneId_ ;
       /**
-       * <code>uint32 cutscene_id = 7;</code>
+       * <code>uint32 cutscene_id = 3;</code>
        * @return The cutsceneId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
         return cutsceneId_;
       }
       /**
-       * <code>uint32 cutscene_id = 7;</code>
+       * <code>uint32 cutscene_id = 3;</code>
        * @param value The cutsceneId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 cutscene_id = 7;</code>
+       * <code>uint32 cutscene_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCutsceneId() {
@@ -482,7 +482,7 @@ public final class CutSceneFinishNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032CutSceneFinishNotify.proto\"+\n\024CutScene" +
-      "FinishNotify\022\023\n\013cutscene_id\030\007 \001(\rB\033\n\031emu" +
+      "FinishNotify\022\023\n\013cutscene_id\030\003 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

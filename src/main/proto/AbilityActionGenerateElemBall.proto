@@ -6,6 +6,6 @@ option java_outer_classname = "AbilityActionGenerateElemBallOuterClass";
 import "Vector.proto";
 
 message AbilityActionGenerateElemBall {
-  Vector pos = 10;
-  Vector rot = 11;
+  Vector pos = 6;
+  Vector rot = 7;
 }

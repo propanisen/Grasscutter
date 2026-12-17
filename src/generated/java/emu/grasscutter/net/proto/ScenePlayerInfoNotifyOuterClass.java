@@ -31,25 +31,25 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> 
         getPlayerInfoListList();
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo getPlayerInfoList(int index);
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     int getPlayerInfoListCount();
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfoOrBuilder> 
         getPlayerInfoListOrBuilderList();
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.ScenePlayerInfoNotifyOuterClass.ScenePlayerInfoNotify.class, emu.grasscutter.net.proto.ScenePlayerInfoNotifyOuterClass.ScenePlayerInfoNotify.Builder.class);
     }
 
-    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 13;
+    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> playerInfoList_;
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> getPlayerInfoListList() {
       return playerInfoList_;
     }
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
       return playerInfoList_;
     }
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public int getPlayerInfoListCount() {
       return playerInfoList_.size();
     }
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo getPlayerInfoList(int index) {
       return playerInfoList_.get(index);
     }
     /**
-     * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+     * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < playerInfoList_.size(); i++) {
-        output.writeMessage(13, playerInfoList_.get(i));
+        output.writeMessage(4, playerInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 34: {
                 emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.parser(),
@@ -469,7 +469,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
                   playerInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfoOrBuilder> playerInfoListBuilder_;
 
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> getPlayerInfoListList() {
         if (playerInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public int getPlayerInfoListCount() {
         if (playerInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo getPlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo value) {
@@ -545,7 +545,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo value) {
         if (playerInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo value) {
@@ -588,7 +588,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(
           emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> values) {
@@ -631,7 +631,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public Builder removePlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder getPlayerInfoListBuilder(
           int index) {
         return internalGetPlayerInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfoOrBuilder> 
            getPlayerInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder addPlayerInfoListBuilder() {
         return internalGetPlayerInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder addPlayerInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ScenePlayerInfo player_info_list = 13;</code>
+       * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.Builder> 
            getPlayerInfoListBuilderList() {
@@ -788,7 +788,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033ScenePlayerInfoNotify.proto\032\025ScenePlay" +
       "erInfo.proto\"C\n\025ScenePlayerInfoNotify\022*\n" +
-      "\020player_info_list\030\r \003(\0132\020.ScenePlayerInf" +
+      "\020player_info_list\030\004 \003(\0132\020.ScenePlayerInf" +
       "oB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

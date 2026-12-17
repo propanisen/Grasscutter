@@ -31,13 +31,13 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 dungeon_entry_config_id = 8;</code>
+     * <code>uint32 dungeon_entry_config_id = 2;</code>
      * @return The dungeonEntryConfigId.
      */
     int getDungeonEntryConfigId();
@@ -84,10 +84,10 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.DungeonQuickOpenRsp._DungeonQuickOpenRsp.class, emu.grasscutter.net.proto.DungeonQuickOpenRsp._DungeonQuickOpenRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
       return retcode_;
     }
 
-    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 8;
+    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 2;
     private int dungeonEntryConfigId_ = 0;
     /**
-     * <code>uint32 dungeon_entry_config_id = 8;</code>
+     * <code>uint32 dungeon_entry_config_id = 2;</code>
      * @return The dungeonEntryConfigId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       if (dungeonEntryConfigId_ != 0) {
-        output.writeUInt32(8, dungeonEntryConfigId_);
+        output.writeUInt32(2, dungeonEntryConfigId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(7, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
       if (dungeonEntryConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, dungeonEntryConfigId_);
+          .computeUInt32Size(2, dungeonEntryConfigId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(7, retcode_);
       }
       return size;
     }
@@ -398,15 +398,15 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
                 done = true;
                 break;
               case 16: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 64: {
                 dungeonEntryConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 16
+              case 56: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -458,7 +458,7 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
 
       private int dungeonEntryConfigId_ ;
       /**
-       * <code>uint32 dungeon_entry_config_id = 8;</code>
+       * <code>uint32 dungeon_entry_config_id = 2;</code>
        * @return The dungeonEntryConfigId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
         return dungeonEntryConfigId_;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 8;</code>
+       * <code>uint32 dungeon_entry_config_id = 2;</code>
        * @param value The dungeonEntryConfigId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 8;</code>
+       * <code>uint32 dungeon_entry_config_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonEntryConfigId() {
@@ -554,8 +554,8 @@ public final class DungeonQuickOpenRsp extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_DungeonQuickOpenRsp.proto\"H\n\024_Dungeon" +
-      "QuickOpenRsp\022\017\n\007retcode\030\002 \001(\005\022\037\n\027dungeon" +
-      "_entry_config_id\030\010 \001(\rB\033\n\031emu.grasscutte" +
+      "QuickOpenRsp\022\017\n\007retcode\030\007 \001(\005\022\037\n\027dungeon" +
+      "_entry_config_id\030\002 \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

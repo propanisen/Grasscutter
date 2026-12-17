@@ -31,41 +31,41 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 10;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 10;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 10;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
     long getAvatarGuidList(int index);
 
     /**
-     * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+     * <code>repeated uint64 MNCEBDCODIE = 13;</code>
      * @return A list containing the mNCEBDCODIE.
      */
     java.util.List<java.lang.Long> getMNCEBDCODIEList();
     /**
-     * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+     * <code>repeated uint64 MNCEBDCODIE = 13;</code>
      * @return The count of mNCEBDCODIE.
      */
     int getMNCEBDCODIECount();
     /**
-     * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+     * <code>repeated uint64 MNCEBDCODIE = 13;</code>
      * @param index The index of the element to return.
      * @return The mNCEBDCODIE at the given index.
      */
     long getMNCEBDCODIE(int index);
 
     /**
-     * <code>uint32 flycloak_id = 2;</code>
+     * <code>uint32 flycloak_id = 15;</code>
      * @return The flycloakId.
      */
     int getFlycloakId();
@@ -120,12 +120,12 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.AvatarWearFlycloakRspOuterClass.AvatarWearFlycloakRsp.class, emu.grasscutter.net.proto.AvatarWearFlycloakRspOuterClass.AvatarWearFlycloakRsp.Builder.class);
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 9;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 10;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -134,14 +134,14 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 10;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 10;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -150,12 +150,12 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
     }
     private int avatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int MNCEBDCODIE_FIELD_NUMBER = 14;
+    public static final int MNCEBDCODIE_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList mNCEBDCODIE_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+     * <code>repeated uint64 MNCEBDCODIE = 13;</code>
      * @return A list containing the mNCEBDCODIE.
      */
     @java.lang.Override
@@ -164,14 +164,14 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
       return mNCEBDCODIE_;
     }
     /**
-     * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+     * <code>repeated uint64 MNCEBDCODIE = 13;</code>
      * @return The count of mNCEBDCODIE.
      */
     public int getMNCEBDCODIECount() {
       return mNCEBDCODIE_.size();
     }
     /**
-     * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+     * <code>repeated uint64 MNCEBDCODIE = 13;</code>
      * @param index The index of the element to return.
      * @return The mNCEBDCODIE at the given index.
      */
@@ -180,10 +180,10 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
     }
     private int mNCEBDCODIEMemoizedSerializedSize = -1;
 
-    public static final int FLYCLOAK_ID_FIELD_NUMBER = 2;
+    public static final int FLYCLOAK_ID_FIELD_NUMBER = 15;
     private int flycloakId_ = 0;
     /**
-     * <code>uint32 flycloak_id = 2;</code>
+     * <code>uint32 flycloak_id = 15;</code>
      * @return The flycloakId.
      */
     @java.lang.Override
@@ -217,11 +217,8 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (flycloakId_ != 0) {
-        output.writeUInt32(2, flycloakId_);
-      }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(82);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -231,20 +228,19 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         output.writeInt32(12, retcode_);
       }
       if (getMNCEBDCODIEList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(mNCEBDCODIEMemoizedSerializedSize);
       }
       for (int i = 0; i < mNCEBDCODIE_.size(); i++) {
         output.writeUInt64NoTag(mNCEBDCODIE_.getLong(i));
       }
+      if (flycloakId_ != 0) {
+        output.writeUInt32(15, flycloakId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (flycloakId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, flycloakId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -276,6 +272,10 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
               .computeInt32SizeNoTag(dataSize);
         }
         mNCEBDCODIEMemoizedSerializedSize = dataSize;
+      }
+      if (flycloakId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, flycloakId_);
       }
       return size;
     }
@@ -580,18 +580,13 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 16: {
-                flycloakId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 72: {
+              case 80: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
                 avatarGuidList_.addLong(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 80
+              case 82: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarGuidListIsMutable();
@@ -600,19 +595,19 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
+              } // case 82
               case 96: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 96
-              case 112: {
+              case 104: {
                 long v = input.readUInt64();
                 ensureMNCEBDCODIEIsMutable();
                 mNCEBDCODIE_.addLong(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMNCEBDCODIEIsMutable();
@@ -621,7 +616,12 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 106
+              case 120: {
+                flycloakId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -647,7 +647,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 10;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -656,14 +656,14 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 10;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 10;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -671,7 +671,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -686,7 +686,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 10;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -699,7 +699,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 10;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -713,7 +713,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -731,7 +731,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+       * <code>repeated uint64 MNCEBDCODIE = 13;</code>
        * @return A list containing the mNCEBDCODIE.
        */
       public java.util.List<java.lang.Long>
@@ -740,14 +740,14 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return mNCEBDCODIE_;
       }
       /**
-       * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+       * <code>repeated uint64 MNCEBDCODIE = 13;</code>
        * @return The count of mNCEBDCODIE.
        */
       public int getMNCEBDCODIECount() {
         return mNCEBDCODIE_.size();
       }
       /**
-       * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+       * <code>repeated uint64 MNCEBDCODIE = 13;</code>
        * @param index The index of the element to return.
        * @return The mNCEBDCODIE at the given index.
        */
@@ -755,7 +755,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return mNCEBDCODIE_.getLong(index);
       }
       /**
-       * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+       * <code>repeated uint64 MNCEBDCODIE = 13;</code>
        * @param index The index to set the value at.
        * @param value The mNCEBDCODIE to set.
        * @return This builder for chaining.
@@ -770,7 +770,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+       * <code>repeated uint64 MNCEBDCODIE = 13;</code>
        * @param value The mNCEBDCODIE to add.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+       * <code>repeated uint64 MNCEBDCODIE = 13;</code>
        * @param values The mNCEBDCODIE to add.
        * @return This builder for chaining.
        */
@@ -797,7 +797,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 MNCEBDCODIE = 14;</code>
+       * <code>repeated uint64 MNCEBDCODIE = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMNCEBDCODIE() {
@@ -809,7 +809,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
 
       private int flycloakId_ ;
       /**
-       * <code>uint32 flycloak_id = 2;</code>
+       * <code>uint32 flycloak_id = 15;</code>
        * @return The flycloakId.
        */
       @java.lang.Override
@@ -817,7 +817,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return flycloakId_;
       }
       /**
-       * <code>uint32 flycloak_id = 2;</code>
+       * <code>uint32 flycloak_id = 15;</code>
        * @param value The flycloakId to set.
        * @return This builder for chaining.
        */
@@ -829,7 +829,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 flycloak_id = 2;</code>
+       * <code>uint32 flycloak_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearFlycloakId() {
@@ -937,8 +937,8 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033AvatarWearFlycloakRsp.proto\"l\n\025AvatarW" +
-      "earFlycloakRsp\022\030\n\020avatar_guid_list\030\t \003(\004" +
-      "\022\023\n\013MNCEBDCODIE\030\016 \003(\004\022\023\n\013flycloak_id\030\002 \001" +
+      "earFlycloakRsp\022\030\n\020avatar_guid_list\030\n \003(\004" +
+      "\022\023\n\013MNCEBDCODIE\030\r \003(\004\022\023\n\013flycloak_id\030\017 \001" +
       "(\r\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };

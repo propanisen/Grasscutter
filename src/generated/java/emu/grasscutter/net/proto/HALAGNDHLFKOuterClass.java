@@ -31,36 +31,36 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+     * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
      * @return A list containing the hALONGEGOEJ.
      */
     java.util.List<java.lang.Integer> getHALONGEGOEJList();
     /**
-     * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+     * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
      * @return The count of hALONGEGOEJ.
      */
     int getHALONGEGOEJCount();
     /**
-     * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+     * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
      * @param index The index of the element to return.
      * @return The hALONGEGOEJ at the given index.
      */
     int getHALONGEGOEJ(int index);
 
     /**
-     * <code>bool _is_reward_claimed = 4;</code>
+     * <code>bool _is_reward_claimed = 3;</code>
      * @return The isRewardClaimed.
      */
     boolean getIsRewardClaimed();
 
     /**
-     * <code>uint32 _beatmap_id = 11;</code>
+     * <code>uint32 _beatmap_id = 20001;</code>
      * @return The beatmapId.
      */
     int getBeatmapId();
 
     /**
-     * <code>uint32 max_score = 10;</code>
+     * <code>uint32 max_score = 20002;</code>
      * @return The maxScore.
      */
     int getMaxScore();
@@ -108,12 +108,12 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HALAGNDHLFKOuterClass.HALAGNDHLFK.class, emu.grasscutter.net.proto.HALAGNDHLFKOuterClass.HALAGNDHLFK.Builder.class);
     }
 
-    public static final int HALONGEGOEJ_FIELD_NUMBER = 5;
+    public static final int HALONGEGOEJ_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList hALONGEGOEJ_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+     * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
      * @return A list containing the hALONGEGOEJ.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
       return hALONGEGOEJ_;
     }
     /**
-     * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+     * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
      * @return The count of hALONGEGOEJ.
      */
     public int getHALONGEGOEJCount() {
       return hALONGEGOEJ_.size();
     }
     /**
-     * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+     * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
      * @param index The index of the element to return.
      * @return The hALONGEGOEJ at the given index.
      */
@@ -138,10 +138,10 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int hALONGEGOEJMemoizedSerializedSize = -1;
 
-    public static final int _IS_REWARD_CLAIMED_FIELD_NUMBER = 4;
+    public static final int _IS_REWARD_CLAIMED_FIELD_NUMBER = 3;
     private boolean IsRewardClaimed_ = false;
     /**
-     * <code>bool _is_reward_claimed = 4;</code>
+     * <code>bool _is_reward_claimed = 3;</code>
      * @return The isRewardClaimed.
      */
     @java.lang.Override
@@ -149,10 +149,10 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
       return IsRewardClaimed_;
     }
 
-    public static final int _BEATMAP_ID_FIELD_NUMBER = 11;
+    public static final int _BEATMAP_ID_FIELD_NUMBER = 20001;
     private int BeatmapId_ = 0;
     /**
-     * <code>uint32 _beatmap_id = 11;</code>
+     * <code>uint32 _beatmap_id = 20001;</code>
      * @return The beatmapId.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
       return BeatmapId_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 10;
+    public static final int MAX_SCORE_FIELD_NUMBER = 20002;
     private int maxScore_ = 0;
     /**
-     * <code>uint32 max_score = 10;</code>
+     * <code>uint32 max_score = 20002;</code>
      * @return The maxScore.
      */
     @java.lang.Override
@@ -187,20 +187,20 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       if (IsRewardClaimed_ != false) {
-        output.writeBool(4, IsRewardClaimed_);
+        output.writeBool(3, IsRewardClaimed_);
       }
       if (getHALONGEGOEJList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(hALONGEGOEJMemoizedSerializedSize);
       }
       for (int i = 0; i < hALONGEGOEJ_.size(); i++) {
         output.writeUInt32NoTag(hALONGEGOEJ_.getInt(i));
       }
-      if (maxScore_ != 0) {
-        output.writeUInt32(10, maxScore_);
-      }
       if (BeatmapId_ != 0) {
-        output.writeUInt32(11, BeatmapId_);
+        output.writeUInt32(20001, BeatmapId_);
+      }
+      if (maxScore_ != 0) {
+        output.writeUInt32(20002, maxScore_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -208,7 +208,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (IsRewardClaimed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, IsRewardClaimed_);
+          .computeBoolSize(3, IsRewardClaimed_);
       }
       {
         int dataSize = 0;
@@ -218,19 +218,19 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getHALONGEGOEJList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         hALONGEGOEJMemoizedSerializedSize = dataSize;
       }
-      if (maxScore_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, maxScore_);
-      }
       if (BeatmapId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, BeatmapId_);
+          .computeUInt32Size(20001, BeatmapId_);
+      }
+      if (maxScore_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, maxScore_);
       }
       return size;
     }
@@ -525,18 +525,18 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 24: {
                 IsRewardClaimed_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 40: {
+              } // case 24
+              case 160000: {
                 int v = input.readUInt32();
                 ensureHALONGEGOEJIsMutable();
                 hALONGEGOEJ_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureHALONGEGOEJIsMutable();
@@ -545,17 +545,17 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 80: {
-                maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 88: {
+              } // case 160002
+              case 160008: {
                 BeatmapId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 160008
+              case 160016: {
+                maxScore_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -581,7 +581,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+       * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
        * @return A list containing the hALONGEGOEJ.
        */
       public java.util.List<java.lang.Integer>
@@ -590,14 +590,14 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return hALONGEGOEJ_;
       }
       /**
-       * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+       * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
        * @return The count of hALONGEGOEJ.
        */
       public int getHALONGEGOEJCount() {
         return hALONGEGOEJ_.size();
       }
       /**
-       * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+       * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
        * @param index The index of the element to return.
        * @return The hALONGEGOEJ at the given index.
        */
@@ -605,7 +605,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return hALONGEGOEJ_.getInt(index);
       }
       /**
-       * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+       * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
        * @param index The index to set the value at.
        * @param value The hALONGEGOEJ to set.
        * @return This builder for chaining.
@@ -620,7 +620,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+       * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
        * @param value The hALONGEGOEJ to add.
        * @return This builder for chaining.
        */
@@ -633,7 +633,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+       * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
        * @param values The hALONGEGOEJ to add.
        * @return This builder for chaining.
        */
@@ -647,7 +647,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 HALONGEGOEJ = 5;</code>
+       * <code>repeated uint32 HALONGEGOEJ = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearHALONGEGOEJ() {
@@ -659,7 +659,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean IsRewardClaimed_ ;
       /**
-       * <code>bool _is_reward_claimed = 4;</code>
+       * <code>bool _is_reward_claimed = 3;</code>
        * @return The isRewardClaimed.
        */
       @java.lang.Override
@@ -667,7 +667,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return IsRewardClaimed_;
       }
       /**
-       * <code>bool _is_reward_claimed = 4;</code>
+       * <code>bool _is_reward_claimed = 3;</code>
        * @param value The isRewardClaimed to set.
        * @return This builder for chaining.
        */
@@ -679,7 +679,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool _is_reward_claimed = 4;</code>
+       * <code>bool _is_reward_claimed = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRewardClaimed() {
@@ -691,7 +691,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int BeatmapId_ ;
       /**
-       * <code>uint32 _beatmap_id = 11;</code>
+       * <code>uint32 _beatmap_id = 20001;</code>
        * @return The beatmapId.
        */
       @java.lang.Override
@@ -699,7 +699,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return BeatmapId_;
       }
       /**
-       * <code>uint32 _beatmap_id = 11;</code>
+       * <code>uint32 _beatmap_id = 20001;</code>
        * @param value The beatmapId to set.
        * @return This builder for chaining.
        */
@@ -711,7 +711,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _beatmap_id = 11;</code>
+       * <code>uint32 _beatmap_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeatmapId() {
@@ -723,7 +723,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int maxScore_ ;
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20002;</code>
        * @return The maxScore.
        */
       @java.lang.Override
@@ -731,7 +731,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return maxScore_;
       }
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20002;</code>
        * @param value The maxScore to set.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
@@ -818,10 +818,11 @@ public final class HALAGNDHLFKOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HALAGNDHLFK.proto\"f\n\013HALAGNDHLFK\022\023\n\013HA" +
-      "LONGEGOEJ\030\005 \003(\r\022\032\n\022_is_reward_claimed\030\004 " +
-      "\001(\010\022\023\n\013_beatmap_id\030\013 \001(\r\022\021\n\tmax_score\030\n " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021HALAGNDHLFK.proto\"l\n\013HALAGNDHLFK\022\025\n\013HA" +
+      "LONGEGOEJ\030\240\234\001 \003(\r\022\032\n\022_is_reward_claimed\030" +
+      "\003 \001(\010\022\025\n\013_beatmap_id\030\241\234\001 \001(\r\022\023\n\tmax_scor" +
+      "e\030\242\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,48 +31,48 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+     * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
      * @return A list containing the cIIOIKFAPHF.
      */
     java.util.List<java.lang.Integer> getCIIOIKFAPHFList();
     /**
-     * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+     * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
      * @return The count of cIIOIKFAPHF.
      */
     int getCIIOIKFAPHFCount();
     /**
-     * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+     * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
      * @param index The index of the element to return.
      * @return The cIIOIKFAPHF at the given index.
      */
     int getCIIOIKFAPHF(int index);
 
     /**
-     * <code>uint32 IDAGPFELMMH = 11;</code>
+     * <code>uint32 IDAGPFELMMH = 20001;</code>
      * @return The iDAGPFELMMH.
      */
     int getIDAGPFELMMH();
 
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 20002;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 best_score = 1;</code>
+     * <code>uint32 best_score = 20003;</code>
      * @return The bestScore.
      */
     int getBestScore();
 
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 10;</code>
+     * <code>bool is_open = 20005;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
@@ -120,12 +120,12 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.KOCMFKMIOLGOuterClass.KOCMFKMIOLG.class, emu.grasscutter.net.proto.KOCMFKMIOLGOuterClass.KOCMFKMIOLG.Builder.class);
     }
 
-    public static final int CIIOIKFAPHF_FIELD_NUMBER = 8;
+    public static final int CIIOIKFAPHF_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList cIIOIKFAPHF_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+     * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
      * @return A list containing the cIIOIKFAPHF.
      */
     @java.lang.Override
@@ -134,14 +134,14 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
       return cIIOIKFAPHF_;
     }
     /**
-     * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+     * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
      * @return The count of cIIOIKFAPHF.
      */
     public int getCIIOIKFAPHFCount() {
       return cIIOIKFAPHF_.size();
     }
     /**
-     * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+     * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
      * @param index The index of the element to return.
      * @return The cIIOIKFAPHF at the given index.
      */
@@ -150,10 +150,10 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int cIIOIKFAPHFMemoizedSerializedSize = -1;
 
-    public static final int IDAGPFELMMH_FIELD_NUMBER = 11;
+    public static final int IDAGPFELMMH_FIELD_NUMBER = 20001;
     private int iDAGPFELMMH_ = 0;
     /**
-     * <code>uint32 IDAGPFELMMH = 11;</code>
+     * <code>uint32 IDAGPFELMMH = 20001;</code>
      * @return The iDAGPFELMMH.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
       return iDAGPFELMMH_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 14;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20002;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 20002;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 1;
+    public static final int BEST_SCORE_FIELD_NUMBER = 20003;
     private int bestScore_ = 0;
     /**
-     * <code>uint32 best_score = 1;</code>
+     * <code>uint32 best_score = 20003;</code>
      * @return The bestScore.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
       return bestScore_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 3;
+    public static final int IS_FINISH_FIELD_NUMBER = 20004;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 10;
+    public static final int IS_OPEN_FIELD_NUMBER = 20005;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 10;</code>
+     * <code>bool is_open = 20005;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -220,40 +220,32 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (bestScore_ != 0) {
-        output.writeUInt32(1, bestScore_);
-      }
-      if (isFinish_ != false) {
-        output.writeBool(3, isFinish_);
-      }
       if (getCIIOIKFAPHFList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(cIIOIKFAPHFMemoizedSerializedSize);
       }
       for (int i = 0; i < cIIOIKFAPHF_.size(); i++) {
         output.writeUInt32NoTag(cIIOIKFAPHF_.getInt(i));
       }
-      if (isOpen_ != false) {
-        output.writeBool(10, isOpen_);
-      }
       if (iDAGPFELMMH_ != 0) {
-        output.writeUInt32(11, iDAGPFELMMH_);
+        output.writeUInt32(20001, iDAGPFELMMH_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(14, levelId_);
+        output.writeUInt32(20002, levelId_);
+      }
+      if (bestScore_ != 0) {
+        output.writeUInt32(20003, bestScore_);
+      }
+      if (isFinish_ != false) {
+        output.writeBool(20004, isFinish_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(20005, isOpen_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bestScore_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, bestScore_);
-      }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isFinish_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < cIIOIKFAPHF_.size(); i++) {
@@ -262,23 +254,31 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getCIIOIKFAPHFList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         cIIOIKFAPHFMemoizedSerializedSize = dataSize;
       }
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isOpen_);
-      }
       if (iDAGPFELMMH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, iDAGPFELMMH_);
+          .computeUInt32Size(20001, iDAGPFELMMH_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, levelId_);
+          .computeUInt32Size(20002, levelId_);
+      }
+      if (bestScore_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, bestScore_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, isFinish_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20005, isOpen_);
       }
       return size;
     }
@@ -596,23 +596,13 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 24: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 64: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureCIIOIKFAPHFIsMutable();
                 cIIOIKFAPHF_.addInt(v);
                 break;
-              } // case 64
-              case 66: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureCIIOIKFAPHFIsMutable();
@@ -621,22 +611,32 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 66
-              case 80: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 80
-              case 88: {
+              } // case 160002
+              case 160008: {
                 iDAGPFELMMH_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 112: {
+              } // case 160008
+              case 160016: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 160016
+              case 160024: {
+                bestScore_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -662,7 +662,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+       * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
        * @return A list containing the cIIOIKFAPHF.
        */
       public java.util.List<java.lang.Integer>
@@ -671,14 +671,14 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return cIIOIKFAPHF_;
       }
       /**
-       * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+       * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
        * @return The count of cIIOIKFAPHF.
        */
       public int getCIIOIKFAPHFCount() {
         return cIIOIKFAPHF_.size();
       }
       /**
-       * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+       * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
        * @param index The index of the element to return.
        * @return The cIIOIKFAPHF at the given index.
        */
@@ -686,7 +686,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return cIIOIKFAPHF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+       * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
        * @param index The index to set the value at.
        * @param value The cIIOIKFAPHF to set.
        * @return This builder for chaining.
@@ -701,7 +701,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+       * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
        * @param value The cIIOIKFAPHF to add.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+       * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
        * @param values The cIIOIKFAPHF to add.
        * @return This builder for chaining.
        */
@@ -728,7 +728,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CIIOIKFAPHF = 8;</code>
+       * <code>repeated uint32 CIIOIKFAPHF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearCIIOIKFAPHF() {
@@ -740,7 +740,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iDAGPFELMMH_ ;
       /**
-       * <code>uint32 IDAGPFELMMH = 11;</code>
+       * <code>uint32 IDAGPFELMMH = 20001;</code>
        * @return The iDAGPFELMMH.
        */
       @java.lang.Override
@@ -748,7 +748,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return iDAGPFELMMH_;
       }
       /**
-       * <code>uint32 IDAGPFELMMH = 11;</code>
+       * <code>uint32 IDAGPFELMMH = 20001;</code>
        * @param value The iDAGPFELMMH to set.
        * @return This builder for chaining.
        */
@@ -760,7 +760,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IDAGPFELMMH = 11;</code>
+       * <code>uint32 IDAGPFELMMH = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIDAGPFELMMH() {
@@ -772,7 +772,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -780,7 +780,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -792,7 +792,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -804,7 +804,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bestScore_ ;
       /**
-       * <code>uint32 best_score = 1;</code>
+       * <code>uint32 best_score = 20003;</code>
        * @return The bestScore.
        */
       @java.lang.Override
@@ -812,7 +812,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return bestScore_;
       }
       /**
-       * <code>uint32 best_score = 1;</code>
+       * <code>uint32 best_score = 20003;</code>
        * @param value The bestScore to set.
        * @return This builder for chaining.
        */
@@ -824,7 +824,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 best_score = 1;</code>
+       * <code>uint32 best_score = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearBestScore() {
@@ -836,7 +836,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -844,7 +844,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 20004;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -856,7 +856,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -868,7 +868,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 10;</code>
+       * <code>bool is_open = 20005;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -876,7 +876,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 10;</code>
+       * <code>bool is_open = 20005;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -888,7 +888,7 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 10;</code>
+       * <code>bool is_open = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -963,11 +963,11 @@ public final class KOCMFKMIOLGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KOCMFKMIOLG.proto\"\201\001\n\013KOCMFKMIOLG\022\023\n\013C" +
-      "IIOIKFAPHF\030\010 \003(\r\022\023\n\013IDAGPFELMMH\030\013 \001(\r\022\020\n" +
-      "\010level_id\030\016 \001(\r\022\022\n\nbest_score\030\001 \001(\r\022\021\n\ti" +
-      "s_finish\030\003 \001(\010\022\017\n\007is_open\030\n \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\021KOCMFKMIOLG.proto\"\215\001\n\013KOCMFKMIOLG\022\025\n\013C" +
+      "IIOIKFAPHF\030\240\234\001 \003(\r\022\025\n\013IDAGPFELMMH\030\241\234\001 \001(" +
+      "\r\022\022\n\010level_id\030\242\234\001 \001(\r\022\024\n\nbest_score\030\243\234\001 " +
+      "\001(\r\022\023\n\tis_finish\030\244\234\001 \001(\010\022\021\n\007is_open\030\245\234\001 " +
+      "\001(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

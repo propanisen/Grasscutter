@@ -5,7 +5,7 @@ import "_BeyondProfilePictureSlotInfo.proto";
 // 7.2 OBCFGKIADAI / 3237.
 message _BeyondProfilePictureDataNotify {
   _BeyondProfilePicture beyond_profile_picture = 1;
-  repeated _BeyondProfilePictureSlotInfo slot_info_list = 5;
-  bool HEMLOGOEFCH = 8;
+  repeated _BeyondProfilePictureSlotInfo slot_info_list = 14;
+  bool HEMLOGOEFCH = 7;
   uint32 KAIAMCHIIOE = 15;
 }

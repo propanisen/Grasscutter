@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "ItemParam.proto";
 
 message TakeOfferingLevelRewardRsp {
-  repeated ItemParam item_list = 5;
-  int32 retcode = 12;
-  uint32 take_level = 7;
-  uint32 offering_id = 11;
+  repeated ItemParam item_list = 6;
+  int32 retcode = 11;
+  uint32 take_level = 9;
+  uint32 offering_id = 8;
 }

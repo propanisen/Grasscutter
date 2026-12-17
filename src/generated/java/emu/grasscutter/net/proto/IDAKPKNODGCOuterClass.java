@@ -31,13 +31,13 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 id = 1;</code>
+     * <code>uint32 id = 20000;</code>
      * @return The id.
      */
     int getId();
 
     /**
-     * <code>float cur_value = 2;</code>
+     * <code>float cur_value = 20001;</code>
      * @return The curValue.
      */
     float getCurValue();
@@ -84,10 +84,10 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IDAKPKNODGCOuterClass.IDAKPKNODGC.class, emu.grasscutter.net.proto.IDAKPKNODGCOuterClass.IDAKPKNODGC.Builder.class);
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
+    public static final int ID_FIELD_NUMBER = 20000;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 1;</code>
+     * <code>uint32 id = 20000;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
       return id_;
     }
 
-    public static final int CUR_VALUE_FIELD_NUMBER = 2;
+    public static final int CUR_VALUE_FIELD_NUMBER = 20001;
     private float curValue_ = 0F;
     /**
-     * <code>float cur_value = 2;</code>
+     * <code>float cur_value = 20001;</code>
      * @return The curValue.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (id_ != 0) {
-        output.writeUInt32(1, id_);
+        output.writeUInt32(20000, id_);
       }
       if (java.lang.Float.floatToRawIntBits(curValue_) != 0) {
-        output.writeFloat(2, curValue_);
+        output.writeFloat(20001, curValue_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, id_);
+          .computeUInt32Size(20000, id_);
       }
       if (java.lang.Float.floatToRawIntBits(curValue_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(2, curValue_);
+          .computeFloatSize(20001, curValue_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 id_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 21: {
+              } // case 160000
+              case 160013: {
                 curValue_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 21
+              } // case 160013
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int id_ ;
       /**
-       * <code>uint32 id = 1;</code>
+       * <code>uint32 id = 20000;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
         return id_;
       }
       /**
-       * <code>uint32 id = 1;</code>
+       * <code>uint32 id = 20000;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 id = 1;</code>
+       * <code>uint32 id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -460,7 +460,7 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
 
       private float curValue_ ;
       /**
-       * <code>float cur_value = 2;</code>
+       * <code>float cur_value = 20001;</code>
        * @return The curValue.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
         return curValue_;
       }
       /**
-       * <code>float cur_value = 2;</code>
+       * <code>float cur_value = 20001;</code>
        * @param value The curValue to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float cur_value = 2;</code>
+       * <code>float cur_value = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurValue() {
@@ -555,9 +555,9 @@ public final class IDAKPKNODGCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021IDAKPKNODGC.proto\",\n\013IDAKPKNODGC\022\n\n\002id" +
-      "\030\001 \001(\r\022\021\n\tcur_value\030\002 \001(\002B\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n\021IDAKPKNODGC.proto\"0\n\013IDAKPKNODGC\022\014\n\002id" +
+      "\030\240\234\001 \001(\r\022\023\n\tcur_value\030\241\234\001 \001(\002B\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

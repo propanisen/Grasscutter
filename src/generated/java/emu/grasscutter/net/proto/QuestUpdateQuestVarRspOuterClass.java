@@ -31,25 +31,25 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 parent_quest_var_seq = 11;</code>
+     * <code>uint32 parent_quest_var_seq = 7;</code>
      * @return The parentQuestVarSeq.
      */
     int getParentQuestVarSeq();
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 quest_id = 8;</code>
+     * <code>uint32 quest_id = 1;</code>
      * @return The questId.
      */
     int getQuestId();
 
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 4;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
@@ -96,10 +96,10 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.QuestUpdateQuestVarRspOuterClass.QuestUpdateQuestVarRsp.class, emu.grasscutter.net.proto.QuestUpdateQuestVarRspOuterClass.QuestUpdateQuestVarRsp.Builder.class);
     }
 
-    public static final int PARENT_QUEST_VAR_SEQ_FIELD_NUMBER = 11;
+    public static final int PARENT_QUEST_VAR_SEQ_FIELD_NUMBER = 7;
     private int parentQuestVarSeq_ = 0;
     /**
-     * <code>uint32 parent_quest_var_seq = 11;</code>
+     * <code>uint32 parent_quest_var_seq = 7;</code>
      * @return The parentQuestVarSeq.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
       return parentQuestVarSeq_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
       return retcode_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 8;
+    public static final int QUEST_ID_FIELD_NUMBER = 1;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 8;</code>
+     * <code>uint32 quest_id = 1;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
       return questId_;
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 9;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 4;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 4;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
-      }
       if (questId_ != 0) {
-        output.writeUInt32(8, questId_);
+        output.writeUInt32(1, questId_);
       }
       if (parentQuestId_ != 0) {
-        output.writeUInt32(9, parentQuestId_);
+        output.writeUInt32(4, parentQuestId_);
       }
       if (parentQuestVarSeq_ != 0) {
-        output.writeUInt32(11, parentQuestVarSeq_);
+        output.writeUInt32(7, parentQuestVarSeq_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
-      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, questId_);
+          .computeUInt32Size(1, questId_);
       }
       if (parentQuestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, parentQuestId_);
+          .computeUInt32Size(4, parentQuestId_);
       }
       if (parentQuestVarSeq_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, parentQuestVarSeq_);
+          .computeUInt32Size(7, parentQuestVarSeq_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -467,26 +467,26 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 48: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 64: {
+              case 8: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
-              case 72: {
+              } // case 8
+              case 32: {
                 parentQuestId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 72
-              case 88: {
+              } // case 32
+              case 56: {
                 parentQuestVarSeq_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 56
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -506,7 +506,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
 
       private int parentQuestVarSeq_ ;
       /**
-       * <code>uint32 parent_quest_var_seq = 11;</code>
+       * <code>uint32 parent_quest_var_seq = 7;</code>
        * @return The parentQuestVarSeq.
        */
       @java.lang.Override
@@ -514,7 +514,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return parentQuestVarSeq_;
       }
       /**
-       * <code>uint32 parent_quest_var_seq = 11;</code>
+       * <code>uint32 parent_quest_var_seq = 7;</code>
        * @param value The parentQuestVarSeq to set.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 parent_quest_var_seq = 11;</code>
+       * <code>uint32 parent_quest_var_seq = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestVarSeq() {
@@ -538,7 +538,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -570,7 +570,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 8;</code>
+       * <code>uint32 quest_id = 1;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -578,7 +578,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 8;</code>
+       * <code>uint32 quest_id = 1;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -590,7 +590,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 quest_id = 8;</code>
+       * <code>uint32 quest_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -602,7 +602,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 4;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 4;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -699,8 +699,8 @@ public final class QuestUpdateQuestVarRspOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034QuestUpdateQuestVarRsp.proto\"r\n\026QuestU" +
       "pdateQuestVarRsp\022\034\n\024parent_quest_var_seq" +
-      "\030\013 \001(\r\022\017\n\007retcode\030\006 \001(\005\022\020\n\010quest_id\030\010 \001(" +
-      "\r\022\027\n\017parent_quest_id\030\t \001(\rB\033\n\031emu.grassc" +
+      "\030\007 \001(\r\022\017\n\007retcode\030\017 \001(\005\022\020\n\010quest_id\030\001 \001(" +
+      "\r\022\027\n\017parent_quest_id\030\004 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

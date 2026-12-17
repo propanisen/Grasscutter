@@ -31,27 +31,27 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
      * @return Whether the cDKNGAEHLMM field is set.
      */
     boolean hasCDKNGAEHLMM();
     /**
-     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
      * @return The cDKNGAEHLMM.
      */
     emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL getCDKNGAEHLMM();
     /**
-     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
      */
     emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCLOrBuilder getCDKNGAEHLMMOrBuilder();
 
     /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+     * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
      * @return The enum numeric value on the wire for iMBIHDBGJHK.
      */
     int getIMBIHDBGJHKValue();
     /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+     * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
      * @return The iMBIHDBGJHK.
      */
     emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD getIMBIHDBGJHK();
@@ -100,10 +100,10 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int CDKNGAEHLMM_FIELD_NUMBER = 2;
+    public static final int CDKNGAEHLMM_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL cDKNGAEHLMM_;
     /**
-     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
      * @return Whether the cDKNGAEHLMM field is set.
      */
     @java.lang.Override
@@ -111,7 +111,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
      * @return The cDKNGAEHLMM.
      */
     @java.lang.Override
@@ -119,24 +119,24 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
       return cDKNGAEHLMM_ == null ? emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.getDefaultInstance() : cDKNGAEHLMM_;
     }
     /**
-     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+     * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCLOrBuilder getCDKNGAEHLMMOrBuilder() {
       return cDKNGAEHLMM_ == null ? emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.getDefaultInstance() : cDKNGAEHLMM_;
     }
 
-    public static final int IMBIHDBGJHK_FIELD_NUMBER = 1;
+    public static final int IMBIHDBGJHK_FIELD_NUMBER = 20001;
     private int iMBIHDBGJHK_ = 0;
     /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+     * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
      * @return The enum numeric value on the wire for iMBIHDBGJHK.
      */
     @java.lang.Override public int getIMBIHDBGJHKValue() {
       return iMBIHDBGJHK_;
     }
     /**
-     * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+     * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
      * @return The iMBIHDBGJHK.
      */
     @java.lang.Override public emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD getIMBIHDBGJHK() {
@@ -158,23 +158,23 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
-        output.writeEnum(1, iMBIHDBGJHK_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getCDKNGAEHLMM());
+        output.writeMessage(20000, getCDKNGAEHLMM());
+      }
+      if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
+        output.writeEnum(20001, iMBIHDBGJHK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, iMBIHDBGJHK_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getCDKNGAEHLMM());
+          .computeMessageSize(20000, getCDKNGAEHLMM());
+      }
+      if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(20001, iMBIHDBGJHK_);
       }
       return size;
     }
@@ -454,18 +454,18 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                iMBIHDBGJHK_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 18: {
+              case 160002: {
                 input.readMessage(
                     internalGetCDKNGAEHLMMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 160002
+              case 160008: {
+                iMBIHDBGJHK_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,14 +487,14 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL, emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.Builder, emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCLOrBuilder> cDKNGAEHLMMBuilder_;
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        * @return Whether the cDKNGAEHLMM field is set.
        */
       public boolean hasCDKNGAEHLMM() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        * @return The cDKNGAEHLMM.
        */
       public emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL getCDKNGAEHLMM() {
@@ -505,7 +505,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        */
       public Builder setCDKNGAEHLMM(emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL value) {
         if (cDKNGAEHLMMBuilder_ == null) {
@@ -519,7 +519,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        */
       public Builder setCDKNGAEHLMM(
           emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.Builder builderForValue) {
@@ -533,7 +533,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        */
       public Builder mergeCDKNGAEHLMM(emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL value) {
         if (cDKNGAEHLMMBuilder_ == null) {
@@ -554,7 +554,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        */
       public Builder clearCDKNGAEHLMM() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -567,7 +567,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        */
       public emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.Builder getCDKNGAEHLMMBuilder() {
         bitField0_ |= 0x00000001;
@@ -575,7 +575,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetCDKNGAEHLMMFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        */
       public emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCLOrBuilder getCDKNGAEHLMMOrBuilder() {
         if (cDKNGAEHLMMBuilder_ != null) {
@@ -586,7 +586,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 2;</code>
+       * <code>.JMBPOAGEPCL CDKNGAEHLMM = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL, emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.Builder, emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCLOrBuilder> 
@@ -604,14 +604,14 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iMBIHDBGJHK_ = 0;
       /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+       * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
        * @return The enum numeric value on the wire for iMBIHDBGJHK.
        */
       @java.lang.Override public int getIMBIHDBGJHKValue() {
         return iMBIHDBGJHK_;
       }
       /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+       * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
        * @param value The enum numeric value on the wire for iMBIHDBGJHK to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+       * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
        * @return The iMBIHDBGJHK.
        */
       @java.lang.Override
@@ -631,7 +631,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.UNRECOGNIZED : result;
       }
       /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+       * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
        * @param value The iMBIHDBGJHK to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -644,7 +644,7 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.APIBGNMPLHD IMBIHDBGJHK = 1;</code>
+       * <code>.APIBGNMPLHD IMBIHDBGJHK = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIMBIHDBGJHK() {
@@ -720,10 +720,10 @@ public final class AABLEDJBAKKOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021AABLEDJBAKK.proto\032\021APIBGNMPLHD.proto\032\021" +
-      "JMBPOAGEPCL.proto\"S\n\013AABLEDJBAKK\022!\n\013CDKN" +
-      "GAEHLMM\030\002 \001(\0132\014.JMBPOAGEPCL\022!\n\013IMBIHDBGJ" +
-      "HK\030\001 \001(\0162\014.APIBGNMPLHDB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "JMBPOAGEPCL.proto\"W\n\013AABLEDJBAKK\022#\n\013CDKN" +
+      "GAEHLMM\030\240\234\001 \001(\0132\014.JMBPOAGEPCL\022#\n\013IMBIHDB" +
+      "GJHK\030\241\234\001 \001(\0162\014.APIBGNMPLHDB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

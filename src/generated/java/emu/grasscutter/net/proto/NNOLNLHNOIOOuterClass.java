@@ -31,55 +31,55 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 rank = 10;</code>
+     * <code>uint32 rank = 20000;</code>
      * @return The rank.
      */
     int getRank();
 
     /**
-     * <code>uint32 PBBFBMDGOOH = 6;</code>
+     * <code>uint32 PBBFBMDGOOH = 20001;</code>
      * @return The pBBFBMDGOOH.
      */
     int getPBBFBMDGOOH();
 
     /**
-     * <code>uint32 DNIBBKLBBJE = 4;</code>
+     * <code>uint32 DNIBBKLBBJE = 20002;</code>
      * @return The dNIBBKLBBJE.
      */
     int getDNIBBKLBBJE();
 
     /**
-     * <code>uint32 IKFHIPAAFEF = 8;</code>
+     * <code>uint32 IKFHIPAAFEF = 20003;</code>
      * @return The iKFHIPAAFEF.
      */
     int getIKFHIPAAFEF();
 
     /**
-     * <code>uint32 count = 1;</code>
+     * <code>uint32 count = 20004;</code>
      * @return The count.
      */
     int getCount();
 
     /**
-     * <code>uint32 exp = 11;</code>
+     * <code>uint32 exp = 20005;</code>
      * @return The exp.
      */
     int getExp();
 
     /**
-     * <code>bool GOEKPDMOLKD = 13;</code>
+     * <code>bool GOEKPDMOLKD = 20006;</code>
      * @return The gOEKPDMOLKD.
      */
     boolean getGOEKPDMOLKD();
 
     /**
-     * <code>bool is_unlocked = 12;</code>
+     * <code>bool is_unlocked = 20007;</code>
      * @return The isUnlocked.
      */
     boolean getIsUnlocked();
 
     /**
-     * <code>bool HCEJBKINEOB = 9;</code>
+     * <code>bool HCEJBKINEOB = 20008;</code>
      * @return The hCEJBKINEOB.
      */
     boolean getHCEJBKINEOB();
@@ -126,10 +126,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NNOLNLHNOIOOuterClass.NNOLNLHNOIO.class, emu.grasscutter.net.proto.NNOLNLHNOIOOuterClass.NNOLNLHNOIO.Builder.class);
     }
 
-    public static final int RANK_FIELD_NUMBER = 10;
+    public static final int RANK_FIELD_NUMBER = 20000;
     private int rank_ = 0;
     /**
-     * <code>uint32 rank = 10;</code>
+     * <code>uint32 rank = 20000;</code>
      * @return The rank.
      */
     @java.lang.Override
@@ -137,10 +137,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return rank_;
     }
 
-    public static final int PBBFBMDGOOH_FIELD_NUMBER = 6;
+    public static final int PBBFBMDGOOH_FIELD_NUMBER = 20001;
     private int pBBFBMDGOOH_ = 0;
     /**
-     * <code>uint32 PBBFBMDGOOH = 6;</code>
+     * <code>uint32 PBBFBMDGOOH = 20001;</code>
      * @return The pBBFBMDGOOH.
      */
     @java.lang.Override
@@ -148,10 +148,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return pBBFBMDGOOH_;
     }
 
-    public static final int DNIBBKLBBJE_FIELD_NUMBER = 4;
+    public static final int DNIBBKLBBJE_FIELD_NUMBER = 20002;
     private int dNIBBKLBBJE_ = 0;
     /**
-     * <code>uint32 DNIBBKLBBJE = 4;</code>
+     * <code>uint32 DNIBBKLBBJE = 20002;</code>
      * @return The dNIBBKLBBJE.
      */
     @java.lang.Override
@@ -159,10 +159,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return dNIBBKLBBJE_;
     }
 
-    public static final int IKFHIPAAFEF_FIELD_NUMBER = 8;
+    public static final int IKFHIPAAFEF_FIELD_NUMBER = 20003;
     private int iKFHIPAAFEF_ = 0;
     /**
-     * <code>uint32 IKFHIPAAFEF = 8;</code>
+     * <code>uint32 IKFHIPAAFEF = 20003;</code>
      * @return The iKFHIPAAFEF.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return iKFHIPAAFEF_;
     }
 
-    public static final int COUNT_FIELD_NUMBER = 1;
+    public static final int COUNT_FIELD_NUMBER = 20004;
     private int count_ = 0;
     /**
-     * <code>uint32 count = 1;</code>
+     * <code>uint32 count = 20004;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -181,10 +181,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return count_;
     }
 
-    public static final int EXP_FIELD_NUMBER = 11;
+    public static final int EXP_FIELD_NUMBER = 20005;
     private int exp_ = 0;
     /**
-     * <code>uint32 exp = 11;</code>
+     * <code>uint32 exp = 20005;</code>
      * @return The exp.
      */
     @java.lang.Override
@@ -192,10 +192,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return exp_;
     }
 
-    public static final int GOEKPDMOLKD_FIELD_NUMBER = 13;
+    public static final int GOEKPDMOLKD_FIELD_NUMBER = 20006;
     private boolean gOEKPDMOLKD_ = false;
     /**
-     * <code>bool GOEKPDMOLKD = 13;</code>
+     * <code>bool GOEKPDMOLKD = 20006;</code>
      * @return The gOEKPDMOLKD.
      */
     @java.lang.Override
@@ -203,10 +203,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return gOEKPDMOLKD_;
     }
 
-    public static final int IS_UNLOCKED_FIELD_NUMBER = 12;
+    public static final int IS_UNLOCKED_FIELD_NUMBER = 20007;
     private boolean isUnlocked_ = false;
     /**
-     * <code>bool is_unlocked = 12;</code>
+     * <code>bool is_unlocked = 20007;</code>
      * @return The isUnlocked.
      */
     @java.lang.Override
@@ -214,10 +214,10 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       return isUnlocked_;
     }
 
-    public static final int HCEJBKINEOB_FIELD_NUMBER = 9;
+    public static final int HCEJBKINEOB_FIELD_NUMBER = 20008;
     private boolean hCEJBKINEOB_ = false;
     /**
-     * <code>bool HCEJBKINEOB = 9;</code>
+     * <code>bool HCEJBKINEOB = 20008;</code>
      * @return The hCEJBKINEOB.
      */
     @java.lang.Override
@@ -239,72 +239,72 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (count_ != 0) {
-        output.writeUInt32(1, count_);
-      }
-      if (dNIBBKLBBJE_ != 0) {
-        output.writeUInt32(4, dNIBBKLBBJE_);
+      if (rank_ != 0) {
+        output.writeUInt32(20000, rank_);
       }
       if (pBBFBMDGOOH_ != 0) {
-        output.writeUInt32(6, pBBFBMDGOOH_);
+        output.writeUInt32(20001, pBBFBMDGOOH_);
+      }
+      if (dNIBBKLBBJE_ != 0) {
+        output.writeUInt32(20002, dNIBBKLBBJE_);
       }
       if (iKFHIPAAFEF_ != 0) {
-        output.writeUInt32(8, iKFHIPAAFEF_);
+        output.writeUInt32(20003, iKFHIPAAFEF_);
       }
-      if (hCEJBKINEOB_ != false) {
-        output.writeBool(9, hCEJBKINEOB_);
-      }
-      if (rank_ != 0) {
-        output.writeUInt32(10, rank_);
+      if (count_ != 0) {
+        output.writeUInt32(20004, count_);
       }
       if (exp_ != 0) {
-        output.writeUInt32(11, exp_);
-      }
-      if (isUnlocked_ != false) {
-        output.writeBool(12, isUnlocked_);
+        output.writeUInt32(20005, exp_);
       }
       if (gOEKPDMOLKD_ != false) {
-        output.writeBool(13, gOEKPDMOLKD_);
+        output.writeBool(20006, gOEKPDMOLKD_);
+      }
+      if (isUnlocked_ != false) {
+        output.writeBool(20007, isUnlocked_);
+      }
+      if (hCEJBKINEOB_ != false) {
+        output.writeBool(20008, hCEJBKINEOB_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (count_ != 0) {
+      if (rank_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, count_);
-      }
-      if (dNIBBKLBBJE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, dNIBBKLBBJE_);
+          .computeUInt32Size(20000, rank_);
       }
       if (pBBFBMDGOOH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, pBBFBMDGOOH_);
+          .computeUInt32Size(20001, pBBFBMDGOOH_);
+      }
+      if (dNIBBKLBBJE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, dNIBBKLBBJE_);
       }
       if (iKFHIPAAFEF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, iKFHIPAAFEF_);
+          .computeUInt32Size(20003, iKFHIPAAFEF_);
       }
-      if (hCEJBKINEOB_ != false) {
+      if (count_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, hCEJBKINEOB_);
-      }
-      if (rank_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, rank_);
+          .computeUInt32Size(20004, count_);
       }
       if (exp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, exp_);
-      }
-      if (isUnlocked_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isUnlocked_);
+          .computeUInt32Size(20005, exp_);
       }
       if (gOEKPDMOLKD_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, gOEKPDMOLKD_);
+          .computeBoolSize(20006, gOEKPDMOLKD_);
+      }
+      if (isUnlocked_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20007, isUnlocked_);
+      }
+      if (hCEJBKINEOB_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20008, hCEJBKINEOB_);
       }
       return size;
     }
@@ -645,51 +645,51 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                count_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 32: {
-                dNIBBKLBBJE_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 48: {
-                pBBFBMDGOOH_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 64: {
-                iKFHIPAAFEF_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 72: {
-                hCEJBKINEOB_ = input.readBool();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 72
-              case 80: {
+              case 160000: {
                 rank_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 88: {
+              } // case 160000
+              case 160008: {
+                pBBFBMDGOOH_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                dNIBBKLBBJE_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                iKFHIPAAFEF_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                count_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
                 exp_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 88
-              case 96: {
-                isUnlocked_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 96
-              case 104: {
+              } // case 160040
+              case 160048: {
                 gOEKPDMOLKD_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 104
+              } // case 160048
+              case 160056: {
+                isUnlocked_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160056
+              case 160064: {
+                hCEJBKINEOB_ = input.readBool();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160064
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -709,7 +709,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int rank_ ;
       /**
-       * <code>uint32 rank = 10;</code>
+       * <code>uint32 rank = 20000;</code>
        * @return The rank.
        */
       @java.lang.Override
@@ -717,7 +717,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return rank_;
       }
       /**
-       * <code>uint32 rank = 10;</code>
+       * <code>uint32 rank = 20000;</code>
        * @param value The rank to set.
        * @return This builder for chaining.
        */
@@ -729,7 +729,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 rank = 10;</code>
+       * <code>uint32 rank = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearRank() {
@@ -741,7 +741,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pBBFBMDGOOH_ ;
       /**
-       * <code>uint32 PBBFBMDGOOH = 6;</code>
+       * <code>uint32 PBBFBMDGOOH = 20001;</code>
        * @return The pBBFBMDGOOH.
        */
       @java.lang.Override
@@ -749,7 +749,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return pBBFBMDGOOH_;
       }
       /**
-       * <code>uint32 PBBFBMDGOOH = 6;</code>
+       * <code>uint32 PBBFBMDGOOH = 20001;</code>
        * @param value The pBBFBMDGOOH to set.
        * @return This builder for chaining.
        */
@@ -761,7 +761,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PBBFBMDGOOH = 6;</code>
+       * <code>uint32 PBBFBMDGOOH = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPBBFBMDGOOH() {
@@ -773,7 +773,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dNIBBKLBBJE_ ;
       /**
-       * <code>uint32 DNIBBKLBBJE = 4;</code>
+       * <code>uint32 DNIBBKLBBJE = 20002;</code>
        * @return The dNIBBKLBBJE.
        */
       @java.lang.Override
@@ -781,7 +781,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return dNIBBKLBBJE_;
       }
       /**
-       * <code>uint32 DNIBBKLBBJE = 4;</code>
+       * <code>uint32 DNIBBKLBBJE = 20002;</code>
        * @param value The dNIBBKLBBJE to set.
        * @return This builder for chaining.
        */
@@ -793,7 +793,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DNIBBKLBBJE = 4;</code>
+       * <code>uint32 DNIBBKLBBJE = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearDNIBBKLBBJE() {
@@ -805,7 +805,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iKFHIPAAFEF_ ;
       /**
-       * <code>uint32 IKFHIPAAFEF = 8;</code>
+       * <code>uint32 IKFHIPAAFEF = 20003;</code>
        * @return The iKFHIPAAFEF.
        */
       @java.lang.Override
@@ -813,7 +813,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return iKFHIPAAFEF_;
       }
       /**
-       * <code>uint32 IKFHIPAAFEF = 8;</code>
+       * <code>uint32 IKFHIPAAFEF = 20003;</code>
        * @param value The iKFHIPAAFEF to set.
        * @return This builder for chaining.
        */
@@ -825,7 +825,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IKFHIPAAFEF = 8;</code>
+       * <code>uint32 IKFHIPAAFEF = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIKFHIPAAFEF() {
@@ -837,7 +837,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int count_ ;
       /**
-       * <code>uint32 count = 1;</code>
+       * <code>uint32 count = 20004;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -845,7 +845,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return count_;
       }
       /**
-       * <code>uint32 count = 1;</code>
+       * <code>uint32 count = 20004;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
@@ -857,7 +857,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 count = 1;</code>
+       * <code>uint32 count = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
@@ -869,7 +869,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int exp_ ;
       /**
-       * <code>uint32 exp = 11;</code>
+       * <code>uint32 exp = 20005;</code>
        * @return The exp.
        */
       @java.lang.Override
@@ -877,7 +877,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return exp_;
       }
       /**
-       * <code>uint32 exp = 11;</code>
+       * <code>uint32 exp = 20005;</code>
        * @param value The exp to set.
        * @return This builder for chaining.
        */
@@ -889,7 +889,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 exp = 11;</code>
+       * <code>uint32 exp = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearExp() {
@@ -901,7 +901,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean gOEKPDMOLKD_ ;
       /**
-       * <code>bool GOEKPDMOLKD = 13;</code>
+       * <code>bool GOEKPDMOLKD = 20006;</code>
        * @return The gOEKPDMOLKD.
        */
       @java.lang.Override
@@ -909,7 +909,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return gOEKPDMOLKD_;
       }
       /**
-       * <code>bool GOEKPDMOLKD = 13;</code>
+       * <code>bool GOEKPDMOLKD = 20006;</code>
        * @param value The gOEKPDMOLKD to set.
        * @return This builder for chaining.
        */
@@ -921,7 +921,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool GOEKPDMOLKD = 13;</code>
+       * <code>bool GOEKPDMOLKD = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearGOEKPDMOLKD() {
@@ -933,7 +933,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isUnlocked_ ;
       /**
-       * <code>bool is_unlocked = 12;</code>
+       * <code>bool is_unlocked = 20007;</code>
        * @return The isUnlocked.
        */
       @java.lang.Override
@@ -941,7 +941,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return isUnlocked_;
       }
       /**
-       * <code>bool is_unlocked = 12;</code>
+       * <code>bool is_unlocked = 20007;</code>
        * @param value The isUnlocked to set.
        * @return This builder for chaining.
        */
@@ -953,7 +953,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_unlocked = 12;</code>
+       * <code>bool is_unlocked = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUnlocked() {
@@ -965,7 +965,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean hCEJBKINEOB_ ;
       /**
-       * <code>bool HCEJBKINEOB = 9;</code>
+       * <code>bool HCEJBKINEOB = 20008;</code>
        * @return The hCEJBKINEOB.
        */
       @java.lang.Override
@@ -973,7 +973,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return hCEJBKINEOB_;
       }
       /**
-       * <code>bool HCEJBKINEOB = 9;</code>
+       * <code>bool HCEJBKINEOB = 20008;</code>
        * @param value The hCEJBKINEOB to set.
        * @return This builder for chaining.
        */
@@ -985,7 +985,7 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool HCEJBKINEOB = 9;</code>
+       * <code>bool HCEJBKINEOB = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearHCEJBKINEOB() {
@@ -1060,12 +1060,13 @@ public final class NNOLNLHNOIOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NNOLNLHNOIO.proto\"\265\001\n\013NNOLNLHNOIO\022\014\n\004r" +
-      "ank\030\n \001(\r\022\023\n\013PBBFBMDGOOH\030\006 \001(\r\022\023\n\013DNIBBK" +
-      "LBBJE\030\004 \001(\r\022\023\n\013IKFHIPAAFEF\030\010 \001(\r\022\r\n\005coun" +
-      "t\030\001 \001(\r\022\013\n\003exp\030\013 \001(\r\022\023\n\013GOEKPDMOLKD\030\r \001(" +
-      "\010\022\023\n\013is_unlocked\030\014 \001(\010\022\023\n\013HCEJBKINEOB\030\t " +
-      "\001(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021NNOLNLHNOIO.proto\"\307\001\n\013NNOLNLHNOIO\022\016\n\004r" +
+      "ank\030\240\234\001 \001(\r\022\025\n\013PBBFBMDGOOH\030\241\234\001 \001(\r\022\025\n\013DN" +
+      "IBBKLBBJE\030\242\234\001 \001(\r\022\025\n\013IKFHIPAAFEF\030\243\234\001 \001(\r" +
+      "\022\017\n\005count\030\244\234\001 \001(\r\022\r\n\003exp\030\245\234\001 \001(\r\022\025\n\013GOEK" +
+      "PDMOLKD\030\246\234\001 \001(\010\022\025\n\013is_unlocked\030\247\234\001 \001(\010\022\025" +
+      "\n\013HCEJBKINEOB\030\250\234\001 \001(\010B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

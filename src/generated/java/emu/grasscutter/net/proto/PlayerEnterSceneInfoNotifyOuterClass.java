@@ -31,67 +31,67 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> 
         getAvatarEnterInfoList();
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo getAvatarEnterInfo(int index);
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     int getAvatarEnterInfoCount();
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfoOrBuilder> 
         getAvatarEnterInfoOrBuilderList();
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfoOrBuilder getAvatarEnterInfoOrBuilder(
         int index);
 
     /**
-     * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+     * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
      * @return Whether the teamEnterInfo field is set.
      */
     boolean hasTeamEnterInfo();
     /**
-     * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+     * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
      * @return The teamEnterInfo.
      */
     emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo getTeamEnterInfo();
     /**
-     * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+     * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
      */
     emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfoOrBuilder getTeamEnterInfoOrBuilder();
 
     /**
-     * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+     * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
      * @return Whether the mpLevelEntityInfo field is set.
      */
     boolean hasMpLevelEntityInfo();
     /**
-     * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+     * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
      * @return The mpLevelEntityInfo.
      */
     emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo getMpLevelEntityInfo();
     /**
-     * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+     * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
      */
     emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfoOrBuilder getMpLevelEntityInfoOrBuilder();
 
     /**
-     * <code>uint32 enter_scene_token = 7;</code>
+     * <code>uint32 enter_scene_token = 6;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
 
     /**
-     * <code>uint32 cur_avatar_entity_id = 12;</code>
+     * <code>uint32 cur_avatar_entity_id = 10;</code>
      * @return The curAvatarEntityId.
      */
     int getCurAvatarEntityId();
@@ -140,18 +140,18 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
     }
 
     private int bitField0_;
-    public static final int AVATAR_ENTER_INFO_FIELD_NUMBER = 2;
+    public static final int AVATAR_ENTER_INFO_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> avatarEnterInfo_;
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> getAvatarEnterInfoList() {
       return avatarEnterInfo_;
     }
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfoOrBuilder> 
@@ -159,21 +159,21 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       return avatarEnterInfo_;
     }
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     @java.lang.Override
     public int getAvatarEnterInfoCount() {
       return avatarEnterInfo_.size();
     }
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo getAvatarEnterInfo(int index) {
       return avatarEnterInfo_.get(index);
     }
     /**
-     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+     * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfoOrBuilder getAvatarEnterInfoOrBuilder(
@@ -181,10 +181,10 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       return avatarEnterInfo_.get(index);
     }
 
-    public static final int TEAM_ENTER_INFO_FIELD_NUMBER = 15;
+    public static final int TEAM_ENTER_INFO_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo teamEnterInfo_;
     /**
-     * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+     * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
      * @return Whether the teamEnterInfo field is set.
      */
     @java.lang.Override
@@ -192,7 +192,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+     * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
      * @return The teamEnterInfo.
      */
     @java.lang.Override
@@ -200,17 +200,17 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       return teamEnterInfo_ == null ? emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo.getDefaultInstance() : teamEnterInfo_;
     }
     /**
-     * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+     * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfoOrBuilder getTeamEnterInfoOrBuilder() {
       return teamEnterInfo_ == null ? emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo.getDefaultInstance() : teamEnterInfo_;
     }
 
-    public static final int MP_LEVEL_ENTITY_INFO_FIELD_NUMBER = 14;
+    public static final int MP_LEVEL_ENTITY_INFO_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo mpLevelEntityInfo_;
     /**
-     * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+     * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
      * @return Whether the mpLevelEntityInfo field is set.
      */
     @java.lang.Override
@@ -218,7 +218,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+     * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
      * @return The mpLevelEntityInfo.
      */
     @java.lang.Override
@@ -226,17 +226,17 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       return mpLevelEntityInfo_ == null ? emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo.getDefaultInstance() : mpLevelEntityInfo_;
     }
     /**
-     * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+     * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfoOrBuilder getMpLevelEntityInfoOrBuilder() {
       return mpLevelEntityInfo_ == null ? emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo.getDefaultInstance() : mpLevelEntityInfo_;
     }
 
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 7;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 6;
     private int enterSceneToken_ = 0;
     /**
-     * <code>uint32 enter_scene_token = 7;</code>
+     * <code>uint32 enter_scene_token = 6;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
@@ -244,10 +244,10 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       return enterSceneToken_;
     }
 
-    public static final int CUR_AVATAR_ENTITY_ID_FIELD_NUMBER = 12;
+    public static final int CUR_AVATAR_ENTITY_ID_FIELD_NUMBER = 10;
     private int curAvatarEntityId_ = 0;
     /**
-     * <code>uint32 cur_avatar_entity_id = 12;</code>
+     * <code>uint32 cur_avatar_entity_id = 10;</code>
      * @return The curAvatarEntityId.
      */
     @java.lang.Override
@@ -270,19 +270,19 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < avatarEnterInfo_.size(); i++) {
-        output.writeMessage(2, avatarEnterInfo_.get(i));
+        output.writeMessage(4, avatarEnterInfo_.get(i));
       }
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(7, enterSceneToken_);
+        output.writeUInt32(6, enterSceneToken_);
       }
       if (curAvatarEntityId_ != 0) {
-        output.writeUInt32(12, curAvatarEntityId_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(14, getMpLevelEntityInfo());
+        output.writeUInt32(10, curAvatarEntityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getTeamEnterInfo());
+        output.writeMessage(12, getTeamEnterInfo());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(13, getMpLevelEntityInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -299,19 +299,19 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
           }
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, enterSceneToken_);
+          .computeUInt32Size(6, enterSceneToken_);
       }
       if (curAvatarEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, curAvatarEntityId_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getMpLevelEntityInfo());
+          .computeUInt32Size(10, curAvatarEntityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getTeamEnterInfo());
+          .computeMessageSize(12, getTeamEnterInfo());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getMpLevelEntityInfo());
       }
       return size;
     }
@@ -680,7 +680,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 34: {
                 emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.parser(),
@@ -692,31 +692,31 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
                   avatarEnterInfoBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 56: {
+              } // case 34
+              case 48: {
                 enterSceneToken_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 56
-              case 96: {
+              } // case 48
+              case 80: {
                 curAvatarEntityId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 96
-              case 114: {
-                input.readMessage(
-                    internalGetMpLevelEntityInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 114
-              case 122: {
+              } // case 80
+              case 98: {
                 input.readMessage(
                     internalGetTeamEnterInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 122
+              } // case 98
+              case 106: {
+                input.readMessage(
+                    internalGetMpLevelEntityInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -747,7 +747,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
           emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo, emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder, emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfoOrBuilder> avatarEnterInfoBuilder_;
 
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> getAvatarEnterInfoList() {
         if (avatarEnterInfoBuilder_ == null) {
@@ -757,7 +757,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public int getAvatarEnterInfoCount() {
         if (avatarEnterInfoBuilder_ == null) {
@@ -767,7 +767,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo getAvatarEnterInfo(int index) {
         if (avatarEnterInfoBuilder_ == null) {
@@ -777,7 +777,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder setAvatarEnterInfo(
           int index, emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo value) {
@@ -792,7 +792,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder setAvatarEnterInfo(
           int index, emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder builderForValue) {
@@ -806,7 +806,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder addAvatarEnterInfo(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo value) {
         if (avatarEnterInfoBuilder_ == null) {
@@ -820,7 +820,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder addAvatarEnterInfo(
           int index, emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo value) {
@@ -835,7 +835,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder addAvatarEnterInfo(
           emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder builderForValue) {
@@ -849,7 +849,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder addAvatarEnterInfo(
           int index, emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder builderForValue) {
@@ -863,7 +863,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder addAllAvatarEnterInfo(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> values) {
@@ -878,7 +878,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder clearAvatarEnterInfo() {
         if (avatarEnterInfoBuilder_ == null) {
@@ -891,7 +891,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public Builder removeAvatarEnterInfo(int index) {
         if (avatarEnterInfoBuilder_ == null) {
@@ -904,14 +904,14 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder getAvatarEnterInfoBuilder(
           int index) {
         return internalGetAvatarEnterInfoFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfoOrBuilder getAvatarEnterInfoOrBuilder(
           int index) {
@@ -921,7 +921,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfoOrBuilder> 
            getAvatarEnterInfoOrBuilderList() {
@@ -932,14 +932,14 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder addAvatarEnterInfoBuilder() {
         return internalGetAvatarEnterInfoFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder addAvatarEnterInfoBuilder(
           int index) {
@@ -947,7 +947,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
             index, emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 2;</code>
+       * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.Builder> 
            getAvatarEnterInfoBuilderList() {
@@ -972,14 +972,14 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo, emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo.Builder, emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfoOrBuilder> teamEnterInfoBuilder_;
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        * @return Whether the teamEnterInfo field is set.
        */
       public boolean hasTeamEnterInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        * @return The teamEnterInfo.
        */
       public emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo getTeamEnterInfo() {
@@ -990,7 +990,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        */
       public Builder setTeamEnterInfo(emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo value) {
         if (teamEnterInfoBuilder_ == null) {
@@ -1004,7 +1004,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        */
       public Builder setTeamEnterInfo(
           emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo.Builder builderForValue) {
@@ -1018,7 +1018,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        */
       public Builder mergeTeamEnterInfo(emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo value) {
         if (teamEnterInfoBuilder_ == null) {
@@ -1039,7 +1039,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        */
       public Builder clearTeamEnterInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1052,7 +1052,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        */
       public emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo.Builder getTeamEnterInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -1060,7 +1060,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return internalGetTeamEnterInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        */
       public emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfoOrBuilder getTeamEnterInfoOrBuilder() {
         if (teamEnterInfoBuilder_ != null) {
@@ -1071,7 +1071,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.TeamEnterSceneInfo team_enter_info = 15;</code>
+       * <code>.TeamEnterSceneInfo team_enter_info = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo, emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfo.Builder, emu.grasscutter.net.proto.TeamEnterSceneInfoOuterClass.TeamEnterSceneInfoOrBuilder> 
@@ -1091,14 +1091,14 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo, emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo.Builder, emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfoOrBuilder> mpLevelEntityInfoBuilder_;
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        * @return Whether the mpLevelEntityInfo field is set.
        */
       public boolean hasMpLevelEntityInfo() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        * @return The mpLevelEntityInfo.
        */
       public emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo getMpLevelEntityInfo() {
@@ -1109,7 +1109,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        */
       public Builder setMpLevelEntityInfo(emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo value) {
         if (mpLevelEntityInfoBuilder_ == null) {
@@ -1123,7 +1123,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        */
       public Builder setMpLevelEntityInfo(
           emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo.Builder builderForValue) {
@@ -1137,7 +1137,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        */
       public Builder mergeMpLevelEntityInfo(emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo value) {
         if (mpLevelEntityInfoBuilder_ == null) {
@@ -1158,7 +1158,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        */
       public Builder clearMpLevelEntityInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1171,7 +1171,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        */
       public emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo.Builder getMpLevelEntityInfoBuilder() {
         bitField0_ |= 0x00000004;
@@ -1179,7 +1179,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return internalGetMpLevelEntityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        */
       public emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfoOrBuilder getMpLevelEntityInfoOrBuilder() {
         if (mpLevelEntityInfoBuilder_ != null) {
@@ -1190,7 +1190,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.MPLevelEntityInfo mp_level_entity_info = 14;</code>
+       * <code>.MPLevelEntityInfo mp_level_entity_info = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo, emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo.Builder, emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfoOrBuilder> 
@@ -1208,7 +1208,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
 
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 7;</code>
+       * <code>uint32 enter_scene_token = 6;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -1216,7 +1216,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 7;</code>
+       * <code>uint32 enter_scene_token = 6;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
@@ -1228,7 +1228,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 7;</code>
+       * <code>uint32 enter_scene_token = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterSceneToken() {
@@ -1240,7 +1240,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
 
       private int curAvatarEntityId_ ;
       /**
-       * <code>uint32 cur_avatar_entity_id = 12;</code>
+       * <code>uint32 cur_avatar_entity_id = 10;</code>
        * @return The curAvatarEntityId.
        */
       @java.lang.Override
@@ -1248,7 +1248,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return curAvatarEntityId_;
       }
       /**
-       * <code>uint32 cur_avatar_entity_id = 12;</code>
+       * <code>uint32 cur_avatar_entity_id = 10;</code>
        * @param value The curAvatarEntityId to set.
        * @return This builder for chaining.
        */
@@ -1260,7 +1260,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 cur_avatar_entity_id = 12;</code>
+       * <code>uint32 cur_avatar_entity_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurAvatarEntityId() {
@@ -1339,11 +1339,11 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       "arEnterSceneInfo.proto\032\027MPLevelEntityInf" +
       "o.proto\032\030TeamEnterSceneInfo.proto\"\347\001\n\032Pl" +
       "ayerEnterSceneInfoNotify\0220\n\021avatar_enter" +
-      "_info\030\002 \003(\0132\025.AvatarEnterSceneInfo\022,\n\017te" +
-      "am_enter_info\030\017 \001(\0132\023.TeamEnterSceneInfo" +
-      "\0220\n\024mp_level_entity_info\030\016 \001(\0132\022.MPLevel" +
-      "EntityInfo\022\031\n\021enter_scene_token\030\007 \001(\r\022\034\n" +
-      "\024cur_avatar_entity_id\030\014 \001(\rB\033\n\031emu.grass" +
+      "_info\030\004 \003(\0132\025.AvatarEnterSceneInfo\022,\n\017te" +
+      "am_enter_info\030\014 \001(\0132\023.TeamEnterSceneInfo" +
+      "\0220\n\024mp_level_entity_info\030\r \001(\0132\022.MPLevel" +
+      "EntityInfo\022\031\n\021enter_scene_token\030\006 \001(\r\022\034\n" +
+      "\024cur_avatar_entity_id\030\n \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,32 +31,32 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+     * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
      * @return Whether the lDNDILCMPPJ field is set.
      */
     boolean hasLDNDILCMPPJ();
     /**
-     * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+     * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
      * @return The lDNDILCMPPJ.
      */
     emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo getLDNDILCMPPJ();
     /**
-     * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+     * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
      */
     emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfoOrBuilder getLDNDILCMPPJOrBuilder();
 
     /**
-     * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+     * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
      * @return Whether the jAMAELGONGI field is set.
      */
     boolean hasJAMAELGONGI();
     /**
-     * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+     * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
      * @return The jAMAELGONGI.
      */
     emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo getJAMAELGONGI();
     /**
-     * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+     * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
      */
     emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfoOrBuilder getJAMAELGONGIOrBuilder();
   }
@@ -103,10 +103,10 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
     }
 
     private int bitField0_;
-    public static final int LDNDILCMPPJ_FIELD_NUMBER = 2;
+    public static final int LDNDILCMPPJ_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo lDNDILCMPPJ_;
     /**
-     * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+     * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
      * @return Whether the lDNDILCMPPJ field is set.
      */
     @java.lang.Override
@@ -114,7 +114,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+     * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
      * @return The lDNDILCMPPJ.
      */
     @java.lang.Override
@@ -122,17 +122,17 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
       return lDNDILCMPPJ_ == null ? emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.getDefaultInstance() : lDNDILCMPPJ_;
     }
     /**
-     * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+     * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfoOrBuilder getLDNDILCMPPJOrBuilder() {
       return lDNDILCMPPJ_ == null ? emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.getDefaultInstance() : lDNDILCMPPJ_;
     }
 
-    public static final int JAMAELGONGI_FIELD_NUMBER = 1;
+    public static final int JAMAELGONGI_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo jAMAELGONGI_;
     /**
-     * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+     * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
      * @return Whether the jAMAELGONGI field is set.
      */
     @java.lang.Override
@@ -140,7 +140,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+     * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
      * @return The jAMAELGONGI.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
       return jAMAELGONGI_ == null ? emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo.getDefaultInstance() : jAMAELGONGI_;
     }
     /**
-     * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+     * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfoOrBuilder getJAMAELGONGIOrBuilder() {
@@ -169,23 +169,23 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getJAMAELGONGI());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getLDNDILCMPPJ());
+        output.writeMessage(20000, getLDNDILCMPPJ());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(20001, getJAMAELGONGI());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getJAMAELGONGI());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getLDNDILCMPPJ());
+          .computeMessageSize(20000, getLDNDILCMPPJ());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getJAMAELGONGI());
       }
       return size;
     }
@@ -479,20 +479,20 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetJAMAELGONGIFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 18: {
+              case 160002: {
                 input.readMessage(
                     internalGetLDNDILCMPPJFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetJAMAELGONGIFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,14 +514,14 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo, emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.Builder, emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfoOrBuilder> lDNDILCMPPJBuilder_;
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        * @return Whether the lDNDILCMPPJ field is set.
        */
       public boolean hasLDNDILCMPPJ() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        * @return The lDNDILCMPPJ.
        */
       public emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo getLDNDILCMPPJ() {
@@ -532,7 +532,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        */
       public Builder setLDNDILCMPPJ(emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo value) {
         if (lDNDILCMPPJBuilder_ == null) {
@@ -546,7 +546,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        */
       public Builder setLDNDILCMPPJ(
           emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.Builder builderForValue) {
@@ -560,7 +560,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        */
       public Builder mergeLDNDILCMPPJ(emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo value) {
         if (lDNDILCMPPJBuilder_ == null) {
@@ -581,7 +581,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        */
       public Builder clearLDNDILCMPPJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -594,7 +594,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.Builder getLDNDILCMPPJBuilder() {
         bitField0_ |= 0x00000001;
@@ -602,7 +602,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return internalGetLDNDILCMPPJFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        */
       public emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfoOrBuilder getLDNDILCMPPJOrBuilder() {
         if (lDNDILCMPPJBuilder_ != null) {
@@ -613,7 +613,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>._MultiSyncInfo LDNDILCMPPJ = 2;</code>
+       * <code>._MultiSyncInfo LDNDILCMPPJ = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo, emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.Builder, emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfoOrBuilder> 
@@ -633,14 +633,14 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo, emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo.Builder, emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfoOrBuilder> jAMAELGONGIBuilder_;
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        * @return Whether the jAMAELGONGI field is set.
        */
       public boolean hasJAMAELGONGI() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        * @return The jAMAELGONGI.
        */
       public emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo getJAMAELGONGI() {
@@ -651,7 +651,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        */
       public Builder setJAMAELGONGI(emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo value) {
         if (jAMAELGONGIBuilder_ == null) {
@@ -665,7 +665,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        */
       public Builder setJAMAELGONGI(
           emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        */
       public Builder mergeJAMAELGONGI(emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo value) {
         if (jAMAELGONGIBuilder_ == null) {
@@ -700,7 +700,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        */
       public Builder clearJAMAELGONGI() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -713,7 +713,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        */
       public emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo.Builder getJAMAELGONGIBuilder() {
         bitField0_ |= 0x00000002;
@@ -721,7 +721,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         return internalGetJAMAELGONGIFieldBuilder().getBuilder();
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        */
       public emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfoOrBuilder getJAMAELGONGIOrBuilder() {
         if (jAMAELGONGIBuilder_ != null) {
@@ -732,7 +732,7 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>._NormalSyncInfo JAMAELGONGI = 1;</code>
+       * <code>._NormalSyncInfo JAMAELGONGI = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo, emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo.Builder, emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfoOrBuilder> 
@@ -814,11 +814,11 @@ public final class MixinRecoverDrawPlayInfoOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036MixinRecoverDrawPlayInfo.proto\032\024_Multi" +
-      "SyncInfo.proto\032\025_NormalSyncInfo.proto\"g\n" +
-      "\030MixinRecoverDrawPlayInfo\022$\n\013LDNDILCMPPJ" +
-      "\030\002 \001(\0132\017._MultiSyncInfo\022%\n\013JAMAELGONGI\030\001" +
-      " \001(\0132\020._NormalSyncInfoB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "SyncInfo.proto\032\025_NormalSyncInfo.proto\"k\n" +
+      "\030MixinRecoverDrawPlayInfo\022&\n\013LDNDILCMPPJ" +
+      "\030\240\234\001 \001(\0132\017._MultiSyncInfo\022\'\n\013JAMAELGONGI" +
+      "\030\241\234\001 \001(\0132\020._NormalSyncInfoB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

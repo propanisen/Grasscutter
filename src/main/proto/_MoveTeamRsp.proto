@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _MoveTeamRsp {
-  uint32 GCAIFOFDGIC = 14;
-  uint32 NDCOJDIGMAN = 6;
-  int32 retcode = 12;
+  uint32 GCAIFOFDGIC = 20000;
+  uint32 NDCOJDIGMAN = 20001;
+  int32 retcode = 20002;
 }

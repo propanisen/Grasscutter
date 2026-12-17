@@ -31,484 +31,484 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+     * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
      * @return The enum numeric value on the wire for nHGKKKAOKMN.
      */
     int getNHGKKKAOKMNValue();
     /**
-     * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+     * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
      * @return The nHGKKKAOKMN.
      */
     emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD getNHGKKKAOKMN();
 
     /**
-     * <code>bool is_active = 1;</code>
+     * <code>bool is_active = 20001;</code>
      * @return The isActive.
      */
     boolean getIsActive();
 
     /**
-     * <code>.CustomValueComp custom_value_comp = 11;</code>
+     * <code>.CustomValueComp custom_value_comp = 20002;</code>
      * @return Whether the customValueComp field is set.
      */
     boolean hasCustomValueComp();
     /**
-     * <code>.CustomValueComp custom_value_comp = 11;</code>
+     * <code>.CustomValueComp custom_value_comp = 20002;</code>
      * @return The customValueComp.
      */
     emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp getCustomValueComp();
     /**
-     * <code>.CustomValueComp custom_value_comp = 11;</code>
+     * <code>.CustomValueComp custom_value_comp = 20002;</code>
      */
     emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueCompOrBuilder getCustomValueCompOrBuilder();
 
     /**
-     * <code>.TimerComp timer_comp = 13;</code>
+     * <code>.TimerComp timer_comp = 20003;</code>
      * @return Whether the timerComp field is set.
      */
     boolean hasTimerComp();
     /**
-     * <code>.TimerComp timer_comp = 13;</code>
+     * <code>.TimerComp timer_comp = 20003;</code>
      * @return The timerComp.
      */
     emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp getTimerComp();
     /**
-     * <code>.TimerComp timer_comp = 13;</code>
+     * <code>.TimerComp timer_comp = 20003;</code>
      */
     emu.grasscutter.net.proto.TimerCompOuterClass.TimerCompOrBuilder getTimerCompOrBuilder();
 
     /**
-     * <code>.MoveComp move_comp = 14;</code>
+     * <code>.MoveComp move_comp = 20004;</code>
      * @return Whether the moveComp field is set.
      */
     boolean hasMoveComp();
     /**
-     * <code>.MoveComp move_comp = 14;</code>
+     * <code>.MoveComp move_comp = 20004;</code>
      * @return The moveComp.
      */
     emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp getMoveComp();
     /**
-     * <code>.MoveComp move_comp = 14;</code>
+     * <code>.MoveComp move_comp = 20004;</code>
      */
     emu.grasscutter.net.proto.MoveCompOuterClass.MoveCompOrBuilder getMoveCompOrBuilder();
 
     /**
-     * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+     * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
      * @return Whether the clientTriggerComp field is set.
      */
     boolean hasClientTriggerComp();
     /**
-     * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+     * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
      * @return The clientTriggerComp.
      */
     emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp getClientTriggerComp();
     /**
-     * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+     * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
      */
     emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerCompOrBuilder getClientTriggerCompOrBuilder();
 
     /**
-     * <code>.EffectComp effect_comp = 16;</code>
+     * <code>.EffectComp effect_comp = 20006;</code>
      * @return Whether the effectComp field is set.
      */
     boolean hasEffectComp();
     /**
-     * <code>.EffectComp effect_comp = 16;</code>
+     * <code>.EffectComp effect_comp = 20006;</code>
      * @return The effectComp.
      */
     emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp getEffectComp();
     /**
-     * <code>.EffectComp effect_comp = 16;</code>
+     * <code>.EffectComp effect_comp = 20006;</code>
      */
     emu.grasscutter.net.proto.EffectCompOuterClass.EffectCompOrBuilder getEffectCompOrBuilder();
 
     /**
-     * <code>.CollisionComp collision_comp = 18;</code>
+     * <code>.CollisionComp collision_comp = 20007;</code>
      * @return Whether the collisionComp field is set.
      */
     boolean hasCollisionComp();
     /**
-     * <code>.CollisionComp collision_comp = 18;</code>
+     * <code>.CollisionComp collision_comp = 20007;</code>
      * @return The collisionComp.
      */
     emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp getCollisionComp();
     /**
-     * <code>.CollisionComp collision_comp = 18;</code>
+     * <code>.CollisionComp collision_comp = 20007;</code>
      */
     emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionCompOrBuilder getCollisionCompOrBuilder();
 
     /**
-     * <code>.FollowMoveComp follow_move_comp = 19;</code>
+     * <code>.FollowMoveComp follow_move_comp = 20008;</code>
      * @return Whether the followMoveComp field is set.
      */
     boolean hasFollowMoveComp();
     /**
-     * <code>.FollowMoveComp follow_move_comp = 19;</code>
+     * <code>.FollowMoveComp follow_move_comp = 20008;</code>
      * @return The followMoveComp.
      */
     emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp getFollowMoveComp();
     /**
-     * <code>.FollowMoveComp follow_move_comp = 19;</code>
+     * <code>.FollowMoveComp follow_move_comp = 20008;</code>
      */
     emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveCompOrBuilder getFollowMoveCompOrBuilder();
 
     /**
-     * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+     * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
      * @return Whether the bulletMoveComp field is set.
      */
     boolean hasBulletMoveComp();
     /**
-     * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+     * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
      * @return The bulletMoveComp.
      */
     emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp getBulletMoveComp();
     /**
-     * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+     * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
      */
     emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveCompOrBuilder getBulletMoveCompOrBuilder();
 
     /**
-     * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+     * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
      * @return Whether the hitDetectionComp field is set.
      */
     boolean hasHitDetectionComp();
     /**
-     * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+     * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
      * @return The hitDetectionComp.
      */
     emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp getHitDetectionComp();
     /**
-     * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+     * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
      */
     emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionCompOrBuilder getHitDetectionCompOrBuilder();
 
     /**
-     * <code>.CameraComp camera_comp = 23;</code>
+     * <code>.CameraComp camera_comp = 20011;</code>
      * @return Whether the cameraComp field is set.
      */
     boolean hasCameraComp();
     /**
-     * <code>.CameraComp camera_comp = 23;</code>
+     * <code>.CameraComp camera_comp = 20011;</code>
      * @return The cameraComp.
      */
     emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp getCameraComp();
     /**
-     * <code>.CameraComp camera_comp = 23;</code>
+     * <code>.CameraComp camera_comp = 20011;</code>
      */
     emu.grasscutter.net.proto.CameraCompOuterClass.CameraCompOrBuilder getCameraCompOrBuilder();
 
     /**
-     * <code>.RoleStatusComp role_status_comp = 24;</code>
+     * <code>.RoleStatusComp role_status_comp = 20012;</code>
      * @return Whether the roleStatusComp field is set.
      */
     boolean hasRoleStatusComp();
     /**
-     * <code>.RoleStatusComp role_status_comp = 24;</code>
+     * <code>.RoleStatusComp role_status_comp = 20012;</code>
      * @return The roleStatusComp.
      */
     emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp getRoleStatusComp();
     /**
-     * <code>.RoleStatusComp role_status_comp = 24;</code>
+     * <code>.RoleStatusComp role_status_comp = 20012;</code>
      */
     emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusCompOrBuilder getRoleStatusCompOrBuilder();
 
     /**
-     * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+     * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
      * @return Whether the avatarDisturberComp field is set.
      */
     boolean hasAvatarDisturberComp();
     /**
-     * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+     * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
      * @return The avatarDisturberComp.
      */
     emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp getAvatarDisturberComp();
     /**
-     * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+     * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
      */
     emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberCompOrBuilder getAvatarDisturberCompOrBuilder();
 
     /**
-     * <code>.CountDownComp count_down_comp = 26;</code>
+     * <code>.CountDownComp count_down_comp = 20014;</code>
      * @return Whether the countDownComp field is set.
      */
     boolean hasCountDownComp();
     /**
-     * <code>.CountDownComp count_down_comp = 26;</code>
+     * <code>.CountDownComp count_down_comp = 20014;</code>
      * @return The countDownComp.
      */
     emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp getCountDownComp();
     /**
-     * <code>.CountDownComp count_down_comp = 26;</code>
+     * <code>.CountDownComp count_down_comp = 20014;</code>
      */
     emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownCompOrBuilder getCountDownCompOrBuilder();
 
     /**
-     * <code>.OptionComp option_comp = 27;</code>
+     * <code>.OptionComp option_comp = 20015;</code>
      * @return Whether the optionComp field is set.
      */
     boolean hasOptionComp();
     /**
-     * <code>.OptionComp option_comp = 27;</code>
+     * <code>.OptionComp option_comp = 20015;</code>
      * @return The optionComp.
      */
     emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp getOptionComp();
     /**
-     * <code>.OptionComp option_comp = 27;</code>
+     * <code>.OptionComp option_comp = 20015;</code>
      */
     emu.grasscutter.net.proto.OptionCompOuterClass.OptionCompOrBuilder getOptionCompOrBuilder();
 
     /**
-     * <code>.HitboxComp hitbox_comp = 28;</code>
+     * <code>.HitboxComp hitbox_comp = 20016;</code>
      * @return Whether the hitboxComp field is set.
      */
     boolean hasHitboxComp();
     /**
-     * <code>.HitboxComp hitbox_comp = 28;</code>
+     * <code>.HitboxComp hitbox_comp = 20016;</code>
      * @return The hitboxComp.
      */
     emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp getHitboxComp();
     /**
-     * <code>.HitboxComp hitbox_comp = 28;</code>
+     * <code>.HitboxComp hitbox_comp = 20016;</code>
      */
     emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxCompOrBuilder getHitboxCompOrBuilder();
 
     /**
-     * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+     * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
      * @return Whether the customSkillComp field is set.
      */
     boolean hasCustomSkillComp();
     /**
-     * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+     * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
      * @return The customSkillComp.
      */
     emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp getCustomSkillComp();
     /**
-     * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+     * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
      */
     emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillCompOrBuilder getCustomSkillCompOrBuilder();
 
     /**
-     * <code>.EnmityComp enmity_comp = 31;</code>
+     * <code>.EnmityComp enmity_comp = 20018;</code>
      * @return Whether the enmityComp field is set.
      */
     boolean hasEnmityComp();
     /**
-     * <code>.EnmityComp enmity_comp = 31;</code>
+     * <code>.EnmityComp enmity_comp = 20018;</code>
      * @return The enmityComp.
      */
     emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp getEnmityComp();
     /**
-     * <code>.EnmityComp enmity_comp = 31;</code>
+     * <code>.EnmityComp enmity_comp = 20018;</code>
      */
     emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityCompOrBuilder getEnmityCompOrBuilder();
 
     /**
-     * <code>.NameplateComp nameplate_comp = 32;</code>
+     * <code>.NameplateComp nameplate_comp = 20019;</code>
      * @return Whether the nameplateComp field is set.
      */
     boolean hasNameplateComp();
     /**
-     * <code>.NameplateComp nameplate_comp = 32;</code>
+     * <code>.NameplateComp nameplate_comp = 20019;</code>
      * @return The nameplateComp.
      */
     emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp getNameplateComp();
     /**
-     * <code>.NameplateComp nameplate_comp = 32;</code>
+     * <code>.NameplateComp nameplate_comp = 20019;</code>
      */
     emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateCompOrBuilder getNameplateCompOrBuilder();
 
     /**
-     * <code>.TalkComp talk_comp = 33;</code>
+     * <code>.TalkComp talk_comp = 20020;</code>
      * @return Whether the talkComp field is set.
      */
     boolean hasTalkComp();
     /**
-     * <code>.TalkComp talk_comp = 33;</code>
+     * <code>.TalkComp talk_comp = 20020;</code>
      * @return The talkComp.
      */
     emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp getTalkComp();
     /**
-     * <code>.TalkComp talk_comp = 33;</code>
+     * <code>.TalkComp talk_comp = 20020;</code>
      */
     emu.grasscutter.net.proto.TalkCompOuterClass.TalkCompOrBuilder getTalkCompOrBuilder();
 
     /**
-     * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+     * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
      * @return Whether the soundEffectComp field is set.
      */
     boolean hasSoundEffectComp();
     /**
-     * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+     * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
      * @return The soundEffectComp.
      */
     emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp getSoundEffectComp();
     /**
-     * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+     * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
      */
     emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectCompOrBuilder getSoundEffectCompOrBuilder();
 
     /**
-     * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+     * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
      * @return Whether the monsterPatrolComp field is set.
      */
     boolean hasMonsterPatrolComp();
     /**
-     * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+     * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
      * @return The monsterPatrolComp.
      */
     emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp getMonsterPatrolComp();
     /**
-     * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+     * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
      */
     emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolCompOrBuilder getMonsterPatrolCompOrBuilder();
 
     /**
-     * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+     * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
      * @return Whether the levelStateMachineComp field is set.
      */
     boolean hasLevelStateMachineComp();
     /**
-     * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+     * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
      * @return The levelStateMachineComp.
      */
     emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp getLevelStateMachineComp();
     /**
-     * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+     * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
      */
     emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineCompOrBuilder getLevelStateMachineCompOrBuilder();
 
     /**
-     * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+     * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
      * @return Whether the minimapMarkComp field is set.
      */
     boolean hasMinimapMarkComp();
     /**
-     * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+     * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
      * @return The minimapMarkComp.
      */
     emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp getMinimapMarkComp();
     /**
-     * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+     * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
      */
     emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkCompOrBuilder getMinimapMarkCompOrBuilder();
 
     /**
-     * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+     * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
      * @return Whether the stuffBagComp field is set.
      */
     boolean hasStuffBagComp();
     /**
-     * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+     * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
      * @return The stuffBagComp.
      */
     emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp getStuffBagComp();
     /**
-     * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+     * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
      */
     emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagCompOrBuilder getStuffBagCompOrBuilder();
 
     /**
-     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
      * @return Whether the equipStuffBagComp field is set.
      */
     boolean hasEquipStuffBagComp();
     /**
-     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
      * @return The equipStuffBagComp.
      */
     emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp getEquipStuffBagComp();
     /**
-     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
      */
     emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagCompOrBuilder getEquipStuffBagCompOrBuilder();
 
     /**
-     * <code>.DropGatherComp drop_gather_comp = 40;</code>
+     * <code>.DropGatherComp drop_gather_comp = 20027;</code>
      * @return Whether the dropGatherComp field is set.
      */
     boolean hasDropGatherComp();
     /**
-     * <code>.DropGatherComp drop_gather_comp = 40;</code>
+     * <code>.DropGatherComp drop_gather_comp = 20027;</code>
      * @return The dropGatherComp.
      */
     emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp getDropGatherComp();
     /**
-     * <code>.DropGatherComp drop_gather_comp = 40;</code>
+     * <code>.DropGatherComp drop_gather_comp = 20027;</code>
      */
     emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherCompOrBuilder getDropGatherCompOrBuilder();
 
     /**
-     * <code>.LightGroupComp light_group_comp = 41;</code>
+     * <code>.LightGroupComp light_group_comp = 20028;</code>
      * @return Whether the lightGroupComp field is set.
      */
     boolean hasLightGroupComp();
     /**
-     * <code>.LightGroupComp light_group_comp = 41;</code>
+     * <code>.LightGroupComp light_group_comp = 20028;</code>
      * @return The lightGroupComp.
      */
     emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp getLightGroupComp();
     /**
-     * <code>.LightGroupComp light_group_comp = 41;</code>
+     * <code>.LightGroupComp light_group_comp = 20028;</code>
      */
     emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupCompOrBuilder getLightGroupCompOrBuilder();
 
     /**
-     * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+     * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
      * @return Whether the scanEntityComp field is set.
      */
     boolean hasScanEntityComp();
     /**
-     * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+     * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
      * @return The scanEntityComp.
      */
     emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp getScanEntityComp();
     /**
-     * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+     * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
      */
     emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityCompOrBuilder getScanEntityCompOrBuilder();
 
     /**
-     * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+     * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
      * @return Whether the subSwitchComp field is set.
      */
     boolean hasSubSwitchComp();
     /**
-     * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+     * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
      * @return The subSwitchComp.
      */
     emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp getSubSwitchComp();
     /**
-     * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+     * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
      */
     emu.grasscutter.net.proto.SubSwitchComp._SubSwitchCompOrBuilder getSubSwitchCompOrBuilder();
 
     /**
-     * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+     * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
      * @return Whether the monsterAiComp field is set.
      */
     boolean hasMonsterAiComp();
     /**
-     * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+     * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
      * @return The monsterAiComp.
      */
     emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp getMonsterAiComp();
     /**
-     * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+     * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
      */
     emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiCompOrBuilder getMonsterAiCompOrBuilder();
 
     /**
-     * <code>.VehicleComp vehicle_comp = 45;</code>
+     * <code>.VehicleComp vehicle_comp = 20032;</code>
      * @return Whether the vehicleComp field is set.
      */
     boolean hasVehicleComp();
     /**
-     * <code>.VehicleComp vehicle_comp = 45;</code>
+     * <code>.VehicleComp vehicle_comp = 20032;</code>
      * @return The vehicleComp.
      */
     emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp getVehicleComp();
     /**
-     * <code>.VehicleComp vehicle_comp = 45;</code>
+     * <code>.VehicleComp vehicle_comp = 20032;</code>
      */
     emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleCompOrBuilder getVehicleCompOrBuilder();
 
@@ -563,37 +563,37 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      CUSTOM_VALUE_COMP(11),
-      TIMER_COMP(13),
-      MOVE_COMP(14),
-      CLIENT_TRIGGER_COMP(15),
-      EFFECT_COMP(16),
-      COLLISION_COMP(18),
-      FOLLOW_MOVE_COMP(19),
-      BULLET_MOVE_COMP(21),
-      HIT_DETECTION_COMP(22),
-      CAMERA_COMP(23),
-      ROLE_STATUS_COMP(24),
-      AVATAR_DISTURBER_COMP(25),
-      COUNT_DOWN_COMP(26),
-      OPTION_COMP(27),
-      HITBOX_COMP(28),
-      CUSTOM_SKILL_COMP(29),
-      ENMITY_COMP(31),
-      NAMEPLATE_COMP(32),
-      TALK_COMP(33),
-      SOUND_EFFECT_COMP(34),
-      MONSTER_PATROL_COMP(35),
-      LEVEL_STATE_MACHINE_COMP(36),
-      MINIMAP_MARK_COMP(37),
-      STUFF_BAG_COMP(38),
-      EQUIP_STUFF_BAG_COMP(39),
-      DROP_GATHER_COMP(40),
-      LIGHT_GROUP_COMP(41),
-      SCAN_ENTITY_COMP(42),
-      SUB_SWITCH_COMP(43),
-      MONSTER_AI_COMP(44),
-      VEHICLE_COMP(45),
+      CUSTOM_VALUE_COMP(20002),
+      TIMER_COMP(20003),
+      MOVE_COMP(20004),
+      CLIENT_TRIGGER_COMP(20005),
+      EFFECT_COMP(20006),
+      COLLISION_COMP(20007),
+      FOLLOW_MOVE_COMP(20008),
+      BULLET_MOVE_COMP(20009),
+      HIT_DETECTION_COMP(20010),
+      CAMERA_COMP(20011),
+      ROLE_STATUS_COMP(20012),
+      AVATAR_DISTURBER_COMP(20013),
+      COUNT_DOWN_COMP(20014),
+      OPTION_COMP(20015),
+      HITBOX_COMP(20016),
+      CUSTOM_SKILL_COMP(20017),
+      ENMITY_COMP(20018),
+      NAMEPLATE_COMP(20019),
+      TALK_COMP(20020),
+      SOUND_EFFECT_COMP(20021),
+      MONSTER_PATROL_COMP(20022),
+      LEVEL_STATE_MACHINE_COMP(20023),
+      MINIMAP_MARK_COMP(20024),
+      STUFF_BAG_COMP(20025),
+      EQUIP_STUFF_BAG_COMP(20026),
+      DROP_GATHER_COMP(20027),
+      LIGHT_GROUP_COMP(20028),
+      SCAN_ENTITY_COMP(20029),
+      SUB_SWITCH_COMP(20030),
+      MONSTER_AI_COMP(20031),
+      VEHICLE_COMP(20032),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -611,37 +611,37 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 11: return CUSTOM_VALUE_COMP;
-          case 13: return TIMER_COMP;
-          case 14: return MOVE_COMP;
-          case 15: return CLIENT_TRIGGER_COMP;
-          case 16: return EFFECT_COMP;
-          case 18: return COLLISION_COMP;
-          case 19: return FOLLOW_MOVE_COMP;
-          case 21: return BULLET_MOVE_COMP;
-          case 22: return HIT_DETECTION_COMP;
-          case 23: return CAMERA_COMP;
-          case 24: return ROLE_STATUS_COMP;
-          case 25: return AVATAR_DISTURBER_COMP;
-          case 26: return COUNT_DOWN_COMP;
-          case 27: return OPTION_COMP;
-          case 28: return HITBOX_COMP;
-          case 29: return CUSTOM_SKILL_COMP;
-          case 31: return ENMITY_COMP;
-          case 32: return NAMEPLATE_COMP;
-          case 33: return TALK_COMP;
-          case 34: return SOUND_EFFECT_COMP;
-          case 35: return MONSTER_PATROL_COMP;
-          case 36: return LEVEL_STATE_MACHINE_COMP;
-          case 37: return MINIMAP_MARK_COMP;
-          case 38: return STUFF_BAG_COMP;
-          case 39: return EQUIP_STUFF_BAG_COMP;
-          case 40: return DROP_GATHER_COMP;
-          case 41: return LIGHT_GROUP_COMP;
-          case 42: return SCAN_ENTITY_COMP;
-          case 43: return SUB_SWITCH_COMP;
-          case 44: return MONSTER_AI_COMP;
-          case 45: return VEHICLE_COMP;
+          case 20002: return CUSTOM_VALUE_COMP;
+          case 20003: return TIMER_COMP;
+          case 20004: return MOVE_COMP;
+          case 20005: return CLIENT_TRIGGER_COMP;
+          case 20006: return EFFECT_COMP;
+          case 20007: return COLLISION_COMP;
+          case 20008: return FOLLOW_MOVE_COMP;
+          case 20009: return BULLET_MOVE_COMP;
+          case 20010: return HIT_DETECTION_COMP;
+          case 20011: return CAMERA_COMP;
+          case 20012: return ROLE_STATUS_COMP;
+          case 20013: return AVATAR_DISTURBER_COMP;
+          case 20014: return COUNT_DOWN_COMP;
+          case 20015: return OPTION_COMP;
+          case 20016: return HITBOX_COMP;
+          case 20017: return CUSTOM_SKILL_COMP;
+          case 20018: return ENMITY_COMP;
+          case 20019: return NAMEPLATE_COMP;
+          case 20020: return TALK_COMP;
+          case 20021: return SOUND_EFFECT_COMP;
+          case 20022: return MONSTER_PATROL_COMP;
+          case 20023: return LEVEL_STATE_MACHINE_COMP;
+          case 20024: return MINIMAP_MARK_COMP;
+          case 20025: return STUFF_BAG_COMP;
+          case 20026: return EQUIP_STUFF_BAG_COMP;
+          case 20027: return DROP_GATHER_COMP;
+          case 20028: return LIGHT_GROUP_COMP;
+          case 20029: return SCAN_ENTITY_COMP;
+          case 20030: return SUB_SWITCH_COMP;
+          case 20031: return MONSTER_AI_COMP;
+          case 20032: return VEHICLE_COMP;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -657,17 +657,17 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           detailCase_);
     }
 
-    public static final int NHGKKKAOKMN_FIELD_NUMBER = 2;
+    public static final int NHGKKKAOKMN_FIELD_NUMBER = 20000;
     private int nHGKKKAOKMN_ = 0;
     /**
-     * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+     * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
      * @return The enum numeric value on the wire for nHGKKKAOKMN.
      */
     @java.lang.Override public int getNHGKKKAOKMNValue() {
       return nHGKKKAOKMN_;
     }
     /**
-     * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+     * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
      * @return The nHGKKKAOKMN.
      */
     @java.lang.Override public emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD getNHGKKKAOKMN() {
@@ -675,10 +675,10 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.UNRECOGNIZED : result;
     }
 
-    public static final int IS_ACTIVE_FIELD_NUMBER = 1;
+    public static final int IS_ACTIVE_FIELD_NUMBER = 20001;
     private boolean isActive_ = false;
     /**
-     * <code>bool is_active = 1;</code>
+     * <code>bool is_active = 20001;</code>
      * @return The isActive.
      */
     @java.lang.Override
@@ -686,962 +686,962 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       return isActive_;
     }
 
-    public static final int CUSTOM_VALUE_COMP_FIELD_NUMBER = 11;
+    public static final int CUSTOM_VALUE_COMP_FIELD_NUMBER = 20002;
     /**
-     * <code>.CustomValueComp custom_value_comp = 11;</code>
+     * <code>.CustomValueComp custom_value_comp = 20002;</code>
      * @return Whether the customValueComp field is set.
      */
     @java.lang.Override
     public boolean hasCustomValueComp() {
-      return detailCase_ == 11;
+      return detailCase_ == 20002;
     }
     /**
-     * <code>.CustomValueComp custom_value_comp = 11;</code>
+     * <code>.CustomValueComp custom_value_comp = 20002;</code>
      * @return The customValueComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp getCustomValueComp() {
-      if (detailCase_ == 11) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_;
       }
       return emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.getDefaultInstance();
     }
     /**
-     * <code>.CustomValueComp custom_value_comp = 11;</code>
+     * <code>.CustomValueComp custom_value_comp = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueCompOrBuilder getCustomValueCompOrBuilder() {
-      if (detailCase_ == 11) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_;
       }
       return emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.getDefaultInstance();
     }
 
-    public static final int TIMER_COMP_FIELD_NUMBER = 13;
+    public static final int TIMER_COMP_FIELD_NUMBER = 20003;
     /**
-     * <code>.TimerComp timer_comp = 13;</code>
+     * <code>.TimerComp timer_comp = 20003;</code>
      * @return Whether the timerComp field is set.
      */
     @java.lang.Override
     public boolean hasTimerComp() {
-      return detailCase_ == 13;
+      return detailCase_ == 20003;
     }
     /**
-     * <code>.TimerComp timer_comp = 13;</code>
+     * <code>.TimerComp timer_comp = 20003;</code>
      * @return The timerComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp getTimerComp() {
-      if (detailCase_ == 13) {
+      if (detailCase_ == 20003) {
          return (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_;
       }
       return emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.getDefaultInstance();
     }
     /**
-     * <code>.TimerComp timer_comp = 13;</code>
+     * <code>.TimerComp timer_comp = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TimerCompOuterClass.TimerCompOrBuilder getTimerCompOrBuilder() {
-      if (detailCase_ == 13) {
+      if (detailCase_ == 20003) {
          return (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_;
       }
       return emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.getDefaultInstance();
     }
 
-    public static final int MOVE_COMP_FIELD_NUMBER = 14;
+    public static final int MOVE_COMP_FIELD_NUMBER = 20004;
     /**
-     * <code>.MoveComp move_comp = 14;</code>
+     * <code>.MoveComp move_comp = 20004;</code>
      * @return Whether the moveComp field is set.
      */
     @java.lang.Override
     public boolean hasMoveComp() {
-      return detailCase_ == 14;
+      return detailCase_ == 20004;
     }
     /**
-     * <code>.MoveComp move_comp = 14;</code>
+     * <code>.MoveComp move_comp = 20004;</code>
      * @return The moveComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp getMoveComp() {
-      if (detailCase_ == 14) {
+      if (detailCase_ == 20004) {
          return (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_;
       }
       return emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.getDefaultInstance();
     }
     /**
-     * <code>.MoveComp move_comp = 14;</code>
+     * <code>.MoveComp move_comp = 20004;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MoveCompOuterClass.MoveCompOrBuilder getMoveCompOrBuilder() {
-      if (detailCase_ == 14) {
+      if (detailCase_ == 20004) {
          return (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_;
       }
       return emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.getDefaultInstance();
     }
 
-    public static final int CLIENT_TRIGGER_COMP_FIELD_NUMBER = 15;
+    public static final int CLIENT_TRIGGER_COMP_FIELD_NUMBER = 20005;
     /**
-     * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+     * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
      * @return Whether the clientTriggerComp field is set.
      */
     @java.lang.Override
     public boolean hasClientTriggerComp() {
-      return detailCase_ == 15;
+      return detailCase_ == 20005;
     }
     /**
-     * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+     * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
      * @return The clientTriggerComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp getClientTriggerComp() {
-      if (detailCase_ == 15) {
+      if (detailCase_ == 20005) {
          return (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_;
       }
       return emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.getDefaultInstance();
     }
     /**
-     * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+     * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerCompOrBuilder getClientTriggerCompOrBuilder() {
-      if (detailCase_ == 15) {
+      if (detailCase_ == 20005) {
          return (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_;
       }
       return emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.getDefaultInstance();
     }
 
-    public static final int EFFECT_COMP_FIELD_NUMBER = 16;
+    public static final int EFFECT_COMP_FIELD_NUMBER = 20006;
     /**
-     * <code>.EffectComp effect_comp = 16;</code>
+     * <code>.EffectComp effect_comp = 20006;</code>
      * @return Whether the effectComp field is set.
      */
     @java.lang.Override
     public boolean hasEffectComp() {
-      return detailCase_ == 16;
+      return detailCase_ == 20006;
     }
     /**
-     * <code>.EffectComp effect_comp = 16;</code>
+     * <code>.EffectComp effect_comp = 20006;</code>
      * @return The effectComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp getEffectComp() {
-      if (detailCase_ == 16) {
+      if (detailCase_ == 20006) {
          return (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_;
       }
       return emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.getDefaultInstance();
     }
     /**
-     * <code>.EffectComp effect_comp = 16;</code>
+     * <code>.EffectComp effect_comp = 20006;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EffectCompOuterClass.EffectCompOrBuilder getEffectCompOrBuilder() {
-      if (detailCase_ == 16) {
+      if (detailCase_ == 20006) {
          return (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_;
       }
       return emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.getDefaultInstance();
     }
 
-    public static final int COLLISION_COMP_FIELD_NUMBER = 18;
+    public static final int COLLISION_COMP_FIELD_NUMBER = 20007;
     /**
-     * <code>.CollisionComp collision_comp = 18;</code>
+     * <code>.CollisionComp collision_comp = 20007;</code>
      * @return Whether the collisionComp field is set.
      */
     @java.lang.Override
     public boolean hasCollisionComp() {
-      return detailCase_ == 18;
+      return detailCase_ == 20007;
     }
     /**
-     * <code>.CollisionComp collision_comp = 18;</code>
+     * <code>.CollisionComp collision_comp = 20007;</code>
      * @return The collisionComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp getCollisionComp() {
-      if (detailCase_ == 18) {
+      if (detailCase_ == 20007) {
          return (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_;
       }
       return emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.getDefaultInstance();
     }
     /**
-     * <code>.CollisionComp collision_comp = 18;</code>
+     * <code>.CollisionComp collision_comp = 20007;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionCompOrBuilder getCollisionCompOrBuilder() {
-      if (detailCase_ == 18) {
+      if (detailCase_ == 20007) {
          return (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_;
       }
       return emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.getDefaultInstance();
     }
 
-    public static final int FOLLOW_MOVE_COMP_FIELD_NUMBER = 19;
+    public static final int FOLLOW_MOVE_COMP_FIELD_NUMBER = 20008;
     /**
-     * <code>.FollowMoveComp follow_move_comp = 19;</code>
+     * <code>.FollowMoveComp follow_move_comp = 20008;</code>
      * @return Whether the followMoveComp field is set.
      */
     @java.lang.Override
     public boolean hasFollowMoveComp() {
-      return detailCase_ == 19;
+      return detailCase_ == 20008;
     }
     /**
-     * <code>.FollowMoveComp follow_move_comp = 19;</code>
+     * <code>.FollowMoveComp follow_move_comp = 20008;</code>
      * @return The followMoveComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp getFollowMoveComp() {
-      if (detailCase_ == 19) {
+      if (detailCase_ == 20008) {
          return (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_;
       }
       return emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.getDefaultInstance();
     }
     /**
-     * <code>.FollowMoveComp follow_move_comp = 19;</code>
+     * <code>.FollowMoveComp follow_move_comp = 20008;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveCompOrBuilder getFollowMoveCompOrBuilder() {
-      if (detailCase_ == 19) {
+      if (detailCase_ == 20008) {
          return (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_;
       }
       return emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.getDefaultInstance();
     }
 
-    public static final int BULLET_MOVE_COMP_FIELD_NUMBER = 21;
+    public static final int BULLET_MOVE_COMP_FIELD_NUMBER = 20009;
     /**
-     * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+     * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
      * @return Whether the bulletMoveComp field is set.
      */
     @java.lang.Override
     public boolean hasBulletMoveComp() {
-      return detailCase_ == 21;
+      return detailCase_ == 20009;
     }
     /**
-     * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+     * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
      * @return The bulletMoveComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp getBulletMoveComp() {
-      if (detailCase_ == 21) {
+      if (detailCase_ == 20009) {
          return (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_;
       }
       return emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance();
     }
     /**
-     * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+     * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveCompOrBuilder getBulletMoveCompOrBuilder() {
-      if (detailCase_ == 21) {
+      if (detailCase_ == 20009) {
          return (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_;
       }
       return emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance();
     }
 
-    public static final int HIT_DETECTION_COMP_FIELD_NUMBER = 22;
+    public static final int HIT_DETECTION_COMP_FIELD_NUMBER = 20010;
     /**
-     * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+     * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
      * @return Whether the hitDetectionComp field is set.
      */
     @java.lang.Override
     public boolean hasHitDetectionComp() {
-      return detailCase_ == 22;
+      return detailCase_ == 20010;
     }
     /**
-     * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+     * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
      * @return The hitDetectionComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp getHitDetectionComp() {
-      if (detailCase_ == 22) {
+      if (detailCase_ == 20010) {
          return (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_;
       }
       return emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.getDefaultInstance();
     }
     /**
-     * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+     * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionCompOrBuilder getHitDetectionCompOrBuilder() {
-      if (detailCase_ == 22) {
+      if (detailCase_ == 20010) {
          return (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_;
       }
       return emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.getDefaultInstance();
     }
 
-    public static final int CAMERA_COMP_FIELD_NUMBER = 23;
+    public static final int CAMERA_COMP_FIELD_NUMBER = 20011;
     /**
-     * <code>.CameraComp camera_comp = 23;</code>
+     * <code>.CameraComp camera_comp = 20011;</code>
      * @return Whether the cameraComp field is set.
      */
     @java.lang.Override
     public boolean hasCameraComp() {
-      return detailCase_ == 23;
+      return detailCase_ == 20011;
     }
     /**
-     * <code>.CameraComp camera_comp = 23;</code>
+     * <code>.CameraComp camera_comp = 20011;</code>
      * @return The cameraComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp getCameraComp() {
-      if (detailCase_ == 23) {
+      if (detailCase_ == 20011) {
          return (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_;
       }
       return emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance();
     }
     /**
-     * <code>.CameraComp camera_comp = 23;</code>
+     * <code>.CameraComp camera_comp = 20011;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CameraCompOuterClass.CameraCompOrBuilder getCameraCompOrBuilder() {
-      if (detailCase_ == 23) {
+      if (detailCase_ == 20011) {
          return (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_;
       }
       return emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance();
     }
 
-    public static final int ROLE_STATUS_COMP_FIELD_NUMBER = 24;
+    public static final int ROLE_STATUS_COMP_FIELD_NUMBER = 20012;
     /**
-     * <code>.RoleStatusComp role_status_comp = 24;</code>
+     * <code>.RoleStatusComp role_status_comp = 20012;</code>
      * @return Whether the roleStatusComp field is set.
      */
     @java.lang.Override
     public boolean hasRoleStatusComp() {
-      return detailCase_ == 24;
+      return detailCase_ == 20012;
     }
     /**
-     * <code>.RoleStatusComp role_status_comp = 24;</code>
+     * <code>.RoleStatusComp role_status_comp = 20012;</code>
      * @return The roleStatusComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp getRoleStatusComp() {
-      if (detailCase_ == 24) {
+      if (detailCase_ == 20012) {
          return (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_;
       }
       return emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.getDefaultInstance();
     }
     /**
-     * <code>.RoleStatusComp role_status_comp = 24;</code>
+     * <code>.RoleStatusComp role_status_comp = 20012;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusCompOrBuilder getRoleStatusCompOrBuilder() {
-      if (detailCase_ == 24) {
+      if (detailCase_ == 20012) {
          return (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_;
       }
       return emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.getDefaultInstance();
     }
 
-    public static final int AVATAR_DISTURBER_COMP_FIELD_NUMBER = 25;
+    public static final int AVATAR_DISTURBER_COMP_FIELD_NUMBER = 20013;
     /**
-     * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+     * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
      * @return Whether the avatarDisturberComp field is set.
      */
     @java.lang.Override
     public boolean hasAvatarDisturberComp() {
-      return detailCase_ == 25;
+      return detailCase_ == 20013;
     }
     /**
-     * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+     * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
      * @return The avatarDisturberComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp getAvatarDisturberComp() {
-      if (detailCase_ == 25) {
+      if (detailCase_ == 20013) {
          return (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_;
       }
       return emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance();
     }
     /**
-     * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+     * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberCompOrBuilder getAvatarDisturberCompOrBuilder() {
-      if (detailCase_ == 25) {
+      if (detailCase_ == 20013) {
          return (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_;
       }
       return emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance();
     }
 
-    public static final int COUNT_DOWN_COMP_FIELD_NUMBER = 26;
+    public static final int COUNT_DOWN_COMP_FIELD_NUMBER = 20014;
     /**
-     * <code>.CountDownComp count_down_comp = 26;</code>
+     * <code>.CountDownComp count_down_comp = 20014;</code>
      * @return Whether the countDownComp field is set.
      */
     @java.lang.Override
     public boolean hasCountDownComp() {
-      return detailCase_ == 26;
+      return detailCase_ == 20014;
     }
     /**
-     * <code>.CountDownComp count_down_comp = 26;</code>
+     * <code>.CountDownComp count_down_comp = 20014;</code>
      * @return The countDownComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp getCountDownComp() {
-      if (detailCase_ == 26) {
+      if (detailCase_ == 20014) {
          return (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_;
       }
       return emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance();
     }
     /**
-     * <code>.CountDownComp count_down_comp = 26;</code>
+     * <code>.CountDownComp count_down_comp = 20014;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownCompOrBuilder getCountDownCompOrBuilder() {
-      if (detailCase_ == 26) {
+      if (detailCase_ == 20014) {
          return (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_;
       }
       return emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance();
     }
 
-    public static final int OPTION_COMP_FIELD_NUMBER = 27;
+    public static final int OPTION_COMP_FIELD_NUMBER = 20015;
     /**
-     * <code>.OptionComp option_comp = 27;</code>
+     * <code>.OptionComp option_comp = 20015;</code>
      * @return Whether the optionComp field is set.
      */
     @java.lang.Override
     public boolean hasOptionComp() {
-      return detailCase_ == 27;
+      return detailCase_ == 20015;
     }
     /**
-     * <code>.OptionComp option_comp = 27;</code>
+     * <code>.OptionComp option_comp = 20015;</code>
      * @return The optionComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp getOptionComp() {
-      if (detailCase_ == 27) {
+      if (detailCase_ == 20015) {
          return (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_;
       }
       return emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance();
     }
     /**
-     * <code>.OptionComp option_comp = 27;</code>
+     * <code>.OptionComp option_comp = 20015;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OptionCompOuterClass.OptionCompOrBuilder getOptionCompOrBuilder() {
-      if (detailCase_ == 27) {
+      if (detailCase_ == 20015) {
          return (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_;
       }
       return emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance();
     }
 
-    public static final int HITBOX_COMP_FIELD_NUMBER = 28;
+    public static final int HITBOX_COMP_FIELD_NUMBER = 20016;
     /**
-     * <code>.HitboxComp hitbox_comp = 28;</code>
+     * <code>.HitboxComp hitbox_comp = 20016;</code>
      * @return Whether the hitboxComp field is set.
      */
     @java.lang.Override
     public boolean hasHitboxComp() {
-      return detailCase_ == 28;
+      return detailCase_ == 20016;
     }
     /**
-     * <code>.HitboxComp hitbox_comp = 28;</code>
+     * <code>.HitboxComp hitbox_comp = 20016;</code>
      * @return The hitboxComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp getHitboxComp() {
-      if (detailCase_ == 28) {
+      if (detailCase_ == 20016) {
          return (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_;
       }
       return emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.getDefaultInstance();
     }
     /**
-     * <code>.HitboxComp hitbox_comp = 28;</code>
+     * <code>.HitboxComp hitbox_comp = 20016;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxCompOrBuilder getHitboxCompOrBuilder() {
-      if (detailCase_ == 28) {
+      if (detailCase_ == 20016) {
          return (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_;
       }
       return emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.getDefaultInstance();
     }
 
-    public static final int CUSTOM_SKILL_COMP_FIELD_NUMBER = 29;
+    public static final int CUSTOM_SKILL_COMP_FIELD_NUMBER = 20017;
     /**
-     * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+     * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
      * @return Whether the customSkillComp field is set.
      */
     @java.lang.Override
     public boolean hasCustomSkillComp() {
-      return detailCase_ == 29;
+      return detailCase_ == 20017;
     }
     /**
-     * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+     * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
      * @return The customSkillComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp getCustomSkillComp() {
-      if (detailCase_ == 29) {
+      if (detailCase_ == 20017) {
          return (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_;
       }
       return emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.getDefaultInstance();
     }
     /**
-     * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+     * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillCompOrBuilder getCustomSkillCompOrBuilder() {
-      if (detailCase_ == 29) {
+      if (detailCase_ == 20017) {
          return (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_;
       }
       return emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.getDefaultInstance();
     }
 
-    public static final int ENMITY_COMP_FIELD_NUMBER = 31;
+    public static final int ENMITY_COMP_FIELD_NUMBER = 20018;
     /**
-     * <code>.EnmityComp enmity_comp = 31;</code>
+     * <code>.EnmityComp enmity_comp = 20018;</code>
      * @return Whether the enmityComp field is set.
      */
     @java.lang.Override
     public boolean hasEnmityComp() {
-      return detailCase_ == 31;
+      return detailCase_ == 20018;
     }
     /**
-     * <code>.EnmityComp enmity_comp = 31;</code>
+     * <code>.EnmityComp enmity_comp = 20018;</code>
      * @return The enmityComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp getEnmityComp() {
-      if (detailCase_ == 31) {
+      if (detailCase_ == 20018) {
          return (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_;
       }
       return emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance();
     }
     /**
-     * <code>.EnmityComp enmity_comp = 31;</code>
+     * <code>.EnmityComp enmity_comp = 20018;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityCompOrBuilder getEnmityCompOrBuilder() {
-      if (detailCase_ == 31) {
+      if (detailCase_ == 20018) {
          return (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_;
       }
       return emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance();
     }
 
-    public static final int NAMEPLATE_COMP_FIELD_NUMBER = 32;
+    public static final int NAMEPLATE_COMP_FIELD_NUMBER = 20019;
     /**
-     * <code>.NameplateComp nameplate_comp = 32;</code>
+     * <code>.NameplateComp nameplate_comp = 20019;</code>
      * @return Whether the nameplateComp field is set.
      */
     @java.lang.Override
     public boolean hasNameplateComp() {
-      return detailCase_ == 32;
+      return detailCase_ == 20019;
     }
     /**
-     * <code>.NameplateComp nameplate_comp = 32;</code>
+     * <code>.NameplateComp nameplate_comp = 20019;</code>
      * @return The nameplateComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp getNameplateComp() {
-      if (detailCase_ == 32) {
+      if (detailCase_ == 20019) {
          return (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_;
       }
       return emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.getDefaultInstance();
     }
     /**
-     * <code>.NameplateComp nameplate_comp = 32;</code>
+     * <code>.NameplateComp nameplate_comp = 20019;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateCompOrBuilder getNameplateCompOrBuilder() {
-      if (detailCase_ == 32) {
+      if (detailCase_ == 20019) {
          return (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_;
       }
       return emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.getDefaultInstance();
     }
 
-    public static final int TALK_COMP_FIELD_NUMBER = 33;
+    public static final int TALK_COMP_FIELD_NUMBER = 20020;
     /**
-     * <code>.TalkComp talk_comp = 33;</code>
+     * <code>.TalkComp talk_comp = 20020;</code>
      * @return Whether the talkComp field is set.
      */
     @java.lang.Override
     public boolean hasTalkComp() {
-      return detailCase_ == 33;
+      return detailCase_ == 20020;
     }
     /**
-     * <code>.TalkComp talk_comp = 33;</code>
+     * <code>.TalkComp talk_comp = 20020;</code>
      * @return The talkComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp getTalkComp() {
-      if (detailCase_ == 33) {
+      if (detailCase_ == 20020) {
          return (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_;
       }
       return emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.getDefaultInstance();
     }
     /**
-     * <code>.TalkComp talk_comp = 33;</code>
+     * <code>.TalkComp talk_comp = 20020;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TalkCompOuterClass.TalkCompOrBuilder getTalkCompOrBuilder() {
-      if (detailCase_ == 33) {
+      if (detailCase_ == 20020) {
          return (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_;
       }
       return emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.getDefaultInstance();
     }
 
-    public static final int SOUND_EFFECT_COMP_FIELD_NUMBER = 34;
+    public static final int SOUND_EFFECT_COMP_FIELD_NUMBER = 20021;
     /**
-     * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+     * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
      * @return Whether the soundEffectComp field is set.
      */
     @java.lang.Override
     public boolean hasSoundEffectComp() {
-      return detailCase_ == 34;
+      return detailCase_ == 20021;
     }
     /**
-     * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+     * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
      * @return The soundEffectComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp getSoundEffectComp() {
-      if (detailCase_ == 34) {
+      if (detailCase_ == 20021) {
          return (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_;
       }
       return emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.getDefaultInstance();
     }
     /**
-     * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+     * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectCompOrBuilder getSoundEffectCompOrBuilder() {
-      if (detailCase_ == 34) {
+      if (detailCase_ == 20021) {
          return (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_;
       }
       return emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.getDefaultInstance();
     }
 
-    public static final int MONSTER_PATROL_COMP_FIELD_NUMBER = 35;
+    public static final int MONSTER_PATROL_COMP_FIELD_NUMBER = 20022;
     /**
-     * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+     * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
      * @return Whether the monsterPatrolComp field is set.
      */
     @java.lang.Override
     public boolean hasMonsterPatrolComp() {
-      return detailCase_ == 35;
+      return detailCase_ == 20022;
     }
     /**
-     * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+     * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
      * @return The monsterPatrolComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp getMonsterPatrolComp() {
-      if (detailCase_ == 35) {
+      if (detailCase_ == 20022) {
          return (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_;
       }
       return emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance();
     }
     /**
-     * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+     * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolCompOrBuilder getMonsterPatrolCompOrBuilder() {
-      if (detailCase_ == 35) {
+      if (detailCase_ == 20022) {
          return (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_;
       }
       return emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance();
     }
 
-    public static final int LEVEL_STATE_MACHINE_COMP_FIELD_NUMBER = 36;
+    public static final int LEVEL_STATE_MACHINE_COMP_FIELD_NUMBER = 20023;
     /**
-     * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+     * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
      * @return Whether the levelStateMachineComp field is set.
      */
     @java.lang.Override
     public boolean hasLevelStateMachineComp() {
-      return detailCase_ == 36;
+      return detailCase_ == 20023;
     }
     /**
-     * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+     * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
      * @return The levelStateMachineComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp getLevelStateMachineComp() {
-      if (detailCase_ == 36) {
+      if (detailCase_ == 20023) {
          return (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_;
       }
       return emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.getDefaultInstance();
     }
     /**
-     * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+     * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineCompOrBuilder getLevelStateMachineCompOrBuilder() {
-      if (detailCase_ == 36) {
+      if (detailCase_ == 20023) {
          return (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_;
       }
       return emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.getDefaultInstance();
     }
 
-    public static final int MINIMAP_MARK_COMP_FIELD_NUMBER = 37;
+    public static final int MINIMAP_MARK_COMP_FIELD_NUMBER = 20024;
     /**
-     * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+     * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
      * @return Whether the minimapMarkComp field is set.
      */
     @java.lang.Override
     public boolean hasMinimapMarkComp() {
-      return detailCase_ == 37;
+      return detailCase_ == 20024;
     }
     /**
-     * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+     * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
      * @return The minimapMarkComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp getMinimapMarkComp() {
-      if (detailCase_ == 37) {
+      if (detailCase_ == 20024) {
          return (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_;
       }
       return emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.getDefaultInstance();
     }
     /**
-     * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+     * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkCompOrBuilder getMinimapMarkCompOrBuilder() {
-      if (detailCase_ == 37) {
+      if (detailCase_ == 20024) {
          return (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_;
       }
       return emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.getDefaultInstance();
     }
 
-    public static final int STUFF_BAG_COMP_FIELD_NUMBER = 38;
+    public static final int STUFF_BAG_COMP_FIELD_NUMBER = 20025;
     /**
-     * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+     * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
      * @return Whether the stuffBagComp field is set.
      */
     @java.lang.Override
     public boolean hasStuffBagComp() {
-      return detailCase_ == 38;
+      return detailCase_ == 20025;
     }
     /**
-     * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+     * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
      * @return The stuffBagComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp getStuffBagComp() {
-      if (detailCase_ == 38) {
+      if (detailCase_ == 20025) {
          return (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_;
       }
       return emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.getDefaultInstance();
     }
     /**
-     * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+     * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagCompOrBuilder getStuffBagCompOrBuilder() {
-      if (detailCase_ == 38) {
+      if (detailCase_ == 20025) {
          return (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_;
       }
       return emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.getDefaultInstance();
     }
 
-    public static final int EQUIP_STUFF_BAG_COMP_FIELD_NUMBER = 39;
+    public static final int EQUIP_STUFF_BAG_COMP_FIELD_NUMBER = 20026;
     /**
-     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
      * @return Whether the equipStuffBagComp field is set.
      */
     @java.lang.Override
     public boolean hasEquipStuffBagComp() {
-      return detailCase_ == 39;
+      return detailCase_ == 20026;
     }
     /**
-     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
      * @return The equipStuffBagComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp getEquipStuffBagComp() {
-      if (detailCase_ == 39) {
+      if (detailCase_ == 20026) {
          return (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_;
       }
       return emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.getDefaultInstance();
     }
     /**
-     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+     * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagCompOrBuilder getEquipStuffBagCompOrBuilder() {
-      if (detailCase_ == 39) {
+      if (detailCase_ == 20026) {
          return (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_;
       }
       return emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.getDefaultInstance();
     }
 
-    public static final int DROP_GATHER_COMP_FIELD_NUMBER = 40;
+    public static final int DROP_GATHER_COMP_FIELD_NUMBER = 20027;
     /**
-     * <code>.DropGatherComp drop_gather_comp = 40;</code>
+     * <code>.DropGatherComp drop_gather_comp = 20027;</code>
      * @return Whether the dropGatherComp field is set.
      */
     @java.lang.Override
     public boolean hasDropGatherComp() {
-      return detailCase_ == 40;
+      return detailCase_ == 20027;
     }
     /**
-     * <code>.DropGatherComp drop_gather_comp = 40;</code>
+     * <code>.DropGatherComp drop_gather_comp = 20027;</code>
      * @return The dropGatherComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp getDropGatherComp() {
-      if (detailCase_ == 40) {
+      if (detailCase_ == 20027) {
          return (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_;
       }
       return emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.getDefaultInstance();
     }
     /**
-     * <code>.DropGatherComp drop_gather_comp = 40;</code>
+     * <code>.DropGatherComp drop_gather_comp = 20027;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherCompOrBuilder getDropGatherCompOrBuilder() {
-      if (detailCase_ == 40) {
+      if (detailCase_ == 20027) {
          return (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_;
       }
       return emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.getDefaultInstance();
     }
 
-    public static final int LIGHT_GROUP_COMP_FIELD_NUMBER = 41;
+    public static final int LIGHT_GROUP_COMP_FIELD_NUMBER = 20028;
     /**
-     * <code>.LightGroupComp light_group_comp = 41;</code>
+     * <code>.LightGroupComp light_group_comp = 20028;</code>
      * @return Whether the lightGroupComp field is set.
      */
     @java.lang.Override
     public boolean hasLightGroupComp() {
-      return detailCase_ == 41;
+      return detailCase_ == 20028;
     }
     /**
-     * <code>.LightGroupComp light_group_comp = 41;</code>
+     * <code>.LightGroupComp light_group_comp = 20028;</code>
      * @return The lightGroupComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp getLightGroupComp() {
-      if (detailCase_ == 41) {
+      if (detailCase_ == 20028) {
          return (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_;
       }
       return emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.getDefaultInstance();
     }
     /**
-     * <code>.LightGroupComp light_group_comp = 41;</code>
+     * <code>.LightGroupComp light_group_comp = 20028;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupCompOrBuilder getLightGroupCompOrBuilder() {
-      if (detailCase_ == 41) {
+      if (detailCase_ == 20028) {
          return (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_;
       }
       return emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.getDefaultInstance();
     }
 
-    public static final int SCAN_ENTITY_COMP_FIELD_NUMBER = 42;
+    public static final int SCAN_ENTITY_COMP_FIELD_NUMBER = 20029;
     /**
-     * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+     * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
      * @return Whether the scanEntityComp field is set.
      */
     @java.lang.Override
     public boolean hasScanEntityComp() {
-      return detailCase_ == 42;
+      return detailCase_ == 20029;
     }
     /**
-     * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+     * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
      * @return The scanEntityComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp getScanEntityComp() {
-      if (detailCase_ == 42) {
+      if (detailCase_ == 20029) {
          return (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_;
       }
       return emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance();
     }
     /**
-     * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+     * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityCompOrBuilder getScanEntityCompOrBuilder() {
-      if (detailCase_ == 42) {
+      if (detailCase_ == 20029) {
          return (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_;
       }
       return emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance();
     }
 
-    public static final int SUB_SWITCH_COMP_FIELD_NUMBER = 43;
+    public static final int SUB_SWITCH_COMP_FIELD_NUMBER = 20030;
     /**
-     * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+     * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
      * @return Whether the subSwitchComp field is set.
      */
     @java.lang.Override
     public boolean hasSubSwitchComp() {
-      return detailCase_ == 43;
+      return detailCase_ == 20030;
     }
     /**
-     * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+     * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
      * @return The subSwitchComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp getSubSwitchComp() {
-      if (detailCase_ == 43) {
+      if (detailCase_ == 20030) {
          return (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_;
       }
       return emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.getDefaultInstance();
     }
     /**
-     * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+     * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SubSwitchComp._SubSwitchCompOrBuilder getSubSwitchCompOrBuilder() {
-      if (detailCase_ == 43) {
+      if (detailCase_ == 20030) {
          return (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_;
       }
       return emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.getDefaultInstance();
     }
 
-    public static final int MONSTER_AI_COMP_FIELD_NUMBER = 44;
+    public static final int MONSTER_AI_COMP_FIELD_NUMBER = 20031;
     /**
-     * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+     * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
      * @return Whether the monsterAiComp field is set.
      */
     @java.lang.Override
     public boolean hasMonsterAiComp() {
-      return detailCase_ == 44;
+      return detailCase_ == 20031;
     }
     /**
-     * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+     * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
      * @return The monsterAiComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp getMonsterAiComp() {
-      if (detailCase_ == 44) {
+      if (detailCase_ == 20031) {
          return (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_;
       }
       return emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.getDefaultInstance();
     }
     /**
-     * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+     * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiCompOrBuilder getMonsterAiCompOrBuilder() {
-      if (detailCase_ == 44) {
+      if (detailCase_ == 20031) {
          return (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_;
       }
       return emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.getDefaultInstance();
     }
 
-    public static final int VEHICLE_COMP_FIELD_NUMBER = 45;
+    public static final int VEHICLE_COMP_FIELD_NUMBER = 20032;
     /**
-     * <code>.VehicleComp vehicle_comp = 45;</code>
+     * <code>.VehicleComp vehicle_comp = 20032;</code>
      * @return Whether the vehicleComp field is set.
      */
     @java.lang.Override
     public boolean hasVehicleComp() {
-      return detailCase_ == 45;
+      return detailCase_ == 20032;
     }
     /**
-     * <code>.VehicleComp vehicle_comp = 45;</code>
+     * <code>.VehicleComp vehicle_comp = 20032;</code>
      * @return The vehicleComp.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp getVehicleComp() {
-      if (detailCase_ == 45) {
+      if (detailCase_ == 20032) {
          return (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_;
       }
       return emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.getDefaultInstance();
     }
     /**
-     * <code>.VehicleComp vehicle_comp = 45;</code>
+     * <code>.VehicleComp vehicle_comp = 20032;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleCompOrBuilder getVehicleCompOrBuilder() {
-      if (detailCase_ == 45) {
+      if (detailCase_ == 20032) {
          return (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_;
       }
       return emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.getDefaultInstance();
@@ -1661,244 +1661,244 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isActive_ != false) {
-        output.writeBool(1, isActive_);
-      }
       if (nHGKKKAOKMN_ != emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.AELIBNHFODD_BEYOND_COMP_TYPE_NONE.getNumber()) {
-        output.writeEnum(2, nHGKKKAOKMN_);
+        output.writeEnum(20000, nHGKKKAOKMN_);
       }
-      if (detailCase_ == 11) {
-        output.writeMessage(11, (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_);
+      if (isActive_ != false) {
+        output.writeBool(20001, isActive_);
       }
-      if (detailCase_ == 13) {
-        output.writeMessage(13, (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_);
+      if (detailCase_ == 20002) {
+        output.writeMessage(20002, (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_);
       }
-      if (detailCase_ == 14) {
-        output.writeMessage(14, (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_);
+      if (detailCase_ == 20003) {
+        output.writeMessage(20003, (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_);
       }
-      if (detailCase_ == 15) {
-        output.writeMessage(15, (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_);
+      if (detailCase_ == 20004) {
+        output.writeMessage(20004, (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_);
       }
-      if (detailCase_ == 16) {
-        output.writeMessage(16, (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_);
+      if (detailCase_ == 20005) {
+        output.writeMessage(20005, (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_);
       }
-      if (detailCase_ == 18) {
-        output.writeMessage(18, (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_);
+      if (detailCase_ == 20006) {
+        output.writeMessage(20006, (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_);
       }
-      if (detailCase_ == 19) {
-        output.writeMessage(19, (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_);
+      if (detailCase_ == 20007) {
+        output.writeMessage(20007, (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_);
       }
-      if (detailCase_ == 21) {
-        output.writeMessage(21, (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_);
+      if (detailCase_ == 20008) {
+        output.writeMessage(20008, (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_);
       }
-      if (detailCase_ == 22) {
-        output.writeMessage(22, (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_);
+      if (detailCase_ == 20009) {
+        output.writeMessage(20009, (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_);
       }
-      if (detailCase_ == 23) {
-        output.writeMessage(23, (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_);
+      if (detailCase_ == 20010) {
+        output.writeMessage(20010, (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_);
       }
-      if (detailCase_ == 24) {
-        output.writeMessage(24, (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_);
+      if (detailCase_ == 20011) {
+        output.writeMessage(20011, (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_);
       }
-      if (detailCase_ == 25) {
-        output.writeMessage(25, (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_);
+      if (detailCase_ == 20012) {
+        output.writeMessage(20012, (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_);
       }
-      if (detailCase_ == 26) {
-        output.writeMessage(26, (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_);
+      if (detailCase_ == 20013) {
+        output.writeMessage(20013, (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_);
       }
-      if (detailCase_ == 27) {
-        output.writeMessage(27, (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_);
+      if (detailCase_ == 20014) {
+        output.writeMessage(20014, (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_);
       }
-      if (detailCase_ == 28) {
-        output.writeMessage(28, (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_);
+      if (detailCase_ == 20015) {
+        output.writeMessage(20015, (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_);
       }
-      if (detailCase_ == 29) {
-        output.writeMessage(29, (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_);
+      if (detailCase_ == 20016) {
+        output.writeMessage(20016, (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_);
       }
-      if (detailCase_ == 31) {
-        output.writeMessage(31, (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_);
+      if (detailCase_ == 20017) {
+        output.writeMessage(20017, (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_);
       }
-      if (detailCase_ == 32) {
-        output.writeMessage(32, (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_);
+      if (detailCase_ == 20018) {
+        output.writeMessage(20018, (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_);
       }
-      if (detailCase_ == 33) {
-        output.writeMessage(33, (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_);
+      if (detailCase_ == 20019) {
+        output.writeMessage(20019, (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_);
       }
-      if (detailCase_ == 34) {
-        output.writeMessage(34, (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_);
+      if (detailCase_ == 20020) {
+        output.writeMessage(20020, (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_);
       }
-      if (detailCase_ == 35) {
-        output.writeMessage(35, (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_);
+      if (detailCase_ == 20021) {
+        output.writeMessage(20021, (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_);
       }
-      if (detailCase_ == 36) {
-        output.writeMessage(36, (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_);
+      if (detailCase_ == 20022) {
+        output.writeMessage(20022, (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_);
       }
-      if (detailCase_ == 37) {
-        output.writeMessage(37, (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_);
+      if (detailCase_ == 20023) {
+        output.writeMessage(20023, (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_);
       }
-      if (detailCase_ == 38) {
-        output.writeMessage(38, (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_);
+      if (detailCase_ == 20024) {
+        output.writeMessage(20024, (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_);
       }
-      if (detailCase_ == 39) {
-        output.writeMessage(39, (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_);
+      if (detailCase_ == 20025) {
+        output.writeMessage(20025, (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_);
       }
-      if (detailCase_ == 40) {
-        output.writeMessage(40, (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_);
+      if (detailCase_ == 20026) {
+        output.writeMessage(20026, (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_);
       }
-      if (detailCase_ == 41) {
-        output.writeMessage(41, (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_);
+      if (detailCase_ == 20027) {
+        output.writeMessage(20027, (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_);
       }
-      if (detailCase_ == 42) {
-        output.writeMessage(42, (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_);
+      if (detailCase_ == 20028) {
+        output.writeMessage(20028, (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_);
       }
-      if (detailCase_ == 43) {
-        output.writeMessage(43, (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_);
+      if (detailCase_ == 20029) {
+        output.writeMessage(20029, (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_);
       }
-      if (detailCase_ == 44) {
-        output.writeMessage(44, (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_);
+      if (detailCase_ == 20030) {
+        output.writeMessage(20030, (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_);
       }
-      if (detailCase_ == 45) {
-        output.writeMessage(45, (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_);
+      if (detailCase_ == 20031) {
+        output.writeMessage(20031, (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_);
+      }
+      if (detailCase_ == 20032) {
+        output.writeMessage(20032, (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isActive_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isActive_);
-      }
       if (nHGKKKAOKMN_ != emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.AELIBNHFODD_BEYOND_COMP_TYPE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, nHGKKKAOKMN_);
+          .computeEnumSize(20000, nHGKKKAOKMN_);
       }
-      if (detailCase_ == 11) {
+      if (isActive_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_);
+          .computeBoolSize(20001, isActive_);
       }
-      if (detailCase_ == 13) {
+      if (detailCase_ == 20002) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_);
+          .computeMessageSize(20002, (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_);
       }
-      if (detailCase_ == 14) {
+      if (detailCase_ == 20003) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_);
+          .computeMessageSize(20003, (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_);
       }
-      if (detailCase_ == 15) {
+      if (detailCase_ == 20004) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_);
+          .computeMessageSize(20004, (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_);
       }
-      if (detailCase_ == 16) {
+      if (detailCase_ == 20005) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(16, (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_);
+          .computeMessageSize(20005, (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_);
       }
-      if (detailCase_ == 18) {
+      if (detailCase_ == 20006) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(18, (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_);
+          .computeMessageSize(20006, (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_);
       }
-      if (detailCase_ == 19) {
+      if (detailCase_ == 20007) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(19, (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_);
+          .computeMessageSize(20007, (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_);
       }
-      if (detailCase_ == 21) {
+      if (detailCase_ == 20008) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(21, (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_);
+          .computeMessageSize(20008, (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_);
       }
-      if (detailCase_ == 22) {
+      if (detailCase_ == 20009) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(22, (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_);
+          .computeMessageSize(20009, (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_);
       }
-      if (detailCase_ == 23) {
+      if (detailCase_ == 20010) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(23, (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_);
+          .computeMessageSize(20010, (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_);
       }
-      if (detailCase_ == 24) {
+      if (detailCase_ == 20011) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(24, (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_);
+          .computeMessageSize(20011, (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_);
       }
-      if (detailCase_ == 25) {
+      if (detailCase_ == 20012) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(25, (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_);
+          .computeMessageSize(20012, (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_);
       }
-      if (detailCase_ == 26) {
+      if (detailCase_ == 20013) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(26, (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_);
+          .computeMessageSize(20013, (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_);
       }
-      if (detailCase_ == 27) {
+      if (detailCase_ == 20014) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(27, (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_);
+          .computeMessageSize(20014, (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_);
       }
-      if (detailCase_ == 28) {
+      if (detailCase_ == 20015) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(28, (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_);
+          .computeMessageSize(20015, (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_);
       }
-      if (detailCase_ == 29) {
+      if (detailCase_ == 20016) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(29, (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_);
+          .computeMessageSize(20016, (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_);
       }
-      if (detailCase_ == 31) {
+      if (detailCase_ == 20017) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(31, (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_);
+          .computeMessageSize(20017, (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_);
       }
-      if (detailCase_ == 32) {
+      if (detailCase_ == 20018) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(32, (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_);
+          .computeMessageSize(20018, (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_);
       }
-      if (detailCase_ == 33) {
+      if (detailCase_ == 20019) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(33, (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_);
+          .computeMessageSize(20019, (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_);
       }
-      if (detailCase_ == 34) {
+      if (detailCase_ == 20020) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(34, (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_);
+          .computeMessageSize(20020, (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_);
       }
-      if (detailCase_ == 35) {
+      if (detailCase_ == 20021) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(35, (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_);
+          .computeMessageSize(20021, (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_);
       }
-      if (detailCase_ == 36) {
+      if (detailCase_ == 20022) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(36, (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_);
+          .computeMessageSize(20022, (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_);
       }
-      if (detailCase_ == 37) {
+      if (detailCase_ == 20023) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(37, (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_);
+          .computeMessageSize(20023, (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_);
       }
-      if (detailCase_ == 38) {
+      if (detailCase_ == 20024) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(38, (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_);
+          .computeMessageSize(20024, (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_);
       }
-      if (detailCase_ == 39) {
+      if (detailCase_ == 20025) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(39, (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_);
+          .computeMessageSize(20025, (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_);
       }
-      if (detailCase_ == 40) {
+      if (detailCase_ == 20026) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(40, (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_);
+          .computeMessageSize(20026, (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_);
       }
-      if (detailCase_ == 41) {
+      if (detailCase_ == 20027) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(41, (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_);
+          .computeMessageSize(20027, (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_);
       }
-      if (detailCase_ == 42) {
+      if (detailCase_ == 20028) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(42, (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_);
+          .computeMessageSize(20028, (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_);
       }
-      if (detailCase_ == 43) {
+      if (detailCase_ == 20029) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(43, (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_);
+          .computeMessageSize(20029, (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_);
       }
-      if (detailCase_ == 44) {
+      if (detailCase_ == 20030) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(44, (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_);
+          .computeMessageSize(20030, (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_);
+      }
+      if (detailCase_ == 20031) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20031, (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_);
       }
       return size;
     }
     private int computeSerializedSize_1() {
       int size = 0;
-      if (detailCase_ == 45) {
+      if (detailCase_ == 20032) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(45, (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_);
+          .computeMessageSize(20032, (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_);
       }
       return size;
     }
@@ -1930,127 +1930,127 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           != other.getIsActive()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 11:
+        case 20002:
           if (!getCustomValueComp()
               .equals(other.getCustomValueComp())) return false;
           break;
-        case 13:
+        case 20003:
           if (!getTimerComp()
               .equals(other.getTimerComp())) return false;
           break;
-        case 14:
+        case 20004:
           if (!getMoveComp()
               .equals(other.getMoveComp())) return false;
           break;
-        case 15:
+        case 20005:
           if (!getClientTriggerComp()
               .equals(other.getClientTriggerComp())) return false;
           break;
-        case 16:
+        case 20006:
           if (!getEffectComp()
               .equals(other.getEffectComp())) return false;
           break;
-        case 18:
+        case 20007:
           if (!getCollisionComp()
               .equals(other.getCollisionComp())) return false;
           break;
-        case 19:
+        case 20008:
           if (!getFollowMoveComp()
               .equals(other.getFollowMoveComp())) return false;
           break;
-        case 21:
+        case 20009:
           if (!getBulletMoveComp()
               .equals(other.getBulletMoveComp())) return false;
           break;
-        case 22:
+        case 20010:
           if (!getHitDetectionComp()
               .equals(other.getHitDetectionComp())) return false;
           break;
-        case 23:
+        case 20011:
           if (!getCameraComp()
               .equals(other.getCameraComp())) return false;
           break;
-        case 24:
+        case 20012:
           if (!getRoleStatusComp()
               .equals(other.getRoleStatusComp())) return false;
           break;
-        case 25:
+        case 20013:
           if (!getAvatarDisturberComp()
               .equals(other.getAvatarDisturberComp())) return false;
           break;
-        case 26:
+        case 20014:
           if (!getCountDownComp()
               .equals(other.getCountDownComp())) return false;
           break;
-        case 27:
+        case 20015:
           if (!getOptionComp()
               .equals(other.getOptionComp())) return false;
           break;
-        case 28:
+        case 20016:
           if (!getHitboxComp()
               .equals(other.getHitboxComp())) return false;
           break;
-        case 29:
+        case 20017:
           if (!getCustomSkillComp()
               .equals(other.getCustomSkillComp())) return false;
           break;
-        case 31:
+        case 20018:
           if (!getEnmityComp()
               .equals(other.getEnmityComp())) return false;
           break;
-        case 32:
+        case 20019:
           if (!getNameplateComp()
               .equals(other.getNameplateComp())) return false;
           break;
-        case 33:
+        case 20020:
           if (!getTalkComp()
               .equals(other.getTalkComp())) return false;
           break;
-        case 34:
+        case 20021:
           if (!getSoundEffectComp()
               .equals(other.getSoundEffectComp())) return false;
           break;
-        case 35:
+        case 20022:
           if (!getMonsterPatrolComp()
               .equals(other.getMonsterPatrolComp())) return false;
           break;
-        case 36:
+        case 20023:
           if (!getLevelStateMachineComp()
               .equals(other.getLevelStateMachineComp())) return false;
           break;
-        case 37:
+        case 20024:
           if (!getMinimapMarkComp()
               .equals(other.getMinimapMarkComp())) return false;
           break;
-        case 38:
+        case 20025:
           if (!getStuffBagComp()
               .equals(other.getStuffBagComp())) return false;
           break;
-        case 39:
+        case 20026:
           if (!getEquipStuffBagComp()
               .equals(other.getEquipStuffBagComp())) return false;
           break;
-        case 40:
+        case 20027:
           if (!getDropGatherComp()
               .equals(other.getDropGatherComp())) return false;
           break;
-        case 41:
+        case 20028:
           if (!getLightGroupComp()
               .equals(other.getLightGroupComp())) return false;
           break;
-        case 42:
+        case 20029:
           if (!getScanEntityComp()
               .equals(other.getScanEntityComp())) return false;
           break;
-        case 43:
+        case 20030:
           if (!getSubSwitchComp()
               .equals(other.getSubSwitchComp())) return false;
           break;
-        case 44:
+        case 20031:
           if (!getMonsterAiComp()
               .equals(other.getMonsterAiComp())) return false;
           break;
-        case 45:
+        case 20032:
           if (!getVehicleComp()
               .equals(other.getVehicleComp())) return false;
           break;
@@ -2074,127 +2074,127 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsActive());
       switch (detailCase_) {
-        case 11:
+        case 20002:
           hash = (37 * hash) + CUSTOM_VALUE_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getCustomValueComp().hashCode();
           break;
-        case 13:
+        case 20003:
           hash = (37 * hash) + TIMER_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getTimerComp().hashCode();
           break;
-        case 14:
+        case 20004:
           hash = (37 * hash) + MOVE_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getMoveComp().hashCode();
           break;
-        case 15:
+        case 20005:
           hash = (37 * hash) + CLIENT_TRIGGER_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getClientTriggerComp().hashCode();
           break;
-        case 16:
+        case 20006:
           hash = (37 * hash) + EFFECT_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getEffectComp().hashCode();
           break;
-        case 18:
+        case 20007:
           hash = (37 * hash) + COLLISION_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getCollisionComp().hashCode();
           break;
-        case 19:
+        case 20008:
           hash = (37 * hash) + FOLLOW_MOVE_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getFollowMoveComp().hashCode();
           break;
-        case 21:
+        case 20009:
           hash = (37 * hash) + BULLET_MOVE_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getBulletMoveComp().hashCode();
           break;
-        case 22:
+        case 20010:
           hash = (37 * hash) + HIT_DETECTION_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getHitDetectionComp().hashCode();
           break;
-        case 23:
+        case 20011:
           hash = (37 * hash) + CAMERA_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getCameraComp().hashCode();
           break;
-        case 24:
+        case 20012:
           hash = (37 * hash) + ROLE_STATUS_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getRoleStatusComp().hashCode();
           break;
-        case 25:
+        case 20013:
           hash = (37 * hash) + AVATAR_DISTURBER_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getAvatarDisturberComp().hashCode();
           break;
-        case 26:
+        case 20014:
           hash = (37 * hash) + COUNT_DOWN_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getCountDownComp().hashCode();
           break;
-        case 27:
+        case 20015:
           hash = (37 * hash) + OPTION_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getOptionComp().hashCode();
           break;
-        case 28:
+        case 20016:
           hash = (37 * hash) + HITBOX_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getHitboxComp().hashCode();
           break;
-        case 29:
+        case 20017:
           hash = (37 * hash) + CUSTOM_SKILL_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getCustomSkillComp().hashCode();
           break;
-        case 31:
+        case 20018:
           hash = (37 * hash) + ENMITY_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getEnmityComp().hashCode();
           break;
-        case 32:
+        case 20019:
           hash = (37 * hash) + NAMEPLATE_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getNameplateComp().hashCode();
           break;
-        case 33:
+        case 20020:
           hash = (37 * hash) + TALK_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getTalkComp().hashCode();
           break;
-        case 34:
+        case 20021:
           hash = (37 * hash) + SOUND_EFFECT_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getSoundEffectComp().hashCode();
           break;
-        case 35:
+        case 20022:
           hash = (37 * hash) + MONSTER_PATROL_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getMonsterPatrolComp().hashCode();
           break;
-        case 36:
+        case 20023:
           hash = (37 * hash) + LEVEL_STATE_MACHINE_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getLevelStateMachineComp().hashCode();
           break;
-        case 37:
+        case 20024:
           hash = (37 * hash) + MINIMAP_MARK_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getMinimapMarkComp().hashCode();
           break;
-        case 38:
+        case 20025:
           hash = (37 * hash) + STUFF_BAG_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getStuffBagComp().hashCode();
           break;
-        case 39:
+        case 20026:
           hash = (37 * hash) + EQUIP_STUFF_BAG_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getEquipStuffBagComp().hashCode();
           break;
-        case 40:
+        case 20027:
           hash = (37 * hash) + DROP_GATHER_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getDropGatherComp().hashCode();
           break;
-        case 41:
+        case 20028:
           hash = (37 * hash) + LIGHT_GROUP_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getLightGroupComp().hashCode();
           break;
-        case 42:
+        case 20029:
           hash = (37 * hash) + SCAN_ENTITY_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getScanEntityComp().hashCode();
           break;
-        case 43:
+        case 20030:
           hash = (37 * hash) + SUB_SWITCH_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getSubSwitchComp().hashCode();
           break;
-        case 44:
+        case 20031:
           hash = (37 * hash) + MONSTER_AI_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getMonsterAiComp().hashCode();
           break;
-        case 45:
+        case 20032:
           hash = (37 * hash) + VEHICLE_COMP_FIELD_NUMBER;
           hash = (53 * hash) + getVehicleComp().hashCode();
           break;
@@ -2480,127 +2480,127 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.KEGLGHJKEGPOuterClass.KEGLGHJKEGP result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 11 &&
+        if (detailCase_ == 20002 &&
             customValueCompBuilder_ != null) {
           result.detail_ = customValueCompBuilder_.build();
         }
-        if (detailCase_ == 13 &&
+        if (detailCase_ == 20003 &&
             timerCompBuilder_ != null) {
           result.detail_ = timerCompBuilder_.build();
         }
-        if (detailCase_ == 14 &&
+        if (detailCase_ == 20004 &&
             moveCompBuilder_ != null) {
           result.detail_ = moveCompBuilder_.build();
         }
-        if (detailCase_ == 15 &&
+        if (detailCase_ == 20005 &&
             clientTriggerCompBuilder_ != null) {
           result.detail_ = clientTriggerCompBuilder_.build();
         }
-        if (detailCase_ == 16 &&
+        if (detailCase_ == 20006 &&
             effectCompBuilder_ != null) {
           result.detail_ = effectCompBuilder_.build();
         }
-        if (detailCase_ == 18 &&
+        if (detailCase_ == 20007 &&
             collisionCompBuilder_ != null) {
           result.detail_ = collisionCompBuilder_.build();
         }
-        if (detailCase_ == 19 &&
+        if (detailCase_ == 20008 &&
             followMoveCompBuilder_ != null) {
           result.detail_ = followMoveCompBuilder_.build();
         }
-        if (detailCase_ == 21 &&
+        if (detailCase_ == 20009 &&
             bulletMoveCompBuilder_ != null) {
           result.detail_ = bulletMoveCompBuilder_.build();
         }
-        if (detailCase_ == 22 &&
+        if (detailCase_ == 20010 &&
             hitDetectionCompBuilder_ != null) {
           result.detail_ = hitDetectionCompBuilder_.build();
         }
-        if (detailCase_ == 23 &&
+        if (detailCase_ == 20011 &&
             cameraCompBuilder_ != null) {
           result.detail_ = cameraCompBuilder_.build();
         }
-        if (detailCase_ == 24 &&
+        if (detailCase_ == 20012 &&
             roleStatusCompBuilder_ != null) {
           result.detail_ = roleStatusCompBuilder_.build();
         }
-        if (detailCase_ == 25 &&
+        if (detailCase_ == 20013 &&
             avatarDisturberCompBuilder_ != null) {
           result.detail_ = avatarDisturberCompBuilder_.build();
         }
-        if (detailCase_ == 26 &&
+        if (detailCase_ == 20014 &&
             countDownCompBuilder_ != null) {
           result.detail_ = countDownCompBuilder_.build();
         }
-        if (detailCase_ == 27 &&
+        if (detailCase_ == 20015 &&
             optionCompBuilder_ != null) {
           result.detail_ = optionCompBuilder_.build();
         }
-        if (detailCase_ == 28 &&
+        if (detailCase_ == 20016 &&
             hitboxCompBuilder_ != null) {
           result.detail_ = hitboxCompBuilder_.build();
         }
-        if (detailCase_ == 29 &&
+        if (detailCase_ == 20017 &&
             customSkillCompBuilder_ != null) {
           result.detail_ = customSkillCompBuilder_.build();
         }
-        if (detailCase_ == 31 &&
+        if (detailCase_ == 20018 &&
             enmityCompBuilder_ != null) {
           result.detail_ = enmityCompBuilder_.build();
         }
-        if (detailCase_ == 32 &&
+        if (detailCase_ == 20019 &&
             nameplateCompBuilder_ != null) {
           result.detail_ = nameplateCompBuilder_.build();
         }
-        if (detailCase_ == 33 &&
+        if (detailCase_ == 20020 &&
             talkCompBuilder_ != null) {
           result.detail_ = talkCompBuilder_.build();
         }
-        if (detailCase_ == 34 &&
+        if (detailCase_ == 20021 &&
             soundEffectCompBuilder_ != null) {
           result.detail_ = soundEffectCompBuilder_.build();
         }
-        if (detailCase_ == 35 &&
+        if (detailCase_ == 20022 &&
             monsterPatrolCompBuilder_ != null) {
           result.detail_ = monsterPatrolCompBuilder_.build();
         }
-        if (detailCase_ == 36 &&
+        if (detailCase_ == 20023 &&
             levelStateMachineCompBuilder_ != null) {
           result.detail_ = levelStateMachineCompBuilder_.build();
         }
-        if (detailCase_ == 37 &&
+        if (detailCase_ == 20024 &&
             minimapMarkCompBuilder_ != null) {
           result.detail_ = minimapMarkCompBuilder_.build();
         }
-        if (detailCase_ == 38 &&
+        if (detailCase_ == 20025 &&
             stuffBagCompBuilder_ != null) {
           result.detail_ = stuffBagCompBuilder_.build();
         }
-        if (detailCase_ == 39 &&
+        if (detailCase_ == 20026 &&
             equipStuffBagCompBuilder_ != null) {
           result.detail_ = equipStuffBagCompBuilder_.build();
         }
-        if (detailCase_ == 40 &&
+        if (detailCase_ == 20027 &&
             dropGatherCompBuilder_ != null) {
           result.detail_ = dropGatherCompBuilder_.build();
         }
-        if (detailCase_ == 41 &&
+        if (detailCase_ == 20028 &&
             lightGroupCompBuilder_ != null) {
           result.detail_ = lightGroupCompBuilder_.build();
         }
-        if (detailCase_ == 42 &&
+        if (detailCase_ == 20029 &&
             scanEntityCompBuilder_ != null) {
           result.detail_ = scanEntityCompBuilder_.build();
         }
-        if (detailCase_ == 43 &&
+        if (detailCase_ == 20030 &&
             subSwitchCompBuilder_ != null) {
           result.detail_ = subSwitchCompBuilder_.build();
         }
-        if (detailCase_ == 44 &&
+        if (detailCase_ == 20031 &&
             monsterAiCompBuilder_ != null) {
           result.detail_ = monsterAiCompBuilder_.build();
         }
-        if (detailCase_ == 45 &&
+        if (detailCase_ == 20032 &&
             vehicleCompBuilder_ != null) {
           result.detail_ = vehicleCompBuilder_.build();
         }
@@ -2777,233 +2777,233 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isActive_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 nHGKKKAOKMN_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 90: {
+              } // case 160000
+              case 160008: {
+                isActive_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160018: {
                 input.readMessage(
                     internalGetCustomValueCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 11;
+                detailCase_ = 20002;
                 break;
-              } // case 90
-              case 106: {
+              } // case 160018
+              case 160026: {
                 input.readMessage(
                     internalGetTimerCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 13;
+                detailCase_ = 20003;
                 break;
-              } // case 106
-              case 114: {
+              } // case 160026
+              case 160034: {
                 input.readMessage(
                     internalGetMoveCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 14;
+                detailCase_ = 20004;
                 break;
-              } // case 114
-              case 122: {
+              } // case 160034
+              case 160042: {
                 input.readMessage(
                     internalGetClientTriggerCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 15;
+                detailCase_ = 20005;
                 break;
-              } // case 122
-              case 130: {
+              } // case 160042
+              case 160050: {
                 input.readMessage(
                     internalGetEffectCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 16;
+                detailCase_ = 20006;
                 break;
-              } // case 130
-              case 146: {
+              } // case 160050
+              case 160058: {
                 input.readMessage(
                     internalGetCollisionCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 18;
+                detailCase_ = 20007;
                 break;
-              } // case 146
-              case 154: {
+              } // case 160058
+              case 160066: {
                 input.readMessage(
                     internalGetFollowMoveCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 19;
+                detailCase_ = 20008;
                 break;
-              } // case 154
-              case 170: {
+              } // case 160066
+              case 160074: {
                 input.readMessage(
                     internalGetBulletMoveCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 21;
+                detailCase_ = 20009;
                 break;
-              } // case 170
-              case 178: {
+              } // case 160074
+              case 160082: {
                 input.readMessage(
                     internalGetHitDetectionCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 22;
+                detailCase_ = 20010;
                 break;
-              } // case 178
-              case 186: {
+              } // case 160082
+              case 160090: {
                 input.readMessage(
                     internalGetCameraCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 23;
+                detailCase_ = 20011;
                 break;
-              } // case 186
-              case 194: {
+              } // case 160090
+              case 160098: {
                 input.readMessage(
                     internalGetRoleStatusCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 24;
+                detailCase_ = 20012;
                 break;
-              } // case 194
-              case 202: {
+              } // case 160098
+              case 160106: {
                 input.readMessage(
                     internalGetAvatarDisturberCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 25;
+                detailCase_ = 20013;
                 break;
-              } // case 202
-              case 210: {
+              } // case 160106
+              case 160114: {
                 input.readMessage(
                     internalGetCountDownCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 26;
+                detailCase_ = 20014;
                 break;
-              } // case 210
-              case 218: {
+              } // case 160114
+              case 160122: {
                 input.readMessage(
                     internalGetOptionCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 27;
+                detailCase_ = 20015;
                 break;
-              } // case 218
-              case 226: {
+              } // case 160122
+              case 160130: {
                 input.readMessage(
                     internalGetHitboxCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 28;
+                detailCase_ = 20016;
                 break;
-              } // case 226
-              case 234: {
+              } // case 160130
+              case 160138: {
                 input.readMessage(
                     internalGetCustomSkillCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 29;
+                detailCase_ = 20017;
                 break;
-              } // case 234
-              case 250: {
+              } // case 160138
+              case 160146: {
                 input.readMessage(
                     internalGetEnmityCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 31;
+                detailCase_ = 20018;
                 break;
-              } // case 250
-              case 258: {
+              } // case 160146
+              case 160154: {
                 input.readMessage(
                     internalGetNameplateCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 32;
+                detailCase_ = 20019;
                 break;
-              } // case 258
-              case 266: {
+              } // case 160154
+              case 160162: {
                 input.readMessage(
                     internalGetTalkCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 33;
+                detailCase_ = 20020;
                 break;
-              } // case 266
-              case 274: {
+              } // case 160162
+              case 160170: {
                 input.readMessage(
                     internalGetSoundEffectCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 34;
+                detailCase_ = 20021;
                 break;
-              } // case 274
-              case 282: {
+              } // case 160170
+              case 160178: {
                 input.readMessage(
                     internalGetMonsterPatrolCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 35;
+                detailCase_ = 20022;
                 break;
-              } // case 282
-              case 290: {
+              } // case 160178
+              case 160186: {
                 input.readMessage(
                     internalGetLevelStateMachineCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 36;
+                detailCase_ = 20023;
                 break;
-              } // case 290
-              case 298: {
+              } // case 160186
+              case 160194: {
                 input.readMessage(
                     internalGetMinimapMarkCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 37;
+                detailCase_ = 20024;
                 break;
-              } // case 298
-              case 306: {
+              } // case 160194
+              case 160202: {
                 input.readMessage(
                     internalGetStuffBagCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 38;
+                detailCase_ = 20025;
                 break;
-              } // case 306
-              case 314: {
+              } // case 160202
+              case 160210: {
                 input.readMessage(
                     internalGetEquipStuffBagCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 39;
+                detailCase_ = 20026;
                 break;
-              } // case 314
-              case 322: {
+              } // case 160210
+              case 160218: {
                 input.readMessage(
                     internalGetDropGatherCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 40;
+                detailCase_ = 20027;
                 break;
-              } // case 322
-              case 330: {
+              } // case 160218
+              case 160226: {
                 input.readMessage(
                     internalGetLightGroupCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 41;
+                detailCase_ = 20028;
                 break;
-              } // case 330
-              case 338: {
+              } // case 160226
+              case 160234: {
                 input.readMessage(
                     internalGetScanEntityCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 42;
+                detailCase_ = 20029;
                 break;
-              } // case 338
-              case 346: {
+              } // case 160234
+              case 160242: {
                 input.readMessage(
                     internalGetSubSwitchCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 43;
+                detailCase_ = 20030;
                 break;
-              } // case 346
-              case 354: {
+              } // case 160242
+              case 160250: {
                 input.readMessage(
                     internalGetMonsterAiCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 44;
+                detailCase_ = 20031;
                 break;
-              } // case 354
-              case 362: {
+              } // case 160250
+              case 160258: {
                 input.readMessage(
                     internalGetVehicleCompFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 45;
+                detailCase_ = 20032;
                 break;
-              } // case 362
+              } // case 160258
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3039,14 +3039,14 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nHGKKKAOKMN_ = 0;
       /**
-       * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+       * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
        * @return The enum numeric value on the wire for nHGKKKAOKMN.
        */
       @java.lang.Override public int getNHGKKKAOKMNValue() {
         return nHGKKKAOKMN_;
       }
       /**
-       * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+       * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
        * @param value The enum numeric value on the wire for nHGKKKAOKMN to set.
        * @return This builder for chaining.
        */
@@ -3057,7 +3057,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+       * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
        * @return The nHGKKKAOKMN.
        */
       @java.lang.Override
@@ -3066,7 +3066,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.UNRECOGNIZED : result;
       }
       /**
-       * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+       * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
        * @param value The nHGKKKAOKMN to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -3079,7 +3079,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AELIBNHFODD NHGKKKAOKMN = 2;</code>
+       * <code>.AELIBNHFODD NHGKKKAOKMN = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearNHGKKKAOKMN() {
@@ -3091,7 +3091,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isActive_ ;
       /**
-       * <code>bool is_active = 1;</code>
+       * <code>bool is_active = 20001;</code>
        * @return The isActive.
        */
       @java.lang.Override
@@ -3099,7 +3099,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return isActive_;
       }
       /**
-       * <code>bool is_active = 1;</code>
+       * <code>bool is_active = 20001;</code>
        * @param value The isActive to set.
        * @return This builder for chaining.
        */
@@ -3111,7 +3111,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_active = 1;</code>
+       * <code>bool is_active = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsActive() {
@@ -3124,33 +3124,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp, emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.Builder, emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueCompOrBuilder> customValueCompBuilder_;
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        * @return Whether the customValueComp field is set.
        */
       @java.lang.Override
       public boolean hasCustomValueComp() {
-        return detailCase_ == 11;
+        return detailCase_ == 20002;
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        * @return The customValueComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp getCustomValueComp() {
         if (customValueCompBuilder_ == null) {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_;
           }
           return emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             return customValueCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        */
       public Builder setCustomValueComp(emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp value) {
         if (customValueCompBuilder_ == null) {
@@ -3160,11 +3160,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           customValueCompBuilder_.setMessage(value);
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        */
       public Builder setCustomValueComp(
           emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.Builder builderForValue) {
@@ -3174,15 +3174,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           customValueCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        */
       public Builder mergeCustomValueComp(emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp value) {
         if (customValueCompBuilder_ == null) {
-          if (detailCase_ == 11 &&
+          if (detailCase_ == 20002 &&
               detail_ != emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.newBuilder((emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3191,27 +3191,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             customValueCompBuilder_.mergeFrom(value);
           } else {
             customValueCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        */
       public Builder clearCustomValueComp() {
         if (customValueCompBuilder_ == null) {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3220,33 +3220,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        */
       public emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.Builder getCustomValueCompBuilder() {
         return internalGetCustomValueCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueCompOrBuilder getCustomValueCompOrBuilder() {
-        if ((detailCase_ == 11) && (customValueCompBuilder_ != null)) {
+        if ((detailCase_ == 20002) && (customValueCompBuilder_ != null)) {
           return customValueCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 11) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp) detail_;
           }
           return emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomValueComp custom_value_comp = 11;</code>
+       * <code>.CustomValueComp custom_value_comp = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp, emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.Builder, emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueCompOrBuilder> 
           internalGetCustomValueCompFieldBuilder() {
         if (customValueCompBuilder_ == null) {
-          if (!(detailCase_ == 11)) {
+          if (!(detailCase_ == 20002)) {
             detail_ = emu.grasscutter.net.proto.CustomValueCompOuterClass.CustomValueComp.getDefaultInstance();
           }
           customValueCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3256,7 +3256,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 11;
+        detailCase_ = 20002;
         onChanged();
         return customValueCompBuilder_;
       }
@@ -3264,33 +3264,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp, emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.Builder, emu.grasscutter.net.proto.TimerCompOuterClass.TimerCompOrBuilder> timerCompBuilder_;
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        * @return Whether the timerComp field is set.
        */
       @java.lang.Override
       public boolean hasTimerComp() {
-        return detailCase_ == 13;
+        return detailCase_ == 20003;
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        * @return The timerComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp getTimerComp() {
         if (timerCompBuilder_ == null) {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20003) {
             return (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_;
           }
           return emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20003) {
             return timerCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        */
       public Builder setTimerComp(emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp value) {
         if (timerCompBuilder_ == null) {
@@ -3300,11 +3300,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           timerCompBuilder_.setMessage(value);
         }
-        detailCase_ = 13;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        */
       public Builder setTimerComp(
           emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.Builder builderForValue) {
@@ -3314,15 +3314,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           timerCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 13;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        */
       public Builder mergeTimerComp(emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp value) {
         if (timerCompBuilder_ == null) {
-          if (detailCase_ == 13 &&
+          if (detailCase_ == 20003 &&
               detail_ != emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.newBuilder((emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3331,27 +3331,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20003) {
             timerCompBuilder_.mergeFrom(value);
           } else {
             timerCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 13;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        */
       public Builder clearTimerComp() {
         if (timerCompBuilder_ == null) {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20003) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20003) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3360,33 +3360,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        */
       public emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.Builder getTimerCompBuilder() {
         return internalGetTimerCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.TimerCompOuterClass.TimerCompOrBuilder getTimerCompOrBuilder() {
-        if ((detailCase_ == 13) && (timerCompBuilder_ != null)) {
+        if ((detailCase_ == 20003) && (timerCompBuilder_ != null)) {
           return timerCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 13) {
+          if (detailCase_ == 20003) {
             return (emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp) detail_;
           }
           return emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.TimerComp timer_comp = 13;</code>
+       * <code>.TimerComp timer_comp = 20003;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp, emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.Builder, emu.grasscutter.net.proto.TimerCompOuterClass.TimerCompOrBuilder> 
           internalGetTimerCompFieldBuilder() {
         if (timerCompBuilder_ == null) {
-          if (!(detailCase_ == 13)) {
+          if (!(detailCase_ == 20003)) {
             detail_ = emu.grasscutter.net.proto.TimerCompOuterClass.TimerComp.getDefaultInstance();
           }
           timerCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3396,7 +3396,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 13;
+        detailCase_ = 20003;
         onChanged();
         return timerCompBuilder_;
       }
@@ -3404,33 +3404,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp, emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.Builder, emu.grasscutter.net.proto.MoveCompOuterClass.MoveCompOrBuilder> moveCompBuilder_;
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        * @return Whether the moveComp field is set.
        */
       @java.lang.Override
       public boolean hasMoveComp() {
-        return detailCase_ == 14;
+        return detailCase_ == 20004;
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        * @return The moveComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp getMoveComp() {
         if (moveCompBuilder_ == null) {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20004) {
             return (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_;
           }
           return emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20004) {
             return moveCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        */
       public Builder setMoveComp(emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp value) {
         if (moveCompBuilder_ == null) {
@@ -3440,11 +3440,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           moveCompBuilder_.setMessage(value);
         }
-        detailCase_ = 14;
+        detailCase_ = 20004;
         return this;
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        */
       public Builder setMoveComp(
           emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.Builder builderForValue) {
@@ -3454,15 +3454,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           moveCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 14;
+        detailCase_ = 20004;
         return this;
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        */
       public Builder mergeMoveComp(emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp value) {
         if (moveCompBuilder_ == null) {
-          if (detailCase_ == 14 &&
+          if (detailCase_ == 20004 &&
               detail_ != emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.newBuilder((emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3471,27 +3471,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20004) {
             moveCompBuilder_.mergeFrom(value);
           } else {
             moveCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 14;
+        detailCase_ = 20004;
         return this;
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        */
       public Builder clearMoveComp() {
         if (moveCompBuilder_ == null) {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20004) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20004) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3500,33 +3500,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        */
       public emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.Builder getMoveCompBuilder() {
         return internalGetMoveCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MoveCompOuterClass.MoveCompOrBuilder getMoveCompOrBuilder() {
-        if ((detailCase_ == 14) && (moveCompBuilder_ != null)) {
+        if ((detailCase_ == 20004) && (moveCompBuilder_ != null)) {
           return moveCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 14) {
+          if (detailCase_ == 20004) {
             return (emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp) detail_;
           }
           return emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MoveComp move_comp = 14;</code>
+       * <code>.MoveComp move_comp = 20004;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp, emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.Builder, emu.grasscutter.net.proto.MoveCompOuterClass.MoveCompOrBuilder> 
           internalGetMoveCompFieldBuilder() {
         if (moveCompBuilder_ == null) {
-          if (!(detailCase_ == 14)) {
+          if (!(detailCase_ == 20004)) {
             detail_ = emu.grasscutter.net.proto.MoveCompOuterClass.MoveComp.getDefaultInstance();
           }
           moveCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3536,7 +3536,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 14;
+        detailCase_ = 20004;
         onChanged();
         return moveCompBuilder_;
       }
@@ -3544,33 +3544,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp, emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.Builder, emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerCompOrBuilder> clientTriggerCompBuilder_;
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        * @return Whether the clientTriggerComp field is set.
        */
       @java.lang.Override
       public boolean hasClientTriggerComp() {
-        return detailCase_ == 15;
+        return detailCase_ == 20005;
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        * @return The clientTriggerComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp getClientTriggerComp() {
         if (clientTriggerCompBuilder_ == null) {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20005) {
             return (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_;
           }
           return emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20005) {
             return clientTriggerCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        */
       public Builder setClientTriggerComp(emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp value) {
         if (clientTriggerCompBuilder_ == null) {
@@ -3580,11 +3580,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           clientTriggerCompBuilder_.setMessage(value);
         }
-        detailCase_ = 15;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        */
       public Builder setClientTriggerComp(
           emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.Builder builderForValue) {
@@ -3594,15 +3594,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           clientTriggerCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 15;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        */
       public Builder mergeClientTriggerComp(emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp value) {
         if (clientTriggerCompBuilder_ == null) {
-          if (detailCase_ == 15 &&
+          if (detailCase_ == 20005 &&
               detail_ != emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.newBuilder((emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3611,27 +3611,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20005) {
             clientTriggerCompBuilder_.mergeFrom(value);
           } else {
             clientTriggerCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 15;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        */
       public Builder clearClientTriggerComp() {
         if (clientTriggerCompBuilder_ == null) {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20005) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20005) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3640,33 +3640,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        */
       public emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.Builder getClientTriggerCompBuilder() {
         return internalGetClientTriggerCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerCompOrBuilder getClientTriggerCompOrBuilder() {
-        if ((detailCase_ == 15) && (clientTriggerCompBuilder_ != null)) {
+        if ((detailCase_ == 20005) && (clientTriggerCompBuilder_ != null)) {
           return clientTriggerCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 15) {
+          if (detailCase_ == 20005) {
             return (emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp) detail_;
           }
           return emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.ClientTriggerComp client_trigger_comp = 15;</code>
+       * <code>.ClientTriggerComp client_trigger_comp = 20005;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp, emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.Builder, emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerCompOrBuilder> 
           internalGetClientTriggerCompFieldBuilder() {
         if (clientTriggerCompBuilder_ == null) {
-          if (!(detailCase_ == 15)) {
+          if (!(detailCase_ == 20005)) {
             detail_ = emu.grasscutter.net.proto.ClientTriggerCompOuterClass.ClientTriggerComp.getDefaultInstance();
           }
           clientTriggerCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3676,7 +3676,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 15;
+        detailCase_ = 20005;
         onChanged();
         return clientTriggerCompBuilder_;
       }
@@ -3684,33 +3684,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp, emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.Builder, emu.grasscutter.net.proto.EffectCompOuterClass.EffectCompOrBuilder> effectCompBuilder_;
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        * @return Whether the effectComp field is set.
        */
       @java.lang.Override
       public boolean hasEffectComp() {
-        return detailCase_ == 16;
+        return detailCase_ == 20006;
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        * @return The effectComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp getEffectComp() {
         if (effectCompBuilder_ == null) {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20006) {
             return (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_;
           }
           return emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20006) {
             return effectCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        */
       public Builder setEffectComp(emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp value) {
         if (effectCompBuilder_ == null) {
@@ -3720,11 +3720,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           effectCompBuilder_.setMessage(value);
         }
-        detailCase_ = 16;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        */
       public Builder setEffectComp(
           emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.Builder builderForValue) {
@@ -3734,15 +3734,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           effectCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 16;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        */
       public Builder mergeEffectComp(emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp value) {
         if (effectCompBuilder_ == null) {
-          if (detailCase_ == 16 &&
+          if (detailCase_ == 20006 &&
               detail_ != emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.newBuilder((emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3751,27 +3751,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20006) {
             effectCompBuilder_.mergeFrom(value);
           } else {
             effectCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 16;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        */
       public Builder clearEffectComp() {
         if (effectCompBuilder_ == null) {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20006) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20006) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3780,33 +3780,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        */
       public emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.Builder getEffectCompBuilder() {
         return internalGetEffectCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EffectCompOuterClass.EffectCompOrBuilder getEffectCompOrBuilder() {
-        if ((detailCase_ == 16) && (effectCompBuilder_ != null)) {
+        if ((detailCase_ == 20006) && (effectCompBuilder_ != null)) {
           return effectCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 16) {
+          if (detailCase_ == 20006) {
             return (emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp) detail_;
           }
           return emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.EffectComp effect_comp = 16;</code>
+       * <code>.EffectComp effect_comp = 20006;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp, emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.Builder, emu.grasscutter.net.proto.EffectCompOuterClass.EffectCompOrBuilder> 
           internalGetEffectCompFieldBuilder() {
         if (effectCompBuilder_ == null) {
-          if (!(detailCase_ == 16)) {
+          if (!(detailCase_ == 20006)) {
             detail_ = emu.grasscutter.net.proto.EffectCompOuterClass.EffectComp.getDefaultInstance();
           }
           effectCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3816,7 +3816,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 16;
+        detailCase_ = 20006;
         onChanged();
         return effectCompBuilder_;
       }
@@ -3824,33 +3824,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp, emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.Builder, emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionCompOrBuilder> collisionCompBuilder_;
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        * @return Whether the collisionComp field is set.
        */
       @java.lang.Override
       public boolean hasCollisionComp() {
-        return detailCase_ == 18;
+        return detailCase_ == 20007;
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        * @return The collisionComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp getCollisionComp() {
         if (collisionCompBuilder_ == null) {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20007) {
             return (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_;
           }
           return emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20007) {
             return collisionCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        */
       public Builder setCollisionComp(emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp value) {
         if (collisionCompBuilder_ == null) {
@@ -3860,11 +3860,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           collisionCompBuilder_.setMessage(value);
         }
-        detailCase_ = 18;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        */
       public Builder setCollisionComp(
           emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.Builder builderForValue) {
@@ -3874,15 +3874,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           collisionCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 18;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        */
       public Builder mergeCollisionComp(emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp value) {
         if (collisionCompBuilder_ == null) {
-          if (detailCase_ == 18 &&
+          if (detailCase_ == 20007 &&
               detail_ != emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.newBuilder((emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3891,27 +3891,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20007) {
             collisionCompBuilder_.mergeFrom(value);
           } else {
             collisionCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 18;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        */
       public Builder clearCollisionComp() {
         if (collisionCompBuilder_ == null) {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20007) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20007) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3920,33 +3920,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        */
       public emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.Builder getCollisionCompBuilder() {
         return internalGetCollisionCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionCompOrBuilder getCollisionCompOrBuilder() {
-        if ((detailCase_ == 18) && (collisionCompBuilder_ != null)) {
+        if ((detailCase_ == 20007) && (collisionCompBuilder_ != null)) {
           return collisionCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 18) {
+          if (detailCase_ == 20007) {
             return (emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp) detail_;
           }
           return emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CollisionComp collision_comp = 18;</code>
+       * <code>.CollisionComp collision_comp = 20007;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp, emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.Builder, emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionCompOrBuilder> 
           internalGetCollisionCompFieldBuilder() {
         if (collisionCompBuilder_ == null) {
-          if (!(detailCase_ == 18)) {
+          if (!(detailCase_ == 20007)) {
             detail_ = emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.getDefaultInstance();
           }
           collisionCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3956,7 +3956,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 18;
+        detailCase_ = 20007;
         onChanged();
         return collisionCompBuilder_;
       }
@@ -3964,33 +3964,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp, emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.Builder, emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveCompOrBuilder> followMoveCompBuilder_;
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        * @return Whether the followMoveComp field is set.
        */
       @java.lang.Override
       public boolean hasFollowMoveComp() {
-        return detailCase_ == 19;
+        return detailCase_ == 20008;
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        * @return The followMoveComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp getFollowMoveComp() {
         if (followMoveCompBuilder_ == null) {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20008) {
             return (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_;
           }
           return emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20008) {
             return followMoveCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        */
       public Builder setFollowMoveComp(emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp value) {
         if (followMoveCompBuilder_ == null) {
@@ -4000,11 +4000,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           followMoveCompBuilder_.setMessage(value);
         }
-        detailCase_ = 19;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        */
       public Builder setFollowMoveComp(
           emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.Builder builderForValue) {
@@ -4014,15 +4014,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           followMoveCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 19;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        */
       public Builder mergeFollowMoveComp(emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp value) {
         if (followMoveCompBuilder_ == null) {
-          if (detailCase_ == 19 &&
+          if (detailCase_ == 20008 &&
               detail_ != emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.newBuilder((emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4031,27 +4031,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20008) {
             followMoveCompBuilder_.mergeFrom(value);
           } else {
             followMoveCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 19;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        */
       public Builder clearFollowMoveComp() {
         if (followMoveCompBuilder_ == null) {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20008) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20008) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4060,33 +4060,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        */
       public emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.Builder getFollowMoveCompBuilder() {
         return internalGetFollowMoveCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveCompOrBuilder getFollowMoveCompOrBuilder() {
-        if ((detailCase_ == 19) && (followMoveCompBuilder_ != null)) {
+        if ((detailCase_ == 20008) && (followMoveCompBuilder_ != null)) {
           return followMoveCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 19) {
+          if (detailCase_ == 20008) {
             return (emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp) detail_;
           }
           return emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.FollowMoveComp follow_move_comp = 19;</code>
+       * <code>.FollowMoveComp follow_move_comp = 20008;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp, emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.Builder, emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveCompOrBuilder> 
           internalGetFollowMoveCompFieldBuilder() {
         if (followMoveCompBuilder_ == null) {
-          if (!(detailCase_ == 19)) {
+          if (!(detailCase_ == 20008)) {
             detail_ = emu.grasscutter.net.proto.FollowMoveCompOuterClass.FollowMoveComp.getDefaultInstance();
           }
           followMoveCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4096,7 +4096,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 19;
+        detailCase_ = 20008;
         onChanged();
         return followMoveCompBuilder_;
       }
@@ -4104,33 +4104,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp, emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.Builder, emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveCompOrBuilder> bulletMoveCompBuilder_;
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        * @return Whether the bulletMoveComp field is set.
        */
       @java.lang.Override
       public boolean hasBulletMoveComp() {
-        return detailCase_ == 21;
+        return detailCase_ == 20009;
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        * @return The bulletMoveComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp getBulletMoveComp() {
         if (bulletMoveCompBuilder_ == null) {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20009) {
             return (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_;
           }
           return emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20009) {
             return bulletMoveCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        */
       public Builder setBulletMoveComp(emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp value) {
         if (bulletMoveCompBuilder_ == null) {
@@ -4140,11 +4140,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           bulletMoveCompBuilder_.setMessage(value);
         }
-        detailCase_ = 21;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        */
       public Builder setBulletMoveComp(
           emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.Builder builderForValue) {
@@ -4154,15 +4154,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           bulletMoveCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 21;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        */
       public Builder mergeBulletMoveComp(emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp value) {
         if (bulletMoveCompBuilder_ == null) {
-          if (detailCase_ == 21 &&
+          if (detailCase_ == 20009 &&
               detail_ != emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.newBuilder((emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4171,27 +4171,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20009) {
             bulletMoveCompBuilder_.mergeFrom(value);
           } else {
             bulletMoveCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 21;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        */
       public Builder clearBulletMoveComp() {
         if (bulletMoveCompBuilder_ == null) {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20009) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20009) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4200,33 +4200,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        */
       public emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.Builder getBulletMoveCompBuilder() {
         return internalGetBulletMoveCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveCompOrBuilder getBulletMoveCompOrBuilder() {
-        if ((detailCase_ == 21) && (bulletMoveCompBuilder_ != null)) {
+        if ((detailCase_ == 20009) && (bulletMoveCompBuilder_ != null)) {
           return bulletMoveCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 21) {
+          if (detailCase_ == 20009) {
             return (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) detail_;
           }
           return emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.BulletMoveComp bullet_move_comp = 21;</code>
+       * <code>.BulletMoveComp bullet_move_comp = 20009;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp, emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.Builder, emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveCompOrBuilder> 
           internalGetBulletMoveCompFieldBuilder() {
         if (bulletMoveCompBuilder_ == null) {
-          if (!(detailCase_ == 21)) {
+          if (!(detailCase_ == 20009)) {
             detail_ = emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance();
           }
           bulletMoveCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4236,7 +4236,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 21;
+        detailCase_ = 20009;
         onChanged();
         return bulletMoveCompBuilder_;
       }
@@ -4244,33 +4244,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp, emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.Builder, emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionCompOrBuilder> hitDetectionCompBuilder_;
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        * @return Whether the hitDetectionComp field is set.
        */
       @java.lang.Override
       public boolean hasHitDetectionComp() {
-        return detailCase_ == 22;
+        return detailCase_ == 20010;
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        * @return The hitDetectionComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp getHitDetectionComp() {
         if (hitDetectionCompBuilder_ == null) {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20010) {
             return (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_;
           }
           return emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20010) {
             return hitDetectionCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        */
       public Builder setHitDetectionComp(emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp value) {
         if (hitDetectionCompBuilder_ == null) {
@@ -4280,11 +4280,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           hitDetectionCompBuilder_.setMessage(value);
         }
-        detailCase_ = 22;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        */
       public Builder setHitDetectionComp(
           emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.Builder builderForValue) {
@@ -4294,15 +4294,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           hitDetectionCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 22;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        */
       public Builder mergeHitDetectionComp(emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp value) {
         if (hitDetectionCompBuilder_ == null) {
-          if (detailCase_ == 22 &&
+          if (detailCase_ == 20010 &&
               detail_ != emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.newBuilder((emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4311,27 +4311,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20010) {
             hitDetectionCompBuilder_.mergeFrom(value);
           } else {
             hitDetectionCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 22;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        */
       public Builder clearHitDetectionComp() {
         if (hitDetectionCompBuilder_ == null) {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20010) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20010) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4340,33 +4340,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        */
       public emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.Builder getHitDetectionCompBuilder() {
         return internalGetHitDetectionCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionCompOrBuilder getHitDetectionCompOrBuilder() {
-        if ((detailCase_ == 22) && (hitDetectionCompBuilder_ != null)) {
+        if ((detailCase_ == 20010) && (hitDetectionCompBuilder_ != null)) {
           return hitDetectionCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 22) {
+          if (detailCase_ == 20010) {
             return (emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp) detail_;
           }
           return emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.HitDetectionComp hit_detection_comp = 22;</code>
+       * <code>.HitDetectionComp hit_detection_comp = 20010;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp, emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.Builder, emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionCompOrBuilder> 
           internalGetHitDetectionCompFieldBuilder() {
         if (hitDetectionCompBuilder_ == null) {
-          if (!(detailCase_ == 22)) {
+          if (!(detailCase_ == 20010)) {
             detail_ = emu.grasscutter.net.proto.HitDetectionCompOuterClass.HitDetectionComp.getDefaultInstance();
           }
           hitDetectionCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4376,7 +4376,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 22;
+        detailCase_ = 20010;
         onChanged();
         return hitDetectionCompBuilder_;
       }
@@ -4384,33 +4384,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp, emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.Builder, emu.grasscutter.net.proto.CameraCompOuterClass.CameraCompOrBuilder> cameraCompBuilder_;
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        * @return Whether the cameraComp field is set.
        */
       @java.lang.Override
       public boolean hasCameraComp() {
-        return detailCase_ == 23;
+        return detailCase_ == 20011;
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        * @return The cameraComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp getCameraComp() {
         if (cameraCompBuilder_ == null) {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20011) {
             return (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_;
           }
           return emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20011) {
             return cameraCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        */
       public Builder setCameraComp(emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp value) {
         if (cameraCompBuilder_ == null) {
@@ -4420,11 +4420,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           cameraCompBuilder_.setMessage(value);
         }
-        detailCase_ = 23;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        */
       public Builder setCameraComp(
           emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.Builder builderForValue) {
@@ -4434,15 +4434,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           cameraCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 23;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        */
       public Builder mergeCameraComp(emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp value) {
         if (cameraCompBuilder_ == null) {
-          if (detailCase_ == 23 &&
+          if (detailCase_ == 20011 &&
               detail_ != emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.newBuilder((emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4451,27 +4451,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20011) {
             cameraCompBuilder_.mergeFrom(value);
           } else {
             cameraCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 23;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        */
       public Builder clearCameraComp() {
         if (cameraCompBuilder_ == null) {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20011) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20011) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4480,33 +4480,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        */
       public emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.Builder getCameraCompBuilder() {
         return internalGetCameraCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CameraCompOuterClass.CameraCompOrBuilder getCameraCompOrBuilder() {
-        if ((detailCase_ == 23) && (cameraCompBuilder_ != null)) {
+        if ((detailCase_ == 20011) && (cameraCompBuilder_ != null)) {
           return cameraCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 23) {
+          if (detailCase_ == 20011) {
             return (emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp) detail_;
           }
           return emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CameraComp camera_comp = 23;</code>
+       * <code>.CameraComp camera_comp = 20011;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp, emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.Builder, emu.grasscutter.net.proto.CameraCompOuterClass.CameraCompOrBuilder> 
           internalGetCameraCompFieldBuilder() {
         if (cameraCompBuilder_ == null) {
-          if (!(detailCase_ == 23)) {
+          if (!(detailCase_ == 20011)) {
             detail_ = emu.grasscutter.net.proto.CameraCompOuterClass.CameraComp.getDefaultInstance();
           }
           cameraCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4516,7 +4516,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 23;
+        detailCase_ = 20011;
         onChanged();
         return cameraCompBuilder_;
       }
@@ -4524,33 +4524,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp, emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.Builder, emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusCompOrBuilder> roleStatusCompBuilder_;
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        * @return Whether the roleStatusComp field is set.
        */
       @java.lang.Override
       public boolean hasRoleStatusComp() {
-        return detailCase_ == 24;
+        return detailCase_ == 20012;
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        * @return The roleStatusComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp getRoleStatusComp() {
         if (roleStatusCompBuilder_ == null) {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20012) {
             return (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_;
           }
           return emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20012) {
             return roleStatusCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        */
       public Builder setRoleStatusComp(emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp value) {
         if (roleStatusCompBuilder_ == null) {
@@ -4560,11 +4560,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           roleStatusCompBuilder_.setMessage(value);
         }
-        detailCase_ = 24;
+        detailCase_ = 20012;
         return this;
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        */
       public Builder setRoleStatusComp(
           emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.Builder builderForValue) {
@@ -4574,15 +4574,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           roleStatusCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 24;
+        detailCase_ = 20012;
         return this;
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        */
       public Builder mergeRoleStatusComp(emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp value) {
         if (roleStatusCompBuilder_ == null) {
-          if (detailCase_ == 24 &&
+          if (detailCase_ == 20012 &&
               detail_ != emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.newBuilder((emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4591,27 +4591,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20012) {
             roleStatusCompBuilder_.mergeFrom(value);
           } else {
             roleStatusCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 24;
+        detailCase_ = 20012;
         return this;
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        */
       public Builder clearRoleStatusComp() {
         if (roleStatusCompBuilder_ == null) {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20012) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20012) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4620,33 +4620,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        */
       public emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.Builder getRoleStatusCompBuilder() {
         return internalGetRoleStatusCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusCompOrBuilder getRoleStatusCompOrBuilder() {
-        if ((detailCase_ == 24) && (roleStatusCompBuilder_ != null)) {
+        if ((detailCase_ == 20012) && (roleStatusCompBuilder_ != null)) {
           return roleStatusCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 24) {
+          if (detailCase_ == 20012) {
             return (emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp) detail_;
           }
           return emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.RoleStatusComp role_status_comp = 24;</code>
+       * <code>.RoleStatusComp role_status_comp = 20012;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp, emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.Builder, emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusCompOrBuilder> 
           internalGetRoleStatusCompFieldBuilder() {
         if (roleStatusCompBuilder_ == null) {
-          if (!(detailCase_ == 24)) {
+          if (!(detailCase_ == 20012)) {
             detail_ = emu.grasscutter.net.proto.RoleStatusCompOuterClass.RoleStatusComp.getDefaultInstance();
           }
           roleStatusCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4656,7 +4656,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 24;
+        detailCase_ = 20012;
         onChanged();
         return roleStatusCompBuilder_;
       }
@@ -4664,33 +4664,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp, emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.Builder, emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberCompOrBuilder> avatarDisturberCompBuilder_;
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        * @return Whether the avatarDisturberComp field is set.
        */
       @java.lang.Override
       public boolean hasAvatarDisturberComp() {
-        return detailCase_ == 25;
+        return detailCase_ == 20013;
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        * @return The avatarDisturberComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp getAvatarDisturberComp() {
         if (avatarDisturberCompBuilder_ == null) {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20013) {
             return (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_;
           }
           return emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20013) {
             return avatarDisturberCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        */
       public Builder setAvatarDisturberComp(emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp value) {
         if (avatarDisturberCompBuilder_ == null) {
@@ -4700,11 +4700,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarDisturberCompBuilder_.setMessage(value);
         }
-        detailCase_ = 25;
+        detailCase_ = 20013;
         return this;
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        */
       public Builder setAvatarDisturberComp(
           emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.Builder builderForValue) {
@@ -4714,15 +4714,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           avatarDisturberCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 25;
+        detailCase_ = 20013;
         return this;
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        */
       public Builder mergeAvatarDisturberComp(emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp value) {
         if (avatarDisturberCompBuilder_ == null) {
-          if (detailCase_ == 25 &&
+          if (detailCase_ == 20013 &&
               detail_ != emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.newBuilder((emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4731,27 +4731,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20013) {
             avatarDisturberCompBuilder_.mergeFrom(value);
           } else {
             avatarDisturberCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 25;
+        detailCase_ = 20013;
         return this;
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        */
       public Builder clearAvatarDisturberComp() {
         if (avatarDisturberCompBuilder_ == null) {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20013) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20013) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4760,33 +4760,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        */
       public emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.Builder getAvatarDisturberCompBuilder() {
         return internalGetAvatarDisturberCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberCompOrBuilder getAvatarDisturberCompOrBuilder() {
-        if ((detailCase_ == 25) && (avatarDisturberCompBuilder_ != null)) {
+        if ((detailCase_ == 20013) && (avatarDisturberCompBuilder_ != null)) {
           return avatarDisturberCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 25) {
+          if (detailCase_ == 20013) {
             return (emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp) detail_;
           }
           return emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.AvatarDisturberComp avatar_disturber_comp = 25;</code>
+       * <code>.AvatarDisturberComp avatar_disturber_comp = 20013;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp, emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.Builder, emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberCompOrBuilder> 
           internalGetAvatarDisturberCompFieldBuilder() {
         if (avatarDisturberCompBuilder_ == null) {
-          if (!(detailCase_ == 25)) {
+          if (!(detailCase_ == 20013)) {
             detail_ = emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.getDefaultInstance();
           }
           avatarDisturberCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4796,7 +4796,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 25;
+        detailCase_ = 20013;
         onChanged();
         return avatarDisturberCompBuilder_;
       }
@@ -4804,33 +4804,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp, emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.Builder, emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownCompOrBuilder> countDownCompBuilder_;
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        * @return Whether the countDownComp field is set.
        */
       @java.lang.Override
       public boolean hasCountDownComp() {
-        return detailCase_ == 26;
+        return detailCase_ == 20014;
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        * @return The countDownComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp getCountDownComp() {
         if (countDownCompBuilder_ == null) {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20014) {
             return (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_;
           }
           return emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20014) {
             return countDownCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        */
       public Builder setCountDownComp(emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp value) {
         if (countDownCompBuilder_ == null) {
@@ -4840,11 +4840,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           countDownCompBuilder_.setMessage(value);
         }
-        detailCase_ = 26;
+        detailCase_ = 20014;
         return this;
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        */
       public Builder setCountDownComp(
           emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.Builder builderForValue) {
@@ -4854,15 +4854,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           countDownCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 26;
+        detailCase_ = 20014;
         return this;
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        */
       public Builder mergeCountDownComp(emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp value) {
         if (countDownCompBuilder_ == null) {
-          if (detailCase_ == 26 &&
+          if (detailCase_ == 20014 &&
               detail_ != emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.newBuilder((emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4871,27 +4871,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20014) {
             countDownCompBuilder_.mergeFrom(value);
           } else {
             countDownCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 26;
+        detailCase_ = 20014;
         return this;
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        */
       public Builder clearCountDownComp() {
         if (countDownCompBuilder_ == null) {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20014) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20014) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4900,33 +4900,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        */
       public emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.Builder getCountDownCompBuilder() {
         return internalGetCountDownCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownCompOrBuilder getCountDownCompOrBuilder() {
-        if ((detailCase_ == 26) && (countDownCompBuilder_ != null)) {
+        if ((detailCase_ == 20014) && (countDownCompBuilder_ != null)) {
           return countDownCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 26) {
+          if (detailCase_ == 20014) {
             return (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) detail_;
           }
           return emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CountDownComp count_down_comp = 26;</code>
+       * <code>.CountDownComp count_down_comp = 20014;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp, emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.Builder, emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownCompOrBuilder> 
           internalGetCountDownCompFieldBuilder() {
         if (countDownCompBuilder_ == null) {
-          if (!(detailCase_ == 26)) {
+          if (!(detailCase_ == 20014)) {
             detail_ = emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance();
           }
           countDownCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4936,7 +4936,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 26;
+        detailCase_ = 20014;
         onChanged();
         return countDownCompBuilder_;
       }
@@ -4944,33 +4944,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp, emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.Builder, emu.grasscutter.net.proto.OptionCompOuterClass.OptionCompOrBuilder> optionCompBuilder_;
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        * @return Whether the optionComp field is set.
        */
       @java.lang.Override
       public boolean hasOptionComp() {
-        return detailCase_ == 27;
+        return detailCase_ == 20015;
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        * @return The optionComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp getOptionComp() {
         if (optionCompBuilder_ == null) {
-          if (detailCase_ == 27) {
+          if (detailCase_ == 20015) {
             return (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_;
           }
           return emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 27) {
+          if (detailCase_ == 20015) {
             return optionCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        */
       public Builder setOptionComp(emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp value) {
         if (optionCompBuilder_ == null) {
@@ -4980,11 +4980,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           optionCompBuilder_.setMessage(value);
         }
-        detailCase_ = 27;
+        detailCase_ = 20015;
         return this;
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        */
       public Builder setOptionComp(
           emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.Builder builderForValue) {
@@ -4994,15 +4994,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           optionCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 27;
+        detailCase_ = 20015;
         return this;
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        */
       public Builder mergeOptionComp(emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp value) {
         if (optionCompBuilder_ == null) {
-          if (detailCase_ == 27 &&
+          if (detailCase_ == 20015 &&
               detail_ != emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.newBuilder((emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5011,27 +5011,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 27) {
+          if (detailCase_ == 20015) {
             optionCompBuilder_.mergeFrom(value);
           } else {
             optionCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 27;
+        detailCase_ = 20015;
         return this;
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        */
       public Builder clearOptionComp() {
         if (optionCompBuilder_ == null) {
-          if (detailCase_ == 27) {
+          if (detailCase_ == 20015) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 27) {
+          if (detailCase_ == 20015) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5040,33 +5040,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        */
       public emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.Builder getOptionCompBuilder() {
         return internalGetOptionCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OptionCompOuterClass.OptionCompOrBuilder getOptionCompOrBuilder() {
-        if ((detailCase_ == 27) && (optionCompBuilder_ != null)) {
+        if ((detailCase_ == 20015) && (optionCompBuilder_ != null)) {
           return optionCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 27) {
+          if (detailCase_ == 20015) {
             return (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) detail_;
           }
           return emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.OptionComp option_comp = 27;</code>
+       * <code>.OptionComp option_comp = 20015;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp, emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.Builder, emu.grasscutter.net.proto.OptionCompOuterClass.OptionCompOrBuilder> 
           internalGetOptionCompFieldBuilder() {
         if (optionCompBuilder_ == null) {
-          if (!(detailCase_ == 27)) {
+          if (!(detailCase_ == 20015)) {
             detail_ = emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance();
           }
           optionCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5076,7 +5076,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 27;
+        detailCase_ = 20015;
         onChanged();
         return optionCompBuilder_;
       }
@@ -5084,33 +5084,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp, emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.Builder, emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxCompOrBuilder> hitboxCompBuilder_;
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        * @return Whether the hitboxComp field is set.
        */
       @java.lang.Override
       public boolean hasHitboxComp() {
-        return detailCase_ == 28;
+        return detailCase_ == 20016;
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        * @return The hitboxComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp getHitboxComp() {
         if (hitboxCompBuilder_ == null) {
-          if (detailCase_ == 28) {
+          if (detailCase_ == 20016) {
             return (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_;
           }
           return emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 28) {
+          if (detailCase_ == 20016) {
             return hitboxCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        */
       public Builder setHitboxComp(emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp value) {
         if (hitboxCompBuilder_ == null) {
@@ -5120,11 +5120,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           hitboxCompBuilder_.setMessage(value);
         }
-        detailCase_ = 28;
+        detailCase_ = 20016;
         return this;
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        */
       public Builder setHitboxComp(
           emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.Builder builderForValue) {
@@ -5134,15 +5134,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           hitboxCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 28;
+        detailCase_ = 20016;
         return this;
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        */
       public Builder mergeHitboxComp(emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp value) {
         if (hitboxCompBuilder_ == null) {
-          if (detailCase_ == 28 &&
+          if (detailCase_ == 20016 &&
               detail_ != emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.newBuilder((emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5151,27 +5151,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 28) {
+          if (detailCase_ == 20016) {
             hitboxCompBuilder_.mergeFrom(value);
           } else {
             hitboxCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 28;
+        detailCase_ = 20016;
         return this;
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        */
       public Builder clearHitboxComp() {
         if (hitboxCompBuilder_ == null) {
-          if (detailCase_ == 28) {
+          if (detailCase_ == 20016) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 28) {
+          if (detailCase_ == 20016) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5180,33 +5180,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        */
       public emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.Builder getHitboxCompBuilder() {
         return internalGetHitboxCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxCompOrBuilder getHitboxCompOrBuilder() {
-        if ((detailCase_ == 28) && (hitboxCompBuilder_ != null)) {
+        if ((detailCase_ == 20016) && (hitboxCompBuilder_ != null)) {
           return hitboxCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 28) {
+          if (detailCase_ == 20016) {
             return (emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp) detail_;
           }
           return emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.HitboxComp hitbox_comp = 28;</code>
+       * <code>.HitboxComp hitbox_comp = 20016;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp, emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.Builder, emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxCompOrBuilder> 
           internalGetHitboxCompFieldBuilder() {
         if (hitboxCompBuilder_ == null) {
-          if (!(detailCase_ == 28)) {
+          if (!(detailCase_ == 20016)) {
             detail_ = emu.grasscutter.net.proto.HitboxCompOuterClass.HitboxComp.getDefaultInstance();
           }
           hitboxCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5216,7 +5216,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 28;
+        detailCase_ = 20016;
         onChanged();
         return hitboxCompBuilder_;
       }
@@ -5224,33 +5224,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp, emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.Builder, emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillCompOrBuilder> customSkillCompBuilder_;
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        * @return Whether the customSkillComp field is set.
        */
       @java.lang.Override
       public boolean hasCustomSkillComp() {
-        return detailCase_ == 29;
+        return detailCase_ == 20017;
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        * @return The customSkillComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp getCustomSkillComp() {
         if (customSkillCompBuilder_ == null) {
-          if (detailCase_ == 29) {
+          if (detailCase_ == 20017) {
             return (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_;
           }
           return emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 29) {
+          if (detailCase_ == 20017) {
             return customSkillCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        */
       public Builder setCustomSkillComp(emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp value) {
         if (customSkillCompBuilder_ == null) {
@@ -5260,11 +5260,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           customSkillCompBuilder_.setMessage(value);
         }
-        detailCase_ = 29;
+        detailCase_ = 20017;
         return this;
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        */
       public Builder setCustomSkillComp(
           emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.Builder builderForValue) {
@@ -5274,15 +5274,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           customSkillCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 29;
+        detailCase_ = 20017;
         return this;
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        */
       public Builder mergeCustomSkillComp(emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp value) {
         if (customSkillCompBuilder_ == null) {
-          if (detailCase_ == 29 &&
+          if (detailCase_ == 20017 &&
               detail_ != emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.newBuilder((emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5291,27 +5291,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 29) {
+          if (detailCase_ == 20017) {
             customSkillCompBuilder_.mergeFrom(value);
           } else {
             customSkillCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 29;
+        detailCase_ = 20017;
         return this;
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        */
       public Builder clearCustomSkillComp() {
         if (customSkillCompBuilder_ == null) {
-          if (detailCase_ == 29) {
+          if (detailCase_ == 20017) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 29) {
+          if (detailCase_ == 20017) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5320,33 +5320,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        */
       public emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.Builder getCustomSkillCompBuilder() {
         return internalGetCustomSkillCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillCompOrBuilder getCustomSkillCompOrBuilder() {
-        if ((detailCase_ == 29) && (customSkillCompBuilder_ != null)) {
+        if ((detailCase_ == 20017) && (customSkillCompBuilder_ != null)) {
           return customSkillCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 29) {
+          if (detailCase_ == 20017) {
             return (emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp) detail_;
           }
           return emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.CustomSkillComp custom_skill_comp = 29;</code>
+       * <code>.CustomSkillComp custom_skill_comp = 20017;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp, emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.Builder, emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillCompOrBuilder> 
           internalGetCustomSkillCompFieldBuilder() {
         if (customSkillCompBuilder_ == null) {
-          if (!(detailCase_ == 29)) {
+          if (!(detailCase_ == 20017)) {
             detail_ = emu.grasscutter.net.proto.CustomSkillCompOuterClass.CustomSkillComp.getDefaultInstance();
           }
           customSkillCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5356,7 +5356,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 29;
+        detailCase_ = 20017;
         onChanged();
         return customSkillCompBuilder_;
       }
@@ -5364,33 +5364,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp, emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.Builder, emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityCompOrBuilder> enmityCompBuilder_;
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        * @return Whether the enmityComp field is set.
        */
       @java.lang.Override
       public boolean hasEnmityComp() {
-        return detailCase_ == 31;
+        return detailCase_ == 20018;
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        * @return The enmityComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp getEnmityComp() {
         if (enmityCompBuilder_ == null) {
-          if (detailCase_ == 31) {
+          if (detailCase_ == 20018) {
             return (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_;
           }
           return emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 31) {
+          if (detailCase_ == 20018) {
             return enmityCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        */
       public Builder setEnmityComp(emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp value) {
         if (enmityCompBuilder_ == null) {
@@ -5400,11 +5400,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           enmityCompBuilder_.setMessage(value);
         }
-        detailCase_ = 31;
+        detailCase_ = 20018;
         return this;
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        */
       public Builder setEnmityComp(
           emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.Builder builderForValue) {
@@ -5414,15 +5414,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           enmityCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 31;
+        detailCase_ = 20018;
         return this;
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        */
       public Builder mergeEnmityComp(emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp value) {
         if (enmityCompBuilder_ == null) {
-          if (detailCase_ == 31 &&
+          if (detailCase_ == 20018 &&
               detail_ != emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.newBuilder((emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5431,27 +5431,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 31) {
+          if (detailCase_ == 20018) {
             enmityCompBuilder_.mergeFrom(value);
           } else {
             enmityCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 31;
+        detailCase_ = 20018;
         return this;
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        */
       public Builder clearEnmityComp() {
         if (enmityCompBuilder_ == null) {
-          if (detailCase_ == 31) {
+          if (detailCase_ == 20018) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 31) {
+          if (detailCase_ == 20018) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5460,33 +5460,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        */
       public emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.Builder getEnmityCompBuilder() {
         return internalGetEnmityCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityCompOrBuilder getEnmityCompOrBuilder() {
-        if ((detailCase_ == 31) && (enmityCompBuilder_ != null)) {
+        if ((detailCase_ == 20018) && (enmityCompBuilder_ != null)) {
           return enmityCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 31) {
+          if (detailCase_ == 20018) {
             return (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) detail_;
           }
           return emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.EnmityComp enmity_comp = 31;</code>
+       * <code>.EnmityComp enmity_comp = 20018;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp, emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.Builder, emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityCompOrBuilder> 
           internalGetEnmityCompFieldBuilder() {
         if (enmityCompBuilder_ == null) {
-          if (!(detailCase_ == 31)) {
+          if (!(detailCase_ == 20018)) {
             detail_ = emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance();
           }
           enmityCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5496,7 +5496,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 31;
+        detailCase_ = 20018;
         onChanged();
         return enmityCompBuilder_;
       }
@@ -5504,33 +5504,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp, emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.Builder, emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateCompOrBuilder> nameplateCompBuilder_;
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        * @return Whether the nameplateComp field is set.
        */
       @java.lang.Override
       public boolean hasNameplateComp() {
-        return detailCase_ == 32;
+        return detailCase_ == 20019;
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        * @return The nameplateComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp getNameplateComp() {
         if (nameplateCompBuilder_ == null) {
-          if (detailCase_ == 32) {
+          if (detailCase_ == 20019) {
             return (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_;
           }
           return emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 32) {
+          if (detailCase_ == 20019) {
             return nameplateCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        */
       public Builder setNameplateComp(emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp value) {
         if (nameplateCompBuilder_ == null) {
@@ -5540,11 +5540,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           nameplateCompBuilder_.setMessage(value);
         }
-        detailCase_ = 32;
+        detailCase_ = 20019;
         return this;
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        */
       public Builder setNameplateComp(
           emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.Builder builderForValue) {
@@ -5554,15 +5554,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           nameplateCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 32;
+        detailCase_ = 20019;
         return this;
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        */
       public Builder mergeNameplateComp(emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp value) {
         if (nameplateCompBuilder_ == null) {
-          if (detailCase_ == 32 &&
+          if (detailCase_ == 20019 &&
               detail_ != emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.newBuilder((emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5571,27 +5571,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 32) {
+          if (detailCase_ == 20019) {
             nameplateCompBuilder_.mergeFrom(value);
           } else {
             nameplateCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 32;
+        detailCase_ = 20019;
         return this;
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        */
       public Builder clearNameplateComp() {
         if (nameplateCompBuilder_ == null) {
-          if (detailCase_ == 32) {
+          if (detailCase_ == 20019) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 32) {
+          if (detailCase_ == 20019) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5600,33 +5600,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        */
       public emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.Builder getNameplateCompBuilder() {
         return internalGetNameplateCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateCompOrBuilder getNameplateCompOrBuilder() {
-        if ((detailCase_ == 32) && (nameplateCompBuilder_ != null)) {
+        if ((detailCase_ == 20019) && (nameplateCompBuilder_ != null)) {
           return nameplateCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 32) {
+          if (detailCase_ == 20019) {
             return (emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp) detail_;
           }
           return emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.NameplateComp nameplate_comp = 32;</code>
+       * <code>.NameplateComp nameplate_comp = 20019;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp, emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.Builder, emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateCompOrBuilder> 
           internalGetNameplateCompFieldBuilder() {
         if (nameplateCompBuilder_ == null) {
-          if (!(detailCase_ == 32)) {
+          if (!(detailCase_ == 20019)) {
             detail_ = emu.grasscutter.net.proto.NameplateCompOuterClass.NameplateComp.getDefaultInstance();
           }
           nameplateCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5636,7 +5636,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 32;
+        detailCase_ = 20019;
         onChanged();
         return nameplateCompBuilder_;
       }
@@ -5644,33 +5644,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp, emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.Builder, emu.grasscutter.net.proto.TalkCompOuterClass.TalkCompOrBuilder> talkCompBuilder_;
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        * @return Whether the talkComp field is set.
        */
       @java.lang.Override
       public boolean hasTalkComp() {
-        return detailCase_ == 33;
+        return detailCase_ == 20020;
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        * @return The talkComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp getTalkComp() {
         if (talkCompBuilder_ == null) {
-          if (detailCase_ == 33) {
+          if (detailCase_ == 20020) {
             return (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_;
           }
           return emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 33) {
+          if (detailCase_ == 20020) {
             return talkCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        */
       public Builder setTalkComp(emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp value) {
         if (talkCompBuilder_ == null) {
@@ -5680,11 +5680,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           talkCompBuilder_.setMessage(value);
         }
-        detailCase_ = 33;
+        detailCase_ = 20020;
         return this;
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        */
       public Builder setTalkComp(
           emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.Builder builderForValue) {
@@ -5694,15 +5694,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           talkCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 33;
+        detailCase_ = 20020;
         return this;
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        */
       public Builder mergeTalkComp(emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp value) {
         if (talkCompBuilder_ == null) {
-          if (detailCase_ == 33 &&
+          if (detailCase_ == 20020 &&
               detail_ != emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.newBuilder((emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5711,27 +5711,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 33) {
+          if (detailCase_ == 20020) {
             talkCompBuilder_.mergeFrom(value);
           } else {
             talkCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 33;
+        detailCase_ = 20020;
         return this;
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        */
       public Builder clearTalkComp() {
         if (talkCompBuilder_ == null) {
-          if (detailCase_ == 33) {
+          if (detailCase_ == 20020) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 33) {
+          if (detailCase_ == 20020) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5740,33 +5740,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        */
       public emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.Builder getTalkCompBuilder() {
         return internalGetTalkCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.TalkCompOuterClass.TalkCompOrBuilder getTalkCompOrBuilder() {
-        if ((detailCase_ == 33) && (talkCompBuilder_ != null)) {
+        if ((detailCase_ == 20020) && (talkCompBuilder_ != null)) {
           return talkCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 33) {
+          if (detailCase_ == 20020) {
             return (emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp) detail_;
           }
           return emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.TalkComp talk_comp = 33;</code>
+       * <code>.TalkComp talk_comp = 20020;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp, emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.Builder, emu.grasscutter.net.proto.TalkCompOuterClass.TalkCompOrBuilder> 
           internalGetTalkCompFieldBuilder() {
         if (talkCompBuilder_ == null) {
-          if (!(detailCase_ == 33)) {
+          if (!(detailCase_ == 20020)) {
             detail_ = emu.grasscutter.net.proto.TalkCompOuterClass.TalkComp.getDefaultInstance();
           }
           talkCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5776,7 +5776,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 33;
+        detailCase_ = 20020;
         onChanged();
         return talkCompBuilder_;
       }
@@ -5784,33 +5784,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp, emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.Builder, emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectCompOrBuilder> soundEffectCompBuilder_;
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        * @return Whether the soundEffectComp field is set.
        */
       @java.lang.Override
       public boolean hasSoundEffectComp() {
-        return detailCase_ == 34;
+        return detailCase_ == 20021;
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        * @return The soundEffectComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp getSoundEffectComp() {
         if (soundEffectCompBuilder_ == null) {
-          if (detailCase_ == 34) {
+          if (detailCase_ == 20021) {
             return (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_;
           }
           return emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 34) {
+          if (detailCase_ == 20021) {
             return soundEffectCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        */
       public Builder setSoundEffectComp(emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp value) {
         if (soundEffectCompBuilder_ == null) {
@@ -5820,11 +5820,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           soundEffectCompBuilder_.setMessage(value);
         }
-        detailCase_ = 34;
+        detailCase_ = 20021;
         return this;
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        */
       public Builder setSoundEffectComp(
           emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.Builder builderForValue) {
@@ -5834,15 +5834,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           soundEffectCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 34;
+        detailCase_ = 20021;
         return this;
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        */
       public Builder mergeSoundEffectComp(emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp value) {
         if (soundEffectCompBuilder_ == null) {
-          if (detailCase_ == 34 &&
+          if (detailCase_ == 20021 &&
               detail_ != emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.newBuilder((emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5851,27 +5851,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 34) {
+          if (detailCase_ == 20021) {
             soundEffectCompBuilder_.mergeFrom(value);
           } else {
             soundEffectCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 34;
+        detailCase_ = 20021;
         return this;
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        */
       public Builder clearSoundEffectComp() {
         if (soundEffectCompBuilder_ == null) {
-          if (detailCase_ == 34) {
+          if (detailCase_ == 20021) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 34) {
+          if (detailCase_ == 20021) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5880,33 +5880,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        */
       public emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.Builder getSoundEffectCompBuilder() {
         return internalGetSoundEffectCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectCompOrBuilder getSoundEffectCompOrBuilder() {
-        if ((detailCase_ == 34) && (soundEffectCompBuilder_ != null)) {
+        if ((detailCase_ == 20021) && (soundEffectCompBuilder_ != null)) {
           return soundEffectCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 34) {
+          if (detailCase_ == 20021) {
             return (emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp) detail_;
           }
           return emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.SoundEffectComp sound_effect_comp = 34;</code>
+       * <code>.SoundEffectComp sound_effect_comp = 20021;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp, emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.Builder, emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectCompOrBuilder> 
           internalGetSoundEffectCompFieldBuilder() {
         if (soundEffectCompBuilder_ == null) {
-          if (!(detailCase_ == 34)) {
+          if (!(detailCase_ == 20021)) {
             detail_ = emu.grasscutter.net.proto.SoundEffectCompOuterClass.SoundEffectComp.getDefaultInstance();
           }
           soundEffectCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5916,7 +5916,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 34;
+        detailCase_ = 20021;
         onChanged();
         return soundEffectCompBuilder_;
       }
@@ -5924,33 +5924,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp, emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.Builder, emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolCompOrBuilder> monsterPatrolCompBuilder_;
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        * @return Whether the monsterPatrolComp field is set.
        */
       @java.lang.Override
       public boolean hasMonsterPatrolComp() {
-        return detailCase_ == 35;
+        return detailCase_ == 20022;
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        * @return The monsterPatrolComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp getMonsterPatrolComp() {
         if (monsterPatrolCompBuilder_ == null) {
-          if (detailCase_ == 35) {
+          if (detailCase_ == 20022) {
             return (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_;
           }
           return emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 35) {
+          if (detailCase_ == 20022) {
             return monsterPatrolCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        */
       public Builder setMonsterPatrolComp(emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp value) {
         if (monsterPatrolCompBuilder_ == null) {
@@ -5960,11 +5960,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           monsterPatrolCompBuilder_.setMessage(value);
         }
-        detailCase_ = 35;
+        detailCase_ = 20022;
         return this;
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        */
       public Builder setMonsterPatrolComp(
           emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.Builder builderForValue) {
@@ -5974,15 +5974,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           monsterPatrolCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 35;
+        detailCase_ = 20022;
         return this;
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        */
       public Builder mergeMonsterPatrolComp(emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp value) {
         if (monsterPatrolCompBuilder_ == null) {
-          if (detailCase_ == 35 &&
+          if (detailCase_ == 20022 &&
               detail_ != emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.newBuilder((emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5991,27 +5991,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 35) {
+          if (detailCase_ == 20022) {
             monsterPatrolCompBuilder_.mergeFrom(value);
           } else {
             monsterPatrolCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 35;
+        detailCase_ = 20022;
         return this;
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        */
       public Builder clearMonsterPatrolComp() {
         if (monsterPatrolCompBuilder_ == null) {
-          if (detailCase_ == 35) {
+          if (detailCase_ == 20022) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 35) {
+          if (detailCase_ == 20022) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -6020,33 +6020,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        */
       public emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.Builder getMonsterPatrolCompBuilder() {
         return internalGetMonsterPatrolCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolCompOrBuilder getMonsterPatrolCompOrBuilder() {
-        if ((detailCase_ == 35) && (monsterPatrolCompBuilder_ != null)) {
+        if ((detailCase_ == 20022) && (monsterPatrolCompBuilder_ != null)) {
           return monsterPatrolCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 35) {
+          if (detailCase_ == 20022) {
             return (emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp) detail_;
           }
           return emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MonsterPatrolComp monster_patrol_comp = 35;</code>
+       * <code>.MonsterPatrolComp monster_patrol_comp = 20022;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp, emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.Builder, emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolCompOrBuilder> 
           internalGetMonsterPatrolCompFieldBuilder() {
         if (monsterPatrolCompBuilder_ == null) {
-          if (!(detailCase_ == 35)) {
+          if (!(detailCase_ == 20022)) {
             detail_ = emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.getDefaultInstance();
           }
           monsterPatrolCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -6056,7 +6056,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 35;
+        detailCase_ = 20022;
         onChanged();
         return monsterPatrolCompBuilder_;
       }
@@ -6064,33 +6064,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp, emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.Builder, emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineCompOrBuilder> levelStateMachineCompBuilder_;
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        * @return Whether the levelStateMachineComp field is set.
        */
       @java.lang.Override
       public boolean hasLevelStateMachineComp() {
-        return detailCase_ == 36;
+        return detailCase_ == 20023;
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        * @return The levelStateMachineComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp getLevelStateMachineComp() {
         if (levelStateMachineCompBuilder_ == null) {
-          if (detailCase_ == 36) {
+          if (detailCase_ == 20023) {
             return (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_;
           }
           return emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 36) {
+          if (detailCase_ == 20023) {
             return levelStateMachineCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.getDefaultInstance();
         }
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        */
       public Builder setLevelStateMachineComp(emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp value) {
         if (levelStateMachineCompBuilder_ == null) {
@@ -6100,11 +6100,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           levelStateMachineCompBuilder_.setMessage(value);
         }
-        detailCase_ = 36;
+        detailCase_ = 20023;
         return this;
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        */
       public Builder setLevelStateMachineComp(
           emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.Builder builderForValue) {
@@ -6114,15 +6114,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           levelStateMachineCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 36;
+        detailCase_ = 20023;
         return this;
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        */
       public Builder mergeLevelStateMachineComp(emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp value) {
         if (levelStateMachineCompBuilder_ == null) {
-          if (detailCase_ == 36 &&
+          if (detailCase_ == 20023 &&
               detail_ != emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.newBuilder((emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -6131,27 +6131,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 36) {
+          if (detailCase_ == 20023) {
             levelStateMachineCompBuilder_.mergeFrom(value);
           } else {
             levelStateMachineCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 36;
+        detailCase_ = 20023;
         return this;
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        */
       public Builder clearLevelStateMachineComp() {
         if (levelStateMachineCompBuilder_ == null) {
-          if (detailCase_ == 36) {
+          if (detailCase_ == 20023) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 36) {
+          if (detailCase_ == 20023) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -6160,33 +6160,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        */
       public emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.Builder getLevelStateMachineCompBuilder() {
         return internalGetLevelStateMachineCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineCompOrBuilder getLevelStateMachineCompOrBuilder() {
-        if ((detailCase_ == 36) && (levelStateMachineCompBuilder_ != null)) {
+        if ((detailCase_ == 20023) && (levelStateMachineCompBuilder_ != null)) {
           return levelStateMachineCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 36) {
+          if (detailCase_ == 20023) {
             return (emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp) detail_;
           }
           return emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.getDefaultInstance();
         }
       }
       /**
-       * <code>._LevelStateMachineComp level_state_machine_comp = 36;</code>
+       * <code>._LevelStateMachineComp level_state_machine_comp = 20023;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp, emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.Builder, emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineCompOrBuilder> 
           internalGetLevelStateMachineCompFieldBuilder() {
         if (levelStateMachineCompBuilder_ == null) {
-          if (!(detailCase_ == 36)) {
+          if (!(detailCase_ == 20023)) {
             detail_ = emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.getDefaultInstance();
           }
           levelStateMachineCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -6196,7 +6196,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 36;
+        detailCase_ = 20023;
         onChanged();
         return levelStateMachineCompBuilder_;
       }
@@ -6204,33 +6204,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp, emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.Builder, emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkCompOrBuilder> minimapMarkCompBuilder_;
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        * @return Whether the minimapMarkComp field is set.
        */
       @java.lang.Override
       public boolean hasMinimapMarkComp() {
-        return detailCase_ == 37;
+        return detailCase_ == 20024;
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        * @return The minimapMarkComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp getMinimapMarkComp() {
         if (minimapMarkCompBuilder_ == null) {
-          if (detailCase_ == 37) {
+          if (detailCase_ == 20024) {
             return (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_;
           }
           return emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 37) {
+          if (detailCase_ == 20024) {
             return minimapMarkCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        */
       public Builder setMinimapMarkComp(emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp value) {
         if (minimapMarkCompBuilder_ == null) {
@@ -6240,11 +6240,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           minimapMarkCompBuilder_.setMessage(value);
         }
-        detailCase_ = 37;
+        detailCase_ = 20024;
         return this;
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        */
       public Builder setMinimapMarkComp(
           emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.Builder builderForValue) {
@@ -6254,15 +6254,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           minimapMarkCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 37;
+        detailCase_ = 20024;
         return this;
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        */
       public Builder mergeMinimapMarkComp(emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp value) {
         if (minimapMarkCompBuilder_ == null) {
-          if (detailCase_ == 37 &&
+          if (detailCase_ == 20024 &&
               detail_ != emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.newBuilder((emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -6271,27 +6271,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 37) {
+          if (detailCase_ == 20024) {
             minimapMarkCompBuilder_.mergeFrom(value);
           } else {
             minimapMarkCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 37;
+        detailCase_ = 20024;
         return this;
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        */
       public Builder clearMinimapMarkComp() {
         if (minimapMarkCompBuilder_ == null) {
-          if (detailCase_ == 37) {
+          if (detailCase_ == 20024) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 37) {
+          if (detailCase_ == 20024) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -6300,33 +6300,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        */
       public emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.Builder getMinimapMarkCompBuilder() {
         return internalGetMinimapMarkCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkCompOrBuilder getMinimapMarkCompOrBuilder() {
-        if ((detailCase_ == 37) && (minimapMarkCompBuilder_ != null)) {
+        if ((detailCase_ == 20024) && (minimapMarkCompBuilder_ != null)) {
           return minimapMarkCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 37) {
+          if (detailCase_ == 20024) {
             return (emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp) detail_;
           }
           return emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MinimapMarkComp minimap_mark_comp = 37;</code>
+       * <code>.MinimapMarkComp minimap_mark_comp = 20024;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp, emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.Builder, emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkCompOrBuilder> 
           internalGetMinimapMarkCompFieldBuilder() {
         if (minimapMarkCompBuilder_ == null) {
-          if (!(detailCase_ == 37)) {
+          if (!(detailCase_ == 20024)) {
             detail_ = emu.grasscutter.net.proto.MinimapMarkCompOuterClass.MinimapMarkComp.getDefaultInstance();
           }
           minimapMarkCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -6336,7 +6336,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 37;
+        detailCase_ = 20024;
         onChanged();
         return minimapMarkCompBuilder_;
       }
@@ -6344,33 +6344,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp, emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.Builder, emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagCompOrBuilder> stuffBagCompBuilder_;
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        * @return Whether the stuffBagComp field is set.
        */
       @java.lang.Override
       public boolean hasStuffBagComp() {
-        return detailCase_ == 38;
+        return detailCase_ == 20025;
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        * @return The stuffBagComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp getStuffBagComp() {
         if (stuffBagCompBuilder_ == null) {
-          if (detailCase_ == 38) {
+          if (detailCase_ == 20025) {
             return (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_;
           }
           return emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 38) {
+          if (detailCase_ == 20025) {
             return stuffBagCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        */
       public Builder setStuffBagComp(emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp value) {
         if (stuffBagCompBuilder_ == null) {
@@ -6380,11 +6380,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           stuffBagCompBuilder_.setMessage(value);
         }
-        detailCase_ = 38;
+        detailCase_ = 20025;
         return this;
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        */
       public Builder setStuffBagComp(
           emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.Builder builderForValue) {
@@ -6394,15 +6394,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           stuffBagCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 38;
+        detailCase_ = 20025;
         return this;
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        */
       public Builder mergeStuffBagComp(emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp value) {
         if (stuffBagCompBuilder_ == null) {
-          if (detailCase_ == 38 &&
+          if (detailCase_ == 20025 &&
               detail_ != emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.newBuilder((emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -6411,27 +6411,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 38) {
+          if (detailCase_ == 20025) {
             stuffBagCompBuilder_.mergeFrom(value);
           } else {
             stuffBagCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 38;
+        detailCase_ = 20025;
         return this;
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        */
       public Builder clearStuffBagComp() {
         if (stuffBagCompBuilder_ == null) {
-          if (detailCase_ == 38) {
+          if (detailCase_ == 20025) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 38) {
+          if (detailCase_ == 20025) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -6440,33 +6440,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        */
       public emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.Builder getStuffBagCompBuilder() {
         return internalGetStuffBagCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagCompOrBuilder getStuffBagCompOrBuilder() {
-        if ((detailCase_ == 38) && (stuffBagCompBuilder_ != null)) {
+        if ((detailCase_ == 20025) && (stuffBagCompBuilder_ != null)) {
           return stuffBagCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 38) {
+          if (detailCase_ == 20025) {
             return (emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp) detail_;
           }
           return emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.StuffBagComp stuff_bag_comp = 38;</code>
+       * <code>.StuffBagComp stuff_bag_comp = 20025;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp, emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.Builder, emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagCompOrBuilder> 
           internalGetStuffBagCompFieldBuilder() {
         if (stuffBagCompBuilder_ == null) {
-          if (!(detailCase_ == 38)) {
+          if (!(detailCase_ == 20025)) {
             detail_ = emu.grasscutter.net.proto.StuffBagCompOuterClass.StuffBagComp.getDefaultInstance();
           }
           stuffBagCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -6476,7 +6476,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 38;
+        detailCase_ = 20025;
         onChanged();
         return stuffBagCompBuilder_;
       }
@@ -6484,33 +6484,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp, emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.Builder, emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagCompOrBuilder> equipStuffBagCompBuilder_;
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        * @return Whether the equipStuffBagComp field is set.
        */
       @java.lang.Override
       public boolean hasEquipStuffBagComp() {
-        return detailCase_ == 39;
+        return detailCase_ == 20026;
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        * @return The equipStuffBagComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp getEquipStuffBagComp() {
         if (equipStuffBagCompBuilder_ == null) {
-          if (detailCase_ == 39) {
+          if (detailCase_ == 20026) {
             return (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_;
           }
           return emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 39) {
+          if (detailCase_ == 20026) {
             return equipStuffBagCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        */
       public Builder setEquipStuffBagComp(emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp value) {
         if (equipStuffBagCompBuilder_ == null) {
@@ -6520,11 +6520,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           equipStuffBagCompBuilder_.setMessage(value);
         }
-        detailCase_ = 39;
+        detailCase_ = 20026;
         return this;
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        */
       public Builder setEquipStuffBagComp(
           emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.Builder builderForValue) {
@@ -6534,15 +6534,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           equipStuffBagCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 39;
+        detailCase_ = 20026;
         return this;
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        */
       public Builder mergeEquipStuffBagComp(emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp value) {
         if (equipStuffBagCompBuilder_ == null) {
-          if (detailCase_ == 39 &&
+          if (detailCase_ == 20026 &&
               detail_ != emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.newBuilder((emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -6551,27 +6551,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 39) {
+          if (detailCase_ == 20026) {
             equipStuffBagCompBuilder_.mergeFrom(value);
           } else {
             equipStuffBagCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 39;
+        detailCase_ = 20026;
         return this;
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        */
       public Builder clearEquipStuffBagComp() {
         if (equipStuffBagCompBuilder_ == null) {
-          if (detailCase_ == 39) {
+          if (detailCase_ == 20026) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 39) {
+          if (detailCase_ == 20026) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -6580,33 +6580,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        */
       public emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.Builder getEquipStuffBagCompBuilder() {
         return internalGetEquipStuffBagCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagCompOrBuilder getEquipStuffBagCompOrBuilder() {
-        if ((detailCase_ == 39) && (equipStuffBagCompBuilder_ != null)) {
+        if ((detailCase_ == 20026) && (equipStuffBagCompBuilder_ != null)) {
           return equipStuffBagCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 39) {
+          if (detailCase_ == 20026) {
             return (emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp) detail_;
           }
           return emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 39;</code>
+       * <code>.EquipStuffBagComp equip_stuff_bag_comp = 20026;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp, emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.Builder, emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagCompOrBuilder> 
           internalGetEquipStuffBagCompFieldBuilder() {
         if (equipStuffBagCompBuilder_ == null) {
-          if (!(detailCase_ == 39)) {
+          if (!(detailCase_ == 20026)) {
             detail_ = emu.grasscutter.net.proto.EquipStuffBagCompOuterClass.EquipStuffBagComp.getDefaultInstance();
           }
           equipStuffBagCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -6616,7 +6616,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 39;
+        detailCase_ = 20026;
         onChanged();
         return equipStuffBagCompBuilder_;
       }
@@ -6624,33 +6624,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp, emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.Builder, emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherCompOrBuilder> dropGatherCompBuilder_;
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        * @return Whether the dropGatherComp field is set.
        */
       @java.lang.Override
       public boolean hasDropGatherComp() {
-        return detailCase_ == 40;
+        return detailCase_ == 20027;
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        * @return The dropGatherComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp getDropGatherComp() {
         if (dropGatherCompBuilder_ == null) {
-          if (detailCase_ == 40) {
+          if (detailCase_ == 20027) {
             return (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_;
           }
           return emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 40) {
+          if (detailCase_ == 20027) {
             return dropGatherCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        */
       public Builder setDropGatherComp(emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp value) {
         if (dropGatherCompBuilder_ == null) {
@@ -6660,11 +6660,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           dropGatherCompBuilder_.setMessage(value);
         }
-        detailCase_ = 40;
+        detailCase_ = 20027;
         return this;
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        */
       public Builder setDropGatherComp(
           emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.Builder builderForValue) {
@@ -6674,15 +6674,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           dropGatherCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 40;
+        detailCase_ = 20027;
         return this;
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        */
       public Builder mergeDropGatherComp(emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp value) {
         if (dropGatherCompBuilder_ == null) {
-          if (detailCase_ == 40 &&
+          if (detailCase_ == 20027 &&
               detail_ != emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.newBuilder((emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -6691,27 +6691,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 40) {
+          if (detailCase_ == 20027) {
             dropGatherCompBuilder_.mergeFrom(value);
           } else {
             dropGatherCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 40;
+        detailCase_ = 20027;
         return this;
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        */
       public Builder clearDropGatherComp() {
         if (dropGatherCompBuilder_ == null) {
-          if (detailCase_ == 40) {
+          if (detailCase_ == 20027) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 40) {
+          if (detailCase_ == 20027) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -6720,33 +6720,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        */
       public emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.Builder getDropGatherCompBuilder() {
         return internalGetDropGatherCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherCompOrBuilder getDropGatherCompOrBuilder() {
-        if ((detailCase_ == 40) && (dropGatherCompBuilder_ != null)) {
+        if ((detailCase_ == 20027) && (dropGatherCompBuilder_ != null)) {
           return dropGatherCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 40) {
+          if (detailCase_ == 20027) {
             return (emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp) detail_;
           }
           return emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.DropGatherComp drop_gather_comp = 40;</code>
+       * <code>.DropGatherComp drop_gather_comp = 20027;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp, emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.Builder, emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherCompOrBuilder> 
           internalGetDropGatherCompFieldBuilder() {
         if (dropGatherCompBuilder_ == null) {
-          if (!(detailCase_ == 40)) {
+          if (!(detailCase_ == 20027)) {
             detail_ = emu.grasscutter.net.proto.DropGatherCompOuterClass.DropGatherComp.getDefaultInstance();
           }
           dropGatherCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -6756,7 +6756,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 40;
+        detailCase_ = 20027;
         onChanged();
         return dropGatherCompBuilder_;
       }
@@ -6764,33 +6764,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp, emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.Builder, emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupCompOrBuilder> lightGroupCompBuilder_;
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        * @return Whether the lightGroupComp field is set.
        */
       @java.lang.Override
       public boolean hasLightGroupComp() {
-        return detailCase_ == 41;
+        return detailCase_ == 20028;
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        * @return The lightGroupComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp getLightGroupComp() {
         if (lightGroupCompBuilder_ == null) {
-          if (detailCase_ == 41) {
+          if (detailCase_ == 20028) {
             return (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_;
           }
           return emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 41) {
+          if (detailCase_ == 20028) {
             return lightGroupCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        */
       public Builder setLightGroupComp(emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp value) {
         if (lightGroupCompBuilder_ == null) {
@@ -6800,11 +6800,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           lightGroupCompBuilder_.setMessage(value);
         }
-        detailCase_ = 41;
+        detailCase_ = 20028;
         return this;
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        */
       public Builder setLightGroupComp(
           emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.Builder builderForValue) {
@@ -6814,15 +6814,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           lightGroupCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 41;
+        detailCase_ = 20028;
         return this;
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        */
       public Builder mergeLightGroupComp(emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp value) {
         if (lightGroupCompBuilder_ == null) {
-          if (detailCase_ == 41 &&
+          if (detailCase_ == 20028 &&
               detail_ != emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.newBuilder((emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -6831,27 +6831,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 41) {
+          if (detailCase_ == 20028) {
             lightGroupCompBuilder_.mergeFrom(value);
           } else {
             lightGroupCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 41;
+        detailCase_ = 20028;
         return this;
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        */
       public Builder clearLightGroupComp() {
         if (lightGroupCompBuilder_ == null) {
-          if (detailCase_ == 41) {
+          if (detailCase_ == 20028) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 41) {
+          if (detailCase_ == 20028) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -6860,33 +6860,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        */
       public emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.Builder getLightGroupCompBuilder() {
         return internalGetLightGroupCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupCompOrBuilder getLightGroupCompOrBuilder() {
-        if ((detailCase_ == 41) && (lightGroupCompBuilder_ != null)) {
+        if ((detailCase_ == 20028) && (lightGroupCompBuilder_ != null)) {
           return lightGroupCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 41) {
+          if (detailCase_ == 20028) {
             return (emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp) detail_;
           }
           return emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.LightGroupComp light_group_comp = 41;</code>
+       * <code>.LightGroupComp light_group_comp = 20028;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp, emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.Builder, emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupCompOrBuilder> 
           internalGetLightGroupCompFieldBuilder() {
         if (lightGroupCompBuilder_ == null) {
-          if (!(detailCase_ == 41)) {
+          if (!(detailCase_ == 20028)) {
             detail_ = emu.grasscutter.net.proto.LightGroupCompOuterClass.LightGroupComp.getDefaultInstance();
           }
           lightGroupCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -6896,7 +6896,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 41;
+        detailCase_ = 20028;
         onChanged();
         return lightGroupCompBuilder_;
       }
@@ -6904,33 +6904,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp, emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.Builder, emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityCompOrBuilder> scanEntityCompBuilder_;
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        * @return Whether the scanEntityComp field is set.
        */
       @java.lang.Override
       public boolean hasScanEntityComp() {
-        return detailCase_ == 42;
+        return detailCase_ == 20029;
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        * @return The scanEntityComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp getScanEntityComp() {
         if (scanEntityCompBuilder_ == null) {
-          if (detailCase_ == 42) {
+          if (detailCase_ == 20029) {
             return (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_;
           }
           return emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 42) {
+          if (detailCase_ == 20029) {
             return scanEntityCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        */
       public Builder setScanEntityComp(emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp value) {
         if (scanEntityCompBuilder_ == null) {
@@ -6940,11 +6940,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           scanEntityCompBuilder_.setMessage(value);
         }
-        detailCase_ = 42;
+        detailCase_ = 20029;
         return this;
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        */
       public Builder setScanEntityComp(
           emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.Builder builderForValue) {
@@ -6954,15 +6954,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           scanEntityCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 42;
+        detailCase_ = 20029;
         return this;
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        */
       public Builder mergeScanEntityComp(emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp value) {
         if (scanEntityCompBuilder_ == null) {
-          if (detailCase_ == 42 &&
+          if (detailCase_ == 20029 &&
               detail_ != emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.newBuilder((emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -6971,27 +6971,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 42) {
+          if (detailCase_ == 20029) {
             scanEntityCompBuilder_.mergeFrom(value);
           } else {
             scanEntityCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 42;
+        detailCase_ = 20029;
         return this;
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        */
       public Builder clearScanEntityComp() {
         if (scanEntityCompBuilder_ == null) {
-          if (detailCase_ == 42) {
+          if (detailCase_ == 20029) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 42) {
+          if (detailCase_ == 20029) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -7000,33 +7000,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        */
       public emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.Builder getScanEntityCompBuilder() {
         return internalGetScanEntityCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityCompOrBuilder getScanEntityCompOrBuilder() {
-        if ((detailCase_ == 42) && (scanEntityCompBuilder_ != null)) {
+        if ((detailCase_ == 20029) && (scanEntityCompBuilder_ != null)) {
           return scanEntityCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 42) {
+          if (detailCase_ == 20029) {
             return (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) detail_;
           }
           return emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.ScanEntityComp scan_entity_comp = 42;</code>
+       * <code>.ScanEntityComp scan_entity_comp = 20029;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp, emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.Builder, emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityCompOrBuilder> 
           internalGetScanEntityCompFieldBuilder() {
         if (scanEntityCompBuilder_ == null) {
-          if (!(detailCase_ == 42)) {
+          if (!(detailCase_ == 20029)) {
             detail_ = emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance();
           }
           scanEntityCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -7036,7 +7036,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 42;
+        detailCase_ = 20029;
         onChanged();
         return scanEntityCompBuilder_;
       }
@@ -7044,33 +7044,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp, emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.Builder, emu.grasscutter.net.proto.SubSwitchComp._SubSwitchCompOrBuilder> subSwitchCompBuilder_;
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        * @return Whether the subSwitchComp field is set.
        */
       @java.lang.Override
       public boolean hasSubSwitchComp() {
-        return detailCase_ == 43;
+        return detailCase_ == 20030;
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        * @return The subSwitchComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp getSubSwitchComp() {
         if (subSwitchCompBuilder_ == null) {
-          if (detailCase_ == 43) {
+          if (detailCase_ == 20030) {
             return (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_;
           }
           return emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 43) {
+          if (detailCase_ == 20030) {
             return subSwitchCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.getDefaultInstance();
         }
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        */
       public Builder setSubSwitchComp(emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp value) {
         if (subSwitchCompBuilder_ == null) {
@@ -7080,11 +7080,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           subSwitchCompBuilder_.setMessage(value);
         }
-        detailCase_ = 43;
+        detailCase_ = 20030;
         return this;
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        */
       public Builder setSubSwitchComp(
           emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.Builder builderForValue) {
@@ -7094,15 +7094,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           subSwitchCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 43;
+        detailCase_ = 20030;
         return this;
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        */
       public Builder mergeSubSwitchComp(emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp value) {
         if (subSwitchCompBuilder_ == null) {
-          if (detailCase_ == 43 &&
+          if (detailCase_ == 20030 &&
               detail_ != emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.newBuilder((emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -7111,27 +7111,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 43) {
+          if (detailCase_ == 20030) {
             subSwitchCompBuilder_.mergeFrom(value);
           } else {
             subSwitchCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 43;
+        detailCase_ = 20030;
         return this;
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        */
       public Builder clearSubSwitchComp() {
         if (subSwitchCompBuilder_ == null) {
-          if (detailCase_ == 43) {
+          if (detailCase_ == 20030) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 43) {
+          if (detailCase_ == 20030) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -7140,33 +7140,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        */
       public emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.Builder getSubSwitchCompBuilder() {
         return internalGetSubSwitchCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SubSwitchComp._SubSwitchCompOrBuilder getSubSwitchCompOrBuilder() {
-        if ((detailCase_ == 43) && (subSwitchCompBuilder_ != null)) {
+        if ((detailCase_ == 20030) && (subSwitchCompBuilder_ != null)) {
           return subSwitchCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 43) {
+          if (detailCase_ == 20030) {
             return (emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp) detail_;
           }
           return emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.getDefaultInstance();
         }
       }
       /**
-       * <code>._SubSwitchComp sub_switch_comp = 43;</code>
+       * <code>._SubSwitchComp sub_switch_comp = 20030;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp, emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.Builder, emu.grasscutter.net.proto.SubSwitchComp._SubSwitchCompOrBuilder> 
           internalGetSubSwitchCompFieldBuilder() {
         if (subSwitchCompBuilder_ == null) {
-          if (!(detailCase_ == 43)) {
+          if (!(detailCase_ == 20030)) {
             detail_ = emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.getDefaultInstance();
           }
           subSwitchCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -7176,7 +7176,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 43;
+        detailCase_ = 20030;
         onChanged();
         return subSwitchCompBuilder_;
       }
@@ -7184,33 +7184,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp, emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.Builder, emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiCompOrBuilder> monsterAiCompBuilder_;
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        * @return Whether the monsterAiComp field is set.
        */
       @java.lang.Override
       public boolean hasMonsterAiComp() {
-        return detailCase_ == 44;
+        return detailCase_ == 20031;
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        * @return The monsterAiComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp getMonsterAiComp() {
         if (monsterAiCompBuilder_ == null) {
-          if (detailCase_ == 44) {
+          if (detailCase_ == 20031) {
             return (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_;
           }
           return emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 44) {
+          if (detailCase_ == 20031) {
             return monsterAiCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        */
       public Builder setMonsterAiComp(emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp value) {
         if (monsterAiCompBuilder_ == null) {
@@ -7220,11 +7220,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           monsterAiCompBuilder_.setMessage(value);
         }
-        detailCase_ = 44;
+        detailCase_ = 20031;
         return this;
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        */
       public Builder setMonsterAiComp(
           emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.Builder builderForValue) {
@@ -7234,15 +7234,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           monsterAiCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 44;
+        detailCase_ = 20031;
         return this;
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        */
       public Builder mergeMonsterAiComp(emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp value) {
         if (monsterAiCompBuilder_ == null) {
-          if (detailCase_ == 44 &&
+          if (detailCase_ == 20031 &&
               detail_ != emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.newBuilder((emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -7251,27 +7251,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 44) {
+          if (detailCase_ == 20031) {
             monsterAiCompBuilder_.mergeFrom(value);
           } else {
             monsterAiCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 44;
+        detailCase_ = 20031;
         return this;
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        */
       public Builder clearMonsterAiComp() {
         if (monsterAiCompBuilder_ == null) {
-          if (detailCase_ == 44) {
+          if (detailCase_ == 20031) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 44) {
+          if (detailCase_ == 20031) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -7280,33 +7280,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        */
       public emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.Builder getMonsterAiCompBuilder() {
         return internalGetMonsterAiCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiCompOrBuilder getMonsterAiCompOrBuilder() {
-        if ((detailCase_ == 44) && (monsterAiCompBuilder_ != null)) {
+        if ((detailCase_ == 20031) && (monsterAiCompBuilder_ != null)) {
           return monsterAiCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 44) {
+          if (detailCase_ == 20031) {
             return (emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp) detail_;
           }
           return emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.MonsterAiComp monster_ai_comp = 44;</code>
+       * <code>.MonsterAiComp monster_ai_comp = 20031;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp, emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.Builder, emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiCompOrBuilder> 
           internalGetMonsterAiCompFieldBuilder() {
         if (monsterAiCompBuilder_ == null) {
-          if (!(detailCase_ == 44)) {
+          if (!(detailCase_ == 20031)) {
             detail_ = emu.grasscutter.net.proto.MonsterAiCompOuterClass.MonsterAiComp.getDefaultInstance();
           }
           monsterAiCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -7316,7 +7316,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 44;
+        detailCase_ = 20031;
         onChanged();
         return monsterAiCompBuilder_;
       }
@@ -7324,33 +7324,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp, emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.Builder, emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleCompOrBuilder> vehicleCompBuilder_;
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        * @return Whether the vehicleComp field is set.
        */
       @java.lang.Override
       public boolean hasVehicleComp() {
-        return detailCase_ == 45;
+        return detailCase_ == 20032;
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        * @return The vehicleComp.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp getVehicleComp() {
         if (vehicleCompBuilder_ == null) {
-          if (detailCase_ == 45) {
+          if (detailCase_ == 20032) {
             return (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_;
           }
           return emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.getDefaultInstance();
         } else {
-          if (detailCase_ == 45) {
+          if (detailCase_ == 20032) {
             return vehicleCompBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        */
       public Builder setVehicleComp(emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp value) {
         if (vehicleCompBuilder_ == null) {
@@ -7360,11 +7360,11 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           vehicleCompBuilder_.setMessage(value);
         }
-        detailCase_ = 45;
+        detailCase_ = 20032;
         return this;
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        */
       public Builder setVehicleComp(
           emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.Builder builderForValue) {
@@ -7374,15 +7374,15 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           vehicleCompBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 45;
+        detailCase_ = 20032;
         return this;
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        */
       public Builder mergeVehicleComp(emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp value) {
         if (vehicleCompBuilder_ == null) {
-          if (detailCase_ == 45 &&
+          if (detailCase_ == 20032 &&
               detail_ != emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.newBuilder((emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_)
                 .mergeFrom(value).buildPartial();
@@ -7391,27 +7391,27 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 45) {
+          if (detailCase_ == 20032) {
             vehicleCompBuilder_.mergeFrom(value);
           } else {
             vehicleCompBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 45;
+        detailCase_ = 20032;
         return this;
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        */
       public Builder clearVehicleComp() {
         if (vehicleCompBuilder_ == null) {
-          if (detailCase_ == 45) {
+          if (detailCase_ == 20032) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 45) {
+          if (detailCase_ == 20032) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -7420,33 +7420,33 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        */
       public emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.Builder getVehicleCompBuilder() {
         return internalGetVehicleCompFieldBuilder().getBuilder();
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleCompOrBuilder getVehicleCompOrBuilder() {
-        if ((detailCase_ == 45) && (vehicleCompBuilder_ != null)) {
+        if ((detailCase_ == 20032) && (vehicleCompBuilder_ != null)) {
           return vehicleCompBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 45) {
+          if (detailCase_ == 20032) {
             return (emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp) detail_;
           }
           return emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.getDefaultInstance();
         }
       }
       /**
-       * <code>.VehicleComp vehicle_comp = 45;</code>
+       * <code>.VehicleComp vehicle_comp = 20032;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp, emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.Builder, emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleCompOrBuilder> 
           internalGetVehicleCompFieldBuilder() {
         if (vehicleCompBuilder_ == null) {
-          if (!(detailCase_ == 45)) {
+          if (!(detailCase_ == 20032)) {
             detail_ = emu.grasscutter.net.proto.VehicleCompOuterClass.VehicleComp.getDefaultInstance();
           }
           vehicleCompBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -7456,7 +7456,7 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 45;
+        detailCase_ = 20032;
         onChanged();
         return vehicleCompBuilder_;
       }
@@ -7543,44 +7543,45 @@ public final class KEGLGHJKEGPOuterClass extends com.google.protobuf.GeneratedFi
       "ndEffectComp.proto\032\022StuffBagComp.proto\032\016" +
       "TalkComp.proto\032\017TimerComp.proto\032\021Vehicle" +
       "Comp.proto\032\034_LevelStateMachineComp.proto" +
-      "\032\024_SubSwitchComp.proto\"\221\013\n\013KEGLGHJKEGP\022!" +
-      "\n\013NHGKKKAOKMN\030\002 \001(\0162\014.AELIBNHFODD\022\021\n\tis_" +
-      "active\030\001 \001(\010\022-\n\021custom_value_comp\030\013 \001(\0132" +
-      "\020.CustomValueCompH\000\022 \n\ntimer_comp\030\r \001(\0132" +
-      "\n.TimerCompH\000\022\036\n\tmove_comp\030\016 \001(\0132\t.MoveC" +
-      "ompH\000\0221\n\023client_trigger_comp\030\017 \001(\0132\022.Cli" +
-      "entTriggerCompH\000\022\"\n\013effect_comp\030\020 \001(\0132\013." +
-      "EffectCompH\000\022(\n\016collision_comp\030\022 \001(\0132\016.C" +
-      "ollisionCompH\000\022+\n\020follow_move_comp\030\023 \001(\013" +
-      "2\017.FollowMoveCompH\000\022+\n\020bullet_move_comp\030" +
-      "\025 \001(\0132\017.BulletMoveCompH\000\022/\n\022hit_detectio" +
-      "n_comp\030\026 \001(\0132\021.HitDetectionCompH\000\022\"\n\013cam" +
-      "era_comp\030\027 \001(\0132\013.CameraCompH\000\022+\n\020role_st" +
-      "atus_comp\030\030 \001(\0132\017.RoleStatusCompH\000\0225\n\025av" +
-      "atar_disturber_comp\030\031 \001(\0132\024.AvatarDistur" +
-      "berCompH\000\022)\n\017count_down_comp\030\032 \001(\0132\016.Cou" +
-      "ntDownCompH\000\022\"\n\013option_comp\030\033 \001(\0132\013.Opti" +
-      "onCompH\000\022\"\n\013hitbox_comp\030\034 \001(\0132\013.HitboxCo" +
-      "mpH\000\022-\n\021custom_skill_comp\030\035 \001(\0132\020.Custom" +
-      "SkillCompH\000\022\"\n\013enmity_comp\030\037 \001(\0132\013.Enmit" +
-      "yCompH\000\022(\n\016nameplate_comp\030  \001(\0132\016.Namepl" +
-      "ateCompH\000\022\036\n\ttalk_comp\030! \001(\0132\t.TalkCompH" +
-      "\000\022-\n\021sound_effect_comp\030\" \001(\0132\020.SoundEffe" +
-      "ctCompH\000\0221\n\023monster_patrol_comp\030# \001(\0132\022." +
-      "MonsterPatrolCompH\000\022;\n\030level_state_machi" +
-      "ne_comp\030$ \001(\0132\027._LevelStateMachineCompH\000" +
-      "\022-\n\021minimap_mark_comp\030% \001(\0132\020.MinimapMar" +
-      "kCompH\000\022\'\n\016stuff_bag_comp\030& \001(\0132\r.StuffB" +
-      "agCompH\000\0222\n\024equip_stuff_bag_comp\030\' \001(\0132\022" +
-      ".EquipStuffBagCompH\000\022+\n\020drop_gather_comp" +
-      "\030( \001(\0132\017.DropGatherCompH\000\022+\n\020light_group" +
-      "_comp\030) \001(\0132\017.LightGroupCompH\000\022+\n\020scan_e" +
-      "ntity_comp\030* \001(\0132\017.ScanEntityCompH\000\022*\n\017s" +
-      "ub_switch_comp\030+ \001(\0132\017._SubSwitchCompH\000\022" +
-      ")\n\017monster_ai_comp\030, \001(\0132\016.MonsterAiComp" +
-      "H\000\022$\n\014vehicle_comp\030- \001(\0132\014.VehicleCompH\000" +
-      "B\010\n\006detailB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\032\024_SubSwitchComp.proto\"\323\013\n\013KEGLGHJKEGP\022#" +
+      "\n\013NHGKKKAOKMN\030\240\234\001 \001(\0162\014.AELIBNHFODD\022\023\n\ti" +
+      "s_active\030\241\234\001 \001(\010\022/\n\021custom_value_comp\030\242\234" +
+      "\001 \001(\0132\020.CustomValueCompH\000\022\"\n\ntimer_comp\030" +
+      "\243\234\001 \001(\0132\n.TimerCompH\000\022 \n\tmove_comp\030\244\234\001 \001" +
+      "(\0132\t.MoveCompH\000\0223\n\023client_trigger_comp\030\245" +
+      "\234\001 \001(\0132\022.ClientTriggerCompH\000\022$\n\013effect_c" +
+      "omp\030\246\234\001 \001(\0132\013.EffectCompH\000\022*\n\016collision_" +
+      "comp\030\247\234\001 \001(\0132\016.CollisionCompH\000\022-\n\020follow" +
+      "_move_comp\030\250\234\001 \001(\0132\017.FollowMoveCompH\000\022-\n" +
+      "\020bullet_move_comp\030\251\234\001 \001(\0132\017.BulletMoveCo" +
+      "mpH\000\0221\n\022hit_detection_comp\030\252\234\001 \001(\0132\021.Hit" +
+      "DetectionCompH\000\022$\n\013camera_comp\030\253\234\001 \001(\0132\013" +
+      ".CameraCompH\000\022-\n\020role_status_comp\030\254\234\001 \001(" +
+      "\0132\017.RoleStatusCompH\000\0227\n\025avatar_disturber" +
+      "_comp\030\255\234\001 \001(\0132\024.AvatarDisturberCompH\000\022+\n" +
+      "\017count_down_comp\030\256\234\001 \001(\0132\016.CountDownComp" +
+      "H\000\022$\n\013option_comp\030\257\234\001 \001(\0132\013.OptionCompH\000" +
+      "\022$\n\013hitbox_comp\030\260\234\001 \001(\0132\013.HitboxCompH\000\022/" +
+      "\n\021custom_skill_comp\030\261\234\001 \001(\0132\020.CustomSkil" +
+      "lCompH\000\022$\n\013enmity_comp\030\262\234\001 \001(\0132\013.EnmityC" +
+      "ompH\000\022*\n\016nameplate_comp\030\263\234\001 \001(\0132\016.Namepl" +
+      "ateCompH\000\022 \n\ttalk_comp\030\264\234\001 \001(\0132\t.TalkCom" +
+      "pH\000\022/\n\021sound_effect_comp\030\265\234\001 \001(\0132\020.Sound" +
+      "EffectCompH\000\0223\n\023monster_patrol_comp\030\266\234\001 " +
+      "\001(\0132\022.MonsterPatrolCompH\000\022=\n\030level_state" +
+      "_machine_comp\030\267\234\001 \001(\0132\027._LevelStateMachi" +
+      "neCompH\000\022/\n\021minimap_mark_comp\030\270\234\001 \001(\0132\020." +
+      "MinimapMarkCompH\000\022)\n\016stuff_bag_comp\030\271\234\001 " +
+      "\001(\0132\r.StuffBagCompH\000\0224\n\024equip_stuff_bag_" +
+      "comp\030\272\234\001 \001(\0132\022.EquipStuffBagCompH\000\022-\n\020dr" +
+      "op_gather_comp\030\273\234\001 \001(\0132\017.DropGatherCompH" +
+      "\000\022-\n\020light_group_comp\030\274\234\001 \001(\0132\017.LightGro" +
+      "upCompH\000\022-\n\020scan_entity_comp\030\275\234\001 \001(\0132\017.S" +
+      "canEntityCompH\000\022,\n\017sub_switch_comp\030\276\234\001 \001" +
+      "(\0132\017._SubSwitchCompH\000\022+\n\017monster_ai_comp" +
+      "\030\277\234\001 \001(\0132\016.MonsterAiCompH\000\022&\n\014vehicle_co" +
+      "mp\030\300\234\001 \001(\0132\014.VehicleCompH\000B\010\n\006detailB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

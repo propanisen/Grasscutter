@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "EBPIBIFOEFF.proto";
 
 message LEEAPMKHDJK {
-  repeated EBPIBIFOEFF avatar_list = 3;
-  uint32 energy_point = 7;
-  uint32 OOFPCLDDCCL = 2;
-  uint32 HANJNFCBFCJ = 1;
+  repeated EBPIBIFOEFF avatar_list = 20000;
+  uint32 energy_point = 20001;
+  uint32 OOFPCLDDCCL = 20002;
+  uint32 HANJNFCBFCJ = 20003;
 }

@@ -31,30 +31,30 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 progress = 14;</code>
+     * <code>uint32 progress = 6;</code>
      * @return The progress.
      */
     int getProgress();
 
     /**
-     * <code>uint32 total_progress = 1;</code>
+     * <code>uint32 total_progress = 7;</code>
      * @return The totalProgress.
      */
     int getTotalProgress();
 
     /**
-     * <code>.Investigation.State state = 3;</code>
+     * <code>.Investigation.State state = 9;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.Investigation.State state = 3;</code>
+     * <code>.Investigation.State state = 9;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State getState();
 
     /**
-     * <code>uint32 id = 6;</code>
+     * <code>uint32 id = 2;</code>
      * @return The id.
      */
     int getId();
@@ -237,10 +237,10 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
       // @@protoc_insertion_point(enum_scope:Investigation.State)
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 14;
+    public static final int PROGRESS_FIELD_NUMBER = 6;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 14;</code>
+     * <code>uint32 progress = 6;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -248,10 +248,10 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
       return progress_;
     }
 
-    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 1;
+    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 7;
     private int totalProgress_ = 0;
     /**
-     * <code>uint32 total_progress = 1;</code>
+     * <code>uint32 total_progress = 7;</code>
      * @return The totalProgress.
      */
     @java.lang.Override
@@ -259,17 +259,17 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
       return totalProgress_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 3;
+    public static final int STATE_FIELD_NUMBER = 9;
     private int state_ = 0;
     /**
-     * <code>.Investigation.State state = 3;</code>
+     * <code>.Investigation.State state = 9;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.Investigation.State state = 3;</code>
+     * <code>.Investigation.State state = 9;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State getState() {
@@ -277,10 +277,10 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
       return result == null ? emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State.UNRECOGNIZED : result;
     }
 
-    public static final int ID_FIELD_NUMBER = 6;
+    public static final int ID_FIELD_NUMBER = 2;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 6;</code>
+     * <code>uint32 id = 2;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -302,37 +302,37 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (totalProgress_ != 0) {
-        output.writeUInt32(1, totalProgress_);
-      }
-      if (state_ != emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State.State_INVALID.getNumber()) {
-        output.writeEnum(3, state_);
-      }
       if (id_ != 0) {
-        output.writeUInt32(6, id_);
+        output.writeUInt32(2, id_);
       }
       if (progress_ != 0) {
-        output.writeUInt32(14, progress_);
+        output.writeUInt32(6, progress_);
+      }
+      if (totalProgress_ != 0) {
+        output.writeUInt32(7, totalProgress_);
+      }
+      if (state_ != emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State.State_INVALID.getNumber()) {
+        output.writeEnum(9, state_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (totalProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, totalProgress_);
-      }
-      if (state_ != emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State.State_INVALID.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, state_);
-      }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, id_);
+          .computeUInt32Size(2, id_);
       }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, progress_);
+          .computeUInt32Size(6, progress_);
+      }
+      if (totalProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, totalProgress_);
+      }
+      if (state_ != emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State.State_INVALID.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, state_);
       }
       return size;
     }
@@ -614,26 +614,26 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 8: {
-                totalProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 24: {
-                state_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 48: {
+              case 16: {
                 id_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 48
-              case 112: {
+              } // case 16
+              case 48: {
                 progress_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 48
+              case 56: {
+                totalProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 72: {
+                state_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -653,7 +653,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 14;</code>
+       * <code>uint32 progress = 6;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -661,7 +661,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return progress_;
       }
       /**
-       * <code>uint32 progress = 14;</code>
+       * <code>uint32 progress = 6;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -673,7 +673,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 progress = 14;</code>
+       * <code>uint32 progress = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -685,7 +685,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
 
       private int totalProgress_ ;
       /**
-       * <code>uint32 total_progress = 1;</code>
+       * <code>uint32 total_progress = 7;</code>
        * @return The totalProgress.
        */
       @java.lang.Override
@@ -693,7 +693,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return totalProgress_;
       }
       /**
-       * <code>uint32 total_progress = 1;</code>
+       * <code>uint32 total_progress = 7;</code>
        * @param value The totalProgress to set.
        * @return This builder for chaining.
        */
@@ -705,7 +705,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 total_progress = 1;</code>
+       * <code>uint32 total_progress = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalProgress() {
@@ -717,14 +717,14 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
 
       private int state_ = 0;
       /**
-       * <code>.Investigation.State state = 3;</code>
+       * <code>.Investigation.State state = 9;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.Investigation.State state = 3;</code>
+       * <code>.Investigation.State state = 9;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -735,7 +735,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.Investigation.State state = 3;</code>
+       * <code>.Investigation.State state = 9;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -744,7 +744,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return result == null ? emu.grasscutter.net.proto.InvestigationOuterClass.Investigation.State.UNRECOGNIZED : result;
       }
       /**
-       * <code>.Investigation.State state = 3;</code>
+       * <code>.Investigation.State state = 9;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -757,7 +757,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.Investigation.State state = 3;</code>
+       * <code>.Investigation.State state = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -769,7 +769,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
 
       private int id_ ;
       /**
-       * <code>uint32 id = 6;</code>
+       * <code>uint32 id = 2;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return id_;
       }
       /**
-       * <code>uint32 id = 6;</code>
+       * <code>uint32 id = 2;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 id = 6;</code>
+       * <code>uint32 id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -865,9 +865,9 @@ public final class InvestigationOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023Investigation.proto\"\311\001\n\rInvestigation\022" +
-      "\020\n\010progress\030\016 \001(\r\022\026\n\016total_progress\030\001 \001(" +
-      "\r\022#\n\005state\030\003 \001(\0162\024.Investigation.State\022\n" +
-      "\n\002id\030\006 \001(\r\"]\n\005State\022\021\n\rState_INVALID\020\000\022\025" +
+      "\020\n\010progress\030\006 \001(\r\022\026\n\016total_progress\030\007 \001(" +
+      "\r\022#\n\005state\030\t \001(\0162\024.Investigation.State\022\n" +
+      "\n\002id\030\002 \001(\r\"]\n\005State\022\021\n\rState_INVALID\020\000\022\025" +
       "\n\021State_IN_PROGRESS\020\001\022\022\n\016State_COMPLETE\020" +
       "\002\022\026\n\022State_REWARD_TAKEN\020\003B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"

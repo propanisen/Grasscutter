@@ -5,15 +5,15 @@ import "_BeyondGachaItem.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message _BeyondDoGachaRsp {
   uint32 _beyond_gacha_type = 1;
-  uint32 HJNKOJIMAKI = 2;
-  uint32 schedule_id = 3;
-  uint32 PLAOLOOAJJO = 4;
-  bool is_under_minors_restrict = 5;
-  uint32 gacha_times = 6;
+  uint32 HJNKOJIMAKI = 20001;
+  uint32 schedule_id = 13;
+  uint32 PLAOLOOAJJO = 20002;
+  bool is_under_minors_restrict = 20003;
+  uint32 gacha_times = 11;
   int32 retcode = 7;
-  BeyondGachaTypeState gacha_type_state = 8;
-  uint32 daily_gacha_times = 9;
-  uint32 MJCAEJEEANO = 13;
-  repeated _BeyondGachaItem _beyond_gacha_item_list = 14;
-  bool is_under_general_restrict = 15;
+  BeyondGachaTypeState gacha_type_state = 15;
+  uint32 daily_gacha_times = 10;
+  uint32 MJCAEJEEANO = 20005;
+  repeated _BeyondGachaItem _beyond_gacha_item_list = 6;
+  bool is_under_general_restrict = 20006;
 }

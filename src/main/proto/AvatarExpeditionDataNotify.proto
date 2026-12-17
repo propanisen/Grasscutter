@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "AvatarExpeditionInfo.proto";
 
 message AvatarExpeditionDataNotify {
-  map<uint64, AvatarExpeditionInfo> expedition_info_map = 2;
+  map<uint64, AvatarExpeditionInfo> expedition_info_map = 7;
 }

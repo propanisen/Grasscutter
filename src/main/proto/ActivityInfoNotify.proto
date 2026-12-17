@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "ActivityInfo.proto";
 
 message ActivityInfoNotify {
-  ActivityInfo activity_info = 13;
+  ActivityInfo activity_info = 14;
 }

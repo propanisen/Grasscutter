@@ -11,12 +11,12 @@ enum SnezhnayaTrainState {
 }
 
 message SnezhnayaTrainStateNotify {
-  Vector pos = 1;
-  uint32 dest_station_id = 2;
-  repeated uint32 reached_station_list = 7;
-  uint32 curve_id = 11;
-  uint32 segment = 12;
-  uint32 source_id = 13;
-  repeated uint32 station_list = 14;
-  SnezhnayaTrainState state = 15;
+  Vector pos = 20000;
+  uint32 dest_station_id = 20001;
+  repeated uint32 reached_station_list = 20002;
+  uint32 curve_id = 7;
+  uint32 segment = 20003;
+  uint32 source_id = 20004;
+  repeated uint32 station_list = 20005;
+  SnezhnayaTrainState state = 20006;
 }

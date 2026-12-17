@@ -31,13 +31,13 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 2;</code>
+     * <code>uint32 point_id = 5;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 scene_id = 8;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -84,10 +84,10 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
               emu.grasscutter.net.proto.ExitTransPointRegionNotifyOuterClass.ExitTransPointRegionNotify.class, emu.grasscutter.net.proto.ExitTransPointRegionNotifyOuterClass.ExitTransPointRegionNotify.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 2;
+    public static final int POINT_ID_FIELD_NUMBER = 5;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 2;</code>
+     * <code>uint32 point_id = 5;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
       return pointId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 8;
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 8;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pointId_ != 0) {
-        output.writeUInt32(2, pointId_);
-      }
       if (sceneId_ != 0) {
-        output.writeUInt32(8, sceneId_);
+        output.writeUInt32(4, sceneId_);
+      }
+      if (pointId_ != 0) {
+        output.writeUInt32(5, pointId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (pointId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, pointId_);
-      }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, sceneId_);
+          .computeUInt32Size(4, sceneId_);
+      }
+      if (pointId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, pointId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 16: {
-                pointId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 64: {
+              case 32: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 32
+              case 40: {
+                pointId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 2;</code>
+       * <code>uint32 point_id = 5;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 2;</code>
+       * <code>uint32 point_id = 5;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 point_id = 2;</code>
+       * <code>uint32 point_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -458,7 +458,7 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 8;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 8;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 scene_id = 8;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -554,8 +554,8 @@ public final class ExitTransPointRegionNotifyOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n ExitTransPointRegionNotify.proto\"@\n\032Ex" +
-      "itTransPointRegionNotify\022\020\n\010point_id\030\002 \001" +
-      "(\r\022\020\n\010scene_id\030\010 \001(\rB\033\n\031emu.grasscutter." +
+      "itTransPointRegionNotify\022\020\n\010point_id\030\005 \001" +
+      "(\r\022\020\n\010scene_id\030\004 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

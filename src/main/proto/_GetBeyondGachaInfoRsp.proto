@@ -4,10 +4,10 @@ import "BeyondGachaTypeState.proto";
 import "_BeyondGachaInfo.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message _GetBeyondGachaInfoRsp {
-  uint32 verify_code = 3;
-  bool is_under_minors_restrict = 6;
-  bool is_under_general_restrict = 11;
-  BeyondGachaTypeState gacha_type_state = 13;
-  int32 retcode = 14;
-  repeated _BeyondGachaInfo _beyond_gacha_info_list = 15;
+  uint32 verify_code = 10;
+  bool is_under_minors_restrict = 20000;
+  bool is_under_general_restrict = 20001;
+  BeyondGachaTypeState gacha_type_state = 2;
+  int32 retcode = 9;
+  repeated _BeyondGachaInfo _beyond_gacha_info_list = 5;
 }

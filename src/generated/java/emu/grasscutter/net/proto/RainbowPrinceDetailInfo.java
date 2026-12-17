@@ -31,49 +31,49 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM> 
         getNBALJIPCLAFList();
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM getNBALJIPCLAF(int index);
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     int getNBALJIPCLAFCount();
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDMOrBuilder> 
         getNBALJIPCLAFOrBuilderList();
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDMOrBuilder getNBALJIPCLAFOrBuilder(
         int index);
 
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN> 
         getHGNLKDCGLBOList();
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN getHGNLKDCGLBO(int index);
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     int getHGNLKDCGLBOCount();
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACNOrBuilder> 
         getHGNLKDCGLBOOrBuilderList();
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACNOrBuilder getHGNLKDCGLBOOrBuilder(
         int index);
@@ -122,18 +122,18 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.RainbowPrinceDetailInfo._RainbowPrinceDetailInfo.class, emu.grasscutter.net.proto.RainbowPrinceDetailInfo._RainbowPrinceDetailInfo.Builder.class);
     }
 
-    public static final int NBALJIPCLAF_FIELD_NUMBER = 1;
+    public static final int NBALJIPCLAF_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM> nBALJIPCLAF_;
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM> getNBALJIPCLAFList() {
       return nBALJIPCLAF_;
     }
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDMOrBuilder> 
@@ -141,21 +141,21 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
       return nBALJIPCLAF_;
     }
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     @java.lang.Override
     public int getNBALJIPCLAFCount() {
       return nBALJIPCLAF_.size();
     }
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM getNBALJIPCLAF(int index) {
       return nBALJIPCLAF_.get(index);
     }
     /**
-     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+     * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDMOrBuilder getNBALJIPCLAFOrBuilder(
@@ -163,18 +163,18 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
       return nBALJIPCLAF_.get(index);
     }
 
-    public static final int HGNLKDCGLBO_FIELD_NUMBER = 2;
+    public static final int HGNLKDCGLBO_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN> hGNLKDCGLBO_;
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN> getHGNLKDCGLBOList() {
       return hGNLKDCGLBO_;
     }
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACNOrBuilder> 
@@ -182,21 +182,21 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
       return hGNLKDCGLBO_;
     }
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     @java.lang.Override
     public int getHGNLKDCGLBOCount() {
       return hGNLKDCGLBO_.size();
     }
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN getHGNLKDCGLBO(int index) {
       return hGNLKDCGLBO_.get(index);
     }
     /**
-     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+     * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACNOrBuilder getHGNLKDCGLBOOrBuilder(
@@ -219,10 +219,10 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < nBALJIPCLAF_.size(); i++) {
-        output.writeMessage(1, nBALJIPCLAF_.get(i));
+        output.writeMessage(20000, nBALJIPCLAF_.get(i));
       }
       for (int i = 0; i < hGNLKDCGLBO_.size(); i++) {
-        output.writeMessage(2, hGNLKDCGLBO_.get(i));
+        output.writeMessage(20001, hGNLKDCGLBO_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -235,7 +235,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(nBALJIPCLAF_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
 
           {
@@ -244,7 +244,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(hGNLKDCGLBO_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -583,7 +583,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.parser(),
@@ -595,8 +595,8 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
                   nBALJIPCLAFBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 18: {
+              } // case 160002
+              case 160010: {
                 emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.parser(),
@@ -608,7 +608,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
                   hGNLKDCGLBOBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -639,7 +639,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
           emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDMOrBuilder> nBALJIPCLAFBuilder_;
 
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM> getNBALJIPCLAFList() {
         if (nBALJIPCLAFBuilder_ == null) {
@@ -649,7 +649,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public int getNBALJIPCLAFCount() {
         if (nBALJIPCLAFBuilder_ == null) {
@@ -659,7 +659,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM getNBALJIPCLAF(int index) {
         if (nBALJIPCLAFBuilder_ == null) {
@@ -669,7 +669,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder setNBALJIPCLAF(
           int index, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM value) {
@@ -684,7 +684,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder setNBALJIPCLAF(
           int index, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder builderForValue) {
@@ -698,7 +698,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder addNBALJIPCLAF(emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM value) {
         if (nBALJIPCLAFBuilder_ == null) {
@@ -712,7 +712,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder addNBALJIPCLAF(
           int index, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM value) {
@@ -727,7 +727,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder addNBALJIPCLAF(
           emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder builderForValue) {
@@ -741,7 +741,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder addNBALJIPCLAF(
           int index, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder builderForValue) {
@@ -755,7 +755,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder addAllNBALJIPCLAF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM> values) {
@@ -770,7 +770,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder clearNBALJIPCLAF() {
         if (nBALJIPCLAFBuilder_ == null) {
@@ -783,7 +783,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public Builder removeNBALJIPCLAF(int index) {
         if (nBALJIPCLAFBuilder_ == null) {
@@ -796,14 +796,14 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder getNBALJIPCLAFBuilder(
           int index) {
         return internalGetNBALJIPCLAFFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDMOrBuilder getNBALJIPCLAFOrBuilder(
           int index) {
@@ -813,7 +813,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDMOrBuilder> 
            getNBALJIPCLAFOrBuilderList() {
@@ -824,14 +824,14 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder addNBALJIPCLAFBuilder() {
         return internalGetNBALJIPCLAFFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.getDefaultInstance());
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder addNBALJIPCLAFBuilder(
           int index) {
@@ -839,7 +839,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
             index, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.getDefaultInstance());
       }
       /**
-       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 1;</code>
+       * <code>repeated .HEEIDHNNCDM NBALJIPCLAF = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder> 
            getNBALJIPCLAFBuilderList() {
@@ -873,7 +873,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
           emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACNOrBuilder> hGNLKDCGLBOBuilder_;
 
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN> getHGNLKDCGLBOList() {
         if (hGNLKDCGLBOBuilder_ == null) {
@@ -883,7 +883,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public int getHGNLKDCGLBOCount() {
         if (hGNLKDCGLBOBuilder_ == null) {
@@ -893,7 +893,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN getHGNLKDCGLBO(int index) {
         if (hGNLKDCGLBOBuilder_ == null) {
@@ -903,7 +903,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder setHGNLKDCGLBO(
           int index, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN value) {
@@ -918,7 +918,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder setHGNLKDCGLBO(
           int index, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder builderForValue) {
@@ -932,7 +932,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder addHGNLKDCGLBO(emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN value) {
         if (hGNLKDCGLBOBuilder_ == null) {
@@ -946,7 +946,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder addHGNLKDCGLBO(
           int index, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN value) {
@@ -961,7 +961,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder addHGNLKDCGLBO(
           emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder builderForValue) {
@@ -975,7 +975,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder addHGNLKDCGLBO(
           int index, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder builderForValue) {
@@ -989,7 +989,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder addAllHGNLKDCGLBO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN> values) {
@@ -1004,7 +1004,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder clearHGNLKDCGLBO() {
         if (hGNLKDCGLBOBuilder_ == null) {
@@ -1017,7 +1017,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public Builder removeHGNLKDCGLBO(int index) {
         if (hGNLKDCGLBOBuilder_ == null) {
@@ -1030,14 +1030,14 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder getHGNLKDCGLBOBuilder(
           int index) {
         return internalGetHGNLKDCGLBOFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACNOrBuilder getHGNLKDCGLBOOrBuilder(
           int index) {
@@ -1047,7 +1047,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACNOrBuilder> 
            getHGNLKDCGLBOOrBuilderList() {
@@ -1058,14 +1058,14 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder addHGNLKDCGLBOBuilder() {
         return internalGetHGNLKDCGLBOFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.getDefaultInstance());
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder addHGNLKDCGLBOBuilder(
           int index) {
@@ -1073,7 +1073,7 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
             index, emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.getDefaultInstance());
       }
       /**
-       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 2;</code>
+       * <code>repeated .LBGHHNDLACN HGNLKDCGLBO = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LBGHHNDLACNOuterClass.LBGHHNDLACN.Builder> 
            getHGNLKDCGLBOBuilderList() {
@@ -1160,11 +1160,11 @@ public final class RainbowPrinceDetailInfo extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\036_RainbowPrinceDetailInfo.proto\032\021HEEIDH" +
-      "NNCDM.proto\032\021LBGHHNDLACN.proto\"`\n\030_Rainb" +
-      "owPrinceDetailInfo\022!\n\013NBALJIPCLAF\030\001 \003(\0132" +
-      "\014.HEEIDHNNCDM\022!\n\013HGNLKDCGLBO\030\002 \003(\0132\014.LBG" +
-      "HHNDLACNB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "NNCDM.proto\032\021LBGHHNDLACN.proto\"d\n\030_Rainb" +
+      "owPrinceDetailInfo\022#\n\013NBALJIPCLAF\030\240\234\001 \003(" +
+      "\0132\014.HEEIDHNNCDM\022#\n\013HGNLKDCGLBO\030\241\234\001 \003(\0132\014" +
+      ".LBGHHNDLACNB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

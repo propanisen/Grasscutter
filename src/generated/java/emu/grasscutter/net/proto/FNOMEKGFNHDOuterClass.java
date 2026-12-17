@@ -31,81 +31,81 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+     * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
      * @return A list containing the ePNEGANFHOI.
      */
     java.util.List<java.lang.Integer> getEPNEGANFHOIList();
     /**
-     * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+     * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
      * @return The count of ePNEGANFHOI.
      */
     int getEPNEGANFHOICount();
     /**
-     * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+     * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
      * @param index The index of the element to return.
      * @return The ePNEGANFHOI at the given index.
      */
     int getEPNEGANFHOI(int index);
 
     /**
-     * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+     * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
      * @return A list containing the fLLNDDECEDH.
      */
     java.util.List<java.lang.Integer> getFLLNDDECEDHList();
     /**
-     * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+     * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
      * @return The count of fLLNDDECEDH.
      */
     int getFLLNDDECEDHCount();
     /**
-     * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+     * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
      * @param index The index of the element to return.
      * @return The fLLNDDECEDH at the given index.
      */
     int getFLLNDDECEDH(int index);
 
     /**
-     * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+     * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
      * @return A list containing the kPPJNBNEBJO.
      */
     java.util.List<java.lang.Integer> getKPPJNBNEBJOList();
     /**
-     * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+     * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
      * @return The count of kPPJNBNEBJO.
      */
     int getKPPJNBNEBJOCount();
     /**
-     * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+     * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
      * @param index The index of the element to return.
      * @return The kPPJNBNEBJO at the given index.
      */
     int getKPPJNBNEBJO(int index);
 
     /**
-     * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+     * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
      * @return A list containing the nLCJGMKNNFN.
      */
     java.util.List<java.lang.Integer> getNLCJGMKNNFNList();
     /**
-     * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+     * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
      * @return The count of nLCJGMKNNFN.
      */
     int getNLCJGMKNNFNCount();
     /**
-     * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+     * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
      * @param index The index of the element to return.
      * @return The nLCJGMKNNFN at the given index.
      */
     int getNLCJGMKNNFN(int index);
 
     /**
-     * <code>int32 LJGHDOOCCGC = 3;</code>
+     * <code>int32 LJGHDOOCCGC = 20004;</code>
      * @return The lJGHDOOCCGC.
      */
     int getLJGHDOOCCGC();
 
     /**
-     * <code>int32 DAEPBFLMGIA = 1;</code>
+     * <code>int32 DAEPBFLMGIA = 20005;</code>
      * @return The dAEPBFLMGIA.
      */
     int getDAEPBFLMGIA();
@@ -162,12 +162,12 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FNOMEKGFNHDOuterClass.FNOMEKGFNHD.class, emu.grasscutter.net.proto.FNOMEKGFNHDOuterClass.FNOMEKGFNHD.Builder.class);
     }
 
-    public static final int EPNEGANFHOI_FIELD_NUMBER = 7;
+    public static final int EPNEGANFHOI_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList ePNEGANFHOI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+     * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
      * @return A list containing the ePNEGANFHOI.
      */
     @java.lang.Override
@@ -176,14 +176,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
       return ePNEGANFHOI_;
     }
     /**
-     * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+     * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
      * @return The count of ePNEGANFHOI.
      */
     public int getEPNEGANFHOICount() {
       return ePNEGANFHOI_.size();
     }
     /**
-     * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+     * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
      * @param index The index of the element to return.
      * @return The ePNEGANFHOI at the given index.
      */
@@ -192,12 +192,12 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int ePNEGANFHOIMemoizedSerializedSize = -1;
 
-    public static final int FLLNDDECEDH_FIELD_NUMBER = 6;
+    public static final int FLLNDDECEDH_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList fLLNDDECEDH_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+     * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
      * @return A list containing the fLLNDDECEDH.
      */
     @java.lang.Override
@@ -206,14 +206,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
       return fLLNDDECEDH_;
     }
     /**
-     * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+     * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
      * @return The count of fLLNDDECEDH.
      */
     public int getFLLNDDECEDHCount() {
       return fLLNDDECEDH_.size();
     }
     /**
-     * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+     * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
      * @param index The index of the element to return.
      * @return The fLLNDDECEDH at the given index.
      */
@@ -222,12 +222,12 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int fLLNDDECEDHMemoizedSerializedSize = -1;
 
-    public static final int KPPJNBNEBJO_FIELD_NUMBER = 4;
+    public static final int KPPJNBNEBJO_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList kPPJNBNEBJO_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+     * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
      * @return A list containing the kPPJNBNEBJO.
      */
     @java.lang.Override
@@ -236,14 +236,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
       return kPPJNBNEBJO_;
     }
     /**
-     * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+     * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
      * @return The count of kPPJNBNEBJO.
      */
     public int getKPPJNBNEBJOCount() {
       return kPPJNBNEBJO_.size();
     }
     /**
-     * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+     * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
      * @param index The index of the element to return.
      * @return The kPPJNBNEBJO at the given index.
      */
@@ -252,12 +252,12 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int kPPJNBNEBJOMemoizedSerializedSize = -1;
 
-    public static final int NLCJGMKNNFN_FIELD_NUMBER = 5;
+    public static final int NLCJGMKNNFN_FIELD_NUMBER = 20003;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList nLCJGMKNNFN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+     * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
      * @return A list containing the nLCJGMKNNFN.
      */
     @java.lang.Override
@@ -266,14 +266,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
       return nLCJGMKNNFN_;
     }
     /**
-     * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+     * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
      * @return The count of nLCJGMKNNFN.
      */
     public int getNLCJGMKNNFNCount() {
       return nLCJGMKNNFN_.size();
     }
     /**
-     * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+     * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
      * @param index The index of the element to return.
      * @return The nLCJGMKNNFN at the given index.
      */
@@ -282,10 +282,10 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int nLCJGMKNNFNMemoizedSerializedSize = -1;
 
-    public static final int LJGHDOOCCGC_FIELD_NUMBER = 3;
+    public static final int LJGHDOOCCGC_FIELD_NUMBER = 20004;
     private int lJGHDOOCCGC_ = 0;
     /**
-     * <code>int32 LJGHDOOCCGC = 3;</code>
+     * <code>int32 LJGHDOOCCGC = 20004;</code>
      * @return The lJGHDOOCCGC.
      */
     @java.lang.Override
@@ -293,10 +293,10 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
       return lJGHDOOCCGC_;
     }
 
-    public static final int DAEPBFLMGIA_FIELD_NUMBER = 1;
+    public static final int DAEPBFLMGIA_FIELD_NUMBER = 20005;
     private int dAEPBFLMGIA_ = 0;
     /**
-     * <code>int32 DAEPBFLMGIA = 1;</code>
+     * <code>int32 DAEPBFLMGIA = 20005;</code>
      * @return The dAEPBFLMGIA.
      */
     @java.lang.Override
@@ -330,58 +330,78 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (dAEPBFLMGIA_ != 0) {
-        output.writeInt32(1, dAEPBFLMGIA_);
-      }
       if (isActive_ != false) {
         output.writeBool(2, isActive_);
       }
-      if (lJGHDOOCCGC_ != 0) {
-        output.writeInt32(3, lJGHDOOCCGC_);
+      if (getEPNEGANFHOIList().size() > 0) {
+        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(ePNEGANFHOIMemoizedSerializedSize);
+      }
+      for (int i = 0; i < ePNEGANFHOI_.size(); i++) {
+        output.writeUInt32NoTag(ePNEGANFHOI_.getInt(i));
+      }
+      if (getFLLNDDECEDHList().size() > 0) {
+        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(fLLNDDECEDHMemoizedSerializedSize);
+      }
+      for (int i = 0; i < fLLNDDECEDH_.size(); i++) {
+        output.writeUInt32NoTag(fLLNDDECEDH_.getInt(i));
       }
       if (getKPPJNBNEBJOList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(160018);
         output.writeUInt32NoTag(kPPJNBNEBJOMemoizedSerializedSize);
       }
       for (int i = 0; i < kPPJNBNEBJO_.size(); i++) {
         output.writeUInt32NoTag(kPPJNBNEBJO_.getInt(i));
       }
       if (getNLCJGMKNNFNList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(160026);
         output.writeUInt32NoTag(nLCJGMKNNFNMemoizedSerializedSize);
       }
       for (int i = 0; i < nLCJGMKNNFN_.size(); i++) {
         output.writeUInt32NoTag(nLCJGMKNNFN_.getInt(i));
       }
-      if (getFLLNDDECEDHList().size() > 0) {
-        output.writeUInt32NoTag(50);
-        output.writeUInt32NoTag(fLLNDDECEDHMemoizedSerializedSize);
+      if (lJGHDOOCCGC_ != 0) {
+        output.writeInt32(20004, lJGHDOOCCGC_);
       }
-      for (int i = 0; i < fLLNDDECEDH_.size(); i++) {
-        output.writeUInt32NoTag(fLLNDDECEDH_.getInt(i));
-      }
-      if (getEPNEGANFHOIList().size() > 0) {
-        output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(ePNEGANFHOIMemoizedSerializedSize);
-      }
-      for (int i = 0; i < ePNEGANFHOI_.size(); i++) {
-        output.writeUInt32NoTag(ePNEGANFHOI_.getInt(i));
+      if (dAEPBFLMGIA_ != 0) {
+        output.writeInt32(20005, dAEPBFLMGIA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (dAEPBFLMGIA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, dAEPBFLMGIA_);
-      }
       if (isActive_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isActive_);
       }
-      if (lJGHDOOCCGC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, lJGHDOOCCGC_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < ePNEGANFHOI_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(ePNEGANFHOI_.getInt(i));
+        }
+        size += dataSize;
+        if (!getEPNEGANFHOIList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        ePNEGANFHOIMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < fLLNDDECEDH_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(fLLNDDECEDH_.getInt(i));
+        }
+        size += dataSize;
+        if (!getFLLNDDECEDHList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        fLLNDDECEDHMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -391,7 +411,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getKPPJNBNEBJOList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -405,39 +425,19 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getNLCJGMKNNFNList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         nLCJGMKNNFNMemoizedSerializedSize = dataSize;
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < fLLNDDECEDH_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(fLLNDDECEDH_.getInt(i));
-        }
-        size += dataSize;
-        if (!getFLLNDDECEDHList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        fLLNDDECEDHMemoizedSerializedSize = dataSize;
+      if (lJGHDOOCCGC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20004, lJGHDOOCCGC_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < ePNEGANFHOI_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(ePNEGANFHOI_.getInt(i));
-        }
-        size += dataSize;
-        if (!getEPNEGANFHOIList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        ePNEGANFHOIMemoizedSerializedSize = dataSize;
+      if (dAEPBFLMGIA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20005, dAEPBFLMGIA_);
       }
       return size;
     }
@@ -798,76 +798,18 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                dAEPBFLMGIA_ = input.readInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 8
               case 16: {
                 isActive_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 16
-              case 24: {
-                lJGHDOOCCGC_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 32: {
-                int v = input.readUInt32();
-                ensureKPPJNBNEBJOIsMutable();
-                kPPJNBNEBJO_.addInt(v);
-                break;
-              } // case 32
-              case 34: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureKPPJNBNEBJOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  kPPJNBNEBJO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 34
-              case 40: {
-                int v = input.readUInt32();
-                ensureNLCJGMKNNFNIsMutable();
-                nLCJGMKNNFN_.addInt(v);
-                break;
-              } // case 40
-              case 42: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureNLCJGMKNNFNIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  nLCJGMKNNFN_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 42
-              case 48: {
-                int v = input.readUInt32();
-                ensureFLLNDDECEDHIsMutable();
-                fLLNDDECEDH_.addInt(v);
-                break;
-              } // case 48
-              case 50: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureFLLNDDECEDHIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  fLLNDDECEDH_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 50
-              case 56: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureEPNEGANFHOIIsMutable();
                 ePNEGANFHOI_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEPNEGANFHOIIsMutable();
@@ -876,7 +818,65 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureFLLNDDECEDHIsMutable();
+                fLLNDDECEDH_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureFLLNDDECEDHIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  fLLNDDECEDH_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                int v = input.readUInt32();
+                ensureKPPJNBNEBJOIsMutable();
+                kPPJNBNEBJO_.addInt(v);
+                break;
+              } // case 160016
+              case 160018: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureKPPJNBNEBJOIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  kPPJNBNEBJO_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160018
+              case 160024: {
+                int v = input.readUInt32();
+                ensureNLCJGMKNNFNIsMutable();
+                nLCJGMKNNFN_.addInt(v);
+                break;
+              } // case 160024
+              case 160026: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureNLCJGMKNNFNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  nLCJGMKNNFN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160026
+              case 160032: {
+                lJGHDOOCCGC_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                dAEPBFLMGIA_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -902,7 +902,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+       * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
        * @return A list containing the ePNEGANFHOI.
        */
       public java.util.List<java.lang.Integer>
@@ -911,14 +911,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return ePNEGANFHOI_;
       }
       /**
-       * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+       * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
        * @return The count of ePNEGANFHOI.
        */
       public int getEPNEGANFHOICount() {
         return ePNEGANFHOI_.size();
       }
       /**
-       * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+       * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
        * @param index The index of the element to return.
        * @return The ePNEGANFHOI at the given index.
        */
@@ -926,7 +926,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return ePNEGANFHOI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+       * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
        * @param index The index to set the value at.
        * @param value The ePNEGANFHOI to set.
        * @return This builder for chaining.
@@ -941,7 +941,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+       * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
        * @param value The ePNEGANFHOI to add.
        * @return This builder for chaining.
        */
@@ -954,7 +954,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+       * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
        * @param values The ePNEGANFHOI to add.
        * @return This builder for chaining.
        */
@@ -968,7 +968,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EPNEGANFHOI = 7;</code>
+       * <code>repeated uint32 EPNEGANFHOI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearEPNEGANFHOI() {
@@ -986,7 +986,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+       * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
        * @return A list containing the fLLNDDECEDH.
        */
       public java.util.List<java.lang.Integer>
@@ -995,14 +995,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return fLLNDDECEDH_;
       }
       /**
-       * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+       * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
        * @return The count of fLLNDDECEDH.
        */
       public int getFLLNDDECEDHCount() {
         return fLLNDDECEDH_.size();
       }
       /**
-       * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+       * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
        * @param index The index of the element to return.
        * @return The fLLNDDECEDH at the given index.
        */
@@ -1010,7 +1010,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return fLLNDDECEDH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+       * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
        * @param index The index to set the value at.
        * @param value The fLLNDDECEDH to set.
        * @return This builder for chaining.
@@ -1025,7 +1025,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+       * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
        * @param value The fLLNDDECEDH to add.
        * @return This builder for chaining.
        */
@@ -1038,7 +1038,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+       * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
        * @param values The fLLNDDECEDH to add.
        * @return This builder for chaining.
        */
@@ -1052,7 +1052,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FLLNDDECEDH = 6;</code>
+       * <code>repeated uint32 FLLNDDECEDH = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearFLLNDDECEDH() {
@@ -1070,7 +1070,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+       * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
        * @return A list containing the kPPJNBNEBJO.
        */
       public java.util.List<java.lang.Integer>
@@ -1079,14 +1079,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return kPPJNBNEBJO_;
       }
       /**
-       * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+       * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
        * @return The count of kPPJNBNEBJO.
        */
       public int getKPPJNBNEBJOCount() {
         return kPPJNBNEBJO_.size();
       }
       /**
-       * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+       * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
        * @param index The index of the element to return.
        * @return The kPPJNBNEBJO at the given index.
        */
@@ -1094,7 +1094,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return kPPJNBNEBJO_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+       * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
        * @param index The index to set the value at.
        * @param value The kPPJNBNEBJO to set.
        * @return This builder for chaining.
@@ -1109,7 +1109,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+       * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
        * @param value The kPPJNBNEBJO to add.
        * @return This builder for chaining.
        */
@@ -1122,7 +1122,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+       * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
        * @param values The kPPJNBNEBJO to add.
        * @return This builder for chaining.
        */
@@ -1136,7 +1136,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KPPJNBNEBJO = 4;</code>
+       * <code>repeated uint32 KPPJNBNEBJO = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearKPPJNBNEBJO() {
@@ -1154,7 +1154,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+       * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
        * @return A list containing the nLCJGMKNNFN.
        */
       public java.util.List<java.lang.Integer>
@@ -1163,14 +1163,14 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return nLCJGMKNNFN_;
       }
       /**
-       * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+       * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
        * @return The count of nLCJGMKNNFN.
        */
       public int getNLCJGMKNNFNCount() {
         return nLCJGMKNNFN_.size();
       }
       /**
-       * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+       * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
        * @param index The index of the element to return.
        * @return The nLCJGMKNNFN at the given index.
        */
@@ -1178,7 +1178,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return nLCJGMKNNFN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+       * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
        * @param index The index to set the value at.
        * @param value The nLCJGMKNNFN to set.
        * @return This builder for chaining.
@@ -1193,7 +1193,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+       * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
        * @param value The nLCJGMKNNFN to add.
        * @return This builder for chaining.
        */
@@ -1206,7 +1206,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+       * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
        * @param values The nLCJGMKNNFN to add.
        * @return This builder for chaining.
        */
@@ -1220,7 +1220,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 NLCJGMKNNFN = 5;</code>
+       * <code>repeated uint32 NLCJGMKNNFN = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearNLCJGMKNNFN() {
@@ -1232,7 +1232,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lJGHDOOCCGC_ ;
       /**
-       * <code>int32 LJGHDOOCCGC = 3;</code>
+       * <code>int32 LJGHDOOCCGC = 20004;</code>
        * @return The lJGHDOOCCGC.
        */
       @java.lang.Override
@@ -1240,7 +1240,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return lJGHDOOCCGC_;
       }
       /**
-       * <code>int32 LJGHDOOCCGC = 3;</code>
+       * <code>int32 LJGHDOOCCGC = 20004;</code>
        * @param value The lJGHDOOCCGC to set.
        * @return This builder for chaining.
        */
@@ -1252,7 +1252,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 LJGHDOOCCGC = 3;</code>
+       * <code>int32 LJGHDOOCCGC = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearLJGHDOOCCGC() {
@@ -1264,7 +1264,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dAEPBFLMGIA_ ;
       /**
-       * <code>int32 DAEPBFLMGIA = 1;</code>
+       * <code>int32 DAEPBFLMGIA = 20005;</code>
        * @return The dAEPBFLMGIA.
        */
       @java.lang.Override
@@ -1272,7 +1272,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return dAEPBFLMGIA_;
       }
       /**
-       * <code>int32 DAEPBFLMGIA = 1;</code>
+       * <code>int32 DAEPBFLMGIA = 20005;</code>
        * @param value The dAEPBFLMGIA to set.
        * @return This builder for chaining.
        */
@@ -1284,7 +1284,7 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 DAEPBFLMGIA = 1;</code>
+       * <code>int32 DAEPBFLMGIA = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearDAEPBFLMGIA() {
@@ -1391,12 +1391,12 @@ public final class FNOMEKGFNHDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FNOMEKGFNHD.proto\"\236\001\n\013FNOMEKGFNHD\022\023\n\013E" +
-      "PNEGANFHOI\030\007 \003(\r\022\023\n\013FLLNDDECEDH\030\006 \003(\r\022\023\n" +
-      "\013KPPJNBNEBJO\030\004 \003(\r\022\023\n\013NLCJGMKNNFN\030\005 \003(\r\022" +
-      "\023\n\013LJGHDOOCCGC\030\003 \001(\005\022\023\n\013DAEPBFLMGIA\030\001 \001(" +
-      "\005\022\021\n\tis_active\030\002 \001(\010B\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\021FNOMEKGFNHD.proto\"\252\001\n\013FNOMEKGFNHD\022\025\n\013E" +
+      "PNEGANFHOI\030\240\234\001 \003(\r\022\025\n\013FLLNDDECEDH\030\241\234\001 \003(" +
+      "\r\022\025\n\013KPPJNBNEBJO\030\242\234\001 \003(\r\022\025\n\013NLCJGMKNNFN\030" +
+      "\243\234\001 \003(\r\022\025\n\013LJGHDOOCCGC\030\244\234\001 \001(\005\022\025\n\013DAEPBF" +
+      "LMGIA\030\245\234\001 \001(\005\022\021\n\tis_active\030\002 \001(\010B\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

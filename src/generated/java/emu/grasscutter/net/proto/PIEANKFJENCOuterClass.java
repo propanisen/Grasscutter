@@ -31,17 +31,17 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+     * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
      * @return A list containing the aNLHEHHFCPO.
      */
     java.util.List<java.lang.Integer> getANLHEHHFCPOList();
     /**
-     * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+     * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
      * @return The count of aNLHEHHFCPO.
      */
     int getANLHEHHFCPOCount();
     /**
-     * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+     * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
      * @param index The index of the element to return.
      * @return The aNLHEHHFCPO at the given index.
      */
@@ -90,12 +90,12 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PIEANKFJENCOuterClass.PIEANKFJENC.class, emu.grasscutter.net.proto.PIEANKFJENCOuterClass.PIEANKFJENC.Builder.class);
     }
 
-    public static final int ANLHEHHFCPO_FIELD_NUMBER = 6;
+    public static final int ANLHEHHFCPO_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList aNLHEHHFCPO_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+     * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
      * @return A list containing the aNLHEHHFCPO.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
       return aNLHEHHFCPO_;
     }
     /**
-     * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+     * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
      * @return The count of aNLHEHHFCPO.
      */
     public int getANLHEHHFCPOCount() {
       return aNLHEHHFCPO_.size();
     }
     /**
-     * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+     * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
      * @param index The index of the element to return.
      * @return The aNLHEHHFCPO at the given index.
      */
@@ -136,7 +136,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       if (getANLHEHHFCPOList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(aNLHEHHFCPOMemoizedSerializedSize);
       }
       for (int i = 0; i < aNLHEHHFCPO_.size(); i++) {
@@ -154,7 +154,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getANLHEHHFCPOList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -419,13 +419,13 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureANLHEHHFCPOIsMutable();
                 aNLHEHHFCPO_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureANLHEHHFCPOIsMutable();
@@ -434,7 +434,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +460,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+       * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
        * @return A list containing the aNLHEHHFCPO.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +469,14 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
         return aNLHEHHFCPO_;
       }
       /**
-       * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+       * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
        * @return The count of aNLHEHHFCPO.
        */
       public int getANLHEHHFCPOCount() {
         return aNLHEHHFCPO_.size();
       }
       /**
-       * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+       * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
        * @param index The index of the element to return.
        * @return The aNLHEHHFCPO at the given index.
        */
@@ -484,7 +484,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
         return aNLHEHHFCPO_.getInt(index);
       }
       /**
-       * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+       * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
        * @param index The index to set the value at.
        * @param value The aNLHEHHFCPO to set.
        * @return This builder for chaining.
@@ -499,7 +499,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+       * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
        * @param value The aNLHEHHFCPO to add.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+       * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
        * @param values The aNLHEHHFCPO to add.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 ANLHEHHFCPO = 6;</code>
+       * <code>repeated uint32 ANLHEHHFCPO = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearANLHEHHFCPO() {
@@ -601,9 +601,9 @@ public final class PIEANKFJENCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PIEANKFJENC.proto\"\"\n\013PIEANKFJENC\022\023\n\013AN" +
-      "LHEHHFCPO\030\006 \003(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021PIEANKFJENC.proto\"$\n\013PIEANKFJENC\022\025\n\013AN" +
+      "LHEHHFCPO\030\240\234\001 \003(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

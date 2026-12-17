@@ -31,36 +31,36 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+     * <code>repeated uint32 EALCNKHEMHE = 15;</code>
      * @return A list containing the eALCNKHEMHE.
      */
     java.util.List<java.lang.Integer> getEALCNKHEMHEList();
     /**
-     * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+     * <code>repeated uint32 EALCNKHEMHE = 15;</code>
      * @return The count of eALCNKHEMHE.
      */
     int getEALCNKHEMHECount();
     /**
-     * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+     * <code>repeated uint32 EALCNKHEMHE = 15;</code>
      * @param index The index of the element to return.
      * @return The eALCNKHEMHE at the given index.
      */
     int getEALCNKHEMHE(int index);
 
     /**
-     * <code>bool is_finish = 14;</code>
+     * <code>bool is_finish = 20000;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 15;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool MNGLBAEBKDA = 1;</code>
+     * <code>bool MNGLBAEBKDA = 20002;</code>
      * @return The mNGLBAEBKDA.
      */
     boolean getMNGLBAEBKDA();
@@ -108,12 +108,12 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.class, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder.class);
     }
 
-    public static final int EALCNKHEMHE_FIELD_NUMBER = 7;
+    public static final int EALCNKHEMHE_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList eALCNKHEMHE_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+     * <code>repeated uint32 EALCNKHEMHE = 15;</code>
      * @return A list containing the eALCNKHEMHE.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
       return eALCNKHEMHE_;
     }
     /**
-     * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+     * <code>repeated uint32 EALCNKHEMHE = 15;</code>
      * @return The count of eALCNKHEMHE.
      */
     public int getEALCNKHEMHECount() {
       return eALCNKHEMHE_.size();
     }
     /**
-     * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+     * <code>repeated uint32 EALCNKHEMHE = 15;</code>
      * @param index The index of the element to return.
      * @return The eALCNKHEMHE at the given index.
      */
@@ -138,10 +138,10 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int eALCNKHEMHEMemoizedSerializedSize = -1;
 
-    public static final int IS_FINISH_FIELD_NUMBER = 14;
+    public static final int IS_FINISH_FIELD_NUMBER = 20000;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 14;</code>
+     * <code>bool is_finish = 20000;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -149,10 +149,10 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 15;
+    public static final int IS_OPEN_FIELD_NUMBER = 20001;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 15;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int MNGLBAEBKDA_FIELD_NUMBER = 1;
+    public static final int MNGLBAEBKDA_FIELD_NUMBER = 20002;
     private boolean mNGLBAEBKDA_ = false;
     /**
-     * <code>bool MNGLBAEBKDA = 1;</code>
+     * <code>bool MNGLBAEBKDA = 20002;</code>
      * @return The mNGLBAEBKDA.
      */
     @java.lang.Override
@@ -186,30 +186,26 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (mNGLBAEBKDA_ != false) {
-        output.writeBool(1, mNGLBAEBKDA_);
-      }
       if (getEALCNKHEMHEList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(eALCNKHEMHEMemoizedSerializedSize);
       }
       for (int i = 0; i < eALCNKHEMHE_.size(); i++) {
         output.writeUInt32NoTag(eALCNKHEMHE_.getInt(i));
       }
       if (isFinish_ != false) {
-        output.writeBool(14, isFinish_);
+        output.writeBool(20000, isFinish_);
       }
       if (isOpen_ != false) {
-        output.writeBool(15, isOpen_);
+        output.writeBool(20001, isOpen_);
+      }
+      if (mNGLBAEBKDA_ != false) {
+        output.writeBool(20002, mNGLBAEBKDA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mNGLBAEBKDA_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, mNGLBAEBKDA_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < eALCNKHEMHE_.size(); i++) {
@@ -226,11 +222,15 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isFinish_);
+          .computeBoolSize(20000, isFinish_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isOpen_);
+          .computeBoolSize(20001, isOpen_);
+      }
+      if (mNGLBAEBKDA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, mNGLBAEBKDA_);
       }
       return size;
     }
@@ -527,18 +527,13 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                mNGLBAEBKDA_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 56: {
+              case 120: {
                 int v = input.readUInt32();
                 ensureEALCNKHEMHEIsMutable();
                 eALCNKHEMHE_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEALCNKHEMHEIsMutable();
@@ -547,17 +542,22 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 112: {
+              } // case 122
+              case 160000: {
                 isFinish_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
-              case 120: {
+              } // case 160000
+              case 160008: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 160008
+              case 160016: {
+                mNGLBAEBKDA_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -583,7 +583,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+       * <code>repeated uint32 EALCNKHEMHE = 15;</code>
        * @return A list containing the eALCNKHEMHE.
        */
       public java.util.List<java.lang.Integer>
@@ -592,14 +592,14 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return eALCNKHEMHE_;
       }
       /**
-       * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+       * <code>repeated uint32 EALCNKHEMHE = 15;</code>
        * @return The count of eALCNKHEMHE.
        */
       public int getEALCNKHEMHECount() {
         return eALCNKHEMHE_.size();
       }
       /**
-       * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+       * <code>repeated uint32 EALCNKHEMHE = 15;</code>
        * @param index The index of the element to return.
        * @return The eALCNKHEMHE at the given index.
        */
@@ -607,7 +607,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return eALCNKHEMHE_.getInt(index);
       }
       /**
-       * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+       * <code>repeated uint32 EALCNKHEMHE = 15;</code>
        * @param index The index to set the value at.
        * @param value The eALCNKHEMHE to set.
        * @return This builder for chaining.
@@ -622,7 +622,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+       * <code>repeated uint32 EALCNKHEMHE = 15;</code>
        * @param value The eALCNKHEMHE to add.
        * @return This builder for chaining.
        */
@@ -635,7 +635,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+       * <code>repeated uint32 EALCNKHEMHE = 15;</code>
        * @param values The eALCNKHEMHE to add.
        * @return This builder for chaining.
        */
@@ -649,7 +649,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EALCNKHEMHE = 7;</code>
+       * <code>repeated uint32 EALCNKHEMHE = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearEALCNKHEMHE() {
@@ -661,7 +661,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 14;</code>
+       * <code>bool is_finish = 20000;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -669,7 +669,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 14;</code>
+       * <code>bool is_finish = 20000;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -681,7 +681,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 14;</code>
+       * <code>bool is_finish = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -693,7 +693,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 15;</code>
+       * <code>bool is_open = 20001;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -701,7 +701,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 15;</code>
+       * <code>bool is_open = 20001;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -713,7 +713,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 15;</code>
+       * <code>bool is_open = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -725,7 +725,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean mNGLBAEBKDA_ ;
       /**
-       * <code>bool MNGLBAEBKDA = 1;</code>
+       * <code>bool MNGLBAEBKDA = 20002;</code>
        * @return The mNGLBAEBKDA.
        */
       @java.lang.Override
@@ -733,7 +733,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return mNGLBAEBKDA_;
       }
       /**
-       * <code>bool MNGLBAEBKDA = 1;</code>
+       * <code>bool MNGLBAEBKDA = 20002;</code>
        * @param value The mNGLBAEBKDA to set.
        * @return This builder for chaining.
        */
@@ -745,7 +745,7 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool MNGLBAEBKDA = 1;</code>
+       * <code>bool MNGLBAEBKDA = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMNGLBAEBKDA() {
@@ -820,10 +820,10 @@ public final class LKEKPAMJHDKOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LKEKPAMJHDK.proto\"[\n\013LKEKPAMJHDK\022\023\n\013EA" +
-      "LCNKHEMHE\030\007 \003(\r\022\021\n\tis_finish\030\016 \001(\010\022\017\n\007is" +
-      "_open\030\017 \001(\010\022\023\n\013MNGLBAEBKDA\030\001 \001(\010B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\021LKEKPAMJHDK.proto\"a\n\013LKEKPAMJHDK\022\023\n\013EA" +
+      "LCNKHEMHE\030\017 \003(\r\022\023\n\tis_finish\030\240\234\001 \001(\010\022\021\n\007" +
+      "is_open\030\241\234\001 \001(\010\022\025\n\013MNGLBAEBKDA\030\242\234\001 \001(\010B\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

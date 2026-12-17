@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message TakeoffEquipReq {
-  uint32 slot = 15;
-  uint64 avatar_guid = 9;
+  uint32 slot = 10;
+  uint64 avatar_guid = 8;
 }

@@ -37,7 +37,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
     boolean getIsAgreed();
 
     /**
-     * <code>uint32 apply_uid = 3;</code>
+     * <code>uint32 apply_uid = 12;</code>
      * @return The applyUid.
      */
     int getApplyUid();
@@ -95,10 +95,10 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
       return isAgreed_;
     }
 
-    public static final int APPLY_UID_FIELD_NUMBER = 3;
+    public static final int APPLY_UID_FIELD_NUMBER = 12;
     private int applyUid_ = 0;
     /**
-     * <code>uint32 apply_uid = 3;</code>
+     * <code>uint32 apply_uid = 12;</code>
      * @return The applyUid.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (applyUid_ != 0) {
-        output.writeUInt32(3, applyUid_);
-      }
       if (isAgreed_ != false) {
         output.writeBool(10, isAgreed_);
+      }
+      if (applyUid_ != 0) {
+        output.writeUInt32(12, applyUid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (applyUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, applyUid_);
-      }
       if (isAgreed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(10, isAgreed_);
+      }
+      if (applyUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, applyUid_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 24: {
-                applyUid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
               case 80: {
                 isAgreed_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 80
+              case 96: {
+                applyUid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -459,7 +459,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
 
       private int applyUid_ ;
       /**
-       * <code>uint32 apply_uid = 3;</code>
+       * <code>uint32 apply_uid = 12;</code>
        * @return The applyUid.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
         return applyUid_;
       }
       /**
-       * <code>uint32 apply_uid = 3;</code>
+       * <code>uint32 apply_uid = 12;</code>
        * @param value The applyUid to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 apply_uid = 3;</code>
+       * <code>uint32 apply_uid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyUid() {
@@ -556,7 +556,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#PlayerApplyEnterHomeResultReq.proto\"E\n" +
       "\035PlayerApplyEnterHomeResultReq\022\021\n\tis_agr" +
-      "eed\030\n \001(\010\022\021\n\tapply_uid\030\003 \001(\rB\033\n\031emu.gras" +
+      "eed\030\n \001(\010\022\021\n\tapply_uid\030\014 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

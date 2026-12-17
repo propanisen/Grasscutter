@@ -31,32 +31,32 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+     * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
      * @return Whether the gFNNDOHGMCB field is set.
      */
     boolean hasGFNNDOHGMCB();
     /**
-     * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+     * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
      * @return The gFNNDOHGMCB.
      */
     emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP getGFNNDOHGMCB();
     /**
-     * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+     * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
      */
     emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOPOrBuilder getGFNNDOHGMCBOrBuilder();
 
     /**
-     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
      * @return Whether the dOEMEJMDLMI field is set.
      */
     boolean hasDOEMEJMDLMI();
     /**
-     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
      * @return The dOEMEJMDLMI.
      */
     emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE getDOEMEJMDLMI();
     /**
-     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
      */
     emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJEOrBuilder getDOEMEJMDLMIOrBuilder();
   }
@@ -103,10 +103,10 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int GFNNDOHGMCB_FIELD_NUMBER = 502;
+    public static final int GFNNDOHGMCB_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP gFNNDOHGMCB_;
     /**
-     * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+     * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
      * @return Whether the gFNNDOHGMCB field is set.
      */
     @java.lang.Override
@@ -114,7 +114,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+     * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
      * @return The gFNNDOHGMCB.
      */
     @java.lang.Override
@@ -122,17 +122,17 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
       return gFNNDOHGMCB_ == null ? emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP.getDefaultInstance() : gFNNDOHGMCB_;
     }
     /**
-     * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+     * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOPOrBuilder getGFNNDOHGMCBOrBuilder() {
       return gFNNDOHGMCB_ == null ? emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP.getDefaultInstance() : gFNNDOHGMCB_;
     }
 
-    public static final int DOEMEJMDLMI_FIELD_NUMBER = 501;
+    public static final int DOEMEJMDLMI_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE dOEMEJMDLMI_;
     /**
-     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
      * @return Whether the dOEMEJMDLMI field is set.
      */
     @java.lang.Override
@@ -140,7 +140,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
      * @return The dOEMEJMDLMI.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
       return dOEMEJMDLMI_ == null ? emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE.getDefaultInstance() : dOEMEJMDLMI_;
     }
     /**
-     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+     * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJEOrBuilder getDOEMEJMDLMIOrBuilder() {
@@ -169,23 +169,23 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(501, getDOEMEJMDLMI());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(502, getGFNNDOHGMCB());
+        output.writeMessage(20000, getGFNNDOHGMCB());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(20001, getDOEMEJMDLMI());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(501, getDOEMEJMDLMI());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(502, getGFNNDOHGMCB());
+          .computeMessageSize(20000, getGFNNDOHGMCB());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getDOEMEJMDLMI());
       }
       return size;
     }
@@ -479,20 +479,20 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 4010: {
-                input.readMessage(
-                    internalGetDOEMEJMDLMIFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 4010
-              case 4018: {
+              case 160002: {
                 input.readMessage(
                     internalGetGFNNDOHGMCBFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 4018
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetDOEMEJMDLMIFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,14 +514,14 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP, emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP.Builder, emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOPOrBuilder> gFNNDOHGMCBBuilder_;
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        * @return Whether the gFNNDOHGMCB field is set.
        */
       public boolean hasGFNNDOHGMCB() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        * @return The gFNNDOHGMCB.
        */
       public emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP getGFNNDOHGMCB() {
@@ -532,7 +532,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        */
       public Builder setGFNNDOHGMCB(emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP value) {
         if (gFNNDOHGMCBBuilder_ == null) {
@@ -546,7 +546,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        */
       public Builder setGFNNDOHGMCB(
           emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP.Builder builderForValue) {
@@ -560,7 +560,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        */
       public Builder mergeGFNNDOHGMCB(emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP value) {
         if (gFNNDOHGMCBBuilder_ == null) {
@@ -581,7 +581,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        */
       public Builder clearGFNNDOHGMCB() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -594,7 +594,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        */
       public emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP.Builder getGFNNDOHGMCBBuilder() {
         bitField0_ |= 0x00000001;
@@ -602,7 +602,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetGFNNDOHGMCBFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        */
       public emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOPOrBuilder getGFNNDOHGMCBOrBuilder() {
         if (gFNNDOHGMCBBuilder_ != null) {
@@ -613,7 +613,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.HJINLJALMOP GFNNDOHGMCB = 502;</code>
+       * <code>.HJINLJALMOP GFNNDOHGMCB = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP, emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOP.Builder, emu.grasscutter.net.proto.HJINLJALMOPOuterClass.HJINLJALMOPOrBuilder> 
@@ -633,14 +633,14 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE, emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE.Builder, emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJEOrBuilder> dOEMEJMDLMIBuilder_;
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        * @return Whether the dOEMEJMDLMI field is set.
        */
       public boolean hasDOEMEJMDLMI() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        * @return The dOEMEJMDLMI.
        */
       public emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE getDOEMEJMDLMI() {
@@ -651,7 +651,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        */
       public Builder setDOEMEJMDLMI(emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE value) {
         if (dOEMEJMDLMIBuilder_ == null) {
@@ -665,7 +665,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        */
       public Builder setDOEMEJMDLMI(
           emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        */
       public Builder mergeDOEMEJMDLMI(emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE value) {
         if (dOEMEJMDLMIBuilder_ == null) {
@@ -700,7 +700,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        */
       public Builder clearDOEMEJMDLMI() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -713,7 +713,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        */
       public emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE.Builder getDOEMEJMDLMIBuilder() {
         bitField0_ |= 0x00000002;
@@ -721,7 +721,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetDOEMEJMDLMIFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        */
       public emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJEOrBuilder getDOEMEJMDLMIOrBuilder() {
         if (dOEMEJMDLMIBuilder_ != null) {
@@ -732,7 +732,7 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 501;</code>
+       * <code>.NFCFJEMPKJE DOEMEJMDLMI = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE, emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJE.Builder, emu.grasscutter.net.proto.NFCFJEMPKJEOuterClass.NFCFJEMPKJEOrBuilder> 
@@ -814,10 +814,10 @@ public final class OFBGCMDEAALOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021OFBGCMDEAAL.proto\032\021HJINLJALMOP.proto\032\021" +
-      "NFCFJEMPKJE.proto\"U\n\013OFBGCMDEAAL\022\"\n\013GFNN" +
-      "DOHGMCB\030\366\003 \001(\0132\014.HJINLJALMOP\022\"\n\013DOEMEJMD" +
-      "LMI\030\365\003 \001(\0132\014.NFCFJEMPKJEB\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "NFCFJEMPKJE.proto\"W\n\013OFBGCMDEAAL\022#\n\013GFNN" +
+      "DOHGMCB\030\240\234\001 \001(\0132\014.HJINLJALMOP\022#\n\013DOEMEJM" +
+      "DLMI\030\241\234\001 \001(\0132\014.NFCFJEMPKJEB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

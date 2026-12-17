@@ -31,25 +31,25 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 11;</code>
+     * <code>uint64 avatar_guid = 7;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 talent_id = 1;</code>
+     * <code>uint32 talent_id = 13;</code>
      * @return The talentId.
      */
     int getTalentId();
 
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 5;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 skill_depot_id = 7;</code>
+     * <code>uint32 skill_depot_id = 8;</code>
      * @return The skillDepotId.
      */
     int getSkillDepotId();
@@ -96,10 +96,10 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.AvatarUnlockTalentNotifyOuterClass.AvatarUnlockTalentNotify.class, emu.grasscutter.net.proto.AvatarUnlockTalentNotifyOuterClass.AvatarUnlockTalentNotify.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 11;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 7;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 11;</code>
+     * <code>uint64 avatar_guid = 7;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
       return avatarGuid_;
     }
 
-    public static final int TALENT_ID_FIELD_NUMBER = 1;
+    public static final int TALENT_ID_FIELD_NUMBER = 13;
     private int talentId_ = 0;
     /**
-     * <code>uint32 talent_id = 1;</code>
+     * <code>uint32 talent_id = 13;</code>
      * @return The talentId.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
       return talentId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int ENTITY_ID_FIELD_NUMBER = 5;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 5;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
       return entityId_;
     }
 
-    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 7;
+    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 8;
     private int skillDepotId_ = 0;
     /**
-     * <code>uint32 skill_depot_id = 7;</code>
+     * <code>uint32 skill_depot_id = 8;</code>
      * @return The skillDepotId.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (talentId_ != 0) {
-        output.writeUInt32(1, talentId_);
-      }
       if (entityId_ != 0) {
-        output.writeUInt32(3, entityId_);
-      }
-      if (skillDepotId_ != 0) {
-        output.writeUInt32(7, skillDepotId_);
+        output.writeUInt32(5, entityId_);
       }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(11, avatarGuid_);
+        output.writeUInt64(7, avatarGuid_);
+      }
+      if (skillDepotId_ != 0) {
+        output.writeUInt32(8, skillDepotId_);
+      }
+      if (talentId_ != 0) {
+        output.writeUInt32(13, talentId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (talentId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, talentId_);
-      }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, entityId_);
-      }
-      if (skillDepotId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, skillDepotId_);
+          .computeUInt32Size(5, entityId_);
       }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(11, avatarGuid_);
+          .computeUInt64Size(7, avatarGuid_);
+      }
+      if (skillDepotId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, skillDepotId_);
+      }
+      if (talentId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, talentId_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 8: {
-                talentId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 24: {
+              case 40: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 40
               case 56: {
-                skillDepotId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 88: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 56
+              case 64: {
+                skillDepotId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
+              case 104: {
+                talentId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 7;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 7;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -539,7 +539,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
 
       private int talentId_ ;
       /**
-       * <code>uint32 talent_id = 1;</code>
+       * <code>uint32 talent_id = 13;</code>
        * @return The talentId.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return talentId_;
       }
       /**
-       * <code>uint32 talent_id = 1;</code>
+       * <code>uint32 talent_id = 13;</code>
        * @param value The talentId to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 talent_id = 1;</code>
+       * <code>uint32 talent_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearTalentId() {
@@ -571,7 +571,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 5;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 5;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -603,7 +603,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
 
       private int skillDepotId_ ;
       /**
-       * <code>uint32 skill_depot_id = 7;</code>
+       * <code>uint32 skill_depot_id = 8;</code>
        * @return The skillDepotId.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return skillDepotId_;
       }
       /**
-       * <code>uint32 skill_depot_id = 7;</code>
+       * <code>uint32 skill_depot_id = 8;</code>
        * @param value The skillDepotId to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 skill_depot_id = 7;</code>
+       * <code>uint32 skill_depot_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearSkillDepotId() {
@@ -699,9 +699,9 @@ public final class AvatarUnlockTalentNotifyOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036AvatarUnlockTalentNotify.proto\"m\n\030Avat" +
-      "arUnlockTalentNotify\022\023\n\013avatar_guid\030\013 \001(" +
-      "\004\022\021\n\ttalent_id\030\001 \001(\r\022\021\n\tentity_id\030\003 \001(\r\022" +
-      "\026\n\016skill_depot_id\030\007 \001(\rB\033\n\031emu.grasscutt" +
+      "arUnlockTalentNotify\022\023\n\013avatar_guid\030\007 \001(" +
+      "\004\022\021\n\ttalent_id\030\r \001(\r\022\021\n\tentity_id\030\005 \001(\r\022" +
+      "\026\n\016skill_depot_id\030\010 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

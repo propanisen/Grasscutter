@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message BDHAKJPIEPA {
-  repeated uint32 NBPIEMDDNDB = 2;
-  uint32 level_id = 6;
-  bool is_open = 1;
-  bool is_finish = 14;
+  repeated uint32 NBPIEMDDNDB = 20000;
+  uint32 level_id = 20001;
+  bool is_open = 20002;
+  bool is_finish = 20003;
 }

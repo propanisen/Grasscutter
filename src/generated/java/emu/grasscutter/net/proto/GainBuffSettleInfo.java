@@ -31,25 +31,25 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 11;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 4;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 difficulty = 14;</code>
+     * <code>uint32 difficulty = 5;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>uint32 score = 12;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     int getScore();
@@ -96,10 +96,10 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.GainBuffSettleInfo._GainBuffSettleInfo.class, emu.grasscutter.net.proto.GainBuffSettleInfo._GainBuffSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 11;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 11;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
       return isNewRecord_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 3;
+    public static final int LEVEL_ID_FIELD_NUMBER = 4;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 4;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
       return levelId_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 14;
+    public static final int DIFFICULTY_FIELD_NUMBER = 5;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 14;</code>
+     * <code>uint32 difficulty = 5;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
       return difficulty_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 12;
+    public static final int SCORE_FIELD_NUMBER = 3;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 12;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(3, levelId_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(11, isNewRecord_);
-      }
       if (score_ != 0) {
-        output.writeUInt32(12, score_);
+        output.writeUInt32(3, score_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(4, levelId_);
       }
       if (difficulty_ != 0) {
-        output.writeUInt32(14, difficulty_);
+        output.writeUInt32(5, difficulty_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(7, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, levelId_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isNewRecord_);
-      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, score_);
+          .computeUInt32Size(3, score_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, levelId_);
       }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, difficulty_);
+          .computeUInt32Size(5, difficulty_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isNewRecord_);
       }
       return size;
     }
@@ -469,25 +469,25 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
                 done = true;
                 break;
               case 24: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 88: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 88
-              case 96: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 96
-              case 112: {
+              } // case 24
+              case 32: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 40: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 40
+              case 56: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 11;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 11;</code>
+       * <code>bool is_new_record = 7;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>bool is_new_record = 11;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -539,7 +539,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 4;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 4;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -571,7 +571,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 14;</code>
+       * <code>uint32 difficulty = 5;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 14;</code>
+       * <code>uint32 difficulty = 5;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 difficulty = 14;</code>
+       * <code>uint32 difficulty = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -603,7 +603,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
 
       private int score_ ;
       /**
-       * <code>uint32 score = 12;</code>
+       * <code>uint32 score = 3;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return score_;
       }
       /**
-       * <code>uint32 score = 12;</code>
+       * <code>uint32 score = 3;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 score = 12;</code>
+       * <code>uint32 score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -699,9 +699,9 @@ public final class GainBuffSettleInfo extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\031_GainBuffSettleInfo.proto\"a\n\023_GainBuff" +
-      "SettleInfo\022\025\n\ris_new_record\030\013 \001(\010\022\020\n\010lev" +
-      "el_id\030\003 \001(\r\022\022\n\ndifficulty\030\016 \001(\r\022\r\n\005score" +
-      "\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "SettleInfo\022\025\n\ris_new_record\030\007 \001(\010\022\020\n\010lev" +
+      "el_id\030\004 \001(\r\022\022\n\ndifficulty\030\005 \001(\r\022\r\n\005score" +
+      "\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

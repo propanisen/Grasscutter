@@ -31,25 +31,25 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 wait_count = 9;</code>
+     * <code>uint32 wait_count = 7;</code>
      * @return The waitCount.
      */
     int getWaitCount();
 
     /**
-     * <code>uint32 compound_id = 1;</code>
+     * <code>uint32 compound_id = 15;</code>
      * @return The compoundId.
      */
     int getCompoundId();
 
     /**
-     * <code>uint32 output_time = 10;</code>
+     * <code>uint32 output_time = 13;</code>
      * @return The outputTime.
      */
     int getOutputTime();
 
     /**
-     * <code>uint32 output_count = 6;</code>
+     * <code>uint32 output_count = 3;</code>
      * @return The outputCount.
      */
     int getOutputCount();
@@ -96,10 +96,10 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder.class);
     }
 
-    public static final int WAIT_COUNT_FIELD_NUMBER = 9;
+    public static final int WAIT_COUNT_FIELD_NUMBER = 7;
     private int waitCount_ = 0;
     /**
-     * <code>uint32 wait_count = 9;</code>
+     * <code>uint32 wait_count = 7;</code>
      * @return The waitCount.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
       return waitCount_;
     }
 
-    public static final int COMPOUND_ID_FIELD_NUMBER = 1;
+    public static final int COMPOUND_ID_FIELD_NUMBER = 15;
     private int compoundId_ = 0;
     /**
-     * <code>uint32 compound_id = 1;</code>
+     * <code>uint32 compound_id = 15;</code>
      * @return The compoundId.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
       return compoundId_;
     }
 
-    public static final int OUTPUT_TIME_FIELD_NUMBER = 10;
+    public static final int OUTPUT_TIME_FIELD_NUMBER = 13;
     private int outputTime_ = 0;
     /**
-     * <code>uint32 output_time = 10;</code>
+     * <code>uint32 output_time = 13;</code>
      * @return The outputTime.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
       return outputTime_;
     }
 
-    public static final int OUTPUT_COUNT_FIELD_NUMBER = 6;
+    public static final int OUTPUT_COUNT_FIELD_NUMBER = 3;
     private int outputCount_ = 0;
     /**
-     * <code>uint32 output_count = 6;</code>
+     * <code>uint32 output_count = 3;</code>
      * @return The outputCount.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (compoundId_ != 0) {
-        output.writeUInt32(1, compoundId_);
-      }
       if (outputCount_ != 0) {
-        output.writeUInt32(6, outputCount_);
+        output.writeUInt32(3, outputCount_);
       }
       if (waitCount_ != 0) {
-        output.writeUInt32(9, waitCount_);
+        output.writeUInt32(7, waitCount_);
       }
       if (outputTime_ != 0) {
-        output.writeUInt32(10, outputTime_);
+        output.writeUInt32(13, outputTime_);
+      }
+      if (compoundId_ != 0) {
+        output.writeUInt32(15, compoundId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (compoundId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, compoundId_);
-      }
       if (outputCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, outputCount_);
+          .computeUInt32Size(3, outputCount_);
       }
       if (waitCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, waitCount_);
+          .computeUInt32Size(7, waitCount_);
       }
       if (outputTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, outputTime_);
+          .computeUInt32Size(13, outputTime_);
+      }
+      if (compoundId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, compoundId_);
       }
       return size;
     }
@@ -467,26 +467,26 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
-                compoundId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 48: {
+              case 24: {
                 outputCount_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 48
-              case 72: {
+              } // case 24
+              case 56: {
                 waitCount_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 80: {
+              } // case 56
+              case 104: {
                 outputTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
+              } // case 104
+              case 120: {
+                compoundId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -506,7 +506,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
 
       private int waitCount_ ;
       /**
-       * <code>uint32 wait_count = 9;</code>
+       * <code>uint32 wait_count = 7;</code>
        * @return The waitCount.
        */
       @java.lang.Override
@@ -514,7 +514,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return waitCount_;
       }
       /**
-       * <code>uint32 wait_count = 9;</code>
+       * <code>uint32 wait_count = 7;</code>
        * @param value The waitCount to set.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 wait_count = 9;</code>
+       * <code>uint32 wait_count = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearWaitCount() {
@@ -538,7 +538,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
 
       private int compoundId_ ;
       /**
-       * <code>uint32 compound_id = 1;</code>
+       * <code>uint32 compound_id = 15;</code>
        * @return The compoundId.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return compoundId_;
       }
       /**
-       * <code>uint32 compound_id = 1;</code>
+       * <code>uint32 compound_id = 15;</code>
        * @param value The compoundId to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 compound_id = 1;</code>
+       * <code>uint32 compound_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCompoundId() {
@@ -570,7 +570,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
 
       private int outputTime_ ;
       /**
-       * <code>uint32 output_time = 10;</code>
+       * <code>uint32 output_time = 13;</code>
        * @return The outputTime.
        */
       @java.lang.Override
@@ -578,7 +578,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return outputTime_;
       }
       /**
-       * <code>uint32 output_time = 10;</code>
+       * <code>uint32 output_time = 13;</code>
        * @param value The outputTime to set.
        * @return This builder for chaining.
        */
@@ -590,7 +590,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 output_time = 10;</code>
+       * <code>uint32 output_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearOutputTime() {
@@ -602,7 +602,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
 
       private int outputCount_ ;
       /**
-       * <code>uint32 output_count = 6;</code>
+       * <code>uint32 output_count = 3;</code>
        * @return The outputCount.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return outputCount_;
       }
       /**
-       * <code>uint32 output_count = 6;</code>
+       * <code>uint32 output_count = 3;</code>
        * @param value The outputCount to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 output_count = 6;</code>
+       * <code>uint32 output_count = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOutputCount() {
@@ -698,9 +698,9 @@ public final class CompoundQueueDataOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027CompoundQueueData.proto\"g\n\021CompoundQue" +
-      "ueData\022\022\n\nwait_count\030\t \001(\r\022\023\n\013compound_i" +
-      "d\030\001 \001(\r\022\023\n\013output_time\030\n \001(\r\022\024\n\014output_c" +
-      "ount\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "ueData\022\022\n\nwait_count\030\007 \001(\r\022\023\n\013compound_i" +
+      "d\030\017 \001(\r\022\023\n\013output_time\030\r \001(\r\022\024\n\014output_c" +
+      "ount\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

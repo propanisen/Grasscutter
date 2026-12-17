@@ -31,7 +31,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 use_time = 7;</code>
+     * <code>uint32 use_time = 8;</code>
      * @return The useTime.
      */
     int getUseTime();
@@ -43,13 +43,13 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 level_id = 15;</code>
+     * <code>uint32 level_id = 9;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 progress = 2;</code>
+     * <code>uint32 progress = 3;</code>
      * @return The progress.
      */
     int getProgress();
@@ -96,10 +96,10 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.Mvm2PveSettleInfo._Mvm2PveSettleInfo.class, emu.grasscutter.net.proto.Mvm2PveSettleInfo._Mvm2PveSettleInfo.Builder.class);
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 7;
+    public static final int USE_TIME_FIELD_NUMBER = 8;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 7;</code>
+     * <code>uint32 use_time = 8;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
       return isNewRecord_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 15;
+    public static final int LEVEL_ID_FIELD_NUMBER = 9;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 15;</code>
+     * <code>uint32 level_id = 9;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
       return levelId_;
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 2;
+    public static final int PROGRESS_FIELD_NUMBER = 3;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 2;</code>
+     * <code>uint32 progress = 3;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -155,16 +155,16 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (progress_ != 0) {
-        output.writeUInt32(2, progress_);
+        output.writeUInt32(3, progress_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(6, isNewRecord_);
       }
       if (useTime_ != 0) {
-        output.writeUInt32(7, useTime_);
+        output.writeUInt32(8, useTime_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(15, levelId_);
+        output.writeUInt32(9, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -172,7 +172,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, progress_);
+          .computeUInt32Size(3, progress_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -180,11 +180,11 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, useTime_);
+          .computeUInt32Size(8, useTime_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, levelId_);
+          .computeUInt32Size(9, levelId_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
                 progress_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 16
+              } // case 24
               case 48: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 48
-              case 56: {
+              case 64: {
                 useTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 120: {
+              } // case 64
+              case 72: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 7;</code>
+       * <code>uint32 use_time = 8;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 7;</code>
+       * <code>uint32 use_time = 8;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 use_time = 7;</code>
+       * <code>uint32 use_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -571,7 +571,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 9;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 9;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -603,7 +603,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 2;</code>
+       * <code>uint32 progress = 3;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
         return progress_;
       }
       /**
-       * <code>uint32 progress = 2;</code>
+       * <code>uint32 progress = 3;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 progress = 2;</code>
+       * <code>uint32 progress = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -699,9 +699,9 @@ public final class Mvm2PveSettleInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_Mvm2PveSettleInfo.proto\"a\n\022_Mvm2PveSe" +
-      "ttleInfo\022\020\n\010use_time\030\007 \001(\r\022\025\n\ris_new_rec" +
-      "ord\030\006 \001(\010\022\020\n\010level_id\030\017 \001(\r\022\020\n\010progress\030" +
-      "\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "ttleInfo\022\020\n\010use_time\030\010 \001(\r\022\025\n\ris_new_rec" +
+      "ord\030\006 \001(\010\022\020\n\010level_id\030\t \001(\r\022\020\n\010progress\030" +
+      "\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

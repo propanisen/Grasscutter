@@ -31,13 +31,13 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 personal_line_id = 14;</code>
+     * <code>uint32 personal_line_id = 20000;</code>
      * @return The personalLineId.
      */
     int getPersonalLineId();
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -84,10 +84,10 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NALBKOPFIFDOuterClass.NALBKOPFIFD.class, emu.grasscutter.net.proto.NALBKOPFIFDOuterClass.NALBKOPFIFD.Builder.class);
     }
 
-    public static final int PERSONAL_LINE_ID_FIELD_NUMBER = 14;
+    public static final int PERSONAL_LINE_ID_FIELD_NUMBER = 20000;
     private int personalLineId_ = 0;
     /**
-     * <code>uint32 personal_line_id = 14;</code>
+     * <code>uint32 personal_line_id = 20000;</code>
      * @return The personalLineId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
       return personalLineId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 20001;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
       if (personalLineId_ != 0) {
-        output.writeUInt32(14, personalLineId_);
+        output.writeUInt32(20000, personalLineId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(20001, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
       if (personalLineId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, personalLineId_);
+          .computeUInt32Size(20000, personalLineId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20001, retcode_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 112: {
+              case 160000: {
                 personalLineId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 160000
+              case 160008: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int personalLineId_ ;
       /**
-       * <code>uint32 personal_line_id = 14;</code>
+       * <code>uint32 personal_line_id = 20000;</code>
        * @return The personalLineId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
         return personalLineId_;
       }
       /**
-       * <code>uint32 personal_line_id = 14;</code>
+       * <code>uint32 personal_line_id = 20000;</code>
        * @param value The personalLineId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 personal_line_id = 14;</code>
+       * <code>uint32 personal_line_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPersonalLineId() {
@@ -458,7 +458,7 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 20001;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -553,9 +553,9 @@ public final class NALBKOPFIFDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NALBKOPFIFD.proto\"8\n\013NALBKOPFIFD\022\030\n\020pe" +
-      "rsonal_line_id\030\016 \001(\r\022\017\n\007retcode\030\003 \001(\005B\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\021NALBKOPFIFD.proto\"<\n\013NALBKOPFIFD\022\032\n\020pe" +
+      "rsonal_line_id\030\240\234\001 \001(\r\022\021\n\007retcode\030\241\234\001 \001(" +
+      "\005B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,37 +31,37 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData> 
         getCondDataListList();
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData getCondDataList(int index);
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     int getCondDataListCount();
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondDataOrBuilder> 
         getCondDataListOrBuilderList();
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondDataOrBuilder getCondDataListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 level_index = 12;</code>
+     * <code>uint32 level_index = 15;</code>
      * @return The levelIndex.
      */
     int getLevelIndex();
 
     /**
-     * <code>uint32 floor_id = 7;</code>
+     * <code>uint32 floor_id = 14;</code>
      * @return The floorId.
      */
     int getFloorId();
@@ -109,18 +109,18 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.TowerLevelStarCondNotifyOuterClass.TowerLevelStarCondNotify.class, emu.grasscutter.net.proto.TowerLevelStarCondNotifyOuterClass.TowerLevelStarCondNotify.Builder.class);
     }
 
-    public static final int COND_DATA_LIST_FIELD_NUMBER = 6;
+    public static final int COND_DATA_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData> condDataList_;
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData> getCondDataListList() {
       return condDataList_;
     }
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondDataOrBuilder> 
@@ -128,21 +128,21 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
       return condDataList_;
     }
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     @java.lang.Override
     public int getCondDataListCount() {
       return condDataList_.size();
     }
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData getCondDataList(int index) {
       return condDataList_.get(index);
     }
     /**
-     * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+     * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondDataOrBuilder getCondDataListOrBuilder(
@@ -150,10 +150,10 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
       return condDataList_.get(index);
     }
 
-    public static final int LEVEL_INDEX_FIELD_NUMBER = 12;
+    public static final int LEVEL_INDEX_FIELD_NUMBER = 15;
     private int levelIndex_ = 0;
     /**
-     * <code>uint32 level_index = 12;</code>
+     * <code>uint32 level_index = 15;</code>
      * @return The levelIndex.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
       return levelIndex_;
     }
 
-    public static final int FLOOR_ID_FIELD_NUMBER = 7;
+    public static final int FLOOR_ID_FIELD_NUMBER = 14;
     private int floorId_ = 0;
     /**
-     * <code>uint32 floor_id = 7;</code>
+     * <code>uint32 floor_id = 14;</code>
      * @return The floorId.
      */
     @java.lang.Override
@@ -187,13 +187,13 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < condDataList_.size(); i++) {
-        output.writeMessage(6, condDataList_.get(i));
+        output.writeMessage(12, condDataList_.get(i));
       }
       if (floorId_ != 0) {
-        output.writeUInt32(7, floorId_);
+        output.writeUInt32(14, floorId_);
       }
       if (levelIndex_ != 0) {
-        output.writeUInt32(12, levelIndex_);
+        output.writeUInt32(15, levelIndex_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -210,11 +210,11 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
           }
       if (floorId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, floorId_);
+          .computeUInt32Size(14, floorId_);
       }
       if (levelIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, levelIndex_);
+          .computeUInt32Size(15, levelIndex_);
       }
       return size;
     }
@@ -527,7 +527,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 98: {
                 emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.parser(),
@@ -539,17 +539,17 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
                   condDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 56: {
+              } // case 98
+              case 112: {
                 floorId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 56
-              case 96: {
+              } // case 112
+              case 120: {
                 levelIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondDataOrBuilder> condDataListBuilder_;
 
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData> getCondDataListList() {
         if (condDataListBuilder_ == null) {
@@ -590,7 +590,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public int getCondDataListCount() {
         if (condDataListBuilder_ == null) {
@@ -600,7 +600,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData getCondDataList(int index) {
         if (condDataListBuilder_ == null) {
@@ -610,7 +610,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder setCondDataList(
           int index, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData value) {
@@ -625,7 +625,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder setCondDataList(
           int index, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder addCondDataList(emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData value) {
         if (condDataListBuilder_ == null) {
@@ -653,7 +653,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder addCondDataList(
           int index, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData value) {
@@ -668,7 +668,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder addCondDataList(
           emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder builderForValue) {
@@ -682,7 +682,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder addCondDataList(
           int index, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder builderForValue) {
@@ -696,7 +696,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder addAllCondDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData> values) {
@@ -711,7 +711,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder clearCondDataList() {
         if (condDataListBuilder_ == null) {
@@ -724,7 +724,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public Builder removeCondDataList(int index) {
         if (condDataListBuilder_ == null) {
@@ -737,14 +737,14 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder getCondDataListBuilder(
           int index) {
         return internalGetCondDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondDataOrBuilder getCondDataListOrBuilder(
           int index) {
@@ -754,7 +754,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondDataOrBuilder> 
            getCondDataListOrBuilderList() {
@@ -765,14 +765,14 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder addCondDataListBuilder() {
         return internalGetCondDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder addCondDataListBuilder(
           int index) {
@@ -780,7 +780,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerLevelStarCondData cond_data_list = 6;</code>
+       * <code>repeated .TowerLevelStarCondData cond_data_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder> 
            getCondDataListBuilderList() {
@@ -803,7 +803,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
 
       private int levelIndex_ ;
       /**
-       * <code>uint32 level_index = 12;</code>
+       * <code>uint32 level_index = 15;</code>
        * @return The levelIndex.
        */
       @java.lang.Override
@@ -811,7 +811,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return levelIndex_;
       }
       /**
-       * <code>uint32 level_index = 12;</code>
+       * <code>uint32 level_index = 15;</code>
        * @param value The levelIndex to set.
        * @return This builder for chaining.
        */
@@ -823,7 +823,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 level_index = 12;</code>
+       * <code>uint32 level_index = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelIndex() {
@@ -835,7 +835,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
 
       private int floorId_ ;
       /**
-       * <code>uint32 floor_id = 7;</code>
+       * <code>uint32 floor_id = 14;</code>
        * @return The floorId.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return floorId_;
       }
       /**
-       * <code>uint32 floor_id = 7;</code>
+       * <code>uint32 floor_id = 14;</code>
        * @param value The floorId to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 floor_id = 7;</code>
+       * <code>uint32 floor_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearFloorId() {
@@ -932,9 +932,9 @@ public final class TowerLevelStarCondNotifyOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036TowerLevelStarCondNotify.proto\032\034TowerL" +
       "evelStarCondData.proto\"r\n\030TowerLevelStar" +
-      "CondNotify\022/\n\016cond_data_list\030\006 \003(\0132\027.Tow" +
-      "erLevelStarCondData\022\023\n\013level_index\030\014 \001(\r" +
-      "\022\020\n\010floor_id\030\007 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "CondNotify\022/\n\016cond_data_list\030\014 \003(\0132\027.Tow" +
+      "erLevelStarCondData\022\023\n\013level_index\030\017 \001(\r" +
+      "\022\020\n\010floor_id\030\016 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

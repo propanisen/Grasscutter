@@ -31,7 +31,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 begin_time = 2;</code>
+     * <code>uint32 begin_time = 14;</code>
      * @return The beginTime.
      */
     int getBeginTime();
@@ -43,7 +43,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
     int getEndTime();
 
     /**
-     * <code>uint32 cycle_idx = 15;</code>
+     * <code>uint32 cycle_idx = 2;</code>
      * @return The cycleIdx.
      */
     int getCycleIdx();
@@ -90,10 +90,10 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.class, emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.Builder.class);
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 2;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 14;
     private int beginTime_ = 0;
     /**
-     * <code>uint32 begin_time = 2;</code>
+     * <code>uint32 begin_time = 14;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
       return endTime_;
     }
 
-    public static final int CYCLE_IDX_FIELD_NUMBER = 15;
+    public static final int CYCLE_IDX_FIELD_NUMBER = 2;
     private int cycleIdx_ = 0;
     /**
-     * <code>uint32 cycle_idx = 15;</code>
+     * <code>uint32 cycle_idx = 2;</code>
      * @return The cycleIdx.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (beginTime_ != 0) {
-        output.writeUInt32(2, beginTime_);
+      if (cycleIdx_ != 0) {
+        output.writeUInt32(2, cycleIdx_);
       }
       if (endTime_ != 0) {
         output.writeUInt32(8, endTime_);
       }
-      if (cycleIdx_ != 0) {
-        output.writeUInt32(15, cycleIdx_);
+      if (beginTime_ != 0) {
+        output.writeUInt32(14, beginTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (beginTime_ != 0) {
+      if (cycleIdx_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, beginTime_);
+          .computeUInt32Size(2, cycleIdx_);
       }
       if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, endTime_);
       }
-      if (cycleIdx_ != 0) {
+      if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, cycleIdx_);
+          .computeUInt32Size(14, beginTime_);
       }
       return size;
     }
@@ -433,8 +433,8 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
                 done = true;
                 break;
               case 16: {
-                beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                cycleIdx_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 16
               case 64: {
@@ -442,11 +442,11 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000002;
                 break;
               } // case 64
-              case 120: {
-                cycleIdx_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 112: {
+                beginTime_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 2;</code>
+       * <code>uint32 begin_time = 14;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 2;</code>
+       * <code>uint32 begin_time = 14;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 begin_time = 2;</code>
+       * <code>uint32 begin_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -530,7 +530,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
 
       private int cycleIdx_ ;
       /**
-       * <code>uint32 cycle_idx = 15;</code>
+       * <code>uint32 cycle_idx = 2;</code>
        * @return The cycleIdx.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
         return cycleIdx_;
       }
       /**
-       * <code>uint32 cycle_idx = 15;</code>
+       * <code>uint32 cycle_idx = 2;</code>
        * @param value The cycleIdx to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 cycle_idx = 15;</code>
+       * <code>uint32 cycle_idx = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCycleIdx() {
@@ -626,8 +626,8 @@ public final class BattlePassCycleOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025BattlePassCycle.proto\"J\n\017BattlePassCyc" +
-      "le\022\022\n\nbegin_time\030\002 \001(\r\022\020\n\010end_time\030\010 \001(\r" +
-      "\022\021\n\tcycle_idx\030\017 \001(\rB\033\n\031emu.grasscutter.n" +
+      "le\022\022\n\nbegin_time\030\016 \001(\r\022\020\n\010end_time\030\010 \001(\r" +
+      "\022\021\n\tcycle_idx\030\002 \001(\rB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

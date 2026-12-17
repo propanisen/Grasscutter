@@ -31,19 +31,19 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 12;</code>
+     * <code>uint32 point_id = 10;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 quest_id = 4;</code>
+     * <code>uint32 quest_id = 9;</code>
      * @return The questId.
      */
     int getQuestId();
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -90,10 +90,10 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.QuestTransmitRspOuterClass.QuestTransmitRsp.class, emu.grasscutter.net.proto.QuestTransmitRspOuterClass.QuestTransmitRsp.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 12;
+    public static final int POINT_ID_FIELD_NUMBER = 10;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 12;</code>
+     * <code>uint32 point_id = 10;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
       return pointId_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 4;
+    public static final int QUEST_ID_FIELD_NUMBER = 9;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 4;</code>
+     * <code>uint32 quest_id = 9;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
       return questId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
       if (questId_ != 0) {
-        output.writeUInt32(4, questId_);
+        output.writeUInt32(9, questId_);
       }
       if (pointId_ != 0) {
-        output.writeUInt32(12, pointId_);
+        output.writeUInt32(10, pointId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, questId_);
+          .computeUInt32Size(9, questId_);
       }
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, pointId_);
+          .computeUInt32Size(10, pointId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 32: {
+              case 72: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 96: {
+              } // case 72
+              case 80: {
                 pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 80
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 12;</code>
+       * <code>uint32 point_id = 10;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 12;</code>
+       * <code>uint32 point_id = 10;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 point_id = 12;</code>
+       * <code>uint32 point_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -498,7 +498,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 4;</code>
+       * <code>uint32 quest_id = 9;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 4;</code>
+       * <code>uint32 quest_id = 9;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 quest_id = 4;</code>
+       * <code>uint32 quest_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -530,7 +530,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -626,8 +626,8 @@ public final class QuestTransmitRspOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026QuestTransmitRsp.proto\"G\n\020QuestTransmi" +
-      "tRsp\022\020\n\010point_id\030\014 \001(\r\022\020\n\010quest_id\030\004 \001(\r" +
-      "\022\017\n\007retcode\030\003 \001(\005B\033\n\031emu.grasscutter.net" +
+      "tRsp\022\020\n\010point_id\030\n \001(\r\022\020\n\010quest_id\030\t \001(\r" +
+      "\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

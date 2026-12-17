@@ -31,17 +31,17 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+     * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
      * @return Whether the bagDetail field is set.
      */
     boolean hasBagDetail();
     /**
-     * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+     * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
      * @return The bagDetail.
      */
     emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD getBagDetail();
     /**
-     * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+     * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
      */
     emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFDOrBuilder getBagDetailOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
-    public static final int _BAG_DETAIL_FIELD_NUMBER = 1;
+    public static final int _BAG_DETAIL_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD BagDetail_;
     /**
-     * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+     * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
      * @return Whether the bagDetail field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+     * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
      * @return The bagDetail.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
       return BagDetail_ == null ? emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD.getDefaultInstance() : BagDetail_;
     }
     /**
-     * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+     * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFDOrBuilder getBagDetailOrBuilder() {
@@ -129,7 +129,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getBagDetail());
+        output.writeMessage(20000, getBagDetail());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getBagDetail());
+          .computeMessageSize(20000, getBagDetail());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 input.readMessage(
                     internalGetBagDetailFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD, emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD.Builder, emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFDOrBuilder> BagDetailBuilder_;
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        * @return Whether the bagDetail field is set.
        */
       public boolean hasBagDetail() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        * @return The bagDetail.
        */
       public emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD getBagDetail() {
@@ -453,7 +453,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        */
       public Builder setBagDetail(emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD value) {
         if (BagDetailBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        */
       public Builder setBagDetail(
           emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        */
       public Builder mergeBagDetail(emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD value) {
         if (BagDetailBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        */
       public Builder clearBagDetail() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        */
       public emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD.Builder getBagDetailBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
         return internalGetBagDetailFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        */
       public emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFDOrBuilder getBagDetailOrBuilder() {
         if (BagDetailBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.AIOAIEIKFFD _bag_detail = 1;</code>
+       * <code>.AIOAIEIKFFD _bag_detail = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD, emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFD.Builder, emu.grasscutter.net.proto.AIOAIEIKFFDOuterClass.AIOAIEIKFFDOrBuilder> 
@@ -616,9 +616,9 @@ public final class StuffBagCompOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022StuffBagComp.proto\032\021AIOAIEIKFFD.proto\"" +
-      "1\n\014StuffBagComp\022!\n\013_bag_detail\030\001 \001(\0132\014.A" +
-      "IOAIEIKFFDB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "3\n\014StuffBagComp\022#\n\013_bag_detail\030\240\234\001 \001(\0132\014" +
+      ".AIOAIEIKFFDB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

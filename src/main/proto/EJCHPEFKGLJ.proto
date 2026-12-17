@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "CPKAFPOGJKN.proto";
 
 message EJCHPEFKGLJ {
-  repeated uint32 NOBECNCCHLA = 10;
-  repeated CPKAFPOGJKN PAEHFGOIMPA = 5;
-  bool AIFBNCGPEDK = 3;
-  uint32 DEIJOHMBMAO = 9;
+  repeated uint32 NOBECNCCHLA = 20000;
+  repeated CPKAFPOGJKN PAEHFGOIMPA = 20001;
+  bool AIFBNCGPEDK = 20002;
+  uint32 DEIJOHMBMAO = 20003;
 }

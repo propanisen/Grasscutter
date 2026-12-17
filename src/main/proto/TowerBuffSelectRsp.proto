@@ -4,6 +4,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message TowerBuffSelectRsp {
-  uint32 tower_buff_id = 12;
-  int32 retcode = 15;
+  uint32 tower_buff_id = 3;
+  int32 retcode = 9;
 }

@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "QuestVarOp.proto";
 
 message QuestUpdateQuestVarReq {
-  repeated QuestVarOp quest_var_op_list = 3;
-  uint32 quest_id = 1;
-  uint32 parent_quest_var_seq = 4;
-  uint32 parent_quest_id = 9;
+  repeated QuestVarOp quest_var_op_list = 5;
+  uint32 quest_id = 3;
+  uint32 parent_quest_var_seq = 13;
+  uint32 parent_quest_id = 1;
 }

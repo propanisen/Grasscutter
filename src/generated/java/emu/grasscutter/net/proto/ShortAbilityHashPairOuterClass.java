@@ -37,7 +37,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
     int getAbilityNameHash();
 
     /**
-     * <code>sfixed32 ability_config_hash = 13;</code>
+     * <code>sfixed32 ability_config_hash = 5;</code>
      * @return The abilityConfigHash.
      */
     int getAbilityConfigHash();
@@ -95,10 +95,10 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       return abilityNameHash_;
     }
 
-    public static final int ABILITY_CONFIG_HASH_FIELD_NUMBER = 13;
+    public static final int ABILITY_CONFIG_HASH_FIELD_NUMBER = 5;
     private int abilityConfigHash_ = 0;
     /**
-     * <code>sfixed32 ability_config_hash = 13;</code>
+     * <code>sfixed32 ability_config_hash = 5;</code>
      * @return The abilityConfigHash.
      */
     @java.lang.Override
@@ -121,7 +121,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (abilityConfigHash_ != 0) {
-        output.writeSFixed32(13, abilityConfigHash_);
+        output.writeSFixed32(5, abilityConfigHash_);
       }
       if (abilityNameHash_ != 0) {
         output.writeSFixed32(15, abilityNameHash_);
@@ -132,7 +132,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (abilityConfigHash_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeSFixed32Size(13, abilityConfigHash_);
+          .computeSFixed32Size(5, abilityConfigHash_);
       }
       if (abilityNameHash_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -397,11 +397,11 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 109: {
+              case 45: {
                 abilityConfigHash_ = input.readSFixed32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 109
+              } // case 45
               case 125: {
                 abilityNameHash_ = input.readSFixed32();
                 bitField0_ |= 0x00000001;
@@ -458,7 +458,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
 
       private int abilityConfigHash_ ;
       /**
-       * <code>sfixed32 ability_config_hash = 13;</code>
+       * <code>sfixed32 ability_config_hash = 5;</code>
        * @return The abilityConfigHash.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
         return abilityConfigHash_;
       }
       /**
-       * <code>sfixed32 ability_config_hash = 13;</code>
+       * <code>sfixed32 ability_config_hash = 5;</code>
        * @param value The abilityConfigHash to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>sfixed32 ability_config_hash = 13;</code>
+       * <code>sfixed32 ability_config_hash = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAbilityConfigHash() {
@@ -555,7 +555,7 @@ public final class ShortAbilityHashPairOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032ShortAbilityHashPair.proto\"N\n\024ShortAbi" +
       "lityHashPair\022\031\n\021ability_name_hash\030\017 \001(\017\022" +
-      "\033\n\023ability_config_hash\030\r \001(\017B\033\n\031emu.gras" +
+      "\033\n\023ability_config_hash\030\005 \001(\017B\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

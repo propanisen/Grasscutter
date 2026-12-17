@@ -31,41 +31,41 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+     * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
      * @return A list containing the lAGLGAGKCOM.
      */
     java.util.List<java.lang.Integer> getLAGLGAGKCOMList();
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+     * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
      * @return The count of lAGLGAGKCOM.
      */
     int getLAGLGAGKCOMCount();
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+     * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
      * @param index The index of the element to return.
      * @return The lAGLGAGKCOM at the given index.
      */
     int getLAGLGAGKCOM(int index);
 
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 GEALCGCOBII = 20001;</code>
      * @return A list containing the gEALCGCOBII.
      */
     java.util.List<java.lang.Integer> getGEALCGCOBIIList();
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 GEALCGCOBII = 20001;</code>
      * @return The count of gEALCGCOBII.
      */
     int getGEALCGCOBIICount();
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 GEALCGCOBII = 20001;</code>
      * @param index The index of the element to return.
      * @return The gEALCGCOBII at the given index.
      */
     int getGEALCGCOBII(int index);
 
     /**
-     * <code>uint32 KNFDKPPMJKB = 1;</code>
+     * <code>uint32 KNFDKPPMJKB = 20002;</code>
      * @return The kNFDKPPMJKB.
      */
     int getKNFDKPPMJKB();
@@ -114,12 +114,12 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.class, emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.Builder.class);
     }
 
-    public static final int LAGLGAGKCOM_FIELD_NUMBER = 3;
+    public static final int LAGLGAGKCOM_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lAGLGAGKCOM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+     * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
      * @return A list containing the lAGLGAGKCOM.
      */
     @java.lang.Override
@@ -128,14 +128,14 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       return lAGLGAGKCOM_;
     }
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+     * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
      * @return The count of lAGLGAGKCOM.
      */
     public int getLAGLGAGKCOMCount() {
       return lAGLGAGKCOM_.size();
     }
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+     * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
      * @param index The index of the element to return.
      * @return The lAGLGAGKCOM at the given index.
      */
@@ -144,12 +144,12 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
     }
     private int lAGLGAGKCOMMemoizedSerializedSize = -1;
 
-    public static final int GEALCGCOBII_FIELD_NUMBER = 2;
+    public static final int GEALCGCOBII_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList gEALCGCOBII_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 GEALCGCOBII = 20001;</code>
      * @return A list containing the gEALCGCOBII.
      */
     @java.lang.Override
@@ -158,14 +158,14 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       return gEALCGCOBII_;
     }
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 GEALCGCOBII = 20001;</code>
      * @return The count of gEALCGCOBII.
      */
     public int getGEALCGCOBIICount() {
       return gEALCGCOBII_.size();
     }
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 GEALCGCOBII = 20001;</code>
      * @param index The index of the element to return.
      * @return The gEALCGCOBII at the given index.
      */
@@ -174,10 +174,10 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
     }
     private int gEALCGCOBIIMemoizedSerializedSize = -1;
 
-    public static final int KNFDKPPMJKB_FIELD_NUMBER = 1;
+    public static final int KNFDKPPMJKB_FIELD_NUMBER = 20002;
     private int kNFDKPPMJKB_ = 0;
     /**
-     * <code>uint32 KNFDKPPMJKB = 1;</code>
+     * <code>uint32 KNFDKPPMJKB = 20002;</code>
      * @return The kNFDKPPMJKB.
      */
     @java.lang.Override
@@ -200,30 +200,40 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (kNFDKPPMJKB_ != 0) {
-        output.writeUInt32(1, kNFDKPPMJKB_);
-      }
-      if (getGEALCGCOBIIList().size() > 0) {
-        output.writeUInt32NoTag(18);
-        output.writeUInt32NoTag(gEALCGCOBIIMemoizedSerializedSize);
-      }
-      for (int i = 0; i < gEALCGCOBII_.size(); i++) {
-        output.writeUInt32NoTag(gEALCGCOBII_.getInt(i));
-      }
       if (getLAGLGAGKCOMList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(lAGLGAGKCOMMemoizedSerializedSize);
       }
       for (int i = 0; i < lAGLGAGKCOM_.size(); i++) {
         output.writeUInt32NoTag(lAGLGAGKCOM_.getInt(i));
       }
+      if (getGEALCGCOBIIList().size() > 0) {
+        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(gEALCGCOBIIMemoizedSerializedSize);
+      }
+      for (int i = 0; i < gEALCGCOBII_.size(); i++) {
+        output.writeUInt32NoTag(gEALCGCOBII_.getInt(i));
+      }
+      if (kNFDKPPMJKB_ != 0) {
+        output.writeUInt32(20002, kNFDKPPMJKB_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kNFDKPPMJKB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, kNFDKPPMJKB_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < lAGLGAGKCOM_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(lAGLGAGKCOM_.getInt(i));
+        }
+        size += dataSize;
+        if (!getLAGLGAGKCOMList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        lAGLGAGKCOMMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -233,25 +243,15 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         }
         size += dataSize;
         if (!getGEALCGCOBIIList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         gEALCGCOBIIMemoizedSerializedSize = dataSize;
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < lAGLGAGKCOM_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lAGLGAGKCOM_.getInt(i));
-        }
-        size += dataSize;
-        if (!getLAGLGAGKCOMList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        lAGLGAGKCOMMemoizedSerializedSize = dataSize;
+      if (kNFDKPPMJKB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, kNFDKPPMJKB_);
       }
       return size;
     }
@@ -545,34 +545,13 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 8: {
-                kNFDKPPMJKB_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 16: {
-                int v = input.readUInt32();
-                ensureGEALCGCOBIIIsMutable();
-                gEALCGCOBII_.addInt(v);
-                break;
-              } // case 16
-              case 18: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureGEALCGCOBIIIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  gEALCGCOBII_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 18
-              case 24: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureLAGLGAGKCOMIsMutable();
                 lAGLGAGKCOM_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLAGLGAGKCOMIsMutable();
@@ -581,7 +560,28 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureGEALCGCOBIIIsMutable();
+                gEALCGCOBII_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureGEALCGCOBIIIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  gEALCGCOBII_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                kNFDKPPMJKB_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -607,7 +607,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+       * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
        * @return A list containing the lAGLGAGKCOM.
        */
       public java.util.List<java.lang.Integer>
@@ -616,14 +616,14 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return lAGLGAGKCOM_;
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+       * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
        * @return The count of lAGLGAGKCOM.
        */
       public int getLAGLGAGKCOMCount() {
         return lAGLGAGKCOM_.size();
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+       * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
        * @param index The index of the element to return.
        * @return The lAGLGAGKCOM at the given index.
        */
@@ -631,7 +631,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return lAGLGAGKCOM_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+       * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
        * @param index The index to set the value at.
        * @param value The lAGLGAGKCOM to set.
        * @return This builder for chaining.
@@ -646,7 +646,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+       * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
        * @param value The lAGLGAGKCOM to add.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+       * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
        * @param values The lAGLGAGKCOM to add.
        * @return This builder for chaining.
        */
@@ -673,7 +673,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+       * <code>repeated uint32 LAGLGAGKCOM = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLAGLGAGKCOM() {
@@ -691,7 +691,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 GEALCGCOBII = 20001;</code>
        * @return A list containing the gEALCGCOBII.
        */
       public java.util.List<java.lang.Integer>
@@ -700,14 +700,14 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return gEALCGCOBII_;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 GEALCGCOBII = 20001;</code>
        * @return The count of gEALCGCOBII.
        */
       public int getGEALCGCOBIICount() {
         return gEALCGCOBII_.size();
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 GEALCGCOBII = 20001;</code>
        * @param index The index of the element to return.
        * @return The gEALCGCOBII at the given index.
        */
@@ -715,7 +715,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return gEALCGCOBII_.getInt(index);
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 GEALCGCOBII = 20001;</code>
        * @param index The index to set the value at.
        * @param value The gEALCGCOBII to set.
        * @return This builder for chaining.
@@ -730,7 +730,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 GEALCGCOBII = 20001;</code>
        * @param value The gEALCGCOBII to add.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 GEALCGCOBII = 20001;</code>
        * @param values The gEALCGCOBII to add.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 GEALCGCOBII = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearGEALCGCOBII() {
@@ -769,7 +769,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
 
       private int kNFDKPPMJKB_ ;
       /**
-       * <code>uint32 KNFDKPPMJKB = 1;</code>
+       * <code>uint32 KNFDKPPMJKB = 20002;</code>
        * @return The kNFDKPPMJKB.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return kNFDKPPMJKB_;
       }
       /**
-       * <code>uint32 KNFDKPPMJKB = 1;</code>
+       * <code>uint32 KNFDKPPMJKB = 20002;</code>
        * @param value The kNFDKPPMJKB to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 KNFDKPPMJKB = 1;</code>
+       * <code>uint32 KNFDKPPMJKB = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearKNFDKPPMJKB() {
@@ -864,10 +864,10 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020EnmityComp.proto\"K\n\nEnmityComp\022\023\n\013LAGL" +
-      "GAGKCOM\030\003 \003(\r\022\023\n\013GEALCGCOBII\030\002 \003(\r\022\023\n\013KN" +
-      "FDKPPMJKB\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\020EnmityComp.proto\"Q\n\nEnmityComp\022\025\n\013LAGL" +
+      "GAGKCOM\030\240\234\001 \003(\r\022\025\n\013GEALCGCOBII\030\241\234\001 \003(\r\022\025" +
+      "\n\013KNFDKPPMJKB\030\242\234\001 \001(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

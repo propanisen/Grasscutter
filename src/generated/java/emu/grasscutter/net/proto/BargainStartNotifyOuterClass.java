@@ -31,22 +31,22 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BargainSnapshot snapshot = 15;</code>
+     * <code>.BargainSnapshot snapshot = 12;</code>
      * @return Whether the snapshot field is set.
      */
     boolean hasSnapshot();
     /**
-     * <code>.BargainSnapshot snapshot = 15;</code>
+     * <code>.BargainSnapshot snapshot = 12;</code>
      * @return The snapshot.
      */
     emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot getSnapshot();
     /**
-     * <code>.BargainSnapshot snapshot = 15;</code>
+     * <code>.BargainSnapshot snapshot = 12;</code>
      */
     emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder getSnapshotOrBuilder();
 
     /**
-     * <code>uint32 bargain_id = 11;</code>
+     * <code>uint32 bargain_id = 10;</code>
      * @return The bargainId.
      */
     int getBargainId();
@@ -94,10 +94,10 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int SNAPSHOT_FIELD_NUMBER = 15;
+    public static final int SNAPSHOT_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot snapshot_;
     /**
-     * <code>.BargainSnapshot snapshot = 15;</code>
+     * <code>.BargainSnapshot snapshot = 12;</code>
      * @return Whether the snapshot field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BargainSnapshot snapshot = 15;</code>
+     * <code>.BargainSnapshot snapshot = 12;</code>
      * @return The snapshot.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
       return snapshot_ == null ? emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.getDefaultInstance() : snapshot_;
     }
     /**
-     * <code>.BargainSnapshot snapshot = 15;</code>
+     * <code>.BargainSnapshot snapshot = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder getSnapshotOrBuilder() {
       return snapshot_ == null ? emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.getDefaultInstance() : snapshot_;
     }
 
-    public static final int BARGAIN_ID_FIELD_NUMBER = 11;
+    public static final int BARGAIN_ID_FIELD_NUMBER = 10;
     private int bargainId_ = 0;
     /**
-     * <code>uint32 bargain_id = 11;</code>
+     * <code>uint32 bargain_id = 10;</code>
      * @return The bargainId.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (bargainId_ != 0) {
-        output.writeUInt32(11, bargainId_);
+        output.writeUInt32(10, bargainId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getSnapshot());
+        output.writeMessage(12, getSnapshot());
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (bargainId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, bargainId_);
+          .computeUInt32Size(10, bargainId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getSnapshot());
+          .computeMessageSize(12, getSnapshot());
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 80: {
                 bargainId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 122: {
+              } // case 80
+              case 98: {
                 input.readMessage(
                     internalGetSnapshotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder> snapshotBuilder_;
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        * @return Whether the snapshot field is set.
        */
       public boolean hasSnapshot() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        * @return The snapshot.
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot getSnapshot() {
@@ -493,7 +493,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        */
       public Builder setSnapshot(emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot value) {
         if (snapshotBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        */
       public Builder setSnapshot(
           emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        */
       public Builder mergeSnapshot(emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot value) {
         if (snapshotBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        */
       public Builder clearSnapshot() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder getSnapshotBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         return internalGetSnapshotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder getSnapshotOrBuilder() {
         if (snapshotBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.BargainSnapshot snapshot = 15;</code>
+       * <code>.BargainSnapshot snapshot = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder> 
@@ -592,7 +592,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
 
       private int bargainId_ ;
       /**
-       * <code>uint32 bargain_id = 11;</code>
+       * <code>uint32 bargain_id = 10;</code>
        * @return The bargainId.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         return bargainId_;
       }
       /**
-       * <code>uint32 bargain_id = 11;</code>
+       * <code>uint32 bargain_id = 10;</code>
        * @param value The bargainId to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 bargain_id = 11;</code>
+       * <code>uint32 bargain_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearBargainId() {
@@ -689,8 +689,8 @@ public final class BargainStartNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030BargainStartNotify.proto\032\025BargainSnaps" +
       "hot.proto\"L\n\022BargainStartNotify\022\"\n\010snaps" +
-      "hot\030\017 \001(\0132\020.BargainSnapshot\022\022\n\nbargain_i" +
-      "d\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "hot\030\014 \001(\0132\020.BargainSnapshot\022\022\n\nbargain_i" +
+      "d\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

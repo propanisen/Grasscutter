@@ -6,6 +6,6 @@ import "EvtBeingHitInfo.proto";
 import "ForwardType.proto";
 
 message EvtBeingHitNotify {
-  EvtBeingHitInfo being_hit_info = 11;
-  ForwardType forward_type = 1;
+  EvtBeingHitInfo being_hit_info = 15;
+  ForwardType forward_type = 10;
 }

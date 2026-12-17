@@ -87,43 +87,43 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
     int getTagList(int index);
 
     /**
-     * <code>uint32 KMDOFBPMGAI = 1;</code>
+     * <code>uint32 KMDOFBPMGAI = 20000;</code>
      * @return The kMDOFBPMGAI.
      */
     int getKMDOFBPMGAI();
 
     /**
-     * <code>uint32 HLIDFAKINPM = 52;</code>
+     * <code>uint32 HLIDFAKINPM = 20001;</code>
      * @return The hLIDFAKINPM.
      */
     int getHLIDFAKINPM();
 
     /**
-     * <code>bool CAPPGAIMNAK = 9;</code>
+     * <code>bool CAPPGAIMNAK = 20002;</code>
      * @return The cAPPGAIMNAK.
      */
     boolean getCAPPGAIMNAK();
 
     /**
-     * <code>bool BONCEEINDDC = 5;</code>
+     * <code>bool BONCEEINDDC = 20003;</code>
      * @return The bONCEEINDDC.
      */
     boolean getBONCEEINDDC();
 
     /**
-     * <code>bool DJPJAFGGKCJ = 6;</code>
+     * <code>bool DJPJAFGGKCJ = 20004;</code>
      * @return The dJPJAFGGKCJ.
      */
     boolean getDJPJAFGGKCJ();
 
     /**
-     * <code>uint32 DENOPMIGEAB = 7;</code>
+     * <code>uint32 DENOPMIGEAB = 20005;</code>
      * @return The dENOPMIGEAB.
      */
     int getDENOPMIGEAB();
 
     /**
-     * <code>uint32 OFHNEBEIGLF = 8;</code>
+     * <code>uint32 OFHNEBEIGLF = 20006;</code>
      * @return The oFHNEBEIGLF.
      */
     int getOFHNEBEIGLF();
@@ -390,10 +390,10 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int tagListMemoizedSerializedSize = -1;
 
-    public static final int KMDOFBPMGAI_FIELD_NUMBER = 1;
+    public static final int KMDOFBPMGAI_FIELD_NUMBER = 20000;
     private int kMDOFBPMGAI_ = 0;
     /**
-     * <code>uint32 KMDOFBPMGAI = 1;</code>
+     * <code>uint32 KMDOFBPMGAI = 20000;</code>
      * @return The kMDOFBPMGAI.
      */
     @java.lang.Override
@@ -401,10 +401,10 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       return kMDOFBPMGAI_;
     }
 
-    public static final int HLIDFAKINPM_FIELD_NUMBER = 52;
+    public static final int HLIDFAKINPM_FIELD_NUMBER = 20001;
     private int hLIDFAKINPM_ = 0;
     /**
-     * <code>uint32 HLIDFAKINPM = 52;</code>
+     * <code>uint32 HLIDFAKINPM = 20001;</code>
      * @return The hLIDFAKINPM.
      */
     @java.lang.Override
@@ -412,10 +412,10 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       return hLIDFAKINPM_;
     }
 
-    public static final int CAPPGAIMNAK_FIELD_NUMBER = 9;
+    public static final int CAPPGAIMNAK_FIELD_NUMBER = 20002;
     private boolean cAPPGAIMNAK_ = false;
     /**
-     * <code>bool CAPPGAIMNAK = 9;</code>
+     * <code>bool CAPPGAIMNAK = 20002;</code>
      * @return The cAPPGAIMNAK.
      */
     @java.lang.Override
@@ -423,10 +423,10 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       return cAPPGAIMNAK_;
     }
 
-    public static final int BONCEEINDDC_FIELD_NUMBER = 5;
+    public static final int BONCEEINDDC_FIELD_NUMBER = 20003;
     private boolean bONCEEINDDC_ = false;
     /**
-     * <code>bool BONCEEINDDC = 5;</code>
+     * <code>bool BONCEEINDDC = 20003;</code>
      * @return The bONCEEINDDC.
      */
     @java.lang.Override
@@ -434,10 +434,10 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       return bONCEEINDDC_;
     }
 
-    public static final int DJPJAFGGKCJ_FIELD_NUMBER = 6;
+    public static final int DJPJAFGGKCJ_FIELD_NUMBER = 20004;
     private boolean dJPJAFGGKCJ_ = false;
     /**
-     * <code>bool DJPJAFGGKCJ = 6;</code>
+     * <code>bool DJPJAFGGKCJ = 20004;</code>
      * @return The dJPJAFGGKCJ.
      */
     @java.lang.Override
@@ -445,10 +445,10 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       return dJPJAFGGKCJ_;
     }
 
-    public static final int DENOPMIGEAB_FIELD_NUMBER = 7;
+    public static final int DENOPMIGEAB_FIELD_NUMBER = 20005;
     private int dENOPMIGEAB_ = 0;
     /**
-     * <code>uint32 DENOPMIGEAB = 7;</code>
+     * <code>uint32 DENOPMIGEAB = 20005;</code>
      * @return The dENOPMIGEAB.
      */
     @java.lang.Override
@@ -456,10 +456,10 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       return dENOPMIGEAB_;
     }
 
-    public static final int OFHNEBEIGLF_FIELD_NUMBER = 8;
+    public static final int OFHNEBEIGLF_FIELD_NUMBER = 20006;
     private int oFHNEBEIGLF_ = 0;
     /**
-     * <code>uint32 OFHNEBEIGLF = 8;</code>
+     * <code>uint32 OFHNEBEIGLF = 20006;</code>
      * @return The oFHNEBEIGLF.
      */
     @java.lang.Override
@@ -624,29 +624,11 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (kMDOFBPMGAI_ != 0) {
-        output.writeUInt32(1, kMDOFBPMGAI_);
-      }
       if (eCGKMJFGPMB_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
         output.writeEnum(2, eCGKMJFGPMB_);
       }
       for (int i = 0; i < gAFGFGOBJPF_.size(); i++) {
         output.writeMessage(3, gAFGFGOBJPF_.get(i));
-      }
-      if (bONCEEINDDC_ != false) {
-        output.writeBool(5, bONCEEINDDC_);
-      }
-      if (dJPJAFGGKCJ_ != false) {
-        output.writeBool(6, dJPJAFGGKCJ_);
-      }
-      if (dENOPMIGEAB_ != 0) {
-        output.writeUInt32(7, dENOPMIGEAB_);
-      }
-      if (oFHNEBEIGLF_ != 0) {
-        output.writeUInt32(8, oFHNEBEIGLF_);
-      }
-      if (cAPPGAIMNAK_ != false) {
-        output.writeBool(9, cAPPGAIMNAK_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(10, getPKFPJPEIJKL());
@@ -670,17 +652,31 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       for (int i = 0; i < tagList_.size(); i++) {
         output.writeInt32NoTag(tagList_.getInt(i));
       }
+      if (kMDOFBPMGAI_ != 0) {
+        output.writeUInt32(20000, kMDOFBPMGAI_);
+      }
       if (hLIDFAKINPM_ != 0) {
-        output.writeUInt32(52, hLIDFAKINPM_);
+        output.writeUInt32(20001, hLIDFAKINPM_);
+      }
+      if (cAPPGAIMNAK_ != false) {
+        output.writeBool(20002, cAPPGAIMNAK_);
+      }
+      if (bONCEEINDDC_ != false) {
+        output.writeBool(20003, bONCEEINDDC_);
+      }
+      if (dJPJAFGGKCJ_ != false) {
+        output.writeBool(20004, dJPJAFGGKCJ_);
+      }
+      if (dENOPMIGEAB_ != 0) {
+        output.writeUInt32(20005, dENOPMIGEAB_);
+      }
+      if (oFHNEBEIGLF_ != 0) {
+        output.writeUInt32(20006, oFHNEBEIGLF_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kMDOFBPMGAI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, kMDOFBPMGAI_);
-      }
       if (eCGKMJFGPMB_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, eCGKMJFGPMB_);
@@ -694,26 +690,6 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
-      if (bONCEEINDDC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, bONCEEINDDC_);
-      }
-      if (dJPJAFGGKCJ_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, dJPJAFGGKCJ_);
-      }
-      if (dENOPMIGEAB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, dENOPMIGEAB_);
-      }
-      if (oFHNEBEIGLF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, oFHNEBEIGLF_);
-      }
-      if (cAPPGAIMNAK_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, cAPPGAIMNAK_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(10, getPKFPJPEIJKL());
@@ -748,9 +724,33 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         }
         tagListMemoizedSerializedSize = dataSize;
       }
+      if (kMDOFBPMGAI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, kMDOFBPMGAI_);
+      }
       if (hLIDFAKINPM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(52, hLIDFAKINPM_);
+          .computeUInt32Size(20001, hLIDFAKINPM_);
+      }
+      if (cAPPGAIMNAK_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, cAPPGAIMNAK_);
+      }
+      if (bONCEEINDDC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, bONCEEINDDC_);
+      }
+      if (dJPJAFGGKCJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, dJPJAFGGKCJ_);
+      }
+      if (dENOPMIGEAB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, dENOPMIGEAB_);
+      }
+      if (oFHNEBEIGLF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20006, oFHNEBEIGLF_);
       }
       return size;
     }
@@ -1283,11 +1283,6 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                kMDOFBPMGAI_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
               case 16: {
                 eCGKMJFGPMB_ = input.readEnum();
                 bitField0_ |= 0x00000400;
@@ -1306,31 +1301,6 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 26
-              case 40: {
-                bONCEEINDDC_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 40
-              case 48: {
-                dJPJAFGGKCJ_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 48
-              case 56: {
-                dENOPMIGEAB_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 56
-              case 64: {
-                oFHNEBEIGLF_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 64
-              case 72: {
-                cAPPGAIMNAK_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 72
               case 82: {
                 input.readMessage(
                     internalGetPKFPJPEIJKLFieldBuilder().getBuilder(),
@@ -1382,11 +1352,41 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
                 input.popLimit(limit);
                 break;
               } // case 410
-              case 416: {
+              case 160000: {
+                kMDOFBPMGAI_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160000
+              case 160008: {
                 hLIDFAKINPM_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 416
+              } // case 160008
+              case 160016: {
+                cAPPGAIMNAK_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160016
+              case 160024: {
+                bONCEEINDDC_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160024
+              case 160032: {
+                dJPJAFGGKCJ_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160032
+              case 160040: {
+                dENOPMIGEAB_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160040
+              case 160048: {
+                oFHNEBEIGLF_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 160048
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1858,7 +1858,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kMDOFBPMGAI_ ;
       /**
-       * <code>uint32 KMDOFBPMGAI = 1;</code>
+       * <code>uint32 KMDOFBPMGAI = 20000;</code>
        * @return The kMDOFBPMGAI.
        */
       @java.lang.Override
@@ -1866,7 +1866,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return kMDOFBPMGAI_;
       }
       /**
-       * <code>uint32 KMDOFBPMGAI = 1;</code>
+       * <code>uint32 KMDOFBPMGAI = 20000;</code>
        * @param value The kMDOFBPMGAI to set.
        * @return This builder for chaining.
        */
@@ -1878,7 +1878,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 KMDOFBPMGAI = 1;</code>
+       * <code>uint32 KMDOFBPMGAI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKMDOFBPMGAI() {
@@ -1890,7 +1890,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hLIDFAKINPM_ ;
       /**
-       * <code>uint32 HLIDFAKINPM = 52;</code>
+       * <code>uint32 HLIDFAKINPM = 20001;</code>
        * @return The hLIDFAKINPM.
        */
       @java.lang.Override
@@ -1898,7 +1898,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return hLIDFAKINPM_;
       }
       /**
-       * <code>uint32 HLIDFAKINPM = 52;</code>
+       * <code>uint32 HLIDFAKINPM = 20001;</code>
        * @param value The hLIDFAKINPM to set.
        * @return This builder for chaining.
        */
@@ -1910,7 +1910,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HLIDFAKINPM = 52;</code>
+       * <code>uint32 HLIDFAKINPM = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearHLIDFAKINPM() {
@@ -1922,7 +1922,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean cAPPGAIMNAK_ ;
       /**
-       * <code>bool CAPPGAIMNAK = 9;</code>
+       * <code>bool CAPPGAIMNAK = 20002;</code>
        * @return The cAPPGAIMNAK.
        */
       @java.lang.Override
@@ -1930,7 +1930,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return cAPPGAIMNAK_;
       }
       /**
-       * <code>bool CAPPGAIMNAK = 9;</code>
+       * <code>bool CAPPGAIMNAK = 20002;</code>
        * @param value The cAPPGAIMNAK to set.
        * @return This builder for chaining.
        */
@@ -1942,7 +1942,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool CAPPGAIMNAK = 9;</code>
+       * <code>bool CAPPGAIMNAK = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearCAPPGAIMNAK() {
@@ -1954,7 +1954,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean bONCEEINDDC_ ;
       /**
-       * <code>bool BONCEEINDDC = 5;</code>
+       * <code>bool BONCEEINDDC = 20003;</code>
        * @return The bONCEEINDDC.
        */
       @java.lang.Override
@@ -1962,7 +1962,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return bONCEEINDDC_;
       }
       /**
-       * <code>bool BONCEEINDDC = 5;</code>
+       * <code>bool BONCEEINDDC = 20003;</code>
        * @param value The bONCEEINDDC to set.
        * @return This builder for chaining.
        */
@@ -1974,7 +1974,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool BONCEEINDDC = 5;</code>
+       * <code>bool BONCEEINDDC = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearBONCEEINDDC() {
@@ -1986,7 +1986,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean dJPJAFGGKCJ_ ;
       /**
-       * <code>bool DJPJAFGGKCJ = 6;</code>
+       * <code>bool DJPJAFGGKCJ = 20004;</code>
        * @return The dJPJAFGGKCJ.
        */
       @java.lang.Override
@@ -1994,7 +1994,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return dJPJAFGGKCJ_;
       }
       /**
-       * <code>bool DJPJAFGGKCJ = 6;</code>
+       * <code>bool DJPJAFGGKCJ = 20004;</code>
        * @param value The dJPJAFGGKCJ to set.
        * @return This builder for chaining.
        */
@@ -2006,7 +2006,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool DJPJAFGGKCJ = 6;</code>
+       * <code>bool DJPJAFGGKCJ = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearDJPJAFGGKCJ() {
@@ -2018,7 +2018,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dENOPMIGEAB_ ;
       /**
-       * <code>uint32 DENOPMIGEAB = 7;</code>
+       * <code>uint32 DENOPMIGEAB = 20005;</code>
        * @return The dENOPMIGEAB.
        */
       @java.lang.Override
@@ -2026,7 +2026,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return dENOPMIGEAB_;
       }
       /**
-       * <code>uint32 DENOPMIGEAB = 7;</code>
+       * <code>uint32 DENOPMIGEAB = 20005;</code>
        * @param value The dENOPMIGEAB to set.
        * @return This builder for chaining.
        */
@@ -2038,7 +2038,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DENOPMIGEAB = 7;</code>
+       * <code>uint32 DENOPMIGEAB = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearDENOPMIGEAB() {
@@ -2050,7 +2050,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int oFHNEBEIGLF_ ;
       /**
-       * <code>uint32 OFHNEBEIGLF = 8;</code>
+       * <code>uint32 OFHNEBEIGLF = 20006;</code>
        * @return The oFHNEBEIGLF.
        */
       @java.lang.Override
@@ -2058,7 +2058,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return oFHNEBEIGLF_;
       }
       /**
-       * <code>uint32 OFHNEBEIGLF = 8;</code>
+       * <code>uint32 OFHNEBEIGLF = 20006;</code>
        * @param value The oFHNEBEIGLF to set.
        * @return This builder for chaining.
        */
@@ -2070,7 +2070,7 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 OFHNEBEIGLF = 8;</code>
+       * <code>uint32 OFHNEBEIGLF = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearOFHNEBEIGLF() {
@@ -2760,20 +2760,20 @@ public final class ILFPMCGGMOAOuterClass extends com.google.protobuf.GeneratedFi
       "\n\021ILFPMCGGMOA.proto\032\021CEAFBJOBFJE.proto\032\021" +
       "JEOKDCIGCFP.proto\032\021KEGLGHJKEGP.proto\032\021_A" +
       "vatarBase.proto\032\021_GadgetBase.proto\032\022_Mon" +
-      "sterBase.proto\032\021_PlayerBase.proto\"\300\003\n\013IL" +
+      "sterBase.proto\032\021_PlayerBase.proto\"\316\003\n\013IL" +
       "FPMCGGMOA\022!\n\013GAFGFGOBJPF\030\003 \003(\0132\014.KEGLGHJ" +
       "KEGP\022!\n\013PKFPJPEIJKL\030\n \001(\0132\014.CEAFBJOBFJE\022" +
-      "\020\n\010tag_list\0303 \003(\005\022\023\n\013KMDOFBPMGAI\030\001 \001(\r\022\023" +
-      "\n\013HLIDFAKINPM\0304 \001(\r\022\023\n\013CAPPGAIMNAK\030\t \001(\010" +
-      "\022\023\n\013BONCEEINDDC\030\005 \001(\010\022\023\n\013DJPJAFGGKCJ\030\006 \001" +
-      "(\010\022\023\n\013DENOPMIGEAB\030\007 \001(\r\022\023\n\013OFHNEBEIGLF\030\010" +
-      " \001(\r\022!\n\013ECGKMJFGPMB\030\002 \001(\0162\014.JEOKDCIGCFP\022" +
-      "#\n\013gadget_base\030\013 \001(\0132\014._GadgetBaseH\000\022#\n\013" +
-      "player_base\030\014 \001(\0132\014._PlayerBaseH\000\022#\n\013ava" +
-      "tar_base\030\r \001(\0132\014._AvatarBaseH\000\022%\n\014monste" +
-      "r_base\030\016 \001(\0132\r._MonsterBaseH\000B\r\n\013DIOMDBP" +
-      "DOENB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\020\n\010tag_list\0303 \003(\005\022\025\n\013KMDOFBPMGAI\030\240\234\001 \001(\r" +
+      "\022\025\n\013HLIDFAKINPM\030\241\234\001 \001(\r\022\025\n\013CAPPGAIMNAK\030\242" +
+      "\234\001 \001(\010\022\025\n\013BONCEEINDDC\030\243\234\001 \001(\010\022\025\n\013DJPJAFG" +
+      "GKCJ\030\244\234\001 \001(\010\022\025\n\013DENOPMIGEAB\030\245\234\001 \001(\r\022\025\n\013O" +
+      "FHNEBEIGLF\030\246\234\001 \001(\r\022!\n\013ECGKMJFGPMB\030\002 \001(\0162" +
+      "\014.JEOKDCIGCFP\022#\n\013gadget_base\030\013 \001(\0132\014._Ga" +
+      "dgetBaseH\000\022#\n\013player_base\030\014 \001(\0132\014._Playe" +
+      "rBaseH\000\022#\n\013avatar_base\030\r \001(\0132\014._AvatarBa" +
+      "seH\000\022%\n\014monster_base\030\016 \001(\0132\r._MonsterBas" +
+      "eH\000B\r\n\013DIOMDBPDOENB\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

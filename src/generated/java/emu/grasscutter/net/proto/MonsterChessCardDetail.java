@@ -37,25 +37,25 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
     int getCardLevel();
 
     /**
-     * <code>uint32 card_id = 6;</code>
+     * <code>uint32 card_id = 12;</code>
      * @return The cardId.
      */
     int getCardId();
 
     /**
-     * <code>uint32 _card_star_num = 7;</code>
+     * <code>uint32 _card_star_num = 10;</code>
      * @return The cardStarNum.
      */
     int getCardStarNum();
 
     /**
-     * <code>uint32 _card_extra_level = 2;</code>
+     * <code>uint32 _card_extra_level = 8;</code>
      * @return The cardExtraLevel.
      */
     int getCardExtraLevel();
 
     /**
-     * <code>uint32 guid = 5;</code>
+     * <code>uint32 guid = 13;</code>
      * @return The guid.
      */
     int getGuid();
@@ -113,10 +113,10 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
       return CardLevel_;
     }
 
-    public static final int CARD_ID_FIELD_NUMBER = 6;
+    public static final int CARD_ID_FIELD_NUMBER = 12;
     private int cardId_ = 0;
     /**
-     * <code>uint32 card_id = 6;</code>
+     * <code>uint32 card_id = 12;</code>
      * @return The cardId.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
       return cardId_;
     }
 
-    public static final int _CARD_STAR_NUM_FIELD_NUMBER = 7;
+    public static final int _CARD_STAR_NUM_FIELD_NUMBER = 10;
     private int CardStarNum_ = 0;
     /**
-     * <code>uint32 _card_star_num = 7;</code>
+     * <code>uint32 _card_star_num = 10;</code>
      * @return The cardStarNum.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
       return CardStarNum_;
     }
 
-    public static final int _CARD_EXTRA_LEVEL_FIELD_NUMBER = 2;
+    public static final int _CARD_EXTRA_LEVEL_FIELD_NUMBER = 8;
     private int CardExtraLevel_ = 0;
     /**
-     * <code>uint32 _card_extra_level = 2;</code>
+     * <code>uint32 _card_extra_level = 8;</code>
      * @return The cardExtraLevel.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
       return CardExtraLevel_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 5;
+    public static final int GUID_FIELD_NUMBER = 13;
     private int guid_ = 0;
     /**
-     * <code>uint32 guid = 5;</code>
+     * <code>uint32 guid = 13;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -172,19 +172,19 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (CardExtraLevel_ != 0) {
-        output.writeUInt32(2, CardExtraLevel_);
-      }
-      if (guid_ != 0) {
-        output.writeUInt32(5, guid_);
-      }
-      if (cardId_ != 0) {
-        output.writeUInt32(6, cardId_);
-      }
-      if (CardStarNum_ != 0) {
-        output.writeUInt32(7, CardStarNum_);
+        output.writeUInt32(8, CardExtraLevel_);
       }
       if (CardLevel_ != 0) {
         output.writeUInt32(9, CardLevel_);
+      }
+      if (CardStarNum_ != 0) {
+        output.writeUInt32(10, CardStarNum_);
+      }
+      if (cardId_ != 0) {
+        output.writeUInt32(12, cardId_);
+      }
+      if (guid_ != 0) {
+        output.writeUInt32(13, guid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -192,23 +192,23 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
       int size = 0;
       if (CardExtraLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, CardExtraLevel_);
-      }
-      if (guid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, guid_);
-      }
-      if (cardId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, cardId_);
-      }
-      if (CardStarNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, CardStarNum_);
+          .computeUInt32Size(8, CardExtraLevel_);
       }
       if (CardLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, CardLevel_);
+      }
+      if (CardStarNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, CardStarNum_);
+      }
+      if (cardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, cardId_);
+      }
+      if (guid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, guid_);
       }
       return size;
     }
@@ -502,31 +502,31 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 64: {
                 CardExtraLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 16
-              case 40: {
-                guid_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 40
-              case 48: {
-                cardId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 56: {
-                CardStarNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
+              } // case 64
               case 72: {
                 CardLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 72
+              case 80: {
+                CardStarNum_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 80
+              case 96: {
+                cardId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
+              case 104: {
+                guid_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -578,7 +578,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
 
       private int cardId_ ;
       /**
-       * <code>uint32 card_id = 6;</code>
+       * <code>uint32 card_id = 12;</code>
        * @return The cardId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return cardId_;
       }
       /**
-       * <code>uint32 card_id = 6;</code>
+       * <code>uint32 card_id = 12;</code>
        * @param value The cardId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 card_id = 6;</code>
+       * <code>uint32 card_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardId() {
@@ -610,7 +610,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
 
       private int CardStarNum_ ;
       /**
-       * <code>uint32 _card_star_num = 7;</code>
+       * <code>uint32 _card_star_num = 10;</code>
        * @return The cardStarNum.
        */
       @java.lang.Override
@@ -618,7 +618,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return CardStarNum_;
       }
       /**
-       * <code>uint32 _card_star_num = 7;</code>
+       * <code>uint32 _card_star_num = 10;</code>
        * @param value The cardStarNum to set.
        * @return This builder for chaining.
        */
@@ -630,7 +630,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 _card_star_num = 7;</code>
+       * <code>uint32 _card_star_num = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardStarNum() {
@@ -642,7 +642,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
 
       private int CardExtraLevel_ ;
       /**
-       * <code>uint32 _card_extra_level = 2;</code>
+       * <code>uint32 _card_extra_level = 8;</code>
        * @return The cardExtraLevel.
        */
       @java.lang.Override
@@ -650,7 +650,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return CardExtraLevel_;
       }
       /**
-       * <code>uint32 _card_extra_level = 2;</code>
+       * <code>uint32 _card_extra_level = 8;</code>
        * @param value The cardExtraLevel to set.
        * @return This builder for chaining.
        */
@@ -662,7 +662,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 _card_extra_level = 2;</code>
+       * <code>uint32 _card_extra_level = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearCardExtraLevel() {
@@ -674,7 +674,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
 
       private int guid_ ;
       /**
-       * <code>uint32 guid = 5;</code>
+       * <code>uint32 guid = 13;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -682,7 +682,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return guid_;
       }
       /**
-       * <code>uint32 guid = 5;</code>
+       * <code>uint32 guid = 13;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -694,7 +694,7 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 guid = 5;</code>
+       * <code>uint32 guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -771,8 +771,8 @@ public final class MonsterChessCardDetail extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_MonsterChessCardDetail.proto\"\200\001\n\027_Mon" +
       "sterChessCardDetail\022\023\n\013_card_level\030\t \001(\r" +
-      "\022\017\n\007card_id\030\006 \001(\r\022\026\n\016_card_star_num\030\007 \001(" +
-      "\r\022\031\n\021_card_extra_level\030\002 \001(\r\022\014\n\004guid\030\005 \001" +
+      "\022\017\n\007card_id\030\014 \001(\r\022\026\n\016_card_star_num\030\n \001(" +
+      "\r\022\031\n\021_card_extra_level\030\010 \001(\r\022\014\n\004guid\030\r \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

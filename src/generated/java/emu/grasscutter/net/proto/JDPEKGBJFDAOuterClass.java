@@ -31,17 +31,17 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
      * @return Whether the oDHLHLFNLGD field is set.
      */
     boolean hasODHLHLFNLGD();
     /**
-     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
      * @return The oDHLHLFNLGD.
      */
     emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP getODHLHLFNLGD();
     /**
-     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
      */
     emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder getODHLHLFNLGDOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int ODHLHLFNLGD_FIELD_NUMBER = 6;
+    public static final int ODHLHLFNLGD_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP oDHLHLFNLGD_;
     /**
-     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
      * @return Whether the oDHLHLFNLGD field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
      * @return The oDHLHLFNLGD.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
       return oDHLHLFNLGD_ == null ? emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.getDefaultInstance() : oDHLHLFNLGD_;
     }
     /**
-     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+     * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder getODHLHLFNLGDOrBuilder() {
@@ -129,7 +129,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getODHLHLFNLGD());
+        output.writeMessage(2, getODHLHLFNLGD());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getODHLHLFNLGD());
+          .computeMessageSize(2, getODHLHLFNLGD());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 18: {
                 input.readMessage(
                     internalGetODHLHLFNLGDFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder> oDHLHLFNLGDBuilder_;
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        * @return Whether the oDHLHLFNLGD field is set.
        */
       public boolean hasODHLHLFNLGD() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        * @return The oDHLHLFNLGD.
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP getODHLHLFNLGD() {
@@ -453,7 +453,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        */
       public Builder setODHLHLFNLGD(emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP value) {
         if (oDHLHLFNLGDBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        */
       public Builder setODHLHLFNLGD(
           emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        */
       public Builder mergeODHLHLFNLGD(emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP value) {
         if (oDHLHLFNLGDBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        */
       public Builder clearODHLHLFNLGD() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder getODHLHLFNLGDBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetODHLHLFNLGDFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        */
       public emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder getODHLHLFNLGDOrBuilder() {
         if (oDHLHLFNLGDBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 6;</code>
+       * <code>.GKEDIBFPBOP ODHLHLFNLGD = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP.Builder, emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOPOrBuilder> 
@@ -616,7 +616,7 @@ public final class JDPEKGBJFDAOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021JDPEKGBJFDA.proto\032\021GKEDIBFPBOP.proto\"0" +
-      "\n\013JDPEKGBJFDA\022!\n\013ODHLHLFNLGD\030\006 \001(\0132\014.GKE" +
+      "\n\013JDPEKGBJFDA\022!\n\013ODHLHLFNLGD\030\002 \001(\0132\014.GKE" +
       "DIBFPBOPB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };

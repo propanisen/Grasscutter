@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message DeleteFriendNotify {
-  uint32 target_uid = 6;
+  uint32 target_uid = 9;
 }

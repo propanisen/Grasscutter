@@ -31,22 +31,22 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+     * <code>.ActivityWatcherInfo watcher_info = 14;</code>
      * @return Whether the watcherInfo field is set.
      */
     boolean hasWatcherInfo();
     /**
-     * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+     * <code>.ActivityWatcherInfo watcher_info = 14;</code>
      * @return The watcherInfo.
      */
     emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo getWatcherInfo();
     /**
-     * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+     * <code>.ActivityWatcherInfo watcher_info = 14;</code>
      */
     emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfoOrBuilder getWatcherInfoOrBuilder();
 
     /**
-     * <code>uint32 activity_id = 3;</code>
+     * <code>uint32 activity_id = 11;</code>
      * @return The activityId.
      */
     int getActivityId();
@@ -94,10 +94,10 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
     }
 
     private int bitField0_;
-    public static final int WATCHER_INFO_FIELD_NUMBER = 6;
+    public static final int WATCHER_INFO_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo watcherInfo_;
     /**
-     * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+     * <code>.ActivityWatcherInfo watcher_info = 14;</code>
      * @return Whether the watcherInfo field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+     * <code>.ActivityWatcherInfo watcher_info = 14;</code>
      * @return The watcherInfo.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
       return watcherInfo_ == null ? emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.getDefaultInstance() : watcherInfo_;
     }
     /**
-     * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+     * <code>.ActivityWatcherInfo watcher_info = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfoOrBuilder getWatcherInfoOrBuilder() {
       return watcherInfo_ == null ? emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.getDefaultInstance() : watcherInfo_;
     }
 
-    public static final int ACTIVITY_ID_FIELD_NUMBER = 3;
+    public static final int ACTIVITY_ID_FIELD_NUMBER = 11;
     private int activityId_ = 0;
     /**
-     * <code>uint32 activity_id = 3;</code>
+     * <code>uint32 activity_id = 11;</code>
      * @return The activityId.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (activityId_ != 0) {
-        output.writeUInt32(3, activityId_);
+        output.writeUInt32(11, activityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getWatcherInfo());
+        output.writeMessage(14, getWatcherInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
       int size = 0;
       if (activityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, activityId_);
+          .computeUInt32Size(11, activityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getWatcherInfo());
+          .computeMessageSize(14, getWatcherInfo());
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 88: {
                 activityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 50: {
+              } // case 88
+              case 114: {
                 input.readMessage(
                     internalGetWatcherInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo, emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.Builder, emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfoOrBuilder> watcherInfoBuilder_;
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        * @return Whether the watcherInfo field is set.
        */
       public boolean hasWatcherInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        * @return The watcherInfo.
        */
       public emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo getWatcherInfo() {
@@ -493,7 +493,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        */
       public Builder setWatcherInfo(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo value) {
         if (watcherInfoBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        */
       public Builder setWatcherInfo(
           emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        */
       public Builder mergeWatcherInfo(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo value) {
         if (watcherInfoBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        */
       public Builder clearWatcherInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.Builder getWatcherInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         return internalGetWatcherInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        */
       public emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfoOrBuilder getWatcherInfoOrBuilder() {
         if (watcherInfoBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.ActivityWatcherInfo watcher_info = 6;</code>
+       * <code>.ActivityWatcherInfo watcher_info = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo, emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.Builder, emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfoOrBuilder> 
@@ -592,7 +592,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
 
       private int activityId_ ;
       /**
-       * <code>uint32 activity_id = 3;</code>
+       * <code>uint32 activity_id = 11;</code>
        * @return The activityId.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         return activityId_;
       }
       /**
-       * <code>uint32 activity_id = 3;</code>
+       * <code>uint32 activity_id = 11;</code>
        * @param value The activityId to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 activity_id = 3;</code>
+       * <code>uint32 activity_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivityId() {
@@ -689,8 +689,8 @@ public final class ActivityUpdateWatcherNotifyOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!ActivityUpdateWatcherNotify.proto\032\031Act" +
       "ivityWatcherInfo.proto\"^\n\033ActivityUpdate" +
-      "WatcherNotify\022*\n\014watcher_info\030\006 \001(\0132\024.Ac" +
-      "tivityWatcherInfo\022\023\n\013activity_id\030\003 \001(\rB\033" +
+      "WatcherNotify\022*\n\014watcher_info\030\016 \001(\0132\024.Ac" +
+      "tivityWatcherInfo\022\023\n\013activity_id\030\013 \001(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

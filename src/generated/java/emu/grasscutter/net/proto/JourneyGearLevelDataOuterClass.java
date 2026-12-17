@@ -31,25 +31,25 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 shortest_time = 2;</code>
+     * <code>uint32 shortest_time = 20003;</code>
      * @return The shortestTime.
      */
     int getShortestTime();
@@ -96,10 +96,10 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.JourneyGearLevelDataOuterClass.JourneyGearLevelData.class, emu.grasscutter.net.proto.JourneyGearLevelDataOuterClass.JourneyGearLevelData.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 11;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20000;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
       return levelId_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 3;
+    public static final int IS_FINISH_FIELD_NUMBER = 20001;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 5;
+    public static final int IS_OPEN_FIELD_NUMBER = 20002;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 20002;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
       return isOpen_;
     }
 
-    public static final int SHORTEST_TIME_FIELD_NUMBER = 2;
+    public static final int SHORTEST_TIME_FIELD_NUMBER = 20003;
     private int shortestTime_ = 0;
     /**
-     * <code>uint32 shortest_time = 2;</code>
+     * <code>uint32 shortest_time = 20003;</code>
      * @return The shortestTime.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (shortestTime_ != 0) {
-        output.writeUInt32(2, shortestTime_);
+      if (levelId_ != 0) {
+        output.writeUInt32(20000, levelId_);
       }
       if (isFinish_ != false) {
-        output.writeBool(3, isFinish_);
+        output.writeBool(20001, isFinish_);
       }
       if (isOpen_ != false) {
-        output.writeBool(5, isOpen_);
+        output.writeBool(20002, isOpen_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(11, levelId_);
+      if (shortestTime_ != 0) {
+        output.writeUInt32(20003, shortestTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (shortestTime_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, shortestTime_);
+          .computeUInt32Size(20000, levelId_);
       }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isFinish_);
+          .computeBoolSize(20001, isFinish_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isOpen_);
+          .computeBoolSize(20002, isOpen_);
       }
-      if (levelId_ != 0) {
+      if (shortestTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, levelId_);
+          .computeUInt32Size(20003, shortestTime_);
       }
       return size;
     }
@@ -469,26 +469,26 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 16: {
-                shortestTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 24: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 40: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 88: {
+              case 160000: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 160000
+              case 160008: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                shortestTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -508,7 +508,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -516,7 +516,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -528,7 +528,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -540,7 +540,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -548,7 +548,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 20001;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -572,7 +572,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20002;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -580,7 +580,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20002;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -604,7 +604,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
 
       private int shortestTime_ ;
       /**
-       * <code>uint32 shortest_time = 2;</code>
+       * <code>uint32 shortest_time = 20003;</code>
        * @return The shortestTime.
        */
       @java.lang.Override
@@ -612,7 +612,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return shortestTime_;
       }
       /**
-       * <code>uint32 shortest_time = 2;</code>
+       * <code>uint32 shortest_time = 20003;</code>
        * @param value The shortestTime to set.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 shortest_time = 2;</code>
+       * <code>uint32 shortest_time = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearShortestTime() {
@@ -699,11 +699,11 @@ public final class JourneyGearLevelDataOuterClass extends com.google.protobuf.Ge
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032JourneyGearLevelData.proto\"c\n\024JourneyG" +
-      "earLevelData\022\020\n\010level_id\030\013 \001(\r\022\021\n\tis_fin" +
-      "ish\030\003 \001(\010\022\017\n\007is_open\030\005 \001(\010\022\025\n\rshortest_t" +
-      "ime\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "\n\032JourneyGearLevelData.proto\"k\n\024JourneyG" +
+      "earLevelData\022\022\n\010level_id\030\240\234\001 \001(\r\022\023\n\tis_f" +
+      "inish\030\241\234\001 \001(\010\022\021\n\007is_open\030\242\234\001 \001(\010\022\027\n\rshor" +
+      "test_time\030\243\234\001 \001(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

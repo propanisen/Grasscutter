@@ -6,6 +6,6 @@ import "GalleryStopReason.proto";
 
 message _RankedMatchPuzzleSettleInfo {
   GalleryStopReason reason = 15;
-  uint32 item_num = 12;
+  uint32 item_num = 3;
   uint32 level_id = 14;
 }

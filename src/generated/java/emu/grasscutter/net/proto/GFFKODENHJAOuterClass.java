@@ -31,28 +31,28 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector ref_pos = 4;</code>
+     * <code>.Vector ref_pos = 20000;</code>
      * @return Whether the refPos field is set.
      */
     boolean hasRefPos();
     /**
-     * <code>.Vector ref_pos = 4;</code>
+     * <code>.Vector ref_pos = 20000;</code>
      * @return The refPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRefPos();
     /**
-     * <code>.Vector ref_pos = 4;</code>
+     * <code>.Vector ref_pos = 20000;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRefPosOrBuilder();
 
     /**
-     * <code>uint32 entity_id = 6;</code>
+     * <code>uint32 entity_id = 20001;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 ref_id = 12;</code>
+     * <code>uint32 ref_id = 20002;</code>
      * @return The refId.
      */
     int getRefId();
@@ -100,10 +100,10 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int REF_POS_FIELD_NUMBER = 4;
+    public static final int REF_POS_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector refPos_;
     /**
-     * <code>.Vector ref_pos = 4;</code>
+     * <code>.Vector ref_pos = 20000;</code>
      * @return Whether the refPos field is set.
      */
     @java.lang.Override
@@ -111,7 +111,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector ref_pos = 4;</code>
+     * <code>.Vector ref_pos = 20000;</code>
      * @return The refPos.
      */
     @java.lang.Override
@@ -119,17 +119,17 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
       return refPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : refPos_;
     }
     /**
-     * <code>.Vector ref_pos = 4;</code>
+     * <code>.Vector ref_pos = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRefPosOrBuilder() {
       return refPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : refPos_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 6;
+    public static final int ENTITY_ID_FIELD_NUMBER = 20001;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 6;</code>
+     * <code>uint32 entity_id = 20001;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -137,10 +137,10 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
       return entityId_;
     }
 
-    public static final int REF_ID_FIELD_NUMBER = 12;
+    public static final int REF_ID_FIELD_NUMBER = 20002;
     private int refId_ = 0;
     /**
-     * <code>uint32 ref_id = 12;</code>
+     * <code>uint32 ref_id = 20002;</code>
      * @return The refId.
      */
     @java.lang.Override
@@ -163,13 +163,13 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getRefPos());
+        output.writeMessage(20000, getRefPos());
       }
       if (entityId_ != 0) {
-        output.writeUInt32(6, entityId_);
+        output.writeUInt32(20001, entityId_);
       }
       if (refId_ != 0) {
-        output.writeUInt32(12, refId_);
+        output.writeUInt32(20002, refId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -177,15 +177,15 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getRefPos());
+          .computeMessageSize(20000, getRefPos());
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, entityId_);
+          .computeUInt32Size(20001, entityId_);
       }
       if (refId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, refId_);
+          .computeUInt32Size(20002, refId_);
       }
       return size;
     }
@@ -477,23 +477,23 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 160002: {
                 input.readMessage(
                     internalGetRefPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 34
-              case 48: {
+              } // case 160002
+              case 160008: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 96: {
+              } // case 160008
+              case 160016: {
                 refId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -515,14 +515,14 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> refPosBuilder_;
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        * @return Whether the refPos field is set.
        */
       public boolean hasRefPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        * @return The refPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRefPos() {
@@ -533,7 +533,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        */
       public Builder setRefPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (refPosBuilder_ == null) {
@@ -547,7 +547,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        */
       public Builder setRefPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -561,7 +561,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        */
       public Builder mergeRefPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (refPosBuilder_ == null) {
@@ -582,7 +582,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        */
       public Builder clearRefPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -595,7 +595,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRefPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -603,7 +603,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetRefPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRefPosOrBuilder() {
         if (refPosBuilder_ != null) {
@@ -614,7 +614,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector ref_pos = 4;</code>
+       * <code>.Vector ref_pos = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -632,7 +632,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 6;</code>
+       * <code>uint32 entity_id = 20001;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -640,7 +640,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 6;</code>
+       * <code>uint32 entity_id = 20001;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -652,7 +652,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 entity_id = 6;</code>
+       * <code>uint32 entity_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -664,7 +664,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int refId_ ;
       /**
-       * <code>uint32 ref_id = 12;</code>
+       * <code>uint32 ref_id = 20002;</code>
        * @return The refId.
        */
       @java.lang.Override
@@ -672,7 +672,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return refId_;
       }
       /**
-       * <code>uint32 ref_id = 12;</code>
+       * <code>uint32 ref_id = 20002;</code>
        * @param value The refId to set.
        * @return This builder for chaining.
        */
@@ -684,7 +684,7 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 ref_id = 12;</code>
+       * <code>uint32 ref_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearRefId() {
@@ -759,10 +759,10 @@ public final class GFFKODENHJAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021GFFKODENHJA.proto\032\014Vector.proto\"J\n\013GFF" +
-      "KODENHJA\022\030\n\007ref_pos\030\004 \001(\0132\007.Vector\022\021\n\ten" +
-      "tity_id\030\006 \001(\r\022\016\n\006ref_id\030\014 \001(\rB\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\021GFFKODENHJA.proto\032\014Vector.proto\"P\n\013GFF" +
+      "KODENHJA\022\032\n\007ref_pos\030\240\234\001 \001(\0132\007.Vector\022\023\n\t" +
+      "entity_id\030\241\234\001 \001(\r\022\020\n\006ref_id\030\242\234\001 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

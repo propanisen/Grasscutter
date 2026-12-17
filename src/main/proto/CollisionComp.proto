@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "BFCAIKCBBAK.proto";
 
 message CollisionComp {
-  repeated BFCAIKCBBAK EMBHEEONLNK = 5;
+  repeated BFCAIKCBBAK EMBHEEONLNK = 1;
 }

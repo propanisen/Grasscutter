@@ -31,54 +31,54 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _beyond_gacha_type = 1;</code>
+     * <code>uint32 _beyond_gacha_type = 5;</code>
      * @return The beyondGachaType.
      */
     int getBeyondGachaType();
 
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+     * <code>repeated uint32 FECHBOOOGJM = 15;</code>
      * @return A list containing the fECHBOOOGJM.
      */
     java.util.List<java.lang.Integer> getFECHBOOOGJMList();
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+     * <code>repeated uint32 FECHBOOOGJM = 15;</code>
      * @return The count of fECHBOOOGJM.
      */
     int getFECHBOOOGJMCount();
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+     * <code>repeated uint32 FECHBOOOGJM = 15;</code>
      * @param index The index of the element to return.
      * @return The fECHBOOOGJM at the given index.
      */
     int getFECHBOOOGJM(int index);
 
     /**
-     * <code>uint32 MJCAEJEEANO = 9;</code>
+     * <code>uint32 MJCAEJEEANO = 20001;</code>
      * @return The mJCAEJEEANO.
      */
     int getMJCAEJEEANO();
 
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getIKBAHAHKOBGList();
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIKBAHAHKOBG(int index);
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     int getIKBAHAHKOBGCount();
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getIKBAHAHKOBGOrBuilderList();
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIKBAHAHKOBGOrBuilder(
         int index);
@@ -131,10 +131,10 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.class, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder.class);
     }
 
-    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 1;
+    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 5;
     private int BeyondGachaType_ = 0;
     /**
-     * <code>uint32 _beyond_gacha_type = 1;</code>
+     * <code>uint32 _beyond_gacha_type = 5;</code>
      * @return The beyondGachaType.
      */
     @java.lang.Override
@@ -142,12 +142,12 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       return BeyondGachaType_;
     }
 
-    public static final int FECHBOOOGJM_FIELD_NUMBER = 3;
+    public static final int FECHBOOOGJM_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList fECHBOOOGJM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+     * <code>repeated uint32 FECHBOOOGJM = 15;</code>
      * @return A list containing the fECHBOOOGJM.
      */
     @java.lang.Override
@@ -156,14 +156,14 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       return fECHBOOOGJM_;
     }
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+     * <code>repeated uint32 FECHBOOOGJM = 15;</code>
      * @return The count of fECHBOOOGJM.
      */
     public int getFECHBOOOGJMCount() {
       return fECHBOOOGJM_.size();
     }
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+     * <code>repeated uint32 FECHBOOOGJM = 15;</code>
      * @param index The index of the element to return.
      * @return The fECHBOOOGJM at the given index.
      */
@@ -172,10 +172,10 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     }
     private int fECHBOOOGJMMemoizedSerializedSize = -1;
 
-    public static final int MJCAEJEEANO_FIELD_NUMBER = 9;
+    public static final int MJCAEJEEANO_FIELD_NUMBER = 20001;
     private int mJCAEJEEANO_ = 0;
     /**
-     * <code>uint32 MJCAEJEEANO = 9;</code>
+     * <code>uint32 MJCAEJEEANO = 20001;</code>
      * @return The mJCAEJEEANO.
      */
     @java.lang.Override
@@ -183,18 +183,18 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       return mJCAEJEEANO_;
     }
 
-    public static final int IKBAHAHKOBG_FIELD_NUMBER = 15;
+    public static final int IKBAHAHKOBG_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> iKBAHAHKOBG_;
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getIKBAHAHKOBGList() {
       return iKBAHAHKOBG_;
     }
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -202,21 +202,21 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       return iKBAHAHKOBG_;
     }
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     @java.lang.Override
     public int getIKBAHAHKOBGCount() {
       return iKBAHAHKOBG_.size();
     }
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIKBAHAHKOBG(int index) {
       return iKBAHAHKOBG_.get(index);
     }
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIKBAHAHKOBGOrBuilder(
@@ -240,20 +240,20 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
                         throws java.io.IOException {
       getSerializedSize();
       if (BeyondGachaType_ != 0) {
-        output.writeUInt32(1, BeyondGachaType_);
+        output.writeUInt32(5, BeyondGachaType_);
+      }
+      for (int i = 0; i < iKBAHAHKOBG_.size(); i++) {
+        output.writeMessage(10, iKBAHAHKOBG_.get(i));
       }
       if (getFECHBOOOGJMList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(fECHBOOOGJMMemoizedSerializedSize);
       }
       for (int i = 0; i < fECHBOOOGJM_.size(); i++) {
         output.writeUInt32NoTag(fECHBOOOGJM_.getInt(i));
       }
       if (mJCAEJEEANO_ != 0) {
-        output.writeUInt32(9, mJCAEJEEANO_);
-      }
-      for (int i = 0; i < iKBAHAHKOBG_.size(); i++) {
-        output.writeMessage(15, iKBAHAHKOBG_.get(i));
+        output.writeUInt32(20001, mJCAEJEEANO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -261,8 +261,17 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (BeyondGachaType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, BeyondGachaType_);
+          .computeUInt32Size(5, BeyondGachaType_);
       }
+
+          {
+            final int count = iKBAHAHKOBG_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(iKBAHAHKOBG_.get(i));
+            }
+            size += 1 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < fECHBOOOGJM_.size(); i++) {
@@ -279,17 +288,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       }
       if (mJCAEJEEANO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, mJCAEJEEANO_);
+          .computeUInt32Size(20001, mJCAEJEEANO_);
       }
-
-          {
-            final int count = iKBAHAHKOBG_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(iKBAHAHKOBG_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -627,33 +627,12 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 40: {
                 BeyondGachaType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 24: {
-                int v = input.readUInt32();
-                ensureFECHBOOOGJMIsMutable();
-                fECHBOOOGJM_.addInt(v);
-                break;
-              } // case 24
-              case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureFECHBOOOGJMIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  fECHBOOOGJM_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 26
-              case 72: {
-                mJCAEJEEANO_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 122: {
+              } // case 40
+              case 82: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -665,7 +644,28 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
                   iKBAHAHKOBGBuilder_.addMessage(m);
                 }
                 break;
+              } // case 82
+              case 120: {
+                int v = input.readUInt32();
+                ensureFECHBOOOGJMIsMutable();
+                fECHBOOOGJM_.addInt(v);
+                break;
+              } // case 120
+              case 122: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureFECHBOOOGJMIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  fECHBOOOGJM_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
               } // case 122
+              case 160008: {
+                mJCAEJEEANO_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -685,7 +685,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
 
       private int BeyondGachaType_ ;
       /**
-       * <code>uint32 _beyond_gacha_type = 1;</code>
+       * <code>uint32 _beyond_gacha_type = 5;</code>
        * @return The beyondGachaType.
        */
       @java.lang.Override
@@ -693,7 +693,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return BeyondGachaType_;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 1;</code>
+       * <code>uint32 _beyond_gacha_type = 5;</code>
        * @param value The beyondGachaType to set.
        * @return This builder for chaining.
        */
@@ -705,7 +705,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 1;</code>
+       * <code>uint32 _beyond_gacha_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeyondGachaType() {
@@ -723,7 +723,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+       * <code>repeated uint32 FECHBOOOGJM = 15;</code>
        * @return A list containing the fECHBOOOGJM.
        */
       public java.util.List<java.lang.Integer>
@@ -732,14 +732,14 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return fECHBOOOGJM_;
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+       * <code>repeated uint32 FECHBOOOGJM = 15;</code>
        * @return The count of fECHBOOOGJM.
        */
       public int getFECHBOOOGJMCount() {
         return fECHBOOOGJM_.size();
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+       * <code>repeated uint32 FECHBOOOGJM = 15;</code>
        * @param index The index of the element to return.
        * @return The fECHBOOOGJM at the given index.
        */
@@ -747,7 +747,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return fECHBOOOGJM_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+       * <code>repeated uint32 FECHBOOOGJM = 15;</code>
        * @param index The index to set the value at.
        * @param value The fECHBOOOGJM to set.
        * @return This builder for chaining.
@@ -762,7 +762,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+       * <code>repeated uint32 FECHBOOOGJM = 15;</code>
        * @param value The fECHBOOOGJM to add.
        * @return This builder for chaining.
        */
@@ -775,7 +775,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+       * <code>repeated uint32 FECHBOOOGJM = 15;</code>
        * @param values The fECHBOOOGJM to add.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
+       * <code>repeated uint32 FECHBOOOGJM = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearFECHBOOOGJM() {
@@ -801,7 +801,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
 
       private int mJCAEJEEANO_ ;
       /**
-       * <code>uint32 MJCAEJEEANO = 9;</code>
+       * <code>uint32 MJCAEJEEANO = 20001;</code>
        * @return The mJCAEJEEANO.
        */
       @java.lang.Override
@@ -809,7 +809,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return mJCAEJEEANO_;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 9;</code>
+       * <code>uint32 MJCAEJEEANO = 20001;</code>
        * @param value The mJCAEJEEANO to set.
        * @return This builder for chaining.
        */
@@ -821,7 +821,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 9;</code>
+       * <code>uint32 MJCAEJEEANO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMJCAEJEEANO() {
@@ -844,7 +844,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> iKBAHAHKOBGBuilder_;
 
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getIKBAHAHKOBGList() {
         if (iKBAHAHKOBGBuilder_ == null) {
@@ -854,7 +854,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public int getIKBAHAHKOBGCount() {
         if (iKBAHAHKOBGBuilder_ == null) {
@@ -864,7 +864,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIKBAHAHKOBG(int index) {
         if (iKBAHAHKOBGBuilder_ == null) {
@@ -874,7 +874,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder setIKBAHAHKOBG(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -889,7 +889,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder setIKBAHAHKOBG(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -903,7 +903,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder addIKBAHAHKOBG(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (iKBAHAHKOBGBuilder_ == null) {
@@ -917,7 +917,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder addIKBAHAHKOBG(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -932,7 +932,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder addIKBAHAHKOBG(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -946,7 +946,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder addIKBAHAHKOBG(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -960,7 +960,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder addAllIKBAHAHKOBG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -975,7 +975,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder clearIKBAHAHKOBG() {
         if (iKBAHAHKOBGBuilder_ == null) {
@@ -988,7 +988,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public Builder removeIKBAHAHKOBG(int index) {
         if (iKBAHAHKOBGBuilder_ == null) {
@@ -1001,14 +1001,14 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getIKBAHAHKOBGBuilder(
           int index) {
         return internalGetIKBAHAHKOBGFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIKBAHAHKOBGOrBuilder(
           int index) {
@@ -1018,7 +1018,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getIKBAHAHKOBGOrBuilderList() {
@@ -1029,14 +1029,14 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addIKBAHAHKOBGBuilder() {
         return internalGetIKBAHAHKOBGFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addIKBAHAHKOBGBuilder(
           int index) {
@@ -1044,7 +1044,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated .ItemParam IKBAHAHKOBG = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getIKBAHAHKOBGBuilderList() {
@@ -1131,11 +1131,11 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032BeyondGachaTypeState.proto\032\017ItemParam." +
-      "proto\"}\n\024BeyondGachaTypeState\022\032\n\022_beyond" +
-      "_gacha_type\030\001 \001(\r\022\023\n\013FECHBOOOGJM\030\003 \003(\r\022\023" +
-      "\n\013MJCAEJEEANO\030\t \001(\r\022\037\n\013IKBAHAHKOBG\030\017 \003(\013" +
-      "2\n.ItemParamB\033\n\031emu.grasscutter.net.prot" +
-      "ob\006proto3"
+      "proto\"\177\n\024BeyondGachaTypeState\022\032\n\022_beyond" +
+      "_gacha_type\030\005 \001(\r\022\023\n\013FECHBOOOGJM\030\017 \003(\r\022\025" +
+      "\n\013MJCAEJEEANO\030\241\234\001 \001(\r\022\037\n\013IKBAHAHKOBG\030\n \003" +
+      "(\0132\n.ItemParamB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

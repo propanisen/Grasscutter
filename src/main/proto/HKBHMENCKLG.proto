@@ -4,11 +4,11 @@ import "KPBMANOIGAN.proto";
 import "OFIIMMEDOKJ.proto";
 // Pinned author 7.2 reference; unresolved field names retained.
 message HKBHMENCKLG {
-  KPBMANOIGAN IDBNNGJHNGL = 2;
-  uint32 FGFNCOIHNOL = 3;
-  bool NECBGIALDDL = 4;
-  OFIIMMEDOKJ MHEHLOLFJMO = 6;
-  uint32 JIIHMAONKDJ = 12;
-  uint64 _hall_guid = 13;
-  uint32 BHHLAKCIKDG = 14;
+  KPBMANOIGAN IDBNNGJHNGL = 20000;
+  uint32 FGFNCOIHNOL = 20001;
+  bool NECBGIALDDL = 11;
+  OFIIMMEDOKJ MHEHLOLFJMO = 20002;
+  uint32 JIIHMAONKDJ = 20003;
+  uint64 _hall_guid = 7;
+  uint32 BHHLAKCIKDG = 20004;
 }

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "GivingRecord.proto";
 
 message GivingRecordNotify {
-  repeated GivingRecord giving_record_list = 3;
+  repeated GivingRecord giving_record_list = 15;
 }

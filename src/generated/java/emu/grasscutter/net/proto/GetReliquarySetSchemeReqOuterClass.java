@@ -31,17 +31,17 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
      * @return A list containing the reliquarySetIdList.
      */
     java.util.List<java.lang.Integer> getReliquarySetIdListList();
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
      * @return The count of reliquarySetIdList.
      */
     int getReliquarySetIdListCount();
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The reliquarySetIdList at the given index.
      */
@@ -90,12 +90,12 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.GetReliquarySetSchemeReqOuterClass.GetReliquarySetSchemeReq.class, emu.grasscutter.net.proto.GetReliquarySetSchemeReqOuterClass.GetReliquarySetSchemeReq.Builder.class);
     }
 
-    public static final int RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 4;
+    public static final int RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList reliquarySetIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
      * @return A list containing the reliquarySetIdList.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
       return reliquarySetIdList_;
     }
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
      * @return The count of reliquarySetIdList.
      */
     public int getReliquarySetIdListCount() {
       return reliquarySetIdList_.size();
     }
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The reliquarySetIdList at the given index.
      */
@@ -136,7 +136,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
                         throws java.io.IOException {
       getSerializedSize();
       if (getReliquarySetIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(reliquarySetIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < reliquarySetIdList_.size(); i++) {
@@ -154,7 +154,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
         }
         size += dataSize;
         if (!getReliquarySetIdListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -419,13 +419,13 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureReliquarySetIdListIsMutable();
                 reliquarySetIdList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureReliquarySetIdListIsMutable();
@@ -434,7 +434,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +460,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
        * @return A list containing the reliquarySetIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +469,14 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
         return reliquarySetIdList_;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
        * @return The count of reliquarySetIdList.
        */
       public int getReliquarySetIdListCount() {
         return reliquarySetIdList_.size();
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The reliquarySetIdList at the given index.
        */
@@ -484,7 +484,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
         return reliquarySetIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The reliquarySetIdList to set.
        * @return This builder for chaining.
@@ -499,7 +499,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
        * @param value The reliquarySetIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
        * @param values The reliquarySetIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 4;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearReliquarySetIdList() {
@@ -601,10 +601,10 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036GetReliquarySetSchemeReq.proto\"9\n\030GetR" +
-      "eliquarySetSchemeReq\022\035\n\025reliquary_set_id" +
-      "_list\030\004 \003(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "\n\036GetReliquarySetSchemeReq.proto\";\n\030GetR" +
+      "eliquarySetSchemeReq\022\037\n\025reliquary_set_id" +
+      "_list\030\240\234\001 \003(\rB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

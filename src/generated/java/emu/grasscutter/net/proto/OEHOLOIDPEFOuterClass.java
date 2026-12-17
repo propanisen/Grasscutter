@@ -31,137 +31,137 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 NNPEIMCDGIP = 6;</code>
+     * <code>uint32 NNPEIMCDGIP = 20000;</code>
      * @return The nNPEIMCDGIP.
      */
     int getNNPEIMCDGIP();
 
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 20001;</code>
      * @return The level.
      */
     int getLevel();
 
     /**
-     * <code>uint32 JCACGOEHBOA = 5;</code>
+     * <code>uint32 JCACGOEHBOA = 20002;</code>
      * @return The jCACGOEHBOA.
      */
     int getJCACGOEHBOA();
 
     /**
-     * <code>uint32 guid = 15;</code>
+     * <code>uint32 guid = 20003;</code>
      * @return The guid.
      */
     int getGuid();
 
     /**
-     * <code>uint32 buff_id = 11;</code>
+     * <code>uint32 buff_id = 20004;</code>
      * @return The buffId.
      */
     int getBuffId();
 
     /**
-     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
      * @return Whether the hireLevelUpgradeBuffInfo field is set.
      */
     boolean hasHireLevelUpgradeBuffInfo();
     /**
-     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
      * @return The hireLevelUpgradeBuffInfo.
      */
     emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo getHireLevelUpgradeBuffInfo();
     /**
-     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
      */
     emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfoOrBuilder getHireLevelUpgradeBuffInfoOrBuilder();
 
     /**
-     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
      * @return Whether the actionPointsNoCostBuffInfo field is set.
      */
     boolean hasActionPointsNoCostBuffInfo();
     /**
-     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
      * @return The actionPointsNoCostBuffInfo.
      */
     emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo getActionPointsNoCostBuffInfo();
     /**
-     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
      */
     emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfoOrBuilder getActionPointsNoCostBuffInfoOrBuilder();
 
     /**
-     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
      * @return Whether the noQuestApCostAfterQuestFinishBuffInfo field is set.
      */
     boolean hasNoQuestApCostAfterQuestFinishBuffInfo();
     /**
-     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
      * @return The noQuestApCostAfterQuestFinishBuffInfo.
      */
     emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo getNoQuestApCostAfterQuestFinishBuffInfo();
     /**
-     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
      */
     emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfoOrBuilder getNoQuestApCostAfterQuestFinishBuffInfoOrBuilder();
 
     /**
-     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
      * @return Whether the revenueBonusBuffInfo field is set.
      */
     boolean hasRevenueBonusBuffInfo();
     /**
-     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
      * @return The revenueBonusBuffInfo.
      */
     emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo getRevenueBonusBuffInfo();
     /**
-     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
      */
     emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfoOrBuilder getRevenueBonusBuffInfoOrBuilder();
 
     /**
-     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
      * @return Whether the addTotalRevenueAfterActionsExecBuffInfo field is set.
      */
     boolean hasAddTotalRevenueAfterActionsExecBuffInfo();
     /**
-     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
      * @return The addTotalRevenueAfterActionsExecBuffInfo.
      */
     emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo getAddTotalRevenueAfterActionsExecBuffInfo();
     /**
-     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
      */
     emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfoOrBuilder getAddTotalRevenueAfterActionsExecBuffInfoOrBuilder();
 
     /**
-     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
      * @return Whether the upgradeToBonusFacilityRevenueBuffInfo field is set.
      */
     boolean hasUpgradeToBonusFacilityRevenueBuffInfo();
     /**
-     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
      * @return The upgradeToBonusFacilityRevenueBuffInfo.
      */
     emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo getUpgradeToBonusFacilityRevenueBuffInfo();
     /**
-     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
      */
     emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfoOrBuilder getUpgradeToBonusFacilityRevenueBuffInfoOrBuilder();
 
     /**
-     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
      * @return Whether the expandToReduceUpgradeCostBuffInfo field is set.
      */
     boolean hasExpandToReduceUpgradeCostBuffInfo();
     /**
-     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
      * @return The expandToReduceUpgradeCostBuffInfo.
      */
     emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo getExpandToReduceUpgradeCostBuffInfo();
     /**
-     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
      */
     emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfoOrBuilder getExpandToReduceUpgradeCostBuffInfoOrBuilder();
 
@@ -215,13 +215,13 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      HIRE_LEVEL_UPGRADE_BUFF_INFO(1184),
-      ACTION_POINTS_NO_COST_BUFF_INFO(698),
-      NO_QUEST_AP_COST_AFTER_QUEST_FINISH_BUFF_INFO(471),
-      REVENUE_BONUS_BUFF_INFO(610),
-      ADD_TOTAL_REVENUE_AFTER_ACTIONS_EXEC_BUFF_INFO(297),
-      UPGRADE_TO_BONUS_FACILITY_REVENUE_BUFF_INFO(1120),
-      EXPAND_TO_REDUCE_UPGRADE_COST_BUFF_INFO(1319),
+      HIRE_LEVEL_UPGRADE_BUFF_INFO(20005),
+      ACTION_POINTS_NO_COST_BUFF_INFO(20006),
+      NO_QUEST_AP_COST_AFTER_QUEST_FINISH_BUFF_INFO(20007),
+      REVENUE_BONUS_BUFF_INFO(20008),
+      ADD_TOTAL_REVENUE_AFTER_ACTIONS_EXEC_BUFF_INFO(20009),
+      UPGRADE_TO_BONUS_FACILITY_REVENUE_BUFF_INFO(20010),
+      EXPAND_TO_REDUCE_UPGRADE_COST_BUFF_INFO(20011),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -239,13 +239,13 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 1184: return HIRE_LEVEL_UPGRADE_BUFF_INFO;
-          case 698: return ACTION_POINTS_NO_COST_BUFF_INFO;
-          case 471: return NO_QUEST_AP_COST_AFTER_QUEST_FINISH_BUFF_INFO;
-          case 610: return REVENUE_BONUS_BUFF_INFO;
-          case 297: return ADD_TOTAL_REVENUE_AFTER_ACTIONS_EXEC_BUFF_INFO;
-          case 1120: return UPGRADE_TO_BONUS_FACILITY_REVENUE_BUFF_INFO;
-          case 1319: return EXPAND_TO_REDUCE_UPGRADE_COST_BUFF_INFO;
+          case 20005: return HIRE_LEVEL_UPGRADE_BUFF_INFO;
+          case 20006: return ACTION_POINTS_NO_COST_BUFF_INFO;
+          case 20007: return NO_QUEST_AP_COST_AFTER_QUEST_FINISH_BUFF_INFO;
+          case 20008: return REVENUE_BONUS_BUFF_INFO;
+          case 20009: return ADD_TOTAL_REVENUE_AFTER_ACTIONS_EXEC_BUFF_INFO;
+          case 20010: return UPGRADE_TO_BONUS_FACILITY_REVENUE_BUFF_INFO;
+          case 20011: return EXPAND_TO_REDUCE_UPGRADE_COST_BUFF_INFO;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -261,10 +261,10 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           detailCase_);
     }
 
-    public static final int NNPEIMCDGIP_FIELD_NUMBER = 6;
+    public static final int NNPEIMCDGIP_FIELD_NUMBER = 20000;
     private int nNPEIMCDGIP_ = 0;
     /**
-     * <code>uint32 NNPEIMCDGIP = 6;</code>
+     * <code>uint32 NNPEIMCDGIP = 20000;</code>
      * @return The nNPEIMCDGIP.
      */
     @java.lang.Override
@@ -272,10 +272,10 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       return nNPEIMCDGIP_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 9;
+    public static final int LEVEL_FIELD_NUMBER = 20001;
     private int level_ = 0;
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 20001;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -283,10 +283,10 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       return level_;
     }
 
-    public static final int JCACGOEHBOA_FIELD_NUMBER = 5;
+    public static final int JCACGOEHBOA_FIELD_NUMBER = 20002;
     private int jCACGOEHBOA_ = 0;
     /**
-     * <code>uint32 JCACGOEHBOA = 5;</code>
+     * <code>uint32 JCACGOEHBOA = 20002;</code>
      * @return The jCACGOEHBOA.
      */
     @java.lang.Override
@@ -294,10 +294,10 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       return jCACGOEHBOA_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 15;
+    public static final int GUID_FIELD_NUMBER = 20003;
     private int guid_ = 0;
     /**
-     * <code>uint32 guid = 15;</code>
+     * <code>uint32 guid = 20003;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -305,10 +305,10 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       return guid_;
     }
 
-    public static final int BUFF_ID_FIELD_NUMBER = 11;
+    public static final int BUFF_ID_FIELD_NUMBER = 20004;
     private int buffId_ = 0;
     /**
-     * <code>uint32 buff_id = 11;</code>
+     * <code>uint32 buff_id = 20004;</code>
      * @return The buffId.
      */
     @java.lang.Override
@@ -316,218 +316,218 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       return buffId_;
     }
 
-    public static final int HIRE_LEVEL_UPGRADE_BUFF_INFO_FIELD_NUMBER = 1184;
+    public static final int HIRE_LEVEL_UPGRADE_BUFF_INFO_FIELD_NUMBER = 20005;
     /**
-     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
      * @return Whether the hireLevelUpgradeBuffInfo field is set.
      */
     @java.lang.Override
     public boolean hasHireLevelUpgradeBuffInfo() {
-      return detailCase_ == 1184;
+      return detailCase_ == 20005;
     }
     /**
-     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
      * @return The hireLevelUpgradeBuffInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo getHireLevelUpgradeBuffInfo() {
-      if (detailCase_ == 1184) {
+      if (detailCase_ == 20005) {
          return (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance();
     }
     /**
-     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+     * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfoOrBuilder getHireLevelUpgradeBuffInfoOrBuilder() {
-      if (detailCase_ == 1184) {
+      if (detailCase_ == 20005) {
          return (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance();
     }
 
-    public static final int ACTION_POINTS_NO_COST_BUFF_INFO_FIELD_NUMBER = 698;
+    public static final int ACTION_POINTS_NO_COST_BUFF_INFO_FIELD_NUMBER = 20006;
     /**
-     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
      * @return Whether the actionPointsNoCostBuffInfo field is set.
      */
     @java.lang.Override
     public boolean hasActionPointsNoCostBuffInfo() {
-      return detailCase_ == 698;
+      return detailCase_ == 20006;
     }
     /**
-     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
      * @return The actionPointsNoCostBuffInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo getActionPointsNoCostBuffInfo() {
-      if (detailCase_ == 698) {
+      if (detailCase_ == 20006) {
          return (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance();
     }
     /**
-     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+     * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfoOrBuilder getActionPointsNoCostBuffInfoOrBuilder() {
-      if (detailCase_ == 698) {
+      if (detailCase_ == 20006) {
          return (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance();
     }
 
-    public static final int NO_QUEST_AP_COST_AFTER_QUEST_FINISH_BUFF_INFO_FIELD_NUMBER = 471;
+    public static final int NO_QUEST_AP_COST_AFTER_QUEST_FINISH_BUFF_INFO_FIELD_NUMBER = 20007;
     /**
-     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
      * @return Whether the noQuestApCostAfterQuestFinishBuffInfo field is set.
      */
     @java.lang.Override
     public boolean hasNoQuestApCostAfterQuestFinishBuffInfo() {
-      return detailCase_ == 471;
+      return detailCase_ == 20007;
     }
     /**
-     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
      * @return The noQuestApCostAfterQuestFinishBuffInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo getNoQuestApCostAfterQuestFinishBuffInfo() {
-      if (detailCase_ == 471) {
+      if (detailCase_ == 20007) {
          return (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance();
     }
     /**
-     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+     * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfoOrBuilder getNoQuestApCostAfterQuestFinishBuffInfoOrBuilder() {
-      if (detailCase_ == 471) {
+      if (detailCase_ == 20007) {
          return (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance();
     }
 
-    public static final int REVENUE_BONUS_BUFF_INFO_FIELD_NUMBER = 610;
+    public static final int REVENUE_BONUS_BUFF_INFO_FIELD_NUMBER = 20008;
     /**
-     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
      * @return Whether the revenueBonusBuffInfo field is set.
      */
     @java.lang.Override
     public boolean hasRevenueBonusBuffInfo() {
-      return detailCase_ == 610;
+      return detailCase_ == 20008;
     }
     /**
-     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
      * @return The revenueBonusBuffInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo getRevenueBonusBuffInfo() {
-      if (detailCase_ == 610) {
+      if (detailCase_ == 20008) {
          return (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance();
     }
     /**
-     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+     * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfoOrBuilder getRevenueBonusBuffInfoOrBuilder() {
-      if (detailCase_ == 610) {
+      if (detailCase_ == 20008) {
          return (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance();
     }
 
-    public static final int ADD_TOTAL_REVENUE_AFTER_ACTIONS_EXEC_BUFF_INFO_FIELD_NUMBER = 297;
+    public static final int ADD_TOTAL_REVENUE_AFTER_ACTIONS_EXEC_BUFF_INFO_FIELD_NUMBER = 20009;
     /**
-     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
      * @return Whether the addTotalRevenueAfterActionsExecBuffInfo field is set.
      */
     @java.lang.Override
     public boolean hasAddTotalRevenueAfterActionsExecBuffInfo() {
-      return detailCase_ == 297;
+      return detailCase_ == 20009;
     }
     /**
-     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
      * @return The addTotalRevenueAfterActionsExecBuffInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo getAddTotalRevenueAfterActionsExecBuffInfo() {
-      if (detailCase_ == 297) {
+      if (detailCase_ == 20009) {
          return (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.getDefaultInstance();
     }
     /**
-     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+     * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfoOrBuilder getAddTotalRevenueAfterActionsExecBuffInfoOrBuilder() {
-      if (detailCase_ == 297) {
+      if (detailCase_ == 20009) {
          return (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.getDefaultInstance();
     }
 
-    public static final int UPGRADE_TO_BONUS_FACILITY_REVENUE_BUFF_INFO_FIELD_NUMBER = 1120;
+    public static final int UPGRADE_TO_BONUS_FACILITY_REVENUE_BUFF_INFO_FIELD_NUMBER = 20010;
     /**
-     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
      * @return Whether the upgradeToBonusFacilityRevenueBuffInfo field is set.
      */
     @java.lang.Override
     public boolean hasUpgradeToBonusFacilityRevenueBuffInfo() {
-      return detailCase_ == 1120;
+      return detailCase_ == 20010;
     }
     /**
-     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
      * @return The upgradeToBonusFacilityRevenueBuffInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo getUpgradeToBonusFacilityRevenueBuffInfo() {
-      if (detailCase_ == 1120) {
+      if (detailCase_ == 20010) {
          return (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.getDefaultInstance();
     }
     /**
-     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+     * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfoOrBuilder getUpgradeToBonusFacilityRevenueBuffInfoOrBuilder() {
-      if (detailCase_ == 1120) {
+      if (detailCase_ == 20010) {
          return (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.getDefaultInstance();
     }
 
-    public static final int EXPAND_TO_REDUCE_UPGRADE_COST_BUFF_INFO_FIELD_NUMBER = 1319;
+    public static final int EXPAND_TO_REDUCE_UPGRADE_COST_BUFF_INFO_FIELD_NUMBER = 20011;
     /**
-     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
      * @return Whether the expandToReduceUpgradeCostBuffInfo field is set.
      */
     @java.lang.Override
     public boolean hasExpandToReduceUpgradeCostBuffInfo() {
-      return detailCase_ == 1319;
+      return detailCase_ == 20011;
     }
     /**
-     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
      * @return The expandToReduceUpgradeCostBuffInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo getExpandToReduceUpgradeCostBuffInfo() {
-      if (detailCase_ == 1319) {
+      if (detailCase_ == 20011) {
          return (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance();
     }
     /**
-     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+     * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfoOrBuilder getExpandToReduceUpgradeCostBuffInfoOrBuilder() {
-      if (detailCase_ == 1319) {
+      if (detailCase_ == 20011) {
          return (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_;
       }
       return emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance();
@@ -547,93 +547,93 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jCACGOEHBOA_ != 0) {
-        output.writeUInt32(5, jCACGOEHBOA_);
-      }
       if (nNPEIMCDGIP_ != 0) {
-        output.writeUInt32(6, nNPEIMCDGIP_);
+        output.writeUInt32(20000, nNPEIMCDGIP_);
       }
       if (level_ != 0) {
-        output.writeUInt32(9, level_);
+        output.writeUInt32(20001, level_);
       }
-      if (buffId_ != 0) {
-        output.writeUInt32(11, buffId_);
+      if (jCACGOEHBOA_ != 0) {
+        output.writeUInt32(20002, jCACGOEHBOA_);
       }
       if (guid_ != 0) {
-        output.writeUInt32(15, guid_);
+        output.writeUInt32(20003, guid_);
       }
-      if (detailCase_ == 297) {
-        output.writeMessage(297, (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_);
+      if (buffId_ != 0) {
+        output.writeUInt32(20004, buffId_);
       }
-      if (detailCase_ == 471) {
-        output.writeMessage(471, (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_);
+      if (detailCase_ == 20005) {
+        output.writeMessage(20005, (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_);
       }
-      if (detailCase_ == 610) {
-        output.writeMessage(610, (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_);
+      if (detailCase_ == 20006) {
+        output.writeMessage(20006, (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_);
       }
-      if (detailCase_ == 698) {
-        output.writeMessage(698, (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_);
+      if (detailCase_ == 20007) {
+        output.writeMessage(20007, (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_);
       }
-      if (detailCase_ == 1120) {
-        output.writeMessage(1120, (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_);
+      if (detailCase_ == 20008) {
+        output.writeMessage(20008, (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_);
       }
-      if (detailCase_ == 1184) {
-        output.writeMessage(1184, (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_);
+      if (detailCase_ == 20009) {
+        output.writeMessage(20009, (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_);
       }
-      if (detailCase_ == 1319) {
-        output.writeMessage(1319, (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_);
+      if (detailCase_ == 20010) {
+        output.writeMessage(20010, (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_);
+      }
+      if (detailCase_ == 20011) {
+        output.writeMessage(20011, (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jCACGOEHBOA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, jCACGOEHBOA_);
-      }
       if (nNPEIMCDGIP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, nNPEIMCDGIP_);
+          .computeUInt32Size(20000, nNPEIMCDGIP_);
       }
       if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, level_);
+          .computeUInt32Size(20001, level_);
       }
-      if (buffId_ != 0) {
+      if (jCACGOEHBOA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, buffId_);
+          .computeUInt32Size(20002, jCACGOEHBOA_);
       }
       if (guid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, guid_);
+          .computeUInt32Size(20003, guid_);
       }
-      if (detailCase_ == 297) {
+      if (buffId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(297, (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_);
+          .computeUInt32Size(20004, buffId_);
       }
-      if (detailCase_ == 471) {
+      if (detailCase_ == 20005) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(471, (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_);
+          .computeMessageSize(20005, (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_);
       }
-      if (detailCase_ == 610) {
+      if (detailCase_ == 20006) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(610, (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_);
+          .computeMessageSize(20006, (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_);
       }
-      if (detailCase_ == 698) {
+      if (detailCase_ == 20007) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(698, (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_);
+          .computeMessageSize(20007, (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_);
       }
-      if (detailCase_ == 1120) {
+      if (detailCase_ == 20008) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1120, (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_);
+          .computeMessageSize(20008, (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_);
       }
-      if (detailCase_ == 1184) {
+      if (detailCase_ == 20009) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1184, (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_);
+          .computeMessageSize(20009, (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_);
       }
-      if (detailCase_ == 1319) {
+      if (detailCase_ == 20010) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1319, (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_);
+          .computeMessageSize(20010, (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_);
+      }
+      if (detailCase_ == 20011) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20011, (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_);
       }
       return size;
     }
@@ -671,31 +671,31 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           != other.getBuffId()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 1184:
+        case 20005:
           if (!getHireLevelUpgradeBuffInfo()
               .equals(other.getHireLevelUpgradeBuffInfo())) return false;
           break;
-        case 698:
+        case 20006:
           if (!getActionPointsNoCostBuffInfo()
               .equals(other.getActionPointsNoCostBuffInfo())) return false;
           break;
-        case 471:
+        case 20007:
           if (!getNoQuestApCostAfterQuestFinishBuffInfo()
               .equals(other.getNoQuestApCostAfterQuestFinishBuffInfo())) return false;
           break;
-        case 610:
+        case 20008:
           if (!getRevenueBonusBuffInfo()
               .equals(other.getRevenueBonusBuffInfo())) return false;
           break;
-        case 297:
+        case 20009:
           if (!getAddTotalRevenueAfterActionsExecBuffInfo()
               .equals(other.getAddTotalRevenueAfterActionsExecBuffInfo())) return false;
           break;
-        case 1120:
+        case 20010:
           if (!getUpgradeToBonusFacilityRevenueBuffInfo()
               .equals(other.getUpgradeToBonusFacilityRevenueBuffInfo())) return false;
           break;
-        case 1319:
+        case 20011:
           if (!getExpandToReduceUpgradeCostBuffInfo()
               .equals(other.getExpandToReduceUpgradeCostBuffInfo())) return false;
           break;
@@ -724,31 +724,31 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       hash = (37 * hash) + BUFF_ID_FIELD_NUMBER;
       hash = (53 * hash) + getBuffId();
       switch (detailCase_) {
-        case 1184:
+        case 20005:
           hash = (37 * hash) + HIRE_LEVEL_UPGRADE_BUFF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getHireLevelUpgradeBuffInfo().hashCode();
           break;
-        case 698:
+        case 20006:
           hash = (37 * hash) + ACTION_POINTS_NO_COST_BUFF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getActionPointsNoCostBuffInfo().hashCode();
           break;
-        case 471:
+        case 20007:
           hash = (37 * hash) + NO_QUEST_AP_COST_AFTER_QUEST_FINISH_BUFF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getNoQuestApCostAfterQuestFinishBuffInfo().hashCode();
           break;
-        case 610:
+        case 20008:
           hash = (37 * hash) + REVENUE_BONUS_BUFF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getRevenueBonusBuffInfo().hashCode();
           break;
-        case 297:
+        case 20009:
           hash = (37 * hash) + ADD_TOTAL_REVENUE_AFTER_ACTIONS_EXEC_BUFF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getAddTotalRevenueAfterActionsExecBuffInfo().hashCode();
           break;
-        case 1120:
+        case 20010:
           hash = (37 * hash) + UPGRADE_TO_BONUS_FACILITY_REVENUE_BUFF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getUpgradeToBonusFacilityRevenueBuffInfo().hashCode();
           break;
-        case 1319:
+        case 20011:
           hash = (37 * hash) + EXPAND_TO_REDUCE_UPGRADE_COST_BUFF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getExpandToReduceUpgradeCostBuffInfo().hashCode();
           break;
@@ -968,31 +968,31 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.OEHOLOIDPEFOuterClass.OEHOLOIDPEF result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 1184 &&
+        if (detailCase_ == 20005 &&
             hireLevelUpgradeBuffInfoBuilder_ != null) {
           result.detail_ = hireLevelUpgradeBuffInfoBuilder_.build();
         }
-        if (detailCase_ == 698 &&
+        if (detailCase_ == 20006 &&
             actionPointsNoCostBuffInfoBuilder_ != null) {
           result.detail_ = actionPointsNoCostBuffInfoBuilder_.build();
         }
-        if (detailCase_ == 471 &&
+        if (detailCase_ == 20007 &&
             noQuestApCostAfterQuestFinishBuffInfoBuilder_ != null) {
           result.detail_ = noQuestApCostAfterQuestFinishBuffInfoBuilder_.build();
         }
-        if (detailCase_ == 610 &&
+        if (detailCase_ == 20008 &&
             revenueBonusBuffInfoBuilder_ != null) {
           result.detail_ = revenueBonusBuffInfoBuilder_.build();
         }
-        if (detailCase_ == 297 &&
+        if (detailCase_ == 20009 &&
             addTotalRevenueAfterActionsExecBuffInfoBuilder_ != null) {
           result.detail_ = addTotalRevenueAfterActionsExecBuffInfoBuilder_.build();
         }
-        if (detailCase_ == 1120 &&
+        if (detailCase_ == 20010 &&
             upgradeToBonusFacilityRevenueBuffInfoBuilder_ != null) {
           result.detail_ = upgradeToBonusFacilityRevenueBuffInfoBuilder_.build();
         }
-        if (detailCase_ == 1319 &&
+        if (detailCase_ == 20011 &&
             expandToReduceUpgradeCostBuffInfoBuilder_ != null) {
           result.detail_ = expandToReduceUpgradeCostBuffInfoBuilder_.build();
         }
@@ -1082,80 +1082,80 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
-                jCACGOEHBOA_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 48: {
+              case 160000: {
                 nNPEIMCDGIP_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 72: {
+              } // case 160000
+              case 160008: {
                 level_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 88: {
-                buffId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 160008
+              case 160016: {
+                jCACGOEHBOA_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 120: {
+              } // case 160016
+              case 160024: {
                 guid_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 120
-              case 2378: {
-                input.readMessage(
-                    internalGetAddTotalRevenueAfterActionsExecBuffInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 297;
+              } // case 160024
+              case 160032: {
+                buffId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 2378
-              case 3770: {
-                input.readMessage(
-                    internalGetNoQuestApCostAfterQuestFinishBuffInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 471;
-                break;
-              } // case 3770
-              case 4882: {
-                input.readMessage(
-                    internalGetRevenueBonusBuffInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 610;
-                break;
-              } // case 4882
-              case 5586: {
-                input.readMessage(
-                    internalGetActionPointsNoCostBuffInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 698;
-                break;
-              } // case 5586
-              case 8962: {
-                input.readMessage(
-                    internalGetUpgradeToBonusFacilityRevenueBuffInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 1120;
-                break;
-              } // case 8962
-              case 9474: {
+              } // case 160032
+              case 160042: {
                 input.readMessage(
                     internalGetHireLevelUpgradeBuffInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1184;
+                detailCase_ = 20005;
                 break;
-              } // case 9474
-              case 10554: {
+              } // case 160042
+              case 160050: {
+                input.readMessage(
+                    internalGetActionPointsNoCostBuffInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 20006;
+                break;
+              } // case 160050
+              case 160058: {
+                input.readMessage(
+                    internalGetNoQuestApCostAfterQuestFinishBuffInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 20007;
+                break;
+              } // case 160058
+              case 160066: {
+                input.readMessage(
+                    internalGetRevenueBonusBuffInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 20008;
+                break;
+              } // case 160066
+              case 160074: {
+                input.readMessage(
+                    internalGetAddTotalRevenueAfterActionsExecBuffInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 20009;
+                break;
+              } // case 160074
+              case 160082: {
+                input.readMessage(
+                    internalGetUpgradeToBonusFacilityRevenueBuffInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 20010;
+                break;
+              } // case 160082
+              case 160090: {
                 input.readMessage(
                     internalGetExpandToReduceUpgradeCostBuffInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1319;
+                detailCase_ = 20011;
                 break;
-              } // case 10554
+              } // case 160090
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1190,7 +1190,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nNPEIMCDGIP_ ;
       /**
-       * <code>uint32 NNPEIMCDGIP = 6;</code>
+       * <code>uint32 NNPEIMCDGIP = 20000;</code>
        * @return The nNPEIMCDGIP.
        */
       @java.lang.Override
@@ -1198,7 +1198,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return nNPEIMCDGIP_;
       }
       /**
-       * <code>uint32 NNPEIMCDGIP = 6;</code>
+       * <code>uint32 NNPEIMCDGIP = 20000;</code>
        * @param value The nNPEIMCDGIP to set.
        * @return This builder for chaining.
        */
@@ -1210,7 +1210,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 NNPEIMCDGIP = 6;</code>
+       * <code>uint32 NNPEIMCDGIP = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearNNPEIMCDGIP() {
@@ -1222,7 +1222,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int level_ ;
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 20001;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -1230,7 +1230,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return level_;
       }
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 20001;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -1242,7 +1242,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -1254,7 +1254,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int jCACGOEHBOA_ ;
       /**
-       * <code>uint32 JCACGOEHBOA = 5;</code>
+       * <code>uint32 JCACGOEHBOA = 20002;</code>
        * @return The jCACGOEHBOA.
        */
       @java.lang.Override
@@ -1262,7 +1262,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return jCACGOEHBOA_;
       }
       /**
-       * <code>uint32 JCACGOEHBOA = 5;</code>
+       * <code>uint32 JCACGOEHBOA = 20002;</code>
        * @param value The jCACGOEHBOA to set.
        * @return This builder for chaining.
        */
@@ -1274,7 +1274,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 JCACGOEHBOA = 5;</code>
+       * <code>uint32 JCACGOEHBOA = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearJCACGOEHBOA() {
@@ -1286,7 +1286,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int guid_ ;
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 20003;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -1294,7 +1294,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return guid_;
       }
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 20003;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -1306,7 +1306,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -1318,7 +1318,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int buffId_ ;
       /**
-       * <code>uint32 buff_id = 11;</code>
+       * <code>uint32 buff_id = 20004;</code>
        * @return The buffId.
        */
       @java.lang.Override
@@ -1326,7 +1326,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return buffId_;
       }
       /**
-       * <code>uint32 buff_id = 11;</code>
+       * <code>uint32 buff_id = 20004;</code>
        * @param value The buffId to set.
        * @return This builder for chaining.
        */
@@ -1338,7 +1338,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 buff_id = 11;</code>
+       * <code>uint32 buff_id = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearBuffId() {
@@ -1351,33 +1351,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo, emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.Builder, emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfoOrBuilder> hireLevelUpgradeBuffInfoBuilder_;
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        * @return Whether the hireLevelUpgradeBuffInfo field is set.
        */
       @java.lang.Override
       public boolean hasHireLevelUpgradeBuffInfo() {
-        return detailCase_ == 1184;
+        return detailCase_ == 20005;
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        * @return The hireLevelUpgradeBuffInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo getHireLevelUpgradeBuffInfo() {
         if (hireLevelUpgradeBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1184) {
+          if (detailCase_ == 20005) {
             return (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 1184) {
+          if (detailCase_ == 20005) {
             return hireLevelUpgradeBuffInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        */
       public Builder setHireLevelUpgradeBuffInfo(emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo value) {
         if (hireLevelUpgradeBuffInfoBuilder_ == null) {
@@ -1387,11 +1387,11 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           hireLevelUpgradeBuffInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 1184;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        */
       public Builder setHireLevelUpgradeBuffInfo(
           emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.Builder builderForValue) {
@@ -1401,15 +1401,15 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           hireLevelUpgradeBuffInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1184;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        */
       public Builder mergeHireLevelUpgradeBuffInfo(emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo value) {
         if (hireLevelUpgradeBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1184 &&
+          if (detailCase_ == 20005 &&
               detail_ != emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.newBuilder((emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1418,27 +1418,27 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 1184) {
+          if (detailCase_ == 20005) {
             hireLevelUpgradeBuffInfoBuilder_.mergeFrom(value);
           } else {
             hireLevelUpgradeBuffInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1184;
+        detailCase_ = 20005;
         return this;
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        */
       public Builder clearHireLevelUpgradeBuffInfo() {
         if (hireLevelUpgradeBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1184) {
+          if (detailCase_ == 20005) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1184) {
+          if (detailCase_ == 20005) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1447,33 +1447,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        */
       public emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.Builder getHireLevelUpgradeBuffInfoBuilder() {
         return internalGetHireLevelUpgradeBuffInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfoOrBuilder getHireLevelUpgradeBuffInfoOrBuilder() {
-        if ((detailCase_ == 1184) && (hireLevelUpgradeBuffInfoBuilder_ != null)) {
+        if ((detailCase_ == 20005) && (hireLevelUpgradeBuffInfoBuilder_ != null)) {
           return hireLevelUpgradeBuffInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1184) {
+          if (detailCase_ == 20005) {
             return (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;</code>
+       * <code>._HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo, emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.Builder, emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfoOrBuilder> 
           internalGetHireLevelUpgradeBuffInfoFieldBuilder() {
         if (hireLevelUpgradeBuffInfoBuilder_ == null) {
-          if (!(detailCase_ == 1184)) {
+          if (!(detailCase_ == 20005)) {
             detail_ = emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance();
           }
           hireLevelUpgradeBuffInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1483,7 +1483,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1184;
+        detailCase_ = 20005;
         onChanged();
         return hireLevelUpgradeBuffInfoBuilder_;
       }
@@ -1491,33 +1491,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo, emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.Builder, emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfoOrBuilder> actionPointsNoCostBuffInfoBuilder_;
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        * @return Whether the actionPointsNoCostBuffInfo field is set.
        */
       @java.lang.Override
       public boolean hasActionPointsNoCostBuffInfo() {
-        return detailCase_ == 698;
+        return detailCase_ == 20006;
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        * @return The actionPointsNoCostBuffInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo getActionPointsNoCostBuffInfo() {
         if (actionPointsNoCostBuffInfoBuilder_ == null) {
-          if (detailCase_ == 698) {
+          if (detailCase_ == 20006) {
             return (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 698) {
+          if (detailCase_ == 20006) {
             return actionPointsNoCostBuffInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        */
       public Builder setActionPointsNoCostBuffInfo(emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo value) {
         if (actionPointsNoCostBuffInfoBuilder_ == null) {
@@ -1527,11 +1527,11 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           actionPointsNoCostBuffInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 698;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        */
       public Builder setActionPointsNoCostBuffInfo(
           emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.Builder builderForValue) {
@@ -1541,15 +1541,15 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           actionPointsNoCostBuffInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 698;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        */
       public Builder mergeActionPointsNoCostBuffInfo(emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo value) {
         if (actionPointsNoCostBuffInfoBuilder_ == null) {
-          if (detailCase_ == 698 &&
+          if (detailCase_ == 20006 &&
               detail_ != emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.newBuilder((emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1558,27 +1558,27 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 698) {
+          if (detailCase_ == 20006) {
             actionPointsNoCostBuffInfoBuilder_.mergeFrom(value);
           } else {
             actionPointsNoCostBuffInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 698;
+        detailCase_ = 20006;
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        */
       public Builder clearActionPointsNoCostBuffInfo() {
         if (actionPointsNoCostBuffInfoBuilder_ == null) {
-          if (detailCase_ == 698) {
+          if (detailCase_ == 20006) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 698) {
+          if (detailCase_ == 20006) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1587,33 +1587,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        */
       public emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.Builder getActionPointsNoCostBuffInfoBuilder() {
         return internalGetActionPointsNoCostBuffInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfoOrBuilder getActionPointsNoCostBuffInfoOrBuilder() {
-        if ((detailCase_ == 698) && (actionPointsNoCostBuffInfoBuilder_ != null)) {
+        if ((detailCase_ == 20006) && (actionPointsNoCostBuffInfoBuilder_ != null)) {
           return actionPointsNoCostBuffInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 698) {
+          if (detailCase_ == 20006) {
             return (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;</code>
+       * <code>._ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo, emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.Builder, emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfoOrBuilder> 
           internalGetActionPointsNoCostBuffInfoFieldBuilder() {
         if (actionPointsNoCostBuffInfoBuilder_ == null) {
-          if (!(detailCase_ == 698)) {
+          if (!(detailCase_ == 20006)) {
             detail_ = emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance();
           }
           actionPointsNoCostBuffInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1623,7 +1623,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 698;
+        detailCase_ = 20006;
         onChanged();
         return actionPointsNoCostBuffInfoBuilder_;
       }
@@ -1631,33 +1631,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo, emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.Builder, emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfoOrBuilder> noQuestApCostAfterQuestFinishBuffInfoBuilder_;
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        * @return Whether the noQuestApCostAfterQuestFinishBuffInfo field is set.
        */
       @java.lang.Override
       public boolean hasNoQuestApCostAfterQuestFinishBuffInfo() {
-        return detailCase_ == 471;
+        return detailCase_ == 20007;
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        * @return The noQuestApCostAfterQuestFinishBuffInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo getNoQuestApCostAfterQuestFinishBuffInfo() {
         if (noQuestApCostAfterQuestFinishBuffInfoBuilder_ == null) {
-          if (detailCase_ == 471) {
+          if (detailCase_ == 20007) {
             return (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 471) {
+          if (detailCase_ == 20007) {
             return noQuestApCostAfterQuestFinishBuffInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        */
       public Builder setNoQuestApCostAfterQuestFinishBuffInfo(emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo value) {
         if (noQuestApCostAfterQuestFinishBuffInfoBuilder_ == null) {
@@ -1667,11 +1667,11 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           noQuestApCostAfterQuestFinishBuffInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 471;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        */
       public Builder setNoQuestApCostAfterQuestFinishBuffInfo(
           emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.Builder builderForValue) {
@@ -1681,15 +1681,15 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           noQuestApCostAfterQuestFinishBuffInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 471;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        */
       public Builder mergeNoQuestApCostAfterQuestFinishBuffInfo(emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo value) {
         if (noQuestApCostAfterQuestFinishBuffInfoBuilder_ == null) {
-          if (detailCase_ == 471 &&
+          if (detailCase_ == 20007 &&
               detail_ != emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.newBuilder((emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1698,27 +1698,27 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 471) {
+          if (detailCase_ == 20007) {
             noQuestApCostAfterQuestFinishBuffInfoBuilder_.mergeFrom(value);
           } else {
             noQuestApCostAfterQuestFinishBuffInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 471;
+        detailCase_ = 20007;
         return this;
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        */
       public Builder clearNoQuestApCostAfterQuestFinishBuffInfo() {
         if (noQuestApCostAfterQuestFinishBuffInfoBuilder_ == null) {
-          if (detailCase_ == 471) {
+          if (detailCase_ == 20007) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 471) {
+          if (detailCase_ == 20007) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1727,33 +1727,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        */
       public emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.Builder getNoQuestApCostAfterQuestFinishBuffInfoBuilder() {
         return internalGetNoQuestApCostAfterQuestFinishBuffInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfoOrBuilder getNoQuestApCostAfterQuestFinishBuffInfoOrBuilder() {
-        if ((detailCase_ == 471) && (noQuestApCostAfterQuestFinishBuffInfoBuilder_ != null)) {
+        if ((detailCase_ == 20007) && (noQuestApCostAfterQuestFinishBuffInfoBuilder_ != null)) {
           return noQuestApCostAfterQuestFinishBuffInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 471) {
+          if (detailCase_ == 20007) {
             return (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;</code>
+       * <code>._NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo, emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.Builder, emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfoOrBuilder> 
           internalGetNoQuestApCostAfterQuestFinishBuffInfoFieldBuilder() {
         if (noQuestApCostAfterQuestFinishBuffInfoBuilder_ == null) {
-          if (!(detailCase_ == 471)) {
+          if (!(detailCase_ == 20007)) {
             detail_ = emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance();
           }
           noQuestApCostAfterQuestFinishBuffInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1763,7 +1763,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 471;
+        detailCase_ = 20007;
         onChanged();
         return noQuestApCostAfterQuestFinishBuffInfoBuilder_;
       }
@@ -1771,33 +1771,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo, emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.Builder, emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfoOrBuilder> revenueBonusBuffInfoBuilder_;
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        * @return Whether the revenueBonusBuffInfo field is set.
        */
       @java.lang.Override
       public boolean hasRevenueBonusBuffInfo() {
-        return detailCase_ == 610;
+        return detailCase_ == 20008;
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        * @return The revenueBonusBuffInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo getRevenueBonusBuffInfo() {
         if (revenueBonusBuffInfoBuilder_ == null) {
-          if (detailCase_ == 610) {
+          if (detailCase_ == 20008) {
             return (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 610) {
+          if (detailCase_ == 20008) {
             return revenueBonusBuffInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        */
       public Builder setRevenueBonusBuffInfo(emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo value) {
         if (revenueBonusBuffInfoBuilder_ == null) {
@@ -1807,11 +1807,11 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           revenueBonusBuffInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 610;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        */
       public Builder setRevenueBonusBuffInfo(
           emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.Builder builderForValue) {
@@ -1821,15 +1821,15 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           revenueBonusBuffInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 610;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        */
       public Builder mergeRevenueBonusBuffInfo(emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo value) {
         if (revenueBonusBuffInfoBuilder_ == null) {
-          if (detailCase_ == 610 &&
+          if (detailCase_ == 20008 &&
               detail_ != emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.newBuilder((emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1838,27 +1838,27 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 610) {
+          if (detailCase_ == 20008) {
             revenueBonusBuffInfoBuilder_.mergeFrom(value);
           } else {
             revenueBonusBuffInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 610;
+        detailCase_ = 20008;
         return this;
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        */
       public Builder clearRevenueBonusBuffInfo() {
         if (revenueBonusBuffInfoBuilder_ == null) {
-          if (detailCase_ == 610) {
+          if (detailCase_ == 20008) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 610) {
+          if (detailCase_ == 20008) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1867,33 +1867,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        */
       public emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.Builder getRevenueBonusBuffInfoBuilder() {
         return internalGetRevenueBonusBuffInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfoOrBuilder getRevenueBonusBuffInfoOrBuilder() {
-        if ((detailCase_ == 610) && (revenueBonusBuffInfoBuilder_ != null)) {
+        if ((detailCase_ == 20008) && (revenueBonusBuffInfoBuilder_ != null)) {
           return revenueBonusBuffInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 610) {
+          if (detailCase_ == 20008) {
             return (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 610;</code>
+       * <code>._RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo, emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.Builder, emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfoOrBuilder> 
           internalGetRevenueBonusBuffInfoFieldBuilder() {
         if (revenueBonusBuffInfoBuilder_ == null) {
-          if (!(detailCase_ == 610)) {
+          if (!(detailCase_ == 20008)) {
             detail_ = emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance();
           }
           revenueBonusBuffInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1903,7 +1903,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 610;
+        detailCase_ = 20008;
         onChanged();
         return revenueBonusBuffInfoBuilder_;
       }
@@ -1911,33 +1911,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo, emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.Builder, emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfoOrBuilder> addTotalRevenueAfterActionsExecBuffInfoBuilder_;
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        * @return Whether the addTotalRevenueAfterActionsExecBuffInfo field is set.
        */
       @java.lang.Override
       public boolean hasAddTotalRevenueAfterActionsExecBuffInfo() {
-        return detailCase_ == 297;
+        return detailCase_ == 20009;
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        * @return The addTotalRevenueAfterActionsExecBuffInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo getAddTotalRevenueAfterActionsExecBuffInfo() {
         if (addTotalRevenueAfterActionsExecBuffInfoBuilder_ == null) {
-          if (detailCase_ == 297) {
+          if (detailCase_ == 20009) {
             return (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 297) {
+          if (detailCase_ == 20009) {
             return addTotalRevenueAfterActionsExecBuffInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        */
       public Builder setAddTotalRevenueAfterActionsExecBuffInfo(emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo value) {
         if (addTotalRevenueAfterActionsExecBuffInfoBuilder_ == null) {
@@ -1947,11 +1947,11 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           addTotalRevenueAfterActionsExecBuffInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 297;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        */
       public Builder setAddTotalRevenueAfterActionsExecBuffInfo(
           emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.Builder builderForValue) {
@@ -1961,15 +1961,15 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           addTotalRevenueAfterActionsExecBuffInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 297;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        */
       public Builder mergeAddTotalRevenueAfterActionsExecBuffInfo(emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo value) {
         if (addTotalRevenueAfterActionsExecBuffInfoBuilder_ == null) {
-          if (detailCase_ == 297 &&
+          if (detailCase_ == 20009 &&
               detail_ != emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.newBuilder((emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1978,27 +1978,27 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 297) {
+          if (detailCase_ == 20009) {
             addTotalRevenueAfterActionsExecBuffInfoBuilder_.mergeFrom(value);
           } else {
             addTotalRevenueAfterActionsExecBuffInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 297;
+        detailCase_ = 20009;
         return this;
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        */
       public Builder clearAddTotalRevenueAfterActionsExecBuffInfo() {
         if (addTotalRevenueAfterActionsExecBuffInfoBuilder_ == null) {
-          if (detailCase_ == 297) {
+          if (detailCase_ == 20009) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 297) {
+          if (detailCase_ == 20009) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2007,33 +2007,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        */
       public emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.Builder getAddTotalRevenueAfterActionsExecBuffInfoBuilder() {
         return internalGetAddTotalRevenueAfterActionsExecBuffInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfoOrBuilder getAddTotalRevenueAfterActionsExecBuffInfoOrBuilder() {
-        if ((detailCase_ == 297) && (addTotalRevenueAfterActionsExecBuffInfoBuilder_ != null)) {
+        if ((detailCase_ == 20009) && (addTotalRevenueAfterActionsExecBuffInfoBuilder_ != null)) {
           return addTotalRevenueAfterActionsExecBuffInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 297) {
+          if (detailCase_ == 20009) {
             return (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;</code>
+       * <code>._AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo, emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.Builder, emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfoOrBuilder> 
           internalGetAddTotalRevenueAfterActionsExecBuffInfoFieldBuilder() {
         if (addTotalRevenueAfterActionsExecBuffInfoBuilder_ == null) {
-          if (!(detailCase_ == 297)) {
+          if (!(detailCase_ == 20009)) {
             detail_ = emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.getDefaultInstance();
           }
           addTotalRevenueAfterActionsExecBuffInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2043,7 +2043,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 297;
+        detailCase_ = 20009;
         onChanged();
         return addTotalRevenueAfterActionsExecBuffInfoBuilder_;
       }
@@ -2051,33 +2051,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo, emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.Builder, emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfoOrBuilder> upgradeToBonusFacilityRevenueBuffInfoBuilder_;
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        * @return Whether the upgradeToBonusFacilityRevenueBuffInfo field is set.
        */
       @java.lang.Override
       public boolean hasUpgradeToBonusFacilityRevenueBuffInfo() {
-        return detailCase_ == 1120;
+        return detailCase_ == 20010;
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        * @return The upgradeToBonusFacilityRevenueBuffInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo getUpgradeToBonusFacilityRevenueBuffInfo() {
         if (upgradeToBonusFacilityRevenueBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1120) {
+          if (detailCase_ == 20010) {
             return (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 1120) {
+          if (detailCase_ == 20010) {
             return upgradeToBonusFacilityRevenueBuffInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        */
       public Builder setUpgradeToBonusFacilityRevenueBuffInfo(emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo value) {
         if (upgradeToBonusFacilityRevenueBuffInfoBuilder_ == null) {
@@ -2087,11 +2087,11 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           upgradeToBonusFacilityRevenueBuffInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 1120;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        */
       public Builder setUpgradeToBonusFacilityRevenueBuffInfo(
           emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.Builder builderForValue) {
@@ -2101,15 +2101,15 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           upgradeToBonusFacilityRevenueBuffInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1120;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        */
       public Builder mergeUpgradeToBonusFacilityRevenueBuffInfo(emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo value) {
         if (upgradeToBonusFacilityRevenueBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1120 &&
+          if (detailCase_ == 20010 &&
               detail_ != emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.newBuilder((emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2118,27 +2118,27 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 1120) {
+          if (detailCase_ == 20010) {
             upgradeToBonusFacilityRevenueBuffInfoBuilder_.mergeFrom(value);
           } else {
             upgradeToBonusFacilityRevenueBuffInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1120;
+        detailCase_ = 20010;
         return this;
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        */
       public Builder clearUpgradeToBonusFacilityRevenueBuffInfo() {
         if (upgradeToBonusFacilityRevenueBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1120) {
+          if (detailCase_ == 20010) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1120) {
+          if (detailCase_ == 20010) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2147,33 +2147,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        */
       public emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.Builder getUpgradeToBonusFacilityRevenueBuffInfoBuilder() {
         return internalGetUpgradeToBonusFacilityRevenueBuffInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfoOrBuilder getUpgradeToBonusFacilityRevenueBuffInfoOrBuilder() {
-        if ((detailCase_ == 1120) && (upgradeToBonusFacilityRevenueBuffInfoBuilder_ != null)) {
+        if ((detailCase_ == 20010) && (upgradeToBonusFacilityRevenueBuffInfoBuilder_ != null)) {
           return upgradeToBonusFacilityRevenueBuffInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1120) {
+          if (detailCase_ == 20010) {
             return (emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;</code>
+       * <code>._UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo, emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.Builder, emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfoOrBuilder> 
           internalGetUpgradeToBonusFacilityRevenueBuffInfoFieldBuilder() {
         if (upgradeToBonusFacilityRevenueBuffInfoBuilder_ == null) {
-          if (!(detailCase_ == 1120)) {
+          if (!(detailCase_ == 20010)) {
             detail_ = emu.grasscutter.net.proto.UpgradeToBonusFacilityRevenueBuffInfo._UpgradeToBonusFacilityRevenueBuffInfo.getDefaultInstance();
           }
           upgradeToBonusFacilityRevenueBuffInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2183,7 +2183,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1120;
+        detailCase_ = 20010;
         onChanged();
         return upgradeToBonusFacilityRevenueBuffInfoBuilder_;
       }
@@ -2191,33 +2191,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo, emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.Builder, emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfoOrBuilder> expandToReduceUpgradeCostBuffInfoBuilder_;
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        * @return Whether the expandToReduceUpgradeCostBuffInfo field is set.
        */
       @java.lang.Override
       public boolean hasExpandToReduceUpgradeCostBuffInfo() {
-        return detailCase_ == 1319;
+        return detailCase_ == 20011;
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        * @return The expandToReduceUpgradeCostBuffInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo getExpandToReduceUpgradeCostBuffInfo() {
         if (expandToReduceUpgradeCostBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1319) {
+          if (detailCase_ == 20011) {
             return (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 1319) {
+          if (detailCase_ == 20011) {
             return expandToReduceUpgradeCostBuffInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        */
       public Builder setExpandToReduceUpgradeCostBuffInfo(emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo value) {
         if (expandToReduceUpgradeCostBuffInfoBuilder_ == null) {
@@ -2227,11 +2227,11 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           expandToReduceUpgradeCostBuffInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 1319;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        */
       public Builder setExpandToReduceUpgradeCostBuffInfo(
           emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.Builder builderForValue) {
@@ -2241,15 +2241,15 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           expandToReduceUpgradeCostBuffInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1319;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        */
       public Builder mergeExpandToReduceUpgradeCostBuffInfo(emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo value) {
         if (expandToReduceUpgradeCostBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1319 &&
+          if (detailCase_ == 20011 &&
               detail_ != emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.newBuilder((emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2258,27 +2258,27 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 1319) {
+          if (detailCase_ == 20011) {
             expandToReduceUpgradeCostBuffInfoBuilder_.mergeFrom(value);
           } else {
             expandToReduceUpgradeCostBuffInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1319;
+        detailCase_ = 20011;
         return this;
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        */
       public Builder clearExpandToReduceUpgradeCostBuffInfo() {
         if (expandToReduceUpgradeCostBuffInfoBuilder_ == null) {
-          if (detailCase_ == 1319) {
+          if (detailCase_ == 20011) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1319) {
+          if (detailCase_ == 20011) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2287,33 +2287,33 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        */
       public emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.Builder getExpandToReduceUpgradeCostBuffInfoBuilder() {
         return internalGetExpandToReduceUpgradeCostBuffInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfoOrBuilder getExpandToReduceUpgradeCostBuffInfoOrBuilder() {
-        if ((detailCase_ == 1319) && (expandToReduceUpgradeCostBuffInfoBuilder_ != null)) {
+        if ((detailCase_ == 20011) && (expandToReduceUpgradeCostBuffInfoBuilder_ != null)) {
           return expandToReduceUpgradeCostBuffInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1319) {
+          if (detailCase_ == 20011) {
             return (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) detail_;
           }
           return emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;</code>
+       * <code>._ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo, emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.Builder, emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfoOrBuilder> 
           internalGetExpandToReduceUpgradeCostBuffInfoFieldBuilder() {
         if (expandToReduceUpgradeCostBuffInfoBuilder_ == null) {
-          if (!(detailCase_ == 1319)) {
+          if (!(detailCase_ == 20011)) {
             detail_ = emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance();
           }
           expandToReduceUpgradeCostBuffInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2323,7 +2323,7 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1319;
+        detailCase_ = 20011;
         onChanged();
         return expandToReduceUpgradeCostBuffInfoBuilder_;
       }
@@ -2400,25 +2400,26 @@ public final class OEHOLOIDPEFOuterClass extends com.google.protobuf.GeneratedFi
       "adeBuffInfo.proto\032,_NoQuestApCostAfterQu" +
       "estFinishBuffInfo.proto\032\033_RevenueBonusBu" +
       "ffInfo.proto\032,_UpgradeToBonusFacilityRev" +
-      "enueBuffInfo.proto\"\275\005\n\013OEHOLOIDPEF\022\023\n\013NN" +
-      "PEIMCDGIP\030\006 \001(\r\022\r\n\005level\030\t \001(\r\022\023\n\013JCACGO" +
-      "EHBOA\030\005 \001(\r\022\014\n\004guid\030\017 \001(\r\022\017\n\007buff_id\030\013 \001" +
-      "(\r\022C\n\034hire_level_upgrade_buff_info\030\240\t \001(" +
-      "\0132\032._HireLevelUpgradeBuffInfoH\000\022H\n\037actio" +
-      "n_points_no_cost_buff_info\030\272\005 \001(\0132\034._Act" +
-      "ionPointsNoCostBuffInfoH\000\022a\n-no_quest_ap" +
-      "_cost_after_quest_finish_buff_info\030\327\003 \001(" +
-      "\0132\'._NoQuestApCostAfterQuestFinishBuffIn" +
-      "foH\000\022:\n\027revenue_bonus_buff_info\030\342\004 \001(\0132\026" +
-      "._RevenueBonusBuffInfoH\000\022d\n.add_total_re" +
-      "venue_after_actions_exec_buff_info\030\251\002 \001(" +
-      "\0132)._AddTotalRevenueAfterActionsExecBuff" +
-      "InfoH\000\022_\n+upgrade_to_bonus_facility_reve" +
-      "nue_buff_info\030\340\010 \001(\0132\'._UpgradeToBonusFa" +
-      "cilityRevenueBuffInfoH\000\022W\n\'expand_to_red" +
-      "uce_upgrade_cost_buff_info\030\247\n \001(\0132#._Exp" +
-      "andToReduceUpgradeCostBuffInfoH\000B\010\n\006deta" +
-      "ilB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "enueBuffInfo.proto\"\316\005\n\013OEHOLOIDPEF\022\025\n\013NN" +
+      "PEIMCDGIP\030\240\234\001 \001(\r\022\017\n\005level\030\241\234\001 \001(\r\022\025\n\013JC" +
+      "ACGOEHBOA\030\242\234\001 \001(\r\022\016\n\004guid\030\243\234\001 \001(\r\022\021\n\007buf" +
+      "f_id\030\244\234\001 \001(\r\022D\n\034hire_level_upgrade_buff_" +
+      "info\030\245\234\001 \001(\0132\032._HireLevelUpgradeBuffInfo" +
+      "H\000\022I\n\037action_points_no_cost_buff_info\030\246\234" +
+      "\001 \001(\0132\034._ActionPointsNoCostBuffInfoH\000\022b\n" +
+      "-no_quest_ap_cost_after_quest_finish_buf" +
+      "f_info\030\247\234\001 \001(\0132\'._NoQuestApCostAfterQues" +
+      "tFinishBuffInfoH\000\022;\n\027revenue_bonus_buff_" +
+      "info\030\250\234\001 \001(\0132\026._RevenueBonusBuffInfoH\000\022e" +
+      "\n.add_total_revenue_after_actions_exec_b" +
+      "uff_info\030\251\234\001 \001(\0132)._AddTotalRevenueAfter" +
+      "ActionsExecBuffInfoH\000\022`\n+upgrade_to_bonu" +
+      "s_facility_revenue_buff_info\030\252\234\001 \001(\0132\'._" +
+      "UpgradeToBonusFacilityRevenueBuffInfoH\000\022" +
+      "X\n\'expand_to_reduce_upgrade_cost_buff_in" +
+      "fo\030\253\234\001 \001(\0132#._ExpandToReduceUpgradeCostB" +
+      "uffInfoH\000B\010\n\006detailB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

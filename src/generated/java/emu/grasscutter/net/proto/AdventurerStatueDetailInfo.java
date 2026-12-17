@@ -55,42 +55,42 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         int index);
 
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return A list containing the openStageList.
      */
     java.util.List<java.lang.Integer> getOpenStageListList();
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return The count of openStageList.
      */
     int getOpenStageListCount();
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @param index The index of the element to return.
      * @return The openStageList at the given index.
      */
     int getOpenStageList(int index);
 
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo> 
         getPhotoGoalInfoListList();
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo getPhotoGoalInfoList(int index);
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     int getPhotoGoalInfoListCount();
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfoOrBuilder> 
         getPhotoGoalInfoListOrBuilderList();
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfoOrBuilder getPhotoGoalInfoListOrBuilder(
         int index);
@@ -224,12 +224,12 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
       return gPBHPMHGEIJ_.get(index);
     }
 
-    public static final int OPEN_STAGE_LIST_FIELD_NUMBER = 5;
+    public static final int OPEN_STAGE_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList openStageList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return A list containing the openStageList.
      */
     @java.lang.Override
@@ -238,14 +238,14 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
       return openStageList_;
     }
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @return The count of openStageList.
      */
     public int getOpenStageListCount() {
       return openStageList_.size();
     }
     /**
-     * <code>repeated uint32 open_stage_list = 5;</code>
+     * <code>repeated uint32 open_stage_list = 14;</code>
      * @param index The index of the element to return.
      * @return The openStageList at the given index.
      */
@@ -254,18 +254,18 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
     }
     private int openStageListMemoizedSerializedSize = -1;
 
-    public static final int _PHOTO_GOAL_INFO_LIST_FIELD_NUMBER = 10;
+    public static final int _PHOTO_GOAL_INFO_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo> PhotoGoalInfoList_;
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo> getPhotoGoalInfoListList() {
       return PhotoGoalInfoList_;
     }
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfoOrBuilder> 
@@ -273,21 +273,21 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
       return PhotoGoalInfoList_;
     }
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     @java.lang.Override
     public int getPhotoGoalInfoListCount() {
       return PhotoGoalInfoList_.size();
     }
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo getPhotoGoalInfoList(int index) {
       return PhotoGoalInfoList_.get(index);
     }
     /**
-     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+     * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfoOrBuilder getPhotoGoalInfoListOrBuilder(
@@ -384,15 +384,15 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < PhotoGoalInfoList_.size(); i++) {
+        output.writeMessage(9, PhotoGoalInfoList_.get(i));
+      }
       if (getOpenStageListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(openStageListMemoizedSerializedSize);
       }
       for (int i = 0; i < openStageList_.size(); i++) {
         output.writeUInt32NoTag(openStageList_.getInt(i));
-      }
-      for (int i = 0; i < PhotoGoalInfoList_.size(); i++) {
-        output.writeMessage(10, PhotoGoalInfoList_.get(i));
       }
       for (int i = 0; i < gPBHPMHGEIJ_.size(); i++) {
         output.writeMessage(20000, gPBHPMHGEIJ_.get(i));
@@ -413,6 +413,15 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = PhotoGoalInfoList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(PhotoGoalInfoList_.get(i));
+            }
+            size += 1 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < openStageList_.size(); i++) {
@@ -427,15 +436,6 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         }
         openStageListMemoizedSerializedSize = dataSize;
       }
-
-          {
-            final int count = PhotoGoalInfoList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(PhotoGoalInfoList_.get(i));
-            }
-            size += 1 * count;
-          }
 
           {
             final int count = gPBHPMHGEIJ_.size();
@@ -906,23 +906,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 40: {
-                int v = input.readUInt32();
-                ensureOpenStageListIsMutable();
-                openStageList_.addInt(v);
-                break;
-              } // case 40
-              case 42: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureOpenStageListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  openStageList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 42
-              case 82: {
+              case 74: {
                 emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.parser(),
@@ -934,7 +918,23 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
                   PhotoGoalInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 74
+              case 112: {
+                int v = input.readUInt32();
+                ensureOpenStageListIsMutable();
+                openStageList_.addInt(v);
+                break;
+              } // case 112
+              case 114: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureOpenStageListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  openStageList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 114
               case 160002: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
@@ -1235,7 +1235,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @return A list containing the openStageList.
        */
       public java.util.List<java.lang.Integer>
@@ -1244,14 +1244,14 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return openStageList_;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @return The count of openStageList.
        */
       public int getOpenStageListCount() {
         return openStageList_.size();
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param index The index of the element to return.
        * @return The openStageList at the given index.
        */
@@ -1259,7 +1259,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return openStageList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param index The index to set the value at.
        * @param value The openStageList to set.
        * @return This builder for chaining.
@@ -1274,7 +1274,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param value The openStageList to add.
        * @return This builder for chaining.
        */
@@ -1287,7 +1287,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @param values The openStageList to add.
        * @return This builder for chaining.
        */
@@ -1301,7 +1301,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 5;</code>
+       * <code>repeated uint32 open_stage_list = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenStageList() {
@@ -1324,7 +1324,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo, emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder, emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfoOrBuilder> PhotoGoalInfoListBuilder_;
 
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo> getPhotoGoalInfoListList() {
         if (PhotoGoalInfoListBuilder_ == null) {
@@ -1334,7 +1334,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public int getPhotoGoalInfoListCount() {
         if (PhotoGoalInfoListBuilder_ == null) {
@@ -1344,7 +1344,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo getPhotoGoalInfoList(int index) {
         if (PhotoGoalInfoListBuilder_ == null) {
@@ -1354,7 +1354,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder setPhotoGoalInfoList(
           int index, emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo value) {
@@ -1369,7 +1369,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder setPhotoGoalInfoList(
           int index, emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder builderForValue) {
@@ -1383,7 +1383,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder addPhotoGoalInfoList(emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo value) {
         if (PhotoGoalInfoListBuilder_ == null) {
@@ -1397,7 +1397,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder addPhotoGoalInfoList(
           int index, emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo value) {
@@ -1412,7 +1412,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder addPhotoGoalInfoList(
           emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder builderForValue) {
@@ -1426,7 +1426,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder addPhotoGoalInfoList(
           int index, emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder builderForValue) {
@@ -1440,7 +1440,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder addAllPhotoGoalInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo> values) {
@@ -1455,7 +1455,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder clearPhotoGoalInfoList() {
         if (PhotoGoalInfoListBuilder_ == null) {
@@ -1468,7 +1468,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public Builder removePhotoGoalInfoList(int index) {
         if (PhotoGoalInfoListBuilder_ == null) {
@@ -1481,14 +1481,14 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder getPhotoGoalInfoListBuilder(
           int index) {
         return internalGetPhotoGoalInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfoOrBuilder getPhotoGoalInfoListOrBuilder(
           int index) {
@@ -1498,7 +1498,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfoOrBuilder> 
            getPhotoGoalInfoListOrBuilderList() {
@@ -1509,14 +1509,14 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder addPhotoGoalInfoListBuilder() {
         return internalGetPhotoGoalInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder addPhotoGoalInfoListBuilder(
           int index) {
@@ -1524,7 +1524,7 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 10;</code>
+       * <code>repeated ._AdventurerStatuePhotoGoalInfo _photo_goal_info_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AdventurerStatuePhotoGoalInfo._AdventurerStatuePhotoGoalInfo.Builder> 
            getPhotoGoalInfoListBuilderList() {
@@ -1944,8 +1944,8 @@ public final class AdventurerStatueDetailInfo extends com.google.protobuf.Genera
       "mParam.proto\032$_AdventurerStatuePhotoGoal" +
       "Info.proto\"\201\002\n\033_AdventurerStatueDetailIn" +
       "fo\022!\n\013GPBHPMHGEIJ\030\240\234\001 \003(\0132\n.ItemParam\022\027\n" +
-      "\017open_stage_list\030\005 \003(\r\022>\n\025_photo_goal_in" +
-      "fo_list\030\n \003(\0132\037._AdventurerStatuePhotoGo" +
+      "\017open_stage_list\030\016 \003(\r\022>\n\025_photo_goal_in" +
+      "fo_list\030\t \003(\0132\037._AdventurerStatuePhotoGo" +
       "alInfo\022!\n\013LHPCAMJGPPN\030\241\234\001 \003(\0132\n.ItemPara" +
       "m\022\025\n\013DLKAPMLCIGN\030\242\234\001 \001(\r\022\025\n\013MLJLLMKIAEK\030" +
       "\243\234\001 \001(\r\022\025\n\013HAEEPFDNNIJ\030\244\234\001 \001(\rB\033\n\031emu.gr" +

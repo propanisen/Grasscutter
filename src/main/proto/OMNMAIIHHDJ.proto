@@ -7,14 +7,14 @@ import "OLNDJCHOPMC.proto";
 import "Uint32Pair.proto";
 
 message OMNMAIIHHDJ {
-  repeated OLNDJCHOPMC PDNALAKIIKL = 8;
-  repeated FIIHDNCNDHH record_list = 2;
-  repeated Uint32Pair AABFCMMGMKE = 9;
-  repeated Uint32Pair KEJAEGGMIBJ = 5;
-  uint32 IKADJGPFNOI = 12;
-  uint32 HBCLKADPLED = 15;
-  uint32 PDDGCIDOLBL = 7;
-  bool is_open = 13;
-  bool FHIOEKBKAJF = 1;
-  uint64 HALOGJLKGLB = 6;
+  repeated OLNDJCHOPMC PDNALAKIIKL = 20000;
+  repeated FIIHDNCNDHH record_list = 20001;
+  repeated Uint32Pair AABFCMMGMKE = 20002;
+  repeated Uint32Pair KEJAEGGMIBJ = 20003;
+  uint32 IKADJGPFNOI = 10;
+  uint32 HBCLKADPLED = 20004;
+  uint32 PDDGCIDOLBL = 20005;
+  bool is_open = 20006;
+  bool FHIOEKBKAJF = 20007;
+  uint64 HALOGJLKGLB = 20008;
 }

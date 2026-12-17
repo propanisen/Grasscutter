@@ -3,12 +3,12 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message NPLDPCGLKMK {
-  repeated uint32 BGKNOBGMOIP = 4;
-  repeated uint32 JFAEGBAKLOB = 13;
-  repeated uint32 EBFKBDLLJGC = 5;
-  repeated uint32 AHAPLEIGAPI = 15;
-  bool is_open = 3;
-  bool is_finish = 6;
-  uint32 level_id = 9;
-  uint32 score = 8;
+  repeated uint32 BGKNOBGMOIP = 20000;
+  repeated uint32 JFAEGBAKLOB = 20001;
+  repeated uint32 EBFKBDLLJGC = 20002;
+  repeated uint32 AHAPLEIGAPI = 20003;
+  bool is_open = 20004;
+  bool is_finish = 20005;
+  uint32 level_id = 20006;
+  uint32 score = 20007;
 }

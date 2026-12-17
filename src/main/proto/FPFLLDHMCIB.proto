@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "_ActivityAvatarInfo.proto";
 
 message FPFLLDHMCIB {
-  repeated _ActivityAvatarInfo avatar_list = 6;
+  repeated _ActivityAvatarInfo avatar_list = 10;
 }

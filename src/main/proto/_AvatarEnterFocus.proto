@@ -5,10 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "HHEDHCFPEKM.proto";
 
 message _AvatarEnterFocus {
-  HHEDHCFPEKM offset = 2;
-  float FCHFDEKPEMN = 4;
-  float HAIGJANNIKM = 1;
-  float LNCDOHGMNKE = 6;
-  float ACAADMLKLOC = 5;
-  float IFDOOECCCPJ = 3;
+  HHEDHCFPEKM offset = 20000;
+  float FCHFDEKPEMN = 20001;
+  float HAIGJANNIKM = 20002;
+  float LNCDOHGMNKE = 20003;
+  float ACAADMLKLOC = 20004;
+  float IFDOOECCCPJ = 20005;
 }

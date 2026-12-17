@@ -31,31 +31,31 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> 
         getLevelDataListList();
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo getLevelDataList(int index);
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     int getLevelDataListCount();
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> 
         getLevelDataListOrBuilderList();
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder getLevelDataListOrBuilder(
         int index);
 
     /**
-     * <code>bool is_gcg_pve_mode_open = 3;</code>
+     * <code>bool is_gcg_pve_mode_open = 8;</code>
      * @return The isGcgPveModeOpen.
      */
     boolean getIsGcgPveModeOpen();
@@ -103,18 +103,18 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.class, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 5;
+    public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> levelDataList_;
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> getLevelDataListList() {
       return levelDataList_;
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> 
@@ -122,21 +122,21 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       return levelDataList_;
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     @java.lang.Override
     public int getLevelDataListCount() {
       return levelDataList_.size();
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo getLevelDataList(int index) {
       return levelDataList_.get(index);
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder getLevelDataListOrBuilder(
@@ -144,10 +144,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       return levelDataList_.get(index);
     }
 
-    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 3;
+    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 8;
     private boolean isGcgPveModeOpen_ = false;
     /**
-     * <code>bool is_gcg_pve_mode_open = 3;</code>
+     * <code>bool is_gcg_pve_mode_open = 8;</code>
      * @return The isGcgPveModeOpen.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isGcgPveModeOpen_ != false) {
-        output.writeBool(3, isGcgPveModeOpen_);
+        output.writeBool(8, isGcgPveModeOpen_);
       }
       for (int i = 0; i < levelDataList_.size(); i++) {
-        output.writeMessage(5, levelDataList_.get(i));
+        output.writeMessage(10, levelDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +181,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (isGcgPveModeOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isGcgPveModeOpen_);
+          .computeBoolSize(8, isGcgPveModeOpen_);
       }
 
           {
@@ -493,12 +493,12 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 64: {
                 isGcgPveModeOpen_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 42: {
+              } // case 64
+              case 82: {
                 emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.parser(),
@@ -510,7 +510,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
                   levelDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +541,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> levelDataListBuilder_;
 
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> getLevelDataListList() {
         if (levelDataListBuilder_ == null) {
@@ -551,7 +551,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public int getLevelDataListCount() {
         if (levelDataListBuilder_ == null) {
@@ -561,7 +561,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo getLevelDataList(int index) {
         if (levelDataListBuilder_ == null) {
@@ -571,7 +571,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder setLevelDataList(
           int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo value) {
@@ -586,7 +586,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder setLevelDataList(
           int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder builderForValue) {
@@ -600,7 +600,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder addLevelDataList(emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo value) {
         if (levelDataListBuilder_ == null) {
@@ -614,7 +614,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder addLevelDataList(
           int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo value) {
@@ -629,7 +629,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder addLevelDataList(
           emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder builderForValue) {
@@ -643,7 +643,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder addLevelDataList(
           int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder builderForValue) {
@@ -657,7 +657,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder addAllLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> values) {
@@ -672,7 +672,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder clearLevelDataList() {
         if (levelDataListBuilder_ == null) {
@@ -685,7 +685,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public Builder removeLevelDataList(int index) {
         if (levelDataListBuilder_ == null) {
@@ -698,14 +698,14 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder getLevelDataListBuilder(
           int index) {
         return internalGetLevelDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder getLevelDataListOrBuilder(
           int index) {
@@ -715,7 +715,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> 
            getLevelDataListOrBuilderList() {
@@ -726,14 +726,14 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder addLevelDataListBuilder() {
         return internalGetLevelDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder addLevelDataListBuilder(
           int index) {
@@ -741,7 +741,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated .GCGPVELevelDataInfo level_data_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder> 
            getLevelDataListBuilderList() {
@@ -764,7 +764,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
 
       private boolean isGcgPveModeOpen_ ;
       /**
-       * <code>bool is_gcg_pve_mode_open = 3;</code>
+       * <code>bool is_gcg_pve_mode_open = 8;</code>
        * @return The isGcgPveModeOpen.
        */
       @java.lang.Override
@@ -772,7 +772,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return isGcgPveModeOpen_;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 3;</code>
+       * <code>bool is_gcg_pve_mode_open = 8;</code>
        * @param value The isGcgPveModeOpen to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 3;</code>
+       * <code>bool is_gcg_pve_mode_open = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGcgPveModeOpen() {
@@ -861,8 +861,8 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\027_GCGPveDetailInfo.proto\032\031GCGPVELevelDa" +
       "taInfo.proto\"`\n\021_GCGPveDetailInfo\022-\n\017lev" +
-      "el_data_list\030\005 \003(\0132\024.GCGPVELevelDataInfo" +
-      "\022\034\n\024is_gcg_pve_mode_open\030\003 \001(\010B\033\n\031emu.gr" +
+      "el_data_list\030\n \003(\0132\024.GCGPVELevelDataInfo" +
+      "\022\034\n\024is_gcg_pve_mode_open\030\010 \001(\010B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

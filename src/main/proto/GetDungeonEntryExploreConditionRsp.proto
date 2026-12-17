@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "DungeonEntryCond.proto";
 
 message GetDungeonEntryExploreConditionRsp {
-  DungeonEntryCond dungeon_entry_cond = 3;
-  int32 retcode = 12;
+  DungeonEntryCond dungeon_entry_cond = 4;
+  int32 retcode = 1;
 }

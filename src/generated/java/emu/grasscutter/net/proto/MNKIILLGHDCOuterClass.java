@@ -31,13 +31,13 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 min_finish_time = 4;</code>
+     * <code>uint32 min_finish_time = 6;</code>
      * @return The minFinishTime.
      */
     int getMinFinishTime();
 
     /**
-     * <code>bool is_open = 1;</code>
+     * <code>bool is_open = 8;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
@@ -90,10 +90,10 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.class, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder.class);
     }
 
-    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 4;
+    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 6;
     private int minFinishTime_ = 0;
     /**
-     * <code>uint32 min_finish_time = 4;</code>
+     * <code>uint32 min_finish_time = 6;</code>
      * @return The minFinishTime.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
       return minFinishTime_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 1;
+    public static final int IS_OPEN_FIELD_NUMBER = 8;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 1;</code>
+     * <code>bool is_open = 8;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -137,11 +137,11 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isOpen_ != false) {
-        output.writeBool(1, isOpen_);
-      }
       if (minFinishTime_ != 0) {
-        output.writeUInt32(4, minFinishTime_);
+        output.writeUInt32(6, minFinishTime_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(8, isOpen_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(13, levelId_);
@@ -150,13 +150,13 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isOpen_);
-      }
       if (minFinishTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, minFinishTime_);
+          .computeUInt32Size(6, minFinishTime_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, isOpen_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -433,16 +433,16 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 32: {
+              case 48: {
                 minFinishTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
+              } // case 48
+              case 64: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               case 104: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -467,7 +467,7 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int minFinishTime_ ;
       /**
-       * <code>uint32 min_finish_time = 4;</code>
+       * <code>uint32 min_finish_time = 6;</code>
        * @return The minFinishTime.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
         return minFinishTime_;
       }
       /**
-       * <code>uint32 min_finish_time = 4;</code>
+       * <code>uint32 min_finish_time = 6;</code>
        * @param value The minFinishTime to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 min_finish_time = 4;</code>
+       * <code>uint32 min_finish_time = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearMinFinishTime() {
@@ -499,7 +499,7 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 8;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 8;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 1;</code>
+       * <code>bool is_open = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -627,7 +627,7 @@ public final class MNKIILLGHDCOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021MNKIILLGHDC.proto\"I\n\013MNKIILLGHDC\022\027\n\017mi" +
-      "n_finish_time\030\004 \001(\r\022\017\n\007is_open\030\001 \001(\010\022\020\n\010" +
+      "n_finish_time\030\006 \001(\r\022\017\n\007is_open\030\010 \001(\010\022\020\n\010" +
       "level_id\030\r \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };

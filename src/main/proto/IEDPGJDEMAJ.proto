@@ -5,10 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "_ActivityAvatarInfo.proto";
 
 message IEDPGJDEMAJ {
-  repeated uint32 AGILCKGHLME = 13;
-  repeated _ActivityAvatarInfo avatar_list = 12;
-  bool is_finish = 9;
-  bool is_open = 7;
-  uint32 max_score = 4;
-  uint32 level_id = 2;
+  repeated uint32 AGILCKGHLME = 20000;
+  repeated _ActivityAvatarInfo avatar_list = 20001;
+  bool is_finish = 20002;
+  bool is_open = 20003;
+  uint32 max_score = 20004;
+  uint32 level_id = 20005;
 }

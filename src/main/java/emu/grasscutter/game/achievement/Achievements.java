@@ -423,7 +423,7 @@ public class Achievements {
                     || goalData.getFinishRewardId() <= 0
                     || !isGoalComplete(
                             i, GameData.getAchievementDataMap().values(), this::isFinished)) {
-                Grasscutter.getLogger().warn("null returned while getting goal reward data!");
+                Grasscutter.getLogger().warn("null returned while getting goal reward data! ids={}", ids);
                 this.player.sendPacket(new PacketTakeAchievementGoalRewardRsp());
                 return;
             }

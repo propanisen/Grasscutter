@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HEEIDHNNCDM {
-  bool is_finished = 3;
-  uint32 level_id = 6;
-  uint32 LNBCBJKMHCO = 8;
+  bool is_finished = 20000;
+  uint32 level_id = 20001;
+  uint32 LNBCBJKMHCO = 20002;
 }

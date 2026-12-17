@@ -31,25 +31,25 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 EENNPDEJDJC = 4;</code>
+     * <code>uint32 EENNPDEJDJC = 7;</code>
      * @return The eENNPDEJDJC.
      */
     int getEENNPDEJDJC();
 
     /**
-     * <code>uint32 count = 7;</code>
+     * <code>uint32 count = 6;</code>
      * @return The count.
      */
     int getCount();
 
     /**
-     * <code>bool _is_first_capture = 10;</code>
+     * <code>bool _is_first_capture = 15;</code>
      * @return The isFirstCapture.
      */
     boolean getIsFirstCapture();
 
     /**
-     * <code>uint32 item_id = 13;</code>
+     * <code>uint32 item_id = 8;</code>
      * @return The itemId.
      */
     int getItemId();
@@ -96,10 +96,10 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.class, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder.class);
     }
 
-    public static final int EENNPDEJDJC_FIELD_NUMBER = 4;
+    public static final int EENNPDEJDJC_FIELD_NUMBER = 7;
     private int eENNPDEJDJC_ = 0;
     /**
-     * <code>uint32 EENNPDEJDJC = 4;</code>
+     * <code>uint32 EENNPDEJDJC = 7;</code>
      * @return The eENNPDEJDJC.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       return eENNPDEJDJC_;
     }
 
-    public static final int COUNT_FIELD_NUMBER = 7;
+    public static final int COUNT_FIELD_NUMBER = 6;
     private int count_ = 0;
     /**
-     * <code>uint32 count = 7;</code>
+     * <code>uint32 count = 6;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       return count_;
     }
 
-    public static final int _IS_FIRST_CAPTURE_FIELD_NUMBER = 10;
+    public static final int _IS_FIRST_CAPTURE_FIELD_NUMBER = 15;
     private boolean IsFirstCapture_ = false;
     /**
-     * <code>bool _is_first_capture = 10;</code>
+     * <code>bool _is_first_capture = 15;</code>
      * @return The isFirstCapture.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       return IsFirstCapture_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 13;
+    public static final int ITEM_ID_FIELD_NUMBER = 8;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 13;</code>
+     * <code>uint32 item_id = 8;</code>
      * @return The itemId.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eENNPDEJDJC_ != 0) {
-        output.writeUInt32(4, eENNPDEJDJC_);
-      }
       if (count_ != 0) {
-        output.writeUInt32(7, count_);
+        output.writeUInt32(6, count_);
       }
-      if (IsFirstCapture_ != false) {
-        output.writeBool(10, IsFirstCapture_);
+      if (eENNPDEJDJC_ != 0) {
+        output.writeUInt32(7, eENNPDEJDJC_);
       }
       if (itemId_ != 0) {
-        output.writeUInt32(13, itemId_);
+        output.writeUInt32(8, itemId_);
+      }
+      if (IsFirstCapture_ != false) {
+        output.writeBool(15, IsFirstCapture_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eENNPDEJDJC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, eENNPDEJDJC_);
-      }
       if (count_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, count_);
+          .computeUInt32Size(6, count_);
       }
-      if (IsFirstCapture_ != false) {
+      if (eENNPDEJDJC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, IsFirstCapture_);
+          .computeUInt32Size(7, eENNPDEJDJC_);
       }
       if (itemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, itemId_);
+          .computeUInt32Size(8, itemId_);
+      }
+      if (IsFirstCapture_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, IsFirstCapture_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 32: {
-                eENNPDEJDJC_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
-              case 56: {
+              case 48: {
                 count_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 80: {
-                IsFirstCapture_ = input.readBool();
-                bitField0_ |= 0x00000004;
+              } // case 48
+              case 56: {
+                eENNPDEJDJC_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 104: {
+              } // case 56
+              case 64: {
                 itemId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
+              } // case 64
+              case 120: {
+                IsFirstCapture_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
 
       private int eENNPDEJDJC_ ;
       /**
-       * <code>uint32 EENNPDEJDJC = 4;</code>
+       * <code>uint32 EENNPDEJDJC = 7;</code>
        * @return The eENNPDEJDJC.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return eENNPDEJDJC_;
       }
       /**
-       * <code>uint32 EENNPDEJDJC = 4;</code>
+       * <code>uint32 EENNPDEJDJC = 7;</code>
        * @param value The eENNPDEJDJC to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 EENNPDEJDJC = 4;</code>
+       * <code>uint32 EENNPDEJDJC = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEENNPDEJDJC() {
@@ -539,7 +539,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
 
       private int count_ ;
       /**
-       * <code>uint32 count = 7;</code>
+       * <code>uint32 count = 6;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return count_;
       }
       /**
-       * <code>uint32 count = 7;</code>
+       * <code>uint32 count = 6;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 count = 7;</code>
+       * <code>uint32 count = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
@@ -571,7 +571,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
 
       private boolean IsFirstCapture_ ;
       /**
-       * <code>bool _is_first_capture = 10;</code>
+       * <code>bool _is_first_capture = 15;</code>
        * @return The isFirstCapture.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return IsFirstCapture_;
       }
       /**
-       * <code>bool _is_first_capture = 10;</code>
+       * <code>bool _is_first_capture = 15;</code>
        * @param value The isFirstCapture to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>bool _is_first_capture = 10;</code>
+       * <code>bool _is_first_capture = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFirstCapture() {
@@ -603,7 +603,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
 
       private int itemId_ ;
       /**
-       * <code>uint32 item_id = 13;</code>
+       * <code>uint32 item_id = 8;</code>
        * @return The itemId.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return itemId_;
       }
       /**
-       * <code>uint32 item_id = 13;</code>
+       * <code>uint32 item_id = 8;</code>
        * @param value The itemId to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 item_id = 13;</code>
+       * <code>uint32 item_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemId() {
@@ -699,9 +699,9 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\036_AquariumFishingItemInfo.proto\"j\n\030_Aqu" +
-      "ariumFishingItemInfo\022\023\n\013EENNPDEJDJC\030\004 \001(" +
-      "\r\022\r\n\005count\030\007 \001(\r\022\031\n\021_is_first_capture\030\n " +
-      "\001(\010\022\017\n\007item_id\030\r \001(\rB\033\n\031emu.grasscutter." +
+      "ariumFishingItemInfo\022\023\n\013EENNPDEJDJC\030\007 \001(" +
+      "\r\022\r\n\005count\030\006 \001(\r\022\031\n\021_is_first_capture\030\017 " +
+      "\001(\010\022\017\n\007item_id\030\010 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -6,17 +6,17 @@ import "KHFBAMPCPPF.proto";
 import "Uint32Pair.proto";
 
 message _AutochessRecordSocialBrief {
-  KHFBAMPCPPF DNBEJHIILMM = 9;
-  repeated uint32 HDKMGJJKEMA = 1;
-  Uint32Pair progress = 3;
-  repeated uint32 _artifact_id_list = 15;
-  bool NBCEKJJNAHJ = 12;
-  uint32 hp = 2;
-  uint32 AFDKEOOHHPA = 8;
-  uint32 timestamp = 7;
-  uint32 HOAOJBKJFLE = 5;
-  uint32 LKPNNFDCJLF = 10;
-  uint32 GBAIFJIKOON = 13;
-  uint32 max_hp = 11;
-  uint32 coin = 14;
+  KHFBAMPCPPF DNBEJHIILMM = 4;
+  repeated uint32 HDKMGJJKEMA = 20000;
+  Uint32Pair progress = 11;
+  repeated uint32 _artifact_id_list = 5;
+  bool NBCEKJJNAHJ = 3;
+  uint32 hp = 1;
+  uint32 AFDKEOOHHPA = 20002;
+  uint32 timestamp = 15;
+  uint32 HOAOJBKJFLE = 20003;
+  uint32 LKPNNFDCJLF = 20004;
+  uint32 GBAIFJIKOON = 20005;
+  uint32 max_hp = 9;
+  uint32 coin = 7;
 }

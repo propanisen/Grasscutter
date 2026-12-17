@@ -31,17 +31,17 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CookRecipeData recipe_data = 9;</code>
+     * <code>.CookRecipeData recipe_data = 2;</code>
      * @return Whether the recipeData field is set.
      */
     boolean hasRecipeData();
     /**
-     * <code>.CookRecipeData recipe_data = 9;</code>
+     * <code>.CookRecipeData recipe_data = 2;</code>
      * @return The recipeData.
      */
     emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData getRecipeData();
     /**
-     * <code>.CookRecipeData recipe_data = 9;</code>
+     * <code>.CookRecipeData recipe_data = 2;</code>
      */
     emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
-    public static final int RECIPE_DATA_FIELD_NUMBER = 9;
+    public static final int RECIPE_DATA_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData recipeData_;
     /**
-     * <code>.CookRecipeData recipe_data = 9;</code>
+     * <code>.CookRecipeData recipe_data = 2;</code>
      * @return Whether the recipeData field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.CookRecipeData recipe_data = 9;</code>
+     * <code>.CookRecipeData recipe_data = 2;</code>
      * @return The recipeData.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
       return recipeData_ == null ? emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.getDefaultInstance() : recipeData_;
     }
     /**
-     * <code>.CookRecipeData recipe_data = 9;</code>
+     * <code>.CookRecipeData recipe_data = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataOrBuilder() {
@@ -129,7 +129,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getRecipeData());
+        output.writeMessage(2, getRecipeData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getRecipeData());
+          .computeMessageSize(2, getRecipeData());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 18: {
                 input.readMessage(
                     internalGetRecipeDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 74
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> recipeDataBuilder_;
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        * @return Whether the recipeData field is set.
        */
       public boolean hasRecipeData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        * @return The recipeData.
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData getRecipeData() {
@@ -453,7 +453,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        */
       public Builder setRecipeData(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData value) {
         if (recipeDataBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        */
       public Builder setRecipeData(
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        */
       public Builder mergeRecipeData(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData value) {
         if (recipeDataBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        */
       public Builder clearRecipeData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder getRecipeDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
         return internalGetRecipeDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataOrBuilder() {
         if (recipeDataBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.CookRecipeData recipe_data = 9;</code>
+       * <code>.CookRecipeData recipe_data = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> 
@@ -617,7 +617,7 @@ public final class CookRecipeDataNotifyOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032CookRecipeDataNotify.proto\032\024CookRecipe" +
       "Data.proto\"<\n\024CookRecipeDataNotify\022$\n\013re" +
-      "cipe_data\030\t \001(\0132\017.CookRecipeDataB\033\n\031emu." +
+      "cipe_data\030\002 \001(\0132\017.CookRecipeDataB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

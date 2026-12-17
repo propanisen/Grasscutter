@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message CutSceneFinishNotify {
-  uint32 cutscene_id = 7;
+  uint32 cutscene_id = 3;
 }

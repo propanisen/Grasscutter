@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message TowerEnterLevelReq {
-  bool _is_restart_floor = 11;
-  uint32 enter_point_id = 4;
+  bool _is_restart_floor = 1;
+  uint32 enter_point_id = 14;
 }

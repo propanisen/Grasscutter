@@ -10,15 +10,15 @@ import "_GameplayRecommendationReliquarySetRequest.proto";
 import "_GameplayRecommendationWeaponRequest.proto";
 
 message GetGameplayRecommendationReq {
-  uint32 type = 6;
-  uint32 avatar_id = 11;
+  uint32 type = 4;
+  uint32 avatar_id = 7;
   oneof detail {
-    GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;
-    _GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;
-    _GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;
-    GameplayRecommendationSkillRequest SkillRequest = 1304;
-    GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;
-    _GameplayRecommendationWeaponRequest WeaponRequest = 1901;
-    _GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;
+    GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;
+    _GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;
+    _GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;
+    GameplayRecommendationSkillRequest SkillRequest = 481;
+    GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;
+    _GameplayRecommendationWeaponRequest WeaponRequest = 404;
+    _GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;
   }
 }

@@ -22,14 +22,14 @@ import "_InterpolateMoveInfo.proto";
 message SceneEntityInfo {
   _InterpolateMoveInfo _interpolate_move_info = 25;
   repeated FightPropPair fight_prop_list = 6;
-  ILFPMCGGMOA KCKNNKCAFCE = 24;
+  ILFPMCGGMOA KCKNNKCAFCE = 20000;
   repeated string tag_list = 22;
   repeated PropPair prop_list = 5;
   repeated AnimatorParameterValueInfoPair animator_para_list = 9;
   EntityAuthorityInfo entity_authority_info = 21;
   string name = 3;
   repeated EntityEnvironmentInfo entity_environment_info_list = 20;
-  JCCEBIEEGFL DGACEKDBNKC = 27;
+  JCCEBIEEGFL DGACEKDBNKC = 20001;
   MotionInfo motion_info = 4;
   EntityClientData entity_client_data = 19;
   repeated ServerBuff server_buff_list = 23;

@@ -31,11 +31,11 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     int getLHCKKICIDIPCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     boolean containsLHCKKICIDIP(
         int key);
@@ -46,36 +46,36 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getLHCKKICIDIP();
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getLHCKKICIDIPMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     int getLHCKKICIDIPOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     int getLHCKKICIDIPOrThrow(
         int key);
 
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 HAPFBMBBCBK = 11;</code>
+     * <code>uint32 HAPFBMBBCBK = 20002;</code>
      * @return The hAPFBMBBCBK.
      */
     int getHAPFBMBBCBK();
 
     /**
-     * <code>uint32 PIHNDCEGCNO = 13;</code>
+     * <code>uint32 PIHNDCEGCNO = 20003;</code>
      * @return The pIHNDCEGCNO.
      */
     int getPIHNDCEGCNO();
@@ -119,7 +119,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 2:
+        case 20000:
           return internalGetLHCKKICIDIP();
         default:
           throw new RuntimeException(
@@ -134,7 +134,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PKLACFGBAFAOuterClass.PKLACFGBAFA.class, emu.grasscutter.net.proto.PKLACFGBAFAOuterClass.PKLACFGBAFA.Builder.class);
     }
 
-    public static final int LHCKKICIDIP_FIELD_NUMBER = 2;
+    public static final int LHCKKICIDIP_FIELD_NUMBER = 20000;
     private static final class LHCKKICIDIPDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -161,7 +161,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       return internalGetLHCKKICIDIP().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     @java.lang.Override
     public boolean containsLHCKKICIDIP(
@@ -178,14 +178,14 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       return getLHCKKICIDIPMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getLHCKKICIDIPMap() {
       return internalGetLHCKKICIDIP().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     @java.lang.Override
     public int getLHCKKICIDIPOrDefault(
@@ -197,7 +197,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
      */
     @java.lang.Override
     public int getLHCKKICIDIPOrThrow(
@@ -211,10 +211,10 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       return map.get(key);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 5;
+    public static final int IS_OPEN_FIELD_NUMBER = 20001;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -222,10 +222,10 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int HAPFBMBBCBK_FIELD_NUMBER = 11;
+    public static final int HAPFBMBBCBK_FIELD_NUMBER = 20002;
     private int hAPFBMBBCBK_ = 0;
     /**
-     * <code>uint32 HAPFBMBBCBK = 11;</code>
+     * <code>uint32 HAPFBMBBCBK = 20002;</code>
      * @return The hAPFBMBBCBK.
      */
     @java.lang.Override
@@ -233,10 +233,10 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       return hAPFBMBBCBK_;
     }
 
-    public static final int PIHNDCEGCNO_FIELD_NUMBER = 13;
+    public static final int PIHNDCEGCNO_FIELD_NUMBER = 20003;
     private int pIHNDCEGCNO_ = 0;
     /**
-     * <code>uint32 PIHNDCEGCNO = 13;</code>
+     * <code>uint32 PIHNDCEGCNO = 20003;</code>
      * @return The pIHNDCEGCNO.
      */
     @java.lang.Override
@@ -263,15 +263,15 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
           output,
           internalGetLHCKKICIDIP(),
           LHCKKICIDIPDefaultEntryHolder.defaultEntry,
-          2);
+          20000);
       if (isOpen_ != false) {
-        output.writeBool(5, isOpen_);
+        output.writeBool(20001, isOpen_);
       }
       if (hAPFBMBBCBK_ != 0) {
-        output.writeUInt32(11, hAPFBMBBCBK_);
+        output.writeUInt32(20002, hAPFBMBBCBK_);
       }
       if (pIHNDCEGCNO_ != 0) {
-        output.writeUInt32(13, pIHNDCEGCNO_);
+        output.writeUInt32(20003, pIHNDCEGCNO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -285,19 +285,19 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(2, lHCKKICIDIP__);
+            .computeMessageSize(20000, lHCKKICIDIP__);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isOpen_);
+          .computeBoolSize(20001, isOpen_);
       }
       if (hAPFBMBBCBK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, hAPFBMBBCBK_);
+          .computeUInt32Size(20002, hAPFBMBBCBK_);
       }
       if (pIHNDCEGCNO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, pIHNDCEGCNO_);
+          .computeUInt32Size(20003, pIHNDCEGCNO_);
       }
       return size;
     }
@@ -466,7 +466,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 2:
+          case 20000:
             return internalGetLHCKKICIDIP();
           default:
             throw new RuntimeException(
@@ -477,7 +477,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 2:
+          case 20000:
             return internalGetMutableLHCKKICIDIP();
           default:
             throw new RuntimeException(
@@ -606,7 +606,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 160002: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 lHCKKICIDIP__ = input.readMessage(
                     LHCKKICIDIPDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -614,22 +614,22 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
                     lHCKKICIDIP__.getKey(), lHCKKICIDIP__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 40: {
+              } // case 160002
+              case 160008: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 88: {
+              } // case 160008
+              case 160016: {
                 hAPFBMBBCBK_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 104: {
+              } // case 160016
+              case 160024: {
                 pIHNDCEGCNO_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -674,7 +674,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetLHCKKICIDIP().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
        */
       @java.lang.Override
       public boolean containsLHCKKICIDIP(
@@ -691,14 +691,14 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return getLHCKKICIDIPMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getLHCKKICIDIPMap() {
         return internalGetLHCKKICIDIP().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
        */
       @java.lang.Override
       public int getLHCKKICIDIPOrDefault(
@@ -710,7 +710,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
        */
       @java.lang.Override
       public int getLHCKKICIDIPOrThrow(
@@ -730,7 +730,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
        */
       public Builder removeLHCKKICIDIP(
           int key) {
@@ -749,7 +749,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMutableLHCKKICIDIP().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
        */
       public Builder putLHCKKICIDIP(
           int key,
@@ -762,7 +762,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; LHCKKICIDIP = 20000;</code>
        */
       public Builder putAllLHCKKICIDIP(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -774,7 +774,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20001;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -782,7 +782,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20001;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -794,7 +794,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -806,7 +806,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hAPFBMBBCBK_ ;
       /**
-       * <code>uint32 HAPFBMBBCBK = 11;</code>
+       * <code>uint32 HAPFBMBBCBK = 20002;</code>
        * @return The hAPFBMBBCBK.
        */
       @java.lang.Override
@@ -814,7 +814,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return hAPFBMBBCBK_;
       }
       /**
-       * <code>uint32 HAPFBMBBCBK = 11;</code>
+       * <code>uint32 HAPFBMBBCBK = 20002;</code>
        * @param value The hAPFBMBBCBK to set.
        * @return This builder for chaining.
        */
@@ -826,7 +826,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HAPFBMBBCBK = 11;</code>
+       * <code>uint32 HAPFBMBBCBK = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearHAPFBMBBCBK() {
@@ -838,7 +838,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pIHNDCEGCNO_ ;
       /**
-       * <code>uint32 PIHNDCEGCNO = 13;</code>
+       * <code>uint32 PIHNDCEGCNO = 20003;</code>
        * @return The pIHNDCEGCNO.
        */
       @java.lang.Override
@@ -846,7 +846,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return pIHNDCEGCNO_;
       }
       /**
-       * <code>uint32 PIHNDCEGCNO = 13;</code>
+       * <code>uint32 PIHNDCEGCNO = 20003;</code>
        * @param value The pIHNDCEGCNO to set.
        * @return This builder for chaining.
        */
@@ -858,7 +858,7 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PIHNDCEGCNO = 13;</code>
+       * <code>uint32 PIHNDCEGCNO = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearPIHNDCEGCNO() {
@@ -938,12 +938,13 @@ public final class PKLACFGBAFAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PKLACFGBAFA.proto\"\260\001\n\013PKLACFGBAFA\0222\n\013L" +
-      "HCKKICIDIP\030\002 \003(\0132\035.PKLACFGBAFA.LHCKKICID" +
-      "IPEntry\022\017\n\007is_open\030\005 \001(\010\022\023\n\013HAPFBMBBCBK\030" +
-      "\013 \001(\r\022\023\n\013PIHNDCEGCNO\030\r \001(\r\0322\n\020LHCKKICIDI" +
-      "PEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021PKLACFGBAFA.proto\"\270\001\n\013PKLACFGBAFA\0224\n\013L" +
+      "HCKKICIDIP\030\240\234\001 \003(\0132\035.PKLACFGBAFA.LHCKKIC" +
+      "IDIPEntry\022\021\n\007is_open\030\241\234\001 \001(\010\022\025\n\013HAPFBMBB" +
+      "CBK\030\242\234\001 \001(\r\022\025\n\013PIHNDCEGCNO\030\243\234\001 \001(\r\0322\n\020LH" +
+      "CKKICIDIPEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001" +
+      "(\r:\0028\001B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

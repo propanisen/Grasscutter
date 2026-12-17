@@ -31,18 +31,18 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_id = 5;</code>
+     * <code>uint32 target_id = 20000;</code>
      * @return The targetId.
      */
     int getTargetId();
 
     /**
-     * <code>.HEEENDPMDPA state = 6;</code>
+     * <code>.HEEENDPMDPA state = 20001;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.HEEENDPMDPA state = 6;</code>
+     * <code>.HEEENDPMDPA state = 20001;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.HEEENDPMDPAOuterClass.HEEENDPMDPA getState();
@@ -90,10 +90,10 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.class, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder.class);
     }
 
-    public static final int TARGET_ID_FIELD_NUMBER = 5;
+    public static final int TARGET_ID_FIELD_NUMBER = 20000;
     private int targetId_ = 0;
     /**
-     * <code>uint32 target_id = 5;</code>
+     * <code>uint32 target_id = 20000;</code>
      * @return The targetId.
      */
     @java.lang.Override
@@ -101,17 +101,17 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
       return targetId_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 6;
+    public static final int STATE_FIELD_NUMBER = 20001;
     private int state_ = 0;
     /**
-     * <code>.HEEENDPMDPA state = 6;</code>
+     * <code>.HEEENDPMDPA state = 20001;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.HEEENDPMDPA state = 6;</code>
+     * <code>.HEEENDPMDPA state = 20001;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.HEEENDPMDPAOuterClass.HEEENDPMDPA getState() {
@@ -134,10 +134,10 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (targetId_ != 0) {
-        output.writeUInt32(5, targetId_);
+        output.writeUInt32(20000, targetId_);
       }
       if (state_ != emu.grasscutter.net.proto.HEEENDPMDPAOuterClass.HEEENDPMDPA.HEEENDPMDPA_NONE.getNumber()) {
-        output.writeEnum(6, state_);
+        output.writeEnum(20001, state_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -145,11 +145,11 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (targetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, targetId_);
+          .computeUInt32Size(20000, targetId_);
       }
       if (state_ != emu.grasscutter.net.proto.HEEENDPMDPAOuterClass.HEEENDPMDPA.HEEENDPMDPA_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, state_);
+          .computeEnumSize(20001, state_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 160000: {
                 targetId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 48: {
+              } // case 160000
+              case 160008: {
                 state_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -438,7 +438,7 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private int targetId_ ;
       /**
-       * <code>uint32 target_id = 5;</code>
+       * <code>uint32 target_id = 20000;</code>
        * @return The targetId.
        */
       @java.lang.Override
@@ -446,7 +446,7 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
         return targetId_;
       }
       /**
-       * <code>uint32 target_id = 5;</code>
+       * <code>uint32 target_id = 20000;</code>
        * @param value The targetId to set.
        * @return This builder for chaining.
        */
@@ -458,7 +458,7 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 target_id = 5;</code>
+       * <code>uint32 target_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetId() {
@@ -470,14 +470,14 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private int state_ = 0;
       /**
-       * <code>.HEEENDPMDPA state = 6;</code>
+       * <code>.HEEENDPMDPA state = 20001;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.HEEENDPMDPA state = 6;</code>
+       * <code>.HEEENDPMDPA state = 20001;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HEEENDPMDPA state = 6;</code>
+       * <code>.HEEENDPMDPA state = 20001;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -497,7 +497,7 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.HEEENDPMDPAOuterClass.HEEENDPMDPA.UNRECOGNIZED : result;
       }
       /**
-       * <code>.HEEENDPMDPA state = 6;</code>
+       * <code>.HEEENDPMDPA state = 20001;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -510,7 +510,7 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HEEENDPMDPA state = 6;</code>
+       * <code>.HEEENDPMDPA state = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -585,10 +585,10 @@ public final class LDFIMPJCMDIOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LDFIMPJCMDI.proto\032\021HEEENDPMDPA.proto\"=" +
-      "\n\013LDFIMPJCMDI\022\021\n\ttarget_id\030\005 \001(\r\022\033\n\005stat" +
-      "e\030\006 \001(\0162\014.HEEENDPMDPAB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "\n\021LDFIMPJCMDI.proto\032\021HEEENDPMDPA.proto\"A" +
+      "\n\013LDFIMPJCMDI\022\023\n\ttarget_id\030\240\234\001 \001(\r\022\035\n\005st" +
+      "ate\030\241\234\001 \001(\0162\014.HEEENDPMDPAB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

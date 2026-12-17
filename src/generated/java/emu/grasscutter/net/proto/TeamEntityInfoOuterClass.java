@@ -46,28 +46,28 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
     emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKAHECAKOMLDOrBuilder();
 
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
      * @return Whether the teamAbilityInfo field is set.
      */
     boolean hasTeamAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
      * @return The teamAbilityInfo.
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getTeamAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getTeamAbilityInfoOrBuilder();
 
     /**
-     * <code>uint32 team_entity_id = 8;</code>
+     * <code>uint32 team_entity_id = 2;</code>
      * @return The teamEntityId.
      */
     int getTeamEntityId();
 
     /**
-     * <code>uint32 authority_peer_id = 13;</code>
+     * <code>uint32 authority_peer_id = 12;</code>
      * @return The authorityPeerId.
      */
     int getAuthorityPeerId();
@@ -141,10 +141,10 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
       return kAHECAKOMLD_ == null ? emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kAHECAKOMLD_;
     }
 
-    public static final int TEAM_ABILITY_INFO_FIELD_NUMBER = 12;
+    public static final int TEAM_ABILITY_INFO_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo teamAbilityInfo_;
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
      * @return Whether the teamAbilityInfo field is set.
      */
     @java.lang.Override
@@ -152,7 +152,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
      * @return The teamAbilityInfo.
      */
     @java.lang.Override
@@ -160,17 +160,17 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
       return teamAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : teamAbilityInfo_;
     }
     /**
-     * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+     * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getTeamAbilityInfoOrBuilder() {
       return teamAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : teamAbilityInfo_;
     }
 
-    public static final int TEAM_ENTITY_ID_FIELD_NUMBER = 8;
+    public static final int TEAM_ENTITY_ID_FIELD_NUMBER = 2;
     private int teamEntityId_ = 0;
     /**
-     * <code>uint32 team_entity_id = 8;</code>
+     * <code>uint32 team_entity_id = 2;</code>
      * @return The teamEntityId.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
       return teamEntityId_;
     }
 
-    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 13;
+    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 12;
     private int authorityPeerId_ = 0;
     /**
-     * <code>uint32 authority_peer_id = 13;</code>
+     * <code>uint32 authority_peer_id = 12;</code>
      * @return The authorityPeerId.
      */
     @java.lang.Override
@@ -203,37 +203,37 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (teamEntityId_ != 0) {
+        output.writeUInt32(2, teamEntityId_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(7, getKAHECAKOMLD());
       }
-      if (teamEntityId_ != 0) {
-        output.writeUInt32(8, teamEntityId_);
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(12, getTeamAbilityInfo());
+        output.writeMessage(10, getTeamAbilityInfo());
       }
       if (authorityPeerId_ != 0) {
-        output.writeUInt32(13, authorityPeerId_);
+        output.writeUInt32(12, authorityPeerId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (teamEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, teamEntityId_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, getKAHECAKOMLD());
       }
-      if (teamEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, teamEntityId_);
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getTeamAbilityInfo());
+          .computeMessageSize(10, getTeamAbilityInfo());
       }
       if (authorityPeerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, authorityPeerId_);
+          .computeUInt32Size(12, authorityPeerId_);
       }
       return size;
     }
@@ -549,6 +549,11 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
+              case 16: {
+                teamEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 16
               case 58: {
                 input.readMessage(
                     internalGetKAHECAKOMLDFieldBuilder().getBuilder(),
@@ -556,23 +561,18 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000001;
                 break;
               } // case 58
-              case 64: {
-                teamEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 98: {
+              case 82: {
                 input.readMessage(
                     internalGetTeamAbilityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 98
-              case 104: {
+              } // case 82
+              case 96: {
                 authorityPeerId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -713,14 +713,14 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> teamAbilityInfoBuilder_;
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        * @return Whether the teamAbilityInfo field is set.
        */
       public boolean hasTeamAbilityInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        * @return The teamAbilityInfo.
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getTeamAbilityInfo() {
@@ -731,7 +731,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        */
       public Builder setTeamAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (teamAbilityInfoBuilder_ == null) {
@@ -745,7 +745,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        */
       public Builder setTeamAbilityInfo(
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
@@ -759,7 +759,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        */
       public Builder mergeTeamAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (teamAbilityInfoBuilder_ == null) {
@@ -780,7 +780,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        */
       public Builder clearTeamAbilityInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -793,7 +793,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getTeamAbilityInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -801,7 +801,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return internalGetTeamAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getTeamAbilityInfoOrBuilder() {
         if (teamAbilityInfoBuilder_ != null) {
@@ -812,7 +812,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo team_ability_info = 12;</code>
+       * <code>.AbilitySyncStateInfo team_ability_info = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
@@ -830,7 +830,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
 
       private int teamEntityId_ ;
       /**
-       * <code>uint32 team_entity_id = 8;</code>
+       * <code>uint32 team_entity_id = 2;</code>
        * @return The teamEntityId.
        */
       @java.lang.Override
@@ -838,7 +838,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return teamEntityId_;
       }
       /**
-       * <code>uint32 team_entity_id = 8;</code>
+       * <code>uint32 team_entity_id = 2;</code>
        * @param value The teamEntityId to set.
        * @return This builder for chaining.
        */
@@ -850,7 +850,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 team_entity_id = 8;</code>
+       * <code>uint32 team_entity_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTeamEntityId() {
@@ -862,7 +862,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
 
       private int authorityPeerId_ ;
       /**
-       * <code>uint32 authority_peer_id = 13;</code>
+       * <code>uint32 authority_peer_id = 12;</code>
        * @return The authorityPeerId.
        */
       @java.lang.Override
@@ -870,7 +870,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return authorityPeerId_;
       }
       /**
-       * <code>uint32 authority_peer_id = 13;</code>
+       * <code>uint32 authority_peer_id = 12;</code>
        * @param value The authorityPeerId to set.
        * @return This builder for chaining.
        */
@@ -882,7 +882,7 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 authority_peer_id = 13;</code>
+       * <code>uint32 authority_peer_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthorityPeerId() {
@@ -960,9 +960,9 @@ public final class TeamEntityInfoOuterClass extends com.google.protobuf.Generate
       "\n\024TeamEntityInfo.proto\032\032AbilitySyncState" +
       "Info.proto\032\021ILFPMCGGMOA.proto\"\230\001\n\016TeamEn" +
       "tityInfo\022!\n\013KAHECAKOMLD\030\007 \001(\0132\014.ILFPMCGG" +
-      "MOA\0220\n\021team_ability_info\030\014 \001(\0132\025.Ability" +
-      "SyncStateInfo\022\026\n\016team_entity_id\030\010 \001(\r\022\031\n" +
-      "\021authority_peer_id\030\r \001(\rB\033\n\031emu.grasscut" +
+      "MOA\0220\n\021team_ability_info\030\n \001(\0132\025.Ability" +
+      "SyncStateInfo\022\026\n\016team_entity_id\030\002 \001(\r\022\031\n" +
+      "\021authority_peer_id\030\014 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,43 +31,43 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF> 
         getAvatarListList();
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF getAvatarList(int index);
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     int getAvatarListCount();
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFFOrBuilder> 
         getAvatarListOrBuilderList();
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFFOrBuilder getAvatarListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 energy_point = 7;</code>
+     * <code>uint32 energy_point = 20001;</code>
      * @return The energyPoint.
      */
     int getEnergyPoint();
 
     /**
-     * <code>uint32 OOFPCLDDCCL = 2;</code>
+     * <code>uint32 OOFPCLDDCCL = 20002;</code>
      * @return The oOFPCLDDCCL.
      */
     int getOOFPCLDDCCL();
 
     /**
-     * <code>uint32 HANJNFCBFCJ = 1;</code>
+     * <code>uint32 HANJNFCBFCJ = 20003;</code>
      * @return The hANJNFCBFCJ.
      */
     int getHANJNFCBFCJ();
@@ -115,18 +115,18 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.class, emu.grasscutter.net.proto.LEEAPMKHDJKOuterClass.LEEAPMKHDJK.Builder.class);
     }
 
-    public static final int AVATAR_LIST_FIELD_NUMBER = 3;
+    public static final int AVATAR_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF> avatarList_;
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF> getAvatarListList() {
       return avatarList_;
     }
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFFOrBuilder> 
@@ -134,21 +134,21 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
       return avatarList_;
     }
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     @java.lang.Override
     public int getAvatarListCount() {
       return avatarList_.size();
     }
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF getAvatarList(int index) {
       return avatarList_.get(index);
     }
     /**
-     * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+     * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFFOrBuilder getAvatarListOrBuilder(
@@ -156,10 +156,10 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
       return avatarList_.get(index);
     }
 
-    public static final int ENERGY_POINT_FIELD_NUMBER = 7;
+    public static final int ENERGY_POINT_FIELD_NUMBER = 20001;
     private int energyPoint_ = 0;
     /**
-     * <code>uint32 energy_point = 7;</code>
+     * <code>uint32 energy_point = 20001;</code>
      * @return The energyPoint.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
       return energyPoint_;
     }
 
-    public static final int OOFPCLDDCCL_FIELD_NUMBER = 2;
+    public static final int OOFPCLDDCCL_FIELD_NUMBER = 20002;
     private int oOFPCLDDCCL_ = 0;
     /**
-     * <code>uint32 OOFPCLDDCCL = 2;</code>
+     * <code>uint32 OOFPCLDDCCL = 20002;</code>
      * @return The oOFPCLDDCCL.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
       return oOFPCLDDCCL_;
     }
 
-    public static final int HANJNFCBFCJ_FIELD_NUMBER = 1;
+    public static final int HANJNFCBFCJ_FIELD_NUMBER = 20003;
     private int hANJNFCBFCJ_ = 0;
     /**
-     * <code>uint32 HANJNFCBFCJ = 1;</code>
+     * <code>uint32 HANJNFCBFCJ = 20003;</code>
      * @return The hANJNFCBFCJ.
      */
     @java.lang.Override
@@ -203,30 +203,22 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hANJNFCBFCJ_ != 0) {
-        output.writeUInt32(1, hANJNFCBFCJ_);
-      }
-      if (oOFPCLDDCCL_ != 0) {
-        output.writeUInt32(2, oOFPCLDDCCL_);
-      }
       for (int i = 0; i < avatarList_.size(); i++) {
-        output.writeMessage(3, avatarList_.get(i));
+        output.writeMessage(20000, avatarList_.get(i));
       }
       if (energyPoint_ != 0) {
-        output.writeUInt32(7, energyPoint_);
+        output.writeUInt32(20001, energyPoint_);
+      }
+      if (oOFPCLDDCCL_ != 0) {
+        output.writeUInt32(20002, oOFPCLDDCCL_);
+      }
+      if (hANJNFCBFCJ_ != 0) {
+        output.writeUInt32(20003, hANJNFCBFCJ_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hANJNFCBFCJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, hANJNFCBFCJ_);
-      }
-      if (oOFPCLDDCCL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, oOFPCLDDCCL_);
-      }
 
           {
             final int count = avatarList_.size();
@@ -234,11 +226,19 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(avatarList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       if (energyPoint_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, energyPoint_);
+          .computeUInt32Size(20001, energyPoint_);
+      }
+      if (oOFPCLDDCCL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, oOFPCLDDCCL_);
+      }
+      if (hANJNFCBFCJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, hANJNFCBFCJ_);
       }
       return size;
     }
@@ -562,17 +562,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                hANJNFCBFCJ_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 16: {
-                oOFPCLDDCCL_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 26: {
+              case 160002: {
                 emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.parser(),
@@ -584,12 +574,22 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
                   avatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
-              case 56: {
+              } // case 160002
+              case 160008: {
                 energyPoint_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 160008
+              case 160016: {
+                oOFPCLDDCCL_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                hANJNFCBFCJ_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -620,7 +620,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF, emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder, emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFFOrBuilder> avatarListBuilder_;
 
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF> getAvatarListList() {
         if (avatarListBuilder_ == null) {
@@ -630,7 +630,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public int getAvatarListCount() {
         if (avatarListBuilder_ == null) {
@@ -640,7 +640,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF getAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -650,7 +650,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF value) {
@@ -665,7 +665,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder addAvatarList(emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF value) {
         if (avatarListBuilder_ == null) {
@@ -693,7 +693,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF value) {
@@ -708,7 +708,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder addAvatarList(
           emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder builderForValue) {
@@ -736,7 +736,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF> values) {
@@ -751,7 +751,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
@@ -764,7 +764,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public Builder removeAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -777,14 +777,14 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder getAvatarListBuilder(
           int index) {
         return internalGetAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFFOrBuilder getAvatarListOrBuilder(
           int index) {
@@ -794,7 +794,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFFOrBuilder> 
            getAvatarListOrBuilderList() {
@@ -805,14 +805,14 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder addAvatarListBuilder() {
         return internalGetAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.getDefaultInstance());
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder addAvatarListBuilder(
           int index) {
@@ -820,7 +820,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.getDefaultInstance());
       }
       /**
-       * <code>repeated .EBPIBIFOEFF avatar_list = 3;</code>
+       * <code>repeated .EBPIBIFOEFF avatar_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EBPIBIFOEFFOuterClass.EBPIBIFOEFF.Builder> 
            getAvatarListBuilderList() {
@@ -843,7 +843,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int energyPoint_ ;
       /**
-       * <code>uint32 energy_point = 7;</code>
+       * <code>uint32 energy_point = 20001;</code>
        * @return The energyPoint.
        */
       @java.lang.Override
@@ -851,7 +851,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return energyPoint_;
       }
       /**
-       * <code>uint32 energy_point = 7;</code>
+       * <code>uint32 energy_point = 20001;</code>
        * @param value The energyPoint to set.
        * @return This builder for chaining.
        */
@@ -863,7 +863,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 energy_point = 7;</code>
+       * <code>uint32 energy_point = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnergyPoint() {
@@ -875,7 +875,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int oOFPCLDDCCL_ ;
       /**
-       * <code>uint32 OOFPCLDDCCL = 2;</code>
+       * <code>uint32 OOFPCLDDCCL = 20002;</code>
        * @return The oOFPCLDDCCL.
        */
       @java.lang.Override
@@ -883,7 +883,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return oOFPCLDDCCL_;
       }
       /**
-       * <code>uint32 OOFPCLDDCCL = 2;</code>
+       * <code>uint32 OOFPCLDDCCL = 20002;</code>
        * @param value The oOFPCLDDCCL to set.
        * @return This builder for chaining.
        */
@@ -895,7 +895,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 OOFPCLDDCCL = 2;</code>
+       * <code>uint32 OOFPCLDDCCL = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearOOFPCLDDCCL() {
@@ -907,7 +907,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hANJNFCBFCJ_ ;
       /**
-       * <code>uint32 HANJNFCBFCJ = 1;</code>
+       * <code>uint32 HANJNFCBFCJ = 20003;</code>
        * @return The hANJNFCBFCJ.
        */
       @java.lang.Override
@@ -915,7 +915,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return hANJNFCBFCJ_;
       }
       /**
-       * <code>uint32 HANJNFCBFCJ = 1;</code>
+       * <code>uint32 HANJNFCBFCJ = 20003;</code>
        * @param value The hANJNFCBFCJ to set.
        * @return This builder for chaining.
        */
@@ -927,7 +927,7 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HANJNFCBFCJ = 1;</code>
+       * <code>uint32 HANJNFCBFCJ = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearHANJNFCBFCJ() {
@@ -1002,11 +1002,11 @@ public final class LEEAPMKHDJKOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LEEAPMKHDJK.proto\032\021EBPIBIFOEFF.proto\"p" +
-      "\n\013LEEAPMKHDJK\022!\n\013avatar_list\030\003 \003(\0132\014.EBP" +
-      "IBIFOEFF\022\024\n\014energy_point\030\007 \001(\r\022\023\n\013OOFPCL" +
-      "DDCCL\030\002 \001(\r\022\023\n\013HANJNFCBFCJ\030\001 \001(\rB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\021LEEAPMKHDJK.proto\032\021EBPIBIFOEFF.proto\"x" +
+      "\n\013LEEAPMKHDJK\022#\n\013avatar_list\030\240\234\001 \003(\0132\014.E" +
+      "BPIBIFOEFF\022\026\n\014energy_point\030\241\234\001 \001(\r\022\025\n\013OO" +
+      "FPCLDDCCL\030\242\234\001 \001(\r\022\025\n\013HANJNFCBFCJ\030\243\234\001 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

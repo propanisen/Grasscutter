@@ -31,44 +31,44 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool HFFJGFBKIFL = 6;</code>
+     * <code>bool HFFJGFBKIFL = 20000;</code>
      * @return The hFFJGFBKIFL.
      */
     boolean getHFFJGFBKIFL();
 
     /**
-     * <code>uint32 buff_id = 13;</code>
+     * <code>uint32 buff_id = 20001;</code>
      * @return The buffId.
      */
     int getBuffId();
 
     /**
-     * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+     * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
      * @return Whether the revenueBonusInfo field is set.
      */
     boolean hasRevenueBonusInfo();
     /**
-     * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+     * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
      * @return The revenueBonusInfo.
      */
     emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo getRevenueBonusInfo();
     /**
-     * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+     * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
      */
     emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfoOrBuilder getRevenueBonusInfoOrBuilder();
 
     /**
-     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
      * @return Whether the actionPointsNoCostInfo field is set.
      */
     boolean hasActionPointsNoCostInfo();
     /**
-     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
      * @return The actionPointsNoCostInfo.
      */
     emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo getActionPointsNoCostInfo();
     /**
-     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
      */
     emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfoOrBuilder getActionPointsNoCostInfoOrBuilder();
 
@@ -122,8 +122,8 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      REVENUE_BONUS_INFO(923),
-      ACTION_POINTS_NO_COST_INFO(1139),
+      REVENUE_BONUS_INFO(20002),
+      ACTION_POINTS_NO_COST_INFO(20003),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -141,8 +141,8 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 923: return REVENUE_BONUS_INFO;
-          case 1139: return ACTION_POINTS_NO_COST_INFO;
+          case 20002: return REVENUE_BONUS_INFO;
+          case 20003: return ACTION_POINTS_NO_COST_INFO;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -158,10 +158,10 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
           detailCase_);
     }
 
-    public static final int HFFJGFBKIFL_FIELD_NUMBER = 6;
+    public static final int HFFJGFBKIFL_FIELD_NUMBER = 20000;
     private boolean hFFJGFBKIFL_ = false;
     /**
-     * <code>bool HFFJGFBKIFL = 6;</code>
+     * <code>bool HFFJGFBKIFL = 20000;</code>
      * @return The hFFJGFBKIFL.
      */
     @java.lang.Override
@@ -169,10 +169,10 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       return hFFJGFBKIFL_;
     }
 
-    public static final int BUFF_ID_FIELD_NUMBER = 13;
+    public static final int BUFF_ID_FIELD_NUMBER = 20001;
     private int buffId_ = 0;
     /**
-     * <code>uint32 buff_id = 13;</code>
+     * <code>uint32 buff_id = 20001;</code>
      * @return The buffId.
      */
     @java.lang.Override
@@ -180,63 +180,63 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       return buffId_;
     }
 
-    public static final int REVENUE_BONUS_INFO_FIELD_NUMBER = 923;
+    public static final int REVENUE_BONUS_INFO_FIELD_NUMBER = 20002;
     /**
-     * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+     * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
      * @return Whether the revenueBonusInfo field is set.
      */
     @java.lang.Override
     public boolean hasRevenueBonusInfo() {
-      return detailCase_ == 923;
+      return detailCase_ == 20002;
     }
     /**
-     * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+     * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
      * @return The revenueBonusInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo getRevenueBonusInfo() {
-      if (detailCase_ == 923) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_;
       }
       return emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.getDefaultInstance();
     }
     /**
-     * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+     * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfoOrBuilder getRevenueBonusInfoOrBuilder() {
-      if (detailCase_ == 923) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_;
       }
       return emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.getDefaultInstance();
     }
 
-    public static final int ACTION_POINTS_NO_COST_INFO_FIELD_NUMBER = 1139;
+    public static final int ACTION_POINTS_NO_COST_INFO_FIELD_NUMBER = 20003;
     /**
-     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
      * @return Whether the actionPointsNoCostInfo field is set.
      */
     @java.lang.Override
     public boolean hasActionPointsNoCostInfo() {
-      return detailCase_ == 1139;
+      return detailCase_ == 20003;
     }
     /**
-     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
      * @return The actionPointsNoCostInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo getActionPointsNoCostInfo() {
-      if (detailCase_ == 1139) {
+      if (detailCase_ == 20003) {
          return (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_;
       }
       return emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.getDefaultInstance();
     }
     /**
-     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+     * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfoOrBuilder getActionPointsNoCostInfoOrBuilder() {
-      if (detailCase_ == 1139) {
+      if (detailCase_ == 20003) {
          return (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_;
       }
       return emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.getDefaultInstance();
@@ -257,16 +257,16 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (hFFJGFBKIFL_ != false) {
-        output.writeBool(6, hFFJGFBKIFL_);
+        output.writeBool(20000, hFFJGFBKIFL_);
       }
       if (buffId_ != 0) {
-        output.writeUInt32(13, buffId_);
+        output.writeUInt32(20001, buffId_);
       }
-      if (detailCase_ == 923) {
-        output.writeMessage(923, (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_);
+      if (detailCase_ == 20002) {
+        output.writeMessage(20002, (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_);
       }
-      if (detailCase_ == 1139) {
-        output.writeMessage(1139, (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_);
+      if (detailCase_ == 20003) {
+        output.writeMessage(20003, (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -274,19 +274,19 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (hFFJGFBKIFL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, hFFJGFBKIFL_);
+          .computeBoolSize(20000, hFFJGFBKIFL_);
       }
       if (buffId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, buffId_);
+          .computeUInt32Size(20001, buffId_);
       }
-      if (detailCase_ == 923) {
+      if (detailCase_ == 20002) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(923, (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_);
+          .computeMessageSize(20002, (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_);
       }
-      if (detailCase_ == 1139) {
+      if (detailCase_ == 20003) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1139, (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_);
+          .computeMessageSize(20003, (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_);
       }
       return size;
     }
@@ -318,11 +318,11 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
           != other.getBuffId()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 923:
+        case 20002:
           if (!getRevenueBonusInfo()
               .equals(other.getRevenueBonusInfo())) return false;
           break;
-        case 1139:
+        case 20003:
           if (!getActionPointsNoCostInfo()
               .equals(other.getActionPointsNoCostInfo())) return false;
           break;
@@ -346,11 +346,11 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       hash = (37 * hash) + BUFF_ID_FIELD_NUMBER;
       hash = (53 * hash) + getBuffId();
       switch (detailCase_) {
-        case 923:
+        case 20002:
           hash = (37 * hash) + REVENUE_BONUS_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getRevenueBonusInfo().hashCode();
           break;
-        case 1139:
+        case 20003:
           hash = (37 * hash) + ACTION_POINTS_NO_COST_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getActionPointsNoCostInfo().hashCode();
           break;
@@ -543,11 +543,11 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.GKOENKALADAOuterClass.GKOENKALADA result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 923 &&
+        if (detailCase_ == 20002 &&
             revenueBonusInfoBuilder_ != null) {
           result.detail_ = revenueBonusInfoBuilder_.build();
         }
-        if (detailCase_ == 1139 &&
+        if (detailCase_ == 20003 &&
             actionPointsNoCostInfoBuilder_ != null) {
           result.detail_ = actionPointsNoCostInfoBuilder_.build();
         }
@@ -608,30 +608,30 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 160000: {
                 hFFJGFBKIFL_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 104: {
+              } // case 160000
+              case 160008: {
                 buffId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
-              case 7386: {
+              } // case 160008
+              case 160018: {
                 input.readMessage(
                     internalGetRevenueBonusInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 923;
+                detailCase_ = 20002;
                 break;
-              } // case 7386
-              case 9114: {
+              } // case 160018
+              case 160026: {
                 input.readMessage(
                     internalGetActionPointsNoCostInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1139;
+                detailCase_ = 20003;
                 break;
-              } // case 9114
+              } // case 160026
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -666,7 +666,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean hFFJGFBKIFL_ ;
       /**
-       * <code>bool HFFJGFBKIFL = 6;</code>
+       * <code>bool HFFJGFBKIFL = 20000;</code>
        * @return The hFFJGFBKIFL.
        */
       @java.lang.Override
@@ -674,7 +674,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         return hFFJGFBKIFL_;
       }
       /**
-       * <code>bool HFFJGFBKIFL = 6;</code>
+       * <code>bool HFFJGFBKIFL = 20000;</code>
        * @param value The hFFJGFBKIFL to set.
        * @return This builder for chaining.
        */
@@ -686,7 +686,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool HFFJGFBKIFL = 6;</code>
+       * <code>bool HFFJGFBKIFL = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearHFFJGFBKIFL() {
@@ -698,7 +698,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int buffId_ ;
       /**
-       * <code>uint32 buff_id = 13;</code>
+       * <code>uint32 buff_id = 20001;</code>
        * @return The buffId.
        */
       @java.lang.Override
@@ -706,7 +706,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         return buffId_;
       }
       /**
-       * <code>uint32 buff_id = 13;</code>
+       * <code>uint32 buff_id = 20001;</code>
        * @param value The buffId to set.
        * @return This builder for chaining.
        */
@@ -718,7 +718,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 buff_id = 13;</code>
+       * <code>uint32 buff_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearBuffId() {
@@ -731,33 +731,33 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo, emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.Builder, emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfoOrBuilder> revenueBonusInfoBuilder_;
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        * @return Whether the revenueBonusInfo field is set.
        */
       @java.lang.Override
       public boolean hasRevenueBonusInfo() {
-        return detailCase_ == 923;
+        return detailCase_ == 20002;
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        * @return The revenueBonusInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo getRevenueBonusInfo() {
         if (revenueBonusInfoBuilder_ == null) {
-          if (detailCase_ == 923) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_;
           }
           return emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 923) {
+          if (detailCase_ == 20002) {
             return revenueBonusInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        */
       public Builder setRevenueBonusInfo(emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo value) {
         if (revenueBonusInfoBuilder_ == null) {
@@ -767,11 +767,11 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           revenueBonusInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 923;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        */
       public Builder setRevenueBonusInfo(
           emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.Builder builderForValue) {
@@ -781,15 +781,15 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           revenueBonusInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 923;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        */
       public Builder mergeRevenueBonusInfo(emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo value) {
         if (revenueBonusInfoBuilder_ == null) {
-          if (detailCase_ == 923 &&
+          if (detailCase_ == 20002 &&
               detail_ != emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.newBuilder((emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -798,27 +798,27 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 923) {
+          if (detailCase_ == 20002) {
             revenueBonusInfoBuilder_.mergeFrom(value);
           } else {
             revenueBonusInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 923;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        */
       public Builder clearRevenueBonusInfo() {
         if (revenueBonusInfoBuilder_ == null) {
-          if (detailCase_ == 923) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 923) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -827,33 +827,33 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        */
       public emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.Builder getRevenueBonusInfoBuilder() {
         return internalGetRevenueBonusInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfoOrBuilder getRevenueBonusInfoOrBuilder() {
-        if ((detailCase_ == 923) && (revenueBonusInfoBuilder_ != null)) {
+        if ((detailCase_ == 20002) && (revenueBonusInfoBuilder_ != null)) {
           return revenueBonusInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 923) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo) detail_;
           }
           return emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RevenueBonusInfo revenue_bonus_info = 923;</code>
+       * <code>._RevenueBonusInfo revenue_bonus_info = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo, emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.Builder, emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfoOrBuilder> 
           internalGetRevenueBonusInfoFieldBuilder() {
         if (revenueBonusInfoBuilder_ == null) {
-          if (!(detailCase_ == 923)) {
+          if (!(detailCase_ == 20002)) {
             detail_ = emu.grasscutter.net.proto.RevenueBonusInfo._RevenueBonusInfo.getDefaultInstance();
           }
           revenueBonusInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -863,7 +863,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 923;
+        detailCase_ = 20002;
         onChanged();
         return revenueBonusInfoBuilder_;
       }
@@ -871,33 +871,33 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo, emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.Builder, emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfoOrBuilder> actionPointsNoCostInfoBuilder_;
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        * @return Whether the actionPointsNoCostInfo field is set.
        */
       @java.lang.Override
       public boolean hasActionPointsNoCostInfo() {
-        return detailCase_ == 1139;
+        return detailCase_ == 20003;
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        * @return The actionPointsNoCostInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo getActionPointsNoCostInfo() {
         if (actionPointsNoCostInfoBuilder_ == null) {
-          if (detailCase_ == 1139) {
+          if (detailCase_ == 20003) {
             return (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_;
           }
           return emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 1139) {
+          if (detailCase_ == 20003) {
             return actionPointsNoCostInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        */
       public Builder setActionPointsNoCostInfo(emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo value) {
         if (actionPointsNoCostInfoBuilder_ == null) {
@@ -907,11 +907,11 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           actionPointsNoCostInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 1139;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        */
       public Builder setActionPointsNoCostInfo(
           emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.Builder builderForValue) {
@@ -921,15 +921,15 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           actionPointsNoCostInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1139;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        */
       public Builder mergeActionPointsNoCostInfo(emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo value) {
         if (actionPointsNoCostInfoBuilder_ == null) {
-          if (detailCase_ == 1139 &&
+          if (detailCase_ == 20003 &&
               detail_ != emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.newBuilder((emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -938,27 +938,27 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 1139) {
+          if (detailCase_ == 20003) {
             actionPointsNoCostInfoBuilder_.mergeFrom(value);
           } else {
             actionPointsNoCostInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1139;
+        detailCase_ = 20003;
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        */
       public Builder clearActionPointsNoCostInfo() {
         if (actionPointsNoCostInfoBuilder_ == null) {
-          if (detailCase_ == 1139) {
+          if (detailCase_ == 20003) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1139) {
+          if (detailCase_ == 20003) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -967,33 +967,33 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        */
       public emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.Builder getActionPointsNoCostInfoBuilder() {
         return internalGetActionPointsNoCostInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfoOrBuilder getActionPointsNoCostInfoOrBuilder() {
-        if ((detailCase_ == 1139) && (actionPointsNoCostInfoBuilder_ != null)) {
+        if ((detailCase_ == 20003) && (actionPointsNoCostInfoBuilder_ != null)) {
           return actionPointsNoCostInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1139) {
+          if (detailCase_ == 20003) {
             return (emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo) detail_;
           }
           return emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 1139;</code>
+       * <code>._ActionPointsNoCostInfo action_points_no_cost_info = 20003;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo, emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.Builder, emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfoOrBuilder> 
           internalGetActionPointsNoCostInfoFieldBuilder() {
         if (actionPointsNoCostInfoBuilder_ == null) {
-          if (!(detailCase_ == 1139)) {
+          if (!(detailCase_ == 20003)) {
             detail_ = emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.getDefaultInstance();
           }
           actionPointsNoCostInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1003,7 +1003,7 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1139;
+        detailCase_ = 20003;
         onChanged();
         return actionPointsNoCostInfoBuilder_;
       }
@@ -1074,13 +1074,13 @@ public final class GKOENKALADAOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021GKOENKALADA.proto\032\035_ActionPointsNoCost" +
-      "Info.proto\032\027_RevenueBonusInfo.proto\"\261\001\n\013" +
-      "GKOENKALADA\022\023\n\013HFFJGFBKIFL\030\006 \001(\010\022\017\n\007buff" +
-      "_id\030\r \001(\r\0221\n\022revenue_bonus_info\030\233\007 \001(\0132\022" +
-      "._RevenueBonusInfoH\000\022?\n\032action_points_no" +
-      "_cost_info\030\363\010 \001(\0132\030._ActionPointsNoCostI" +
-      "nfoH\000B\010\n\006detailB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "Info.proto\032\027_RevenueBonusInfo.proto\"\267\001\n\013" +
+      "GKOENKALADA\022\025\n\013HFFJGFBKIFL\030\240\234\001 \001(\010\022\021\n\007bu" +
+      "ff_id\030\241\234\001 \001(\r\0222\n\022revenue_bonus_info\030\242\234\001 " +
+      "\001(\0132\022._RevenueBonusInfoH\000\022@\n\032action_poin" +
+      "ts_no_cost_info\030\243\234\001 \001(\0132\030._ActionPointsN" +
+      "oCostInfoH\000B\010\n\006detailB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

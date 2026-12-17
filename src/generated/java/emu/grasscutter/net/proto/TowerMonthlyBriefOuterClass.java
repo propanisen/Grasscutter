@@ -31,13 +31,13 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 best_floor_index = 7;</code>
+     * <code>uint32 best_floor_index = 8;</code>
      * @return The bestFloorIndex.
      */
     int getBestFloorIndex();
 
     /**
-     * <code>uint32 tower_schedule_id = 11;</code>
+     * <code>uint32 tower_schedule_id = 9;</code>
      * @return The towerScheduleId.
      */
     int getTowerScheduleId();
@@ -49,7 +49,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
     int getBestLevelIndex();
 
     /**
-     * <code>uint32 total_star_count = 8;</code>
+     * <code>uint32 total_star_count = 3;</code>
      * @return The totalStarCount.
      */
     int getTotalStarCount();
@@ -96,10 +96,10 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.TowerMonthlyBriefOuterClass.TowerMonthlyBrief.class, emu.grasscutter.net.proto.TowerMonthlyBriefOuterClass.TowerMonthlyBrief.Builder.class);
     }
 
-    public static final int BEST_FLOOR_INDEX_FIELD_NUMBER = 7;
+    public static final int BEST_FLOOR_INDEX_FIELD_NUMBER = 8;
     private int bestFloorIndex_ = 0;
     /**
-     * <code>uint32 best_floor_index = 7;</code>
+     * <code>uint32 best_floor_index = 8;</code>
      * @return The bestFloorIndex.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
       return bestFloorIndex_;
     }
 
-    public static final int TOWER_SCHEDULE_ID_FIELD_NUMBER = 11;
+    public static final int TOWER_SCHEDULE_ID_FIELD_NUMBER = 9;
     private int towerScheduleId_ = 0;
     /**
-     * <code>uint32 tower_schedule_id = 11;</code>
+     * <code>uint32 tower_schedule_id = 9;</code>
      * @return The towerScheduleId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
       return bestLevelIndex_;
     }
 
-    public static final int TOTAL_STAR_COUNT_FIELD_NUMBER = 8;
+    public static final int TOTAL_STAR_COUNT_FIELD_NUMBER = 3;
     private int totalStarCount_ = 0;
     /**
-     * <code>uint32 total_star_count = 8;</code>
+     * <code>uint32 total_star_count = 3;</code>
      * @return The totalStarCount.
      */
     @java.lang.Override
@@ -154,14 +154,14 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bestFloorIndex_ != 0) {
-        output.writeUInt32(7, bestFloorIndex_);
-      }
       if (totalStarCount_ != 0) {
-        output.writeUInt32(8, totalStarCount_);
+        output.writeUInt32(3, totalStarCount_);
+      }
+      if (bestFloorIndex_ != 0) {
+        output.writeUInt32(8, bestFloorIndex_);
       }
       if (towerScheduleId_ != 0) {
-        output.writeUInt32(11, towerScheduleId_);
+        output.writeUInt32(9, towerScheduleId_);
       }
       if (bestLevelIndex_ != 0) {
         output.writeUInt32(14, bestLevelIndex_);
@@ -170,17 +170,17 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bestFloorIndex_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, bestFloorIndex_);
-      }
       if (totalStarCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, totalStarCount_);
+          .computeUInt32Size(3, totalStarCount_);
+      }
+      if (bestFloorIndex_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, bestFloorIndex_);
       }
       if (towerScheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, towerScheduleId_);
+          .computeUInt32Size(9, towerScheduleId_);
       }
       if (bestLevelIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -467,21 +467,21 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 56: {
-                bestFloorIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 56
-              case 64: {
+              case 24: {
                 totalStarCount_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
+              } // case 24
+              case 64: {
+                bestFloorIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
               } // case 64
-              case 88: {
+              case 72: {
                 towerScheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 72
               case 112: {
                 bestLevelIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -506,7 +506,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
 
       private int bestFloorIndex_ ;
       /**
-       * <code>uint32 best_floor_index = 7;</code>
+       * <code>uint32 best_floor_index = 8;</code>
        * @return The bestFloorIndex.
        */
       @java.lang.Override
@@ -514,7 +514,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
         return bestFloorIndex_;
       }
       /**
-       * <code>uint32 best_floor_index = 7;</code>
+       * <code>uint32 best_floor_index = 8;</code>
        * @param value The bestFloorIndex to set.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 best_floor_index = 7;</code>
+       * <code>uint32 best_floor_index = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearBestFloorIndex() {
@@ -538,7 +538,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
 
       private int towerScheduleId_ ;
       /**
-       * <code>uint32 tower_schedule_id = 11;</code>
+       * <code>uint32 tower_schedule_id = 9;</code>
        * @return The towerScheduleId.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
         return towerScheduleId_;
       }
       /**
-       * <code>uint32 tower_schedule_id = 11;</code>
+       * <code>uint32 tower_schedule_id = 9;</code>
        * @param value The towerScheduleId to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 tower_schedule_id = 11;</code>
+       * <code>uint32 tower_schedule_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearTowerScheduleId() {
@@ -602,7 +602,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
 
       private int totalStarCount_ ;
       /**
-       * <code>uint32 total_star_count = 8;</code>
+       * <code>uint32 total_star_count = 3;</code>
        * @return The totalStarCount.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
         return totalStarCount_;
       }
       /**
-       * <code>uint32 total_star_count = 8;</code>
+       * <code>uint32 total_star_count = 3;</code>
        * @param value The totalStarCount to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 total_star_count = 8;</code>
+       * <code>uint32 total_star_count = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalStarCount() {
@@ -698,9 +698,9 @@ public final class TowerMonthlyBriefOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027TowerMonthlyBrief.proto\"|\n\021TowerMonthl" +
-      "yBrief\022\030\n\020best_floor_index\030\007 \001(\r\022\031\n\021towe" +
-      "r_schedule_id\030\013 \001(\r\022\030\n\020best_level_index\030" +
-      "\016 \001(\r\022\030\n\020total_star_count\030\010 \001(\rB\033\n\031emu.g" +
+      "yBrief\022\030\n\020best_floor_index\030\010 \001(\r\022\031\n\021towe" +
+      "r_schedule_id\030\t \001(\r\022\030\n\020best_level_index\030" +
+      "\016 \001(\r\022\030\n\020total_star_count\030\003 \001(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

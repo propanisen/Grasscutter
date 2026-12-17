@@ -43,25 +43,25 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
     int getLDMLJMKMLPI();
 
     /**
-     * <code>bool NJECBOKKGIG = 4;</code>
+     * <code>bool NJECBOKKGIG = 20000;</code>
      * @return The nJECBOKKGIG.
      */
     boolean getNJECBOKKGIG();
 
     /**
-     * <code>bool DFAELBDOLDB = 3;</code>
+     * <code>bool DFAELBDOLDB = 20001;</code>
      * @return The dFAELBDOLDB.
      */
     boolean getDFAELBDOLDB();
 
     /**
-     * <code>bool GDHFLGEBOBB = 5;</code>
+     * <code>bool GDHFLGEBOBB = 20002;</code>
      * @return The gDHFLGEBOBB.
      */
     boolean getGDHFLGEBOBB();
 
     /**
-     * <code>bool OOCLDMOAJFL = 6;</code>
+     * <code>bool OOCLDMOAJFL = 20003;</code>
      * @return The oOCLDMOAJFL.
      */
     boolean getOOCLDMOAJFL();
@@ -130,10 +130,10 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
       return lDMLJMKMLPI_;
     }
 
-    public static final int NJECBOKKGIG_FIELD_NUMBER = 4;
+    public static final int NJECBOKKGIG_FIELD_NUMBER = 20000;
     private boolean nJECBOKKGIG_ = false;
     /**
-     * <code>bool NJECBOKKGIG = 4;</code>
+     * <code>bool NJECBOKKGIG = 20000;</code>
      * @return The nJECBOKKGIG.
      */
     @java.lang.Override
@@ -141,10 +141,10 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
       return nJECBOKKGIG_;
     }
 
-    public static final int DFAELBDOLDB_FIELD_NUMBER = 3;
+    public static final int DFAELBDOLDB_FIELD_NUMBER = 20001;
     private boolean dFAELBDOLDB_ = false;
     /**
-     * <code>bool DFAELBDOLDB = 3;</code>
+     * <code>bool DFAELBDOLDB = 20001;</code>
      * @return The dFAELBDOLDB.
      */
     @java.lang.Override
@@ -152,10 +152,10 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
       return dFAELBDOLDB_;
     }
 
-    public static final int GDHFLGEBOBB_FIELD_NUMBER = 5;
+    public static final int GDHFLGEBOBB_FIELD_NUMBER = 20002;
     private boolean gDHFLGEBOBB_ = false;
     /**
-     * <code>bool GDHFLGEBOBB = 5;</code>
+     * <code>bool GDHFLGEBOBB = 20002;</code>
      * @return The gDHFLGEBOBB.
      */
     @java.lang.Override
@@ -163,10 +163,10 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
       return gDHFLGEBOBB_;
     }
 
-    public static final int OOCLDMOAJFL_FIELD_NUMBER = 6;
+    public static final int OOCLDMOAJFL_FIELD_NUMBER = 20003;
     private boolean oOCLDMOAJFL_ = false;
     /**
-     * <code>bool OOCLDMOAJFL = 6;</code>
+     * <code>bool OOCLDMOAJFL = 20003;</code>
      * @return The oOCLDMOAJFL.
      */
     @java.lang.Override
@@ -194,17 +194,17 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
       if (lDMLJMKMLPI_ != 0) {
         output.writeInt32(2, lDMLJMKMLPI_);
       }
-      if (dFAELBDOLDB_ != false) {
-        output.writeBool(3, dFAELBDOLDB_);
-      }
       if (nJECBOKKGIG_ != false) {
-        output.writeBool(4, nJECBOKKGIG_);
+        output.writeBool(20000, nJECBOKKGIG_);
+      }
+      if (dFAELBDOLDB_ != false) {
+        output.writeBool(20001, dFAELBDOLDB_);
       }
       if (gDHFLGEBOBB_ != false) {
-        output.writeBool(5, gDHFLGEBOBB_);
+        output.writeBool(20002, gDHFLGEBOBB_);
       }
       if (oOCLDMOAJFL_ != false) {
-        output.writeBool(6, oOCLDMOAJFL_);
+        output.writeBool(20003, oOCLDMOAJFL_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, lDMLJMKMLPI_);
       }
-      if (dFAELBDOLDB_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, dFAELBDOLDB_);
-      }
       if (nJECBOKKGIG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, nJECBOKKGIG_);
+          .computeBoolSize(20000, nJECBOKKGIG_);
+      }
+      if (dFAELBDOLDB_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, dFAELBDOLDB_);
       }
       if (gDHFLGEBOBB_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, gDHFLGEBOBB_);
+          .computeBoolSize(20002, gDHFLGEBOBB_);
       }
       if (oOCLDMOAJFL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, oOCLDMOAJFL_);
+          .computeBoolSize(20003, oOCLDMOAJFL_);
       }
       return size;
     }
@@ -552,26 +552,26 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 24: {
-                dFAELBDOLDB_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 32: {
+              case 160000: {
                 nJECBOKKGIG_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 40: {
+              } // case 160000
+              case 160008: {
+                dFAELBDOLDB_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160008
+              case 160016: {
                 gDHFLGEBOBB_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
-              case 48: {
+              } // case 160016
+              case 160024: {
                 oOCLDMOAJFL_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 48
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -655,7 +655,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean nJECBOKKGIG_ ;
       /**
-       * <code>bool NJECBOKKGIG = 4;</code>
+       * <code>bool NJECBOKKGIG = 20000;</code>
        * @return The nJECBOKKGIG.
        */
       @java.lang.Override
@@ -663,7 +663,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return nJECBOKKGIG_;
       }
       /**
-       * <code>bool NJECBOKKGIG = 4;</code>
+       * <code>bool NJECBOKKGIG = 20000;</code>
        * @param value The nJECBOKKGIG to set.
        * @return This builder for chaining.
        */
@@ -675,7 +675,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool NJECBOKKGIG = 4;</code>
+       * <code>bool NJECBOKKGIG = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearNJECBOKKGIG() {
@@ -687,7 +687,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean dFAELBDOLDB_ ;
       /**
-       * <code>bool DFAELBDOLDB = 3;</code>
+       * <code>bool DFAELBDOLDB = 20001;</code>
        * @return The dFAELBDOLDB.
        */
       @java.lang.Override
@@ -695,7 +695,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return dFAELBDOLDB_;
       }
       /**
-       * <code>bool DFAELBDOLDB = 3;</code>
+       * <code>bool DFAELBDOLDB = 20001;</code>
        * @param value The dFAELBDOLDB to set.
        * @return This builder for chaining.
        */
@@ -707,7 +707,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool DFAELBDOLDB = 3;</code>
+       * <code>bool DFAELBDOLDB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDFAELBDOLDB() {
@@ -719,7 +719,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean gDHFLGEBOBB_ ;
       /**
-       * <code>bool GDHFLGEBOBB = 5;</code>
+       * <code>bool GDHFLGEBOBB = 20002;</code>
        * @return The gDHFLGEBOBB.
        */
       @java.lang.Override
@@ -727,7 +727,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return gDHFLGEBOBB_;
       }
       /**
-       * <code>bool GDHFLGEBOBB = 5;</code>
+       * <code>bool GDHFLGEBOBB = 20002;</code>
        * @param value The gDHFLGEBOBB to set.
        * @return This builder for chaining.
        */
@@ -739,7 +739,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool GDHFLGEBOBB = 5;</code>
+       * <code>bool GDHFLGEBOBB = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearGDHFLGEBOBB() {
@@ -751,7 +751,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean oOCLDMOAJFL_ ;
       /**
-       * <code>bool OOCLDMOAJFL = 6;</code>
+       * <code>bool OOCLDMOAJFL = 20003;</code>
        * @return The oOCLDMOAJFL.
        */
       @java.lang.Override
@@ -759,7 +759,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return oOCLDMOAJFL_;
       }
       /**
-       * <code>bool OOCLDMOAJFL = 6;</code>
+       * <code>bool OOCLDMOAJFL = 20003;</code>
        * @param value The oOCLDMOAJFL to set.
        * @return This builder for chaining.
        */
@@ -771,7 +771,7 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool OOCLDMOAJFL = 6;</code>
+       * <code>bool OOCLDMOAJFL = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearOOCLDMOAJFL() {
@@ -846,11 +846,12 @@ public final class NHJDKJCBKIKOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NHJDKJCBKIK.proto\"\212\001\n\013NHJDKJCBKIK\022\022\n\n_" +
-      "type_guid\030\001 \001(\004\022\023\n\013LDMLJMKMLPI\030\002 \001(\005\022\023\n\013" +
-      "NJECBOKKGIG\030\004 \001(\010\022\023\n\013DFAELBDOLDB\030\003 \001(\010\022\023" +
-      "\n\013GDHFLGEBOBB\030\005 \001(\010\022\023\n\013OOCLDMOAJFL\030\006 \001(\010" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021NHJDKJCBKIK.proto\"\222\001\n\013NHJDKJCBKIK\022\022\n\n_" +
+      "type_guid\030\001 \001(\004\022\023\n\013LDMLJMKMLPI\030\002 \001(\005\022\025\n\013" +
+      "NJECBOKKGIG\030\240\234\001 \001(\010\022\025\n\013DFAELBDOLDB\030\241\234\001 \001" +
+      "(\010\022\025\n\013GDHFLGEBOBB\030\242\234\001 \001(\010\022\025\n\013OOCLDMOAJFL" +
+      "\030\243\234\001 \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

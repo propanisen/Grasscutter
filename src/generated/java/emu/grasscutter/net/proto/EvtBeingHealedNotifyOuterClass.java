@@ -35,7 +35,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
      * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
      * </pre>
      *
-     * <code>string heal_tag = 2;</code>
+     * <code>string heal_tag = 10;</code>
      * @return The healTag.
      */
     java.lang.String getHealTag();
@@ -44,38 +44,38 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
      * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
      * </pre>
      *
-     * <code>string heal_tag = 2;</code>
+     * <code>string heal_tag = 10;</code>
      * @return The bytes for healTag.
      */
     com.google.protobuf.ByteString
         getHealTagBytes();
 
     /**
-     * <code>uint32 target_id = 8;</code>
+     * <code>uint32 target_id = 7;</code>
      * @return The targetId.
      */
     int getTargetId();
 
     /**
-     * <code>uint32 source_id = 4;</code>
+     * <code>uint32 source_id = 1;</code>
      * @return The sourceId.
      */
     int getSourceId();
 
     /**
-     * <code>float real_heal_amount = 20001;</code>
+     * <code>float real_heal_amount = 4;</code>
      * @return The realHealAmount.
      */
     float getRealHealAmount();
 
     /**
-     * <code>bool is_mute = 13;</code>
+     * <code>bool is_mute = 11;</code>
      * @return The isMute.
      */
     boolean getIsMute();
 
     /**
-     * <code>float heal_amount = 20003;</code>
+     * <code>float heal_amount = 15;</code>
      * @return The healAmount.
      */
     float getHealAmount();
@@ -123,7 +123,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify.class, emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify.Builder.class);
     }
 
-    public static final int HEAL_TAG_FIELD_NUMBER = 2;
+    public static final int HEAL_TAG_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object healTag_ = "";
     /**
@@ -131,7 +131,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
      * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
      * </pre>
      *
-     * <code>string heal_tag = 2;</code>
+     * <code>string heal_tag = 10;</code>
      * @return The healTag.
      */
     @java.lang.Override
@@ -152,7 +152,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
      * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
      * </pre>
      *
-     * <code>string heal_tag = 2;</code>
+     * <code>string heal_tag = 10;</code>
      * @return The bytes for healTag.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       }
     }
 
-    public static final int TARGET_ID_FIELD_NUMBER = 8;
+    public static final int TARGET_ID_FIELD_NUMBER = 7;
     private int targetId_ = 0;
     /**
-     * <code>uint32 target_id = 8;</code>
+     * <code>uint32 target_id = 7;</code>
      * @return The targetId.
      */
     @java.lang.Override
@@ -181,10 +181,10 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       return targetId_;
     }
 
-    public static final int SOURCE_ID_FIELD_NUMBER = 4;
+    public static final int SOURCE_ID_FIELD_NUMBER = 1;
     private int sourceId_ = 0;
     /**
-     * <code>uint32 source_id = 4;</code>
+     * <code>uint32 source_id = 1;</code>
      * @return The sourceId.
      */
     @java.lang.Override
@@ -192,10 +192,10 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       return sourceId_;
     }
 
-    public static final int REAL_HEAL_AMOUNT_FIELD_NUMBER = 20001;
+    public static final int REAL_HEAL_AMOUNT_FIELD_NUMBER = 4;
     private float realHealAmount_ = 0F;
     /**
-     * <code>float real_heal_amount = 20001;</code>
+     * <code>float real_heal_amount = 4;</code>
      * @return The realHealAmount.
      */
     @java.lang.Override
@@ -203,10 +203,10 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       return realHealAmount_;
     }
 
-    public static final int IS_MUTE_FIELD_NUMBER = 13;
+    public static final int IS_MUTE_FIELD_NUMBER = 11;
     private boolean isMute_ = false;
     /**
-     * <code>bool is_mute = 13;</code>
+     * <code>bool is_mute = 11;</code>
      * @return The isMute.
      */
     @java.lang.Override
@@ -214,10 +214,10 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       return isMute_;
     }
 
-    public static final int HEAL_AMOUNT_FIELD_NUMBER = 20003;
+    public static final int HEAL_AMOUNT_FIELD_NUMBER = 15;
     private float healAmount_ = 0F;
     /**
-     * <code>float heal_amount = 20003;</code>
+     * <code>float heal_amount = 15;</code>
      * @return The healAmount.
      */
     @java.lang.Override
@@ -239,50 +239,50 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(healTag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, healTag_);
-      }
       if (sourceId_ != 0) {
-        output.writeUInt32(4, sourceId_);
-      }
-      if (targetId_ != 0) {
-        output.writeUInt32(8, targetId_);
-      }
-      if (isMute_ != false) {
-        output.writeBool(13, isMute_);
+        output.writeUInt32(1, sourceId_);
       }
       if (java.lang.Float.floatToRawIntBits(realHealAmount_) != 0) {
-        output.writeFloat(20001, realHealAmount_);
+        output.writeFloat(4, realHealAmount_);
+      }
+      if (targetId_ != 0) {
+        output.writeUInt32(7, targetId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(healTag_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 10, healTag_);
+      }
+      if (isMute_ != false) {
+        output.writeBool(11, isMute_);
       }
       if (java.lang.Float.floatToRawIntBits(healAmount_) != 0) {
-        output.writeFloat(20003, healAmount_);
+        output.writeFloat(15, healAmount_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(healTag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, healTag_);
-      }
       if (sourceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sourceId_);
-      }
-      if (targetId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, targetId_);
-      }
-      if (isMute_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isMute_);
+          .computeUInt32Size(1, sourceId_);
       }
       if (java.lang.Float.floatToRawIntBits(realHealAmount_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20001, realHealAmount_);
+          .computeFloatSize(4, realHealAmount_);
+      }
+      if (targetId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, targetId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(healTag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, healTag_);
+      }
+      if (isMute_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isMute_);
       }
       if (java.lang.Float.floatToRawIntBits(healAmount_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20003, healAmount_);
+          .computeFloatSize(15, healAmount_);
       }
       return size;
     }
@@ -594,36 +594,36 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 18: {
-                healTag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 32: {
+              case 8: {
                 sourceId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 64: {
-                targetId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 104: {
-                isMute_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 104
-              case 160013: {
+              } // case 8
+              case 37: {
                 realHealAmount_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160013
-              case 160029: {
+              } // case 37
+              case 56: {
+                targetId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 82: {
+                healTag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 82
+              case 88: {
+                isMute_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 88
+              case 125: {
                 healAmount_ = input.readFloat();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160029
+              } // case 125
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -647,7 +647,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
        * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
        * </pre>
        *
-       * <code>string heal_tag = 2;</code>
+       * <code>string heal_tag = 10;</code>
        * @return The healTag.
        */
       public java.lang.String getHealTag() {
@@ -667,7 +667,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
        * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
        * </pre>
        *
-       * <code>string heal_tag = 2;</code>
+       * <code>string heal_tag = 10;</code>
        * @return The bytes for healTag.
        */
       public com.google.protobuf.ByteString
@@ -688,7 +688,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
        * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
        * </pre>
        *
-       * <code>string heal_tag = 2;</code>
+       * <code>string heal_tag = 10;</code>
        * @param value The healTag to set.
        * @return This builder for chaining.
        */
@@ -705,7 +705,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
        * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
        * </pre>
        *
-       * <code>string heal_tag = 2;</code>
+       * <code>string heal_tag = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearHealTag() {
@@ -719,7 +719,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
        * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
        * </pre>
        *
-       * <code>string heal_tag = 2;</code>
+       * <code>string heal_tag = 10;</code>
        * @param value The bytes for healTag to set.
        * @return This builder for chaining.
        */
@@ -735,7 +735,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
 
       private int targetId_ ;
       /**
-       * <code>uint32 target_id = 8;</code>
+       * <code>uint32 target_id = 7;</code>
        * @return The targetId.
        */
       @java.lang.Override
@@ -743,7 +743,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return targetId_;
       }
       /**
-       * <code>uint32 target_id = 8;</code>
+       * <code>uint32 target_id = 7;</code>
        * @param value The targetId to set.
        * @return This builder for chaining.
        */
@@ -755,7 +755,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 target_id = 8;</code>
+       * <code>uint32 target_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetId() {
@@ -767,7 +767,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
 
       private int sourceId_ ;
       /**
-       * <code>uint32 source_id = 4;</code>
+       * <code>uint32 source_id = 1;</code>
        * @return The sourceId.
        */
       @java.lang.Override
@@ -775,7 +775,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return sourceId_;
       }
       /**
-       * <code>uint32 source_id = 4;</code>
+       * <code>uint32 source_id = 1;</code>
        * @param value The sourceId to set.
        * @return This builder for chaining.
        */
@@ -787,7 +787,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 source_id = 4;</code>
+       * <code>uint32 source_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceId() {
@@ -799,7 +799,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
 
       private float realHealAmount_ ;
       /**
-       * <code>float real_heal_amount = 20001;</code>
+       * <code>float real_heal_amount = 4;</code>
        * @return The realHealAmount.
        */
       @java.lang.Override
@@ -807,7 +807,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return realHealAmount_;
       }
       /**
-       * <code>float real_heal_amount = 20001;</code>
+       * <code>float real_heal_amount = 4;</code>
        * @param value The realHealAmount to set.
        * @return This builder for chaining.
        */
@@ -819,7 +819,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>float real_heal_amount = 20001;</code>
+       * <code>float real_heal_amount = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRealHealAmount() {
@@ -831,7 +831,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
 
       private boolean isMute_ ;
       /**
-       * <code>bool is_mute = 13;</code>
+       * <code>bool is_mute = 11;</code>
        * @return The isMute.
        */
       @java.lang.Override
@@ -839,7 +839,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return isMute_;
       }
       /**
-       * <code>bool is_mute = 13;</code>
+       * <code>bool is_mute = 11;</code>
        * @param value The isMute to set.
        * @return This builder for chaining.
        */
@@ -851,7 +851,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_mute = 13;</code>
+       * <code>bool is_mute = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsMute() {
@@ -863,7 +863,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
 
       private float healAmount_ ;
       /**
-       * <code>float heal_amount = 20003;</code>
+       * <code>float heal_amount = 15;</code>
        * @return The healAmount.
        */
       @java.lang.Override
@@ -871,7 +871,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return healAmount_;
       }
       /**
-       * <code>float heal_amount = 20003;</code>
+       * <code>float heal_amount = 15;</code>
        * @param value The healAmount to set.
        * @return This builder for chaining.
        */
@@ -883,7 +883,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>float heal_amount = 20003;</code>
+       * <code>float heal_amount = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearHealAmount() {
@@ -958,12 +958,12 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032EvtBeingHealedNotify.proto\"\222\001\n\024EvtBein" +
-      "gHealedNotify\022\020\n\010heal_tag\030\002 \001(\t\022\021\n\ttarge" +
-      "t_id\030\010 \001(\r\022\021\n\tsource_id\030\004 \001(\r\022\032\n\020real_he" +
-      "al_amount\030\241\234\001 \001(\002\022\017\n\007is_mute\030\r \001(\010\022\025\n\013he" +
-      "al_amount\030\243\234\001 \001(\002B\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\032EvtBeingHealedNotify.proto\"\216\001\n\024EvtBein" +
+      "gHealedNotify\022\020\n\010heal_tag\030\n \001(\t\022\021\n\ttarge" +
+      "t_id\030\007 \001(\r\022\021\n\tsource_id\030\001 \001(\r\022\030\n\020real_he" +
+      "al_amount\030\004 \001(\002\022\017\n\007is_mute\030\013 \001(\010\022\023\n\013heal" +
+      "_amount\030\017 \001(\002B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

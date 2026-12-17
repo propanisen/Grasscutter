@@ -31,76 +31,76 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 refresh_id = 7;</code>
+     * <code>uint32 refresh_id = 12;</code>
      * @return The refreshId.
      */
     int getRefreshId();
 
     /**
-     * <code>uint32 city_id = 11;</code>
+     * <code>uint32 city_id = 13;</code>
      * @return The cityId.
      */
     int getCityId();
 
     /**
-     * <code>bool is_guide_opened = 13;</code>
+     * <code>bool is_guide_opened = 10;</code>
      * @return The isGuideOpened.
      */
     boolean getIsGuideOpened();
 
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>uint32 scene_id = 2;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 _map_layer_id = 9;</code>
+     * <code>uint32 _map_layer_id = 5;</code>
      * @return The mapLayerId.
      */
     int getMapLayerId();
 
     /**
-     * <code>uint32 circle_camp_id = 1;</code>
+     * <code>uint32 circle_camp_id = 14;</code>
      * @return The circleCampId.
      */
     int getCircleCampId();
 
     /**
-     * <code>uint32 resin = 10;</code>
+     * <code>uint32 resin = 11;</code>
      * @return The resin.
      */
     int getResin();
 
     /**
-     * <code>uint32 monster_level = 4;</code>
+     * <code>uint32 monster_level = 3;</code>
      * @return The monsterLevel.
      */
     int getMonsterLevel();
 
     /**
-     * <code>uint32 state = 3;</code>
+     * <code>uint32 state = 8;</code>
      * @return The state.
      */
     int getState();
 
     /**
-     * <code>uint32 reward_id = 8;</code>
+     * <code>uint32 reward_id = 4;</code>
      * @return The rewardId.
      */
     int getRewardId();
@@ -148,10 +148,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 14;
+    public static final int POS_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -159,7 +159,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -167,17 +167,17 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int REFRESH_ID_FIELD_NUMBER = 7;
+    public static final int REFRESH_ID_FIELD_NUMBER = 12;
     private int refreshId_ = 0;
     /**
-     * <code>uint32 refresh_id = 7;</code>
+     * <code>uint32 refresh_id = 12;</code>
      * @return The refreshId.
      */
     @java.lang.Override
@@ -185,10 +185,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return refreshId_;
     }
 
-    public static final int CITY_ID_FIELD_NUMBER = 11;
+    public static final int CITY_ID_FIELD_NUMBER = 13;
     private int cityId_ = 0;
     /**
-     * <code>uint32 city_id = 11;</code>
+     * <code>uint32 city_id = 13;</code>
      * @return The cityId.
      */
     @java.lang.Override
@@ -196,10 +196,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return cityId_;
     }
 
-    public static final int IS_GUIDE_OPENED_FIELD_NUMBER = 13;
+    public static final int IS_GUIDE_OPENED_FIELD_NUMBER = 10;
     private boolean isGuideOpened_ = false;
     /**
-     * <code>bool is_guide_opened = 13;</code>
+     * <code>bool is_guide_opened = 10;</code>
      * @return The isGuideOpened.
      */
     @java.lang.Override
@@ -207,10 +207,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return isGuideOpened_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 12;
+    public static final int SCENE_ID_FIELD_NUMBER = 2;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>uint32 scene_id = 2;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -218,10 +218,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return sceneId_;
     }
 
-    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 9;
+    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 5;
     private int MapLayerId_ = 0;
     /**
-     * <code>uint32 _map_layer_id = 9;</code>
+     * <code>uint32 _map_layer_id = 5;</code>
      * @return The mapLayerId.
      */
     @java.lang.Override
@@ -229,10 +229,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return MapLayerId_;
     }
 
-    public static final int CIRCLE_CAMP_ID_FIELD_NUMBER = 1;
+    public static final int CIRCLE_CAMP_ID_FIELD_NUMBER = 14;
     private int circleCampId_ = 0;
     /**
-     * <code>uint32 circle_camp_id = 1;</code>
+     * <code>uint32 circle_camp_id = 14;</code>
      * @return The circleCampId.
      */
     @java.lang.Override
@@ -240,10 +240,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return circleCampId_;
     }
 
-    public static final int RESIN_FIELD_NUMBER = 10;
+    public static final int RESIN_FIELD_NUMBER = 11;
     private int resin_ = 0;
     /**
-     * <code>uint32 resin = 10;</code>
+     * <code>uint32 resin = 11;</code>
      * @return The resin.
      */
     @java.lang.Override
@@ -251,10 +251,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return resin_;
     }
 
-    public static final int MONSTER_LEVEL_FIELD_NUMBER = 4;
+    public static final int MONSTER_LEVEL_FIELD_NUMBER = 3;
     private int monsterLevel_ = 0;
     /**
-     * <code>uint32 monster_level = 4;</code>
+     * <code>uint32 monster_level = 3;</code>
      * @return The monsterLevel.
      */
     @java.lang.Override
@@ -262,10 +262,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return monsterLevel_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 3;
+    public static final int STATE_FIELD_NUMBER = 8;
     private int state_ = 0;
     /**
-     * <code>uint32 state = 3;</code>
+     * <code>uint32 state = 8;</code>
      * @return The state.
      */
     @java.lang.Override
@@ -273,10 +273,10 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       return state_;
     }
 
-    public static final int REWARD_ID_FIELD_NUMBER = 8;
+    public static final int REWARD_ID_FIELD_NUMBER = 4;
     private int rewardId_ = 0;
     /**
-     * <code>uint32 reward_id = 8;</code>
+     * <code>uint32 reward_id = 4;</code>
      * @return The rewardId.
      */
     @java.lang.Override
@@ -298,86 +298,86 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (circleCampId_ != 0) {
-        output.writeUInt32(1, circleCampId_);
-      }
-      if (state_ != 0) {
-        output.writeUInt32(3, state_);
+      if (sceneId_ != 0) {
+        output.writeUInt32(2, sceneId_);
       }
       if (monsterLevel_ != 0) {
-        output.writeUInt32(4, monsterLevel_);
-      }
-      if (refreshId_ != 0) {
-        output.writeUInt32(7, refreshId_);
+        output.writeUInt32(3, monsterLevel_);
       }
       if (rewardId_ != 0) {
-        output.writeUInt32(8, rewardId_);
+        output.writeUInt32(4, rewardId_);
       }
       if (MapLayerId_ != 0) {
-        output.writeUInt32(9, MapLayerId_);
-      }
-      if (resin_ != 0) {
-        output.writeUInt32(10, resin_);
-      }
-      if (cityId_ != 0) {
-        output.writeUInt32(11, cityId_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(12, sceneId_);
-      }
-      if (isGuideOpened_ != false) {
-        output.writeBool(13, isGuideOpened_);
+        output.writeUInt32(5, MapLayerId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getPos());
+        output.writeMessage(6, getPos());
+      }
+      if (state_ != 0) {
+        output.writeUInt32(8, state_);
+      }
+      if (isGuideOpened_ != false) {
+        output.writeBool(10, isGuideOpened_);
+      }
+      if (resin_ != 0) {
+        output.writeUInt32(11, resin_);
+      }
+      if (refreshId_ != 0) {
+        output.writeUInt32(12, refreshId_);
+      }
+      if (cityId_ != 0) {
+        output.writeUInt32(13, cityId_);
+      }
+      if (circleCampId_ != 0) {
+        output.writeUInt32(14, circleCampId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (circleCampId_ != 0) {
+      if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, circleCampId_);
-      }
-      if (state_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, state_);
+          .computeUInt32Size(2, sceneId_);
       }
       if (monsterLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, monsterLevel_);
-      }
-      if (refreshId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, refreshId_);
+          .computeUInt32Size(3, monsterLevel_);
       }
       if (rewardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, rewardId_);
+          .computeUInt32Size(4, rewardId_);
       }
       if (MapLayerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, MapLayerId_);
-      }
-      if (resin_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, resin_);
-      }
-      if (cityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, cityId_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, sceneId_);
-      }
-      if (isGuideOpened_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isGuideOpened_);
+          .computeUInt32Size(5, MapLayerId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPos());
+          .computeMessageSize(6, getPos());
+      }
+      if (state_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, state_);
+      }
+      if (isGuideOpened_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, isGuideOpened_);
+      }
+      if (resin_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, resin_);
+      }
+      if (refreshId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, refreshId_);
+      }
+      if (cityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, cityId_);
+      }
+      if (circleCampId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, circleCampId_);
       }
       return size;
     }
@@ -758,63 +758,63 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 8: {
-                circleCampId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 8
-              case 24: {
-                state_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 24
-              case 32: {
-                monsterLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 32
-              case 56: {
-                refreshId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 64: {
-                rewardId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 64
-              case 72: {
-                MapLayerId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 72
-              case 80: {
-                resin_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 80
-              case 88: {
-                cityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 96: {
+              case 16: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 96
-              case 104: {
-                isGuideOpened_ = input.readBool();
-                bitField0_ |= 0x00000008;
+              } // case 16
+              case 24: {
+                monsterLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
                 break;
-              } // case 104
-              case 114: {
+              } // case 24
+              case 32: {
+                rewardId_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 32
+              case 40: {
+                MapLayerId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 40
+              case 50: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 50
+              case 64: {
+                state_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 64
+              case 80: {
+                isGuideOpened_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 80
+              case 88: {
+                resin_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 88
+              case 96: {
+                refreshId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
+              case 104: {
+                cityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
+              case 112: {
+                circleCampId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -836,14 +836,14 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -854,7 +854,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -868,7 +868,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -882,7 +882,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -903,7 +903,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -916,7 +916,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -924,7 +924,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -935,7 +935,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -953,7 +953,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int refreshId_ ;
       /**
-       * <code>uint32 refresh_id = 7;</code>
+       * <code>uint32 refresh_id = 12;</code>
        * @return The refreshId.
        */
       @java.lang.Override
@@ -961,7 +961,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return refreshId_;
       }
       /**
-       * <code>uint32 refresh_id = 7;</code>
+       * <code>uint32 refresh_id = 12;</code>
        * @param value The refreshId to set.
        * @return This builder for chaining.
        */
@@ -973,7 +973,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 refresh_id = 7;</code>
+       * <code>uint32 refresh_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRefreshId() {
@@ -985,7 +985,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int cityId_ ;
       /**
-       * <code>uint32 city_id = 11;</code>
+       * <code>uint32 city_id = 13;</code>
        * @return The cityId.
        */
       @java.lang.Override
@@ -993,7 +993,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return cityId_;
       }
       /**
-       * <code>uint32 city_id = 11;</code>
+       * <code>uint32 city_id = 13;</code>
        * @param value The cityId to set.
        * @return This builder for chaining.
        */
@@ -1005,7 +1005,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 city_id = 11;</code>
+       * <code>uint32 city_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityId() {
@@ -1017,7 +1017,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private boolean isGuideOpened_ ;
       /**
-       * <code>bool is_guide_opened = 13;</code>
+       * <code>bool is_guide_opened = 10;</code>
        * @return The isGuideOpened.
        */
       @java.lang.Override
@@ -1025,7 +1025,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return isGuideOpened_;
       }
       /**
-       * <code>bool is_guide_opened = 13;</code>
+       * <code>bool is_guide_opened = 10;</code>
        * @param value The isGuideOpened to set.
        * @return This builder for chaining.
        */
@@ -1037,7 +1037,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool is_guide_opened = 13;</code>
+       * <code>bool is_guide_opened = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGuideOpened() {
@@ -1049,7 +1049,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 2;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -1057,7 +1057,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 2;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -1069,7 +1069,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1081,7 +1081,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int MapLayerId_ ;
       /**
-       * <code>uint32 _map_layer_id = 9;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @return The mapLayerId.
        */
       @java.lang.Override
@@ -1089,7 +1089,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return MapLayerId_;
       }
       /**
-       * <code>uint32 _map_layer_id = 9;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @param value The mapLayerId to set.
        * @return This builder for chaining.
        */
@@ -1101,7 +1101,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 _map_layer_id = 9;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMapLayerId() {
@@ -1113,7 +1113,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int circleCampId_ ;
       /**
-       * <code>uint32 circle_camp_id = 1;</code>
+       * <code>uint32 circle_camp_id = 14;</code>
        * @return The circleCampId.
        */
       @java.lang.Override
@@ -1121,7 +1121,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return circleCampId_;
       }
       /**
-       * <code>uint32 circle_camp_id = 1;</code>
+       * <code>uint32 circle_camp_id = 14;</code>
        * @param value The circleCampId to set.
        * @return This builder for chaining.
        */
@@ -1133,7 +1133,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 circle_camp_id = 1;</code>
+       * <code>uint32 circle_camp_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCircleCampId() {
@@ -1145,7 +1145,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int resin_ ;
       /**
-       * <code>uint32 resin = 10;</code>
+       * <code>uint32 resin = 11;</code>
        * @return The resin.
        */
       @java.lang.Override
@@ -1153,7 +1153,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return resin_;
       }
       /**
-       * <code>uint32 resin = 10;</code>
+       * <code>uint32 resin = 11;</code>
        * @param value The resin to set.
        * @return This builder for chaining.
        */
@@ -1165,7 +1165,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 resin = 10;</code>
+       * <code>uint32 resin = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearResin() {
@@ -1177,7 +1177,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int monsterLevel_ ;
       /**
-       * <code>uint32 monster_level = 4;</code>
+       * <code>uint32 monster_level = 3;</code>
        * @return The monsterLevel.
        */
       @java.lang.Override
@@ -1185,7 +1185,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return monsterLevel_;
       }
       /**
-       * <code>uint32 monster_level = 4;</code>
+       * <code>uint32 monster_level = 3;</code>
        * @param value The monsterLevel to set.
        * @return This builder for chaining.
        */
@@ -1197,7 +1197,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 monster_level = 4;</code>
+       * <code>uint32 monster_level = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterLevel() {
@@ -1209,7 +1209,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int state_ ;
       /**
-       * <code>uint32 state = 3;</code>
+       * <code>uint32 state = 8;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -1217,7 +1217,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return state_;
       }
       /**
-       * <code>uint32 state = 3;</code>
+       * <code>uint32 state = 8;</code>
        * @param value The state to set.
        * @return This builder for chaining.
        */
@@ -1229,7 +1229,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 state = 3;</code>
+       * <code>uint32 state = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -1241,7 +1241,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
 
       private int rewardId_ ;
       /**
-       * <code>uint32 reward_id = 8;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @return The rewardId.
        */
       @java.lang.Override
@@ -1249,7 +1249,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return rewardId_;
       }
       /**
-       * <code>uint32 reward_id = 8;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @param value The rewardId to set.
        * @return This builder for chaining.
        */
@@ -1261,7 +1261,7 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 reward_id = 8;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardId() {
@@ -1337,12 +1337,12 @@ public final class BlossomBriefInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026BlossomBriefInfo.proto\032\014Vector.proto\"\357" +
-      "\001\n\020BlossomBriefInfo\022\024\n\003pos\030\016 \001(\0132\007.Vecto" +
-      "r\022\022\n\nrefresh_id\030\007 \001(\r\022\017\n\007city_id\030\013 \001(\r\022\027" +
-      "\n\017is_guide_opened\030\r \001(\010\022\020\n\010scene_id\030\014 \001(" +
-      "\r\022\025\n\r_map_layer_id\030\t \001(\r\022\026\n\016circle_camp_" +
-      "id\030\001 \001(\r\022\r\n\005resin\030\n \001(\r\022\025\n\rmonster_level" +
-      "\030\004 \001(\r\022\r\n\005state\030\003 \001(\r\022\021\n\treward_id\030\010 \001(\r" +
+      "\001\n\020BlossomBriefInfo\022\024\n\003pos\030\006 \001(\0132\007.Vecto" +
+      "r\022\022\n\nrefresh_id\030\014 \001(\r\022\017\n\007city_id\030\r \001(\r\022\027" +
+      "\n\017is_guide_opened\030\n \001(\010\022\020\n\010scene_id\030\002 \001(" +
+      "\r\022\025\n\r_map_layer_id\030\005 \001(\r\022\026\n\016circle_camp_" +
+      "id\030\016 \001(\r\022\r\n\005resin\030\013 \001(\r\022\025\n\rmonster_level" +
+      "\030\003 \001(\r\022\r\n\005state\030\010 \001(\r\022\021\n\treward_id\030\004 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

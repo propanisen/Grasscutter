@@ -5,12 +5,12 @@ option java_package = "emu.grasscutter.net.proto";
 import "DungeonEntryInfo.proto";
 
 message DailyDungeonEntryInfo {
-  repeated uint32 ODDLACNLJOF = 1;
-  DungeonEntryInfo recommend_dungeon_entry_info = 3;
-  uint32 dungeon_entry_id = 15;
+  repeated uint32 ODDLACNLJOF = 4;
+  DungeonEntryInfo recommend_dungeon_entry_info = 1;
+  uint32 dungeon_entry_id = 2;
   bool is_quick_open = 7;
-  bool EDEOIILGGJC = 12;
-  bool AKNPDDFHEKO = 13;
+  bool EDEOIILGGJC = 13;
+  bool AKNPDDFHEKO = 8;
   uint32 recommend_dungeon_id = 5;
-  uint32 dungeon_entry_config_id = 14;
+  uint32 dungeon_entry_config_id = 12;
 }

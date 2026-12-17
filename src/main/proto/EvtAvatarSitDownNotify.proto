@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message EvtAvatarSitDownNotify {
-  Vector position = 5;
-  uint64 chair_id = 6;
-  uint32 entity_id = 3;
-  int32 direction = 7;
+  Vector position = 8;
+  uint64 chair_id = 14;
+  uint32 entity_id = 15;
+  int32 direction = 5;
 }

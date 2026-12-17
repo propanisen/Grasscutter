@@ -9,12 +9,12 @@ import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketTakeInvestigationTargetRewardRsp;
 import java.io.IOException;
 
-/** 7.2 TakeInvestigationTargetRewardReq: quest_id = 15. */
+/** 7.3 TakeInvestigationTargetRewardReq: quest_id = 2 (7.2: 15). */
 @Opcodes(PacketOpcodes.TakeInvestigationTargetRewardReq)
 public class HandlerTakeInvestigationTargetRewardReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
-        int questId = readUInt32Field(payload, 15);
+        int questId = readUInt32Field(payload, 2);
         int retcode = InvestigationHandbookHelper.claimTargetReward(session.getPlayer(), questId);
         session.send(new PacketTakeInvestigationTargetRewardRsp(questId, retcode));
     }

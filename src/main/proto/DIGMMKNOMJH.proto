@@ -7,21 +7,21 @@ import "Uint32Pair.proto";
 
 message DIGMMKNOMJH {
   message BKPMKCLBFJO {
-    repeated uint32 avatar_id_list = 7;
-    uint32 AAKAOLKKNGC = 3;
+    repeated uint32 avatar_id_list = 20000;
+    uint32 AAKAOLKKNGC = 20001;
   }
-  repeated PHPBCLPALEL GIKGKBOOEBA = 10;
-  repeated uint32 GANBJPGGDCN = 3;
-  Uint32Pair CEBNLIBJDMH = 4;
-  Uint32Pair IEMHJKAFADD = 7;
-  repeated Uint32Pair DHLLNAJOLGD = 2;
-  repeated uint32 LJFEALFCNDK = 9;
-  repeated DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 15;
-  repeated uint32 LBBGFJIIGEF = 12;
-  Uint32Pair ALLEKLNOBLE = 14;
-  uint32 GLAJBGCECKN = 13;
-  uint32 BHLBDKEMLCA = 8;
-  uint32 FACBACBDDPB = 1;
-  uint32 difficulty_id = 11;
-  uint32 AEOAOJFGECJ = 6;
+  repeated PHPBCLPALEL GIKGKBOOEBA = 20000;
+  repeated uint32 GANBJPGGDCN = 20001;
+  Uint32Pair CEBNLIBJDMH = 20002;
+  Uint32Pair IEMHJKAFADD = 20003;
+  repeated Uint32Pair DHLLNAJOLGD = 8;
+  repeated uint32 LJFEALFCNDK = 20004;
+  repeated DIGMMKNOMJH.BKPMKCLBFJO PBOLJCMMHAE = 20005;
+  repeated uint32 LBBGFJIIGEF = 20006;
+  Uint32Pair ALLEKLNOBLE = 20007;
+  uint32 GLAJBGCECKN = 20008;
+  uint32 BHLBDKEMLCA = 20009;
+  uint32 FACBACBDDPB = 20010;
+  uint32 difficulty_id = 20011;
+  uint32 AEOAOJFGECJ = 20012;
 }

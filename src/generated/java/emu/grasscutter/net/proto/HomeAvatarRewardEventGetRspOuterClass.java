@@ -31,37 +31,37 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 event_id = 11;</code>
+     * <code>uint32 event_id = 7;</code>
      * @return The eventId.
      */
     int getEventId();
@@ -109,18 +109,18 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
               emu.grasscutter.net.proto.HomeAvatarRewardEventGetRspOuterClass.HomeAvatarRewardEventGetRsp.class, emu.grasscutter.net.proto.HomeAvatarRewardEventGetRspOuterClass.HomeAvatarRewardEventGetRsp.Builder.class);
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 10;
+    public static final int ITEM_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -128,21 +128,21 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -150,10 +150,10 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
       return itemList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
       return retcode_;
     }
 
-    public static final int EVENT_ID_FIELD_NUMBER = 11;
+    public static final int EVENT_ID_FIELD_NUMBER = 7;
     private int eventId_ = 0;
     /**
-     * <code>uint32 event_id = 11;</code>
+     * <code>uint32 event_id = 7;</code>
      * @return The eventId.
      */
     @java.lang.Override
@@ -186,23 +186,19 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(10, itemList_.get(i));
+        output.writeMessage(6, itemList_.get(i));
       }
       if (eventId_ != 0) {
-        output.writeUInt32(11, eventId_);
+        output.writeUInt32(7, eventId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
 
           {
             final int count = itemList_.size();
@@ -214,7 +210,11 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
           }
       if (eventId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, eventId_);
+          .computeUInt32Size(7, eventId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -527,12 +527,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 16: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 82: {
+              case 50: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -544,10 +539,15 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 88: {
+              } // case 50
+              case 56: {
                 eventId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 88
               default: {
@@ -580,7 +580,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -590,7 +590,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -600,7 +600,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -610,7 +610,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -625,7 +625,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -653,7 +653,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -668,7 +668,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -682,7 +682,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -696,7 +696,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -711,7 +711,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -724,7 +724,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -737,14 +737,14 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -754,7 +754,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -765,14 +765,14 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -780,7 +780,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -803,7 +803,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -811,7 +811,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -823,7 +823,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -835,7 +835,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
 
       private int eventId_ ;
       /**
-       * <code>uint32 event_id = 11;</code>
+       * <code>uint32 event_id = 7;</code>
        * @return The eventId.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return eventId_;
       }
       /**
-       * <code>uint32 event_id = 11;</code>
+       * <code>uint32 event_id = 7;</code>
        * @param value The eventId to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 event_id = 11;</code>
+       * <code>uint32 event_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventId() {
@@ -932,8 +932,8 @@ public final class HomeAvatarRewardEventGetRspOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!HomeAvatarRewardEventGetRsp.proto\032\017Ite" +
       "mParam.proto\"_\n\033HomeAvatarRewardEventGet" +
-      "Rsp\022\035\n\titem_list\030\n \003(\0132\n.ItemParam\022\017\n\007re" +
-      "tcode\030\002 \001(\005\022\020\n\010event_id\030\013 \001(\rB\033\n\031emu.gra" +
+      "Rsp\022\035\n\titem_list\030\006 \003(\0132\n.ItemParam\022\017\n\007re" +
+      "tcode\030\013 \001(\005\022\020\n\010event_id\030\007 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

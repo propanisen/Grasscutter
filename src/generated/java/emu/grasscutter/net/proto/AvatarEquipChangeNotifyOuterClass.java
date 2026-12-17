@@ -31,55 +31,55 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.SceneWeaponInfo weapon = 15;</code>
+     * <code>.SceneWeaponInfo weapon = 13;</code>
      * @return Whether the weapon field is set.
      */
     boolean hasWeapon();
     /**
-     * <code>.SceneWeaponInfo weapon = 15;</code>
+     * <code>.SceneWeaponInfo weapon = 13;</code>
      * @return The weapon.
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeapon();
     /**
-     * <code>.SceneWeaponInfo weapon = 15;</code>
+     * <code>.SceneWeaponInfo weapon = 13;</code>
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponOrBuilder();
 
     /**
-     * <code>.SceneReliquaryInfo reliquary = 8;</code>
+     * <code>.SceneReliquaryInfo reliquary = 10;</code>
      * @return Whether the reliquary field is set.
      */
     boolean hasReliquary();
     /**
-     * <code>.SceneReliquaryInfo reliquary = 8;</code>
+     * <code>.SceneReliquaryInfo reliquary = 10;</code>
      * @return The reliquary.
      */
     emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo getReliquary();
     /**
-     * <code>.SceneReliquaryInfo reliquary = 8;</code>
+     * <code>.SceneReliquaryInfo reliquary = 10;</code>
      */
     emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfoOrBuilder getReliquaryOrBuilder();
 
     /**
-     * <code>uint64 equip_guid = 11;</code>
+     * <code>uint64 equip_guid = 5;</code>
      * @return The equipGuid.
      */
     long getEquipGuid();
 
     /**
-     * <code>uint64 avatar_guid = 10;</code>
+     * <code>uint64 avatar_guid = 14;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 item_id = 9;</code>
+     * <code>uint32 item_id = 3;</code>
      * @return The itemId.
      */
     int getItemId();
 
     /**
-     * <code>uint32 equip_type = 12;</code>
+     * <code>uint32 equip_type = 15;</code>
      * @return The equipType.
      */
     int getEquipType();
@@ -127,10 +127,10 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
     }
 
     private int bitField0_;
-    public static final int WEAPON_FIELD_NUMBER = 15;
+    public static final int WEAPON_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo weapon_;
     /**
-     * <code>.SceneWeaponInfo weapon = 15;</code>
+     * <code>.SceneWeaponInfo weapon = 13;</code>
      * @return Whether the weapon field is set.
      */
     @java.lang.Override
@@ -138,7 +138,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.SceneWeaponInfo weapon = 15;</code>
+     * <code>.SceneWeaponInfo weapon = 13;</code>
      * @return The weapon.
      */
     @java.lang.Override
@@ -146,17 +146,17 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       return weapon_ == null ? emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance() : weapon_;
     }
     /**
-     * <code>.SceneWeaponInfo weapon = 15;</code>
+     * <code>.SceneWeaponInfo weapon = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponOrBuilder() {
       return weapon_ == null ? emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance() : weapon_;
     }
 
-    public static final int RELIQUARY_FIELD_NUMBER = 8;
+    public static final int RELIQUARY_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo reliquary_;
     /**
-     * <code>.SceneReliquaryInfo reliquary = 8;</code>
+     * <code>.SceneReliquaryInfo reliquary = 10;</code>
      * @return Whether the reliquary field is set.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.SceneReliquaryInfo reliquary = 8;</code>
+     * <code>.SceneReliquaryInfo reliquary = 10;</code>
      * @return The reliquary.
      */
     @java.lang.Override
@@ -172,17 +172,17 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       return reliquary_ == null ? emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.getDefaultInstance() : reliquary_;
     }
     /**
-     * <code>.SceneReliquaryInfo reliquary = 8;</code>
+     * <code>.SceneReliquaryInfo reliquary = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfoOrBuilder getReliquaryOrBuilder() {
       return reliquary_ == null ? emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.getDefaultInstance() : reliquary_;
     }
 
-    public static final int EQUIP_GUID_FIELD_NUMBER = 11;
+    public static final int EQUIP_GUID_FIELD_NUMBER = 5;
     private long equipGuid_ = 0L;
     /**
-     * <code>uint64 equip_guid = 11;</code>
+     * <code>uint64 equip_guid = 5;</code>
      * @return The equipGuid.
      */
     @java.lang.Override
@@ -190,10 +190,10 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       return equipGuid_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 14;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 10;</code>
+     * <code>uint64 avatar_guid = 14;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -201,10 +201,10 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       return avatarGuid_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 9;
+    public static final int ITEM_ID_FIELD_NUMBER = 3;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 9;</code>
+     * <code>uint32 item_id = 3;</code>
      * @return The itemId.
      */
     @java.lang.Override
@@ -212,10 +212,10 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       return itemId_;
     }
 
-    public static final int EQUIP_TYPE_FIELD_NUMBER = 12;
+    public static final int EQUIP_TYPE_FIELD_NUMBER = 15;
     private int equipType_ = 0;
     /**
-     * <code>uint32 equip_type = 12;</code>
+     * <code>uint32 equip_type = 15;</code>
      * @return The equipType.
      */
     @java.lang.Override
@@ -237,51 +237,51 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(8, getReliquary());
-      }
       if (itemId_ != 0) {
-        output.writeUInt32(9, itemId_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(10, avatarGuid_);
+        output.writeUInt32(3, itemId_);
       }
       if (equipGuid_ != 0L) {
-        output.writeUInt64(11, equipGuid_);
+        output.writeUInt64(5, equipGuid_);
       }
-      if (equipType_ != 0) {
-        output.writeUInt32(12, equipType_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(10, getReliquary());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getWeapon());
+        output.writeMessage(13, getWeapon());
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(14, avatarGuid_);
+      }
+      if (equipType_ != 0) {
+        output.writeUInt32(15, equipType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getReliquary());
-      }
       if (itemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, itemId_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(10, avatarGuid_);
+          .computeUInt32Size(3, itemId_);
       }
       if (equipGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(11, equipGuid_);
+          .computeUInt64Size(5, equipGuid_);
       }
-      if (equipType_ != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, equipType_);
+          .computeMessageSize(10, getReliquary());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getWeapon());
+          .computeMessageSize(13, getWeapon());
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(14, avatarGuid_);
+      }
+      if (equipType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, equipType_);
       }
       return size;
     }
@@ -621,40 +621,40 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 24: {
+                itemId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 24
+              case 40: {
+                equipGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 82: {
                 input.readMessage(
                     internalGetReliquaryFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 66
-              case 72: {
-                itemId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 72
-              case 80: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 88: {
-                equipGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 96: {
-                equipType_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 96
-              case 122: {
+              } // case 82
+              case 106: {
                 input.readMessage(
                     internalGetWeaponFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 106
+              case 112: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
+              case 120: {
+                equipType_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -676,14 +676,14 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> weaponBuilder_;
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        * @return Whether the weapon field is set.
        */
       public boolean hasWeapon() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        * @return The weapon.
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeapon() {
@@ -694,7 +694,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        */
       public Builder setWeapon(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
         if (weaponBuilder_ == null) {
@@ -708,7 +708,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        */
       public Builder setWeapon(
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        */
       public Builder mergeWeapon(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
         if (weaponBuilder_ == null) {
@@ -743,7 +743,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        */
       public Builder clearWeapon() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -756,7 +756,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder getWeaponBuilder() {
         bitField0_ |= 0x00000001;
@@ -764,7 +764,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return internalGetWeaponFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponOrBuilder() {
         if (weaponBuilder_ != null) {
@@ -775,7 +775,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.SceneWeaponInfo weapon = 15;</code>
+       * <code>.SceneWeaponInfo weapon = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
@@ -795,14 +795,14 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo, emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.Builder, emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfoOrBuilder> reliquaryBuilder_;
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        * @return Whether the reliquary field is set.
        */
       public boolean hasReliquary() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        * @return The reliquary.
        */
       public emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo getReliquary() {
@@ -813,7 +813,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        */
       public Builder setReliquary(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo value) {
         if (reliquaryBuilder_ == null) {
@@ -827,7 +827,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        */
       public Builder setReliquary(
           emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.Builder builderForValue) {
@@ -841,7 +841,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        */
       public Builder mergeReliquary(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo value) {
         if (reliquaryBuilder_ == null) {
@@ -862,7 +862,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        */
       public Builder clearReliquary() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -875,7 +875,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        */
       public emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.Builder getReliquaryBuilder() {
         bitField0_ |= 0x00000002;
@@ -883,7 +883,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return internalGetReliquaryFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        */
       public emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfoOrBuilder getReliquaryOrBuilder() {
         if (reliquaryBuilder_ != null) {
@@ -894,7 +894,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.SceneReliquaryInfo reliquary = 8;</code>
+       * <code>.SceneReliquaryInfo reliquary = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo, emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.Builder, emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfoOrBuilder> 
@@ -912,7 +912,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
 
       private long equipGuid_ ;
       /**
-       * <code>uint64 equip_guid = 11;</code>
+       * <code>uint64 equip_guid = 5;</code>
        * @return The equipGuid.
        */
       @java.lang.Override
@@ -920,7 +920,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return equipGuid_;
       }
       /**
-       * <code>uint64 equip_guid = 11;</code>
+       * <code>uint64 equip_guid = 5;</code>
        * @param value The equipGuid to set.
        * @return This builder for chaining.
        */
@@ -932,7 +932,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint64 equip_guid = 11;</code>
+       * <code>uint64 equip_guid = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipGuid() {
@@ -944,7 +944,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 10;</code>
+       * <code>uint64 avatar_guid = 14;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -952,7 +952,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 10;</code>
+       * <code>uint64 avatar_guid = 14;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -964,7 +964,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 10;</code>
+       * <code>uint64 avatar_guid = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -976,7 +976,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
 
       private int itemId_ ;
       /**
-       * <code>uint32 item_id = 9;</code>
+       * <code>uint32 item_id = 3;</code>
        * @return The itemId.
        */
       @java.lang.Override
@@ -984,7 +984,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return itemId_;
       }
       /**
-       * <code>uint32 item_id = 9;</code>
+       * <code>uint32 item_id = 3;</code>
        * @param value The itemId to set.
        * @return This builder for chaining.
        */
@@ -996,7 +996,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 item_id = 9;</code>
+       * <code>uint32 item_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemId() {
@@ -1008,7 +1008,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
 
       private int equipType_ ;
       /**
-       * <code>uint32 equip_type = 12;</code>
+       * <code>uint32 equip_type = 15;</code>
        * @return The equipType.
        */
       @java.lang.Override
@@ -1016,7 +1016,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return equipType_;
       }
       /**
-       * <code>uint32 equip_type = 12;</code>
+       * <code>uint32 equip_type = 15;</code>
        * @param value The equipType to set.
        * @return This builder for chaining.
        */
@@ -1028,7 +1028,7 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 equip_type = 12;</code>
+       * <code>uint32 equip_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipType() {
@@ -1105,11 +1105,11 @@ public final class AvatarEquipChangeNotifyOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035AvatarEquipChangeNotify.proto\032\030SceneRe" +
       "liquaryInfo.proto\032\025SceneWeaponInfo.proto" +
-      "\"\261\001\n\027AvatarEquipChangeNotify\022 \n\006weapon\030\017" +
-      " \001(\0132\020.SceneWeaponInfo\022&\n\treliquary\030\010 \001(" +
-      "\0132\023.SceneReliquaryInfo\022\022\n\nequip_guid\030\013 \001" +
-      "(\004\022\023\n\013avatar_guid\030\n \001(\004\022\017\n\007item_id\030\t \001(\r" +
-      "\022\022\n\nequip_type\030\014 \001(\rB\033\n\031emu.grasscutter." +
+      "\"\261\001\n\027AvatarEquipChangeNotify\022 \n\006weapon\030\r" +
+      " \001(\0132\020.SceneWeaponInfo\022&\n\treliquary\030\n \001(" +
+      "\0132\023.SceneReliquaryInfo\022\022\n\nequip_guid\030\005 \001" +
+      "(\004\022\023\n\013avatar_guid\030\016 \001(\004\022\017\n\007item_id\030\003 \001(\r" +
+      "\022\022\n\nequip_type\030\017 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

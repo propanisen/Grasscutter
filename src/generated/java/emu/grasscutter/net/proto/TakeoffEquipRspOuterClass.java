@@ -31,19 +31,19 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 slot = 8;</code>
+     * <code>uint32 slot = 1;</code>
      * @return The slot.
      */
     int getSlot();
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 5;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
@@ -90,10 +90,10 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.TakeoffEquipRspOuterClass.TakeoffEquipRsp.class, emu.grasscutter.net.proto.TakeoffEquipRspOuterClass.TakeoffEquipRsp.Builder.class);
     }
 
-    public static final int SLOT_FIELD_NUMBER = 8;
+    public static final int SLOT_FIELD_NUMBER = 1;
     private int slot_ = 0;
     /**
-     * <code>uint32 slot = 8;</code>
+     * <code>uint32 slot = 1;</code>
      * @return The slot.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
       return slot_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 3;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
       return retcode_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 2;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 5;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(2, avatarGuid_);
-      }
       if (slot_ != 0) {
-        output.writeUInt32(8, slot_);
+        output.writeUInt32(1, slot_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeInt32(3, retcode_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(5, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, avatarGuid_);
-      }
       if (slot_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, slot_);
+          .computeUInt32Size(1, slot_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(3, retcode_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(5, avatarGuid_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 16: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 64: {
+              case 8: {
                 slot_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 96: {
+              } // case 8
+              case 24: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 24
+              case 40: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
 
       private int slot_ ;
       /**
-       * <code>uint32 slot = 8;</code>
+       * <code>uint32 slot = 1;</code>
        * @return The slot.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
         return slot_;
       }
       /**
-       * <code>uint32 slot = 8;</code>
+       * <code>uint32 slot = 1;</code>
        * @param value The slot to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 slot = 8;</code>
+       * <code>uint32 slot = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSlot() {
@@ -499,7 +499,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 3;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 3;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -531,7 +531,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 5;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 5;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -627,8 +627,8 @@ public final class TakeoffEquipRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025TakeoffEquipRsp.proto\"E\n\017TakeoffEquipR" +
-      "sp\022\014\n\004slot\030\010 \001(\r\022\017\n\007retcode\030\014 \001(\005\022\023\n\013ava" +
-      "tar_guid\030\002 \001(\004B\033\n\031emu.grasscutter.net.pr" +
+      "sp\022\014\n\004slot\030\001 \001(\r\022\017\n\007retcode\030\003 \001(\005\022\023\n\013ava" +
+      "tar_guid\030\005 \001(\004B\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

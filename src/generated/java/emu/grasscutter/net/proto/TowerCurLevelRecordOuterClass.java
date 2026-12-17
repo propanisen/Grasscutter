@@ -31,66 +31,66 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> 
         getTowerTeamListList();
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam getTowerTeamList(int index);
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     int getTowerTeamListCount();
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> 
         getTowerTeamListOrBuilderList();
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder getTowerTeamListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 buff_id_list = 9;</code>
+     * <code>repeated uint32 buff_id_list = 4;</code>
      * @return A list containing the buffIdList.
      */
     java.util.List<java.lang.Integer> getBuffIdListList();
     /**
-     * <code>repeated uint32 buff_id_list = 9;</code>
+     * <code>repeated uint32 buff_id_list = 4;</code>
      * @return The count of buffIdList.
      */
     int getBuffIdListCount();
     /**
-     * <code>repeated uint32 buff_id_list = 9;</code>
+     * <code>repeated uint32 buff_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The buffIdList at the given index.
      */
     int getBuffIdList(int index);
 
     /**
-     * <code>uint32 cur_level_index = 3;</code>
+     * <code>uint32 cur_level_index = 9;</code>
      * @return The curLevelIndex.
      */
     int getCurLevelIndex();
 
     /**
-     * <code>uint32 cur_floor_id = 8;</code>
+     * <code>uint32 cur_floor_id = 12;</code>
      * @return The curFloorId.
      */
     int getCurFloorId();
 
     /**
-     * <code>bool is_empty = 7;</code>
+     * <code>bool is_empty = 1;</code>
      * @return The isEmpty.
      */
     boolean getIsEmpty();
 
     /**
-     * <code>bool is_upper_part = 2;</code>
+     * <code>bool is_upper_part = 14;</code>
      * @return The isUpperPart.
      */
     boolean getIsUpperPart();
@@ -139,18 +139,18 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord.class, emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord.Builder.class);
     }
 
-    public static final int TOWER_TEAM_LIST_FIELD_NUMBER = 1;
+    public static final int TOWER_TEAM_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> towerTeamList_;
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> getTowerTeamListList() {
       return towerTeamList_;
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> 
@@ -158,21 +158,21 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
       return towerTeamList_;
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     @java.lang.Override
     public int getTowerTeamListCount() {
       return towerTeamList_.size();
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam getTowerTeamList(int index) {
       return towerTeamList_.get(index);
     }
     /**
-     * <code>repeated .TowerTeam tower_team_list = 1;</code>
+     * <code>repeated .TowerTeam tower_team_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder getTowerTeamListOrBuilder(
@@ -180,12 +180,12 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
       return towerTeamList_.get(index);
     }
 
-    public static final int BUFF_ID_LIST_FIELD_NUMBER = 9;
+    public static final int BUFF_ID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList buffIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 buff_id_list = 9;</code>
+     * <code>repeated uint32 buff_id_list = 4;</code>
      * @return A list containing the buffIdList.
      */
     @java.lang.Override
@@ -194,14 +194,14 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
       return buffIdList_;
     }
     /**
-     * <code>repeated uint32 buff_id_list = 9;</code>
+     * <code>repeated uint32 buff_id_list = 4;</code>
      * @return The count of buffIdList.
      */
     public int getBuffIdListCount() {
       return buffIdList_.size();
     }
     /**
-     * <code>repeated uint32 buff_id_list = 9;</code>
+     * <code>repeated uint32 buff_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The buffIdList at the given index.
      */
@@ -210,10 +210,10 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
     }
     private int buffIdListMemoizedSerializedSize = -1;
 
-    public static final int CUR_LEVEL_INDEX_FIELD_NUMBER = 3;
+    public static final int CUR_LEVEL_INDEX_FIELD_NUMBER = 9;
     private int curLevelIndex_ = 0;
     /**
-     * <code>uint32 cur_level_index = 3;</code>
+     * <code>uint32 cur_level_index = 9;</code>
      * @return The curLevelIndex.
      */
     @java.lang.Override
@@ -221,10 +221,10 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
       return curLevelIndex_;
     }
 
-    public static final int CUR_FLOOR_ID_FIELD_NUMBER = 8;
+    public static final int CUR_FLOOR_ID_FIELD_NUMBER = 12;
     private int curFloorId_ = 0;
     /**
-     * <code>uint32 cur_floor_id = 8;</code>
+     * <code>uint32 cur_floor_id = 12;</code>
      * @return The curFloorId.
      */
     @java.lang.Override
@@ -232,10 +232,10 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
       return curFloorId_;
     }
 
-    public static final int IS_EMPTY_FIELD_NUMBER = 7;
+    public static final int IS_EMPTY_FIELD_NUMBER = 1;
     private boolean isEmpty_ = false;
     /**
-     * <code>bool is_empty = 7;</code>
+     * <code>bool is_empty = 1;</code>
      * @return The isEmpty.
      */
     @java.lang.Override
@@ -243,10 +243,10 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
       return isEmpty_;
     }
 
-    public static final int IS_UPPER_PART_FIELD_NUMBER = 2;
+    public static final int IS_UPPER_PART_FIELD_NUMBER = 14;
     private boolean isUpperPart_ = false;
     /**
-     * <code>bool is_upper_part = 2;</code>
+     * <code>bool is_upper_part = 14;</code>
      * @return The isUpperPart.
      */
     @java.lang.Override
@@ -269,56 +269,35 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < towerTeamList_.size(); i++) {
-        output.writeMessage(1, towerTeamList_.get(i));
-      }
-      if (isUpperPart_ != false) {
-        output.writeBool(2, isUpperPart_);
-      }
-      if (curLevelIndex_ != 0) {
-        output.writeUInt32(3, curLevelIndex_);
-      }
       if (isEmpty_ != false) {
-        output.writeBool(7, isEmpty_);
-      }
-      if (curFloorId_ != 0) {
-        output.writeUInt32(8, curFloorId_);
+        output.writeBool(1, isEmpty_);
       }
       if (getBuffIdListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(buffIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < buffIdList_.size(); i++) {
         output.writeUInt32NoTag(buffIdList_.getInt(i));
       }
+      for (int i = 0; i < towerTeamList_.size(); i++) {
+        output.writeMessage(8, towerTeamList_.get(i));
+      }
+      if (curLevelIndex_ != 0) {
+        output.writeUInt32(9, curLevelIndex_);
+      }
+      if (curFloorId_ != 0) {
+        output.writeUInt32(12, curFloorId_);
+      }
+      if (isUpperPart_ != false) {
+        output.writeBool(14, isUpperPart_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = towerTeamList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(towerTeamList_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (isUpperPart_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isUpperPart_);
-      }
-      if (curLevelIndex_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, curLevelIndex_);
-      }
       if (isEmpty_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isEmpty_);
-      }
-      if (curFloorId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, curFloorId_);
+          .computeBoolSize(1, isEmpty_);
       }
       {
         int dataSize = 0;
@@ -333,6 +312,27 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
               .computeInt32SizeNoTag(dataSize);
         }
         buffIdListMemoizedSerializedSize = dataSize;
+      }
+
+          {
+            final int count = towerTeamList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(towerTeamList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (curLevelIndex_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, curLevelIndex_);
+      }
+      if (curFloorId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, curFloorId_);
+      }
+      if (isUpperPart_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isUpperPart_);
       }
       return size;
     }
@@ -691,7 +691,28 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 8: {
+                isEmpty_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 8
+              case 32: {
+                int v = input.readUInt32();
+                ensureBuffIdListIsMutable();
+                buffIdList_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBuffIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  buffIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
+              case 66: {
                 emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.parser(),
@@ -703,43 +724,22 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
                   towerTeamListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 16: {
-                isUpperPart_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 16
-              case 24: {
+              } // case 66
+              case 72: {
                 curLevelIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
-              case 56: {
-                isEmpty_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 56
-              case 64: {
+              } // case 72
+              case 96: {
                 curFloorId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 64
-              case 72: {
-                int v = input.readUInt32();
-                ensureBuffIdListIsMutable();
-                buffIdList_.addInt(v);
+              } // case 96
+              case 112: {
+                isUpperPart_ = input.readBool();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 72
-              case 74: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureBuffIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  buffIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 74
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -770,7 +770,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> towerTeamListBuilder_;
 
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> getTowerTeamListList() {
         if (towerTeamListBuilder_ == null) {
@@ -780,7 +780,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public int getTowerTeamListCount() {
         if (towerTeamListBuilder_ == null) {
@@ -790,7 +790,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam getTowerTeamList(int index) {
         if (towerTeamListBuilder_ == null) {
@@ -800,7 +800,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder setTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam value) {
@@ -815,7 +815,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder setTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder builderForValue) {
@@ -829,7 +829,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder addTowerTeamList(emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam value) {
         if (towerTeamListBuilder_ == null) {
@@ -843,7 +843,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder addTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam value) {
@@ -858,7 +858,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder addTowerTeamList(
           emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder builderForValue) {
@@ -872,7 +872,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder addTowerTeamList(
           int index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder builderForValue) {
@@ -886,7 +886,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder addAllTowerTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam> values) {
@@ -901,7 +901,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder clearTowerTeamList() {
         if (towerTeamListBuilder_ == null) {
@@ -914,7 +914,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public Builder removeTowerTeamList(int index) {
         if (towerTeamListBuilder_ == null) {
@@ -927,14 +927,14 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder getTowerTeamListBuilder(
           int index) {
         return internalGetTowerTeamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder getTowerTeamListOrBuilder(
           int index) {
@@ -944,7 +944,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeamOrBuilder> 
            getTowerTeamListOrBuilderList() {
@@ -955,14 +955,14 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder addTowerTeamListBuilder() {
         return internalGetTowerTeamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder addTowerTeamListBuilder(
           int index) {
@@ -970,7 +970,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.getDefaultInstance());
       }
       /**
-       * <code>repeated .TowerTeam tower_team_list = 1;</code>
+       * <code>repeated .TowerTeam tower_team_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder> 
            getTowerTeamListBuilderList() {
@@ -999,7 +999,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 9;</code>
+       * <code>repeated uint32 buff_id_list = 4;</code>
        * @return A list containing the buffIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1008,14 +1008,14 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return buffIdList_;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 9;</code>
+       * <code>repeated uint32 buff_id_list = 4;</code>
        * @return The count of buffIdList.
        */
       public int getBuffIdListCount() {
         return buffIdList_.size();
       }
       /**
-       * <code>repeated uint32 buff_id_list = 9;</code>
+       * <code>repeated uint32 buff_id_list = 4;</code>
        * @param index The index of the element to return.
        * @return The buffIdList at the given index.
        */
@@ -1023,7 +1023,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return buffIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 buff_id_list = 9;</code>
+       * <code>repeated uint32 buff_id_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The buffIdList to set.
        * @return This builder for chaining.
@@ -1038,7 +1038,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 9;</code>
+       * <code>repeated uint32 buff_id_list = 4;</code>
        * @param value The buffIdList to add.
        * @return This builder for chaining.
        */
@@ -1051,7 +1051,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 9;</code>
+       * <code>repeated uint32 buff_id_list = 4;</code>
        * @param values The buffIdList to add.
        * @return This builder for chaining.
        */
@@ -1065,7 +1065,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 buff_id_list = 9;</code>
+       * <code>repeated uint32 buff_id_list = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearBuffIdList() {
@@ -1077,7 +1077,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
 
       private int curLevelIndex_ ;
       /**
-       * <code>uint32 cur_level_index = 3;</code>
+       * <code>uint32 cur_level_index = 9;</code>
        * @return The curLevelIndex.
        */
       @java.lang.Override
@@ -1085,7 +1085,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return curLevelIndex_;
       }
       /**
-       * <code>uint32 cur_level_index = 3;</code>
+       * <code>uint32 cur_level_index = 9;</code>
        * @param value The curLevelIndex to set.
        * @return This builder for chaining.
        */
@@ -1097,7 +1097,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 cur_level_index = 3;</code>
+       * <code>uint32 cur_level_index = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurLevelIndex() {
@@ -1109,7 +1109,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
 
       private int curFloorId_ ;
       /**
-       * <code>uint32 cur_floor_id = 8;</code>
+       * <code>uint32 cur_floor_id = 12;</code>
        * @return The curFloorId.
        */
       @java.lang.Override
@@ -1117,7 +1117,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return curFloorId_;
       }
       /**
-       * <code>uint32 cur_floor_id = 8;</code>
+       * <code>uint32 cur_floor_id = 12;</code>
        * @param value The curFloorId to set.
        * @return This builder for chaining.
        */
@@ -1129,7 +1129,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 cur_floor_id = 8;</code>
+       * <code>uint32 cur_floor_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurFloorId() {
@@ -1141,7 +1141,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
 
       private boolean isEmpty_ ;
       /**
-       * <code>bool is_empty = 7;</code>
+       * <code>bool is_empty = 1;</code>
        * @return The isEmpty.
        */
       @java.lang.Override
@@ -1149,7 +1149,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return isEmpty_;
       }
       /**
-       * <code>bool is_empty = 7;</code>
+       * <code>bool is_empty = 1;</code>
        * @param value The isEmpty to set.
        * @return This builder for chaining.
        */
@@ -1161,7 +1161,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool is_empty = 7;</code>
+       * <code>bool is_empty = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEmpty() {
@@ -1173,7 +1173,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
 
       private boolean isUpperPart_ ;
       /**
-       * <code>bool is_upper_part = 2;</code>
+       * <code>bool is_upper_part = 14;</code>
        * @return The isUpperPart.
        */
       @java.lang.Override
@@ -1181,7 +1181,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return isUpperPart_;
       }
       /**
-       * <code>bool is_upper_part = 2;</code>
+       * <code>bool is_upper_part = 14;</code>
        * @param value The isUpperPart to set.
        * @return This builder for chaining.
        */
@@ -1193,7 +1193,7 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool is_upper_part = 2;</code>
+       * <code>bool is_upper_part = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUpperPart() {
@@ -1270,10 +1270,10 @@ public final class TowerCurLevelRecordOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031TowerCurLevelRecord.proto\032\017TowerTeam.p" +
       "roto\"\250\001\n\023TowerCurLevelRecord\022#\n\017tower_te" +
-      "am_list\030\001 \003(\0132\n.TowerTeam\022\024\n\014buff_id_lis" +
-      "t\030\t \003(\r\022\027\n\017cur_level_index\030\003 \001(\r\022\024\n\014cur_" +
-      "floor_id\030\010 \001(\r\022\020\n\010is_empty\030\007 \001(\010\022\025\n\ris_u" +
-      "pper_part\030\002 \001(\010B\033\n\031emu.grasscutter.net.p" +
+      "am_list\030\010 \003(\0132\n.TowerTeam\022\024\n\014buff_id_lis" +
+      "t\030\004 \003(\r\022\027\n\017cur_level_index\030\t \001(\r\022\024\n\014cur_" +
+      "floor_id\030\014 \001(\r\022\020\n\010is_empty\030\001 \001(\010\022\025\n\ris_u" +
+      "pper_part\030\016 \001(\010B\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

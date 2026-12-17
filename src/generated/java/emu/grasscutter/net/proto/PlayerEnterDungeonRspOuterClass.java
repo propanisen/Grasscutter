@@ -31,19 +31,19 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 11;</code>
+     * <code>uint32 point_id = 4;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 dungeon_id = 9;</code>
+     * <code>uint32 dungeon_id = 2;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -90,10 +90,10 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.PlayerEnterDungeonRspOuterClass.PlayerEnterDungeonRsp.class, emu.grasscutter.net.proto.PlayerEnterDungeonRspOuterClass.PlayerEnterDungeonRsp.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 11;
+    public static final int POINT_ID_FIELD_NUMBER = 4;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 11;</code>
+     * <code>uint32 point_id = 4;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
       return pointId_;
     }
 
-    public static final int DUNGEON_ID_FIELD_NUMBER = 9;
+    public static final int DUNGEON_ID_FIELD_NUMBER = 2;
     private int dungeonId_ = 0;
     /**
-     * <code>uint32 dungeon_id = 9;</code>
+     * <code>uint32 dungeon_id = 2;</code>
      * @return The dungeonId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
       return dungeonId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       if (dungeonId_ != 0) {
-        output.writeUInt32(9, dungeonId_);
+        output.writeUInt32(2, dungeonId_);
       }
       if (pointId_ != 0) {
-        output.writeUInt32(11, pointId_);
+        output.writeUInt32(4, pointId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
       if (dungeonId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, dungeonId_);
+          .computeUInt32Size(2, dungeonId_);
       }
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, pointId_);
+          .computeUInt32Size(4, pointId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       return size;
     }
@@ -433,20 +433,20 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
                 done = true;
                 break;
               case 16: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 72: {
                 dungeonId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 88: {
+              } // case 16
+              case 32: {
                 pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 32
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 11;</code>
+       * <code>uint32 point_id = 4;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 11;</code>
+       * <code>uint32 point_id = 4;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 point_id = 11;</code>
+       * <code>uint32 point_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -498,7 +498,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
 
       private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 9;</code>
+       * <code>uint32 dungeon_id = 2;</code>
        * @return The dungeonId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
         return dungeonId_;
       }
       /**
-       * <code>uint32 dungeon_id = 9;</code>
+       * <code>uint32 dungeon_id = 2;</code>
        * @param value The dungeonId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 9;</code>
+       * <code>uint32 dungeon_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
@@ -530,7 +530,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -626,8 +626,8 @@ public final class PlayerEnterDungeonRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033PlayerEnterDungeonRsp.proto\"N\n\025PlayerE" +
-      "nterDungeonRsp\022\020\n\010point_id\030\013 \001(\r\022\022\n\ndung" +
-      "eon_id\030\t \001(\r\022\017\n\007retcode\030\002 \001(\005B\033\n\031emu.gra" +
+      "nterDungeonRsp\022\020\n\010point_id\030\004 \001(\r\022\022\n\ndung" +
+      "eon_id\030\002 \001(\r\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -5,12 +5,12 @@ option java_package = "emu.grasscutter.net.proto";
 import "DBEJCJGBLLE.proto";
 
 message PJFELCMPMKJ {
-  repeated DBEJCJGBLLE JOIPBPIOIOD = 10;
-  repeated uint32 IEAHOCHKFNN = 7;
-  uint32 FIAGKCJCJIG = 9;
-  uint32 BALDNEDMJPL = 3;
-  uint32 ELPMAGBGCLC = 1;
-  uint32 AJFHLGLOBLG = 13;
-  uint32 CGPICKDFGNE = 6;
-  uint32 IFEMGHKKIIO = 15;
+  repeated DBEJCJGBLLE JOIPBPIOIOD = 20000;
+  repeated uint32 IEAHOCHKFNN = 20001;
+  uint32 FIAGKCJCJIG = 20002;
+  uint32 BALDNEDMJPL = 20003;
+  uint32 ELPMAGBGCLC = 20004;
+  uint32 AJFHLGLOBLG = 20005;
+  uint32 CGPICKDFGNE = 20006;
+  uint32 IFEMGHKKIIO = 20007;
 }

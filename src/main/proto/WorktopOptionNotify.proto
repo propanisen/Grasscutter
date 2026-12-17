@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message WorktopOptionNotify {
-  repeated uint32 option_list = 12;
-  uint32 gadget_entity_id = 3;
+  repeated uint32 option_list = 2;
+  uint32 gadget_entity_id = 1;
 }

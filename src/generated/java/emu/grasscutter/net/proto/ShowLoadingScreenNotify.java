@@ -31,25 +31,25 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float OCPDAMPEMIA = 1;</code>
+     * <code>float OCPDAMPEMIA = 20000;</code>
      * @return The oCPDAMPEMIA.
      */
     float getOCPDAMPEMIA();
 
     /**
-     * <code>float duration = 5;</code>
+     * <code>float duration = 12;</code>
      * @return The duration.
      */
     float getDuration();
 
     /**
-     * <code>uint32 _template_loading_id = 14;</code>
+     * <code>uint32 _template_loading_id = 3;</code>
      * @return The templateLoadingId.
      */
     int getTemplateLoadingId();
 
     /**
-     * <code>float OCPLMKIMGDI = 8;</code>
+     * <code>float OCPLMKIMGDI = 20003;</code>
      * @return The oCPLMKIMGDI.
      */
     float getOCPLMKIMGDI();
@@ -96,10 +96,10 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.ShowLoadingScreenNotify._ShowLoadingScreenNotify.class, emu.grasscutter.net.proto.ShowLoadingScreenNotify._ShowLoadingScreenNotify.Builder.class);
     }
 
-    public static final int OCPDAMPEMIA_FIELD_NUMBER = 1;
+    public static final int OCPDAMPEMIA_FIELD_NUMBER = 20000;
     private float oCPDAMPEMIA_ = 0F;
     /**
-     * <code>float OCPDAMPEMIA = 1;</code>
+     * <code>float OCPDAMPEMIA = 20000;</code>
      * @return The oCPDAMPEMIA.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
       return oCPDAMPEMIA_;
     }
 
-    public static final int DURATION_FIELD_NUMBER = 5;
+    public static final int DURATION_FIELD_NUMBER = 12;
     private float duration_ = 0F;
     /**
-     * <code>float duration = 5;</code>
+     * <code>float duration = 12;</code>
      * @return The duration.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
       return duration_;
     }
 
-    public static final int _TEMPLATE_LOADING_ID_FIELD_NUMBER = 14;
+    public static final int _TEMPLATE_LOADING_ID_FIELD_NUMBER = 3;
     private int TemplateLoadingId_ = 0;
     /**
-     * <code>uint32 _template_loading_id = 14;</code>
+     * <code>uint32 _template_loading_id = 3;</code>
      * @return The templateLoadingId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
       return TemplateLoadingId_;
     }
 
-    public static final int OCPLMKIMGDI_FIELD_NUMBER = 8;
+    public static final int OCPLMKIMGDI_FIELD_NUMBER = 20003;
     private float oCPLMKIMGDI_ = 0F;
     /**
-     * <code>float OCPLMKIMGDI = 8;</code>
+     * <code>float OCPLMKIMGDI = 20003;</code>
      * @return The oCPLMKIMGDI.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (java.lang.Float.floatToRawIntBits(oCPDAMPEMIA_) != 0) {
-        output.writeFloat(1, oCPDAMPEMIA_);
+      if (TemplateLoadingId_ != 0) {
+        output.writeUInt32(3, TemplateLoadingId_);
       }
       if (java.lang.Float.floatToRawIntBits(duration_) != 0) {
-        output.writeFloat(5, duration_);
+        output.writeFloat(12, duration_);
+      }
+      if (java.lang.Float.floatToRawIntBits(oCPDAMPEMIA_) != 0) {
+        output.writeFloat(20000, oCPDAMPEMIA_);
       }
       if (java.lang.Float.floatToRawIntBits(oCPLMKIMGDI_) != 0) {
-        output.writeFloat(8, oCPLMKIMGDI_);
-      }
-      if (TemplateLoadingId_ != 0) {
-        output.writeUInt32(14, TemplateLoadingId_);
+        output.writeFloat(20003, oCPLMKIMGDI_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (java.lang.Float.floatToRawIntBits(oCPDAMPEMIA_) != 0) {
+      if (TemplateLoadingId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, oCPDAMPEMIA_);
+          .computeUInt32Size(3, TemplateLoadingId_);
       }
       if (java.lang.Float.floatToRawIntBits(duration_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, duration_);
+          .computeFloatSize(12, duration_);
+      }
+      if (java.lang.Float.floatToRawIntBits(oCPDAMPEMIA_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20000, oCPDAMPEMIA_);
       }
       if (java.lang.Float.floatToRawIntBits(oCPLMKIMGDI_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(8, oCPLMKIMGDI_);
-      }
-      if (TemplateLoadingId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, TemplateLoadingId_);
+          .computeFloatSize(20003, oCPLMKIMGDI_);
       }
       return size;
     }
@@ -473,26 +473,26 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 13: {
-                oCPDAMPEMIA_ = input.readFloat();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 13
-              case 45: {
-                duration_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 45
-              case 69: {
-                oCPLMKIMGDI_ = input.readFloat();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 69
-              case 112: {
+              case 24: {
                 TemplateLoadingId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 24
+              case 101: {
+                duration_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 101
+              case 160005: {
+                oCPDAMPEMIA_ = input.readFloat();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160005
+              case 160029: {
+                oCPLMKIMGDI_ = input.readFloat();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160029
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -512,7 +512,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
 
       private float oCPDAMPEMIA_ ;
       /**
-       * <code>float OCPDAMPEMIA = 1;</code>
+       * <code>float OCPDAMPEMIA = 20000;</code>
        * @return The oCPDAMPEMIA.
        */
       @java.lang.Override
@@ -520,7 +520,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return oCPDAMPEMIA_;
       }
       /**
-       * <code>float OCPDAMPEMIA = 1;</code>
+       * <code>float OCPDAMPEMIA = 20000;</code>
        * @param value The oCPDAMPEMIA to set.
        * @return This builder for chaining.
        */
@@ -532,7 +532,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>float OCPDAMPEMIA = 1;</code>
+       * <code>float OCPDAMPEMIA = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearOCPDAMPEMIA() {
@@ -544,7 +544,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
 
       private float duration_ ;
       /**
-       * <code>float duration = 5;</code>
+       * <code>float duration = 12;</code>
        * @return The duration.
        */
       @java.lang.Override
@@ -552,7 +552,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return duration_;
       }
       /**
-       * <code>float duration = 5;</code>
+       * <code>float duration = 12;</code>
        * @param value The duration to set.
        * @return This builder for chaining.
        */
@@ -564,7 +564,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>float duration = 5;</code>
+       * <code>float duration = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearDuration() {
@@ -576,7 +576,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
 
       private int TemplateLoadingId_ ;
       /**
-       * <code>uint32 _template_loading_id = 14;</code>
+       * <code>uint32 _template_loading_id = 3;</code>
        * @return The templateLoadingId.
        */
       @java.lang.Override
@@ -584,7 +584,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return TemplateLoadingId_;
       }
       /**
-       * <code>uint32 _template_loading_id = 14;</code>
+       * <code>uint32 _template_loading_id = 3;</code>
        * @param value The templateLoadingId to set.
        * @return This builder for chaining.
        */
@@ -596,7 +596,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 _template_loading_id = 14;</code>
+       * <code>uint32 _template_loading_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemplateLoadingId() {
@@ -608,7 +608,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
 
       private float oCPLMKIMGDI_ ;
       /**
-       * <code>float OCPLMKIMGDI = 8;</code>
+       * <code>float OCPLMKIMGDI = 20003;</code>
        * @return The oCPLMKIMGDI.
        */
       @java.lang.Override
@@ -616,7 +616,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return oCPLMKIMGDI_;
       }
       /**
-       * <code>float OCPLMKIMGDI = 8;</code>
+       * <code>float OCPLMKIMGDI = 20003;</code>
        * @param value The oCPLMKIMGDI to set.
        * @return This builder for chaining.
        */
@@ -628,7 +628,7 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>float OCPLMKIMGDI = 8;</code>
+       * <code>float OCPLMKIMGDI = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearOCPLMKIMGDI() {
@@ -703,11 +703,11 @@ public final class ShowLoadingScreenNotify extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036_ShowLoadingScreenNotify.proto\"t\n\030_Sho" +
-      "wLoadingScreenNotify\022\023\n\013OCPDAMPEMIA\030\001 \001(" +
-      "\002\022\020\n\010duration\030\005 \001(\002\022\034\n\024_template_loading" +
-      "_id\030\016 \001(\r\022\023\n\013OCPLMKIMGDI\030\010 \001(\002B\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\036_ShowLoadingScreenNotify.proto\"x\n\030_Sho" +
+      "wLoadingScreenNotify\022\025\n\013OCPDAMPEMIA\030\240\234\001 " +
+      "\001(\002\022\020\n\010duration\030\014 \001(\002\022\034\n\024_template_loadi" +
+      "ng_id\030\003 \001(\r\022\025\n\013OCPLMKIMGDI\030\243\234\001 \001(\002B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -8,8 +8,8 @@ import "_AutochessRecordSocialBrief.proto";
 
 message _AutochessLevelInfo {
   KLCNKCBIENB HGLPHFNBEDC = 20000;
-  _AutochessRecordSocialBrief best_record = 9;
-  repeated _AutochessRecordSocialBrief record_list = 10;
+  _AutochessRecordSocialBrief best_record = 8;
+  repeated _AutochessRecordSocialBrief record_list = 3;
   Uint32Pair ONNMHEPKCIL = 20001;
-  uint32 JMGKOJGILKC = 11;
+  uint32 JMGKOJGILKC = 4;
 }

@@ -31,51 +31,51 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+     * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
      * @return A list containing the oGFGBDPCGJF.
      */
     java.util.List<java.lang.Integer> getOGFGBDPCGJFList();
     /**
-     * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+     * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
      * @return The count of oGFGBDPCGJF.
      */
     int getOGFGBDPCGJFCount();
     /**
-     * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+     * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
      * @param index The index of the element to return.
      * @return The oGFGBDPCGJF at the given index.
      */
     int getOGFGBDPCGJF(int index);
 
     /**
-     * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+     * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
      * @return A list containing the jPHJJAPDIFP.
      */
     java.util.List<java.lang.Integer> getJPHJJAPDIFPList();
     /**
-     * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+     * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
      * @return The count of jPHJJAPDIFP.
      */
     int getJPHJJAPDIFPCount();
     /**
-     * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+     * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
      * @param index The index of the element to return.
      * @return The jPHJJAPDIFP at the given index.
      */
     int getJPHJJAPDIFP(int index);
 
     /**
-     * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+     * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
      * @return A list containing the iGILGKHCLKI.
      */
     java.util.List<java.lang.Integer> getIGILGKHCLKIList();
     /**
-     * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+     * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
      * @return The count of iGILGKHCLKI.
      */
     int getIGILGKHCLKICount();
     /**
-     * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+     * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
      * @param index The index of the element to return.
      * @return The iGILGKHCLKI at the given index.
      */
@@ -126,12 +126,12 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.class, emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.Builder.class);
     }
 
-    public static final int OGFGBDPCGJF_FIELD_NUMBER = 12;
+    public static final int OGFGBDPCGJF_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList oGFGBDPCGJF_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+     * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
      * @return A list containing the oGFGBDPCGJF.
      */
     @java.lang.Override
@@ -140,14 +140,14 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
       return oGFGBDPCGJF_;
     }
     /**
-     * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+     * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
      * @return The count of oGFGBDPCGJF.
      */
     public int getOGFGBDPCGJFCount() {
       return oGFGBDPCGJF_.size();
     }
     /**
-     * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+     * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
      * @param index The index of the element to return.
      * @return The oGFGBDPCGJF at the given index.
      */
@@ -156,12 +156,12 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
     }
     private int oGFGBDPCGJFMemoizedSerializedSize = -1;
 
-    public static final int JPHJJAPDIFP_FIELD_NUMBER = 6;
+    public static final int JPHJJAPDIFP_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jPHJJAPDIFP_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+     * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
      * @return A list containing the jPHJJAPDIFP.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
       return jPHJJAPDIFP_;
     }
     /**
-     * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+     * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
      * @return The count of jPHJJAPDIFP.
      */
     public int getJPHJJAPDIFPCount() {
       return jPHJJAPDIFP_.size();
     }
     /**
-     * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+     * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
      * @param index The index of the element to return.
      * @return The jPHJJAPDIFP at the given index.
      */
@@ -186,12 +186,12 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
     }
     private int jPHJJAPDIFPMemoizedSerializedSize = -1;
 
-    public static final int IGILGKHCLKI_FIELD_NUMBER = 7;
+    public static final int IGILGKHCLKI_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList iGILGKHCLKI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+     * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
      * @return A list containing the iGILGKHCLKI.
      */
     @java.lang.Override
@@ -200,14 +200,14 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
       return iGILGKHCLKI_;
     }
     /**
-     * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+     * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
      * @return The count of iGILGKHCLKI.
      */
     public int getIGILGKHCLKICount() {
       return iGILGKHCLKI_.size();
     }
     /**
-     * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+     * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
      * @param index The index of the element to return.
      * @return The iGILGKHCLKI at the given index.
      */
@@ -231,31 +231,45 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getOGFGBDPCGJFList().size() > 0) {
+        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(oGFGBDPCGJFMemoizedSerializedSize);
+      }
+      for (int i = 0; i < oGFGBDPCGJF_.size(); i++) {
+        output.writeUInt32NoTag(oGFGBDPCGJF_.getInt(i));
+      }
       if (getJPHJJAPDIFPList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(jPHJJAPDIFPMemoizedSerializedSize);
       }
       for (int i = 0; i < jPHJJAPDIFP_.size(); i++) {
         output.writeUInt32NoTag(jPHJJAPDIFP_.getInt(i));
       }
       if (getIGILGKHCLKIList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(160018);
         output.writeUInt32NoTag(iGILGKHCLKIMemoizedSerializedSize);
       }
       for (int i = 0; i < iGILGKHCLKI_.size(); i++) {
         output.writeUInt32NoTag(iGILGKHCLKI_.getInt(i));
       }
-      if (getOGFGBDPCGJFList().size() > 0) {
-        output.writeUInt32NoTag(98);
-        output.writeUInt32NoTag(oGFGBDPCGJFMemoizedSerializedSize);
-      }
-      for (int i = 0; i < oGFGBDPCGJF_.size(); i++) {
-        output.writeUInt32NoTag(oGFGBDPCGJF_.getInt(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < oGFGBDPCGJF_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(oGFGBDPCGJF_.getInt(i));
+        }
+        size += dataSize;
+        if (!getOGFGBDPCGJFList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        oGFGBDPCGJFMemoizedSerializedSize = dataSize;
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < jPHJJAPDIFP_.size(); i++) {
@@ -264,7 +278,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         }
         size += dataSize;
         if (!getJPHJJAPDIFPList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -278,25 +292,11 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         }
         size += dataSize;
         if (!getIGILGKHCLKIList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         iGILGKHCLKIMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < oGFGBDPCGJF_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(oGFGBDPCGJF_.getInt(i));
-        }
-        size += dataSize;
-        if (!getOGFGBDPCGJFList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        oGFGBDPCGJFMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -601,45 +601,13 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 48: {
-                int v = input.readUInt32();
-                ensureJPHJJAPDIFPIsMutable();
-                jPHJJAPDIFP_.addInt(v);
-                break;
-              } // case 48
-              case 50: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureJPHJJAPDIFPIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  jPHJJAPDIFP_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 50
-              case 56: {
-                int v = input.readUInt32();
-                ensureIGILGKHCLKIIsMutable();
-                iGILGKHCLKI_.addInt(v);
-                break;
-              } // case 56
-              case 58: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureIGILGKHCLKIIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  iGILGKHCLKI_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 58
-              case 96: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureOGFGBDPCGJFIsMutable();
                 oGFGBDPCGJF_.addInt(v);
                 break;
-              } // case 96
-              case 98: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureOGFGBDPCGJFIsMutable();
@@ -648,7 +616,39 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 98
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureJPHJJAPDIFPIsMutable();
+                jPHJJAPDIFP_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureJPHJJAPDIFPIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  jPHJJAPDIFP_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                int v = input.readUInt32();
+                ensureIGILGKHCLKIIsMutable();
+                iGILGKHCLKI_.addInt(v);
+                break;
+              } // case 160016
+              case 160018: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureIGILGKHCLKIIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  iGILGKHCLKI_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -674,7 +674,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+       * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
        * @return A list containing the oGFGBDPCGJF.
        */
       public java.util.List<java.lang.Integer>
@@ -683,14 +683,14 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return oGFGBDPCGJF_;
       }
       /**
-       * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+       * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
        * @return The count of oGFGBDPCGJF.
        */
       public int getOGFGBDPCGJFCount() {
         return oGFGBDPCGJF_.size();
       }
       /**
-       * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+       * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
        * @param index The index of the element to return.
        * @return The oGFGBDPCGJF at the given index.
        */
@@ -698,7 +698,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return oGFGBDPCGJF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+       * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
        * @param index The index to set the value at.
        * @param value The oGFGBDPCGJF to set.
        * @return This builder for chaining.
@@ -713,7 +713,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+       * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
        * @param value The oGFGBDPCGJF to add.
        * @return This builder for chaining.
        */
@@ -726,7 +726,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+       * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
        * @param values The oGFGBDPCGJF to add.
        * @return This builder for chaining.
        */
@@ -740,7 +740,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 OGFGBDPCGJF = 12;</code>
+       * <code>repeated uint32 OGFGBDPCGJF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearOGFGBDPCGJF() {
@@ -758,7 +758,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+       * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
        * @return A list containing the jPHJJAPDIFP.
        */
       public java.util.List<java.lang.Integer>
@@ -767,14 +767,14 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return jPHJJAPDIFP_;
       }
       /**
-       * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+       * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
        * @return The count of jPHJJAPDIFP.
        */
       public int getJPHJJAPDIFPCount() {
         return jPHJJAPDIFP_.size();
       }
       /**
-       * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+       * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
        * @param index The index of the element to return.
        * @return The jPHJJAPDIFP at the given index.
        */
@@ -782,7 +782,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return jPHJJAPDIFP_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+       * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
        * @param index The index to set the value at.
        * @param value The jPHJJAPDIFP to set.
        * @return This builder for chaining.
@@ -797,7 +797,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+       * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
        * @param value The jPHJJAPDIFP to add.
        * @return This builder for chaining.
        */
@@ -810,7 +810,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+       * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
        * @param values The jPHJJAPDIFP to add.
        * @return This builder for chaining.
        */
@@ -824,7 +824,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 JPHJJAPDIFP = 6;</code>
+       * <code>repeated uint32 JPHJJAPDIFP = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJPHJJAPDIFP() {
@@ -842,7 +842,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+       * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
        * @return A list containing the iGILGKHCLKI.
        */
       public java.util.List<java.lang.Integer>
@@ -851,14 +851,14 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return iGILGKHCLKI_;
       }
       /**
-       * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+       * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
        * @return The count of iGILGKHCLKI.
        */
       public int getIGILGKHCLKICount() {
         return iGILGKHCLKI_.size();
       }
       /**
-       * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+       * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
        * @param index The index of the element to return.
        * @return The iGILGKHCLKI at the given index.
        */
@@ -866,7 +866,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return iGILGKHCLKI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+       * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
        * @param index The index to set the value at.
        * @param value The iGILGKHCLKI to set.
        * @return This builder for chaining.
@@ -881,7 +881,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+       * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
        * @param value The iGILGKHCLKI to add.
        * @return This builder for chaining.
        */
@@ -894,7 +894,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+       * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
        * @param values The iGILGKHCLKI to add.
        * @return This builder for chaining.
        */
@@ -908,7 +908,7 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint32 IGILGKHCLKI = 7;</code>
+       * <code>repeated uint32 IGILGKHCLKI = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIGILGKHCLKI() {
@@ -983,10 +983,10 @@ public final class JourneySealInfoOuterClass extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025JourneySealInfo.proto\"P\n\017JourneySealIn" +
-      "fo\022\023\n\013OGFGBDPCGJF\030\014 \003(\r\022\023\n\013JPHJJAPDIFP\030\006" +
-      " \003(\r\022\023\n\013IGILGKHCLKI\030\007 \003(\rB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n\025JourneySealInfo.proto\"V\n\017JourneySealIn" +
+      "fo\022\025\n\013OGFGBDPCGJF\030\240\234\001 \003(\r\022\025\n\013JPHJJAPDIFP" +
+      "\030\241\234\001 \003(\r\022\025\n\013IGILGKHCLKI\030\242\234\001 \003(\rB\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

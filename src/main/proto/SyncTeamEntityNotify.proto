@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "TeamEntityInfo.proto";
 
 message SyncTeamEntityNotify {
-  repeated TeamEntityInfo team_entity_info_list = 4;
-  uint32 scene_id = 13;
+  repeated TeamEntityInfo team_entity_info_list = 10;
+  uint32 scene_id = 6;
 }

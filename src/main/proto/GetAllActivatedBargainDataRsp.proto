@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "BargainSnapshot.proto";
 
 message GetAllActivatedBargainDataRsp {
-  repeated BargainSnapshot snapshot_list = 3;
-  int32 retcode = 14;
+  repeated BargainSnapshot snapshot_list = 1;
+  int32 retcode = 15;
 }

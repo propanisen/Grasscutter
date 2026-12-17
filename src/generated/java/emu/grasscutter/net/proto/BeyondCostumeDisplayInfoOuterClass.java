@@ -31,23 +31,23 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 1;</code>
+     * <code>uint64 avatar_guid = 20000;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>repeated uint32 display_style_index_list = 2;</code>
+     * <code>repeated uint32 display_style_index_list = 20001;</code>
      * @return A list containing the displayStyleIndexList.
      */
     java.util.List<java.lang.Integer> getDisplayStyleIndexListList();
     /**
-     * <code>repeated uint32 display_style_index_list = 2;</code>
+     * <code>repeated uint32 display_style_index_list = 20001;</code>
      * @return The count of displayStyleIndexList.
      */
     int getDisplayStyleIndexListCount();
     /**
-     * <code>repeated uint32 display_style_index_list = 2;</code>
+     * <code>repeated uint32 display_style_index_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The displayStyleIndexList at the given index.
      */
@@ -100,10 +100,10 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.class, emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 1;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 20000;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 1;</code>
+     * <code>uint64 avatar_guid = 20000;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -111,12 +111,12 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
       return avatarGuid_;
     }
 
-    public static final int DISPLAY_STYLE_INDEX_LIST_FIELD_NUMBER = 2;
+    public static final int DISPLAY_STYLE_INDEX_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList displayStyleIndexList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 display_style_index_list = 2;</code>
+     * <code>repeated uint32 display_style_index_list = 20001;</code>
      * @return A list containing the displayStyleIndexList.
      */
     @java.lang.Override
@@ -125,14 +125,14 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
       return displayStyleIndexList_;
     }
     /**
-     * <code>repeated uint32 display_style_index_list = 2;</code>
+     * <code>repeated uint32 display_style_index_list = 20001;</code>
      * @return The count of displayStyleIndexList.
      */
     public int getDisplayStyleIndexListCount() {
       return displayStyleIndexList_.size();
     }
     /**
-     * <code>repeated uint32 display_style_index_list = 2;</code>
+     * <code>repeated uint32 display_style_index_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The displayStyleIndexList at the given index.
      */
@@ -157,10 +157,10 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
                         throws java.io.IOException {
       getSerializedSize();
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(1, avatarGuid_);
+        output.writeUInt64(20000, avatarGuid_);
       }
       if (getDisplayStyleIndexListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(displayStyleIndexListMemoizedSerializedSize);
       }
       for (int i = 0; i < displayStyleIndexList_.size(); i++) {
@@ -172,7 +172,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, avatarGuid_);
+          .computeUInt64Size(20000, avatarGuid_);
       }
       {
         int dataSize = 0;
@@ -182,7 +182,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         }
         size += dataSize;
         if (!getDisplayStyleIndexListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -463,18 +463,18 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
+              } // case 160000
+              case 160008: {
                 int v = input.readUInt32();
                 ensureDisplayStyleIndexListIsMutable();
                 displayStyleIndexList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDisplayStyleIndexListIsMutable();
@@ -483,7 +483,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -503,7 +503,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 20000;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -511,7 +511,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 20000;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -523,7 +523,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -541,7 +541,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 display_style_index_list = 2;</code>
+       * <code>repeated uint32 display_style_index_list = 20001;</code>
        * @return A list containing the displayStyleIndexList.
        */
       public java.util.List<java.lang.Integer>
@@ -550,14 +550,14 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return displayStyleIndexList_;
       }
       /**
-       * <code>repeated uint32 display_style_index_list = 2;</code>
+       * <code>repeated uint32 display_style_index_list = 20001;</code>
        * @return The count of displayStyleIndexList.
        */
       public int getDisplayStyleIndexListCount() {
         return displayStyleIndexList_.size();
       }
       /**
-       * <code>repeated uint32 display_style_index_list = 2;</code>
+       * <code>repeated uint32 display_style_index_list = 20001;</code>
        * @param index The index of the element to return.
        * @return The displayStyleIndexList at the given index.
        */
@@ -565,7 +565,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return displayStyleIndexList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 display_style_index_list = 2;</code>
+       * <code>repeated uint32 display_style_index_list = 20001;</code>
        * @param index The index to set the value at.
        * @param value The displayStyleIndexList to set.
        * @return This builder for chaining.
@@ -580,7 +580,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 display_style_index_list = 2;</code>
+       * <code>repeated uint32 display_style_index_list = 20001;</code>
        * @param value The displayStyleIndexList to add.
        * @return This builder for chaining.
        */
@@ -593,7 +593,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 display_style_index_list = 2;</code>
+       * <code>repeated uint32 display_style_index_list = 20001;</code>
        * @param values The displayStyleIndexList to add.
        * @return This builder for chaining.
        */
@@ -607,7 +607,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 display_style_index_list = 2;</code>
+       * <code>repeated uint32 display_style_index_list = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisplayStyleIndexList() {
@@ -682,10 +682,10 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036BeyondCostumeDisplayInfo.proto\"Q\n\030Beyo" +
-      "ndCostumeDisplayInfo\022\023\n\013avatar_guid\030\001 \001(" +
-      "\004\022 \n\030display_style_index_list\030\002 \003(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\036BeyondCostumeDisplayInfo.proto\"U\n\030Beyo" +
+      "ndCostumeDisplayInfo\022\025\n\013avatar_guid\030\240\234\001 " +
+      "\001(\004\022\"\n\030display_style_index_list\030\241\234\001 \003(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message WeaponPromoteReq {
-  uint64 target_weapon_guid = 2;
+  uint64 target_weapon_guid = 15;
 }

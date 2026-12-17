@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message SetReliquaryLockGeneralOptionReq {
-  uint32 option_id = 4;
-  bool is_open = 9;
+  uint32 option_id = 3;
+  bool is_open = 6;
 }

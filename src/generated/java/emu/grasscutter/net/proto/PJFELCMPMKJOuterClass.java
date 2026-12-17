@@ -31,78 +31,78 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE> 
         getJOIPBPIOIODList();
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE getJOIPBPIOIOD(int index);
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     int getJOIPBPIOIODCount();
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLEOrBuilder> 
         getJOIPBPIOIODOrBuilderList();
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLEOrBuilder getJOIPBPIOIODOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+     * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
      * @return A list containing the iEAHOCHKFNN.
      */
     java.util.List<java.lang.Integer> getIEAHOCHKFNNList();
     /**
-     * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+     * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
      * @return The count of iEAHOCHKFNN.
      */
     int getIEAHOCHKFNNCount();
     /**
-     * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+     * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
      * @param index The index of the element to return.
      * @return The iEAHOCHKFNN at the given index.
      */
     int getIEAHOCHKFNN(int index);
 
     /**
-     * <code>uint32 FIAGKCJCJIG = 9;</code>
+     * <code>uint32 FIAGKCJCJIG = 20002;</code>
      * @return The fIAGKCJCJIG.
      */
     int getFIAGKCJCJIG();
 
     /**
-     * <code>uint32 BALDNEDMJPL = 3;</code>
+     * <code>uint32 BALDNEDMJPL = 20003;</code>
      * @return The bALDNEDMJPL.
      */
     int getBALDNEDMJPL();
 
     /**
-     * <code>uint32 ELPMAGBGCLC = 1;</code>
+     * <code>uint32 ELPMAGBGCLC = 20004;</code>
      * @return The eLPMAGBGCLC.
      */
     int getELPMAGBGCLC();
 
     /**
-     * <code>uint32 AJFHLGLOBLG = 13;</code>
+     * <code>uint32 AJFHLGLOBLG = 20005;</code>
      * @return The aJFHLGLOBLG.
      */
     int getAJFHLGLOBLG();
 
     /**
-     * <code>uint32 CGPICKDFGNE = 6;</code>
+     * <code>uint32 CGPICKDFGNE = 20006;</code>
      * @return The cGPICKDFGNE.
      */
     int getCGPICKDFGNE();
 
     /**
-     * <code>uint32 IFEMGHKKIIO = 15;</code>
+     * <code>uint32 IFEMGHKKIIO = 20007;</code>
      * @return The iFEMGHKKIIO.
      */
     int getIFEMGHKKIIO();
@@ -151,18 +151,18 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.class, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder.class);
     }
 
-    public static final int JOIPBPIOIOD_FIELD_NUMBER = 10;
+    public static final int JOIPBPIOIOD_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE> jOIPBPIOIOD_;
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE> getJOIPBPIOIODList() {
       return jOIPBPIOIOD_;
     }
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLEOrBuilder> 
@@ -170,21 +170,21 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return jOIPBPIOIOD_;
     }
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     @java.lang.Override
     public int getJOIPBPIOIODCount() {
       return jOIPBPIOIOD_.size();
     }
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE getJOIPBPIOIOD(int index) {
       return jOIPBPIOIOD_.get(index);
     }
     /**
-     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+     * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLEOrBuilder getJOIPBPIOIODOrBuilder(
@@ -192,12 +192,12 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return jOIPBPIOIOD_.get(index);
     }
 
-    public static final int IEAHOCHKFNN_FIELD_NUMBER = 7;
+    public static final int IEAHOCHKFNN_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList iEAHOCHKFNN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+     * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
      * @return A list containing the iEAHOCHKFNN.
      */
     @java.lang.Override
@@ -206,14 +206,14 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return iEAHOCHKFNN_;
     }
     /**
-     * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+     * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
      * @return The count of iEAHOCHKFNN.
      */
     public int getIEAHOCHKFNNCount() {
       return iEAHOCHKFNN_.size();
     }
     /**
-     * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+     * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
      * @param index The index of the element to return.
      * @return The iEAHOCHKFNN at the given index.
      */
@@ -222,10 +222,10 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int iEAHOCHKFNNMemoizedSerializedSize = -1;
 
-    public static final int FIAGKCJCJIG_FIELD_NUMBER = 9;
+    public static final int FIAGKCJCJIG_FIELD_NUMBER = 20002;
     private int fIAGKCJCJIG_ = 0;
     /**
-     * <code>uint32 FIAGKCJCJIG = 9;</code>
+     * <code>uint32 FIAGKCJCJIG = 20002;</code>
      * @return The fIAGKCJCJIG.
      */
     @java.lang.Override
@@ -233,10 +233,10 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return fIAGKCJCJIG_;
     }
 
-    public static final int BALDNEDMJPL_FIELD_NUMBER = 3;
+    public static final int BALDNEDMJPL_FIELD_NUMBER = 20003;
     private int bALDNEDMJPL_ = 0;
     /**
-     * <code>uint32 BALDNEDMJPL = 3;</code>
+     * <code>uint32 BALDNEDMJPL = 20003;</code>
      * @return The bALDNEDMJPL.
      */
     @java.lang.Override
@@ -244,10 +244,10 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return bALDNEDMJPL_;
     }
 
-    public static final int ELPMAGBGCLC_FIELD_NUMBER = 1;
+    public static final int ELPMAGBGCLC_FIELD_NUMBER = 20004;
     private int eLPMAGBGCLC_ = 0;
     /**
-     * <code>uint32 ELPMAGBGCLC = 1;</code>
+     * <code>uint32 ELPMAGBGCLC = 20004;</code>
      * @return The eLPMAGBGCLC.
      */
     @java.lang.Override
@@ -255,10 +255,10 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return eLPMAGBGCLC_;
     }
 
-    public static final int AJFHLGLOBLG_FIELD_NUMBER = 13;
+    public static final int AJFHLGLOBLG_FIELD_NUMBER = 20005;
     private int aJFHLGLOBLG_ = 0;
     /**
-     * <code>uint32 AJFHLGLOBLG = 13;</code>
+     * <code>uint32 AJFHLGLOBLG = 20005;</code>
      * @return The aJFHLGLOBLG.
      */
     @java.lang.Override
@@ -266,10 +266,10 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return aJFHLGLOBLG_;
     }
 
-    public static final int CGPICKDFGNE_FIELD_NUMBER = 6;
+    public static final int CGPICKDFGNE_FIELD_NUMBER = 20006;
     private int cGPICKDFGNE_ = 0;
     /**
-     * <code>uint32 CGPICKDFGNE = 6;</code>
+     * <code>uint32 CGPICKDFGNE = 20006;</code>
      * @return The cGPICKDFGNE.
      */
     @java.lang.Override
@@ -277,10 +277,10 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       return cGPICKDFGNE_;
     }
 
-    public static final int IFEMGHKKIIO_FIELD_NUMBER = 15;
+    public static final int IFEMGHKKIIO_FIELD_NUMBER = 20007;
     private int iFEMGHKKIIO_ = 0;
     /**
-     * <code>uint32 IFEMGHKKIIO = 15;</code>
+     * <code>uint32 IFEMGHKKIIO = 20007;</code>
      * @return The iFEMGHKKIIO.
      */
     @java.lang.Override
@@ -303,50 +303,47 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (eLPMAGBGCLC_ != 0) {
-        output.writeUInt32(1, eLPMAGBGCLC_);
-      }
-      if (bALDNEDMJPL_ != 0) {
-        output.writeUInt32(3, bALDNEDMJPL_);
-      }
-      if (cGPICKDFGNE_ != 0) {
-        output.writeUInt32(6, cGPICKDFGNE_);
+      for (int i = 0; i < jOIPBPIOIOD_.size(); i++) {
+        output.writeMessage(20000, jOIPBPIOIOD_.get(i));
       }
       if (getIEAHOCHKFNNList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(iEAHOCHKFNNMemoizedSerializedSize);
       }
       for (int i = 0; i < iEAHOCHKFNN_.size(); i++) {
         output.writeUInt32NoTag(iEAHOCHKFNN_.getInt(i));
       }
       if (fIAGKCJCJIG_ != 0) {
-        output.writeUInt32(9, fIAGKCJCJIG_);
+        output.writeUInt32(20002, fIAGKCJCJIG_);
       }
-      for (int i = 0; i < jOIPBPIOIOD_.size(); i++) {
-        output.writeMessage(10, jOIPBPIOIOD_.get(i));
+      if (bALDNEDMJPL_ != 0) {
+        output.writeUInt32(20003, bALDNEDMJPL_);
+      }
+      if (eLPMAGBGCLC_ != 0) {
+        output.writeUInt32(20004, eLPMAGBGCLC_);
       }
       if (aJFHLGLOBLG_ != 0) {
-        output.writeUInt32(13, aJFHLGLOBLG_);
+        output.writeUInt32(20005, aJFHLGLOBLG_);
+      }
+      if (cGPICKDFGNE_ != 0) {
+        output.writeUInt32(20006, cGPICKDFGNE_);
       }
       if (iFEMGHKKIIO_ != 0) {
-        output.writeUInt32(15, iFEMGHKKIIO_);
+        output.writeUInt32(20007, iFEMGHKKIIO_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eLPMAGBGCLC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, eLPMAGBGCLC_);
-      }
-      if (bALDNEDMJPL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, bALDNEDMJPL_);
-      }
-      if (cGPICKDFGNE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, cGPICKDFGNE_);
-      }
+
+          {
+            final int count = jOIPBPIOIOD_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(jOIPBPIOIOD_.get(i));
+            }
+            size += 3 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < iEAHOCHKFNN_.size(); i++) {
@@ -355,7 +352,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getIEAHOCHKFNNList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -363,24 +360,27 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (fIAGKCJCJIG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, fIAGKCJCJIG_);
+          .computeUInt32Size(20002, fIAGKCJCJIG_);
       }
-
-          {
-            final int count = jOIPBPIOIOD_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(jOIPBPIOIOD_.get(i));
-            }
-            size += 1 * count;
-          }
+      if (bALDNEDMJPL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, bALDNEDMJPL_);
+      }
+      if (eLPMAGBGCLC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, eLPMAGBGCLC_);
+      }
       if (aJFHLGLOBLG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, aJFHLGLOBLG_);
+          .computeUInt32Size(20005, aJFHLGLOBLG_);
+      }
+      if (cGPICKDFGNE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20006, cGPICKDFGNE_);
       }
       if (iFEMGHKKIIO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, iFEMGHKKIIO_);
+          .computeUInt32Size(20007, iFEMGHKKIIO_);
       }
       return size;
     }
@@ -759,43 +759,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                eLPMAGBGCLC_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 24: {
-                bALDNEDMJPL_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 48: {
-                cGPICKDFGNE_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 48
-              case 56: {
-                int v = input.readUInt32();
-                ensureIEAHOCHKFNNIsMutable();
-                iEAHOCHKFNN_.addInt(v);
-                break;
-              } // case 56
-              case 58: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureIEAHOCHKFNNIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  iEAHOCHKFNN_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 58
-              case 72: {
-                fIAGKCJCJIG_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 82: {
+              case 160002: {
                 emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.parser(),
@@ -807,17 +771,53 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
                   jOIPBPIOIODBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 104: {
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureIEAHOCHKFNNIsMutable();
+                iEAHOCHKFNN_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureIEAHOCHKFNNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  iEAHOCHKFNN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                fIAGKCJCJIG_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                bALDNEDMJPL_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                eLPMAGBGCLC_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
                 aJFHLGLOBLG_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 104
-              case 120: {
+              } // case 160040
+              case 160048: {
+                cGPICKDFGNE_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160048
+              case 160056: {
                 iFEMGHKKIIO_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 120
+              } // case 160056
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -848,7 +848,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE, emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder, emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLEOrBuilder> jOIPBPIOIODBuilder_;
 
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE> getJOIPBPIOIODList() {
         if (jOIPBPIOIODBuilder_ == null) {
@@ -858,7 +858,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public int getJOIPBPIOIODCount() {
         if (jOIPBPIOIODBuilder_ == null) {
@@ -868,7 +868,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE getJOIPBPIOIOD(int index) {
         if (jOIPBPIOIODBuilder_ == null) {
@@ -878,7 +878,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder setJOIPBPIOIOD(
           int index, emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE value) {
@@ -893,7 +893,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder setJOIPBPIOIOD(
           int index, emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder builderForValue) {
@@ -907,7 +907,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder addJOIPBPIOIOD(emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE value) {
         if (jOIPBPIOIODBuilder_ == null) {
@@ -921,7 +921,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder addJOIPBPIOIOD(
           int index, emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE value) {
@@ -936,7 +936,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder addJOIPBPIOIOD(
           emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder builderForValue) {
@@ -950,7 +950,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder addJOIPBPIOIOD(
           int index, emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder builderForValue) {
@@ -964,7 +964,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder addAllJOIPBPIOIOD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE> values) {
@@ -979,7 +979,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder clearJOIPBPIOIOD() {
         if (jOIPBPIOIODBuilder_ == null) {
@@ -992,7 +992,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public Builder removeJOIPBPIOIOD(int index) {
         if (jOIPBPIOIODBuilder_ == null) {
@@ -1005,14 +1005,14 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder getJOIPBPIOIODBuilder(
           int index) {
         return internalGetJOIPBPIOIODFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLEOrBuilder getJOIPBPIOIODOrBuilder(
           int index) {
@@ -1022,7 +1022,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLEOrBuilder> 
            getJOIPBPIOIODOrBuilderList() {
@@ -1033,14 +1033,14 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder addJOIPBPIOIODBuilder() {
         return internalGetJOIPBPIOIODFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.getDefaultInstance());
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder addJOIPBPIOIODBuilder(
           int index) {
@@ -1048,7 +1048,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.getDefaultInstance());
       }
       /**
-       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 10;</code>
+       * <code>repeated .DBEJCJGBLLE JOIPBPIOIOD = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DBEJCJGBLLEOuterClass.DBEJCJGBLLE.Builder> 
            getJOIPBPIOIODBuilderList() {
@@ -1077,7 +1077,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+       * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
        * @return A list containing the iEAHOCHKFNN.
        */
       public java.util.List<java.lang.Integer>
@@ -1086,14 +1086,14 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return iEAHOCHKFNN_;
       }
       /**
-       * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+       * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
        * @return The count of iEAHOCHKFNN.
        */
       public int getIEAHOCHKFNNCount() {
         return iEAHOCHKFNN_.size();
       }
       /**
-       * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+       * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
        * @param index The index of the element to return.
        * @return The iEAHOCHKFNN at the given index.
        */
@@ -1101,7 +1101,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return iEAHOCHKFNN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+       * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
        * @param index The index to set the value at.
        * @param value The iEAHOCHKFNN to set.
        * @return This builder for chaining.
@@ -1116,7 +1116,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+       * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
        * @param value The iEAHOCHKFNN to add.
        * @return This builder for chaining.
        */
@@ -1129,7 +1129,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+       * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
        * @param values The iEAHOCHKFNN to add.
        * @return This builder for chaining.
        */
@@ -1143,7 +1143,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 IEAHOCHKFNN = 7;</code>
+       * <code>repeated uint32 IEAHOCHKFNN = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIEAHOCHKFNN() {
@@ -1155,7 +1155,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fIAGKCJCJIG_ ;
       /**
-       * <code>uint32 FIAGKCJCJIG = 9;</code>
+       * <code>uint32 FIAGKCJCJIG = 20002;</code>
        * @return The fIAGKCJCJIG.
        */
       @java.lang.Override
@@ -1163,7 +1163,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return fIAGKCJCJIG_;
       }
       /**
-       * <code>uint32 FIAGKCJCJIG = 9;</code>
+       * <code>uint32 FIAGKCJCJIG = 20002;</code>
        * @param value The fIAGKCJCJIG to set.
        * @return This builder for chaining.
        */
@@ -1175,7 +1175,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FIAGKCJCJIG = 9;</code>
+       * <code>uint32 FIAGKCJCJIG = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearFIAGKCJCJIG() {
@@ -1187,7 +1187,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bALDNEDMJPL_ ;
       /**
-       * <code>uint32 BALDNEDMJPL = 3;</code>
+       * <code>uint32 BALDNEDMJPL = 20003;</code>
        * @return The bALDNEDMJPL.
        */
       @java.lang.Override
@@ -1195,7 +1195,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return bALDNEDMJPL_;
       }
       /**
-       * <code>uint32 BALDNEDMJPL = 3;</code>
+       * <code>uint32 BALDNEDMJPL = 20003;</code>
        * @param value The bALDNEDMJPL to set.
        * @return This builder for chaining.
        */
@@ -1207,7 +1207,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BALDNEDMJPL = 3;</code>
+       * <code>uint32 BALDNEDMJPL = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearBALDNEDMJPL() {
@@ -1219,7 +1219,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int eLPMAGBGCLC_ ;
       /**
-       * <code>uint32 ELPMAGBGCLC = 1;</code>
+       * <code>uint32 ELPMAGBGCLC = 20004;</code>
        * @return The eLPMAGBGCLC.
        */
       @java.lang.Override
@@ -1227,7 +1227,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return eLPMAGBGCLC_;
       }
       /**
-       * <code>uint32 ELPMAGBGCLC = 1;</code>
+       * <code>uint32 ELPMAGBGCLC = 20004;</code>
        * @param value The eLPMAGBGCLC to set.
        * @return This builder for chaining.
        */
@@ -1239,7 +1239,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 ELPMAGBGCLC = 1;</code>
+       * <code>uint32 ELPMAGBGCLC = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearELPMAGBGCLC() {
@@ -1251,7 +1251,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aJFHLGLOBLG_ ;
       /**
-       * <code>uint32 AJFHLGLOBLG = 13;</code>
+       * <code>uint32 AJFHLGLOBLG = 20005;</code>
        * @return The aJFHLGLOBLG.
        */
       @java.lang.Override
@@ -1259,7 +1259,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return aJFHLGLOBLG_;
       }
       /**
-       * <code>uint32 AJFHLGLOBLG = 13;</code>
+       * <code>uint32 AJFHLGLOBLG = 20005;</code>
        * @param value The aJFHLGLOBLG to set.
        * @return This builder for chaining.
        */
@@ -1271,7 +1271,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 AJFHLGLOBLG = 13;</code>
+       * <code>uint32 AJFHLGLOBLG = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearAJFHLGLOBLG() {
@@ -1283,7 +1283,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cGPICKDFGNE_ ;
       /**
-       * <code>uint32 CGPICKDFGNE = 6;</code>
+       * <code>uint32 CGPICKDFGNE = 20006;</code>
        * @return The cGPICKDFGNE.
        */
       @java.lang.Override
@@ -1291,7 +1291,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return cGPICKDFGNE_;
       }
       /**
-       * <code>uint32 CGPICKDFGNE = 6;</code>
+       * <code>uint32 CGPICKDFGNE = 20006;</code>
        * @param value The cGPICKDFGNE to set.
        * @return This builder for chaining.
        */
@@ -1303,7 +1303,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CGPICKDFGNE = 6;</code>
+       * <code>uint32 CGPICKDFGNE = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearCGPICKDFGNE() {
@@ -1315,7 +1315,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iFEMGHKKIIO_ ;
       /**
-       * <code>uint32 IFEMGHKKIIO = 15;</code>
+       * <code>uint32 IFEMGHKKIIO = 20007;</code>
        * @return The iFEMGHKKIIO.
        */
       @java.lang.Override
@@ -1323,7 +1323,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return iFEMGHKKIIO_;
       }
       /**
-       * <code>uint32 IFEMGHKKIIO = 15;</code>
+       * <code>uint32 IFEMGHKKIIO = 20007;</code>
        * @param value The iFEMGHKKIIO to set.
        * @return This builder for chaining.
        */
@@ -1335,7 +1335,7 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IFEMGHKKIIO = 15;</code>
+       * <code>uint32 IFEMGHKKIIO = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearIFEMGHKKIIO() {
@@ -1410,13 +1410,14 @@ public final class PJFELCMPMKJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PJFELCMPMKJ.proto\032\021DBEJCJGBLLE.proto\"\303" +
-      "\001\n\013PJFELCMPMKJ\022!\n\013JOIPBPIOIOD\030\n \003(\0132\014.DB" +
-      "EJCJGBLLE\022\023\n\013IEAHOCHKFNN\030\007 \003(\r\022\023\n\013FIAGKC" +
-      "JCJIG\030\t \001(\r\022\023\n\013BALDNEDMJPL\030\003 \001(\r\022\023\n\013ELPM" +
-      "AGBGCLC\030\001 \001(\r\022\023\n\013AJFHLGLOBLG\030\r \001(\r\022\023\n\013CG" +
-      "PICKDFGNE\030\006 \001(\r\022\023\n\013IFEMGHKKIIO\030\017 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021PJFELCMPMKJ.proto\032\021DBEJCJGBLLE.proto\"\323" +
+      "\001\n\013PJFELCMPMKJ\022#\n\013JOIPBPIOIOD\030\240\234\001 \003(\0132\014." +
+      "DBEJCJGBLLE\022\025\n\013IEAHOCHKFNN\030\241\234\001 \003(\r\022\025\n\013FI" +
+      "AGKCJCJIG\030\242\234\001 \001(\r\022\025\n\013BALDNEDMJPL\030\243\234\001 \001(\r" +
+      "\022\025\n\013ELPMAGBGCLC\030\244\234\001 \001(\r\022\025\n\013AJFHLGLOBLG\030\245" +
+      "\234\001 \001(\r\022\025\n\013CGPICKDFGNE\030\246\234\001 \001(\r\022\025\n\013IFEMGHK" +
+      "KIIO\030\247\234\001 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

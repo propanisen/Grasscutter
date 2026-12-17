@@ -31,40 +31,40 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
      * @return Whether the nCGIMFGDIPG field is set.
      */
     boolean hasNCGIMFGDIPG();
     /**
-     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
      * @return The nCGIMFGDIPG.
      */
     emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE getNCGIMFGDIPG();
     /**
-     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
      */
     emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBEOrBuilder getNCGIMFGDIPGOrBuilder();
 
     /**
-     * <code>int32 IDCCGKLBMHL = 503;</code>
+     * <code>int32 IDCCGKLBMHL = 20001;</code>
      * @return The iDCCGKLBMHL.
      */
     int getIDCCGKLBMHL();
 
     /**
-     * <code>int32 EJANIOOPFHP = 504;</code>
+     * <code>int32 EJANIOOPFHP = 20002;</code>
      * @return The eJANIOOPFHP.
      */
     int getEJANIOOPFHP();
 
     /**
-     * <code>float ECCLIIIBOLE = 502;</code>
+     * <code>float ECCLIIIBOLE = 20003;</code>
      * @return The eCCLIIIBOLE.
      */
     float getECCLIIIBOLE();
 
     /**
-     * <code>bool HMOFNODLMBL = 501;</code>
+     * <code>bool HMOFNODLMBL = 20004;</code>
      * @return The hMOFNODLMBL.
      */
     boolean getHMOFNODLMBL();
@@ -112,10 +112,10 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int NCGIMFGDIPG_FIELD_NUMBER = 505;
+    public static final int NCGIMFGDIPG_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE nCGIMFGDIPG_;
     /**
-     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
      * @return Whether the nCGIMFGDIPG field is set.
      */
     @java.lang.Override
@@ -123,7 +123,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
      * @return The nCGIMFGDIPG.
      */
     @java.lang.Override
@@ -131,17 +131,17 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       return nCGIMFGDIPG_ == null ? emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE.getDefaultInstance() : nCGIMFGDIPG_;
     }
     /**
-     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+     * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBEOrBuilder getNCGIMFGDIPGOrBuilder() {
       return nCGIMFGDIPG_ == null ? emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE.getDefaultInstance() : nCGIMFGDIPG_;
     }
 
-    public static final int IDCCGKLBMHL_FIELD_NUMBER = 503;
+    public static final int IDCCGKLBMHL_FIELD_NUMBER = 20001;
     private int iDCCGKLBMHL_ = 0;
     /**
-     * <code>int32 IDCCGKLBMHL = 503;</code>
+     * <code>int32 IDCCGKLBMHL = 20001;</code>
      * @return The iDCCGKLBMHL.
      */
     @java.lang.Override
@@ -149,10 +149,10 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       return iDCCGKLBMHL_;
     }
 
-    public static final int EJANIOOPFHP_FIELD_NUMBER = 504;
+    public static final int EJANIOOPFHP_FIELD_NUMBER = 20002;
     private int eJANIOOPFHP_ = 0;
     /**
-     * <code>int32 EJANIOOPFHP = 504;</code>
+     * <code>int32 EJANIOOPFHP = 20002;</code>
      * @return The eJANIOOPFHP.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       return eJANIOOPFHP_;
     }
 
-    public static final int ECCLIIIBOLE_FIELD_NUMBER = 502;
+    public static final int ECCLIIIBOLE_FIELD_NUMBER = 20003;
     private float eCCLIIIBOLE_ = 0F;
     /**
-     * <code>float ECCLIIIBOLE = 502;</code>
+     * <code>float ECCLIIIBOLE = 20003;</code>
      * @return The eCCLIIIBOLE.
      */
     @java.lang.Override
@@ -171,10 +171,10 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       return eCCLIIIBOLE_;
     }
 
-    public static final int HMOFNODLMBL_FIELD_NUMBER = 501;
+    public static final int HMOFNODLMBL_FIELD_NUMBER = 20004;
     private boolean hMOFNODLMBL_ = false;
     /**
-     * <code>bool HMOFNODLMBL = 501;</code>
+     * <code>bool HMOFNODLMBL = 20004;</code>
      * @return The hMOFNODLMBL.
      */
     @java.lang.Override
@@ -196,44 +196,44 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hMOFNODLMBL_ != false) {
-        output.writeBool(501, hMOFNODLMBL_);
-      }
-      if (java.lang.Float.floatToRawIntBits(eCCLIIIBOLE_) != 0) {
-        output.writeFloat(502, eCCLIIIBOLE_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getNCGIMFGDIPG());
       }
       if (iDCCGKLBMHL_ != 0) {
-        output.writeInt32(503, iDCCGKLBMHL_);
+        output.writeInt32(20001, iDCCGKLBMHL_);
       }
       if (eJANIOOPFHP_ != 0) {
-        output.writeInt32(504, eJANIOOPFHP_);
+        output.writeInt32(20002, eJANIOOPFHP_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(505, getNCGIMFGDIPG());
+      if (java.lang.Float.floatToRawIntBits(eCCLIIIBOLE_) != 0) {
+        output.writeFloat(20003, eCCLIIIBOLE_);
+      }
+      if (hMOFNODLMBL_ != false) {
+        output.writeBool(20004, hMOFNODLMBL_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hMOFNODLMBL_ != false) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(501, hMOFNODLMBL_);
-      }
-      if (java.lang.Float.floatToRawIntBits(eCCLIIIBOLE_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(502, eCCLIIIBOLE_);
+          .computeMessageSize(20000, getNCGIMFGDIPG());
       }
       if (iDCCGKLBMHL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(503, iDCCGKLBMHL_);
+          .computeInt32Size(20001, iDCCGKLBMHL_);
       }
       if (eJANIOOPFHP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(504, eJANIOOPFHP_);
+          .computeInt32Size(20002, eJANIOOPFHP_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (java.lang.Float.floatToRawIntBits(eCCLIIIBOLE_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(505, getNCGIMFGDIPG());
+          .computeFloatSize(20003, eCCLIIIBOLE_);
+      }
+      if (hMOFNODLMBL_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, hMOFNODLMBL_);
       }
       return size;
     }
@@ -550,33 +550,33 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 4008: {
-                hMOFNODLMBL_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 4008
-              case 4021: {
-                eCCLIIIBOLE_ = input.readFloat();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 4021
-              case 4024: {
-                iDCCGKLBMHL_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 4024
-              case 4032: {
-                eJANIOOPFHP_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 4032
-              case 4042: {
+              case 160002: {
                 input.readMessage(
                     internalGetNCGIMFGDIPGFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 4042
+              } // case 160002
+              case 160008: {
+                iDCCGKLBMHL_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                eJANIOOPFHP_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160029: {
+                eCCLIIIBOLE_ = input.readFloat();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160029
+              case 160032: {
+                hMOFNODLMBL_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -598,14 +598,14 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE, emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE.Builder, emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBEOrBuilder> nCGIMFGDIPGBuilder_;
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        * @return Whether the nCGIMFGDIPG field is set.
        */
       public boolean hasNCGIMFGDIPG() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        * @return The nCGIMFGDIPG.
        */
       public emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE getNCGIMFGDIPG() {
@@ -616,7 +616,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        */
       public Builder setNCGIMFGDIPG(emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE value) {
         if (nCGIMFGDIPGBuilder_ == null) {
@@ -630,7 +630,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        */
       public Builder setNCGIMFGDIPG(
           emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE.Builder builderForValue) {
@@ -644,7 +644,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        */
       public Builder mergeNCGIMFGDIPG(emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE value) {
         if (nCGIMFGDIPGBuilder_ == null) {
@@ -665,7 +665,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        */
       public Builder clearNCGIMFGDIPG() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -678,7 +678,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        */
       public emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE.Builder getNCGIMFGDIPGBuilder() {
         bitField0_ |= 0x00000001;
@@ -686,7 +686,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetNCGIMFGDIPGFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        */
       public emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBEOrBuilder getNCGIMFGDIPGOrBuilder() {
         if (nCGIMFGDIPGBuilder_ != null) {
@@ -697,7 +697,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 505;</code>
+       * <code>.EMOLMHKIMBE NCGIMFGDIPG = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE, emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBE.Builder, emu.grasscutter.net.proto.EMOLMHKIMBEOuterClass.EMOLMHKIMBEOrBuilder> 
@@ -715,7 +715,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iDCCGKLBMHL_ ;
       /**
-       * <code>int32 IDCCGKLBMHL = 503;</code>
+       * <code>int32 IDCCGKLBMHL = 20001;</code>
        * @return The iDCCGKLBMHL.
        */
       @java.lang.Override
@@ -723,7 +723,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return iDCCGKLBMHL_;
       }
       /**
-       * <code>int32 IDCCGKLBMHL = 503;</code>
+       * <code>int32 IDCCGKLBMHL = 20001;</code>
        * @param value The iDCCGKLBMHL to set.
        * @return This builder for chaining.
        */
@@ -735,7 +735,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 IDCCGKLBMHL = 503;</code>
+       * <code>int32 IDCCGKLBMHL = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIDCCGKLBMHL() {
@@ -747,7 +747,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int eJANIOOPFHP_ ;
       /**
-       * <code>int32 EJANIOOPFHP = 504;</code>
+       * <code>int32 EJANIOOPFHP = 20002;</code>
        * @return The eJANIOOPFHP.
        */
       @java.lang.Override
@@ -755,7 +755,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return eJANIOOPFHP_;
       }
       /**
-       * <code>int32 EJANIOOPFHP = 504;</code>
+       * <code>int32 EJANIOOPFHP = 20002;</code>
        * @param value The eJANIOOPFHP to set.
        * @return This builder for chaining.
        */
@@ -767,7 +767,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 EJANIOOPFHP = 504;</code>
+       * <code>int32 EJANIOOPFHP = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearEJANIOOPFHP() {
@@ -779,7 +779,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private float eCCLIIIBOLE_ ;
       /**
-       * <code>float ECCLIIIBOLE = 502;</code>
+       * <code>float ECCLIIIBOLE = 20003;</code>
        * @return The eCCLIIIBOLE.
        */
       @java.lang.Override
@@ -787,7 +787,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return eCCLIIIBOLE_;
       }
       /**
-       * <code>float ECCLIIIBOLE = 502;</code>
+       * <code>float ECCLIIIBOLE = 20003;</code>
        * @param value The eCCLIIIBOLE to set.
        * @return This builder for chaining.
        */
@@ -799,7 +799,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float ECCLIIIBOLE = 502;</code>
+       * <code>float ECCLIIIBOLE = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearECCLIIIBOLE() {
@@ -811,7 +811,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean hMOFNODLMBL_ ;
       /**
-       * <code>bool HMOFNODLMBL = 501;</code>
+       * <code>bool HMOFNODLMBL = 20004;</code>
        * @return The hMOFNODLMBL.
        */
       @java.lang.Override
@@ -819,7 +819,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return hMOFNODLMBL_;
       }
       /**
-       * <code>bool HMOFNODLMBL = 501;</code>
+       * <code>bool HMOFNODLMBL = 20004;</code>
        * @param value The hMOFNODLMBL to set.
        * @return This builder for chaining.
        */
@@ -831,7 +831,7 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool HMOFNODLMBL = 501;</code>
+       * <code>bool HMOFNODLMBL = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearHMOFNODLMBL() {
@@ -906,12 +906,12 @@ public final class HHADKHGOCPLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HHADKHGOCPL.proto\032\021EMOLMHKIMBE.proto\"\211" +
-      "\001\n\013HHADKHGOCPL\022\"\n\013NCGIMFGDIPG\030\371\003 \001(\0132\014.E" +
-      "MOLMHKIMBE\022\024\n\013IDCCGKLBMHL\030\367\003 \001(\005\022\024\n\013EJAN" +
-      "IOOPFHP\030\370\003 \001(\005\022\024\n\013ECCLIIIBOLE\030\366\003 \001(\002\022\024\n\013" +
-      "HMOFNODLMBL\030\365\003 \001(\010B\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\021HHADKHGOCPL.proto\032\021EMOLMHKIMBE.proto\"\216" +
+      "\001\n\013HHADKHGOCPL\022#\n\013NCGIMFGDIPG\030\240\234\001 \001(\0132\014." +
+      "EMOLMHKIMBE\022\025\n\013IDCCGKLBMHL\030\241\234\001 \001(\005\022\025\n\013EJ" +
+      "ANIOOPFHP\030\242\234\001 \001(\005\022\025\n\013ECCLIIIBOLE\030\243\234\001 \001(\002" +
+      "\022\025\n\013HMOFNODLMBL\030\244\234\001 \001(\010B\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

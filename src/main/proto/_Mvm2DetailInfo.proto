@@ -6,6 +6,6 @@ import "CGPKHBGAFMM.proto";
 import "OMNMAIIHHDJ.proto";
 
 message _Mvm2DetailInfo {
-  repeated CGPKHBGAFMM OGDLCAIMFHD = 7;
+  repeated CGPKHBGAFMM OGDLCAIMFHD = 9;
   OMNMAIIHHDJ PNBPGDLCHNC = 3;
 }

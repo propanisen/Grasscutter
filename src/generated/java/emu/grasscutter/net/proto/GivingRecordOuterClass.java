@@ -31,11 +31,11 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     int getMaterialCntMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     boolean containsMaterialCntMap(
         int key);
@@ -46,18 +46,18 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getMaterialCntMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getMaterialCntMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     int getMaterialCntMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     int getMaterialCntMapOrThrow(
         int key);
@@ -69,31 +69,31 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
     int getGroupId();
 
     /**
-     * <code>uint32 config_id = 5;</code>
+     * <code>uint32 config_id = 9;</code>
      * @return The configId.
      */
     int getConfigId();
 
     /**
-     * <code>uint32 last_group_id = 1;</code>
+     * <code>uint32 last_group_id = 2;</code>
      * @return The lastGroupId.
      */
     int getLastGroupId();
 
     /**
-     * <code>uint32 giving_id = 11;</code>
+     * <code>uint32 giving_id = 12;</code>
      * @return The givingId.
      */
     int getGivingId();
 
     /**
-     * <code>bool is_finished = 13;</code>
+     * <code>bool is_finished = 10;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
 
     /**
-     * <code>bool is_gadget_giving = 14;</code>
+     * <code>bool is_gadget_giving = 4;</code>
      * @return The isGadgetGiving.
      */
     boolean getIsGadgetGiving();
@@ -137,7 +137,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 15:
+        case 11:
           return internalGetMaterialCntMap();
         default:
           throw new RuntimeException(
@@ -152,7 +152,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder.class);
     }
 
-    public static final int MATERIAL_CNT_MAP_FIELD_NUMBER = 15;
+    public static final int MATERIAL_CNT_MAP_FIELD_NUMBER = 11;
     private static final class MaterialCntMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -179,7 +179,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return internalGetMaterialCntMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     @java.lang.Override
     public boolean containsMaterialCntMap(
@@ -196,14 +196,14 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return getMaterialCntMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getMaterialCntMapMap() {
       return internalGetMaterialCntMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     @java.lang.Override
     public int getMaterialCntMapOrDefault(
@@ -215,7 +215,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
      */
     @java.lang.Override
     public int getMaterialCntMapOrThrow(
@@ -240,10 +240,10 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return groupId_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 5;
+    public static final int CONFIG_ID_FIELD_NUMBER = 9;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 5;</code>
+     * <code>uint32 config_id = 9;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -251,10 +251,10 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return configId_;
     }
 
-    public static final int LAST_GROUP_ID_FIELD_NUMBER = 1;
+    public static final int LAST_GROUP_ID_FIELD_NUMBER = 2;
     private int lastGroupId_ = 0;
     /**
-     * <code>uint32 last_group_id = 1;</code>
+     * <code>uint32 last_group_id = 2;</code>
      * @return The lastGroupId.
      */
     @java.lang.Override
@@ -262,10 +262,10 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return lastGroupId_;
     }
 
-    public static final int GIVING_ID_FIELD_NUMBER = 11;
+    public static final int GIVING_ID_FIELD_NUMBER = 12;
     private int givingId_ = 0;
     /**
-     * <code>uint32 giving_id = 11;</code>
+     * <code>uint32 giving_id = 12;</code>
      * @return The givingId.
      */
     @java.lang.Override
@@ -273,10 +273,10 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return givingId_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 13;
+    public static final int IS_FINISHED_FIELD_NUMBER = 10;
     private boolean isFinished_ = false;
     /**
-     * <code>bool is_finished = 13;</code>
+     * <code>bool is_finished = 10;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -284,10 +284,10 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       return isFinished_;
     }
 
-    public static final int IS_GADGET_GIVING_FIELD_NUMBER = 14;
+    public static final int IS_GADGET_GIVING_FIELD_NUMBER = 4;
     private boolean isGadgetGiving_ = false;
     /**
-     * <code>bool is_gadget_giving = 14;</code>
+     * <code>bool is_gadget_giving = 4;</code>
      * @return The isGadgetGiving.
      */
     @java.lang.Override
@@ -310,56 +310,52 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (lastGroupId_ != 0) {
-        output.writeUInt32(1, lastGroupId_);
+        output.writeUInt32(2, lastGroupId_);
       }
-      if (configId_ != 0) {
-        output.writeUInt32(5, configId_);
+      if (isGadgetGiving_ != false) {
+        output.writeBool(4, isGadgetGiving_);
       }
       if (groupId_ != 0) {
         output.writeUInt32(6, groupId_);
       }
-      if (givingId_ != 0) {
-        output.writeUInt32(11, givingId_);
+      if (configId_ != 0) {
+        output.writeUInt32(9, configId_);
       }
       if (isFinished_ != false) {
-        output.writeBool(13, isFinished_);
-      }
-      if (isGadgetGiving_ != false) {
-        output.writeBool(14, isGadgetGiving_);
+        output.writeBool(10, isFinished_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetMaterialCntMap(),
           MaterialCntMapDefaultEntryHolder.defaultEntry,
-          15);
+          11);
+      if (givingId_ != 0) {
+        output.writeUInt32(12, givingId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       if (lastGroupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, lastGroupId_);
+          .computeUInt32Size(2, lastGroupId_);
       }
-      if (configId_ != 0) {
+      if (isGadgetGiving_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, configId_);
+          .computeBoolSize(4, isGadgetGiving_);
       }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, groupId_);
       }
-      if (givingId_ != 0) {
+      if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, givingId_);
+          .computeUInt32Size(9, configId_);
       }
       if (isFinished_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isFinished_);
-      }
-      if (isGadgetGiving_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isGadgetGiving_);
+          .computeBoolSize(10, isFinished_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetMaterialCntMap().getMap().entrySet()) {
@@ -369,7 +365,11 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(15, materialCntMap__);
+            .computeMessageSize(11, materialCntMap__);
+      }
+      if (givingId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, givingId_);
       }
       return size;
     }
@@ -551,7 +551,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 15:
+          case 11:
             return internalGetMaterialCntMap();
           default:
             throw new RuntimeException(
@@ -562,7 +562,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 15:
+          case 11:
             return internalGetMutableMaterialCntMap();
           default:
             throw new RuntimeException(
@@ -712,37 +712,32 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 16: {
                 lastGroupId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 8
-              case 40: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              } // case 16
+              case 32: {
+                isGadgetGiving_ = input.readBool();
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 40
+              } // case 32
               case 48: {
                 groupId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 48
-              case 88: {
-                givingId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              case 72: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 104: {
+              } // case 72
+              case 80: {
                 isFinished_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 104
-              case 112: {
-                isGadgetGiving_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 112
-              case 122: {
+              } // case 80
+              case 90: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 materialCntMap__ = input.readMessage(
                     MaterialCntMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -750,7 +745,12 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
                     materialCntMap__.getKey(), materialCntMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 90
+              case 96: {
+                givingId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -795,7 +795,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return internalGetMaterialCntMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
        */
       @java.lang.Override
       public boolean containsMaterialCntMap(
@@ -812,14 +812,14 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return getMaterialCntMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getMaterialCntMapMap() {
         return internalGetMaterialCntMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
        */
       @java.lang.Override
       public int getMaterialCntMapOrDefault(
@@ -831,7 +831,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
        */
       @java.lang.Override
       public int getMaterialCntMapOrThrow(
@@ -851,7 +851,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
        */
       public Builder removeMaterialCntMap(
           int key) {
@@ -870,7 +870,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return internalGetMutableMaterialCntMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
        */
       public Builder putMaterialCntMap(
           int key,
@@ -883,7 +883,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; material_cnt_map = 11;</code>
        */
       public Builder putAllMaterialCntMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -927,7 +927,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 5;</code>
+       * <code>uint32 config_id = 9;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -935,7 +935,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 5;</code>
+       * <code>uint32 config_id = 9;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -947,7 +947,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 config_id = 5;</code>
+       * <code>uint32 config_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -959,7 +959,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
 
       private int lastGroupId_ ;
       /**
-       * <code>uint32 last_group_id = 1;</code>
+       * <code>uint32 last_group_id = 2;</code>
        * @return The lastGroupId.
        */
       @java.lang.Override
@@ -967,7 +967,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return lastGroupId_;
       }
       /**
-       * <code>uint32 last_group_id = 1;</code>
+       * <code>uint32 last_group_id = 2;</code>
        * @param value The lastGroupId to set.
        * @return This builder for chaining.
        */
@@ -979,7 +979,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 last_group_id = 1;</code>
+       * <code>uint32 last_group_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLastGroupId() {
@@ -991,7 +991,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
 
       private int givingId_ ;
       /**
-       * <code>uint32 giving_id = 11;</code>
+       * <code>uint32 giving_id = 12;</code>
        * @return The givingId.
        */
       @java.lang.Override
@@ -999,7 +999,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return givingId_;
       }
       /**
-       * <code>uint32 giving_id = 11;</code>
+       * <code>uint32 giving_id = 12;</code>
        * @param value The givingId to set.
        * @return This builder for chaining.
        */
@@ -1011,7 +1011,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 giving_id = 11;</code>
+       * <code>uint32 giving_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearGivingId() {
@@ -1023,7 +1023,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 13;</code>
+       * <code>bool is_finished = 10;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -1031,7 +1031,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 13;</code>
+       * <code>bool is_finished = 10;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -1043,7 +1043,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_finished = 13;</code>
+       * <code>bool is_finished = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -1055,7 +1055,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean isGadgetGiving_ ;
       /**
-       * <code>bool is_gadget_giving = 14;</code>
+       * <code>bool is_gadget_giving = 4;</code>
        * @return The isGadgetGiving.
        */
       @java.lang.Override
@@ -1063,7 +1063,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return isGadgetGiving_;
       }
       /**
-       * <code>bool is_gadget_giving = 14;</code>
+       * <code>bool is_gadget_giving = 4;</code>
        * @param value The isGadgetGiving to set.
        * @return This builder for chaining.
        */
@@ -1075,7 +1075,7 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_gadget_giving = 14;</code>
+       * <code>bool is_gadget_giving = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGadgetGiving() {
@@ -1156,11 +1156,11 @@ public final class GivingRecordOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022GivingRecord.proto\"\200\002\n\014GivingRecord\022;\n" +
-      "\020material_cnt_map\030\017 \003(\0132!.GivingRecord.M" +
+      "\020material_cnt_map\030\013 \003(\0132!.GivingRecord.M" +
       "aterialCntMapEntry\022\020\n\010group_id\030\006 \001(\r\022\021\n\t" +
-      "config_id\030\005 \001(\r\022\025\n\rlast_group_id\030\001 \001(\r\022\021" +
-      "\n\tgiving_id\030\013 \001(\r\022\023\n\013is_finished\030\r \001(\010\022\030" +
-      "\n\020is_gadget_giving\030\016 \001(\010\0325\n\023MaterialCntM" +
+      "config_id\030\t \001(\r\022\025\n\rlast_group_id\030\002 \001(\r\022\021" +
+      "\n\tgiving_id\030\014 \001(\r\022\023\n\013is_finished\030\n \001(\010\022\030" +
+      "\n\020is_gadget_giving\030\004 \001(\010\0325\n\023MaterialCntM" +
       "apEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };

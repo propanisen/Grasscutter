@@ -31,23 +31,23 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CECLOBJMFNG = 4;</code>
+     * <code>uint32 CECLOBJMFNG = 7;</code>
      * @return The cECLOBJMFNG.
      */
     int getCECLOBJMFNG();
 
     /**
-     * <code>.PKELGCNBKFJ basic_info = 14;</code>
+     * <code>.PKELGCNBKFJ basic_info = 12;</code>
      * @return Whether the basicInfo field is set.
      */
     boolean hasBasicInfo();
     /**
-     * <code>.PKELGCNBKFJ basic_info = 14;</code>
+     * <code>.PKELGCNBKFJ basic_info = 12;</code>
      * @return The basicInfo.
      */
     emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ getBasicInfo();
     /**
-     * <code>.PKELGCNBKFJ basic_info = 14;</code>
+     * <code>.PKELGCNBKFJ basic_info = 12;</code>
      */
     emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder getBasicInfoOrBuilder();
   }
@@ -98,10 +98,10 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int CECLOBJMFNG_FIELD_NUMBER = 4;
+    public static final int CECLOBJMFNG_FIELD_NUMBER = 7;
     private int cECLOBJMFNG_ = 0;
     /**
-     * <code>uint32 CECLOBJMFNG = 4;</code>
+     * <code>uint32 CECLOBJMFNG = 7;</code>
      * @return The cECLOBJMFNG.
      */
     @java.lang.Override
@@ -109,10 +109,10 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
       return cECLOBJMFNG_;
     }
 
-    public static final int BASIC_INFO_FIELD_NUMBER = 14;
+    public static final int BASIC_INFO_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ basicInfo_;
     /**
-     * <code>.PKELGCNBKFJ basic_info = 14;</code>
+     * <code>.PKELGCNBKFJ basic_info = 12;</code>
      * @return Whether the basicInfo field is set.
      */
     @java.lang.Override
@@ -120,7 +120,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.PKELGCNBKFJ basic_info = 14;</code>
+     * <code>.PKELGCNBKFJ basic_info = 12;</code>
      * @return The basicInfo.
      */
     @java.lang.Override
@@ -128,7 +128,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
       return basicInfo_ == null ? emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.getDefaultInstance() : basicInfo_;
     }
     /**
-     * <code>.PKELGCNBKFJ basic_info = 14;</code>
+     * <code>.PKELGCNBKFJ basic_info = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder getBasicInfoOrBuilder() {
@@ -150,10 +150,10 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (cECLOBJMFNG_ != 0) {
-        output.writeUInt32(4, cECLOBJMFNG_);
+        output.writeUInt32(7, cECLOBJMFNG_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getBasicInfo());
+        output.writeMessage(12, getBasicInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -161,11 +161,11 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (cECLOBJMFNG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, cECLOBJMFNG_);
+          .computeUInt32Size(7, cECLOBJMFNG_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getBasicInfo());
+          .computeMessageSize(12, getBasicInfo());
       }
       return size;
     }
@@ -450,18 +450,18 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 56: {
                 cECLOBJMFNG_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 114: {
+              } // case 56
+              case 98: {
                 input.readMessage(
                     internalGetBasicInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 114
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -481,7 +481,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cECLOBJMFNG_ ;
       /**
-       * <code>uint32 CECLOBJMFNG = 4;</code>
+       * <code>uint32 CECLOBJMFNG = 7;</code>
        * @return The cECLOBJMFNG.
        */
       @java.lang.Override
@@ -489,7 +489,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         return cECLOBJMFNG_;
       }
       /**
-       * <code>uint32 CECLOBJMFNG = 4;</code>
+       * <code>uint32 CECLOBJMFNG = 7;</code>
        * @param value The cECLOBJMFNG to set.
        * @return This builder for chaining.
        */
@@ -501,7 +501,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CECLOBJMFNG = 4;</code>
+       * <code>uint32 CECLOBJMFNG = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCECLOBJMFNG() {
@@ -515,14 +515,14 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder> basicInfoBuilder_;
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        * @return Whether the basicInfo field is set.
        */
       public boolean hasBasicInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        * @return The basicInfo.
        */
       public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ getBasicInfo() {
@@ -533,7 +533,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        */
       public Builder setBasicInfo(emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ value) {
         if (basicInfoBuilder_ == null) {
@@ -547,7 +547,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        */
       public Builder setBasicInfo(
           emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder builderForValue) {
@@ -561,7 +561,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        */
       public Builder mergeBasicInfo(emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ value) {
         if (basicInfoBuilder_ == null) {
@@ -582,7 +582,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        */
       public Builder clearBasicInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -595,7 +595,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        */
       public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder getBasicInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -603,7 +603,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetBasicInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        */
       public emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder getBasicInfoOrBuilder() {
         if (basicInfoBuilder_ != null) {
@@ -614,7 +614,7 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.PKELGCNBKFJ basic_info = 14;</code>
+       * <code>.PKELGCNBKFJ basic_info = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJ.Builder, emu.grasscutter.net.proto.PKELGCNBKFJOuterClass.PKELGCNBKFJOrBuilder> 
@@ -696,8 +696,8 @@ public final class KLPOPOFKNECOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021KLPOPOFKNEC.proto\032\021PKELGCNBKFJ.proto\"D" +
-      "\n\013KLPOPOFKNEC\022\023\n\013CECLOBJMFNG\030\004 \001(\r\022 \n\nba" +
-      "sic_info\030\016 \001(\0132\014.PKELGCNBKFJB\033\n\031emu.gras" +
+      "\n\013KLPOPOFKNEC\022\023\n\013CECLOBJMFNG\030\007 \001(\r\022 \n\nba" +
+      "sic_info\030\014 \001(\0132\014.PKELGCNBKFJB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,25 +31,25 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.QuestOuterClass.Quest> 
         getQuestListList();
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     emu.grasscutter.net.proto.QuestOuterClass.Quest getQuestList(int index);
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     int getQuestListCount();
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.QuestOuterClass.QuestOrBuilder> 
         getQuestListOrBuilderList();
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     emu.grasscutter.net.proto.QuestOuterClass.QuestOrBuilder getQuestListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.QuestListUpdateNotifyOuterClass.QuestListUpdateNotify.class, emu.grasscutter.net.proto.QuestListUpdateNotifyOuterClass.QuestListUpdateNotify.Builder.class);
     }
 
-    public static final int QUEST_LIST_FIELD_NUMBER = 3;
+    public static final int QUEST_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.QuestOuterClass.Quest> questList_;
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.QuestOuterClass.Quest> getQuestListList() {
       return questList_;
     }
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.QuestOuterClass.QuestOrBuilder> 
@@ -116,21 +116,21 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
       return questList_;
     }
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     @java.lang.Override
     public int getQuestListCount() {
       return questList_.size();
     }
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QuestOuterClass.Quest getQuestList(int index) {
       return questList_.get(index);
     }
     /**
-     * <code>repeated .Quest quest_list = 3;</code>
+     * <code>repeated .Quest quest_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QuestOuterClass.QuestOrBuilder getQuestListOrBuilder(
@@ -153,7 +153,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < questList_.size(); i++) {
-        output.writeMessage(3, questList_.get(i));
+        output.writeMessage(9, questList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 74: {
                 emu.grasscutter.net.proto.QuestOuterClass.Quest m =
                     input.readMessage(
                         emu.grasscutter.net.proto.QuestOuterClass.Quest.parser(),
@@ -469,7 +469,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
                   questListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.QuestOuterClass.Quest, emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder, emu.grasscutter.net.proto.QuestOuterClass.QuestOrBuilder> questListBuilder_;
 
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.QuestOuterClass.Quest> getQuestListList() {
         if (questListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public int getQuestListCount() {
         if (questListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public emu.grasscutter.net.proto.QuestOuterClass.Quest getQuestList(int index) {
         if (questListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder setQuestList(
           int index, emu.grasscutter.net.proto.QuestOuterClass.Quest value) {
@@ -545,7 +545,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder setQuestList(
           int index, emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder addQuestList(emu.grasscutter.net.proto.QuestOuterClass.Quest value) {
         if (questListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder addQuestList(
           int index, emu.grasscutter.net.proto.QuestOuterClass.Quest value) {
@@ -588,7 +588,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder addQuestList(
           emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder addQuestList(
           int index, emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder addAllQuestList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.QuestOuterClass.Quest> values) {
@@ -631,7 +631,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder clearQuestList() {
         if (questListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public Builder removeQuestList(int index) {
         if (questListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder getQuestListBuilder(
           int index) {
         return internalGetQuestListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public emu.grasscutter.net.proto.QuestOuterClass.QuestOrBuilder getQuestListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.QuestOuterClass.QuestOrBuilder> 
            getQuestListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder addQuestListBuilder() {
         return internalGetQuestListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.QuestOuterClass.Quest.getDefaultInstance());
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder addQuestListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.QuestOuterClass.Quest.getDefaultInstance());
       }
       /**
-       * <code>repeated .Quest quest_list = 3;</code>
+       * <code>repeated .Quest quest_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.QuestOuterClass.Quest.Builder> 
            getQuestListBuilderList() {
@@ -788,7 +788,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033QuestListUpdateNotify.proto\032\013Quest.pro" +
       "to\"3\n\025QuestListUpdateNotify\022\032\n\nquest_lis" +
-      "t\030\003 \003(\0132\006.QuestB\033\n\031emu.grasscutter.net.p" +
+      "t\030\t \003(\0132\006.QuestB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

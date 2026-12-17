@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ShowClientGuideNotify {
-  string guide_name = 2;
+  string guide_name = 5;
 }

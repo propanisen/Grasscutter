@@ -3,5 +3,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message BDIEPNMGNIB {
-  int32 retcode = 1;
+  int32 retcode = 20000;
 }

@@ -31,7 +31,7 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 9;</code>
+     * <code>uint32 entity_id = 20000;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -78,10 +78,10 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.EntityAiKillSelfNotifyOuterClass.EntityAiKillSelfNotify.class, emu.grasscutter.net.proto.EntityAiKillSelfNotifyOuterClass.EntityAiKillSelfNotify.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 9;
+    public static final int ENTITY_ID_FIELD_NUMBER = 20000;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 9;</code>
+     * <code>uint32 entity_id = 20000;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(9, entityId_);
+        output.writeUInt32(20000, entityId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
       int size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, entityId_);
+          .computeUInt32Size(20000, entityId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 160000: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 20000;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 20000;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -481,9 +481,9 @@ public final class EntityAiKillSelfNotifyOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034EntityAiKillSelfNotify.proto\"+\n\026Entity" +
-      "AiKillSelfNotify\022\021\n\tentity_id\030\t \001(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\034EntityAiKillSelfNotify.proto\"-\n\026Entity" +
+      "AiKillSelfNotify\022\023\n\tentity_id\030\240\234\001 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

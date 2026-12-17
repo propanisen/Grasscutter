@@ -31,25 +31,25 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo> 
         getLevelInfoListList();
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo getLevelInfoList(int index);
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfoOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfoOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.class, emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 13;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo> levelInfoList_;
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
       return levelInfoList_;
     }
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+     * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfoOrBuilder getLevelInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(13, levelInfoList_.get(i));
+        output.writeMessage(20000, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(levelInfoList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 160002: {
                 emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.parser(),
@@ -469,7 +469,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfoOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo value) {
@@ -545,7 +545,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo value) {
         if (levelInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo value) {
@@ -588,7 +588,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo> values) {
@@ -631,7 +631,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfoOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfoOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder addLevelInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
             index, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 13;</code>
+       * <code>repeated .JourneyDiceDungeonLevelInfo level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder> 
            getLevelInfoListBuilderList() {
@@ -787,10 +787,10 @@ public final class JourneyDiceDungeonInfoOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034JourneyDiceDungeonInfo.proto\032!JourneyD" +
-      "iceDungeonLevelInfo.proto\"O\n\026JourneyDice" +
-      "DungeonInfo\0225\n\017level_info_list\030\r \003(\0132\034.J" +
-      "ourneyDiceDungeonLevelInfoB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "iceDungeonLevelInfo.proto\"Q\n\026JourneyDice" +
+      "DungeonInfo\0227\n\017level_info_list\030\240\234\001 \003(\0132\034" +
+      ".JourneyDiceDungeonLevelInfoB\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

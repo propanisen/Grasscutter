@@ -31,19 +31,19 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 3;</code>
      * @return The targetUid.
      */
     int getTargetUid();
 
     /**
-     * <code>bool is_kick_all = 9;</code>
+     * <code>bool is_kick_all = 4;</code>
      * @return The isKickAll.
      */
     boolean getIsKickAll();
@@ -90,10 +90,10 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.HomeKickPlayerRspOuterClass.HomeKickPlayerRsp.class, emu.grasscutter.net.proto.HomeKickPlayerRspOuterClass.HomeKickPlayerRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
       return retcode_;
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 6;
+    public static final int TARGET_UID_FIELD_NUMBER = 3;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 3;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
       return targetUid_;
     }
 
-    public static final int IS_KICK_ALL_FIELD_NUMBER = 9;
+    public static final int IS_KICK_ALL_FIELD_NUMBER = 4;
     private boolean isKickAll_ = false;
     /**
-     * <code>bool is_kick_all = 9;</code>
+     * <code>bool is_kick_all = 4;</code>
      * @return The isKickAll.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (targetUid_ != 0) {
-        output.writeUInt32(6, targetUid_);
+        output.writeUInt32(3, targetUid_);
       }
       if (isKickAll_ != false) {
-        output.writeBool(9, isKickAll_);
+        output.writeBool(4, isKickAll_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, targetUid_);
+          .computeUInt32Size(3, targetUid_);
       }
       if (isKickAll_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isKickAll_);
+          .computeBoolSize(4, isKickAll_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 24: {
                 targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 72: {
+              } // case 24
+              case 32: {
                 isKickAll_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
-              case 112: {
+              } // case 32
+              case 88: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -499,7 +499,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 3;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 3;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -531,7 +531,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
 
       private boolean isKickAll_ ;
       /**
-       * <code>bool is_kick_all = 9;</code>
+       * <code>bool is_kick_all = 4;</code>
        * @return The isKickAll.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
         return isKickAll_;
       }
       /**
-       * <code>bool is_kick_all = 9;</code>
+       * <code>bool is_kick_all = 4;</code>
        * @param value The isKickAll to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_kick_all = 9;</code>
+       * <code>bool is_kick_all = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsKickAll() {
@@ -627,8 +627,8 @@ public final class HomeKickPlayerRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027HomeKickPlayerRsp.proto\"M\n\021HomeKickPla" +
-      "yerRsp\022\017\n\007retcode\030\016 \001(\005\022\022\n\ntarget_uid\030\006 " +
-      "\001(\r\022\023\n\013is_kick_all\030\t \001(\010B\033\n\031emu.grasscut" +
+      "yerRsp\022\017\n\007retcode\030\013 \001(\005\022\022\n\ntarget_uid\030\003 " +
+      "\001(\r\022\023\n\013is_kick_all\030\004 \001(\010B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ICCPPEPMDEJ {
-  string PAAJJAHNMJP = 1;
-  int32 IJJECLJEAHH = 3;
-  bool is_active = 2;
+  string PAAJJAHNMJP = 2;
+  int32 IJJECLJEAHH = 1;
+  bool is_active = 3;
 }

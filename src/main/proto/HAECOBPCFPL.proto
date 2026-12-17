@@ -3,13 +3,13 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HAECOBPCFPL {
-  float NBAIIIHMLBM = 8;
-  float IJIKPELECDF = 7;
-  uint32 IMMEPCFDIGL = 2;
-  uint32 AENPIDPILAB = 6;
-  int32 IAHEMLEBGPH = 1;
-  uint32 NAEIBHKMMCK = 5;
-  bool LGHFIJLEMJE = 4;
-  bool NPPDMOIDCAL = 9;
-  float FHFLGLCGNGN = 3;
+  float NBAIIIHMLBM = 20000;
+  float IJIKPELECDF = 20001;
+  uint32 IMMEPCFDIGL = 20002;
+  uint32 AENPIDPILAB = 20003;
+  int32 IAHEMLEBGPH = 20004;
+  uint32 NAEIBHKMMCK = 20005;
+  bool LGHFIJLEMJE = 20006;
+  bool NPPDMOIDCAL = 20007;
+  float FHFLGLCGNGN = 20008;
 }

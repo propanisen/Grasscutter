@@ -31,13 +31,13 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool LFOMNLDGLGM = 6;</code>
+     * <code>bool LFOMNLDGLGM = 20000;</code>
      * @return The lFOMNLDGLGM.
      */
     boolean getLFOMNLDGLGM();
 
     /**
-     * <code>bool EMGGNLEEBML = 13;</code>
+     * <code>bool EMGGNLEEBML = 20001;</code>
      * @return The eMGGNLEEBML.
      */
     boolean getEMGGNLEEBML();
@@ -84,10 +84,10 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HJFEGHPLBDIOuterClass.HJFEGHPLBDI.class, emu.grasscutter.net.proto.HJFEGHPLBDIOuterClass.HJFEGHPLBDI.Builder.class);
     }
 
-    public static final int LFOMNLDGLGM_FIELD_NUMBER = 6;
+    public static final int LFOMNLDGLGM_FIELD_NUMBER = 20000;
     private boolean lFOMNLDGLGM_ = false;
     /**
-     * <code>bool LFOMNLDGLGM = 6;</code>
+     * <code>bool LFOMNLDGLGM = 20000;</code>
      * @return The lFOMNLDGLGM.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
       return lFOMNLDGLGM_;
     }
 
-    public static final int EMGGNLEEBML_FIELD_NUMBER = 13;
+    public static final int EMGGNLEEBML_FIELD_NUMBER = 20001;
     private boolean eMGGNLEEBML_ = false;
     /**
-     * <code>bool EMGGNLEEBML = 13;</code>
+     * <code>bool EMGGNLEEBML = 20001;</code>
      * @return The eMGGNLEEBML.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (lFOMNLDGLGM_ != false) {
-        output.writeBool(6, lFOMNLDGLGM_);
+        output.writeBool(20000, lFOMNLDGLGM_);
       }
       if (eMGGNLEEBML_ != false) {
-        output.writeBool(13, eMGGNLEEBML_);
+        output.writeBool(20001, eMGGNLEEBML_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (lFOMNLDGLGM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, lFOMNLDGLGM_);
+          .computeBoolSize(20000, lFOMNLDGLGM_);
       }
       if (eMGGNLEEBML_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, eMGGNLEEBML_);
+          .computeBoolSize(20001, eMGGNLEEBML_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 160000: {
                 lFOMNLDGLGM_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 104: {
+              } // case 160000
+              case 160008: {
                 eMGGNLEEBML_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean lFOMNLDGLGM_ ;
       /**
-       * <code>bool LFOMNLDGLGM = 6;</code>
+       * <code>bool LFOMNLDGLGM = 20000;</code>
        * @return The lFOMNLDGLGM.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
         return lFOMNLDGLGM_;
       }
       /**
-       * <code>bool LFOMNLDGLGM = 6;</code>
+       * <code>bool LFOMNLDGLGM = 20000;</code>
        * @param value The lFOMNLDGLGM to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool LFOMNLDGLGM = 6;</code>
+       * <code>bool LFOMNLDGLGM = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLFOMNLDGLGM() {
@@ -460,7 +460,7 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean eMGGNLEEBML_ ;
       /**
-       * <code>bool EMGGNLEEBML = 13;</code>
+       * <code>bool EMGGNLEEBML = 20001;</code>
        * @return The eMGGNLEEBML.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
         return eMGGNLEEBML_;
       }
       /**
-       * <code>bool EMGGNLEEBML = 13;</code>
+       * <code>bool EMGGNLEEBML = 20001;</code>
        * @param value The eMGGNLEEBML to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool EMGGNLEEBML = 13;</code>
+       * <code>bool EMGGNLEEBML = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEMGGNLEEBML() {
@@ -555,9 +555,9 @@ public final class HJFEGHPLBDIOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HJFEGHPLBDI.proto\"7\n\013HJFEGHPLBDI\022\023\n\013LF" +
-      "OMNLDGLGM\030\006 \001(\010\022\023\n\013EMGGNLEEBML\030\r \001(\010B\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021HJFEGHPLBDI.proto\";\n\013HJFEGHPLBDI\022\025\n\013LF" +
+      "OMNLDGLGM\030\240\234\001 \001(\010\022\025\n\013EMGGNLEEBML\030\241\234\001 \001(\010" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

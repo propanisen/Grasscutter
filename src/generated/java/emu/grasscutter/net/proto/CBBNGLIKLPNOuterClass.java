@@ -31,35 +31,35 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+     * <code>repeated uint32 GDADHNIKIMP = 11;</code>
      * @return A list containing the gDADHNIKIMP.
      */
     java.util.List<java.lang.Integer> getGDADHNIKIMPList();
     /**
-     * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+     * <code>repeated uint32 GDADHNIKIMP = 11;</code>
      * @return The count of gDADHNIKIMP.
      */
     int getGDADHNIKIMPCount();
     /**
-     * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+     * <code>repeated uint32 GDADHNIKIMP = 11;</code>
      * @param index The index of the element to return.
      * @return The gDADHNIKIMP at the given index.
      */
     int getGDADHNIKIMP(int index);
 
     /**
-     * <code>uint64 _hall_passcode = 5;</code>
+     * <code>uint64 _hall_passcode = 13;</code>
      * @return The hallPasscode.
      */
     long getHallPasscode();
 
     /**
-     * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+     * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
      * @return The enum numeric value on the wire for authMode.
      */
     int getAuthModeValue();
     /**
-     * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+     * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
      * @return The authMode.
      */
     emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Value getAuthMode();
@@ -112,12 +112,12 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CBBNGLIKLPNOuterClass.CBBNGLIKLPN.class, emu.grasscutter.net.proto.CBBNGLIKLPNOuterClass.CBBNGLIKLPN.Builder.class);
     }
 
-    public static final int GDADHNIKIMP_FIELD_NUMBER = 4;
+    public static final int GDADHNIKIMP_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList gDADHNIKIMP_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+     * <code>repeated uint32 GDADHNIKIMP = 11;</code>
      * @return A list containing the gDADHNIKIMP.
      */
     @java.lang.Override
@@ -126,14 +126,14 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
       return gDADHNIKIMP_;
     }
     /**
-     * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+     * <code>repeated uint32 GDADHNIKIMP = 11;</code>
      * @return The count of gDADHNIKIMP.
      */
     public int getGDADHNIKIMPCount() {
       return gDADHNIKIMP_.size();
     }
     /**
-     * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+     * <code>repeated uint32 GDADHNIKIMP = 11;</code>
      * @param index The index of the element to return.
      * @return The gDADHNIKIMP at the given index.
      */
@@ -142,10 +142,10 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int gDADHNIKIMPMemoizedSerializedSize = -1;
 
-    public static final int _HALL_PASSCODE_FIELD_NUMBER = 5;
+    public static final int _HALL_PASSCODE_FIELD_NUMBER = 13;
     private long HallPasscode_ = 0L;
     /**
-     * <code>uint64 _hall_passcode = 5;</code>
+     * <code>uint64 _hall_passcode = 13;</code>
      * @return The hallPasscode.
      */
     @java.lang.Override
@@ -153,17 +153,17 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
       return HallPasscode_;
     }
 
-    public static final int _AUTH_MODE_FIELD_NUMBER = 11;
+    public static final int _AUTH_MODE_FIELD_NUMBER = 2;
     private int AuthMode_ = 0;
     /**
-     * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+     * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
      * @return The enum numeric value on the wire for authMode.
      */
     @java.lang.Override public int getAuthModeValue() {
       return AuthMode_;
     }
     /**
-     * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+     * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
      * @return The authMode.
      */
     @java.lang.Override public emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Value getAuthMode() {
@@ -186,23 +186,27 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (AuthMode_ != emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Value.HallAuthModeNone.getNumber()) {
+        output.writeEnum(2, AuthMode_);
+      }
       if (getGDADHNIKIMPList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(gDADHNIKIMPMemoizedSerializedSize);
       }
       for (int i = 0; i < gDADHNIKIMP_.size(); i++) {
         output.writeUInt32NoTag(gDADHNIKIMP_.getInt(i));
       }
       if (HallPasscode_ != 0L) {
-        output.writeUInt64(5, HallPasscode_);
-      }
-      if (AuthMode_ != emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Value.HallAuthModeNone.getNumber()) {
-        output.writeEnum(11, AuthMode_);
+        output.writeUInt64(13, HallPasscode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (AuthMode_ != emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Value.HallAuthModeNone.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(2, AuthMode_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < gDADHNIKIMP_.size(); i++) {
@@ -219,11 +223,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (HallPasscode_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, HallPasscode_);
-      }
-      if (AuthMode_ != emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Value.HallAuthModeNone.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, AuthMode_);
+          .computeUInt64Size(13, HallPasscode_);
       }
       return size;
     }
@@ -510,13 +510,18 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 16: {
+                AuthMode_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 16
+              case 88: {
                 int v = input.readUInt32();
                 ensureGDADHNIKIMPIsMutable();
                 gDADHNIKIMP_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureGDADHNIKIMPIsMutable();
@@ -525,17 +530,12 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 40: {
+              } // case 90
+              case 104: {
                 HallPasscode_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 88: {
-                AuthMode_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -561,7 +561,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+       * <code>repeated uint32 GDADHNIKIMP = 11;</code>
        * @return A list containing the gDADHNIKIMP.
        */
       public java.util.List<java.lang.Integer>
@@ -570,14 +570,14 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return gDADHNIKIMP_;
       }
       /**
-       * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+       * <code>repeated uint32 GDADHNIKIMP = 11;</code>
        * @return The count of gDADHNIKIMP.
        */
       public int getGDADHNIKIMPCount() {
         return gDADHNIKIMP_.size();
       }
       /**
-       * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+       * <code>repeated uint32 GDADHNIKIMP = 11;</code>
        * @param index The index of the element to return.
        * @return The gDADHNIKIMP at the given index.
        */
@@ -585,7 +585,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return gDADHNIKIMP_.getInt(index);
       }
       /**
-       * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+       * <code>repeated uint32 GDADHNIKIMP = 11;</code>
        * @param index The index to set the value at.
        * @param value The gDADHNIKIMP to set.
        * @return This builder for chaining.
@@ -600,7 +600,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+       * <code>repeated uint32 GDADHNIKIMP = 11;</code>
        * @param value The gDADHNIKIMP to add.
        * @return This builder for chaining.
        */
@@ -613,7 +613,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+       * <code>repeated uint32 GDADHNIKIMP = 11;</code>
        * @param values The gDADHNIKIMP to add.
        * @return This builder for chaining.
        */
@@ -627,7 +627,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GDADHNIKIMP = 4;</code>
+       * <code>repeated uint32 GDADHNIKIMP = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearGDADHNIKIMP() {
@@ -639,7 +639,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
 
       private long HallPasscode_ ;
       /**
-       * <code>uint64 _hall_passcode = 5;</code>
+       * <code>uint64 _hall_passcode = 13;</code>
        * @return The hallPasscode.
        */
       @java.lang.Override
@@ -647,7 +647,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return HallPasscode_;
       }
       /**
-       * <code>uint64 _hall_passcode = 5;</code>
+       * <code>uint64 _hall_passcode = 13;</code>
        * @param value The hallPasscode to set.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 _hall_passcode = 5;</code>
+       * <code>uint64 _hall_passcode = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearHallPasscode() {
@@ -671,14 +671,14 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int AuthMode_ = 0;
       /**
-       * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+       * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
        * @return The enum numeric value on the wire for authMode.
        */
       @java.lang.Override public int getAuthModeValue() {
         return AuthMode_;
       }
       /**
-       * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+       * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
        * @param value The enum numeric value on the wire for authMode to set.
        * @return This builder for chaining.
        */
@@ -689,7 +689,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+       * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
        * @return The authMode.
        */
       @java.lang.Override
@@ -698,7 +698,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode.Value.UNRECOGNIZED : result;
       }
       /**
-       * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+       * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
        * @param value The authMode to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -711,7 +711,7 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._BeyondHallAuthMode.Value _auth_mode = 11;</code>
+       * <code>._BeyondHallAuthMode.Value _auth_mode = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuthMode() {
@@ -787,9 +787,9 @@ public final class CBBNGLIKLPNOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021CBBNGLIKLPN.proto\032\031_BeyondHallAuthMode" +
-      ".proto\"j\n\013CBBNGLIKLPN\022\023\n\013GDADHNIKIMP\030\004 \003" +
-      "(\r\022\026\n\016_hall_passcode\030\005 \001(\004\022.\n\n_auth_mode" +
-      "\030\013 \001(\0162\032._BeyondHallAuthMode.ValueB\033\n\031em" +
+      ".proto\"j\n\013CBBNGLIKLPN\022\023\n\013GDADHNIKIMP\030\013 \003" +
+      "(\r\022\026\n\016_hall_passcode\030\r \001(\004\022.\n\n_auth_mode" +
+      "\030\002 \001(\0162\032._BeyondHallAuthMode.ValueB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

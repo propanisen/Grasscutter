@@ -31,17 +31,17 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+     * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
      * @return Whether the iAIIEDFOGOA field is set.
      */
     boolean hasIAIIEDFOGOA();
     /**
-     * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+     * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
      * @return The iAIIEDFOGOA.
      */
     emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO getIAIIEDFOGOA();
     /**
-     * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+     * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
      */
     emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJOOrBuilder getIAIIEDFOGOAOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int IAIIEDFOGOA_FIELD_NUMBER = 12;
+    public static final int IAIIEDFOGOA_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO iAIIEDFOGOA_;
     /**
-     * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+     * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
      * @return Whether the iAIIEDFOGOA field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+     * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
      * @return The iAIIEDFOGOA.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
       return iAIIEDFOGOA_ == null ? emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO.getDefaultInstance() : iAIIEDFOGOA_;
     }
     /**
-     * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+     * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJOOrBuilder getIAIIEDFOGOAOrBuilder() {
@@ -129,7 +129,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getIAIIEDFOGOA());
+        output.writeMessage(11, getIAIIEDFOGOA());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getIAIIEDFOGOA());
+          .computeMessageSize(11, getIAIIEDFOGOA());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 98: {
+              case 90: {
                 input.readMessage(
                     internalGetIAIIEDFOGOAFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO, emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO.Builder, emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJOOrBuilder> iAIIEDFOGOABuilder_;
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        * @return Whether the iAIIEDFOGOA field is set.
        */
       public boolean hasIAIIEDFOGOA() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        * @return The iAIIEDFOGOA.
        */
       public emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO getIAIIEDFOGOA() {
@@ -453,7 +453,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        */
       public Builder setIAIIEDFOGOA(emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO value) {
         if (iAIIEDFOGOABuilder_ == null) {
@@ -467,7 +467,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        */
       public Builder setIAIIEDFOGOA(
           emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        */
       public Builder mergeIAIIEDFOGOA(emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO value) {
         if (iAIIEDFOGOABuilder_ == null) {
@@ -502,7 +502,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        */
       public Builder clearIAIIEDFOGOA() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        */
       public emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO.Builder getIAIIEDFOGOABuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
         return internalGetIAIIEDFOGOAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        */
       public emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJOOrBuilder getIAIIEDFOGOAOrBuilder() {
         if (iAIIEDFOGOABuilder_ != null) {
@@ -534,7 +534,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.FAFBABHOIJO IAIIEDFOGOA = 12;</code>
+       * <code>.FAFBABHOIJO IAIIEDFOGOA = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO, emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJO.Builder, emu.grasscutter.net.proto.FAFBABHOIJOOuterClass.FAFBABHOIJOOrBuilder> 
@@ -617,7 +617,7 @@ public final class LunaRiteV2DetailInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_LunaRiteV2DetailInfo.proto\032\021FAFBABHOI" +
       "JO.proto\":\n\025_LunaRiteV2DetailInfo\022!\n\013IAI" +
-      "IEDFOGOA\030\014 \001(\0132\014.FAFBABHOIJOB\033\n\031emu.gras" +
+      "IEDFOGOA\030\013 \001(\0132\014.FAFBABHOIJOB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

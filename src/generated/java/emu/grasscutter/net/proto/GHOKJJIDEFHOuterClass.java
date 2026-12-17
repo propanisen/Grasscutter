@@ -31,17 +31,17 @@ public final class GHOKJJIDEFHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 permillage = 2;</code>
+     * <code>uint32 permillage = 13;</code>
      * @return The permillage.
      */
     int getPermillage();
 
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     int getNNFOOLCKFEFCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     boolean containsNNFOOLCKFEF(
         int key);
@@ -52,28 +52,28 @@ public final class GHOKJJIDEFHOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getNNFOOLCKFEF();
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getNNFOOLCKFEFMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     int getNNFOOLCKFEFOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     int getNNFOOLCKFEFOrThrow(
         int key);
 
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     int getCKFFNJNLIJMCount();
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     boolean containsCKFFNJNLIJM(
         int key);
@@ -84,12 +84,12 @@ public final class GHOKJJIDEFHOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC>
     getCKFFNJNLIJM();
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC>
     getCKFFNJNLIJMMap();
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC getCKFFNJNLIJMOrDefault(
@@ -97,40 +97,40 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC getCKFFNJNLIJMOrDefa
         /* nullable */
 emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC getCKFFNJNLIJMOrThrow(
         int key);
 
     /**
-     * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+     * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
      * @return A list containing the bDKPHGAIMOL.
      */
     java.util.List<java.lang.Integer> getBDKPHGAIMOLList();
     /**
-     * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+     * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
      * @return The count of bDKPHGAIMOL.
      */
     int getBDKPHGAIMOLCount();
     /**
-     * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+     * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
      * @param index The index of the element to return.
      * @return The bDKPHGAIMOL at the given index.
      */
     int getBDKPHGAIMOL(int index);
 
     /**
-     * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+     * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
      * @return A list containing the kLNMIAOLHJI.
      */
     java.util.List<java.lang.Integer> getKLNMIAOLHJIList();
     /**
-     * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+     * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
      * @return The count of kLNMIAOLHJI.
      */
     int getKLNMIAOLHJICount();
     /**
-     * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+     * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
      * @param index The index of the element to return.
      * @return The kLNMIAOLHJI at the given index.
      */
@@ -177,9 +177,9 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 4:
+        case 8:
           return internalGetNNFOOLCKFEF();
-        case 5:
+        case 7:
           return internalGetCKFFNJNLIJM();
         default:
           throw new RuntimeException(
@@ -194,10 +194,10 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
               emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.class, emu.grasscutter.net.proto.GHOKJJIDEFHOuterClass.GHOKJJIDEFH.Builder.class);
     }
 
-    public static final int PERMILLAGE_FIELD_NUMBER = 2;
+    public static final int PERMILLAGE_FIELD_NUMBER = 13;
     private int permillage_ = 0;
     /**
-     * <code>uint32 permillage = 2;</code>
+     * <code>uint32 permillage = 13;</code>
      * @return The permillage.
      */
     @java.lang.Override
@@ -205,7 +205,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
       return permillage_;
     }
 
-    public static final int NNFOOLCKFEF_FIELD_NUMBER = 4;
+    public static final int NNFOOLCKFEF_FIELD_NUMBER = 8;
     private static final class NNFOOLCKFEFDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -232,7 +232,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
       return internalGetNNFOOLCKFEF().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     @java.lang.Override
     public boolean containsNNFOOLCKFEF(
@@ -249,14 +249,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
       return getNNFOOLCKFEFMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getNNFOOLCKFEFMap() {
       return internalGetNNFOOLCKFEF().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     @java.lang.Override
     public int getNNFOOLCKFEFOrDefault(
@@ -268,7 +268,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
      */
     @java.lang.Override
     public int getNNFOOLCKFEFOrThrow(
@@ -282,7 +282,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
       return map.get(key);
     }
 
-    public static final int CKFFNJNLIJM_FIELD_NUMBER = 5;
+    public static final int CKFFNJNLIJM_FIELD_NUMBER = 7;
     private static final class CKFFNJNLIJMDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC> defaultEntry =
@@ -309,7 +309,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
       return internalGetCKFFNJNLIJM().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     @java.lang.Override
     public boolean containsCKFFNJNLIJM(
@@ -326,14 +326,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue);
       return getCKFFNJNLIJMMap();
     }
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC> getCKFFNJNLIJMMap() {
       return internalGetCKFFNJNLIJM().getMap();
     }
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -347,7 +347,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+     * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC getCKFFNJNLIJMOrThrow(
@@ -361,12 +361,12 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
       return map.get(key);
     }
 
-    public static final int BDKPHGAIMOL_FIELD_NUMBER = 6;
+    public static final int BDKPHGAIMOL_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList bDKPHGAIMOL_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+     * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
      * @return A list containing the bDKPHGAIMOL.
      */
     @java.lang.Override
@@ -375,14 +375,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
       return bDKPHGAIMOL_;
     }
     /**
-     * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+     * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
      * @return The count of bDKPHGAIMOL.
      */
     public int getBDKPHGAIMOLCount() {
       return bDKPHGAIMOL_.size();
     }
     /**
-     * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+     * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
      * @param index The index of the element to return.
      * @return The bDKPHGAIMOL at the given index.
      */
@@ -391,12 +391,12 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
     }
     private int bDKPHGAIMOLMemoizedSerializedSize = -1;
 
-    public static final int KLNMIAOLHJI_FIELD_NUMBER = 14;
+    public static final int KLNMIAOLHJI_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList kLNMIAOLHJI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+     * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
      * @return A list containing the kLNMIAOLHJI.
      */
     @java.lang.Override
@@ -405,14 +405,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
       return kLNMIAOLHJI_;
     }
     /**
-     * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+     * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
      * @return The count of kLNMIAOLHJI.
      */
     public int getKLNMIAOLHJICount() {
       return kLNMIAOLHJI_.size();
     }
     /**
-     * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+     * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
      * @param index The index of the element to return.
      * @return The kLNMIAOLHJI at the given index.
      */
@@ -436,30 +436,30 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (permillage_ != 0) {
-        output.writeUInt32(2, permillage_);
-      }
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetNNFOOLCKFEF(),
-          NNFOOLCKFEFDefaultEntryHolder.defaultEntry,
-          4);
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetCKFFNJNLIJM(),
           CKFFNJNLIJMDefaultEntryHolder.defaultEntry,
-          5);
+          7);
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetNNFOOLCKFEF(),
+          NNFOOLCKFEFDefaultEntryHolder.defaultEntry,
+          8);
+      if (permillage_ != 0) {
+        output.writeUInt32(13, permillage_);
+      }
       if (getBDKPHGAIMOLList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(bDKPHGAIMOLMemoizedSerializedSize);
       }
       for (int i = 0; i < bDKPHGAIMOL_.size(); i++) {
         output.writeUInt32NoTag(bDKPHGAIMOL_.getInt(i));
       }
       if (getKLNMIAOLHJIList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(kLNMIAOLHJIMemoizedSerializedSize);
       }
       for (int i = 0; i < kLNMIAOLHJI_.size(); i++) {
@@ -469,9 +469,15 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (permillage_ != 0) {
+      for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC> entry
+           : internalGetCKFFNJNLIJM().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC>
+        cKFFNJNLIJM__ = CKFFNJNLIJMDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, permillage_);
+            .computeMessageSize(7, cKFFNJNLIJM__);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetNNFOOLCKFEF().getMap().entrySet()) {
@@ -481,17 +487,11 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(4, nNFOOLCKFEF__);
+            .computeMessageSize(8, nNFOOLCKFEF__);
       }
-      for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC> entry
-           : internalGetCKFFNJNLIJM().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC>
-        cKFFNJNLIJM__ = CKFFNJNLIJMDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
+      if (permillage_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(5, cKFFNJNLIJM__);
+          .computeUInt32Size(13, permillage_);
       }
       {
         int dataSize = 0;
@@ -501,7 +501,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         }
         size += dataSize;
         if (!getBDKPHGAIMOLList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -515,7 +515,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         }
         size += dataSize;
         if (!getKLNMIAOLHJIList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -697,9 +697,9 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
+          case 8:
             return internalGetNNFOOLCKFEF();
-          case 5:
+          case 7:
             return internalGetCKFFNJNLIJM();
           default:
             throw new RuntimeException(
@@ -710,9 +710,9 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
+          case 8:
             return internalGetMutableNNFOOLCKFEF();
-          case 5:
+          case 7:
             return internalGetMutableCKFFNJNLIJM();
           default:
             throw new RuntimeException(
@@ -866,21 +866,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
               case 0:
                 done = true;
                 break;
-              case 16: {
-                permillage_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 34: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                nNFOOLCKFEF__ = input.readMessage(
-                    NNFOOLCKFEFDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableNNFOOLCKFEF().getMutableMap().put(
-                    nNFOOLCKFEF__.getKey(), nNFOOLCKFEF__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 34
-              case 42: {
+              case 58: {
                 com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC>
                 cKFFNJNLIJM__ = input.readMessage(
                     CKFFNJNLIJMDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -888,14 +874,28 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
                     cKFFNJNLIJM__.getKey(), cKFFNJNLIJM__.getValue());
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 42
-              case 48: {
+              } // case 58
+              case 66: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                nNFOOLCKFEF__ = input.readMessage(
+                    NNFOOLCKFEFDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableNNFOOLCKFEF().getMutableMap().put(
+                    nNFOOLCKFEF__.getKey(), nNFOOLCKFEF__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 66
+              case 104: {
+                permillage_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 104
+              case 160000: {
                 int v = input.readUInt32();
                 ensureBDKPHGAIMOLIsMutable();
                 bDKPHGAIMOL_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBDKPHGAIMOLIsMutable();
@@ -904,14 +904,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
-              case 112: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
                 ensureKLNMIAOLHJIIsMutable();
                 kLNMIAOLHJI_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureKLNMIAOLHJIIsMutable();
@@ -920,7 +920,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -940,7 +940,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
 
       private int permillage_ ;
       /**
-       * <code>uint32 permillage = 2;</code>
+       * <code>uint32 permillage = 13;</code>
        * @return The permillage.
        */
       @java.lang.Override
@@ -948,7 +948,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return permillage_;
       }
       /**
-       * <code>uint32 permillage = 2;</code>
+       * <code>uint32 permillage = 13;</code>
        * @param value The permillage to set.
        * @return This builder for chaining.
        */
@@ -960,7 +960,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>uint32 permillage = 2;</code>
+       * <code>uint32 permillage = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearPermillage() {
@@ -997,7 +997,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return internalGetNNFOOLCKFEF().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
        */
       @java.lang.Override
       public boolean containsNNFOOLCKFEF(
@@ -1014,14 +1014,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return getNNFOOLCKFEFMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getNNFOOLCKFEFMap() {
         return internalGetNNFOOLCKFEF().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
        */
       @java.lang.Override
       public int getNNFOOLCKFEFOrDefault(
@@ -1033,7 +1033,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
        */
       @java.lang.Override
       public int getNNFOOLCKFEFOrThrow(
@@ -1053,7 +1053,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
        */
       public Builder removeNNFOOLCKFEF(
           int key) {
@@ -1072,7 +1072,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return internalGetMutableNNFOOLCKFEF().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
        */
       public Builder putNNFOOLCKFEF(
           int key,
@@ -1085,7 +1085,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; NNFOOLCKFEF = 8;</code>
        */
       public Builder putAllNNFOOLCKFEF(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -1131,7 +1131,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return internalGetCKFFNJNLIJM().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       @java.lang.Override
       public boolean containsCKFFNJNLIJM(
@@ -1148,14 +1148,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return getCKFFNJNLIJMMap();
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC> getCKFFNJNLIJMMap() {
         return internalGetCKFFNJNLIJM().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -1168,7 +1168,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return map.containsKey(key) ? cKFFNJNLIJMConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC getCKFFNJNLIJMOrThrow(
@@ -1186,7 +1186,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       public Builder removeCKFFNJNLIJM(
           int key) {
@@ -1205,7 +1205,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return internalGetMutableCKFFNJNLIJM().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       public Builder putCKFFNJNLIJM(
           int key,
@@ -1218,7 +1218,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       public Builder putAllCKFFNJNLIJM(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC> values) {
@@ -1232,7 +1232,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 5;</code>
+       * <code>map&lt;uint32, .GOHGOEGPIAC&gt; CKFFNJNLIJM = 7;</code>
        */
       public emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC.Builder putCKFFNJNLIJMBuilderIfAbsent(
           int key) {
@@ -1257,7 +1257,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+       * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
        * @return A list containing the bDKPHGAIMOL.
        */
       public java.util.List<java.lang.Integer>
@@ -1266,14 +1266,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return bDKPHGAIMOL_;
       }
       /**
-       * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+       * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
        * @return The count of bDKPHGAIMOL.
        */
       public int getBDKPHGAIMOLCount() {
         return bDKPHGAIMOL_.size();
       }
       /**
-       * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+       * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
        * @param index The index of the element to return.
        * @return The bDKPHGAIMOL at the given index.
        */
@@ -1281,7 +1281,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return bDKPHGAIMOL_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+       * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
        * @param index The index to set the value at.
        * @param value The bDKPHGAIMOL to set.
        * @return This builder for chaining.
@@ -1296,7 +1296,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+       * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
        * @param value The bDKPHGAIMOL to add.
        * @return This builder for chaining.
        */
@@ -1309,7 +1309,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+       * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
        * @param values The bDKPHGAIMOL to add.
        * @return This builder for chaining.
        */
@@ -1323,7 +1323,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>repeated uint32 BDKPHGAIMOL = 6;</code>
+       * <code>repeated uint32 BDKPHGAIMOL = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBDKPHGAIMOL() {
@@ -1341,7 +1341,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         bitField0_ |= 0x00000010;
       }
       /**
-       * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+       * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
        * @return A list containing the kLNMIAOLHJI.
        */
       public java.util.List<java.lang.Integer>
@@ -1350,14 +1350,14 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return kLNMIAOLHJI_;
       }
       /**
-       * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+       * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
        * @return The count of kLNMIAOLHJI.
        */
       public int getKLNMIAOLHJICount() {
         return kLNMIAOLHJI_.size();
       }
       /**
-       * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+       * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
        * @param index The index of the element to return.
        * @return The kLNMIAOLHJI at the given index.
        */
@@ -1365,7 +1365,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return kLNMIAOLHJI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+       * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
        * @param index The index to set the value at.
        * @param value The kLNMIAOLHJI to set.
        * @return This builder for chaining.
@@ -1380,7 +1380,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+       * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
        * @param value The kLNMIAOLHJI to add.
        * @return This builder for chaining.
        */
@@ -1393,7 +1393,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+       * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
        * @param values The kLNMIAOLHJI to add.
        * @return This builder for chaining.
        */
@@ -1407,7 +1407,7 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
         return this;
       }
       /**
-       * <code>repeated uint32 KLNMIAOLHJI = 14;</code>
+       * <code>repeated uint32 KLNMIAOLHJI = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearKLNMIAOLHJI() {
@@ -1492,16 +1492,16 @@ emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC defaultValue) {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021GHOKJJIDEFH.proto\032\021GOHGOEGPIAC.proto\"\251" +
-      "\002\n\013GHOKJJIDEFH\022\022\n\npermillage\030\002 \001(\r\0222\n\013NN" +
-      "FOOLCKFEF\030\004 \003(\0132\035.GHOKJJIDEFH.NNFOOLCKFE" +
-      "FEntry\0222\n\013CKFFNJNLIJM\030\005 \003(\0132\035.GHOKJJIDEF" +
-      "H.CKFFNJNLIJMEntry\022\023\n\013BDKPHGAIMOL\030\006 \003(\r\022" +
-      "\023\n\013KLNMIAOLHJI\030\016 \003(\r\0322\n\020NNFOOLCKFEFEntry" +
-      "\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\032@\n\020CKFF" +
-      "NJNLIJMEntry\022\013\n\003key\030\001 \001(\r\022\033\n\005value\030\002 \001(\013" +
-      "2\014.GOHGOEGPIAC:\0028\001B\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\021GHOKJJIDEFH.proto\032\021GOHGOEGPIAC.proto\"\255" +
+      "\002\n\013GHOKJJIDEFH\022\022\n\npermillage\030\r \001(\r\0222\n\013NN" +
+      "FOOLCKFEF\030\010 \003(\0132\035.GHOKJJIDEFH.NNFOOLCKFE" +
+      "FEntry\0222\n\013CKFFNJNLIJM\030\007 \003(\0132\035.GHOKJJIDEF" +
+      "H.CKFFNJNLIJMEntry\022\025\n\013BDKPHGAIMOL\030\240\234\001 \003(" +
+      "\r\022\025\n\013KLNMIAOLHJI\030\241\234\001 \003(\r\0322\n\020NNFOOLCKFEFE" +
+      "ntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\032@\n\020" +
+      "CKFFNJNLIJMEntry\022\013\n\003key\030\001 \001(\r\022\033\n\005value\030\002" +
+      " \001(\0132\014.GOHGOEGPIAC:\0028\001B\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

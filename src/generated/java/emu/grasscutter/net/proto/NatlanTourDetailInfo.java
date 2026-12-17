@@ -31,17 +31,17 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return Whether the exploreInfo field is set.
      */
     boolean hasExploreInfo();
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return The exploreInfo.
      */
     emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG getExploreInfo();
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      */
     emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder getExploreInfoOrBuilder();
 
@@ -118,10 +118,10 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int EXPLORE_INFO_FIELD_NUMBER = 15;
+    public static final int EXPLORE_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG exploreInfo_;
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return Whether the exploreInfo field is set.
      */
     @java.lang.Override
@@ -129,7 +129,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      * @return The exploreInfo.
      */
     @java.lang.Override
@@ -137,7 +137,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
       return exploreInfo_ == null ? emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.getDefaultInstance() : exploreInfo_;
     }
     /**
-     * <code>.HPKLMGOJCBG explore_info = 15;</code>
+     * <code>.HPKLMGOJCBG explore_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder getExploreInfoOrBuilder() {
@@ -211,7 +211,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getExploreInfo());
+        output.writeMessage(7, getExploreInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(20000, getDJIOGHINDGP());
@@ -225,7 +225,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getExploreInfo());
+          .computeMessageSize(7, getExploreInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -551,13 +551,13 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 122: {
+              case 58: {
                 input.readMessage(
                     internalGetExploreInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 58
               case 160002: {
                 input.readMessage(
                     internalGetDJIOGHINDGPFieldBuilder().getBuilder(),
@@ -593,14 +593,14 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder> exploreInfoBuilder_;
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        * @return Whether the exploreInfo field is set.
        */
       public boolean hasExploreInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        * @return The exploreInfo.
        */
       public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG getExploreInfo() {
@@ -611,7 +611,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder setExploreInfo(emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG value) {
         if (exploreInfoBuilder_ == null) {
@@ -625,7 +625,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder setExploreInfo(
           emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder mergeExploreInfo(emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG value) {
         if (exploreInfoBuilder_ == null) {
@@ -660,7 +660,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public Builder clearExploreInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -673,7 +673,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder getExploreInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -681,7 +681,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
         return internalGetExploreInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder getExploreInfoOrBuilder() {
         if (exploreInfoBuilder_ != null) {
@@ -692,7 +692,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.HPKLMGOJCBG explore_info = 15;</code>
+       * <code>.HPKLMGOJCBG explore_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBG.Builder, emu.grasscutter.net.proto.HPKLMGOJCBGOuterClass.HPKLMGOJCBGOrBuilder> 
@@ -1014,7 +1014,7 @@ public final class NatlanTourDetailInfo extends com.google.protobuf.GeneratedFil
       "\n\033_NatlanTourDetailInfo.proto\032\021HPKLMGOJC" +
       "BG.proto\032\021MJDAGPDBODL.proto\032\021OOHHKGLNCIN" +
       ".proto\"\205\001\n\025_NatlanTourDetailInfo\022\"\n\014expl" +
-      "ore_info\030\017 \001(\0132\014.HPKLMGOJCBG\022#\n\013DJIOGHIN" +
+      "ore_info\030\007 \001(\0132\014.HPKLMGOJCBG\022#\n\013DJIOGHIN" +
       "DGP\030\240\234\001 \001(\0132\014.MJDAGPDBODL\022#\n\013JKJHPFMHOGJ" +
       "\030\241\234\001 \001(\0132\014.OOHHKGLNCINB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"

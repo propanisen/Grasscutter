@@ -31,36 +31,36 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason getReason();
 
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> 
         getIceCreatureGadgetInfoListList();
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo getIceCreatureGadgetInfoList(int index);
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     int getIceCreatureGadgetInfoListCount();
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder> 
         getIceCreatureGadgetInfoListOrBuilderList();
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder getIceCreatureGadgetInfoListOrBuilder(
         int index);
@@ -235,17 +235,17 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
       // @@protoc_insertion_point(enum_scope:IceCreatureGadgetDisappearNotify.Reason)
     }
 
-    public static final int REASON_FIELD_NUMBER = 13;
+    public static final int REASON_FIELD_NUMBER = 10;
     private int reason_ = 0;
     /**
-     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+     * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason getReason() {
@@ -253,18 +253,18 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
       return result == null ? emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason.UNRECOGNIZED : result;
     }
 
-    public static final int ICE_CREATURE_GADGET_INFO_LIST_FIELD_NUMBER = 14;
+    public static final int ICE_CREATURE_GADGET_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> iceCreatureGadgetInfoList_;
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> getIceCreatureGadgetInfoListList() {
       return iceCreatureGadgetInfoList_;
     }
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder> 
@@ -272,21 +272,21 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
       return iceCreatureGadgetInfoList_;
     }
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     @java.lang.Override
     public int getIceCreatureGadgetInfoListCount() {
       return iceCreatureGadgetInfoList_.size();
     }
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo getIceCreatureGadgetInfoList(int index) {
       return iceCreatureGadgetInfoList_.get(index);
     }
     /**
-     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+     * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder getIceCreatureGadgetInfoListOrBuilder(
@@ -308,20 +308,16 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (reason_ != emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason.REASON_NONE.getNumber()) {
-        output.writeEnum(13, reason_);
-      }
       for (int i = 0; i < iceCreatureGadgetInfoList_.size(); i++) {
-        output.writeMessage(14, iceCreatureGadgetInfoList_.get(i));
+        output.writeMessage(1, iceCreatureGadgetInfoList_.get(i));
+      }
+      if (reason_ != emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason.REASON_NONE.getNumber()) {
+        output.writeEnum(10, reason_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (reason_ != emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason.REASON_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, reason_);
-      }
 
           {
             final int count = iceCreatureGadgetInfoList_.size();
@@ -331,6 +327,10 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
             }
             size += 1 * count;
           }
+      if (reason_ != emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason.REASON_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(10, reason_);
+      }
       return size;
     }
     @java.lang.Override
@@ -630,12 +630,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 104: {
-                reason_ = input.readEnum();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 104
-              case 114: {
+              case 10: {
                 emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.parser(),
@@ -647,7 +642,12 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
                   iceCreatureGadgetInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 10
+              case 80: {
+                reason_ = input.readEnum();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -667,14 +667,14 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
 
       private int reason_ = 0;
       /**
-       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -685,7 +685,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -694,7 +694,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return result == null ? emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify.Reason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -707,7 +707,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 13;</code>
+       * <code>.IceCreatureGadgetDisappearNotify.Reason reason = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -730,7 +730,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
           emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder> iceCreatureGadgetInfoListBuilder_;
 
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> getIceCreatureGadgetInfoListList() {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
@@ -740,7 +740,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public int getIceCreatureGadgetInfoListCount() {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
@@ -750,7 +750,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo getIceCreatureGadgetInfoList(int index) {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
@@ -760,7 +760,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder setIceCreatureGadgetInfoList(
           int index, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo value) {
@@ -775,7 +775,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder setIceCreatureGadgetInfoList(
           int index, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder builderForValue) {
@@ -789,7 +789,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder addIceCreatureGadgetInfoList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo value) {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
@@ -803,7 +803,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder addIceCreatureGadgetInfoList(
           int index, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo value) {
@@ -818,7 +818,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder addIceCreatureGadgetInfoList(
           emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder builderForValue) {
@@ -832,7 +832,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder addIceCreatureGadgetInfoList(
           int index, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder builderForValue) {
@@ -846,7 +846,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder addAllIceCreatureGadgetInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> values) {
@@ -861,7 +861,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder clearIceCreatureGadgetInfoList() {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
@@ -874,7 +874,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public Builder removeIceCreatureGadgetInfoList(int index) {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
@@ -887,14 +887,14 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder getIceCreatureGadgetInfoListBuilder(
           int index) {
         return internalGetIceCreatureGadgetInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder getIceCreatureGadgetInfoListOrBuilder(
           int index) {
@@ -904,7 +904,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder> 
            getIceCreatureGadgetInfoListOrBuilderList() {
@@ -915,14 +915,14 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder addIceCreatureGadgetInfoListBuilder() {
         return internalGetIceCreatureGadgetInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder addIceCreatureGadgetInfoListBuilder(
           int index) {
@@ -930,7 +930,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
             index, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 14;</code>
+       * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder> 
            getIceCreatureGadgetInfoListBuilderList() {
@@ -1018,9 +1018,9 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
     java.lang.String[] descriptorData = {
       "\n&IceCreatureGadgetDisappearNotify.proto" +
       "\032\033IceCreatureGadgetInfo.proto\"\343\001\n IceCre" +
-      "atureGadgetDisappearNotify\0228\n\006reason\030\r \001" +
+      "atureGadgetDisappearNotify\0228\n\006reason\030\n \001" +
       "(\0162(.IceCreatureGadgetDisappearNotify.Re" +
-      "ason\022=\n\035ice_creature_gadget_info_list\030\016 " +
+      "ason\022=\n\035ice_creature_gadget_info_list\030\001 " +
       "\003(\0132\026.IceCreatureGadgetInfo\"F\n\006Reason\022\017\n" +
       "\013REASON_NONE\020\000\022\021\n\rREASON_REMOVE\020\001\022\030\n\024REA" +
       "SON_BLOCK_POLYGON\020\002B\033\n\031emu.grasscutter.n" +

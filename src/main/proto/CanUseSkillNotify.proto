@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message CanUseSkillNotify {
-  bool is_can_use_skill = 7;
+  bool is_can_use_skill = 4;
 }

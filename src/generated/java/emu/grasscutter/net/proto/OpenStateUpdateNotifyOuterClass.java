@@ -31,11 +31,11 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     int getOpenStateMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     boolean containsOpenStateMap(
         int key);
@@ -46,18 +46,18 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getOpenStateMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getOpenStateMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     int getOpenStateMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     int getOpenStateMapOrThrow(
         int key);
@@ -101,7 +101,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 15:
+        case 14:
           return internalGetOpenStateMap();
         default:
           throw new RuntimeException(
@@ -116,7 +116,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.OpenStateUpdateNotifyOuterClass.OpenStateUpdateNotify.class, emu.grasscutter.net.proto.OpenStateUpdateNotifyOuterClass.OpenStateUpdateNotify.Builder.class);
     }
 
-    public static final int OPEN_STATE_MAP_FIELD_NUMBER = 15;
+    public static final int OPEN_STATE_MAP_FIELD_NUMBER = 14;
     private static final class OpenStateMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -143,7 +143,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
       return internalGetOpenStateMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     @java.lang.Override
     public boolean containsOpenStateMap(
@@ -160,14 +160,14 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
       return getOpenStateMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getOpenStateMapMap() {
       return internalGetOpenStateMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     @java.lang.Override
     public int getOpenStateMapOrDefault(
@@ -179,7 +179,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
      */
     @java.lang.Override
     public int getOpenStateMapOrThrow(
@@ -212,7 +212,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
           output,
           internalGetOpenStateMap(),
           OpenStateMapDefaultEntryHolder.defaultEntry,
-          15);
+          14);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -225,7 +225,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(15, openStateMap__);
+            .computeMessageSize(14, openStateMap__);
       }
       return size;
     }
@@ -381,7 +381,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 15:
+          case 14:
             return internalGetOpenStateMap();
           default:
             throw new RuntimeException(
@@ -392,7 +392,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 15:
+          case 14:
             return internalGetMutableOpenStateMap();
           default:
             throw new RuntimeException(
@@ -500,7 +500,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 122: {
+              case 114: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 openStateMap__ = input.readMessage(
                     OpenStateMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -508,7 +508,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
                     openStateMap__.getKey(), openStateMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -553,7 +553,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
         return internalGetOpenStateMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
        */
       @java.lang.Override
       public boolean containsOpenStateMap(
@@ -570,14 +570,14 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
         return getOpenStateMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getOpenStateMapMap() {
         return internalGetOpenStateMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
        */
       @java.lang.Override
       public int getOpenStateMapOrDefault(
@@ -589,7 +589,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
        */
       @java.lang.Override
       public int getOpenStateMapOrThrow(
@@ -609,7 +609,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
        */
       public Builder removeOpenStateMap(
           int key) {
@@ -628,7 +628,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
         return internalGetMutableOpenStateMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
        */
       public Builder putOpenStateMap(
           int key,
@@ -641,7 +641,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; open_state_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; open_state_map = 14;</code>
        */
       public Builder putAllOpenStateMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -722,7 +722,7 @@ public final class OpenStateUpdateNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033OpenStateUpdateNotify.proto\"\216\001\n\025OpenSt" +
-      "ateUpdateNotify\022@\n\016open_state_map\030\017 \003(\0132" +
+      "ateUpdateNotify\022@\n\016open_state_map\030\016 \003(\0132" +
       "(.OpenStateUpdateNotify.OpenStateMapEntr" +
       "y\0323\n\021OpenStateMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005v" +
       "alue\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net.pr" +

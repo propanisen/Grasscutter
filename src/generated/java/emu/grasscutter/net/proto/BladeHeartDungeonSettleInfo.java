@@ -31,36 +31,36 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 2;</code>
+     * <code>bool is_new_record = 15;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>bool is_perfect = 9;</code>
+     * <code>bool is_perfect = 3;</code>
      * @return The isPerfect.
      */
     boolean getIsPerfect();
 
     /**
-     * <code>uint32 level_id = 12;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 use_time = 11;</code>
+     * <code>uint32 use_time = 5;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>.GalleryStopReason reason = 13;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.GalleryStopReason reason = 13;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
@@ -108,10 +108,10 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.BladeHeartDungeonSettleInfo._BladeHeartDungeonSettleInfo.class, emu.grasscutter.net.proto.BladeHeartDungeonSettleInfo._BladeHeartDungeonSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 2;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 15;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 2;</code>
+     * <code>bool is_new_record = 15;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -119,10 +119,10 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
       return isNewRecord_;
     }
 
-    public static final int IS_PERFECT_FIELD_NUMBER = 9;
+    public static final int IS_PERFECT_FIELD_NUMBER = 3;
     private boolean isPerfect_ = false;
     /**
-     * <code>bool is_perfect = 9;</code>
+     * <code>bool is_perfect = 3;</code>
      * @return The isPerfect.
      */
     @java.lang.Override
@@ -130,10 +130,10 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
       return isPerfect_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 12;
+    public static final int LEVEL_ID_FIELD_NUMBER = 7;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 12;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -141,10 +141,10 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
       return levelId_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 11;
+    public static final int USE_TIME_FIELD_NUMBER = 5;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 11;</code>
+     * <code>uint32 use_time = 5;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -152,17 +152,17 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
       return useTime_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 13;
+    public static final int REASON_FIELD_NUMBER = 1;
     private int reason_ = 0;
     /**
-     * <code>.GalleryStopReason reason = 13;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.GalleryStopReason reason = 13;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
@@ -184,44 +184,44 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isNewRecord_ != false) {
-        output.writeBool(2, isNewRecord_);
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+        output.writeEnum(1, reason_);
       }
       if (isPerfect_ != false) {
-        output.writeBool(9, isPerfect_);
+        output.writeBool(3, isPerfect_);
       }
       if (useTime_ != 0) {
-        output.writeUInt32(11, useTime_);
+        output.writeUInt32(5, useTime_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(12, levelId_);
+        output.writeUInt32(7, levelId_);
       }
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        output.writeEnum(13, reason_);
+      if (isNewRecord_ != false) {
+        output.writeBool(15, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isNewRecord_ != false) {
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isNewRecord_);
+          .computeEnumSize(1, reason_);
       }
       if (isPerfect_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isPerfect_);
+          .computeBoolSize(3, isPerfect_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, useTime_);
+          .computeUInt32Size(5, useTime_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, levelId_);
+          .computeUInt32Size(7, levelId_);
       }
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, reason_);
+          .computeBoolSize(15, isNewRecord_);
       }
       return size;
     }
@@ -516,31 +516,31 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 72: {
-                isPerfect_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 88: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 96: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
-              case 104: {
+              case 8: {
                 reason_ = input.readEnum();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 104
+              } // case 8
+              case 24: {
+                isPerfect_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 40: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 56: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 120: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -560,7 +560,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 15;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -568,7 +568,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 15;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -580,7 +580,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>bool is_new_record = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -592,7 +592,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
 
       private boolean isPerfect_ ;
       /**
-       * <code>bool is_perfect = 9;</code>
+       * <code>bool is_perfect = 3;</code>
        * @return The isPerfect.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return isPerfect_;
       }
       /**
-       * <code>bool is_perfect = 9;</code>
+       * <code>bool is_perfect = 3;</code>
        * @param value The isPerfect to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_perfect = 9;</code>
+       * <code>bool is_perfect = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPerfect() {
@@ -624,7 +624,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -632,7 +632,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 7;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -644,7 +644,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -656,7 +656,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 11;</code>
+       * <code>uint32 use_time = 5;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -664,7 +664,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 11;</code>
+       * <code>uint32 use_time = 5;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -676,7 +676,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 use_time = 11;</code>
+       * <code>uint32 use_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -688,14 +688,14 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
 
       private int reason_ = 0;
       /**
-       * <code>.GalleryStopReason reason = 13;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.GalleryStopReason reason = 13;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -706,7 +706,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 13;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -715,7 +715,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GalleryStopReason reason = 13;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -728,7 +728,7 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 13;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -805,9 +805,9 @@ public final class BladeHeartDungeonSettleInfo extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\"_BladeHeartDungeonSettleInfo.proto\032\027Ga" +
       "lleryStopReason.proto\"\221\001\n\034_BladeHeartDun" +
-      "geonSettleInfo\022\025\n\ris_new_record\030\002 \001(\010\022\022\n" +
-      "\nis_perfect\030\t \001(\010\022\020\n\010level_id\030\014 \001(\r\022\020\n\010u" +
-      "se_time\030\013 \001(\r\022\"\n\006reason\030\r \001(\0162\022.GalleryS" +
+      "geonSettleInfo\022\025\n\ris_new_record\030\017 \001(\010\022\022\n" +
+      "\nis_perfect\030\003 \001(\010\022\020\n\010level_id\030\007 \001(\r\022\020\n\010u" +
+      "se_time\030\005 \001(\r\022\"\n\006reason\030\001 \001(\0162\022.GalleryS" +
       "topReasonB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };

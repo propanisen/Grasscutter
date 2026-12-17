@@ -31,13 +31,13 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float speed = 1;</code>
+     * <code>float speed = 20000;</code>
      * @return The speed.
      */
     float getSpeed();
 
     /**
-     * <code>bool CEPHDOAPCAD = 2;</code>
+     * <code>bool CEPHDOAPCAD = 20001;</code>
      * @return The cEPHDOAPCAD.
      */
     boolean getCEPHDOAPCAD();
@@ -84,10 +84,10 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.class, emu.grasscutter.net.proto.LAHCJMJCHCOOuterClass.LAHCJMJCHCO.Builder.class);
     }
 
-    public static final int SPEED_FIELD_NUMBER = 1;
+    public static final int SPEED_FIELD_NUMBER = 20000;
     private float speed_ = 0F;
     /**
-     * <code>float speed = 1;</code>
+     * <code>float speed = 20000;</code>
      * @return The speed.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
       return speed_;
     }
 
-    public static final int CEPHDOAPCAD_FIELD_NUMBER = 2;
+    public static final int CEPHDOAPCAD_FIELD_NUMBER = 20001;
     private boolean cEPHDOAPCAD_ = false;
     /**
-     * <code>bool CEPHDOAPCAD = 2;</code>
+     * <code>bool CEPHDOAPCAD = 20001;</code>
      * @return The cEPHDOAPCAD.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (java.lang.Float.floatToRawIntBits(speed_) != 0) {
-        output.writeFloat(1, speed_);
+        output.writeFloat(20000, speed_);
       }
       if (cEPHDOAPCAD_ != false) {
-        output.writeBool(2, cEPHDOAPCAD_);
+        output.writeBool(20001, cEPHDOAPCAD_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (java.lang.Float.floatToRawIntBits(speed_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, speed_);
+          .computeFloatSize(20000, speed_);
       }
       if (cEPHDOAPCAD_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, cEPHDOAPCAD_);
+          .computeBoolSize(20001, cEPHDOAPCAD_);
       }
       return size;
     }
@@ -400,16 +400,16 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 13: {
+              case 160005: {
                 speed_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 13
-              case 16: {
+              } // case 160005
+              case 160008: {
                 cEPHDOAPCAD_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -429,7 +429,7 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
 
       private float speed_ ;
       /**
-       * <code>float speed = 1;</code>
+       * <code>float speed = 20000;</code>
        * @return The speed.
        */
       @java.lang.Override
@@ -437,7 +437,7 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
         return speed_;
       }
       /**
-       * <code>float speed = 1;</code>
+       * <code>float speed = 20000;</code>
        * @param value The speed to set.
        * @return This builder for chaining.
        */
@@ -449,7 +449,7 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float speed = 1;</code>
+       * <code>float speed = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearSpeed() {
@@ -461,7 +461,7 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean cEPHDOAPCAD_ ;
       /**
-       * <code>bool CEPHDOAPCAD = 2;</code>
+       * <code>bool CEPHDOAPCAD = 20001;</code>
        * @return The cEPHDOAPCAD.
        */
       @java.lang.Override
@@ -469,7 +469,7 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
         return cEPHDOAPCAD_;
       }
       /**
-       * <code>bool CEPHDOAPCAD = 2;</code>
+       * <code>bool CEPHDOAPCAD = 20001;</code>
        * @param value The cEPHDOAPCAD to set.
        * @return This builder for chaining.
        */
@@ -481,7 +481,7 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool CEPHDOAPCAD = 2;</code>
+       * <code>bool CEPHDOAPCAD = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCEPHDOAPCAD() {
@@ -556,9 +556,9 @@ public final class LAHCJMJCHCOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LAHCJMJCHCO.proto\"1\n\013LAHCJMJCHCO\022\r\n\005sp" +
-      "eed\030\001 \001(\002\022\023\n\013CEPHDOAPCAD\030\002 \001(\010B\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\021LAHCJMJCHCO.proto\"5\n\013LAHCJMJCHCO\022\017\n\005sp" +
+      "eed\030\240\234\001 \001(\002\022\025\n\013CEPHDOAPCAD\030\241\234\001 \001(\010B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

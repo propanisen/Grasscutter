@@ -31,41 +31,41 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 finish_progress_list = 6;</code>
+     * <code>repeated uint32 finish_progress_list = 1;</code>
      * @return A list containing the finishProgressList.
      */
     java.util.List<java.lang.Integer> getFinishProgressListList();
     /**
-     * <code>repeated uint32 finish_progress_list = 6;</code>
+     * <code>repeated uint32 finish_progress_list = 1;</code>
      * @return The count of finishProgressList.
      */
     int getFinishProgressListCount();
     /**
-     * <code>repeated uint32 finish_progress_list = 6;</code>
+     * <code>repeated uint32 finish_progress_list = 1;</code>
      * @param index The index of the element to return.
      * @return The finishProgressList at the given index.
      */
     int getFinishProgressList(int index);
 
     /**
-     * <code>repeated uint32 fail_progress_list = 10;</code>
+     * <code>repeated uint32 fail_progress_list = 14;</code>
      * @return A list containing the failProgressList.
      */
     java.util.List<java.lang.Integer> getFailProgressListList();
     /**
-     * <code>repeated uint32 fail_progress_list = 10;</code>
+     * <code>repeated uint32 fail_progress_list = 14;</code>
      * @return The count of failProgressList.
      */
     int getFailProgressListCount();
     /**
-     * <code>repeated uint32 fail_progress_list = 10;</code>
+     * <code>repeated uint32 fail_progress_list = 14;</code>
      * @param index The index of the element to return.
      * @return The failProgressList at the given index.
      */
     int getFailProgressList(int index);
 
     /**
-     * <code>uint32 quest_id = 14;</code>
+     * <code>uint32 quest_id = 13;</code>
      * @return The questId.
      */
     int getQuestId();
@@ -114,12 +114,12 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.QuestProgressUpdateNotifyOuterClass.QuestProgressUpdateNotify.class, emu.grasscutter.net.proto.QuestProgressUpdateNotifyOuterClass.QuestProgressUpdateNotify.Builder.class);
     }
 
-    public static final int FINISH_PROGRESS_LIST_FIELD_NUMBER = 6;
+    public static final int FINISH_PROGRESS_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList finishProgressList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 finish_progress_list = 6;</code>
+     * <code>repeated uint32 finish_progress_list = 1;</code>
      * @return A list containing the finishProgressList.
      */
     @java.lang.Override
@@ -128,14 +128,14 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
       return finishProgressList_;
     }
     /**
-     * <code>repeated uint32 finish_progress_list = 6;</code>
+     * <code>repeated uint32 finish_progress_list = 1;</code>
      * @return The count of finishProgressList.
      */
     public int getFinishProgressListCount() {
       return finishProgressList_.size();
     }
     /**
-     * <code>repeated uint32 finish_progress_list = 6;</code>
+     * <code>repeated uint32 finish_progress_list = 1;</code>
      * @param index The index of the element to return.
      * @return The finishProgressList at the given index.
      */
@@ -144,12 +144,12 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
     }
     private int finishProgressListMemoizedSerializedSize = -1;
 
-    public static final int FAIL_PROGRESS_LIST_FIELD_NUMBER = 10;
+    public static final int FAIL_PROGRESS_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList failProgressList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 fail_progress_list = 10;</code>
+     * <code>repeated uint32 fail_progress_list = 14;</code>
      * @return A list containing the failProgressList.
      */
     @java.lang.Override
@@ -158,14 +158,14 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
       return failProgressList_;
     }
     /**
-     * <code>repeated uint32 fail_progress_list = 10;</code>
+     * <code>repeated uint32 fail_progress_list = 14;</code>
      * @return The count of failProgressList.
      */
     public int getFailProgressListCount() {
       return failProgressList_.size();
     }
     /**
-     * <code>repeated uint32 fail_progress_list = 10;</code>
+     * <code>repeated uint32 fail_progress_list = 14;</code>
      * @param index The index of the element to return.
      * @return The failProgressList at the given index.
      */
@@ -174,10 +174,10 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
     }
     private int failProgressListMemoizedSerializedSize = -1;
 
-    public static final int QUEST_ID_FIELD_NUMBER = 14;
+    public static final int QUEST_ID_FIELD_NUMBER = 13;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 14;</code>
+     * <code>uint32 quest_id = 13;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -201,21 +201,21 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
                         throws java.io.IOException {
       getSerializedSize();
       if (getFinishProgressListList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(finishProgressListMemoizedSerializedSize);
       }
       for (int i = 0; i < finishProgressList_.size(); i++) {
         output.writeUInt32NoTag(finishProgressList_.getInt(i));
       }
+      if (questId_ != 0) {
+        output.writeUInt32(13, questId_);
+      }
       if (getFailProgressListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(failProgressListMemoizedSerializedSize);
       }
       for (int i = 0; i < failProgressList_.size(); i++) {
         output.writeUInt32NoTag(failProgressList_.getInt(i));
-      }
-      if (questId_ != 0) {
-        output.writeUInt32(14, questId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -235,6 +235,10 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         }
         finishProgressListMemoizedSerializedSize = dataSize;
       }
+      if (questId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, questId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < failProgressList_.size(); i++) {
@@ -248,10 +252,6 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
               .computeInt32SizeNoTag(dataSize);
         }
         failProgressListMemoizedSerializedSize = dataSize;
-      }
-      if (questId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, questId_);
       }
       return size;
     }
@@ -545,13 +545,13 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 8: {
                 int v = input.readUInt32();
                 ensureFinishProgressListIsMutable();
                 finishProgressList_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureFinishProgressListIsMutable();
@@ -560,14 +560,19 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
-              case 80: {
+              } // case 10
+              case 104: {
+                questId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
+              case 112: {
                 int v = input.readUInt32();
                 ensureFailProgressListIsMutable();
                 failProgressList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureFailProgressListIsMutable();
@@ -576,12 +581,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 112: {
-                questId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -607,7 +607,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 finish_progress_list = 6;</code>
+       * <code>repeated uint32 finish_progress_list = 1;</code>
        * @return A list containing the finishProgressList.
        */
       public java.util.List<java.lang.Integer>
@@ -616,14 +616,14 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return finishProgressList_;
       }
       /**
-       * <code>repeated uint32 finish_progress_list = 6;</code>
+       * <code>repeated uint32 finish_progress_list = 1;</code>
        * @return The count of finishProgressList.
        */
       public int getFinishProgressListCount() {
         return finishProgressList_.size();
       }
       /**
-       * <code>repeated uint32 finish_progress_list = 6;</code>
+       * <code>repeated uint32 finish_progress_list = 1;</code>
        * @param index The index of the element to return.
        * @return The finishProgressList at the given index.
        */
@@ -631,7 +631,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return finishProgressList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 finish_progress_list = 6;</code>
+       * <code>repeated uint32 finish_progress_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The finishProgressList to set.
        * @return This builder for chaining.
@@ -646,7 +646,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 finish_progress_list = 6;</code>
+       * <code>repeated uint32 finish_progress_list = 1;</code>
        * @param value The finishProgressList to add.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 finish_progress_list = 6;</code>
+       * <code>repeated uint32 finish_progress_list = 1;</code>
        * @param values The finishProgressList to add.
        * @return This builder for chaining.
        */
@@ -673,7 +673,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 finish_progress_list = 6;</code>
+       * <code>repeated uint32 finish_progress_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishProgressList() {
@@ -691,7 +691,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 fail_progress_list = 10;</code>
+       * <code>repeated uint32 fail_progress_list = 14;</code>
        * @return A list containing the failProgressList.
        */
       public java.util.List<java.lang.Integer>
@@ -700,14 +700,14 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return failProgressList_;
       }
       /**
-       * <code>repeated uint32 fail_progress_list = 10;</code>
+       * <code>repeated uint32 fail_progress_list = 14;</code>
        * @return The count of failProgressList.
        */
       public int getFailProgressListCount() {
         return failProgressList_.size();
       }
       /**
-       * <code>repeated uint32 fail_progress_list = 10;</code>
+       * <code>repeated uint32 fail_progress_list = 14;</code>
        * @param index The index of the element to return.
        * @return The failProgressList at the given index.
        */
@@ -715,7 +715,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return failProgressList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 fail_progress_list = 10;</code>
+       * <code>repeated uint32 fail_progress_list = 14;</code>
        * @param index The index to set the value at.
        * @param value The failProgressList to set.
        * @return This builder for chaining.
@@ -730,7 +730,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 fail_progress_list = 10;</code>
+       * <code>repeated uint32 fail_progress_list = 14;</code>
        * @param value The failProgressList to add.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 fail_progress_list = 10;</code>
+       * <code>repeated uint32 fail_progress_list = 14;</code>
        * @param values The failProgressList to add.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 fail_progress_list = 10;</code>
+       * <code>repeated uint32 fail_progress_list = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearFailProgressList() {
@@ -769,7 +769,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 14;</code>
+       * <code>uint32 quest_id = 13;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 14;</code>
+       * <code>uint32 quest_id = 13;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 quest_id = 14;</code>
+       * <code>uint32 quest_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -866,8 +866,8 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037QuestProgressUpdateNotify.proto\"g\n\031Que" +
       "stProgressUpdateNotify\022\034\n\024finish_progres" +
-      "s_list\030\006 \003(\r\022\032\n\022fail_progress_list\030\n \003(\r" +
-      "\022\020\n\010quest_id\030\016 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "s_list\030\001 \003(\r\022\032\n\022fail_progress_list\030\016 \003(\r" +
+      "\022\020\n\010quest_id\030\r \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

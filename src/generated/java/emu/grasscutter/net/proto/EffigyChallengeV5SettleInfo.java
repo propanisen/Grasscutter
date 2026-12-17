@@ -48,17 +48,17 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
     int getKEDLFHEGILH(int index);
 
     /**
-     * <code>repeated uint32 player_uid_list = 2;</code>
+     * <code>repeated uint32 player_uid_list = 14;</code>
      * @return A list containing the playerUidList.
      */
     java.util.List<java.lang.Integer> getPlayerUidListList();
     /**
-     * <code>repeated uint32 player_uid_list = 2;</code>
+     * <code>repeated uint32 player_uid_list = 14;</code>
      * @return The count of playerUidList.
      */
     int getPlayerUidListCount();
     /**
-     * <code>repeated uint32 player_uid_list = 2;</code>
+     * <code>repeated uint32 player_uid_list = 14;</code>
      * @param index The index of the element to return.
      * @return The playerUidList at the given index.
      */
@@ -82,31 +82,31 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
     int getIFHEFIJGEOA(int index);
 
     /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 9;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>bool EFNJOLKMIPC = 12;</code>
+     * <code>bool EFNJOLKMIPC = 4;</code>
      * @return The eFNJOLKMIPC.
      */
     boolean getEFNJOLKMIPC();
 
     /**
-     * <code>bool is_new_record = 15;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 cost_time = 9;</code>
+     * <code>uint32 cost_time = 1;</code>
      * @return The costTime.
      */
     int getCostTime();
 
     /**
-     * <code>uint32 EKFJIIBDCEK = 5;</code>
+     * <code>uint32 EKFJIIBDCEK = 12;</code>
      * @return The eKFJIIBDCEK.
      */
     int getEKFJIIBDCEK();
@@ -186,12 +186,12 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
     }
     private int kEDLFHEGILHMemoizedSerializedSize = -1;
 
-    public static final int PLAYER_UID_LIST_FIELD_NUMBER = 2;
+    public static final int PLAYER_UID_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList playerUidList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 player_uid_list = 2;</code>
+     * <code>repeated uint32 player_uid_list = 14;</code>
      * @return A list containing the playerUidList.
      */
     @java.lang.Override
@@ -200,14 +200,14 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
       return playerUidList_;
     }
     /**
-     * <code>repeated uint32 player_uid_list = 2;</code>
+     * <code>repeated uint32 player_uid_list = 14;</code>
      * @return The count of playerUidList.
      */
     public int getPlayerUidListCount() {
       return playerUidList_.size();
     }
     /**
-     * <code>repeated uint32 player_uid_list = 2;</code>
+     * <code>repeated uint32 player_uid_list = 14;</code>
      * @param index The index of the element to return.
      * @return The playerUidList at the given index.
      */
@@ -246,10 +246,10 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
     }
     private int iFHEFIJGEOAMemoizedSerializedSize = -1;
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 6;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 9;
     private int difficultyId_ = 0;
     /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 9;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -257,10 +257,10 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
       return difficultyId_;
     }
 
-    public static final int EFNJOLKMIPC_FIELD_NUMBER = 12;
+    public static final int EFNJOLKMIPC_FIELD_NUMBER = 4;
     private boolean eFNJOLKMIPC_ = false;
     /**
-     * <code>bool EFNJOLKMIPC = 12;</code>
+     * <code>bool EFNJOLKMIPC = 4;</code>
      * @return The eFNJOLKMIPC.
      */
     @java.lang.Override
@@ -268,10 +268,10 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
       return eFNJOLKMIPC_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 15;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 15;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -279,10 +279,10 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
       return isNewRecord_;
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 9;
+    public static final int COST_TIME_FIELD_NUMBER = 1;
     private int costTime_ = 0;
     /**
-     * <code>uint32 cost_time = 9;</code>
+     * <code>uint32 cost_time = 1;</code>
      * @return The costTime.
      */
     @java.lang.Override
@@ -290,10 +290,10 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
       return costTime_;
     }
 
-    public static final int EKFJIIBDCEK_FIELD_NUMBER = 5;
+    public static final int EKFJIIBDCEK_FIELD_NUMBER = 12;
     private int eKFJIIBDCEK_ = 0;
     /**
-     * <code>uint32 EKFJIIBDCEK = 5;</code>
+     * <code>uint32 EKFJIIBDCEK = 12;</code>
      * @return The eKFJIIBDCEK.
      */
     @java.lang.Override
@@ -316,27 +316,27 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (costTime_ != 0) {
+        output.writeUInt32(1, costTime_);
+      }
+      if (eFNJOLKMIPC_ != false) {
+        output.writeBool(4, eFNJOLKMIPC_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(7, isNewRecord_);
+      }
+      if (difficultyId_ != 0) {
+        output.writeUInt32(9, difficultyId_);
+      }
+      if (eKFJIIBDCEK_ != 0) {
+        output.writeUInt32(12, eKFJIIBDCEK_);
+      }
       if (getPlayerUidListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(playerUidListMemoizedSerializedSize);
       }
       for (int i = 0; i < playerUidList_.size(); i++) {
         output.writeUInt32NoTag(playerUidList_.getInt(i));
-      }
-      if (eKFJIIBDCEK_ != 0) {
-        output.writeUInt32(5, eKFJIIBDCEK_);
-      }
-      if (difficultyId_ != 0) {
-        output.writeUInt32(6, difficultyId_);
-      }
-      if (costTime_ != 0) {
-        output.writeUInt32(9, costTime_);
-      }
-      if (eFNJOLKMIPC_ != false) {
-        output.writeBool(12, eFNJOLKMIPC_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(15, isNewRecord_);
       }
       if (getKEDLFHEGILHList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -356,6 +356,26 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (costTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, costTime_);
+      }
+      if (eFNJOLKMIPC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(4, eFNJOLKMIPC_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isNewRecord_);
+      }
+      if (difficultyId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, difficultyId_);
+      }
+      if (eKFJIIBDCEK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, eKFJIIBDCEK_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < playerUidList_.size(); i++) {
@@ -369,26 +389,6 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
               .computeInt32SizeNoTag(dataSize);
         }
         playerUidListMemoizedSerializedSize = dataSize;
-      }
-      if (eKFJIIBDCEK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, eKFJIIBDCEK_);
-      }
-      if (difficultyId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, difficultyId_);
-      }
-      if (costTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, costTime_);
-      }
-      if (eFNJOLKMIPC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, eFNJOLKMIPC_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isNewRecord_);
       }
       {
         int dataSize = 0;
@@ -778,13 +778,38 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
+                costTime_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 8
+              case 32: {
+                eFNJOLKMIPC_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 32
+              case 56: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 56
+              case 72: {
+                difficultyId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 96: {
+                eKFJIIBDCEK_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 96
+              case 112: {
                 int v = input.readUInt32();
                 ensurePlayerUidListIsMutable();
                 playerUidList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePlayerUidListIsMutable();
@@ -793,32 +818,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 40: {
-                eKFJIIBDCEK_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 40
-              case 48: {
-                difficultyId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 72: {
-                costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 72
-              case 96: {
-                eFNJOLKMIPC_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 120: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 120
+              } // case 114
               case 160000: {
                 int v = input.readUInt32();
                 ensureKEDLFHEGILHIsMutable();
@@ -960,7 +960,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 2;</code>
+       * <code>repeated uint32 player_uid_list = 14;</code>
        * @return A list containing the playerUidList.
        */
       public java.util.List<java.lang.Integer>
@@ -969,14 +969,14 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return playerUidList_;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 2;</code>
+       * <code>repeated uint32 player_uid_list = 14;</code>
        * @return The count of playerUidList.
        */
       public int getPlayerUidListCount() {
         return playerUidList_.size();
       }
       /**
-       * <code>repeated uint32 player_uid_list = 2;</code>
+       * <code>repeated uint32 player_uid_list = 14;</code>
        * @param index The index of the element to return.
        * @return The playerUidList at the given index.
        */
@@ -984,7 +984,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return playerUidList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 player_uid_list = 2;</code>
+       * <code>repeated uint32 player_uid_list = 14;</code>
        * @param index The index to set the value at.
        * @param value The playerUidList to set.
        * @return This builder for chaining.
@@ -999,7 +999,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 2;</code>
+       * <code>repeated uint32 player_uid_list = 14;</code>
        * @param value The playerUidList to add.
        * @return This builder for chaining.
        */
@@ -1012,7 +1012,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 2;</code>
+       * <code>repeated uint32 player_uid_list = 14;</code>
        * @param values The playerUidList to add.
        * @return This builder for chaining.
        */
@@ -1026,7 +1026,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 2;</code>
+       * <code>repeated uint32 player_uid_list = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
@@ -1122,7 +1122,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 9;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -1130,7 +1130,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 9;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -1142,7 +1142,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -1154,7 +1154,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
 
       private boolean eFNJOLKMIPC_ ;
       /**
-       * <code>bool EFNJOLKMIPC = 12;</code>
+       * <code>bool EFNJOLKMIPC = 4;</code>
        * @return The eFNJOLKMIPC.
        */
       @java.lang.Override
@@ -1162,7 +1162,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return eFNJOLKMIPC_;
       }
       /**
-       * <code>bool EFNJOLKMIPC = 12;</code>
+       * <code>bool EFNJOLKMIPC = 4;</code>
        * @param value The eFNJOLKMIPC to set.
        * @return This builder for chaining.
        */
@@ -1174,7 +1174,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool EFNJOLKMIPC = 12;</code>
+       * <code>bool EFNJOLKMIPC = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearEFNJOLKMIPC() {
@@ -1186,7 +1186,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 15;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -1194,7 +1194,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 15;</code>
+       * <code>bool is_new_record = 7;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -1206,7 +1206,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_new_record = 15;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -1218,7 +1218,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
 
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 9;</code>
+       * <code>uint32 cost_time = 1;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -1226,7 +1226,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 9;</code>
+       * <code>uint32 cost_time = 1;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
@@ -1238,7 +1238,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 cost_time = 9;</code>
+       * <code>uint32 cost_time = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
@@ -1250,7 +1250,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
 
       private int eKFJIIBDCEK_ ;
       /**
-       * <code>uint32 EKFJIIBDCEK = 5;</code>
+       * <code>uint32 EKFJIIBDCEK = 12;</code>
        * @return The eKFJIIBDCEK.
        */
       @java.lang.Override
@@ -1258,7 +1258,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return eKFJIIBDCEK_;
       }
       /**
-       * <code>uint32 EKFJIIBDCEK = 5;</code>
+       * <code>uint32 EKFJIIBDCEK = 12;</code>
        * @param value The eKFJIIBDCEK to set.
        * @return This builder for chaining.
        */
@@ -1270,7 +1270,7 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 EKFJIIBDCEK = 5;</code>
+       * <code>uint32 EKFJIIBDCEK = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEKFJIIBDCEK() {
@@ -1347,11 +1347,11 @@ public final class EffigyChallengeV5SettleInfo extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\"_EffigyChallengeV5SettleInfo.proto\"\320\001\n" +
       "\034_EffigyChallengeV5SettleInfo\022\025\n\013KEDLFHE" +
-      "GILH\030\240\234\001 \003(\r\022\027\n\017player_uid_list\030\002 \003(\r\022\025\n" +
-      "\013IFHEFIJGEOA\030\241\234\001 \003(\r\022\025\n\rdifficulty_id\030\006 " +
-      "\001(\r\022\023\n\013EFNJOLKMIPC\030\014 \001(\010\022\025\n\ris_new_recor" +
-      "d\030\017 \001(\010\022\021\n\tcost_time\030\t \001(\r\022\023\n\013EKFJIIBDCE" +
-      "K\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "GILH\030\240\234\001 \003(\r\022\027\n\017player_uid_list\030\016 \003(\r\022\025\n" +
+      "\013IFHEFIJGEOA\030\241\234\001 \003(\r\022\025\n\rdifficulty_id\030\t " +
+      "\001(\r\022\023\n\013EFNJOLKMIPC\030\004 \001(\010\022\025\n\ris_new_recor" +
+      "d\030\007 \001(\010\022\021\n\tcost_time\030\001 \001(\r\022\023\n\013EKFJIIBDCE" +
+      "K\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

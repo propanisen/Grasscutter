@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message SetReliquaryDefaultSchemeReq {
-  bool is_open = 1;
-  uint32 reliquary_set_id = 7;
+  bool is_open = 14;
+  uint32 reliquary_set_id = 9;
 }

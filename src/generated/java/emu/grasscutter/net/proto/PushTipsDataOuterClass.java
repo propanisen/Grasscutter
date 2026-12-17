@@ -31,13 +31,13 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 state = 11;</code>
+     * <code>uint32 state = 13;</code>
      * @return The state.
      */
     int getState();
 
     /**
-     * <code>uint32 push_tips_id = 10;</code>
+     * <code>uint32 push_tips_id = 8;</code>
      * @return The pushTipsId.
      */
     int getPushTipsId();
@@ -84,10 +84,10 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class, emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.Builder.class);
     }
 
-    public static final int STATE_FIELD_NUMBER = 11;
+    public static final int STATE_FIELD_NUMBER = 13;
     private int state_ = 0;
     /**
-     * <code>uint32 state = 11;</code>
+     * <code>uint32 state = 13;</code>
      * @return The state.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       return state_;
     }
 
-    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 10;
+    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 8;
     private int pushTipsId_ = 0;
     /**
-     * <code>uint32 push_tips_id = 10;</code>
+     * <code>uint32 push_tips_id = 8;</code>
      * @return The pushTipsId.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pushTipsId_ != 0) {
-        output.writeUInt32(10, pushTipsId_);
+        output.writeUInt32(8, pushTipsId_);
       }
       if (state_ != 0) {
-        output.writeUInt32(11, state_);
+        output.writeUInt32(13, state_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
       int size = 0;
       if (pushTipsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, pushTipsId_);
+          .computeUInt32Size(8, pushTipsId_);
       }
       if (state_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, state_);
+          .computeUInt32Size(13, state_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 64: {
                 pushTipsId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
-              case 88: {
+              } // case 64
+              case 104: {
                 state_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
 
       private int state_ ;
       /**
-       * <code>uint32 state = 11;</code>
+       * <code>uint32 state = 13;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
         return state_;
       }
       /**
-       * <code>uint32 state = 11;</code>
+       * <code>uint32 state = 13;</code>
        * @param value The state to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 state = 11;</code>
+       * <code>uint32 state = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -458,7 +458,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
 
       private int pushTipsId_ ;
       /**
-       * <code>uint32 push_tips_id = 10;</code>
+       * <code>uint32 push_tips_id = 8;</code>
        * @return The pushTipsId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
         return pushTipsId_;
       }
       /**
-       * <code>uint32 push_tips_id = 10;</code>
+       * <code>uint32 push_tips_id = 8;</code>
        * @param value The pushTipsId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 push_tips_id = 10;</code>
+       * <code>uint32 push_tips_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearPushTipsId() {
@@ -554,7 +554,7 @@ public final class PushTipsDataOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022PushTipsData.proto\"3\n\014PushTipsData\022\r\n\005" +
-      "state\030\013 \001(\r\022\024\n\014push_tips_id\030\n \001(\rB\033\n\031emu" +
+      "state\030\r \001(\r\022\024\n\014push_tips_id\030\010 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

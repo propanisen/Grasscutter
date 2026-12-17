@@ -6,6 +6,6 @@ import "COEBLNIFMOB.proto";
 import "MathQuaternion.proto";
 
 message COIPEEFKJLL {
-  COEBLNIFMOB MACBLCOGECN = 1;
-  MathQuaternion MLMLPOHCFEI = 2;
+  COEBLNIFMOB MACBLCOGECN = 20000;
+  MathQuaternion MLMLPOHCFEI = 20001;
 }

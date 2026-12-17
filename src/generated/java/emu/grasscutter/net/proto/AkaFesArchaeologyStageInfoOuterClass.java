@@ -31,13 +31,13 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_open = 11;</code>
+     * <code>bool is_open = 20000;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 stage_id = 3;</code>
+     * <code>uint32 stage_id = 20001;</code>
      * @return The stageId.
      */
     int getStageId();
@@ -84,10 +84,10 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
               emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.class, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder.class);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 11;
+    public static final int IS_OPEN_FIELD_NUMBER = 20000;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 11;</code>
+     * <code>bool is_open = 20000;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
       return isOpen_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 3;
+    public static final int STAGE_ID_FIELD_NUMBER = 20001;
     private int stageId_ = 0;
     /**
-     * <code>uint32 stage_id = 3;</code>
+     * <code>uint32 stage_id = 20001;</code>
      * @return The stageId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (stageId_ != 0) {
-        output.writeUInt32(3, stageId_);
-      }
       if (isOpen_ != false) {
-        output.writeBool(11, isOpen_);
+        output.writeBool(20000, isOpen_);
+      }
+      if (stageId_ != 0) {
+        output.writeUInt32(20001, stageId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (stageId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, stageId_);
-      }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isOpen_);
+          .computeBoolSize(20000, isOpen_);
+      }
+      if (stageId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, stageId_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 24: {
-                stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 88: {
+              case 160000: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 160000
+              case 160008: {
+                stageId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 11;</code>
+       * <code>bool is_open = 20000;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 11;</code>
+       * <code>bool is_open = 20000;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>bool is_open = 11;</code>
+       * <code>bool is_open = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -459,7 +459,7 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
 
       private int stageId_ ;
       /**
-       * <code>uint32 stage_id = 3;</code>
+       * <code>uint32 stage_id = 20001;</code>
        * @return The stageId.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
         return stageId_;
       }
       /**
-       * <code>uint32 stage_id = 3;</code>
+       * <code>uint32 stage_id = 20001;</code>
        * @param value The stageId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 stage_id = 3;</code>
+       * <code>uint32 stage_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
@@ -554,10 +554,10 @@ public final class AkaFesArchaeologyStageInfoOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n AkaFesArchaeologyStageInfo.proto\"?\n\032Ak" +
-      "aFesArchaeologyStageInfo\022\017\n\007is_open\030\013 \001(" +
-      "\010\022\020\n\010stage_id\030\003 \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\n AkaFesArchaeologyStageInfo.proto\"C\n\032Ak" +
+      "aFesArchaeologyStageInfo\022\021\n\007is_open\030\240\234\001 " +
+      "\001(\010\022\022\n\010stage_id\030\241\234\001 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

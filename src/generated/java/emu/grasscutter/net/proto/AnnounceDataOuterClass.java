@@ -31,73 +31,73 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string dungeon_confirm_text = 8;</code>
+     * <code>string dungeon_confirm_text = 5;</code>
      * @return The dungeonConfirmText.
      */
     java.lang.String getDungeonConfirmText();
     /**
-     * <code>string dungeon_confirm_text = 8;</code>
+     * <code>string dungeon_confirm_text = 5;</code>
      * @return The bytes for dungeonConfirmText.
      */
     com.google.protobuf.ByteString
         getDungeonConfirmTextBytes();
 
     /**
-     * <code>string count_down_text = 7;</code>
+     * <code>string count_down_text = 2;</code>
      * @return The countDownText.
      */
     java.lang.String getCountDownText();
     /**
-     * <code>string count_down_text = 7;</code>
+     * <code>string count_down_text = 2;</code>
      * @return The bytes for countDownText.
      */
     com.google.protobuf.ByteString
         getCountDownTextBytes();
 
     /**
-     * <code>string center_system_text = 9;</code>
+     * <code>string center_system_text = 1;</code>
      * @return The centerSystemText.
      */
     java.lang.String getCenterSystemText();
     /**
-     * <code>string center_system_text = 9;</code>
+     * <code>string center_system_text = 1;</code>
      * @return The bytes for centerSystemText.
      */
     com.google.protobuf.ByteString
         getCenterSystemTextBytes();
 
     /**
-     * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+     * <code>bool is_center_system_last_5_every_minutes = 4;</code>
      * @return The isCenterSystemLast5EveryMinutes.
      */
     boolean getIsCenterSystemLast5EveryMinutes();
 
     /**
-     * <code>uint32 count_down_frequency = 11;</code>
+     * <code>uint32 count_down_frequency = 20003;</code>
      * @return The countDownFrequency.
      */
     int getCountDownFrequency();
 
     /**
-     * <code>uint32 config_id = 2;</code>
+     * <code>uint32 config_id = 6;</code>
      * @return The configId.
      */
     int getConfigId();
 
     /**
-     * <code>uint32 end_time = 15;</code>
+     * <code>uint32 end_time = 13;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>uint32 begin_time = 4;</code>
+     * <code>uint32 begin_time = 8;</code>
      * @return The beginTime.
      */
     int getBeginTime();
 
     /**
-     * <code>uint32 center_system_frequency = 6;</code>
+     * <code>uint32 center_system_frequency = 9;</code>
      * @return The centerSystemFrequency.
      */
     int getCenterSystemFrequency();
@@ -147,11 +147,11 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class, emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.Builder.class);
     }
 
-    public static final int DUNGEON_CONFIRM_TEXT_FIELD_NUMBER = 8;
+    public static final int DUNGEON_CONFIRM_TEXT_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object dungeonConfirmText_ = "";
     /**
-     * <code>string dungeon_confirm_text = 8;</code>
+     * <code>string dungeon_confirm_text = 5;</code>
      * @return The dungeonConfirmText.
      */
     @java.lang.Override
@@ -168,7 +168,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string dungeon_confirm_text = 8;</code>
+     * <code>string dungeon_confirm_text = 5;</code>
      * @return The bytes for dungeonConfirmText.
      */
     @java.lang.Override
@@ -186,11 +186,11 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int COUNT_DOWN_TEXT_FIELD_NUMBER = 7;
+    public static final int COUNT_DOWN_TEXT_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object countDownText_ = "";
     /**
-     * <code>string count_down_text = 7;</code>
+     * <code>string count_down_text = 2;</code>
      * @return The countDownText.
      */
     @java.lang.Override
@@ -207,7 +207,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string count_down_text = 7;</code>
+     * <code>string count_down_text = 2;</code>
      * @return The bytes for countDownText.
      */
     @java.lang.Override
@@ -225,11 +225,11 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int CENTER_SYSTEM_TEXT_FIELD_NUMBER = 9;
+    public static final int CENTER_SYSTEM_TEXT_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object centerSystemText_ = "";
     /**
-     * <code>string center_system_text = 9;</code>
+     * <code>string center_system_text = 1;</code>
      * @return The centerSystemText.
      */
     @java.lang.Override
@@ -246,7 +246,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string center_system_text = 9;</code>
+     * <code>string center_system_text = 1;</code>
      * @return The bytes for centerSystemText.
      */
     @java.lang.Override
@@ -264,10 +264,10 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int IS_CENTER_SYSTEM_LAST_5_EVERY_MINUTES_FIELD_NUMBER = 1;
+    public static final int IS_CENTER_SYSTEM_LAST_5_EVERY_MINUTES_FIELD_NUMBER = 4;
     private boolean isCenterSystemLast5EveryMinutes_ = false;
     /**
-     * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+     * <code>bool is_center_system_last_5_every_minutes = 4;</code>
      * @return The isCenterSystemLast5EveryMinutes.
      */
     @java.lang.Override
@@ -275,10 +275,10 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       return isCenterSystemLast5EveryMinutes_;
     }
 
-    public static final int COUNT_DOWN_FREQUENCY_FIELD_NUMBER = 11;
+    public static final int COUNT_DOWN_FREQUENCY_FIELD_NUMBER = 20003;
     private int countDownFrequency_ = 0;
     /**
-     * <code>uint32 count_down_frequency = 11;</code>
+     * <code>uint32 count_down_frequency = 20003;</code>
      * @return The countDownFrequency.
      */
     @java.lang.Override
@@ -286,10 +286,10 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       return countDownFrequency_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 2;
+    public static final int CONFIG_ID_FIELD_NUMBER = 6;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 2;</code>
+     * <code>uint32 config_id = 6;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -297,10 +297,10 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       return configId_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 15;
+    public static final int END_TIME_FIELD_NUMBER = 13;
     private int endTime_ = 0;
     /**
-     * <code>uint32 end_time = 15;</code>
+     * <code>uint32 end_time = 13;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -308,10 +308,10 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       return endTime_;
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 4;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 8;
     private int beginTime_ = 0;
     /**
-     * <code>uint32 begin_time = 4;</code>
+     * <code>uint32 begin_time = 8;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -319,10 +319,10 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       return beginTime_;
     }
 
-    public static final int CENTER_SYSTEM_FREQUENCY_FIELD_NUMBER = 6;
+    public static final int CENTER_SYSTEM_FREQUENCY_FIELD_NUMBER = 9;
     private int centerSystemFrequency_ = 0;
     /**
-     * <code>uint32 center_system_frequency = 6;</code>
+     * <code>uint32 center_system_frequency = 9;</code>
      * @return The centerSystemFrequency.
      */
     @java.lang.Override
@@ -344,69 +344,69 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isCenterSystemLast5EveryMinutes_ != false) {
-        output.writeBool(1, isCenterSystemLast5EveryMinutes_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(2, configId_);
-      }
-      if (beginTime_ != 0) {
-        output.writeUInt32(4, beginTime_);
-      }
-      if (centerSystemFrequency_ != 0) {
-        output.writeUInt32(6, centerSystemFrequency_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(centerSystemText_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, centerSystemText_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(countDownText_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, countDownText_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, countDownText_);
+      }
+      if (isCenterSystemLast5EveryMinutes_ != false) {
+        output.writeBool(4, isCenterSystemLast5EveryMinutes_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(dungeonConfirmText_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, dungeonConfirmText_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 5, dungeonConfirmText_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(centerSystemText_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 9, centerSystemText_);
+      if (configId_ != 0) {
+        output.writeUInt32(6, configId_);
       }
-      if (countDownFrequency_ != 0) {
-        output.writeUInt32(11, countDownFrequency_);
+      if (beginTime_ != 0) {
+        output.writeUInt32(8, beginTime_);
+      }
+      if (centerSystemFrequency_ != 0) {
+        output.writeUInt32(9, centerSystemFrequency_);
       }
       if (endTime_ != 0) {
-        output.writeUInt32(15, endTime_);
+        output.writeUInt32(13, endTime_);
+      }
+      if (countDownFrequency_ != 0) {
+        output.writeUInt32(20003, countDownFrequency_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(centerSystemText_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, centerSystemText_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(countDownText_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, countDownText_);
+      }
       if (isCenterSystemLast5EveryMinutes_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isCenterSystemLast5EveryMinutes_);
+          .computeBoolSize(4, isCenterSystemLast5EveryMinutes_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(dungeonConfirmText_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, dungeonConfirmText_);
       }
       if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, configId_);
+          .computeUInt32Size(6, configId_);
       }
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, beginTime_);
+          .computeUInt32Size(8, beginTime_);
       }
       if (centerSystemFrequency_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, centerSystemFrequency_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(countDownText_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, countDownText_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(dungeonConfirmText_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, dungeonConfirmText_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(centerSystemText_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(9, centerSystemText_);
-      }
-      if (countDownFrequency_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, countDownFrequency_);
+          .computeUInt32Size(9, centerSystemFrequency_);
       }
       if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, endTime_);
+          .computeUInt32Size(13, endTime_);
+      }
+      if (countDownFrequency_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, countDownFrequency_);
       }
       return size;
     }
@@ -751,51 +751,51 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isCenterSystemLast5EveryMinutes_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 16: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 16
-              case 32: {
-                beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 32
-              case 48: {
-                centerSystemFrequency_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 48
-              case 58: {
-                countDownText_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 58
-              case 66: {
-                dungeonConfirmText_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 66
-              case 74: {
+              case 10: {
                 centerSystemText_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 74
-              case 88: {
-                countDownFrequency_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 10
+              case 18: {
+                countDownText_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 120: {
+              } // case 18
+              case 32: {
+                isCenterSystemLast5EveryMinutes_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 42: {
+                dungeonConfirmText_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 42
+              case 48: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 64: {
+                beginTime_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 72: {
+                centerSystemFrequency_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
+              case 104: {
                 endTime_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 120
+              } // case 104
+              case 160024: {
+                countDownFrequency_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -815,7 +815,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private java.lang.Object dungeonConfirmText_ = "";
       /**
-       * <code>string dungeon_confirm_text = 8;</code>
+       * <code>string dungeon_confirm_text = 5;</code>
        * @return The dungeonConfirmText.
        */
       public java.lang.String getDungeonConfirmText() {
@@ -831,7 +831,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string dungeon_confirm_text = 8;</code>
+       * <code>string dungeon_confirm_text = 5;</code>
        * @return The bytes for dungeonConfirmText.
        */
       public com.google.protobuf.ByteString
@@ -848,7 +848,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string dungeon_confirm_text = 8;</code>
+       * <code>string dungeon_confirm_text = 5;</code>
        * @param value The dungeonConfirmText to set.
        * @return This builder for chaining.
        */
@@ -861,7 +861,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string dungeon_confirm_text = 8;</code>
+       * <code>string dungeon_confirm_text = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonConfirmText() {
@@ -871,7 +871,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string dungeon_confirm_text = 8;</code>
+       * <code>string dungeon_confirm_text = 5;</code>
        * @param value The bytes for dungeonConfirmText to set.
        * @return This builder for chaining.
        */
@@ -887,7 +887,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private java.lang.Object countDownText_ = "";
       /**
-       * <code>string count_down_text = 7;</code>
+       * <code>string count_down_text = 2;</code>
        * @return The countDownText.
        */
       public java.lang.String getCountDownText() {
@@ -903,7 +903,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string count_down_text = 7;</code>
+       * <code>string count_down_text = 2;</code>
        * @return The bytes for countDownText.
        */
       public com.google.protobuf.ByteString
@@ -920,7 +920,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string count_down_text = 7;</code>
+       * <code>string count_down_text = 2;</code>
        * @param value The countDownText to set.
        * @return This builder for chaining.
        */
@@ -933,7 +933,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string count_down_text = 7;</code>
+       * <code>string count_down_text = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountDownText() {
@@ -943,7 +943,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string count_down_text = 7;</code>
+       * <code>string count_down_text = 2;</code>
        * @param value The bytes for countDownText to set.
        * @return This builder for chaining.
        */
@@ -959,7 +959,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private java.lang.Object centerSystemText_ = "";
       /**
-       * <code>string center_system_text = 9;</code>
+       * <code>string center_system_text = 1;</code>
        * @return The centerSystemText.
        */
       public java.lang.String getCenterSystemText() {
@@ -975,7 +975,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string center_system_text = 9;</code>
+       * <code>string center_system_text = 1;</code>
        * @return The bytes for centerSystemText.
        */
       public com.google.protobuf.ByteString
@@ -992,7 +992,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string center_system_text = 9;</code>
+       * <code>string center_system_text = 1;</code>
        * @param value The centerSystemText to set.
        * @return This builder for chaining.
        */
@@ -1005,7 +1005,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string center_system_text = 9;</code>
+       * <code>string center_system_text = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCenterSystemText() {
@@ -1015,7 +1015,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string center_system_text = 9;</code>
+       * <code>string center_system_text = 1;</code>
        * @param value The bytes for centerSystemText to set.
        * @return This builder for chaining.
        */
@@ -1031,7 +1031,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean isCenterSystemLast5EveryMinutes_ ;
       /**
-       * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+       * <code>bool is_center_system_last_5_every_minutes = 4;</code>
        * @return The isCenterSystemLast5EveryMinutes.
        */
       @java.lang.Override
@@ -1039,7 +1039,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return isCenterSystemLast5EveryMinutes_;
       }
       /**
-       * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+       * <code>bool is_center_system_last_5_every_minutes = 4;</code>
        * @param value The isCenterSystemLast5EveryMinutes to set.
        * @return This builder for chaining.
        */
@@ -1051,7 +1051,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_center_system_last_5_every_minutes = 1;</code>
+       * <code>bool is_center_system_last_5_every_minutes = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsCenterSystemLast5EveryMinutes() {
@@ -1063,7 +1063,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private int countDownFrequency_ ;
       /**
-       * <code>uint32 count_down_frequency = 11;</code>
+       * <code>uint32 count_down_frequency = 20003;</code>
        * @return The countDownFrequency.
        */
       @java.lang.Override
@@ -1071,7 +1071,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return countDownFrequency_;
       }
       /**
-       * <code>uint32 count_down_frequency = 11;</code>
+       * <code>uint32 count_down_frequency = 20003;</code>
        * @param value The countDownFrequency to set.
        * @return This builder for chaining.
        */
@@ -1083,7 +1083,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 count_down_frequency = 11;</code>
+       * <code>uint32 count_down_frequency = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountDownFrequency() {
@@ -1095,7 +1095,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 6;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -1103,7 +1103,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 6;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -1115,7 +1115,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -1127,7 +1127,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 15;</code>
+       * <code>uint32 end_time = 13;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -1135,7 +1135,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 15;</code>
+       * <code>uint32 end_time = 13;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -1147,7 +1147,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 end_time = 15;</code>
+       * <code>uint32 end_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -1159,7 +1159,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 8;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -1167,7 +1167,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 8;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -1179,7 +1179,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 begin_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -1191,7 +1191,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
 
       private int centerSystemFrequency_ ;
       /**
-       * <code>uint32 center_system_frequency = 6;</code>
+       * <code>uint32 center_system_frequency = 9;</code>
        * @return The centerSystemFrequency.
        */
       @java.lang.Override
@@ -1199,7 +1199,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return centerSystemFrequency_;
       }
       /**
-       * <code>uint32 center_system_frequency = 6;</code>
+       * <code>uint32 center_system_frequency = 9;</code>
        * @param value The centerSystemFrequency to set.
        * @return This builder for chaining.
        */
@@ -1211,7 +1211,7 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 center_system_frequency = 6;</code>
+       * <code>uint32 center_system_frequency = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCenterSystemFrequency() {
@@ -1286,15 +1286,15 @@ public final class AnnounceDataOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022AnnounceData.proto\"\210\002\n\014AnnounceData\022\034\n" +
-      "\024dungeon_confirm_text\030\010 \001(\t\022\027\n\017count_dow" +
-      "n_text\030\007 \001(\t\022\032\n\022center_system_text\030\t \001(\t" +
+      "\n\022AnnounceData.proto\"\212\002\n\014AnnounceData\022\034\n" +
+      "\024dungeon_confirm_text\030\005 \001(\t\022\027\n\017count_dow" +
+      "n_text\030\002 \001(\t\022\032\n\022center_system_text\030\001 \001(\t" +
       "\022-\n%is_center_system_last_5_every_minute" +
-      "s\030\001 \001(\010\022\034\n\024count_down_frequency\030\013 \001(\r\022\021\n" +
-      "\tconfig_id\030\002 \001(\r\022\020\n\010end_time\030\017 \001(\r\022\022\n\nbe" +
-      "gin_time\030\004 \001(\r\022\037\n\027center_system_frequenc" +
-      "y\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "s\030\004 \001(\010\022\036\n\024count_down_frequency\030\243\234\001 \001(\r\022" +
+      "\021\n\tconfig_id\030\006 \001(\r\022\020\n\010end_time\030\r \001(\r\022\022\n\n" +
+      "begin_time\030\010 \001(\r\022\037\n\027center_system_freque" +
+      "ncy\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

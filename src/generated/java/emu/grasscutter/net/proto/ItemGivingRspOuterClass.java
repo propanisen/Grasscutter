@@ -31,19 +31,19 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 giving_id = 14;</code>
+     * <code>uint32 giving_id = 8;</code>
      * @return The givingId.
      */
     int getGivingId();
 
     /**
-     * <code>uint32 giving_group_id = 7;</code>
+     * <code>uint32 giving_group_id = 9;</code>
      * @return The givingGroupId.
      */
     int getGivingGroupId();
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -90,10 +90,10 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.ItemGivingRspOuterClass.ItemGivingRsp.class, emu.grasscutter.net.proto.ItemGivingRspOuterClass.ItemGivingRsp.Builder.class);
     }
 
-    public static final int GIVING_ID_FIELD_NUMBER = 14;
+    public static final int GIVING_ID_FIELD_NUMBER = 8;
     private int givingId_ = 0;
     /**
-     * <code>uint32 giving_id = 14;</code>
+     * <code>uint32 giving_id = 8;</code>
      * @return The givingId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
       return givingId_;
     }
 
-    public static final int GIVING_GROUP_ID_FIELD_NUMBER = 7;
+    public static final int GIVING_GROUP_ID_FIELD_NUMBER = 9;
     private int givingGroupId_ = 0;
     /**
-     * <code>uint32 giving_group_id = 7;</code>
+     * <code>uint32 giving_group_id = 9;</code>
      * @return The givingGroupId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
       return givingGroupId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (givingGroupId_ != 0) {
-        output.writeUInt32(7, givingGroupId_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+        output.writeInt32(4, retcode_);
       }
       if (givingId_ != 0) {
-        output.writeUInt32(14, givingId_);
+        output.writeUInt32(8, givingId_);
+      }
+      if (givingGroupId_ != 0) {
+        output.writeUInt32(9, givingGroupId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (givingGroupId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, givingGroupId_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
+          .computeInt32Size(4, retcode_);
       }
       if (givingId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, givingId_);
+          .computeUInt32Size(8, givingId_);
+      }
+      if (givingGroupId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, givingGroupId_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 56: {
-                givingGroupId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 80: {
+              case 32: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 112: {
+              } // case 32
+              case 64: {
                 givingId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 64
+              case 72: {
+                givingGroupId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
 
       private int givingId_ ;
       /**
-       * <code>uint32 giving_id = 14;</code>
+       * <code>uint32 giving_id = 8;</code>
        * @return The givingId.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
         return givingId_;
       }
       /**
-       * <code>uint32 giving_id = 14;</code>
+       * <code>uint32 giving_id = 8;</code>
        * @param value The givingId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 giving_id = 14;</code>
+       * <code>uint32 giving_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearGivingId() {
@@ -498,7 +498,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
 
       private int givingGroupId_ ;
       /**
-       * <code>uint32 giving_group_id = 7;</code>
+       * <code>uint32 giving_group_id = 9;</code>
        * @return The givingGroupId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
         return givingGroupId_;
       }
       /**
-       * <code>uint32 giving_group_id = 7;</code>
+       * <code>uint32 giving_group_id = 9;</code>
        * @param value The givingGroupId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 giving_group_id = 7;</code>
+       * <code>uint32 giving_group_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearGivingGroupId() {
@@ -530,7 +530,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -626,8 +626,8 @@ public final class ItemGivingRspOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023ItemGivingRsp.proto\"L\n\rItemGivingRsp\022\021" +
-      "\n\tgiving_id\030\016 \001(\r\022\027\n\017giving_group_id\030\007 \001" +
-      "(\r\022\017\n\007retcode\030\n \001(\005B\033\n\031emu.grasscutter.n" +
+      "\n\tgiving_id\030\010 \001(\r\022\027\n\017giving_group_id\030\t \001" +
+      "(\r\022\017\n\007retcode\030\004 \001(\005B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

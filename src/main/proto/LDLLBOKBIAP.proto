@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "IBBBCHHJLOA.proto";
 
 message LDLLBOKBIAP {
-  IBBBCHHJLOA FHPGHEEEFOK = 21;
+  IBBBCHHJLOA FHPGHEEEFOK = 20000;
 }

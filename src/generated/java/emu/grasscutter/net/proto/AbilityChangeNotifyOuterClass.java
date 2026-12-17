@@ -31,22 +31,22 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilityControlBlock ability_control_block = 11;</code>
+     * <code>.AbilityControlBlock ability_control_block = 14;</code>
      * @return Whether the abilityControlBlock field is set.
      */
     boolean hasAbilityControlBlock();
     /**
-     * <code>.AbilityControlBlock ability_control_block = 11;</code>
+     * <code>.AbilityControlBlock ability_control_block = 14;</code>
      * @return The abilityControlBlock.
      */
     emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock getAbilityControlBlock();
     /**
-     * <code>.AbilityControlBlock ability_control_block = 11;</code>
+     * <code>.AbilityControlBlock ability_control_block = 14;</code>
      */
     emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder();
 
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -94,10 +94,10 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int ABILITY_CONTROL_BLOCK_FIELD_NUMBER = 11;
+    public static final int ABILITY_CONTROL_BLOCK_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock abilityControlBlock_;
     /**
-     * <code>.AbilityControlBlock ability_control_block = 11;</code>
+     * <code>.AbilityControlBlock ability_control_block = 14;</code>
      * @return Whether the abilityControlBlock field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AbilityControlBlock ability_control_block = 11;</code>
+     * <code>.AbilityControlBlock ability_control_block = 14;</code>
      * @return The abilityControlBlock.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
       return abilityControlBlock_ == null ? emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.getDefaultInstance() : abilityControlBlock_;
     }
     /**
-     * <code>.AbilityControlBlock ability_control_block = 11;</code>
+     * <code>.AbilityControlBlock ability_control_block = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder() {
       return abilityControlBlock_ == null ? emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.getDefaultInstance() : abilityControlBlock_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(3, entityId_);
+        output.writeUInt32(10, entityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getAbilityControlBlock());
+        output.writeMessage(14, getAbilityControlBlock());
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, entityId_);
+          .computeUInt32Size(10, entityId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getAbilityControlBlock());
+          .computeMessageSize(14, getAbilityControlBlock());
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 80: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 90: {
+              } // case 80
+              case 114: {
                 input.readMessage(
                     internalGetAbilityControlBlockFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder> abilityControlBlockBuilder_;
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        * @return Whether the abilityControlBlock field is set.
        */
       public boolean hasAbilityControlBlock() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        * @return The abilityControlBlock.
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock getAbilityControlBlock() {
@@ -493,7 +493,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        */
       public Builder setAbilityControlBlock(emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock value) {
         if (abilityControlBlockBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        */
       public Builder setAbilityControlBlock(
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        */
       public Builder mergeAbilityControlBlock(emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock value) {
         if (abilityControlBlockBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        */
       public Builder clearAbilityControlBlock() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder getAbilityControlBlockBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         return internalGetAbilityControlBlockFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder() {
         if (abilityControlBlockBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 11;</code>
+       * <code>.AbilityControlBlock ability_control_block = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder> 
@@ -592,7 +592,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -689,8 +689,8 @@ public final class AbilityChangeNotifyOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031AbilityChangeNotify.proto\032\031AbilityCont" +
       "rolBlock.proto\"]\n\023AbilityChangeNotify\0223\n" +
-      "\025ability_control_block\030\013 \001(\0132\024.AbilityCo" +
-      "ntrolBlock\022\021\n\tentity_id\030\003 \001(\rB\033\n\031emu.gra" +
+      "\025ability_control_block\030\016 \001(\0132\024.AbilityCo" +
+      "ntrolBlock\022\021\n\tentity_id\030\n \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,19 +31,19 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CMNDIKJCLOH = 10;</code>
+     * <code>uint32 CMNDIKJCLOH = 20000;</code>
      * @return The cMNDIKJCLOH.
      */
     int getCMNDIKJCLOH();
 
     /**
-     * <code>uint32 rotation = 5;</code>
+     * <code>uint32 rotation = 20001;</code>
      * @return The rotation.
      */
     int getRotation();
 
     /**
-     * <code>uint32 JLAIKBAJKAG = 8;</code>
+     * <code>uint32 JLAIKBAJKAG = 20002;</code>
      * @return The jLAIKBAJKAG.
      */
     int getJLAIKBAJKAG();
@@ -90,10 +90,10 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.INJNJCALJGDOuterClass.INJNJCALJGD.class, emu.grasscutter.net.proto.INJNJCALJGDOuterClass.INJNJCALJGD.Builder.class);
     }
 
-    public static final int CMNDIKJCLOH_FIELD_NUMBER = 10;
+    public static final int CMNDIKJCLOH_FIELD_NUMBER = 20000;
     private int cMNDIKJCLOH_ = 0;
     /**
-     * <code>uint32 CMNDIKJCLOH = 10;</code>
+     * <code>uint32 CMNDIKJCLOH = 20000;</code>
      * @return The cMNDIKJCLOH.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
       return cMNDIKJCLOH_;
     }
 
-    public static final int ROTATION_FIELD_NUMBER = 5;
+    public static final int ROTATION_FIELD_NUMBER = 20001;
     private int rotation_ = 0;
     /**
-     * <code>uint32 rotation = 5;</code>
+     * <code>uint32 rotation = 20001;</code>
      * @return The rotation.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
       return rotation_;
     }
 
-    public static final int JLAIKBAJKAG_FIELD_NUMBER = 8;
+    public static final int JLAIKBAJKAG_FIELD_NUMBER = 20002;
     private int jLAIKBAJKAG_ = 0;
     /**
-     * <code>uint32 JLAIKBAJKAG = 8;</code>
+     * <code>uint32 JLAIKBAJKAG = 20002;</code>
      * @return The jLAIKBAJKAG.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (cMNDIKJCLOH_ != 0) {
+        output.writeUInt32(20000, cMNDIKJCLOH_);
+      }
       if (rotation_ != 0) {
-        output.writeUInt32(5, rotation_);
+        output.writeUInt32(20001, rotation_);
       }
       if (jLAIKBAJKAG_ != 0) {
-        output.writeUInt32(8, jLAIKBAJKAG_);
-      }
-      if (cMNDIKJCLOH_ != 0) {
-        output.writeUInt32(10, cMNDIKJCLOH_);
+        output.writeUInt32(20002, jLAIKBAJKAG_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cMNDIKJCLOH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, cMNDIKJCLOH_);
+      }
       if (rotation_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, rotation_);
+          .computeUInt32Size(20001, rotation_);
       }
       if (jLAIKBAJKAG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, jLAIKBAJKAG_);
-      }
-      if (cMNDIKJCLOH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, cMNDIKJCLOH_);
+          .computeUInt32Size(20002, jLAIKBAJKAG_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
-                rotation_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 64: {
-                jLAIKBAJKAG_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 80: {
+              case 160000: {
                 cMNDIKJCLOH_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 160000
+              case 160008: {
+                rotation_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                jLAIKBAJKAG_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cMNDIKJCLOH_ ;
       /**
-       * <code>uint32 CMNDIKJCLOH = 10;</code>
+       * <code>uint32 CMNDIKJCLOH = 20000;</code>
        * @return The cMNDIKJCLOH.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
         return cMNDIKJCLOH_;
       }
       /**
-       * <code>uint32 CMNDIKJCLOH = 10;</code>
+       * <code>uint32 CMNDIKJCLOH = 20000;</code>
        * @param value The cMNDIKJCLOH to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CMNDIKJCLOH = 10;</code>
+       * <code>uint32 CMNDIKJCLOH = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearCMNDIKJCLOH() {
@@ -498,7 +498,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int rotation_ ;
       /**
-       * <code>uint32 rotation = 5;</code>
+       * <code>uint32 rotation = 20001;</code>
        * @return The rotation.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
         return rotation_;
       }
       /**
-       * <code>uint32 rotation = 5;</code>
+       * <code>uint32 rotation = 20001;</code>
        * @param value The rotation to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 rotation = 5;</code>
+       * <code>uint32 rotation = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearRotation() {
@@ -530,7 +530,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int jLAIKBAJKAG_ ;
       /**
-       * <code>uint32 JLAIKBAJKAG = 8;</code>
+       * <code>uint32 JLAIKBAJKAG = 20002;</code>
        * @return The jLAIKBAJKAG.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
         return jLAIKBAJKAG_;
       }
       /**
-       * <code>uint32 JLAIKBAJKAG = 8;</code>
+       * <code>uint32 JLAIKBAJKAG = 20002;</code>
        * @param value The jLAIKBAJKAG to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 JLAIKBAJKAG = 8;</code>
+       * <code>uint32 JLAIKBAJKAG = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearJLAIKBAJKAG() {
@@ -625,10 +625,10 @@ public final class INJNJCALJGDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021INJNJCALJGD.proto\"I\n\013INJNJCALJGD\022\023\n\013CM" +
-      "NDIKJCLOH\030\n \001(\r\022\020\n\010rotation\030\005 \001(\r\022\023\n\013JLA" +
-      "IKBAJKAG\030\010 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\021INJNJCALJGD.proto\"O\n\013INJNJCALJGD\022\025\n\013CM" +
+      "NDIKJCLOH\030\240\234\001 \001(\r\022\022\n\010rotation\030\241\234\001 \001(\r\022\025\n" +
+      "\013JLAIKBAJKAG\030\242\234\001 \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

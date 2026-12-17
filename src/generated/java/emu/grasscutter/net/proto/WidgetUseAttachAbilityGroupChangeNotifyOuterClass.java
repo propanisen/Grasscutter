@@ -31,13 +31,13 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 material_id = 5;</code>
+     * <code>uint32 material_id = 12;</code>
      * @return The materialId.
      */
     int getMaterialId();
 
     /**
-     * <code>bool is_attach = 14;</code>
+     * <code>bool is_attach = 10;</code>
      * @return The isAttach.
      */
     boolean getIsAttach();
@@ -84,10 +84,10 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
               emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify.class, emu.grasscutter.net.proto.WidgetUseAttachAbilityGroupChangeNotifyOuterClass.WidgetUseAttachAbilityGroupChangeNotify.Builder.class);
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 5;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 12;
     private int materialId_ = 0;
     /**
-     * <code>uint32 material_id = 5;</code>
+     * <code>uint32 material_id = 12;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
       return materialId_;
     }
 
-    public static final int IS_ATTACH_FIELD_NUMBER = 14;
+    public static final int IS_ATTACH_FIELD_NUMBER = 10;
     private boolean isAttach_ = false;
     /**
-     * <code>bool is_attach = 14;</code>
+     * <code>bool is_attach = 10;</code>
      * @return The isAttach.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (materialId_ != 0) {
-        output.writeUInt32(5, materialId_);
-      }
       if (isAttach_ != false) {
-        output.writeBool(14, isAttach_);
+        output.writeBool(10, isAttach_);
+      }
+      if (materialId_ != 0) {
+        output.writeUInt32(12, materialId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (materialId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, materialId_);
-      }
       if (isAttach_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isAttach_);
+          .computeBoolSize(10, isAttach_);
+      }
+      if (materialId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, materialId_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
               case 0:
                 done = true;
                 break;
-              case 40: {
-                materialId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
-              case 112: {
+              case 80: {
                 isAttach_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 80
+              case 96: {
+                materialId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 5;</code>
+       * <code>uint32 material_id = 12;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 5;</code>
+       * <code>uint32 material_id = 12;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
         return this;
       }
       /**
-       * <code>uint32 material_id = 5;</code>
+       * <code>uint32 material_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -459,7 +459,7 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
 
       private boolean isAttach_ ;
       /**
-       * <code>bool is_attach = 14;</code>
+       * <code>bool is_attach = 10;</code>
        * @return The isAttach.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
         return isAttach_;
       }
       /**
-       * <code>bool is_attach = 14;</code>
+       * <code>bool is_attach = 10;</code>
        * @param value The isAttach to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
         return this;
       }
       /**
-       * <code>bool is_attach = 14;</code>
+       * <code>bool is_attach = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAttach() {
@@ -556,8 +556,8 @@ public final class WidgetUseAttachAbilityGroupChangeNotifyOuterClass extends com
     java.lang.String[] descriptorData = {
       "\n-WidgetUseAttachAbilityGroupChangeNotif" +
       "y.proto\"Q\n\'WidgetUseAttachAbilityGroupCh" +
-      "angeNotify\022\023\n\013material_id\030\005 \001(\r\022\021\n\tis_at" +
-      "tach\030\016 \001(\010B\033\n\031emu.grasscutter.net.protob" +
+      "angeNotify\022\023\n\013material_id\030\014 \001(\r\022\021\n\tis_at" +
+      "tach\030\n \001(\010B\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

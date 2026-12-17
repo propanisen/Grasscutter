@@ -31,19 +31,19 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 dungeon_guid = 1;</code>
+     * <code>uint64 dungeon_guid = 20000;</code>
      * @return The dungeonGuid.
      */
     long getDungeonGuid();
 
     /**
-     * <code>uint32 version = 2;</code>
+     * <code>uint32 version = 20001;</code>
      * @return The version.
      */
     int getVersion();
 
     /**
-     * <code>bool IMBBILEBPBJ = 3;</code>
+     * <code>bool IMBBILEBPBJ = 20002;</code>
      * @return The iMBBILEBPBJ.
      */
     boolean getIMBBILEBPBJ();
@@ -90,10 +90,10 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.class, emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.Builder.class);
     }
 
-    public static final int DUNGEON_GUID_FIELD_NUMBER = 1;
+    public static final int DUNGEON_GUID_FIELD_NUMBER = 20000;
     private long dungeonGuid_ = 0L;
     /**
-     * <code>uint64 dungeon_guid = 1;</code>
+     * <code>uint64 dungeon_guid = 20000;</code>
      * @return The dungeonGuid.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
       return dungeonGuid_;
     }
 
-    public static final int VERSION_FIELD_NUMBER = 2;
+    public static final int VERSION_FIELD_NUMBER = 20001;
     private int version_ = 0;
     /**
-     * <code>uint32 version = 2;</code>
+     * <code>uint32 version = 20001;</code>
      * @return The version.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
       return version_;
     }
 
-    public static final int IMBBILEBPBJ_FIELD_NUMBER = 3;
+    public static final int IMBBILEBPBJ_FIELD_NUMBER = 20002;
     private boolean iMBBILEBPBJ_ = false;
     /**
-     * <code>bool IMBBILEBPBJ = 3;</code>
+     * <code>bool IMBBILEBPBJ = 20002;</code>
      * @return The iMBBILEBPBJ.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (dungeonGuid_ != 0L) {
-        output.writeUInt64(1, dungeonGuid_);
+        output.writeUInt64(20000, dungeonGuid_);
       }
       if (version_ != 0) {
-        output.writeUInt32(2, version_);
+        output.writeUInt32(20001, version_);
       }
       if (iMBBILEBPBJ_ != false) {
-        output.writeBool(3, iMBBILEBPBJ_);
+        output.writeBool(20002, iMBBILEBPBJ_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (dungeonGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, dungeonGuid_);
+          .computeUInt64Size(20000, dungeonGuid_);
       }
       if (version_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, version_);
+          .computeUInt32Size(20001, version_);
       }
       if (iMBBILEBPBJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, iMBBILEBPBJ_);
+          .computeBoolSize(20002, iMBBILEBPBJ_);
       }
       return size;
     }
@@ -434,21 +434,21 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 dungeonGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
+              } // case 160000
+              case 160008: {
                 version_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 24: {
+              } // case 160008
+              case 160016: {
                 iMBBILEBPBJ_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
 
       private long dungeonGuid_ ;
       /**
-       * <code>uint64 dungeon_guid = 1;</code>
+       * <code>uint64 dungeon_guid = 20000;</code>
        * @return The dungeonGuid.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
         return dungeonGuid_;
       }
       /**
-       * <code>uint64 dungeon_guid = 1;</code>
+       * <code>uint64 dungeon_guid = 20000;</code>
        * @param value The dungeonGuid to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 dungeon_guid = 1;</code>
+       * <code>uint64 dungeon_guid = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonGuid() {
@@ -500,7 +500,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int version_ ;
       /**
-       * <code>uint32 version = 2;</code>
+       * <code>uint32 version = 20001;</code>
        * @return The version.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
         return version_;
       }
       /**
-       * <code>uint32 version = 2;</code>
+       * <code>uint32 version = 20001;</code>
        * @param value The version to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 version = 2;</code>
+       * <code>uint32 version = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearVersion() {
@@ -532,7 +532,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean iMBBILEBPBJ_ ;
       /**
-       * <code>bool IMBBILEBPBJ = 3;</code>
+       * <code>bool IMBBILEBPBJ = 20002;</code>
        * @return The iMBBILEBPBJ.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
         return iMBBILEBPBJ_;
       }
       /**
-       * <code>bool IMBBILEBPBJ = 3;</code>
+       * <code>bool IMBBILEBPBJ = 20002;</code>
        * @param value The iMBBILEBPBJ to set.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool IMBBILEBPBJ = 3;</code>
+       * <code>bool IMBBILEBPBJ = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIMBBILEBPBJ() {
@@ -627,10 +627,10 @@ public final class BCFNIJFCBJKOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BCFNIJFCBJK.proto\"I\n\013BCFNIJFCBJK\022\024\n\014du" +
-      "ngeon_guid\030\001 \001(\004\022\017\n\007version\030\002 \001(\r\022\023\n\013IMB" +
-      "BILEBPBJ\030\003 \001(\010B\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\021BCFNIJFCBJK.proto\"O\n\013BCFNIJFCBJK\022\026\n\014du" +
+      "ngeon_guid\030\240\234\001 \001(\004\022\021\n\007version\030\241\234\001 \001(\r\022\025\n" +
+      "\013IMBBILEBPBJ\030\242\234\001 \001(\010B\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

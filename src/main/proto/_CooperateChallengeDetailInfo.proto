@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _CooperateChallengeDetailInfo {
-  uint32 difficulty_id = 7;
-  bool LBCGNOOJDIC = 2;
-  bool MNGLBAEBKDA = 11;
+  uint32 difficulty_id = 1;
+  bool LBCGNOOJDIC = 7;
+  bool MNGLBAEBKDA = 9;
 }

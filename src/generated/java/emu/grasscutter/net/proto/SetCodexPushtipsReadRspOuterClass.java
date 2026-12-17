@@ -31,19 +31,19 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 type_id = 3;</code>
+     * <code>uint32 type_id = 12;</code>
      * @return The typeId.
      */
     int getTypeId();
 
     /**
-     * <code>uint32 codex_id = 1;</code>
+     * <code>uint32 codex_id = 10;</code>
      * @return The codexId.
      */
     int getCodexId();
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -90,10 +90,10 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.SetCodexPushtipsReadRspOuterClass.SetCodexPushtipsReadRsp.class, emu.grasscutter.net.proto.SetCodexPushtipsReadRspOuterClass.SetCodexPushtipsReadRsp.Builder.class);
     }
 
-    public static final int TYPE_ID_FIELD_NUMBER = 3;
+    public static final int TYPE_ID_FIELD_NUMBER = 12;
     private int typeId_ = 0;
     /**
-     * <code>uint32 type_id = 3;</code>
+     * <code>uint32 type_id = 12;</code>
      * @return The typeId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
       return typeId_;
     }
 
-    public static final int CODEX_ID_FIELD_NUMBER = 1;
+    public static final int CODEX_ID_FIELD_NUMBER = 10;
     private int codexId_ = 0;
     /**
-     * <code>uint32 codex_id = 1;</code>
+     * <code>uint32 codex_id = 10;</code>
      * @return The codexId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
       return codexId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
+      }
       if (codexId_ != 0) {
-        output.writeUInt32(1, codexId_);
+        output.writeUInt32(10, codexId_);
       }
       if (typeId_ != 0) {
-        output.writeUInt32(3, typeId_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
+        output.writeUInt32(12, typeId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
+      }
       if (codexId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, codexId_);
+          .computeUInt32Size(10, codexId_);
       }
       if (typeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, typeId_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
+          .computeUInt32Size(12, typeId_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 8: {
-                codexId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 24: {
-                typeId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 64: {
+              case 48: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
+              } // case 48
+              case 80: {
+                codexId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 96: {
+                typeId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
 
       private int typeId_ ;
       /**
-       * <code>uint32 type_id = 3;</code>
+       * <code>uint32 type_id = 12;</code>
        * @return The typeId.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
         return typeId_;
       }
       /**
-       * <code>uint32 type_id = 3;</code>
+       * <code>uint32 type_id = 12;</code>
        * @param value The typeId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 type_id = 3;</code>
+       * <code>uint32 type_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearTypeId() {
@@ -498,7 +498,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
 
       private int codexId_ ;
       /**
-       * <code>uint32 codex_id = 1;</code>
+       * <code>uint32 codex_id = 10;</code>
        * @return The codexId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
         return codexId_;
       }
       /**
-       * <code>uint32 codex_id = 1;</code>
+       * <code>uint32 codex_id = 10;</code>
        * @param value The codexId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 codex_id = 1;</code>
+       * <code>uint32 codex_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCodexId() {
@@ -530,7 +530,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -626,8 +626,8 @@ public final class SetCodexPushtipsReadRspOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035SetCodexPushtipsReadRsp.proto\"M\n\027SetCo" +
-      "dexPushtipsReadRsp\022\017\n\007type_id\030\003 \001(\r\022\020\n\010c" +
-      "odex_id\030\001 \001(\r\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.gr" +
+      "dexPushtipsReadRsp\022\017\n\007type_id\030\014 \001(\r\022\020\n\010c" +
+      "odex_id\030\n \001(\r\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -11,16 +11,16 @@ import "_UgcLanV5CardRecord.proto";
 import "_UgcShortVideoRecord.proto";
 
 message SaveUgcReq {
-  UgcType ugc_type = 14;
-  uint32 schedule_id = 1;
-  KLALGJNDAFD HMODKDEMFDE = 11;
+  UgcType ugc_type = 8;
+  uint32 schedule_id = 7;
+  KLALGJNDAFD HMODKDEMFDE = 2;
   oneof record {
-    UgcMusicRecord music_record = 5;
-    _UgcLanV5CardRecord lan_v_5_card_record = 9;
-    _UgcShortVideoRecord short_video_record = 10;
+    UgcMusicRecord music_record = 10;
+    _UgcLanV5CardRecord lan_v_5_card_record = 6;
+    _UgcShortVideoRecord short_video_record = 13;
   }
   oneof brief {
-    UgcMusicBriefInfo music_brief_info = 1740;
-    _UgcLanV5CardBriefInfo lan_v_5_card_brief_info = 2034;
+    UgcMusicBriefInfo music_brief_info = 1668;
+    _UgcLanV5CardBriefInfo lan_v_5_card_brief_info = 1072;
   }
 }

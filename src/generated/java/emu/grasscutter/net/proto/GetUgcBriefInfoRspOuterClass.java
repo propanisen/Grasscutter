@@ -31,40 +31,40 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>.UgcType ugc_type = 12;</code>
+     * <code>.UgcType ugc_type = 6;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     int getUgcTypeValue();
     /**
-     * <code>.UgcType ugc_type = 12;</code>
+     * <code>.UgcType ugc_type = 6;</code>
      * @return The ugcType.
      */
     emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType();
 
     /**
-     * <code>uint64 ugc_guid = 13;</code>
+     * <code>uint64 ugc_guid = 2;</code>
      * @return The ugcGuid.
      */
     long getUgcGuid();
 
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
      * @return Whether the musicBriefInfo field is set.
      */
     boolean hasMusicBriefInfo();
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
      * @return The musicBriefInfo.
      */
     emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getMusicBriefInfo();
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
      */
     emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getMusicBriefInfoOrBuilder();
 
@@ -119,7 +119,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
     public enum BriefCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      MUSIC_BRIEF_INFO(4),
+      MUSIC_BRIEF_INFO(15),
       BRIEF_NOT_SET(0);
       private final int value;
       private BriefCase(int value) {
@@ -137,7 +137,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
 
       public static BriefCase forNumber(int value) {
         switch (value) {
-          case 4: return MUSIC_BRIEF_INFO;
+          case 15: return MUSIC_BRIEF_INFO;
           case 0: return BRIEF_NOT_SET;
           default: return null;
         }
@@ -153,10 +153,10 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
           briefCase_);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 14;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -164,17 +164,17 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
       return retcode_;
     }
 
-    public static final int UGC_TYPE_FIELD_NUMBER = 12;
+    public static final int UGC_TYPE_FIELD_NUMBER = 6;
     private int ugcType_ = 0;
     /**
-     * <code>.UgcType ugc_type = 12;</code>
+     * <code>.UgcType ugc_type = 6;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     @java.lang.Override public int getUgcTypeValue() {
       return ugcType_;
     }
     /**
-     * <code>.UgcType ugc_type = 12;</code>
+     * <code>.UgcType ugc_type = 6;</code>
      * @return The ugcType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType() {
@@ -182,10 +182,10 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
     }
 
-    public static final int UGC_GUID_FIELD_NUMBER = 13;
+    public static final int UGC_GUID_FIELD_NUMBER = 2;
     private long ugcGuid_ = 0L;
     /**
-     * <code>uint64 ugc_guid = 13;</code>
+     * <code>uint64 ugc_guid = 2;</code>
      * @return The ugcGuid.
      */
     @java.lang.Override
@@ -193,32 +193,32 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
       return ugcGuid_;
     }
 
-    public static final int MUSIC_BRIEF_INFO_FIELD_NUMBER = 4;
+    public static final int MUSIC_BRIEF_INFO_FIELD_NUMBER = 15;
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
      * @return Whether the musicBriefInfo field is set.
      */
     @java.lang.Override
     public boolean hasMusicBriefInfo() {
-      return briefCase_ == 4;
+      return briefCase_ == 15;
     }
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
      * @return The musicBriefInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getMusicBriefInfo() {
-      if (briefCase_ == 4) {
+      if (briefCase_ == 15) {
          return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
       }
       return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
     }
     /**
-     * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+     * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getMusicBriefInfoOrBuilder() {
-      if (briefCase_ == 4) {
+      if (briefCase_ == 15) {
          return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
       }
       return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
@@ -238,37 +238,37 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (briefCase_ == 4) {
-        output.writeMessage(4, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
+      if (ugcGuid_ != 0L) {
+        output.writeUInt64(2, ugcGuid_);
       }
       if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
-        output.writeEnum(12, ugcType_);
+        output.writeEnum(6, ugcType_);
       }
-      if (ugcGuid_ != 0L) {
-        output.writeUInt64(13, ugcGuid_);
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
+      }
+      if (briefCase_ == 15) {
+        output.writeMessage(15, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (briefCase_ == 4) {
+      if (ugcGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
+          .computeUInt64Size(2, ugcGuid_);
       }
       if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(12, ugcType_);
+          .computeEnumSize(6, ugcType_);
       }
-      if (ugcGuid_ != 0L) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, ugcGuid_);
+          .computeInt32Size(14, retcode_);
+      }
+      if (briefCase_ == 15) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_);
       }
       return size;
     }
@@ -301,7 +301,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
           != other.getUgcGuid()) return false;
       if (!getBriefCase().equals(other.getBriefCase())) return false;
       switch (briefCase_) {
-        case 4:
+        case 15:
           if (!getMusicBriefInfo()
               .equals(other.getMusicBriefInfo())) return false;
           break;
@@ -327,7 +327,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getUgcGuid());
       switch (briefCase_) {
-        case 4:
+        case 15:
           hash = (37 * hash) + MUSIC_BRIEF_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getMusicBriefInfo().hashCode();
           break;
@@ -521,7 +521,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
       private void buildPartialOneofs(emu.grasscutter.net.proto.GetUgcBriefInfoRspOuterClass.GetUgcBriefInfoRsp result) {
         result.briefCase_ = briefCase_;
         result.brief_ = this.brief_;
-        if (briefCase_ == 4 &&
+        if (briefCase_ == 15 &&
             musicBriefInfoBuilder_ != null) {
           result.brief_ = musicBriefInfoBuilder_.build();
         }
@@ -581,28 +581,28 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 34: {
-                input.readMessage(
-                    internalGetMusicBriefInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                briefCase_ = 4;
-                break;
-              } // case 34
-              case 40: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
-              case 96: {
-                ugcType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 104: {
+              case 16: {
                 ugcGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 16
+              case 48: {
+                ugcType_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 112
+              case 122: {
+                input.readMessage(
+                    internalGetMusicBriefInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                briefCase_ = 15;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -637,7 +637,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 14;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -645,7 +645,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 14;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -657,7 +657,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -669,14 +669,14 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
 
       private int ugcType_ = 0;
       /**
-       * <code>.UgcType ugc_type = 12;</code>
+       * <code>.UgcType ugc_type = 6;</code>
        * @return The enum numeric value on the wire for ugcType.
        */
       @java.lang.Override public int getUgcTypeValue() {
         return ugcType_;
       }
       /**
-       * <code>.UgcType ugc_type = 12;</code>
+       * <code>.UgcType ugc_type = 6;</code>
        * @param value The enum numeric value on the wire for ugcType to set.
        * @return This builder for chaining.
        */
@@ -687,7 +687,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 12;</code>
+       * <code>.UgcType ugc_type = 6;</code>
        * @return The ugcType.
        */
       @java.lang.Override
@@ -696,7 +696,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.UgcType ugc_type = 12;</code>
+       * <code>.UgcType ugc_type = 6;</code>
        * @param value The ugcType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -709,7 +709,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 12;</code>
+       * <code>.UgcType ugc_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcType() {
@@ -721,7 +721,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
 
       private long ugcGuid_ ;
       /**
-       * <code>uint64 ugc_guid = 13;</code>
+       * <code>uint64 ugc_guid = 2;</code>
        * @return The ugcGuid.
        */
       @java.lang.Override
@@ -729,7 +729,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return ugcGuid_;
       }
       /**
-       * <code>uint64 ugc_guid = 13;</code>
+       * <code>uint64 ugc_guid = 2;</code>
        * @param value The ugcGuid to set.
        * @return This builder for chaining.
        */
@@ -741,7 +741,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint64 ugc_guid = 13;</code>
+       * <code>uint64 ugc_guid = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcGuid() {
@@ -754,33 +754,33 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> musicBriefInfoBuilder_;
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        * @return Whether the musicBriefInfo field is set.
        */
       @java.lang.Override
       public boolean hasMusicBriefInfo() {
-        return briefCase_ == 4;
+        return briefCase_ == 15;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        * @return The musicBriefInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getMusicBriefInfo() {
         if (musicBriefInfoBuilder_ == null) {
-          if (briefCase_ == 4) {
+          if (briefCase_ == 15) {
             return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
           }
           return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
         } else {
-          if (briefCase_ == 4) {
+          if (briefCase_ == 15) {
             return musicBriefInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        */
       public Builder setMusicBriefInfo(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
         if (musicBriefInfoBuilder_ == null) {
@@ -790,11 +790,11 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         } else {
           musicBriefInfoBuilder_.setMessage(value);
         }
-        briefCase_ = 4;
+        briefCase_ = 15;
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        */
       public Builder setMusicBriefInfo(
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
@@ -804,15 +804,15 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         } else {
           musicBriefInfoBuilder_.setMessage(builderForValue.build());
         }
-        briefCase_ = 4;
+        briefCase_ = 15;
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        */
       public Builder mergeMusicBriefInfo(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
         if (musicBriefInfoBuilder_ == null) {
-          if (briefCase_ == 4 &&
+          if (briefCase_ == 15 &&
               brief_ != emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance()) {
             brief_ = emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.newBuilder((emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_)
                 .mergeFrom(value).buildPartial();
@@ -821,27 +821,27 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
           }
           onChanged();
         } else {
-          if (briefCase_ == 4) {
+          if (briefCase_ == 15) {
             musicBriefInfoBuilder_.mergeFrom(value);
           } else {
             musicBriefInfoBuilder_.setMessage(value);
           }
         }
-        briefCase_ = 4;
+        briefCase_ = 15;
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        */
       public Builder clearMusicBriefInfo() {
         if (musicBriefInfoBuilder_ == null) {
-          if (briefCase_ == 4) {
+          if (briefCase_ == 15) {
             briefCase_ = 0;
             brief_ = null;
             onChanged();
           }
         } else {
-          if (briefCase_ == 4) {
+          if (briefCase_ == 15) {
             briefCase_ = 0;
             brief_ = null;
           }
@@ -850,33 +850,33 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder getMusicBriefInfoBuilder() {
         return internalGetMusicBriefInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getMusicBriefInfoOrBuilder() {
-        if ((briefCase_ == 4) && (musicBriefInfoBuilder_ != null)) {
+        if ((briefCase_ == 15) && (musicBriefInfoBuilder_ != null)) {
           return musicBriefInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (briefCase_ == 4) {
+          if (briefCase_ == 15) {
             return (emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo) brief_;
           }
           return emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>.UgcMusicBriefInfo music_brief_info = 4;</code>
+       * <code>.UgcMusicBriefInfo music_brief_info = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
           internalGetMusicBriefInfoFieldBuilder() {
         if (musicBriefInfoBuilder_ == null) {
-          if (!(briefCase_ == 4)) {
+          if (!(briefCase_ == 15)) {
             brief_ = emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance();
           }
           musicBriefInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -886,7 +886,7 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
                   isClean());
           brief_ = null;
         }
-        briefCase_ = 4;
+        briefCase_ = 15;
         onChanged();
         return musicBriefInfoBuilder_;
       }
@@ -958,9 +958,9 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030GetUgcBriefInfoRsp.proto\032\027UgcMusicBrie" +
       "fInfo.proto\032\rUgcType.proto\"\214\001\n\022GetUgcBri" +
-      "efInfoRsp\022\017\n\007retcode\030\005 \001(\005\022\032\n\010ugc_type\030\014" +
-      " \001(\0162\010.UgcType\022\020\n\010ugc_guid\030\r \001(\004\022.\n\020musi" +
-      "c_brief_info\030\004 \001(\0132\022.UgcMusicBriefInfoH\000" +
+      "efInfoRsp\022\017\n\007retcode\030\016 \001(\005\022\032\n\010ugc_type\030\006" +
+      " \001(\0162\010.UgcType\022\020\n\010ugc_guid\030\002 \001(\004\022.\n\020musi" +
+      "c_brief_info\030\017 \001(\0132\022.UgcMusicBriefInfoH\000" +
       "B\007\n\005briefB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };

@@ -42,7 +42,7 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>uint32 item_num = 12;</code>
+     * <code>uint32 item_num = 3;</code>
      * @return The itemNum.
      */
     int getItemNum();
@@ -114,10 +114,10 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int ITEM_NUM_FIELD_NUMBER = 12;
+    public static final int ITEM_NUM_FIELD_NUMBER = 3;
     private int itemNum_ = 0;
     /**
-     * <code>uint32 item_num = 12;</code>
+     * <code>uint32 item_num = 3;</code>
      * @return The itemNum.
      */
     @java.lang.Override
@@ -151,7 +151,7 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (itemNum_ != 0) {
-        output.writeUInt32(12, itemNum_);
+        output.writeUInt32(3, itemNum_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(14, levelId_);
@@ -165,7 +165,7 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
       int size = 0;
       if (itemNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, itemNum_);
+          .computeUInt32Size(3, itemNum_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -444,11 +444,11 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 24: {
                 itemNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 24
               case 112: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -530,7 +530,7 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
 
       private int itemNum_ ;
       /**
-       * <code>uint32 item_num = 12;</code>
+       * <code>uint32 item_num = 3;</code>
        * @return The itemNum.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
         return itemNum_;
       }
       /**
-       * <code>uint32 item_num = 12;</code>
+       * <code>uint32 item_num = 3;</code>
        * @param value The itemNum to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 item_num = 12;</code>
+       * <code>uint32 item_num = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemNum() {
@@ -660,7 +660,7 @@ public final class RankedMatchPuzzleSettleInfo extends com.google.protobuf.Gener
       "\n\"_RankedMatchPuzzleSettleInfo.proto\032\027Ga" +
       "lleryStopReason.proto\"f\n\034_RankedMatchPuz" +
       "zleSettleInfo\022\"\n\006reason\030\017 \001(\0162\022.GalleryS" +
-      "topReason\022\020\n\010item_num\030\014 \001(\r\022\020\n\010level_id\030" +
+      "topReason\022\020\n\010item_num\030\003 \001(\r\022\020\n\010level_id\030" +
       "\016 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };

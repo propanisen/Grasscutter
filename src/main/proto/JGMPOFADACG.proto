@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message JGMPOFADACG {
-  float value = 14;
-  uint32 type = 3;
+  float value = 20000;
+  uint32 type = 20001;
 }

@@ -31,11 +31,11 @@ public final class GLHICJGJDLPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     int getCOICCEMLBODCount();
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     boolean containsCOICCEMLBOD(
         int key);
@@ -46,12 +46,12 @@ public final class GLHICJGJDLPOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND>
     getCOICCEMLBOD();
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND>
     getCOICCEMLBODMap();
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND getCOICCEMLBODOrDefault(
@@ -59,17 +59,17 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND getCOICCEMLBODOrDefa
         /* nullable */
 emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue);
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND getCOICCEMLBODOrThrow(
         int key);
 
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     int getMIJCCHLCPBACount();
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     boolean containsMIJCCHLCPBA(
         int key);
@@ -80,12 +80,12 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue);
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP>
     getMIJCCHLCPBA();
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP>
     getMIJCCHLCPBAMap();
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP getMIJCCHLCPBAOrDefault(
@@ -93,7 +93,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP getMIJCCHLCPBAOrDefa
         /* nullable */
 emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue);
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP getMIJCCHLCPBAOrThrow(
         int key);
@@ -149,9 +149,9 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 4:
+        case 20000:
           return internalGetCOICCEMLBOD();
-        case 3:
+        case 20001:
           return internalGetMIJCCHLCPBA();
         default:
           throw new RuntimeException(
@@ -166,7 +166,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue);
               emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.class, emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.Builder.class);
     }
 
-    public static final int COICCEMLBOD_FIELD_NUMBER = 4;
+    public static final int COICCEMLBOD_FIELD_NUMBER = 20000;
     private static final class COICCEMLBODDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND> defaultEntry =
@@ -193,7 +193,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue);
       return internalGetCOICCEMLBOD().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     @java.lang.Override
     public boolean containsCOICCEMLBOD(
@@ -210,14 +210,14 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue);
       return getCOICCEMLBODMap();
     }
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND> getCOICCEMLBODMap() {
       return internalGetCOICCEMLBOD().getMap();
     }
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -231,7 +231,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+     * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND getCOICCEMLBODOrThrow(
@@ -245,7 +245,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
       return map.get(key);
     }
 
-    public static final int MIJCCHLCPBA_FIELD_NUMBER = 3;
+    public static final int MIJCCHLCPBA_FIELD_NUMBER = 20001;
     private static final class MIJCCHLCPBADefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP> defaultEntry =
@@ -272,7 +272,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
       return internalGetMIJCCHLCPBA().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     @java.lang.Override
     public boolean containsMIJCCHLCPBA(
@@ -289,14 +289,14 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
       return getMIJCCHLCPBAMap();
     }
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP> getMIJCCHLCPBAMap() {
       return internalGetMIJCCHLCPBA().getMap();
     }
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -310,7 +310,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+     * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP getMIJCCHLCPBAOrThrow(
@@ -369,15 +369,15 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetMIJCCHLCPBA(),
-          MIJCCHLCPBADefaultEntryHolder.defaultEntry,
-          3);
+          internalGetCOICCEMLBOD(),
+          COICCEMLBODDefaultEntryHolder.defaultEntry,
+          20000);
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetCOICCEMLBOD(),
-          COICCEMLBODDefaultEntryHolder.defaultEntry,
-          4);
+          internalGetMIJCCHLCPBA(),
+          MIJCCHLCPBADefaultEntryHolder.defaultEntry,
+          20001);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -390,16 +390,6 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, sectionId_);
       }
-      for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP> entry
-           : internalGetMIJCCHLCPBA().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP>
-        mIJCCHLCPBA__ = MIJCCHLCPBADefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, mIJCCHLCPBA__);
-      }
       for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND> entry
            : internalGetCOICCEMLBOD().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND>
@@ -408,7 +398,17 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(4, cOICCEMLBOD__);
+            .computeMessageSize(20000, cOICCEMLBOD__);
+      }
+      for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP> entry
+           : internalGetMIJCCHLCPBA().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP>
+        mIJCCHLCPBA__ = MIJCCHLCPBADefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(20001, mIJCCHLCPBA__);
       }
       return size;
     }
@@ -578,9 +578,9 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
+          case 20000:
             return internalGetCOICCEMLBOD();
-          case 3:
+          case 20001:
             return internalGetMIJCCHLCPBA();
           default:
             throw new RuntimeException(
@@ -591,9 +591,9 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
+          case 20000:
             return internalGetMutableCOICCEMLBOD();
-          case 3:
+          case 20001:
             return internalGetMutableMIJCCHLCPBA();
           default:
             throw new RuntimeException(
@@ -731,16 +731,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 16
-              case 26: {
-                com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP>
-                mIJCCHLCPBA__ = input.readMessage(
-                    MIJCCHLCPBADefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableMIJCCHLCPBA().ensureBuilderMap().put(
-                    mIJCCHLCPBA__.getKey(), mIJCCHLCPBA__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 34: {
+              case 160002: {
                 com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND>
                 cOICCEMLBOD__ = input.readMessage(
                     COICCEMLBODDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -748,7 +739,16 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
                     cOICCEMLBOD__.getKey(), cOICCEMLBOD__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 34
+              } // case 160002
+              case 160010: {
+                com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP>
+                mIJCCHLCPBA__ = input.readMessage(
+                    MIJCCHLCPBADefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableMIJCCHLCPBA().ensureBuilderMap().put(
+                    mIJCCHLCPBA__.getKey(), mIJCCHLCPBA__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -802,7 +802,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         return internalGetCOICCEMLBOD().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       @java.lang.Override
       public boolean containsCOICCEMLBOD(
@@ -819,14 +819,14 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         return getCOICCEMLBODMap();
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND> getCOICCEMLBODMap() {
         return internalGetCOICCEMLBOD().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -839,7 +839,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
         return map.containsKey(key) ? cOICCEMLBODConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND getCOICCEMLBODOrThrow(
@@ -857,7 +857,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       public Builder removeCOICCEMLBOD(
           int key) {
@@ -876,7 +876,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
         return internalGetMutableCOICCEMLBOD().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       public Builder putCOICCEMLBOD(
           int key,
@@ -889,7 +889,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       public Builder putAllCOICCEMLBOD(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND> values) {
@@ -903,7 +903,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 4;</code>
+       * <code>map&lt;uint32, .EPBLMMLPIND&gt; COICCEMLBOD = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND.Builder putCOICCEMLBODBuilderIfAbsent(
           int key) {
@@ -956,7 +956,7 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
         return internalGetMIJCCHLCPBA().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       @java.lang.Override
       public boolean containsMIJCCHLCPBA(
@@ -973,14 +973,14 @@ emu.grasscutter.net.proto.EPBLMMLPINDOuterClass.EPBLMMLPIND defaultValue) {
         return getMIJCCHLCPBAMap();
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP> getMIJCCHLCPBAMap() {
         return internalGetMIJCCHLCPBA().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -993,7 +993,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         return map.containsKey(key) ? mIJCCHLCPBAConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP getMIJCCHLCPBAOrThrow(
@@ -1011,7 +1011,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       public Builder removeMIJCCHLCPBA(
           int key) {
@@ -1030,7 +1030,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         return internalGetMutableMIJCCHLCPBA().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       public Builder putMIJCCHLCPBA(
           int key,
@@ -1043,7 +1043,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       public Builder putAllMIJCCHLCPBA(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP> values) {
@@ -1057,7 +1057,7 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 3;</code>
+       * <code>map&lt;uint32, .JAGCAMGLGDP&gt; MIJCCHLCPBA = 20001;</code>
        */
       public emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP.Builder putMIJCCHLCPBABuilderIfAbsent(
           int key) {
@@ -1214,15 +1214,15 @@ emu.grasscutter.net.proto.JAGCAMGLGDPOuterClass.JAGCAMGLGDP defaultValue) {
   static {
     java.lang.String[] descriptorData = {
       "\n\021GLHICJGJDLP.proto\032\021EPBLMMLPIND.proto\032\021" +
-      "JAGCAMGLGDP.proto\"\242\002\n\013GLHICJGJDLP\0222\n\013COI" +
-      "CCEMLBOD\030\004 \003(\0132\035.GLHICJGJDLP.COICCEMLBOD" +
-      "Entry\0222\n\013MIJCCHLCPBA\030\003 \003(\0132\035.GLHICJGJDLP" +
-      ".MIJCCHLCPBAEntry\022\023\n\013DIKAJGKLPGO\030\001 \001(\r\022\022" +
-      "\n\nsection_id\030\002 \001(\r\032@\n\020COICCEMLBODEntry\022\013" +
-      "\n\003key\030\001 \001(\r\022\033\n\005value\030\002 \001(\0132\014.EPBLMMLPIND" +
-      ":\0028\001\032@\n\020MIJCCHLCPBAEntry\022\013\n\003key\030\001 \001(\r\022\033\n" +
-      "\005value\030\002 \001(\0132\014.JAGCAMGLGDP:\0028\001B\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "JAGCAMGLGDP.proto\"\246\002\n\013GLHICJGJDLP\0224\n\013COI" +
+      "CCEMLBOD\030\240\234\001 \003(\0132\035.GLHICJGJDLP.COICCEMLB" +
+      "ODEntry\0224\n\013MIJCCHLCPBA\030\241\234\001 \003(\0132\035.GLHICJG" +
+      "JDLP.MIJCCHLCPBAEntry\022\023\n\013DIKAJGKLPGO\030\001 \001" +
+      "(\r\022\022\n\nsection_id\030\002 \001(\r\032@\n\020COICCEMLBODEnt" +
+      "ry\022\013\n\003key\030\001 \001(\r\022\033\n\005value\030\002 \001(\0132\014.EPBLMML" +
+      "PIND:\0028\001\032@\n\020MIJCCHLCPBAEntry\022\013\n\003key\030\001 \001(" +
+      "\r\022\033\n\005value\030\002 \001(\0132\014.JAGCAMGLGDP:\0028\001B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

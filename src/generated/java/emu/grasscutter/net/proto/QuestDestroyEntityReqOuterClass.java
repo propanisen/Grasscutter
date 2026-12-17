@@ -31,7 +31,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 9;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -43,7 +43,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
     int getEntityId();
 
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     int getQuestId();
@@ -90,10 +90,10 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq.class, emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 9;
+    public static final int SCENE_ID_FIELD_NUMBER = 11;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 9;</code>
+     * <code>uint32 scene_id = 11;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       return entityId_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 15;
+    public static final int QUEST_ID_FIELD_NUMBER = 6;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -140,11 +140,11 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       if (entityId_ != 0) {
         output.writeUInt32(3, entityId_);
       }
-      if (sceneId_ != 0) {
-        output.writeUInt32(9, sceneId_);
-      }
       if (questId_ != 0) {
-        output.writeUInt32(15, questId_);
+        output.writeUInt32(6, questId_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(11, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -154,13 +154,13 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, entityId_);
       }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, sceneId_);
-      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, questId_);
+          .computeUInt32Size(6, questId_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, sceneId_);
       }
       return size;
     }
@@ -437,16 +437,16 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
-              case 72: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 72
-              case 120: {
+              case 48: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 48
+              case 88: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -530,7 +530,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -626,8 +626,8 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033QuestDestroyEntityReq.proto\"N\n\025QuestDe" +
-      "stroyEntityReq\022\020\n\010scene_id\030\t \001(\r\022\021\n\tenti" +
-      "ty_id\030\003 \001(\r\022\020\n\010quest_id\030\017 \001(\rB\033\n\031emu.gra" +
+      "stroyEntityReq\022\020\n\010scene_id\030\013 \001(\r\022\021\n\tenti" +
+      "ty_id\030\003 \001(\r\022\020\n\010quest_id\030\006 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

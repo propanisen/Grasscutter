@@ -31,22 +31,22 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
      * @return Whether the fGGLBLAFNLD field is set.
      */
     boolean hasFGGLBLAFNLD();
     /**
-     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
      * @return The fGGLBLAFNLD.
      */
     emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo getFGGLBLAFNLD();
     /**
-     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
      */
     emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getFGGLBLAFNLDOrBuilder();
 
     /**
-     * <code>uint32 trial_avatar_id = 1;</code>
+     * <code>uint32 trial_avatar_id = 20001;</code>
      * @return The trialAvatarId.
      */
     int getTrialAvatarId();
@@ -94,10 +94,10 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int FGGLBLAFNLD_FIELD_NUMBER = 10;
+    public static final int FGGLBLAFNLD_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo fGGLBLAFNLD_;
     /**
-     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
      * @return Whether the fGGLBLAFNLD field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
      * @return The fGGLBLAFNLD.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
       return fGGLBLAFNLD_ == null ? emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.getDefaultInstance() : fGGLBLAFNLD_;
     }
     /**
-     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+     * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getFGGLBLAFNLDOrBuilder() {
       return fGGLBLAFNLD_ == null ? emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.getDefaultInstance() : fGGLBLAFNLD_;
     }
 
-    public static final int TRIAL_AVATAR_ID_FIELD_NUMBER = 1;
+    public static final int TRIAL_AVATAR_ID_FIELD_NUMBER = 20001;
     private int trialAvatarId_ = 0;
     /**
-     * <code>uint32 trial_avatar_id = 1;</code>
+     * <code>uint32 trial_avatar_id = 20001;</code>
      * @return The trialAvatarId.
      */
     @java.lang.Override
@@ -145,23 +145,23 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (trialAvatarId_ != 0) {
-        output.writeUInt32(1, trialAvatarId_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getFGGLBLAFNLD());
+        output.writeMessage(20000, getFGGLBLAFNLD());
+      }
+      if (trialAvatarId_ != 0) {
+        output.writeUInt32(20001, trialAvatarId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (trialAvatarId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, trialAvatarId_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getFGGLBLAFNLD());
+          .computeMessageSize(20000, getFGGLBLAFNLD());
+      }
+      if (trialAvatarId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, trialAvatarId_);
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                trialAvatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 82: {
+              case 160002: {
                 input.readMessage(
                     internalGetFGGLBLAFNLDFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
+              } // case 160002
+              case 160008: {
+                trialAvatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> fGGLBLAFNLDBuilder_;
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        * @return Whether the fGGLBLAFNLD field is set.
        */
       public boolean hasFGGLBLAFNLD() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        * @return The fGGLBLAFNLD.
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo getFGGLBLAFNLD() {
@@ -493,7 +493,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        */
       public Builder setFGGLBLAFNLD(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo value) {
         if (fGGLBLAFNLDBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        */
       public Builder setFGGLBLAFNLD(
           emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        */
       public Builder mergeFGGLBLAFNLD(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo value) {
         if (fGGLBLAFNLDBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        */
       public Builder clearFGGLBLAFNLD() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder getFGGLBLAFNLDBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetFGGLBLAFNLDFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getFGGLBLAFNLDOrBuilder() {
         if (fGGLBLAFNLDBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 10;</code>
+       * <code>.SocialShowAvatarInfo FGGLBLAFNLD = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> 
@@ -592,7 +592,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int trialAvatarId_ ;
       /**
-       * <code>uint32 trial_avatar_id = 1;</code>
+       * <code>uint32 trial_avatar_id = 20001;</code>
        * @return The trialAvatarId.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         return trialAvatarId_;
       }
       /**
-       * <code>uint32 trial_avatar_id = 1;</code>
+       * <code>uint32 trial_avatar_id = 20001;</code>
        * @param value The trialAvatarId to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 trial_avatar_id = 1;</code>
+       * <code>uint32 trial_avatar_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearTrialAvatarId() {
@@ -688,10 +688,10 @@ public final class KFFBNCLNHOAOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021KFFBNCLNHOA.proto\032\032SocialShowAvatarInf" +
-      "o.proto\"R\n\013KFFBNCLNHOA\022*\n\013FGGLBLAFNLD\030\n " +
-      "\001(\0132\025.SocialShowAvatarInfo\022\027\n\017trial_avat" +
-      "ar_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "o.proto\"V\n\013KFFBNCLNHOA\022,\n\013FGGLBLAFNLD\030\240\234" +
+      "\001 \001(\0132\025.SocialShowAvatarInfo\022\031\n\017trial_av" +
+      "atar_id\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

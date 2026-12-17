@@ -5,7 +5,7 @@ import "AvatarInfo.proto";
 
 message SetEquipAvatarPreviewRsp {
   int32 retcode = 1;
-  AvatarInfo avatar_info = 3;
-  uint32 index = 7;
-  AvatarInfo _preview_avatar_info = 12;
+  AvatarInfo avatar_info = 2;
+  uint32 index = 6;
+  AvatarInfo _preview_avatar_info = 11;
 }

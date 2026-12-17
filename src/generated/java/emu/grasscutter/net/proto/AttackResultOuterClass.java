@@ -46,57 +46,57 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getResolvedDirOrBuilder();
 
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return Whether the abilityIdentifier field is set.
      */
     boolean hasAbilityIdentifier();
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return The abilityIdentifier.
      */
     emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier getAbilityIdentifier();
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      */
     emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder getAbilityIdentifierOrBuilder();
 
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return Whether the hitCollision field is set.
      */
     boolean hasHitCollision();
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return The hitCollision.
      */
     emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision getHitCollision();
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      */
     emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder getHitCollisionOrBuilder();
 
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return Whether the hitEffResult field is set.
      */
     boolean hasHitEffResult();
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return The hitEffResult.
      */
     emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult getHitEffResult();
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      */
     emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder getHitEffResultOrBuilder();
 
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The animEventId.
      */
     java.lang.String getAnimEventId();
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The bytes for animEventId.
      */
     com.google.protobuf.ByteString
@@ -118,34 +118,34 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDNMDKFFCNPJOrBuilder();
 
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return A list containing the oHPEIAGBOIK.
      */
     java.util.List<java.lang.Integer> getOHPEIAGBOIKList();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return The count of oHPEIAGBOIK.
      */
     int getOHPEIAGBOIKCount();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @param index The index of the element to return.
      * @return The oHPEIAGBOIK at the given index.
      */
     int getOHPEIAGBOIK(int index);
 
     /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
      * @return Whether the interpolateMoveInfo field is set.
      */
     boolean hasInterpolateMoveInfo();
     /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
      * @return The interpolateMoveInfo.
      */
     emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo getInterpolateMoveInfo();
     /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
      */
     emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder();
 
@@ -186,7 +186,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     float getOOFNGENKHKG();
 
     /**
-     * <code>uint32 MOEKEMAHBNN = 550;</code>
+     * <code>uint32 MOEKEMAHBNN = 20002;</code>
      * @return The mOEKEMAHBNN.
      */
     int getMOEKEMAHBNN();
@@ -258,7 +258,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     float getNJFMEBDIICN();
 
     /**
-     * <code>uint32 AFPBFDHCDNK = 6;</code>
+     * <code>uint32 AFPBFDHCDNK = 20006;</code>
      * @return The aFPBFDHCDNK.
      */
     int getAFPBFDHCDNK();
@@ -270,7 +270,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     int getIDENIGMCBJB();
 
     /**
-     * <code>uint32 defense_id = 4;</code>
+     * <code>uint32 defense_id = 9;</code>
      * @return The defenseId.
      */
     int getDefenseId();
@@ -312,13 +312,13 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     int getMHJDKCODNAA();
 
     /**
-     * <code>uint32 BNBBLJCDMPJ = 155;</code>
+     * <code>uint32 BNBBLJCDMPJ = 948;</code>
      * @return The bNBBLJCDMPJ.
      */
     int getBNBBLJCDMPJ();
 
     /**
-     * <code>uint32 attacker_id = 1;</code>
+     * <code>uint32 attacker_id = 12;</code>
      * @return The attackerId.
      */
     int getAttackerId();
@@ -330,7 +330,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     float getMDECMKGHDAK();
 
     /**
-     * <code>int32 hit_retreat_angle_compat = 11;</code>
+     * <code>int32 hit_retreat_angle_compat = 5;</code>
      * @return The hitRetreatAngleCompat.
      */
     int getHitRetreatAngleCompat();
@@ -348,7 +348,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     int getJCPDJCGGJCC();
 
     /**
-     * <code>uint32 JILIGGDCLDH = 1900;</code>
+     * <code>uint32 JILIGGDCLDH = 1683;</code>
      * @return The jILIGGDCLDH.
      */
     int getJILIGGDCLDH();
@@ -430,10 +430,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return resolvedDir_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : resolvedDir_;
     }
 
-    public static final int ABILITY_IDENTIFIER_FIELD_NUMBER = 13;
+    public static final int ABILITY_IDENTIFIER_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier abilityIdentifier_;
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return Whether the abilityIdentifier field is set.
      */
     @java.lang.Override
@@ -441,7 +441,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      * @return The abilityIdentifier.
      */
     @java.lang.Override
@@ -449,17 +449,17 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return abilityIdentifier_ == null ? emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.getDefaultInstance() : abilityIdentifier_;
     }
     /**
-     * <code>.AbilityIdentifier ability_identifier = 13;</code>
+     * <code>.AbilityIdentifier ability_identifier = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder getAbilityIdentifierOrBuilder() {
       return abilityIdentifier_ == null ? emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.getDefaultInstance() : abilityIdentifier_;
     }
 
-    public static final int HIT_COLLISION_FIELD_NUMBER = 5;
+    public static final int HIT_COLLISION_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision hitCollision_;
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return Whether the hitCollision field is set.
      */
     @java.lang.Override
@@ -467,7 +467,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      * @return The hitCollision.
      */
     @java.lang.Override
@@ -475,17 +475,17 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return hitCollision_ == null ? emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.getDefaultInstance() : hitCollision_;
     }
     /**
-     * <code>.HitCollision hit_collision = 5;</code>
+     * <code>.HitCollision hit_collision = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder getHitCollisionOrBuilder() {
       return hitCollision_ == null ? emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.getDefaultInstance() : hitCollision_;
     }
 
-    public static final int HIT_EFF_RESULT_FIELD_NUMBER = 3;
+    public static final int HIT_EFF_RESULT_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult hitEffResult_;
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return Whether the hitEffResult field is set.
      */
     @java.lang.Override
@@ -493,7 +493,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      * @return The hitEffResult.
      */
     @java.lang.Override
@@ -501,18 +501,18 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return hitEffResult_ == null ? emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.getDefaultInstance() : hitEffResult_;
     }
     /**
-     * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+     * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder getHitEffResultOrBuilder() {
       return hitEffResult_ == null ? emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.getDefaultInstance() : hitEffResult_;
     }
 
-    public static final int ANIM_EVENT_ID_FIELD_NUMBER = 12;
+    public static final int ANIM_EVENT_ID_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object animEventId_ = "";
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The animEventId.
      */
     @java.lang.Override
@@ -529,7 +529,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string anim_event_id = 12;</code>
+     * <code>string anim_event_id = 3;</code>
      * @return The bytes for animEventId.
      */
     @java.lang.Override
@@ -573,12 +573,12 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return dNMDKFFCNPJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : dNMDKFFCNPJ_;
     }
 
-    public static final int OHPEIAGBOIK_FIELD_NUMBER = 636;
+    public static final int OHPEIAGBOIK_FIELD_NUMBER = 1339;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList oHPEIAGBOIK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return A list containing the oHPEIAGBOIK.
      */
     @java.lang.Override
@@ -587,14 +587,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return oHPEIAGBOIK_;
     }
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @return The count of oHPEIAGBOIK.
      */
     public int getOHPEIAGBOIKCount() {
       return oHPEIAGBOIK_.size();
     }
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
      * @param index The index of the element to return.
      * @return The oHPEIAGBOIK at the given index.
      */
@@ -603,10 +603,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     }
     private int oHPEIAGBOIKMemoizedSerializedSize = -1;
 
-    public static final int _INTERPOLATE_MOVE_INFO_FIELD_NUMBER = 867;
+    public static final int _INTERPOLATE_MOVE_INFO_FIELD_NUMBER = 670;
     private emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo InterpolateMoveInfo_;
     /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
      * @return Whether the interpolateMoveInfo field is set.
      */
     @java.lang.Override
@@ -614,7 +614,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000020) != 0);
     }
     /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
      * @return The interpolateMoveInfo.
      */
     @java.lang.Override
@@ -622,7 +622,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return InterpolateMoveInfo_ == null ? emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.getDefaultInstance() : InterpolateMoveInfo_;
     }
     /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder() {
@@ -692,10 +692,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return oOFNGENKHKG_;
     }
 
-    public static final int MOEKEMAHBNN_FIELD_NUMBER = 550;
+    public static final int MOEKEMAHBNN_FIELD_NUMBER = 20002;
     private int mOEKEMAHBNN_ = 0;
     /**
-     * <code>uint32 MOEKEMAHBNN = 550;</code>
+     * <code>uint32 MOEKEMAHBNN = 20002;</code>
      * @return The mOEKEMAHBNN.
      */
     @java.lang.Override
@@ -824,10 +824,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return nJFMEBDIICN_;
     }
 
-    public static final int AFPBFDHCDNK_FIELD_NUMBER = 6;
+    public static final int AFPBFDHCDNK_FIELD_NUMBER = 20006;
     private int aFPBFDHCDNK_ = 0;
     /**
-     * <code>uint32 AFPBFDHCDNK = 6;</code>
+     * <code>uint32 AFPBFDHCDNK = 20006;</code>
      * @return The aFPBFDHCDNK.
      */
     @java.lang.Override
@@ -846,10 +846,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return iDENIGMCBJB_;
     }
 
-    public static final int DEFENSE_ID_FIELD_NUMBER = 4;
+    public static final int DEFENSE_ID_FIELD_NUMBER = 9;
     private int defenseId_ = 0;
     /**
-     * <code>uint32 defense_id = 4;</code>
+     * <code>uint32 defense_id = 9;</code>
      * @return The defenseId.
      */
     @java.lang.Override
@@ -923,10 +923,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return mHJDKCODNAA_;
     }
 
-    public static final int BNBBLJCDMPJ_FIELD_NUMBER = 155;
+    public static final int BNBBLJCDMPJ_FIELD_NUMBER = 948;
     private int bNBBLJCDMPJ_ = 0;
     /**
-     * <code>uint32 BNBBLJCDMPJ = 155;</code>
+     * <code>uint32 BNBBLJCDMPJ = 948;</code>
      * @return The bNBBLJCDMPJ.
      */
     @java.lang.Override
@@ -934,10 +934,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return bNBBLJCDMPJ_;
     }
 
-    public static final int ATTACKER_ID_FIELD_NUMBER = 1;
+    public static final int ATTACKER_ID_FIELD_NUMBER = 12;
     private int attackerId_ = 0;
     /**
-     * <code>uint32 attacker_id = 1;</code>
+     * <code>uint32 attacker_id = 12;</code>
      * @return The attackerId.
      */
     @java.lang.Override
@@ -956,10 +956,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return mDECMKGHDAK_;
     }
 
-    public static final int HIT_RETREAT_ANGLE_COMPAT_FIELD_NUMBER = 11;
+    public static final int HIT_RETREAT_ANGLE_COMPAT_FIELD_NUMBER = 5;
     private int hitRetreatAngleCompat_ = 0;
     /**
-     * <code>int32 hit_retreat_angle_compat = 11;</code>
+     * <code>int32 hit_retreat_angle_compat = 5;</code>
      * @return The hitRetreatAngleCompat.
      */
     @java.lang.Override
@@ -989,10 +989,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return jCPDJCGGJCC_;
     }
 
-    public static final int JILIGGDCLDH_FIELD_NUMBER = 1900;
+    public static final int JILIGGDCLDH_FIELD_NUMBER = 1683;
     private int jILIGGDCLDH_ = 0;
     /**
-     * <code>uint32 JILIGGDCLDH = 1900;</code>
+     * <code>uint32 JILIGGDCLDH = 1683;</code>
      * @return The jILIGGDCLDH.
      */
     @java.lang.Override
@@ -1026,60 +1026,57 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (attackerId_ != 0) {
-        output.writeUInt32(1, attackerId_);
-      }
       if (elementType_ != 0) {
         output.writeUInt32(2, elementType_);
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(3, getHitEffResult());
-      }
-      if (defenseId_ != 0) {
-        output.writeUInt32(4, defenseId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(animEventId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, animEventId_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(5, getHitCollision());
-      }
-      if (aFPBFDHCDNK_ != 0) {
-        output.writeUInt32(6, aFPBFDHCDNK_);
+        output.writeMessage(4, getHitCollision());
       }
       if (hitRetreatAngleCompat_ != 0) {
-        output.writeInt32(11, hitRetreatAngleCompat_);
+        output.writeInt32(5, hitRetreatAngleCompat_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(animEventId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 12, animEventId_);
+      if (defenseId_ != 0) {
+        output.writeUInt32(9, defenseId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(13, getAbilityIdentifier());
+        output.writeMessage(10, getAbilityIdentifier());
+      }
+      if (attackerId_ != 0) {
+        output.writeUInt32(12, attackerId_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(13, getHitEffResult());
       }
       if (java.lang.Float.floatToRawIntBits(damage_) != 0) {
         output.writeFloat(14, damage_);
       }
-      if (bNBBLJCDMPJ_ != 0) {
-        output.writeUInt32(155, bNBBLJCDMPJ_);
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(670, getInterpolateMoveInfo());
       }
-      if (mOEKEMAHBNN_ != 0) {
-        output.writeUInt32(550, mOEKEMAHBNN_);
+      if (bNBBLJCDMPJ_ != 0) {
+        output.writeUInt32(948, bNBBLJCDMPJ_);
       }
       if (getOHPEIAGBOIKList().size() > 0) {
-        output.writeUInt32NoTag(5090);
+        output.writeUInt32NoTag(10714);
         output.writeUInt32NoTag(oHPEIAGBOIKMemoizedSerializedSize);
       }
       for (int i = 0; i < oHPEIAGBOIK_.size(); i++) {
         output.writeUInt32NoTag(oHPEIAGBOIK_.getInt(i));
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(867, getInterpolateMoveInfo());
-      }
       if (jILIGGDCLDH_ != 0) {
-        output.writeUInt32(1900, jILIGGDCLDH_);
+        output.writeUInt32(1683, jILIGGDCLDH_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getResolvedDir());
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         output.writeMessage(20001, getDNMDKFFCNPJ());
+      }
+      if (mOEKEMAHBNN_ != 0) {
+        output.writeUInt32(20002, mOEKEMAHBNN_);
       }
       if (((bitField0_ & 0x00000040) != 0)) {
         output.writeMessage(20003, getEFBFOAOJADK());
@@ -1089,6 +1086,9 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       }
       if (java.lang.Float.floatToRawIntBits(oOFNGENKHKG_) != 0) {
         output.writeFloat(20005, oOFNGENKHKG_);
+      }
+      if (aFPBFDHCDNK_ != 0) {
+        output.writeUInt32(20006, aFPBFDHCDNK_);
       }
       if (fDEGAMMGNGI_ != 0) {
         output.writeUInt32(20007, fDEGAMMGNGI_);
@@ -1154,52 +1154,48 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (attackerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, attackerId_);
-      }
       if (elementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, elementType_);
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getHitEffResult());
-      }
-      if (defenseId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, defenseId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(animEventId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, animEventId_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getHitCollision());
-      }
-      if (aFPBFDHCDNK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, aFPBFDHCDNK_);
+          .computeMessageSize(4, getHitCollision());
       }
       if (hitRetreatAngleCompat_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, hitRetreatAngleCompat_);
+          .computeInt32Size(5, hitRetreatAngleCompat_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(animEventId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, animEventId_);
+      if (defenseId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, defenseId_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getAbilityIdentifier());
+          .computeMessageSize(10, getAbilityIdentifier());
+      }
+      if (attackerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, attackerId_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getHitEffResult());
       }
       if (java.lang.Float.floatToRawIntBits(damage_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(14, damage_);
       }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(670, getInterpolateMoveInfo());
+      }
       if (bNBBLJCDMPJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(155, bNBBLJCDMPJ_);
-      }
-      if (mOEKEMAHBNN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(550, mOEKEMAHBNN_);
+          .computeUInt32Size(948, bNBBLJCDMPJ_);
       }
       {
         int dataSize = 0;
@@ -1215,13 +1211,9 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
         oHPEIAGBOIKMemoizedSerializedSize = dataSize;
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(867, getInterpolateMoveInfo());
-      }
       if (jILIGGDCLDH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1900, jILIGGDCLDH_);
+          .computeUInt32Size(1683, jILIGGDCLDH_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -1230,6 +1222,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20001, getDNMDKFFCNPJ());
+      }
+      if (mOEKEMAHBNN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, mOEKEMAHBNN_);
       }
       if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -1242,6 +1238,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       if (java.lang.Float.floatToRawIntBits(oOFNGENKHKG_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(20005, oOFNGENKHKG_);
+      }
+      if (aFPBFDHCDNK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20006, aFPBFDHCDNK_);
       }
       if (fDEGAMMGNGI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -2152,55 +2152,50 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 8: {
-                attackerId_ = input.readUInt32();
-                bitField1_ |= 0x00000002;
-                break;
-              } // case 8
               case 16: {
                 elementType_ = input.readUInt32();
                 bitField0_ |= 0x00100000;
                 break;
               } // case 16
               case 26: {
-                input.readMessage(
-                    internalGetHitEffResultFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
+                animEventId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 26
-              case 32: {
-                defenseId_ = input.readUInt32();
-                bitField0_ |= 0x02000000;
-                break;
-              } // case 32
-              case 42: {
+              case 34: {
                 input.readMessage(
                     internalGetHitCollisionFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 42
-              case 48: {
-                aFPBFDHCDNK_ = input.readUInt32();
-                bitField0_ |= 0x00800000;
-                break;
-              } // case 48
-              case 88: {
+              } // case 34
+              case 40: {
                 hitRetreatAngleCompat_ = input.readInt32();
                 bitField1_ |= 0x00000008;
                 break;
-              } // case 88
-              case 98: {
-                animEventId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+              } // case 40
+              case 72: {
+                defenseId_ = input.readUInt32();
+                bitField0_ |= 0x02000000;
                 break;
-              } // case 98
-              case 106: {
+              } // case 72
+              case 82: {
                 input.readMessage(
                     internalGetAbilityIdentifierFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 82
+              case 96: {
+                attackerId_ = input.readUInt32();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 96
+              case 106: {
+                input.readMessage(
+                    internalGetHitEffResultFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
                 break;
               } // case 106
               case 117: {
@@ -2208,23 +2203,25 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00200000;
                 break;
               } // case 117
-              case 1240: {
+              case 5362: {
+                input.readMessage(
+                    internalGetInterpolateMoveInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 5362
+              case 7584: {
                 bNBBLJCDMPJ_ = input.readUInt32();
                 bitField1_ |= 0x00000001;
                 break;
-              } // case 1240
-              case 4400: {
-                mOEKEMAHBNN_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 4400
-              case 5088: {
+              } // case 7584
+              case 10712: {
                 int v = input.readUInt32();
                 ensureOHPEIAGBOIKIsMutable();
                 oHPEIAGBOIK_.addInt(v);
                 break;
-              } // case 5088
-              case 5090: {
+              } // case 10712
+              case 10714: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureOHPEIAGBOIKIsMutable();
@@ -2233,19 +2230,12 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 5090
-              case 6938: {
-                input.readMessage(
-                    internalGetInterpolateMoveInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 6938
-              case 15200: {
+              } // case 10714
+              case 13464: {
                 jILIGGDCLDH_ = input.readUInt32();
                 bitField1_ |= 0x00000040;
                 break;
-              } // case 15200
+              } // case 13464
               case 160002: {
                 input.readMessage(
                     internalGetResolvedDirFieldBuilder().getBuilder(),
@@ -2260,6 +2250,11 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000020;
                 break;
               } // case 160010
+              case 160016: {
+                mOEKEMAHBNN_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 160016
               case 160026: {
                 input.readMessage(
                     internalGetEFBFOAOJADKFieldBuilder().getBuilder(),
@@ -2279,6 +2274,11 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000400;
                 break;
               } // case 160045
+              case 160048: {
+                aFPBFDHCDNK_ = input.readUInt32();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 160048
               case 160056: {
                 fDEGAMMGNGI_ = input.readUInt32();
                 bitField0_ |= 0x00001000;
@@ -2520,14 +2520,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder> abilityIdentifierBuilder_;
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        * @return Whether the abilityIdentifier field is set.
        */
       public boolean hasAbilityIdentifier() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        * @return The abilityIdentifier.
        */
       public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier getAbilityIdentifier() {
@@ -2538,7 +2538,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder setAbilityIdentifier(emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier value) {
         if (abilityIdentifierBuilder_ == null) {
@@ -2552,7 +2552,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder setAbilityIdentifier(
           emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder builderForValue) {
@@ -2566,7 +2566,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder mergeAbilityIdentifier(emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier value) {
         if (abilityIdentifierBuilder_ == null) {
@@ -2587,7 +2587,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public Builder clearAbilityIdentifier() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -2600,7 +2600,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder getAbilityIdentifierBuilder() {
         bitField0_ |= 0x00000002;
@@ -2608,7 +2608,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return internalGetAbilityIdentifierFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       public emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder getAbilityIdentifierOrBuilder() {
         if (abilityIdentifierBuilder_ != null) {
@@ -2619,7 +2619,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.AbilityIdentifier ability_identifier = 13;</code>
+       * <code>.AbilityIdentifier ability_identifier = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifierOrBuilder> 
@@ -2639,14 +2639,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder> hitCollisionBuilder_;
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        * @return Whether the hitCollision field is set.
        */
       public boolean hasHitCollision() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        * @return The hitCollision.
        */
       public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision getHitCollision() {
@@ -2657,7 +2657,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder setHitCollision(emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision value) {
         if (hitCollisionBuilder_ == null) {
@@ -2671,7 +2671,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder setHitCollision(
           emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder builderForValue) {
@@ -2685,7 +2685,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder mergeHitCollision(emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision value) {
         if (hitCollisionBuilder_ == null) {
@@ -2706,7 +2706,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public Builder clearHitCollision() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -2719,7 +2719,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder getHitCollisionBuilder() {
         bitField0_ |= 0x00000004;
@@ -2727,7 +2727,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return internalGetHitCollisionFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       public emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder getHitCollisionOrBuilder() {
         if (hitCollisionBuilder_ != null) {
@@ -2738,7 +2738,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.HitCollision hit_collision = 5;</code>
+       * <code>.HitCollision hit_collision = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollision.Builder, emu.grasscutter.net.proto.HitCollisionOuterClass.HitCollisionOrBuilder> 
@@ -2758,14 +2758,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder> hitEffResultBuilder_;
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        * @return Whether the hitEffResult field is set.
        */
       public boolean hasHitEffResult() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        * @return The hitEffResult.
        */
       public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult getHitEffResult() {
@@ -2776,7 +2776,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder setHitEffResult(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult value) {
         if (hitEffResultBuilder_ == null) {
@@ -2790,7 +2790,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder setHitEffResult(
           emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder builderForValue) {
@@ -2804,7 +2804,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder mergeHitEffResult(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult value) {
         if (hitEffResultBuilder_ == null) {
@@ -2825,7 +2825,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public Builder clearHitEffResult() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -2838,7 +2838,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder getHitEffResultBuilder() {
         bitField0_ |= 0x00000008;
@@ -2846,7 +2846,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return internalGetHitEffResultFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       public emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder getHitEffResultOrBuilder() {
         if (hitEffResultBuilder_ != null) {
@@ -2857,7 +2857,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.AttackHitEffectResult hit_eff_result = 3;</code>
+       * <code>.AttackHitEffectResult hit_eff_result = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResultOrBuilder> 
@@ -2875,7 +2875,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private java.lang.Object animEventId_ = "";
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @return The animEventId.
        */
       public java.lang.String getAnimEventId() {
@@ -2891,7 +2891,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @return The bytes for animEventId.
        */
       public com.google.protobuf.ByteString
@@ -2908,7 +2908,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @param value The animEventId to set.
        * @return This builder for chaining.
        */
@@ -2921,7 +2921,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAnimEventId() {
@@ -2931,7 +2931,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string anim_event_id = 12;</code>
+       * <code>string anim_event_id = 3;</code>
        * @param value The bytes for animEventId to set.
        * @return This builder for chaining.
        */
@@ -3072,7 +3072,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000040;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @return A list containing the oHPEIAGBOIK.
        */
       public java.util.List<java.lang.Integer>
@@ -3081,14 +3081,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return oHPEIAGBOIK_;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @return The count of oHPEIAGBOIK.
        */
       public int getOHPEIAGBOIKCount() {
         return oHPEIAGBOIK_.size();
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param index The index of the element to return.
        * @return The oHPEIAGBOIK at the given index.
        */
@@ -3096,7 +3096,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return oHPEIAGBOIK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param index The index to set the value at.
        * @param value The oHPEIAGBOIK to set.
        * @return This builder for chaining.
@@ -3111,7 +3111,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param value The oHPEIAGBOIK to add.
        * @return This builder for chaining.
        */
@@ -3124,7 +3124,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @param values The oHPEIAGBOIK to add.
        * @return This builder for chaining.
        */
@@ -3138,7 +3138,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 1339;</code>
        * @return This builder for chaining.
        */
       public Builder clearOHPEIAGBOIK() {
@@ -3152,14 +3152,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder> InterpolateMoveInfoBuilder_;
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        * @return Whether the interpolateMoveInfo field is set.
        */
       public boolean hasInterpolateMoveInfo() {
         return ((bitField0_ & 0x00000080) != 0);
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        * @return The interpolateMoveInfo.
        */
       public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo getInterpolateMoveInfo() {
@@ -3170,7 +3170,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        */
       public Builder setInterpolateMoveInfo(emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo value) {
         if (InterpolateMoveInfoBuilder_ == null) {
@@ -3184,7 +3184,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        */
       public Builder setInterpolateMoveInfo(
           emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder builderForValue) {
@@ -3198,7 +3198,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        */
       public Builder mergeInterpolateMoveInfo(emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo value) {
         if (InterpolateMoveInfoBuilder_ == null) {
@@ -3219,7 +3219,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        */
       public Builder clearInterpolateMoveInfo() {
         bitField0_ = (bitField0_ & ~0x00000080);
@@ -3232,7 +3232,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        */
       public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder getInterpolateMoveInfoBuilder() {
         bitField0_ |= 0x00000080;
@@ -3240,7 +3240,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return internalGetInterpolateMoveInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        */
       public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder() {
         if (InterpolateMoveInfoBuilder_ != null) {
@@ -3251,7 +3251,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 867;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 670;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder> 
@@ -3539,7 +3539,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private int mOEKEMAHBNN_ ;
       /**
-       * <code>uint32 MOEKEMAHBNN = 550;</code>
+       * <code>uint32 MOEKEMAHBNN = 20002;</code>
        * @return The mOEKEMAHBNN.
        */
       @java.lang.Override
@@ -3547,7 +3547,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return mOEKEMAHBNN_;
       }
       /**
-       * <code>uint32 MOEKEMAHBNN = 550;</code>
+       * <code>uint32 MOEKEMAHBNN = 20002;</code>
        * @param value The mOEKEMAHBNN to set.
        * @return This builder for chaining.
        */
@@ -3559,7 +3559,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 MOEKEMAHBNN = 550;</code>
+       * <code>uint32 MOEKEMAHBNN = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMOEKEMAHBNN() {
@@ -3923,7 +3923,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private int aFPBFDHCDNK_ ;
       /**
-       * <code>uint32 AFPBFDHCDNK = 6;</code>
+       * <code>uint32 AFPBFDHCDNK = 20006;</code>
        * @return The aFPBFDHCDNK.
        */
       @java.lang.Override
@@ -3931,7 +3931,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return aFPBFDHCDNK_;
       }
       /**
-       * <code>uint32 AFPBFDHCDNK = 6;</code>
+       * <code>uint32 AFPBFDHCDNK = 20006;</code>
        * @param value The aFPBFDHCDNK to set.
        * @return This builder for chaining.
        */
@@ -3943,7 +3943,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 AFPBFDHCDNK = 6;</code>
+       * <code>uint32 AFPBFDHCDNK = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearAFPBFDHCDNK() {
@@ -3987,7 +3987,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private int defenseId_ ;
       /**
-       * <code>uint32 defense_id = 4;</code>
+       * <code>uint32 defense_id = 9;</code>
        * @return The defenseId.
        */
       @java.lang.Override
@@ -3995,7 +3995,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return defenseId_;
       }
       /**
-       * <code>uint32 defense_id = 4;</code>
+       * <code>uint32 defense_id = 9;</code>
        * @param value The defenseId to set.
        * @return This builder for chaining.
        */
@@ -4007,7 +4007,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 defense_id = 4;</code>
+       * <code>uint32 defense_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDefenseId() {
@@ -4211,7 +4211,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private int bNBBLJCDMPJ_ ;
       /**
-       * <code>uint32 BNBBLJCDMPJ = 155;</code>
+       * <code>uint32 BNBBLJCDMPJ = 948;</code>
        * @return The bNBBLJCDMPJ.
        */
       @java.lang.Override
@@ -4219,7 +4219,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return bNBBLJCDMPJ_;
       }
       /**
-       * <code>uint32 BNBBLJCDMPJ = 155;</code>
+       * <code>uint32 BNBBLJCDMPJ = 948;</code>
        * @param value The bNBBLJCDMPJ to set.
        * @return This builder for chaining.
        */
@@ -4231,7 +4231,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 BNBBLJCDMPJ = 155;</code>
+       * <code>uint32 BNBBLJCDMPJ = 948;</code>
        * @return This builder for chaining.
        */
       public Builder clearBNBBLJCDMPJ() {
@@ -4243,7 +4243,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private int attackerId_ ;
       /**
-       * <code>uint32 attacker_id = 1;</code>
+       * <code>uint32 attacker_id = 12;</code>
        * @return The attackerId.
        */
       @java.lang.Override
@@ -4251,7 +4251,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return attackerId_;
       }
       /**
-       * <code>uint32 attacker_id = 1;</code>
+       * <code>uint32 attacker_id = 12;</code>
        * @param value The attackerId to set.
        * @return This builder for chaining.
        */
@@ -4263,7 +4263,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 attacker_id = 1;</code>
+       * <code>uint32 attacker_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAttackerId() {
@@ -4307,7 +4307,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private int hitRetreatAngleCompat_ ;
       /**
-       * <code>int32 hit_retreat_angle_compat = 11;</code>
+       * <code>int32 hit_retreat_angle_compat = 5;</code>
        * @return The hitRetreatAngleCompat.
        */
       @java.lang.Override
@@ -4315,7 +4315,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return hitRetreatAngleCompat_;
       }
       /**
-       * <code>int32 hit_retreat_angle_compat = 11;</code>
+       * <code>int32 hit_retreat_angle_compat = 5;</code>
        * @param value The hitRetreatAngleCompat to set.
        * @return This builder for chaining.
        */
@@ -4327,7 +4327,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>int32 hit_retreat_angle_compat = 11;</code>
+       * <code>int32 hit_retreat_angle_compat = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearHitRetreatAngleCompat() {
@@ -4403,7 +4403,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
 
       private int jILIGGDCLDH_ ;
       /**
-       * <code>uint32 JILIGGDCLDH = 1900;</code>
+       * <code>uint32 JILIGGDCLDH = 1683;</code>
        * @return The jILIGGDCLDH.
        */
       @java.lang.Override
@@ -4411,7 +4411,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return jILIGGDCLDH_;
       }
       /**
-       * <code>uint32 JILIGGDCLDH = 1900;</code>
+       * <code>uint32 JILIGGDCLDH = 1683;</code>
        * @param value The jILIGGDCLDH to set.
        * @return This builder for chaining.
        */
@@ -4423,7 +4423,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 JILIGGDCLDH = 1900;</code>
+       * <code>uint32 JILIGGDCLDH = 1683;</code>
        * @return This builder for chaining.
        */
       public Builder clearJILIGGDCLDH() {
@@ -4534,35 +4534,35 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       "proto\032\033AttackHitEffectResult.proto\032\021CIHE" +
       "NMDCMGJ.proto\032\021HIMBAGFLEHM.proto\032\022HitCol" +
       "lision.proto\032\014Vector.proto\032\032_Interpolate" +
-      "MoveInfo.proto\"\257\010\n\014AttackResult\022\037\n\014resol" +
+      "MoveInfo.proto\"\262\010\n\014AttackResult\022\037\n\014resol" +
       "ved_dir\030\240\234\001 \001(\0132\007.Vector\022.\n\022ability_iden" +
-      "tifier\030\r \001(\0132\022.AbilityIdentifier\022$\n\rhit_" +
-      "collision\030\005 \001(\0132\r.HitCollision\022.\n\016hit_ef" +
-      "f_result\030\003 \001(\0132\026.AttackHitEffectResult\022\025" +
-      "\n\ranim_event_id\030\014 \001(\t\022\036\n\013DNMDKFFCNPJ\030\241\234\001" +
-      " \001(\0132\007.Vector\022\024\n\013OHPEIAGBOIK\030\374\004 \003(\r\0226\n\026_" +
-      "interpolate_move_info\030\343\006 \001(\0132\025._Interpol" +
+      "tifier\030\n \001(\0132\022.AbilityIdentifier\022$\n\rhit_" +
+      "collision\030\004 \001(\0132\r.HitCollision\022.\n\016hit_ef" +
+      "f_result\030\r \001(\0132\026.AttackHitEffectResult\022\025" +
+      "\n\ranim_event_id\030\003 \001(\t\022\036\n\013DNMDKFFCNPJ\030\241\234\001" +
+      " \001(\0132\007.Vector\022\024\n\013OHPEIAGBOIK\030\273\n \003(\r\0226\n\026_" +
+      "interpolate_move_info\030\236\005 \001(\0132\025._Interpol" +
       "ateMoveInfo\022#\n\013EFBFOAOJADK\030\243\234\001 \001(\0132\014.CIH" +
       "ENMDCMGJ\022#\n\013PGPBACPJGNM\030\244\234\001 \001(\0132\014.HIMBAG" +
-      "FLEHM\022\025\n\013OOFNGENKHKG\030\245\234\001 \001(\002\022\024\n\013MOEKEMAH" +
-      "BNN\030\246\004 \001(\r\022\025\n\013FDEGAMMGNGI\030\247\234\001 \001(\r\022\025\n\013CFK" +
-      "HDFPCHCL\030\250\234\001 \001(\r\022\025\n\013EKDNPKHMJIE\030\251\234\001 \001(\r\022" +
-      "\025\n\013MDBPICGKMLB\030\252\234\001 \001(\002\022\025\n\013LNFCPOINHKK\030\253\234" +
-      "\001 \001(\r\022\025\n\013IFHJIFEBKAO\030\254\234\001 \001(\r\022\025\n\013EPLABAAG" +
-      "CKE\030\255\234\001 \001(\010\022\025\n\013DMIEAHDCHFA\030\256\234\001 \001(\010\022\024\n\014el" +
-      "ement_type\030\002 \001(\r\022\016\n\006damage\030\016 \001(\002\022\025\n\013NJFM" +
-      "EBDIICN\030\257\234\001 \001(\002\022\023\n\013AFPBFDHCDNK\030\006 \001(\r\022\025\n\013" +
-      "IDENIGMCBJB\030\261\234\001 \001(\r\022\022\n\ndefense_id\030\004 \001(\r\022" +
-      "\025\n\013PKOFLCBFEOA\030\262\234\001 \001(\010\022\025\n\013OMJGKPMPFBI\030\263\234" +
-      "\001 \001(\010\022\025\n\013GGAMPLOEPMG\030\264\234\001 \001(\010\022\025\n\013PLNPCMIL" +
-      "PPD\030\265\234\001 \001(\r\022\025\n\013NILAPFIGLLH\030\266\234\001 \001(\002\022\025\n\013MH" +
-      "JDKCODNAA\030\267\234\001 \001(\r\022\024\n\013BNBBLJCDMPJ\030\233\001 \001(\r\022" +
-      "\023\n\013attacker_id\030\001 \001(\r\022\025\n\013MDECMKGHDAK\030\271\234\001 " +
-      "\001(\002\022 \n\030hit_retreat_angle_compat\030\013 \001(\005\022\025\n" +
-      "\013GMNALDFDANK\030\272\234\001 \001(\r\022\025\n\013JCPDJCGGJCC\030\273\234\001 " +
-      "\001(\r\022\024\n\013JILIGGDCLDH\030\354\016 \001(\r\022\025\n\013BJHAEPGOAKM" +
-      "\030\275\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "FLEHM\022\025\n\013OOFNGENKHKG\030\245\234\001 \001(\002\022\025\n\013MOEKEMAH" +
+      "BNN\030\242\234\001 \001(\r\022\025\n\013FDEGAMMGNGI\030\247\234\001 \001(\r\022\025\n\013CF" +
+      "KHDFPCHCL\030\250\234\001 \001(\r\022\025\n\013EKDNPKHMJIE\030\251\234\001 \001(\r" +
+      "\022\025\n\013MDBPICGKMLB\030\252\234\001 \001(\002\022\025\n\013LNFCPOINHKK\030\253" +
+      "\234\001 \001(\r\022\025\n\013IFHJIFEBKAO\030\254\234\001 \001(\r\022\025\n\013EPLABAA" +
+      "GCKE\030\255\234\001 \001(\010\022\025\n\013DMIEAHDCHFA\030\256\234\001 \001(\010\022\024\n\014e" +
+      "lement_type\030\002 \001(\r\022\016\n\006damage\030\016 \001(\002\022\025\n\013NJF" +
+      "MEBDIICN\030\257\234\001 \001(\002\022\025\n\013AFPBFDHCDNK\030\246\234\001 \001(\r\022" +
+      "\025\n\013IDENIGMCBJB\030\261\234\001 \001(\r\022\022\n\ndefense_id\030\t \001" +
+      "(\r\022\025\n\013PKOFLCBFEOA\030\262\234\001 \001(\010\022\025\n\013OMJGKPMPFBI" +
+      "\030\263\234\001 \001(\010\022\025\n\013GGAMPLOEPMG\030\264\234\001 \001(\010\022\025\n\013PLNPC" +
+      "MILPPD\030\265\234\001 \001(\r\022\025\n\013NILAPFIGLLH\030\266\234\001 \001(\002\022\025\n" +
+      "\013MHJDKCODNAA\030\267\234\001 \001(\r\022\024\n\013BNBBLJCDMPJ\030\264\007 \001" +
+      "(\r\022\023\n\013attacker_id\030\014 \001(\r\022\025\n\013MDECMKGHDAK\030\271" +
+      "\234\001 \001(\002\022 \n\030hit_retreat_angle_compat\030\005 \001(\005" +
+      "\022\025\n\013GMNALDFDANK\030\272\234\001 \001(\r\022\025\n\013JCPDJCGGJCC\030\273" +
+      "\234\001 \001(\r\022\024\n\013JILIGGDCLDH\030\223\r \001(\r\022\025\n\013BJHAEPGO" +
+      "AKM\030\275\234\001 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

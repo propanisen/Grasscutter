@@ -46,22 +46,22 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
     emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPKOrBuilder getNKPMILJNBBBOrBuilder();
 
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return Whether the shop field is set.
      */
     boolean hasShop();
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return The shop.
      */
     emu.grasscutter.net.proto.AutoChessShop._AutoChessShop getShop();
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      */
     emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder getShopOrBuilder();
 
     /**
-     * <code>uint32 MPKGOMIOBOL = 14;</code>
+     * <code>uint32 MPKGOMIOBOL = 20002;</code>
      * @return The mPKGOMIOBOL.
      */
     int getMPKGOMIOBOL();
@@ -135,10 +135,10 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       return nKPMILJNBBB_ == null ? emu.grasscutter.net.proto.EFOBFCPONPKOuterClass.EFOBFCPONPK.getDefaultInstance() : nKPMILJNBBB_;
     }
 
-    public static final int SHOP_FIELD_NUMBER = 1;
+    public static final int SHOP_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.AutoChessShop._AutoChessShop shop_;
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return Whether the shop field is set.
      */
     @java.lang.Override
@@ -146,7 +146,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      * @return The shop.
      */
     @java.lang.Override
@@ -154,17 +154,17 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       return shop_ == null ? emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.getDefaultInstance() : shop_;
     }
     /**
-     * <code>._AutoChessShop shop = 1;</code>
+     * <code>._AutoChessShop shop = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder getShopOrBuilder() {
       return shop_ == null ? emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.getDefaultInstance() : shop_;
     }
 
-    public static final int MPKGOMIOBOL_FIELD_NUMBER = 14;
+    public static final int MPKGOMIOBOL_FIELD_NUMBER = 20002;
     private int mPKGOMIOBOL_ = 0;
     /**
-     * <code>uint32 MPKGOMIOBOL = 14;</code>
+     * <code>uint32 MPKGOMIOBOL = 20002;</code>
      * @return The mPKGOMIOBOL.
      */
     @java.lang.Override
@@ -187,13 +187,13 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getShop());
-      }
-      if (mPKGOMIOBOL_ != 0) {
-        output.writeUInt32(14, mPKGOMIOBOL_);
+        output.writeMessage(6, getShop());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getNKPMILJNBBB());
+      }
+      if (mPKGOMIOBOL_ != 0) {
+        output.writeUInt32(20002, mPKGOMIOBOL_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -201,15 +201,15 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getShop());
-      }
-      if (mPKGOMIOBOL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, mPKGOMIOBOL_);
+          .computeMessageSize(6, getShop());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, getNKPMILJNBBB());
+      }
+      if (mPKGOMIOBOL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, mPKGOMIOBOL_);
       }
       return size;
     }
@@ -514,18 +514,13 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 50: {
                 input.readMessage(
                     internalGetShopFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 10
-              case 112: {
-                mPKGOMIOBOL_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
+              } // case 50
               case 160002: {
                 input.readMessage(
                     internalGetNKPMILJNBBBFieldBuilder().getBuilder(),
@@ -533,6 +528,11 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 160002
+              case 160016: {
+                mPKGOMIOBOL_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -673,14 +673,14 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutoChessShop._AutoChessShop, emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder, emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder> shopBuilder_;
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        * @return Whether the shop field is set.
        */
       public boolean hasShop() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        * @return The shop.
        */
       public emu.grasscutter.net.proto.AutoChessShop._AutoChessShop getShop() {
@@ -691,7 +691,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder setShop(emu.grasscutter.net.proto.AutoChessShop._AutoChessShop value) {
         if (shopBuilder_ == null) {
@@ -705,7 +705,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder setShop(
           emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder builderForValue) {
@@ -719,7 +719,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder mergeShop(emu.grasscutter.net.proto.AutoChessShop._AutoChessShop value) {
         if (shopBuilder_ == null) {
@@ -740,7 +740,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public Builder clearShop() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -753,7 +753,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder getShopBuilder() {
         bitField0_ |= 0x00000002;
@@ -761,7 +761,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return internalGetShopFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder getShopOrBuilder() {
         if (shopBuilder_ != null) {
@@ -772,7 +772,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._AutoChessShop shop = 1;</code>
+       * <code>._AutoChessShop shop = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutoChessShop._AutoChessShop, emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder, emu.grasscutter.net.proto.AutoChessShop._AutoChessShopOrBuilder> 
@@ -790,7 +790,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
 
       private int mPKGOMIOBOL_ ;
       /**
-       * <code>uint32 MPKGOMIOBOL = 14;</code>
+       * <code>uint32 MPKGOMIOBOL = 20002;</code>
        * @return The mPKGOMIOBOL.
        */
       @java.lang.Override
@@ -798,7 +798,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return mPKGOMIOBOL_;
       }
       /**
-       * <code>uint32 MPKGOMIOBOL = 14;</code>
+       * <code>uint32 MPKGOMIOBOL = 20002;</code>
        * @param value The mPKGOMIOBOL to set.
        * @return This builder for chaining.
        */
@@ -810,7 +810,7 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 MPKGOMIOBOL = 14;</code>
+       * <code>uint32 MPKGOMIOBOL = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMPKGOMIOBOL() {
@@ -886,11 +886,11 @@ public final class PrepareInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\022_PrepareInfo.proto\032\021EFOBFCPONPK.proto\032" +
-      "\024_AutoChessShop.proto\"g\n\014_PrepareInfo\022#\n" +
+      "\024_AutoChessShop.proto\"i\n\014_PrepareInfo\022#\n" +
       "\013NKPMILJNBBB\030\240\234\001 \001(\0132\014.EFOBFCPONPK\022\035\n\004sh" +
-      "op\030\001 \001(\0132\017._AutoChessShop\022\023\n\013MPKGOMIOBOL" +
-      "\030\016 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "op\030\006 \001(\0132\017._AutoChessShop\022\025\n\013MPKGOMIOBOL" +
+      "\030\242\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

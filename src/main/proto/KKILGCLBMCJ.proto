@@ -6,9 +6,9 @@ import "_ExamInfo.proto";
 import "_OrderInfo.proto";
 
 message KKILGCLBMCJ {
-  repeated uint32 BJPDBEKODPL = 11;
+  repeated uint32 BJPDBEKODPL = 20000;
   oneof detail {
-    _OrderInfo order_info = 9;
-    _ExamInfo exam_info = 7;
+    _OrderInfo order_info = 20001;
+    _ExamInfo exam_info = 20002;
   }
 }

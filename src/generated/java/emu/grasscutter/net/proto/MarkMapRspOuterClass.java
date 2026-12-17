@@ -31,31 +31,31 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> 
         getMarkListList();
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint getMarkList(int index);
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     int getMarkListCount();
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> 
         getMarkListOrBuilderList();
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getMarkListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -103,18 +103,18 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.MarkMapRspOuterClass.MarkMapRsp.class, emu.grasscutter.net.proto.MarkMapRspOuterClass.MarkMapRsp.Builder.class);
     }
 
-    public static final int MARK_LIST_FIELD_NUMBER = 10;
+    public static final int MARK_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> markList_;
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> getMarkListList() {
       return markList_;
     }
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> 
@@ -122,21 +122,21 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
       return markList_;
     }
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     @java.lang.Override
     public int getMarkListCount() {
       return markList_.size();
     }
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint getMarkList(int index) {
       return markList_.get(index);
     }
     /**
-     * <code>repeated .MapMarkPoint mark_list = 10;</code>
+     * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getMarkListOrBuilder(
@@ -144,10 +144,10 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
       return markList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
+        output.writeInt32(7, retcode_);
       }
       for (int i = 0; i < markList_.size(); i++) {
-        output.writeMessage(10, markList_.get(i));
+        output.writeMessage(11, markList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +181,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
+          .computeInt32Size(7, retcode_);
       }
 
           {
@@ -492,12 +492,12 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 56: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 82: {
+              } // case 56
+              case 90: {
                 emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.parser(),
@@ -509,7 +509,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
                   markListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> markListBuilder_;
 
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> getMarkListList() {
         if (markListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public int getMarkListCount() {
         if (markListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint getMarkList(int index) {
         if (markListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder setMarkList(
           int index, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint value) {
@@ -585,7 +585,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder setMarkList(
           int index, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder addMarkList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint value) {
         if (markListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder addMarkList(
           int index, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint value) {
@@ -628,7 +628,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder addMarkList(
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder addMarkList(
           int index, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder addAllMarkList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> values) {
@@ -671,7 +671,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder clearMarkList() {
         if (markListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public Builder removeMarkList(int index) {
         if (markListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder getMarkListBuilder(
           int index) {
         return internalGetMarkListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getMarkListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> 
            getMarkListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder addMarkListBuilder() {
         return internalGetMarkListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.getDefaultInstance());
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder addMarkListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.getDefaultInstance());
       }
       /**
-       * <code>repeated .MapMarkPoint mark_list = 10;</code>
+       * <code>repeated .MapMarkPoint mark_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder> 
            getMarkListBuilderList() {
@@ -763,7 +763,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -860,7 +860,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\020MarkMapRsp.proto\032\022MapMarkPoint.proto\032\r" +
       "Retcode.proto\"?\n\nMarkMapRsp\022 \n\tmark_list" +
-      "\030\n \003(\0132\r.MapMarkPoint\022\017\n\007retcode\030\005 \001(\005B\033" +
+      "\030\013 \003(\0132\r.MapMarkPoint\022\017\n\007retcode\030\007 \001(\005B\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "MCBKGPEICPJ.proto";
 
 message EquipStuffBagComp {
-  repeated MCBKGPEICPJ PEHHNBNKCCN = 1;
+  repeated MCBKGPEICPJ PEHHNBNKCCN = 20000;
 }

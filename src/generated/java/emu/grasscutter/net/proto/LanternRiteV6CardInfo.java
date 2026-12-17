@@ -31,55 +31,55 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail> 
         getCardGiftListList();
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail getCardGiftList(int index);
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     int getCardGiftListCount();
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetailOrBuilder> 
         getCardGiftListOrBuilderList();
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetailOrBuilder getCardGiftListOrBuilder(
         int index);
 
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail> 
         getCardTemplateListList();
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail getCardTemplateList(int index);
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     int getCardTemplateListCount();
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder> 
         getCardTemplateListOrBuilderList();
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder getCardTemplateListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 _claimed_gift_num = 4;</code>
+     * <code>uint32 _claimed_gift_num = 13;</code>
      * @return The claimedGiftNum.
      */
     int getClaimedGiftNum();
@@ -128,18 +128,18 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.class, emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.Builder.class);
     }
 
-    public static final int _CARD_GIFT_LIST_FIELD_NUMBER = 9;
+    public static final int _CARD_GIFT_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail> CardGiftList_;
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail> getCardGiftListList() {
       return CardGiftList_;
     }
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetailOrBuilder> 
@@ -147,21 +147,21 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
       return CardGiftList_;
     }
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     @java.lang.Override
     public int getCardGiftListCount() {
       return CardGiftList_.size();
     }
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail getCardGiftList(int index) {
       return CardGiftList_.get(index);
     }
     /**
-     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+     * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetailOrBuilder getCardGiftListOrBuilder(
@@ -169,18 +169,18 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
       return CardGiftList_.get(index);
     }
 
-    public static final int _CARD_TEMPLATE_LIST_FIELD_NUMBER = 7;
+    public static final int _CARD_TEMPLATE_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail> CardTemplateList_;
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail> getCardTemplateListList() {
       return CardTemplateList_;
     }
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder> 
@@ -188,21 +188,21 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
       return CardTemplateList_;
     }
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     @java.lang.Override
     public int getCardTemplateListCount() {
       return CardTemplateList_.size();
     }
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail getCardTemplateList(int index) {
       return CardTemplateList_.get(index);
     }
     /**
-     * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+     * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder getCardTemplateListOrBuilder(
@@ -210,10 +210,10 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
       return CardTemplateList_.get(index);
     }
 
-    public static final int _CLAIMED_GIFT_NUM_FIELD_NUMBER = 4;
+    public static final int _CLAIMED_GIFT_NUM_FIELD_NUMBER = 13;
     private int ClaimedGiftNum_ = 0;
     /**
-     * <code>uint32 _claimed_gift_num = 4;</code>
+     * <code>uint32 _claimed_gift_num = 13;</code>
      * @return The claimedGiftNum.
      */
     @java.lang.Override
@@ -235,23 +235,19 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (ClaimedGiftNum_ != 0) {
-        output.writeUInt32(4, ClaimedGiftNum_);
-      }
       for (int i = 0; i < CardTemplateList_.size(); i++) {
-        output.writeMessage(7, CardTemplateList_.get(i));
+        output.writeMessage(4, CardTemplateList_.get(i));
       }
       for (int i = 0; i < CardGiftList_.size(); i++) {
-        output.writeMessage(9, CardGiftList_.get(i));
+        output.writeMessage(10, CardGiftList_.get(i));
+      }
+      if (ClaimedGiftNum_ != 0) {
+        output.writeUInt32(13, ClaimedGiftNum_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ClaimedGiftNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, ClaimedGiftNum_);
-      }
 
           {
             final int count = CardTemplateList_.size();
@@ -270,6 +266,10 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (ClaimedGiftNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, ClaimedGiftNum_);
+      }
       return size;
     }
     @java.lang.Override
@@ -618,12 +618,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
-                ClaimedGiftNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 58: {
+              case 34: {
                 emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.parser(),
@@ -635,8 +630,8 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
                   CardTemplateListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 74: {
+              } // case 34
+              case 82: {
                 emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.parser(),
@@ -648,7 +643,12 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
                   CardGiftListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 82
+              case 104: {
+                ClaimedGiftNum_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -679,7 +679,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail, emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder, emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetailOrBuilder> CardGiftListBuilder_;
 
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail> getCardGiftListList() {
         if (CardGiftListBuilder_ == null) {
@@ -689,7 +689,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public int getCardGiftListCount() {
         if (CardGiftListBuilder_ == null) {
@@ -699,7 +699,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail getCardGiftList(int index) {
         if (CardGiftListBuilder_ == null) {
@@ -709,7 +709,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder setCardGiftList(
           int index, emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail value) {
@@ -724,7 +724,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder setCardGiftList(
           int index, emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder builderForValue) {
@@ -738,7 +738,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder addCardGiftList(emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail value) {
         if (CardGiftListBuilder_ == null) {
@@ -752,7 +752,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder addCardGiftList(
           int index, emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail value) {
@@ -767,7 +767,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder addCardGiftList(
           emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder builderForValue) {
@@ -781,7 +781,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder addCardGiftList(
           int index, emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder builderForValue) {
@@ -795,7 +795,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder addAllCardGiftList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail> values) {
@@ -810,7 +810,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder clearCardGiftList() {
         if (CardGiftListBuilder_ == null) {
@@ -823,7 +823,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public Builder removeCardGiftList(int index) {
         if (CardGiftListBuilder_ == null) {
@@ -836,14 +836,14 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder getCardGiftListBuilder(
           int index) {
         return internalGetCardGiftListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetailOrBuilder getCardGiftListOrBuilder(
           int index) {
@@ -853,7 +853,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetailOrBuilder> 
            getCardGiftListOrBuilderList() {
@@ -864,14 +864,14 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder addCardGiftListBuilder() {
         return internalGetCardGiftListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.getDefaultInstance());
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder addCardGiftListBuilder(
           int index) {
@@ -879,7 +879,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.getDefaultInstance());
       }
       /**
-       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 9;</code>
+       * <code>repeated ._LanV6LanternGiftDetail _card_gift_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV6LanternGiftDetail._LanV6LanternGiftDetail.Builder> 
            getCardGiftListBuilderList() {
@@ -913,7 +913,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder> CardTemplateListBuilder_;
 
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail> getCardTemplateListList() {
         if (CardTemplateListBuilder_ == null) {
@@ -923,7 +923,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public int getCardTemplateListCount() {
         if (CardTemplateListBuilder_ == null) {
@@ -933,7 +933,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail getCardTemplateList(int index) {
         if (CardTemplateListBuilder_ == null) {
@@ -943,7 +943,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder setCardTemplateList(
           int index, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail value) {
@@ -958,7 +958,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder setCardTemplateList(
           int index, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder builderForValue) {
@@ -972,7 +972,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder addCardTemplateList(emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail value) {
         if (CardTemplateListBuilder_ == null) {
@@ -986,7 +986,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder addCardTemplateList(
           int index, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail value) {
@@ -1001,7 +1001,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder addCardTemplateList(
           emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder builderForValue) {
@@ -1015,7 +1015,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder addCardTemplateList(
           int index, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder builderForValue) {
@@ -1029,7 +1029,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder addAllCardTemplateList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail> values) {
@@ -1044,7 +1044,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder clearCardTemplateList() {
         if (CardTemplateListBuilder_ == null) {
@@ -1057,7 +1057,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public Builder removeCardTemplateList(int index) {
         if (CardTemplateListBuilder_ == null) {
@@ -1070,14 +1070,14 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder getCardTemplateListBuilder(
           int index) {
         return internalGetCardTemplateListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder getCardTemplateListOrBuilder(
           int index) {
@@ -1087,7 +1087,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder> 
            getCardTemplateListOrBuilderList() {
@@ -1098,14 +1098,14 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder addCardTemplateListBuilder() {
         return internalGetCardTemplateListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.getDefaultInstance());
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder addCardTemplateListBuilder(
           int index) {
@@ -1113,7 +1113,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.getDefaultInstance());
       }
       /**
-       * <code>repeated ._LanV6CardDetail _card_template_list = 7;</code>
+       * <code>repeated ._LanV6CardDetail _card_template_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder> 
            getCardTemplateListBuilderList() {
@@ -1136,7 +1136,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
 
       private int ClaimedGiftNum_ ;
       /**
-       * <code>uint32 _claimed_gift_num = 4;</code>
+       * <code>uint32 _claimed_gift_num = 13;</code>
        * @return The claimedGiftNum.
        */
       @java.lang.Override
@@ -1144,7 +1144,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return ClaimedGiftNum_;
       }
       /**
-       * <code>uint32 _claimed_gift_num = 4;</code>
+       * <code>uint32 _claimed_gift_num = 13;</code>
        * @param value The claimedGiftNum to set.
        * @return This builder for chaining.
        */
@@ -1156,7 +1156,7 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _claimed_gift_num = 4;</code>
+       * <code>uint32 _claimed_gift_num = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearClaimedGiftNum() {
@@ -1234,9 +1234,9 @@ public final class LanternRiteV6CardInfo extends com.google.protobuf.GeneratedFi
       "\n\034_LanternRiteV6CardInfo.proto\032\026_LanV6Ca" +
       "rdDetail.proto\032\035_LanV6LanternGiftDetail." +
       "proto\"\226\001\n\026_LanternRiteV6CardInfo\0221\n\017_car" +
-      "d_gift_list\030\t \003(\0132\030._LanV6LanternGiftDet" +
-      "ail\022.\n\023_card_template_list\030\007 \003(\0132\021._LanV" +
-      "6CardDetail\022\031\n\021_claimed_gift_num\030\004 \001(\rB\033" +
+      "d_gift_list\030\n \003(\0132\030._LanV6LanternGiftDet" +
+      "ail\022.\n\023_card_template_list\030\004 \003(\0132\021._LanV" +
+      "6CardDetail\022\031\n\021_claimed_gift_num\030\r \001(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

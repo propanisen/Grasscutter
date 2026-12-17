@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "IHFAIFNHCKD.proto";
 
 message GBPENPLJMNG {
-  repeated IHFAIFNHCKD GNLLBEEPFFJ = 10;
+  repeated IHFAIFNHCKD GNLLBEEPFFJ = 20000;
 }

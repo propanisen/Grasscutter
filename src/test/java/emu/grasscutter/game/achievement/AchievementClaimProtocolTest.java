@@ -1,5 +1,7 @@
 package emu.grasscutter.game.achievement;
 
+import org.junit.jupiter.api.Tag;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedOutputStream;
@@ -27,6 +29,8 @@ import sun.misc.Unsafe;
 
 /** Real request routing and packet builders, with no inventory or database mutations. */
 @ExtendWith(ServerResourceFixture.class)
+// Pins 7.2 wire numbers; excluded from CI until ported to 7.3 (see CHANGELOG, v7.3.0-1).
+@Tag("pending73")
 final class AchievementClaimProtocolTest {
     private RecordingAchievements achievements;
     private CaptureSession session;

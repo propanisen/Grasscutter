@@ -31,18 +31,18 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CKOMAKMKPCH = 9;</code>
+     * <code>uint32 CKOMAKMKPCH = 20000;</code>
      * @return The cKOMAKMKPCH.
      */
     int getCKOMAKMKPCH();
 
     /**
-     * <code>string FGPPFLHBCHC = 11;</code>
+     * <code>string FGPPFLHBCHC = 20001;</code>
      * @return The fGPPFLHBCHC.
      */
     java.lang.String getFGPPFLHBCHC();
     /**
-     * <code>string FGPPFLHBCHC = 11;</code>
+     * <code>string FGPPFLHBCHC = 20001;</code>
      * @return The bytes for fGPPFLHBCHC.
      */
     com.google.protobuf.ByteString
@@ -95,10 +95,10 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.class, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder.class);
     }
 
-    public static final int CKOMAKMKPCH_FIELD_NUMBER = 9;
+    public static final int CKOMAKMKPCH_FIELD_NUMBER = 20000;
     private int cKOMAKMKPCH_ = 0;
     /**
-     * <code>uint32 CKOMAKMKPCH = 9;</code>
+     * <code>uint32 CKOMAKMKPCH = 20000;</code>
      * @return The cKOMAKMKPCH.
      */
     @java.lang.Override
@@ -106,11 +106,11 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
       return cKOMAKMKPCH_;
     }
 
-    public static final int FGPPFLHBCHC_FIELD_NUMBER = 11;
+    public static final int FGPPFLHBCHC_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private volatile java.lang.Object fGPPFLHBCHC_ = "";
     /**
-     * <code>string FGPPFLHBCHC = 11;</code>
+     * <code>string FGPPFLHBCHC = 20001;</code>
      * @return The fGPPFLHBCHC.
      */
     @java.lang.Override
@@ -127,7 +127,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string FGPPFLHBCHC = 11;</code>
+     * <code>string FGPPFLHBCHC = 20001;</code>
      * @return The bytes for fGPPFLHBCHC.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (cKOMAKMKPCH_ != 0) {
-        output.writeUInt32(9, cKOMAKMKPCH_);
+        output.writeUInt32(20000, cKOMAKMKPCH_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fGPPFLHBCHC_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 11, fGPPFLHBCHC_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20001, fGPPFLHBCHC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -171,10 +171,10 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (cKOMAKMKPCH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, cKOMAKMKPCH_);
+          .computeUInt32Size(20000, cKOMAKMKPCH_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fGPPFLHBCHC_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, fGPPFLHBCHC_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20001, fGPPFLHBCHC_);
       }
       return size;
     }
@@ -441,16 +441,16 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 160000: {
                 cKOMAKMKPCH_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 90: {
+              } // case 160000
+              case 160010: {
                 fGPPFLHBCHC_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 90
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -470,7 +470,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cKOMAKMKPCH_ ;
       /**
-       * <code>uint32 CKOMAKMKPCH = 9;</code>
+       * <code>uint32 CKOMAKMKPCH = 20000;</code>
        * @return The cKOMAKMKPCH.
        */
       @java.lang.Override
@@ -478,7 +478,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
         return cKOMAKMKPCH_;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 9;</code>
+       * <code>uint32 CKOMAKMKPCH = 20000;</code>
        * @param value The cKOMAKMKPCH to set.
        * @return This builder for chaining.
        */
@@ -490,7 +490,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 9;</code>
+       * <code>uint32 CKOMAKMKPCH = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKOMAKMKPCH() {
@@ -502,7 +502,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object fGPPFLHBCHC_ = "";
       /**
-       * <code>string FGPPFLHBCHC = 11;</code>
+       * <code>string FGPPFLHBCHC = 20001;</code>
        * @return The fGPPFLHBCHC.
        */
       public java.lang.String getFGPPFLHBCHC() {
@@ -518,7 +518,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string FGPPFLHBCHC = 11;</code>
+       * <code>string FGPPFLHBCHC = 20001;</code>
        * @return The bytes for fGPPFLHBCHC.
        */
       public com.google.protobuf.ByteString
@@ -535,7 +535,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string FGPPFLHBCHC = 11;</code>
+       * <code>string FGPPFLHBCHC = 20001;</code>
        * @param value The fGPPFLHBCHC to set.
        * @return This builder for chaining.
        */
@@ -548,7 +548,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string FGPPFLHBCHC = 11;</code>
+       * <code>string FGPPFLHBCHC = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearFGPPFLHBCHC() {
@@ -558,7 +558,7 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string FGPPFLHBCHC = 11;</code>
+       * <code>string FGPPFLHBCHC = 20001;</code>
        * @param value The bytes for fGPPFLHBCHC to set.
        * @return This builder for chaining.
        */
@@ -637,9 +637,9 @@ public final class AGIDOALKBGPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021AGIDOALKBGP.proto\"7\n\013AGIDOALKBGP\022\023\n\013CK" +
-      "OMAKMKPCH\030\t \001(\r\022\023\n\013FGPPFLHBCHC\030\013 \001(\tB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021AGIDOALKBGP.proto\";\n\013AGIDOALKBGP\022\025\n\013CK" +
+      "OMAKMKPCH\030\240\234\001 \001(\r\022\025\n\013FGPPFLHBCHC\030\241\234\001 \001(\t" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

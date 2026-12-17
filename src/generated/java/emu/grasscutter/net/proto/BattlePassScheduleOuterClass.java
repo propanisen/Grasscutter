@@ -31,150 +31,150 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BattlePassCycle cur_cycle = 6;</code>
+     * <code>.BattlePassCycle cur_cycle = 1;</code>
      * @return Whether the curCycle field is set.
      */
     boolean hasCurCycle();
     /**
-     * <code>.BattlePassCycle cur_cycle = 6;</code>
+     * <code>.BattlePassCycle cur_cycle = 1;</code>
      * @return The curCycle.
      */
     emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle getCurCycle();
     /**
-     * <code>.BattlePassCycle cur_cycle = 6;</code>
+     * <code>.BattlePassCycle cur_cycle = 1;</code>
      */
     emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycleOrBuilder getCurCycleOrBuilder();
 
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> 
         getRewardPlanOptionListList();
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption getRewardPlanOptionList(int index);
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     int getRewardPlanOptionListCount();
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOptionOrBuilder> 
         getRewardPlanOptionListOrBuilderList();
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOptionOrBuilder getRewardPlanOptionListOrBuilder(
         int index);
 
     /**
-     * <code>.BattlePassProduct product_info = 4;</code>
+     * <code>.BattlePassProduct product_info = 5;</code>
      * @return Whether the productInfo field is set.
      */
     boolean hasProductInfo();
     /**
-     * <code>.BattlePassProduct product_info = 4;</code>
+     * <code>.BattlePassProduct product_info = 5;</code>
      * @return The productInfo.
      */
     emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct getProductInfo();
     /**
-     * <code>.BattlePassProduct product_info = 4;</code>
+     * <code>.BattlePassProduct product_info = 5;</code>
      */
     emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProductOrBuilder getProductInfoOrBuilder();
 
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> 
         getRewardTakenListList();
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag getRewardTakenList(int index);
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     int getRewardTakenListCount();
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder> 
         getRewardTakenListOrBuilderList();
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder getRewardTakenListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 begin_time = 9;</code>
+     * <code>uint32 begin_time = 10;</code>
      * @return The beginTime.
      */
     int getBeginTime();
 
     /**
-     * <code>bool is_viewed = 12;</code>
+     * <code>bool is_viewed = 11;</code>
      * @return The isViewed.
      */
     boolean getIsViewed();
 
     /**
-     * <code>bool JIPEKMKKHOI = 8;</code>
+     * <code>bool JIPEKMKKHOI = 12;</code>
      * @return The jIPEKMKKHOI.
      */
     boolean getJIPEKMKKHOI();
 
     /**
-     * <code>bool is_extra_paid_reward_taken = 11;</code>
+     * <code>bool is_extra_paid_reward_taken = 8;</code>
      * @return The isExtraPaidRewardTaken.
      */
     boolean getIsExtraPaidRewardTaken();
 
     /**
-     * <code>uint32 cur_cycle_points = 14;</code>
+     * <code>uint32 cur_cycle_points = 2;</code>
      * @return The curCyclePoints.
      */
     int getCurCyclePoints();
 
     /**
-     * <code>uint32 schedule_id = 15;</code>
+     * <code>uint32 schedule_id = 13;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>uint32 point = 3;</code>
+     * <code>uint32 point = 4;</code>
      * @return The point.
      */
     int getPoint();
 
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
      * @return The enum numeric value on the wire for unlockStatus.
      */
     int getUnlockStatusValue();
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
      * @return The unlockStatus.
      */
     emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus getUnlockStatus();
 
     /**
-     * <code>uint32 paid_platform_flags = 7;</code>
+     * <code>uint32 paid_platform_flags = 3;</code>
      * @return The paidPlatformFlags.
      */
     int getPaidPlatformFlags();
 
     /**
-     * <code>uint32 level = 5;</code>
+     * <code>uint32 level = 14;</code>
      * @return The level.
      */
     int getLevel();
 
     /**
-     * <code>uint32 end_time = 10;</code>
+     * <code>uint32 end_time = 7;</code>
      * @return The endTime.
      */
     int getEndTime();
@@ -225,10 +225,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int CUR_CYCLE_FIELD_NUMBER = 6;
+    public static final int CUR_CYCLE_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle curCycle_;
     /**
-     * <code>.BattlePassCycle cur_cycle = 6;</code>
+     * <code>.BattlePassCycle cur_cycle = 1;</code>
      * @return Whether the curCycle field is set.
      */
     @java.lang.Override
@@ -236,7 +236,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BattlePassCycle cur_cycle = 6;</code>
+     * <code>.BattlePassCycle cur_cycle = 1;</code>
      * @return The curCycle.
      */
     @java.lang.Override
@@ -244,25 +244,25 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return curCycle_ == null ? emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.getDefaultInstance() : curCycle_;
     }
     /**
-     * <code>.BattlePassCycle cur_cycle = 6;</code>
+     * <code>.BattlePassCycle cur_cycle = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycleOrBuilder getCurCycleOrBuilder() {
       return curCycle_ == null ? emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.getDefaultInstance() : curCycle_;
     }
 
-    public static final int _REWARD_PLAN_OPTION_LIST_FIELD_NUMBER = 2;
+    public static final int _REWARD_PLAN_OPTION_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> RewardPlanOptionList_;
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> getRewardPlanOptionListList() {
       return RewardPlanOptionList_;
     }
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOptionOrBuilder> 
@@ -270,21 +270,21 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return RewardPlanOptionList_;
     }
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     @java.lang.Override
     public int getRewardPlanOptionListCount() {
       return RewardPlanOptionList_.size();
     }
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption getRewardPlanOptionList(int index) {
       return RewardPlanOptionList_.get(index);
     }
     /**
-     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+     * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOptionOrBuilder getRewardPlanOptionListOrBuilder(
@@ -292,10 +292,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return RewardPlanOptionList_.get(index);
     }
 
-    public static final int PRODUCT_INFO_FIELD_NUMBER = 4;
+    public static final int PRODUCT_INFO_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct productInfo_;
     /**
-     * <code>.BattlePassProduct product_info = 4;</code>
+     * <code>.BattlePassProduct product_info = 5;</code>
      * @return Whether the productInfo field is set.
      */
     @java.lang.Override
@@ -303,7 +303,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.BattlePassProduct product_info = 4;</code>
+     * <code>.BattlePassProduct product_info = 5;</code>
      * @return The productInfo.
      */
     @java.lang.Override
@@ -311,25 +311,25 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return productInfo_ == null ? emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.getDefaultInstance() : productInfo_;
     }
     /**
-     * <code>.BattlePassProduct product_info = 4;</code>
+     * <code>.BattlePassProduct product_info = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProductOrBuilder getProductInfoOrBuilder() {
       return productInfo_ == null ? emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.getDefaultInstance() : productInfo_;
     }
 
-    public static final int REWARD_TAKEN_LIST_FIELD_NUMBER = 1;
+    public static final int REWARD_TAKEN_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> rewardTakenList_;
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> getRewardTakenListList() {
       return rewardTakenList_;
     }
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder> 
@@ -337,21 +337,21 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return rewardTakenList_;
     }
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     @java.lang.Override
     public int getRewardTakenListCount() {
       return rewardTakenList_.size();
     }
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag getRewardTakenList(int index) {
       return rewardTakenList_.get(index);
     }
     /**
-     * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+     * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder getRewardTakenListOrBuilder(
@@ -359,10 +359,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return rewardTakenList_.get(index);
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 9;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 10;
     private int beginTime_ = 0;
     /**
-     * <code>uint32 begin_time = 9;</code>
+     * <code>uint32 begin_time = 10;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -370,10 +370,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return beginTime_;
     }
 
-    public static final int IS_VIEWED_FIELD_NUMBER = 12;
+    public static final int IS_VIEWED_FIELD_NUMBER = 11;
     private boolean isViewed_ = false;
     /**
-     * <code>bool is_viewed = 12;</code>
+     * <code>bool is_viewed = 11;</code>
      * @return The isViewed.
      */
     @java.lang.Override
@@ -381,10 +381,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return isViewed_;
     }
 
-    public static final int JIPEKMKKHOI_FIELD_NUMBER = 8;
+    public static final int JIPEKMKKHOI_FIELD_NUMBER = 12;
     private boolean jIPEKMKKHOI_ = false;
     /**
-     * <code>bool JIPEKMKKHOI = 8;</code>
+     * <code>bool JIPEKMKKHOI = 12;</code>
      * @return The jIPEKMKKHOI.
      */
     @java.lang.Override
@@ -392,10 +392,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return jIPEKMKKHOI_;
     }
 
-    public static final int IS_EXTRA_PAID_REWARD_TAKEN_FIELD_NUMBER = 11;
+    public static final int IS_EXTRA_PAID_REWARD_TAKEN_FIELD_NUMBER = 8;
     private boolean isExtraPaidRewardTaken_ = false;
     /**
-     * <code>bool is_extra_paid_reward_taken = 11;</code>
+     * <code>bool is_extra_paid_reward_taken = 8;</code>
      * @return The isExtraPaidRewardTaken.
      */
     @java.lang.Override
@@ -403,10 +403,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return isExtraPaidRewardTaken_;
     }
 
-    public static final int CUR_CYCLE_POINTS_FIELD_NUMBER = 14;
+    public static final int CUR_CYCLE_POINTS_FIELD_NUMBER = 2;
     private int curCyclePoints_ = 0;
     /**
-     * <code>uint32 cur_cycle_points = 14;</code>
+     * <code>uint32 cur_cycle_points = 2;</code>
      * @return The curCyclePoints.
      */
     @java.lang.Override
@@ -414,10 +414,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return curCyclePoints_;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 15;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 13;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 15;</code>
+     * <code>uint32 schedule_id = 13;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -425,10 +425,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return scheduleId_;
     }
 
-    public static final int POINT_FIELD_NUMBER = 3;
+    public static final int POINT_FIELD_NUMBER = 4;
     private int point_ = 0;
     /**
-     * <code>uint32 point = 3;</code>
+     * <code>uint32 point = 4;</code>
      * @return The point.
      */
     @java.lang.Override
@@ -436,17 +436,17 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return point_;
     }
 
-    public static final int UNLOCK_STATUS_FIELD_NUMBER = 13;
+    public static final int UNLOCK_STATUS_FIELD_NUMBER = 9;
     private int unlockStatus_ = 0;
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
      * @return The enum numeric value on the wire for unlockStatus.
      */
     @java.lang.Override public int getUnlockStatusValue() {
       return unlockStatus_;
     }
     /**
-     * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+     * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
      * @return The unlockStatus.
      */
     @java.lang.Override public emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus getUnlockStatus() {
@@ -454,10 +454,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.UNRECOGNIZED : result;
     }
 
-    public static final int PAID_PLATFORM_FLAGS_FIELD_NUMBER = 7;
+    public static final int PAID_PLATFORM_FLAGS_FIELD_NUMBER = 3;
     private int paidPlatformFlags_ = 0;
     /**
-     * <code>uint32 paid_platform_flags = 7;</code>
+     * <code>uint32 paid_platform_flags = 3;</code>
      * @return The paidPlatformFlags.
      */
     @java.lang.Override
@@ -465,10 +465,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return paidPlatformFlags_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 5;
+    public static final int LEVEL_FIELD_NUMBER = 14;
     private int level_ = 0;
     /**
-     * <code>uint32 level = 5;</code>
+     * <code>uint32 level = 14;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -476,10 +476,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return level_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 10;
+    public static final int END_TIME_FIELD_NUMBER = 7;
     private int endTime_ = 0;
     /**
-     * <code>uint32 end_time = 10;</code>
+     * <code>uint32 end_time = 7;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -501,64 +501,75 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < rewardTakenList_.size(); i++) {
-        output.writeMessage(1, rewardTakenList_.get(i));
-      }
-      for (int i = 0; i < RewardPlanOptionList_.size(); i++) {
-        output.writeMessage(2, RewardPlanOptionList_.get(i));
-      }
-      if (point_ != 0) {
-        output.writeUInt32(3, point_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(4, getProductInfo());
-      }
-      if (level_ != 0) {
-        output.writeUInt32(5, level_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getCurCycle());
-      }
-      if (paidPlatformFlags_ != 0) {
-        output.writeUInt32(7, paidPlatformFlags_);
-      }
-      if (jIPEKMKKHOI_ != false) {
-        output.writeBool(8, jIPEKMKKHOI_);
-      }
-      if (beginTime_ != 0) {
-        output.writeUInt32(9, beginTime_);
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(10, endTime_);
-      }
-      if (isExtraPaidRewardTaken_ != false) {
-        output.writeBool(11, isExtraPaidRewardTaken_);
-      }
-      if (isViewed_ != false) {
-        output.writeBool(12, isViewed_);
-      }
-      if (unlockStatus_ != emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID.getNumber()) {
-        output.writeEnum(13, unlockStatus_);
+        output.writeMessage(1, getCurCycle());
       }
       if (curCyclePoints_ != 0) {
-        output.writeUInt32(14, curCyclePoints_);
+        output.writeUInt32(2, curCyclePoints_);
+      }
+      if (paidPlatformFlags_ != 0) {
+        output.writeUInt32(3, paidPlatformFlags_);
+      }
+      if (point_ != 0) {
+        output.writeUInt32(4, point_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(5, getProductInfo());
+      }
+      for (int i = 0; i < RewardPlanOptionList_.size(); i++) {
+        output.writeMessage(6, RewardPlanOptionList_.get(i));
+      }
+      if (endTime_ != 0) {
+        output.writeUInt32(7, endTime_);
+      }
+      if (isExtraPaidRewardTaken_ != false) {
+        output.writeBool(8, isExtraPaidRewardTaken_);
+      }
+      if (unlockStatus_ != emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID.getNumber()) {
+        output.writeEnum(9, unlockStatus_);
+      }
+      if (beginTime_ != 0) {
+        output.writeUInt32(10, beginTime_);
+      }
+      if (isViewed_ != false) {
+        output.writeBool(11, isViewed_);
+      }
+      if (jIPEKMKKHOI_ != false) {
+        output.writeBool(12, jIPEKMKKHOI_);
       }
       if (scheduleId_ != 0) {
-        output.writeUInt32(15, scheduleId_);
+        output.writeUInt32(13, scheduleId_);
+      }
+      if (level_ != 0) {
+        output.writeUInt32(14, level_);
+      }
+      for (int i = 0; i < rewardTakenList_.size(); i++) {
+        output.writeMessage(15, rewardTakenList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = rewardTakenList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(rewardTakenList_.get(i));
-            }
-            size += 1 * count;
-          }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getCurCycle());
+      }
+      if (curCyclePoints_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, curCyclePoints_);
+      }
+      if (paidPlatformFlags_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, paidPlatformFlags_);
+      }
+      if (point_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, point_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getProductInfo());
+      }
 
           {
             final int count = RewardPlanOptionList_.size();
@@ -568,58 +579,47 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
             }
             size += 1 * count;
           }
-      if (point_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, point_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getProductInfo());
-      }
-      if (level_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, level_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getCurCycle());
-      }
-      if (paidPlatformFlags_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, paidPlatformFlags_);
-      }
-      if (jIPEKMKKHOI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, jIPEKMKKHOI_);
-      }
-      if (beginTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, beginTime_);
-      }
       if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, endTime_);
+          .computeUInt32Size(7, endTime_);
       }
       if (isExtraPaidRewardTaken_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isExtraPaidRewardTaken_);
-      }
-      if (isViewed_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isViewed_);
+          .computeBoolSize(8, isExtraPaidRewardTaken_);
       }
       if (unlockStatus_ != emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, unlockStatus_);
+          .computeEnumSize(9, unlockStatus_);
       }
-      if (curCyclePoints_ != 0) {
+      if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, curCyclePoints_);
+          .computeUInt32Size(10, beginTime_);
+      }
+      if (isViewed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isViewed_);
+      }
+      if (jIPEKMKKHOI_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, jIPEKMKKHOI_);
       }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, scheduleId_);
+          .computeUInt32Size(13, scheduleId_);
       }
+      if (level_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, level_);
+      }
+
+          {
+            final int count = rewardTakenList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(rewardTakenList_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -1138,19 +1138,35 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.parser(),
-                        extensionRegistry);
-                if (rewardTakenListBuilder_ == null) {
-                  ensureRewardTakenListIsMutable();
-                  rewardTakenList_.add(m);
-                } else {
-                  rewardTakenListBuilder_.addMessage(m);
-                }
+                input.readMessage(
+                    internalGetCurCycleFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
+              case 16: {
+                curCyclePoints_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 16
+              case 24: {
+                paidPlatformFlags_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 24
+              case 32: {
+                point_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 32
+              case 42: {
+                input.readMessage(
+                    internalGetProductInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 42
+              case 50: {
                 emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.parser(),
@@ -1162,76 +1178,60 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
                   RewardPlanOptionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 24: {
-                point_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 24
-              case 34: {
-                input.readMessage(
-                    internalGetProductInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 34
-              case 40: {
-                level_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 40
-              case 50: {
-                input.readMessage(
-                    internalGetCurCycleFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
               } // case 50
               case 56: {
-                paidPlatformFlags_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 56
-              case 64: {
-                jIPEKMKKHOI_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 64
-              case 72: {
-                beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 72
-              case 80: {
                 endTime_ = input.readUInt32();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 80
-              case 88: {
+              } // case 56
+              case 64: {
                 isExtraPaidRewardTaken_ = input.readBool();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 88
-              case 96: {
-                isViewed_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 96
-              case 104: {
+              } // case 64
+              case 72: {
                 unlockStatus_ = input.readEnum();
                 bitField0_ |= 0x00000800;
                 break;
-              } // case 104
-              case 112: {
-                curCyclePoints_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+              } // case 72
+              case 80: {
+                beginTime_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 112
-              case 120: {
+              } // case 80
+              case 88: {
+                isViewed_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 88
+              case 96: {
+                jIPEKMKKHOI_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 96
+              case 104: {
                 scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 120
+              } // case 104
+              case 112: {
+                level_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 112
+              case 122: {
+                emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.parser(),
+                        extensionRegistry);
+                if (rewardTakenListBuilder_ == null) {
+                  ensureRewardTakenListIsMutable();
+                  rewardTakenList_.add(m);
+                } else {
+                  rewardTakenListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1253,14 +1253,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle, emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.Builder, emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycleOrBuilder> curCycleBuilder_;
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        * @return Whether the curCycle field is set.
        */
       public boolean hasCurCycle() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        * @return The curCycle.
        */
       public emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle getCurCycle() {
@@ -1271,7 +1271,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        */
       public Builder setCurCycle(emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle value) {
         if (curCycleBuilder_ == null) {
@@ -1285,7 +1285,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        */
       public Builder setCurCycle(
           emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.Builder builderForValue) {
@@ -1299,7 +1299,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        */
       public Builder mergeCurCycle(emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle value) {
         if (curCycleBuilder_ == null) {
@@ -1320,7 +1320,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        */
       public Builder clearCurCycle() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1333,7 +1333,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        */
       public emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.Builder getCurCycleBuilder() {
         bitField0_ |= 0x00000001;
@@ -1341,7 +1341,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return internalGetCurCycleFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        */
       public emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycleOrBuilder getCurCycleOrBuilder() {
         if (curCycleBuilder_ != null) {
@@ -1352,7 +1352,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.BattlePassCycle cur_cycle = 6;</code>
+       * <code>.BattlePassCycle cur_cycle = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle, emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle.Builder, emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycleOrBuilder> 
@@ -1381,7 +1381,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOptionOrBuilder> RewardPlanOptionListBuilder_;
 
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> getRewardPlanOptionListList() {
         if (RewardPlanOptionListBuilder_ == null) {
@@ -1391,7 +1391,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public int getRewardPlanOptionListCount() {
         if (RewardPlanOptionListBuilder_ == null) {
@@ -1401,7 +1401,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption getRewardPlanOptionList(int index) {
         if (RewardPlanOptionListBuilder_ == null) {
@@ -1411,7 +1411,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder setRewardPlanOptionList(
           int index, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption value) {
@@ -1426,7 +1426,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder setRewardPlanOptionList(
           int index, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder builderForValue) {
@@ -1440,7 +1440,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder addRewardPlanOptionList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption value) {
         if (RewardPlanOptionListBuilder_ == null) {
@@ -1454,7 +1454,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder addRewardPlanOptionList(
           int index, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption value) {
@@ -1469,7 +1469,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder addRewardPlanOptionList(
           emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder builderForValue) {
@@ -1483,7 +1483,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder addRewardPlanOptionList(
           int index, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder builderForValue) {
@@ -1497,7 +1497,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder addAllRewardPlanOptionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> values) {
@@ -1512,7 +1512,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder clearRewardPlanOptionList() {
         if (RewardPlanOptionListBuilder_ == null) {
@@ -1525,7 +1525,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public Builder removeRewardPlanOptionList(int index) {
         if (RewardPlanOptionListBuilder_ == null) {
@@ -1538,14 +1538,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder getRewardPlanOptionListBuilder(
           int index) {
         return internalGetRewardPlanOptionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOptionOrBuilder getRewardPlanOptionListOrBuilder(
           int index) {
@@ -1555,7 +1555,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOptionOrBuilder> 
            getRewardPlanOptionListOrBuilderList() {
@@ -1566,14 +1566,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder addRewardPlanOptionListBuilder() {
         return internalGetRewardPlanOptionListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder addRewardPlanOptionListBuilder(
           int index) {
@@ -1581,7 +1581,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 2;</code>
+       * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder> 
            getRewardPlanOptionListBuilderList() {
@@ -1606,14 +1606,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct, emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.Builder, emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProductOrBuilder> productInfoBuilder_;
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        * @return Whether the productInfo field is set.
        */
       public boolean hasProductInfo() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        * @return The productInfo.
        */
       public emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct getProductInfo() {
@@ -1624,7 +1624,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        */
       public Builder setProductInfo(emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct value) {
         if (productInfoBuilder_ == null) {
@@ -1638,7 +1638,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        */
       public Builder setProductInfo(
           emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.Builder builderForValue) {
@@ -1652,7 +1652,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        */
       public Builder mergeProductInfo(emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct value) {
         if (productInfoBuilder_ == null) {
@@ -1673,7 +1673,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        */
       public Builder clearProductInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1686,7 +1686,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        */
       public emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.Builder getProductInfoBuilder() {
         bitField0_ |= 0x00000004;
@@ -1694,7 +1694,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return internalGetProductInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        */
       public emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProductOrBuilder getProductInfoOrBuilder() {
         if (productInfoBuilder_ != null) {
@@ -1705,7 +1705,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.BattlePassProduct product_info = 4;</code>
+       * <code>.BattlePassProduct product_info = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct, emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct.Builder, emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProductOrBuilder> 
@@ -1734,7 +1734,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder> rewardTakenListBuilder_;
 
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> getRewardTakenListList() {
         if (rewardTakenListBuilder_ == null) {
@@ -1744,7 +1744,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public int getRewardTakenListCount() {
         if (rewardTakenListBuilder_ == null) {
@@ -1754,7 +1754,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag getRewardTakenList(int index) {
         if (rewardTakenListBuilder_ == null) {
@@ -1764,7 +1764,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder setRewardTakenList(
           int index, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag value) {
@@ -1779,7 +1779,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder setRewardTakenList(
           int index, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder builderForValue) {
@@ -1793,7 +1793,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder addRewardTakenList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag value) {
         if (rewardTakenListBuilder_ == null) {
@@ -1807,7 +1807,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder addRewardTakenList(
           int index, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag value) {
@@ -1822,7 +1822,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder addRewardTakenList(
           emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder builderForValue) {
@@ -1836,7 +1836,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder addRewardTakenList(
           int index, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder builderForValue) {
@@ -1850,7 +1850,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder addAllRewardTakenList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> values) {
@@ -1865,7 +1865,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder clearRewardTakenList() {
         if (rewardTakenListBuilder_ == null) {
@@ -1878,7 +1878,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public Builder removeRewardTakenList(int index) {
         if (rewardTakenListBuilder_ == null) {
@@ -1891,14 +1891,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder getRewardTakenListBuilder(
           int index) {
         return internalGetRewardTakenListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder getRewardTakenListOrBuilder(
           int index) {
@@ -1908,7 +1908,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder> 
            getRewardTakenListOrBuilderList() {
@@ -1919,14 +1919,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder addRewardTakenListBuilder() {
         return internalGetRewardTakenListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.getDefaultInstance());
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder addRewardTakenListBuilder(
           int index) {
@@ -1934,7 +1934,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.getDefaultInstance());
       }
       /**
-       * <code>repeated .BattlePassRewardTag reward_taken_list = 1;</code>
+       * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder> 
            getRewardTakenListBuilderList() {
@@ -1957,7 +1957,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 9;</code>
+       * <code>uint32 begin_time = 10;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -1965,7 +1965,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 9;</code>
+       * <code>uint32 begin_time = 10;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -1977,7 +1977,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 begin_time = 9;</code>
+       * <code>uint32 begin_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -1989,7 +1989,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private boolean isViewed_ ;
       /**
-       * <code>bool is_viewed = 12;</code>
+       * <code>bool is_viewed = 11;</code>
        * @return The isViewed.
        */
       @java.lang.Override
@@ -1997,7 +1997,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return isViewed_;
       }
       /**
-       * <code>bool is_viewed = 12;</code>
+       * <code>bool is_viewed = 11;</code>
        * @param value The isViewed to set.
        * @return This builder for chaining.
        */
@@ -2009,7 +2009,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_viewed = 12;</code>
+       * <code>bool is_viewed = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsViewed() {
@@ -2021,7 +2021,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private boolean jIPEKMKKHOI_ ;
       /**
-       * <code>bool JIPEKMKKHOI = 8;</code>
+       * <code>bool JIPEKMKKHOI = 12;</code>
        * @return The jIPEKMKKHOI.
        */
       @java.lang.Override
@@ -2029,7 +2029,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return jIPEKMKKHOI_;
       }
       /**
-       * <code>bool JIPEKMKKHOI = 8;</code>
+       * <code>bool JIPEKMKKHOI = 12;</code>
        * @param value The jIPEKMKKHOI to set.
        * @return This builder for chaining.
        */
@@ -2041,7 +2041,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool JIPEKMKKHOI = 8;</code>
+       * <code>bool JIPEKMKKHOI = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearJIPEKMKKHOI() {
@@ -2053,7 +2053,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private boolean isExtraPaidRewardTaken_ ;
       /**
-       * <code>bool is_extra_paid_reward_taken = 11;</code>
+       * <code>bool is_extra_paid_reward_taken = 8;</code>
        * @return The isExtraPaidRewardTaken.
        */
       @java.lang.Override
@@ -2061,7 +2061,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return isExtraPaidRewardTaken_;
       }
       /**
-       * <code>bool is_extra_paid_reward_taken = 11;</code>
+       * <code>bool is_extra_paid_reward_taken = 8;</code>
        * @param value The isExtraPaidRewardTaken to set.
        * @return This builder for chaining.
        */
@@ -2073,7 +2073,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_extra_paid_reward_taken = 11;</code>
+       * <code>bool is_extra_paid_reward_taken = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsExtraPaidRewardTaken() {
@@ -2085,7 +2085,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int curCyclePoints_ ;
       /**
-       * <code>uint32 cur_cycle_points = 14;</code>
+       * <code>uint32 cur_cycle_points = 2;</code>
        * @return The curCyclePoints.
        */
       @java.lang.Override
@@ -2093,7 +2093,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return curCyclePoints_;
       }
       /**
-       * <code>uint32 cur_cycle_points = 14;</code>
+       * <code>uint32 cur_cycle_points = 2;</code>
        * @param value The curCyclePoints to set.
        * @return This builder for chaining.
        */
@@ -2105,7 +2105,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 cur_cycle_points = 14;</code>
+       * <code>uint32 cur_cycle_points = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurCyclePoints() {
@@ -2117,7 +2117,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 15;</code>
+       * <code>uint32 schedule_id = 13;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -2125,7 +2125,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 15;</code>
+       * <code>uint32 schedule_id = 13;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -2137,7 +2137,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 15;</code>
+       * <code>uint32 schedule_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -2149,7 +2149,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int point_ ;
       /**
-       * <code>uint32 point = 3;</code>
+       * <code>uint32 point = 4;</code>
        * @return The point.
        */
       @java.lang.Override
@@ -2157,7 +2157,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return point_;
       }
       /**
-       * <code>uint32 point = 3;</code>
+       * <code>uint32 point = 4;</code>
        * @param value The point to set.
        * @return This builder for chaining.
        */
@@ -2169,7 +2169,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 point = 3;</code>
+       * <code>uint32 point = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPoint() {
@@ -2181,14 +2181,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int unlockStatus_ = 0;
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
        * @return The enum numeric value on the wire for unlockStatus.
        */
       @java.lang.Override public int getUnlockStatusValue() {
         return unlockStatus_;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
        * @param value The enum numeric value on the wire for unlockStatus to set.
        * @return This builder for chaining.
        */
@@ -2199,7 +2199,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
        * @return The unlockStatus.
        */
       @java.lang.Override
@@ -2208,7 +2208,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.UNRECOGNIZED : result;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
        * @param value The unlockStatus to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -2221,7 +2221,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.BattlePassUnlockStatus unlock_status = 13;</code>
+       * <code>.BattlePassUnlockStatus unlock_status = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockStatus() {
@@ -2233,7 +2233,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int paidPlatformFlags_ ;
       /**
-       * <code>uint32 paid_platform_flags = 7;</code>
+       * <code>uint32 paid_platform_flags = 3;</code>
        * @return The paidPlatformFlags.
        */
       @java.lang.Override
@@ -2241,7 +2241,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return paidPlatformFlags_;
       }
       /**
-       * <code>uint32 paid_platform_flags = 7;</code>
+       * <code>uint32 paid_platform_flags = 3;</code>
        * @param value The paidPlatformFlags to set.
        * @return This builder for chaining.
        */
@@ -2253,7 +2253,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 paid_platform_flags = 7;</code>
+       * <code>uint32 paid_platform_flags = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPaidPlatformFlags() {
@@ -2265,7 +2265,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int level_ ;
       /**
-       * <code>uint32 level = 5;</code>
+       * <code>uint32 level = 14;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -2273,7 +2273,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return level_;
       }
       /**
-       * <code>uint32 level = 5;</code>
+       * <code>uint32 level = 14;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -2285,7 +2285,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 level = 5;</code>
+       * <code>uint32 level = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -2297,7 +2297,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 10;</code>
+       * <code>uint32 end_time = 7;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -2305,7 +2305,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 10;</code>
+       * <code>uint32 end_time = 7;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -2317,7 +2317,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 end_time = 10;</code>
+       * <code>uint32 end_time = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -2397,18 +2397,18 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       "lePassRewardTag.proto\032\034BattlePassUnlockS" +
       "tatus.proto\032!_BattlePassRewardPlanOption" +
       ".proto\"\340\003\n\022BattlePassSchedule\022#\n\tcur_cyc" +
-      "le\030\006 \001(\0132\020.BattlePassCycle\022>\n\030_reward_pl" +
-      "an_option_list\030\002 \003(\0132\034._BattlePassReward" +
-      "PlanOption\022(\n\014product_info\030\004 \001(\0132\022.Battl" +
-      "ePassProduct\022/\n\021reward_taken_list\030\001 \003(\0132" +
-      "\024.BattlePassRewardTag\022\022\n\nbegin_time\030\t \001(" +
-      "\r\022\021\n\tis_viewed\030\014 \001(\010\022\023\n\013JIPEKMKKHOI\030\010 \001(" +
-      "\010\022\"\n\032is_extra_paid_reward_taken\030\013 \001(\010\022\030\n" +
-      "\020cur_cycle_points\030\016 \001(\r\022\023\n\013schedule_id\030\017" +
-      " \001(\r\022\r\n\005point\030\003 \001(\r\022.\n\runlock_status\030\r \001" +
+      "le\030\001 \001(\0132\020.BattlePassCycle\022>\n\030_reward_pl" +
+      "an_option_list\030\006 \003(\0132\034._BattlePassReward" +
+      "PlanOption\022(\n\014product_info\030\005 \001(\0132\022.Battl" +
+      "ePassProduct\022/\n\021reward_taken_list\030\017 \003(\0132" +
+      "\024.BattlePassRewardTag\022\022\n\nbegin_time\030\n \001(" +
+      "\r\022\021\n\tis_viewed\030\013 \001(\010\022\023\n\013JIPEKMKKHOI\030\014 \001(" +
+      "\010\022\"\n\032is_extra_paid_reward_taken\030\010 \001(\010\022\030\n" +
+      "\020cur_cycle_points\030\002 \001(\r\022\023\n\013schedule_id\030\r" +
+      " \001(\r\022\r\n\005point\030\004 \001(\r\022.\n\runlock_status\030\t \001" +
       "(\0162\027.BattlePassUnlockStatus\022\033\n\023paid_plat" +
-      "form_flags\030\007 \001(\r\022\r\n\005level\030\005 \001(\r\022\020\n\010end_t" +
-      "ime\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "form_flags\030\003 \001(\r\022\r\n\005level\030\016 \001(\r\022\020\n\010end_t" +
+      "ime\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

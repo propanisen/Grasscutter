@@ -3,12 +3,12 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message MPGPEKAFHJG {
-  bytes IFAKNOBICLA = 2;
-  bytes AOJHPEKFBEE = 3;
+  bytes IFAKNOBICLA = 20000;
+  bytes AOJHPEKFBEE = 20001;
   uint32 IPKFMNCHANM = 4;
   uint64 ICIOGPBPCJM = 1;
-  bool JLGJPDGAIGG = 21;
+  bool JLGJPDGAIGG = 20002;
   bool is_dirty = 22;
-  bool DEJLAEJOEEP = 6;
+  bool DEJLAEJOEEP = 20003;
   uint32 data_version = 5;
 }

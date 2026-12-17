@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "_CurrentPhase.proto";
 
 message TalkComp {
-  _CurrentPhase GEKGLENKCJA = 2;
-  repeated uint32 IMNCDNIEBIH = 3;
+  _CurrentPhase GEKGLENKCJA = 20000;
+  repeated uint32 IMNCDNIEBIH = 20001;
   int32 talk_id = 1;
 }

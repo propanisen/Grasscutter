@@ -6,6 +6,6 @@ import "ExhibitionDisplayInfo.proto";
 import "OnlinePlayerInfo.proto";
 
 message PBNLFGAMIGI {
-  OnlinePlayerInfo player_info = 14;
-  repeated ExhibitionDisplayInfo info_list = 4;
+  OnlinePlayerInfo player_info = 20000;
+  repeated ExhibitionDisplayInfo info_list = 20001;
 }

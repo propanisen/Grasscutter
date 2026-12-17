@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message KNPLPLPHFGH {
-  bool is_finish = 15;
-  bool is_open = 12;
-  uint32 left_time = 11;
-  uint32 level_id = 3;
+  bool is_finish = 20000;
+  bool is_open = 20001;
+  uint32 left_time = 20002;
+  uint32 level_id = 20003;
 }

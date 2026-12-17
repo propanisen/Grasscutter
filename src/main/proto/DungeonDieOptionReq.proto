@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "PlayerDieOption.proto";
 
 message DungeonDieOptionReq {
-  bool is_quit_immediately = 3;
-  PlayerDieOption die_option = 12;
+  bool is_quit_immediately = 10;
+  PlayerDieOption die_option = 13;
 }

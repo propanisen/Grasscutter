@@ -27,9 +27,9 @@ message OnlinePlayerInfo {
   uint32 uid = 1;
   PlatformType platform_type = 16;
   uint32 avatar_id = 4;
-  bool BLBGGMBGLKI = 18;
-  bool EEHKAIMJJDO = 17;
-  bool KOBLEBEGKJJ = 19;
+  bool BLBGGMBGLKI = 20002;
+  bool EEHKAIMJJDO = 20003;
+  bool KOBLEBEGKJJ = 20004;
   uint32 cur_player_num_in_world = 6;
   uint32 name_card_id = 9;
 }

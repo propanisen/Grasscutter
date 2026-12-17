@@ -10,9 +10,9 @@ import java.io.IOException;
 /**
  * Talking to a city's reputation officer (Hertha in Mondstadt) asks for the city's reputation.
  *
- * <p>In the 7.2 protocol dump the request (26100) carries the city id in field 4, and the response
- * (21262) carries retcode in field 5, the city id in field 8 and the reputation info in field 12,
- * the same city-id field name as the request. City reputation is not implemented and the fields
+ * <p>In the 7.3 protocol dump the request carries the city id in field 10, and the response
+ * carries retcode in field 11, the city id in field 5 and the reputation info in field 4 (7.2:
+ * request 4; response 5, 8 and 12). City reputation is not implemented and the fields
  * inside the reputation info are still obfuscated. Without any response the client waited for one;
  * with an empty reputation info it opened a blank reputation page that could not be closed. The
  * response now carries RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN: the page does not open (tested
@@ -20,9 +20,9 @@ import java.io.IOException;
  */
 @Opcodes(PacketOpcodes.GetCityReputationInfoReq)
 public class HandlerGetCityReputationInfoReq extends PacketHandler {
-    static final int REQ_CITY_ID = 4;
-    static final int RSP_CITY_ID = 8;
-    static final int RSP_RETCODE = 5;
+    static final int REQ_CITY_ID = 10;
+    static final int RSP_CITY_ID = 5;
+    static final int RSP_RETCODE = 11;
     static final int RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN = 7109;
     static final String NOT_OPEN_MESSAGE =
             "City reputation is not available on this server yet.";

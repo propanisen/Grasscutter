@@ -31,7 +31,7 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_reconfigure_party = 11;</code>
+     * <code>bool is_reconfigure_party = 14;</code>
      * @return The isReconfigureParty.
      */
     boolean getIsReconfigureParty();
@@ -78,10 +78,10 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.TowerSurrenderReqOuterClass.TowerSurrenderReq.class, emu.grasscutter.net.proto.TowerSurrenderReqOuterClass.TowerSurrenderReq.Builder.class);
     }
 
-    public static final int IS_RECONFIGURE_PARTY_FIELD_NUMBER = 11;
+    public static final int IS_RECONFIGURE_PARTY_FIELD_NUMBER = 14;
     private boolean isReconfigureParty_ = false;
     /**
-     * <code>bool is_reconfigure_party = 11;</code>
+     * <code>bool is_reconfigure_party = 14;</code>
      * @return The isReconfigureParty.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isReconfigureParty_ != false) {
-        output.writeBool(11, isReconfigureParty_);
+        output.writeBool(14, isReconfigureParty_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (isReconfigureParty_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isReconfigureParty_);
+          .computeBoolSize(14, isReconfigureParty_);
       }
       return size;
     }
@@ -363,11 +363,11 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 112: {
                 isReconfigureParty_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +387,7 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
 
       private boolean isReconfigureParty_ ;
       /**
-       * <code>bool is_reconfigure_party = 11;</code>
+       * <code>bool is_reconfigure_party = 14;</code>
        * @return The isReconfigureParty.
        */
       @java.lang.Override
@@ -395,7 +395,7 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
         return isReconfigureParty_;
       }
       /**
-       * <code>bool is_reconfigure_party = 11;</code>
+       * <code>bool is_reconfigure_party = 14;</code>
        * @param value The isReconfigureParty to set.
        * @return This builder for chaining.
        */
@@ -407,7 +407,7 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_reconfigure_party = 11;</code>
+       * <code>bool is_reconfigure_party = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsReconfigureParty() {
@@ -483,7 +483,7 @@ public final class TowerSurrenderReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027TowerSurrenderReq.proto\"1\n\021TowerSurren" +
-      "derReq\022\034\n\024is_reconfigure_party\030\013 \001(\010B8\n\031" +
+      "derReq\022\034\n\024is_reconfigure_party\030\016 \001(\010B8\n\031" +
       "emu.grasscutter.net.protoB\033TowerSurrende" +
       "rReqOuterClassb\006proto3"
     };

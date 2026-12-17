@@ -31,66 +31,66 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
         getBeyondItemHintList();
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getBeyondItemHint(int index);
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     int getBeyondItemHintCount();
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
         getBeyondItemHintOrBuilderList();
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getBeyondItemHintOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 mail_id_list = 11;</code>
+     * <code>repeated uint32 mail_id_list = 4;</code>
      * @return A list containing the mailIdList.
      */
     java.util.List<java.lang.Integer> getMailIdListList();
     /**
-     * <code>repeated uint32 mail_id_list = 11;</code>
+     * <code>repeated uint32 mail_id_list = 4;</code>
      * @return The count of mailIdList.
      */
     int getMailIdListCount();
     /**
-     * <code>repeated uint32 mail_id_list = 11;</code>
+     * <code>repeated uint32 mail_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
     int getMailIdList(int index);
 
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> 
         getItemListList();
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam getItemList(int index);
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EquipParamOuterClass.EquipParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     emu.grasscutter.net.proto.EquipParamOuterClass.EquipParamOrBuilder getItemListOrBuilder(
         int index);
@@ -146,18 +146,18 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.GetMailItemRspOuterClass.GetMailItemRsp.class, emu.grasscutter.net.proto.GetMailItemRspOuterClass.GetMailItemRsp.Builder.class);
     }
 
-    public static final int _BEYOND_ITEM_HINT_FIELD_NUMBER = 5;
+    public static final int _BEYOND_ITEM_HINT_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHint_;
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getBeyondItemHintList() {
       return BeyondItemHint_;
     }
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
@@ -165,21 +165,21 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       return BeyondItemHint_;
     }
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     @java.lang.Override
     public int getBeyondItemHintCount() {
       return BeyondItemHint_.size();
     }
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getBeyondItemHint(int index) {
       return BeyondItemHint_.get(index);
     }
     /**
-     * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+     * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getBeyondItemHintOrBuilder(
@@ -187,12 +187,12 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       return BeyondItemHint_.get(index);
     }
 
-    public static final int MAIL_ID_LIST_FIELD_NUMBER = 11;
+    public static final int MAIL_ID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mailIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 mail_id_list = 11;</code>
+     * <code>repeated uint32 mail_id_list = 4;</code>
      * @return A list containing the mailIdList.
      */
     @java.lang.Override
@@ -201,14 +201,14 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       return mailIdList_;
     }
     /**
-     * <code>repeated uint32 mail_id_list = 11;</code>
+     * <code>repeated uint32 mail_id_list = 4;</code>
      * @return The count of mailIdList.
      */
     public int getMailIdListCount() {
       return mailIdList_.size();
     }
     /**
-     * <code>repeated uint32 mail_id_list = 11;</code>
+     * <code>repeated uint32 mail_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
@@ -217,18 +217,18 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
     }
     private int mailIdListMemoizedSerializedSize = -1;
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 15;
+    public static final int ITEM_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> itemList_;
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EquipParamOuterClass.EquipParamOrBuilder> 
@@ -236,21 +236,21 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       return itemList_;
     }
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .EquipParam item_list = 15;</code>
+     * <code>repeated .EquipParam item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EquipParamOuterClass.EquipParamOrBuilder getItemListOrBuilder(
@@ -284,21 +284,21 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < BeyondItemHint_.size(); i++) {
-        output.writeMessage(5, BeyondItemHint_.get(i));
+      for (int i = 0; i < itemList_.size(); i++) {
+        output.writeMessage(2, itemList_.get(i));
       }
       if (getMailIdListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(mailIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < mailIdList_.size(); i++) {
         output.writeUInt32NoTag(mailIdList_.getInt(i));
       }
+      for (int i = 0; i < BeyondItemHint_.size(); i++) {
+        output.writeMessage(12, BeyondItemHint_.get(i));
+      }
       if (retcode_ != 0) {
         output.writeInt32(13, retcode_);
-      }
-      for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(15, itemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -306,10 +306,10 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       int size = 0;
 
           {
-            final int count = BeyondItemHint_.size();
+            final int count = itemList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(BeyondItemHint_.get(i));
+                .computeMessageSizeNoTag(itemList_.get(i));
             }
             size += 1 * count;
           }
@@ -327,19 +327,19 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
         mailIdListMemoizedSerializedSize = dataSize;
       }
+
+          {
+            final int count = BeyondItemHint_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(BeyondItemHint_.get(i));
+            }
+            size += 1 * count;
+          }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(13, retcode_);
       }
-
-          {
-            final int count = itemList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(itemList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -710,41 +710,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 42: {
-                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
-                        extensionRegistry);
-                if (BeyondItemHintBuilder_ == null) {
-                  ensureBeyondItemHintIsMutable();
-                  BeyondItemHint_.add(m);
-                } else {
-                  BeyondItemHintBuilder_.addMessage(m);
-                }
-                break;
-              } // case 42
-              case 88: {
-                int v = input.readUInt32();
-                ensureMailIdListIsMutable();
-                mailIdList_.addInt(v);
-                break;
-              } // case 88
-              case 90: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureMailIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  mailIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 90
-              case 104: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 104
-              case 122: {
+              case 18: {
                 emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.parser(),
@@ -756,7 +722,41 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 18
+              case 32: {
+                int v = input.readUInt32();
+                ensureMailIdListIsMutable();
+                mailIdList_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureMailIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  mailIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
+              case 98: {
+                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
+                        extensionRegistry);
+                if (BeyondItemHintBuilder_ == null) {
+                  ensureBeyondItemHintIsMutable();
+                  BeyondItemHint_.add(m);
+                } else {
+                  BeyondItemHintBuilder_.addMessage(m);
+                }
+                break;
+              } // case 98
+              case 104: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -787,7 +787,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> BeyondItemHintBuilder_;
 
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getBeyondItemHintList() {
         if (BeyondItemHintBuilder_ == null) {
@@ -797,7 +797,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public int getBeyondItemHintCount() {
         if (BeyondItemHintBuilder_ == null) {
@@ -807,7 +807,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getBeyondItemHint(int index) {
         if (BeyondItemHintBuilder_ == null) {
@@ -817,7 +817,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder setBeyondItemHint(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -832,7 +832,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder setBeyondItemHint(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -846,7 +846,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder addBeyondItemHint(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
         if (BeyondItemHintBuilder_ == null) {
@@ -860,7 +860,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder addBeyondItemHint(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -875,7 +875,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder addBeyondItemHint(
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -889,7 +889,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder addBeyondItemHint(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -903,7 +903,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder addAllBeyondItemHint(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
@@ -918,7 +918,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder clearBeyondItemHint() {
         if (BeyondItemHintBuilder_ == null) {
@@ -931,7 +931,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public Builder removeBeyondItemHint(int index) {
         if (BeyondItemHintBuilder_ == null) {
@@ -944,14 +944,14 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getBeyondItemHintBuilder(
           int index) {
         return internalGetBeyondItemHintFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getBeyondItemHintOrBuilder(
           int index) {
@@ -961,7 +961,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
            getBeyondItemHintOrBuilderList() {
@@ -972,14 +972,14 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addBeyondItemHintBuilder() {
         return internalGetBeyondItemHintFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addBeyondItemHintBuilder(
           int index) {
@@ -987,7 +987,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
             index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint _beyond_item_hint = 5;</code>
+       * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
            getBeyondItemHintBuilderList() {
@@ -1016,7 +1016,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 11;</code>
+       * <code>repeated uint32 mail_id_list = 4;</code>
        * @return A list containing the mailIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1025,14 +1025,14 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return mailIdList_;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 11;</code>
+       * <code>repeated uint32 mail_id_list = 4;</code>
        * @return The count of mailIdList.
        */
       public int getMailIdListCount() {
         return mailIdList_.size();
       }
       /**
-       * <code>repeated uint32 mail_id_list = 11;</code>
+       * <code>repeated uint32 mail_id_list = 4;</code>
        * @param index The index of the element to return.
        * @return The mailIdList at the given index.
        */
@@ -1040,7 +1040,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return mailIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 mail_id_list = 11;</code>
+       * <code>repeated uint32 mail_id_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The mailIdList to set.
        * @return This builder for chaining.
@@ -1055,7 +1055,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 11;</code>
+       * <code>repeated uint32 mail_id_list = 4;</code>
        * @param value The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -1068,7 +1068,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 11;</code>
+       * <code>repeated uint32 mail_id_list = 4;</code>
        * @param values The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -1082,7 +1082,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 11;</code>
+       * <code>repeated uint32 mail_id_list = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMailIdList() {
@@ -1105,7 +1105,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
           emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam, emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder, emu.grasscutter.net.proto.EquipParamOuterClass.EquipParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -1115,7 +1115,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -1125,7 +1125,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1135,7 +1135,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam value) {
@@ -1150,7 +1150,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder builderForValue) {
@@ -1164,7 +1164,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam value) {
         if (itemListBuilder_ == null) {
@@ -1178,7 +1178,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam value) {
@@ -1193,7 +1193,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder builderForValue) {
@@ -1207,7 +1207,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder builderForValue) {
@@ -1221,7 +1221,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> values) {
@@ -1236,7 +1236,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -1249,7 +1249,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1262,14 +1262,14 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.EquipParamOuterClass.EquipParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -1279,7 +1279,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EquipParamOuterClass.EquipParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -1290,14 +1290,14 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder addItemListBuilder(
           int index) {
@@ -1305,7 +1305,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
             index, emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .EquipParam item_list = 15;</code>
+       * <code>repeated .EquipParam item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.Builder> 
            getItemListBuilderList() {
@@ -1425,8 +1425,8 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
     java.lang.String[] descriptorData = {
       "\n\024GetMailItemRsp.proto\032\020EquipParam.proto" +
       "\032\016ItemHint.proto\"}\n\016GetMailItemRsp\022$\n\021_b" +
-      "eyond_item_hint\030\005 \003(\0132\t.ItemHint\022\024\n\014mail" +
-      "_id_list\030\013 \003(\r\022\036\n\titem_list\030\017 \003(\0132\013.Equi" +
+      "eyond_item_hint\030\014 \003(\0132\t.ItemHint\022\024\n\014mail" +
+      "_id_list\030\004 \003(\r\022\036\n\titem_list\030\002 \003(\0132\013.Equi" +
       "pParam\022\017\n\007retcode\030\r \001(\005B\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };

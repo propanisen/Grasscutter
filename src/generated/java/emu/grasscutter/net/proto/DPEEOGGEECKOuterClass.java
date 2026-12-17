@@ -37,7 +37,7 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
     int getKHJHFLNMNPC();
 
     /**
-     * <code>uint32 BLCPLGCJEBJ = 9;</code>
+     * <code>uint32 BLCPLGCJEBJ = 2;</code>
      * @return The bLCPLGCJEBJ.
      */
     int getBLCPLGCJEBJ();
@@ -95,10 +95,10 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
       return kHJHFLNMNPC_;
     }
 
-    public static final int BLCPLGCJEBJ_FIELD_NUMBER = 9;
+    public static final int BLCPLGCJEBJ_FIELD_NUMBER = 2;
     private int bLCPLGCJEBJ_ = 0;
     /**
-     * <code>uint32 BLCPLGCJEBJ = 9;</code>
+     * <code>uint32 BLCPLGCJEBJ = 2;</code>
      * @return The bLCPLGCJEBJ.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (bLCPLGCJEBJ_ != 0) {
+        output.writeUInt32(2, bLCPLGCJEBJ_);
+      }
       if (kHJHFLNMNPC_ != 0) {
         output.writeUInt32(4, kHJHFLNMNPC_);
-      }
-      if (bLCPLGCJEBJ_ != 0) {
-        output.writeUInt32(9, bLCPLGCJEBJ_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (bLCPLGCJEBJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, bLCPLGCJEBJ_);
+      }
       if (kHJHFLNMNPC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, kHJHFLNMNPC_);
-      }
-      if (bLCPLGCJEBJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, bLCPLGCJEBJ_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
+              case 16: {
+                bLCPLGCJEBJ_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               case 32: {
                 kHJHFLNMNPC_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 32
-              case 72: {
-                bLCPLGCJEBJ_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -458,7 +458,7 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bLCPLGCJEBJ_ ;
       /**
-       * <code>uint32 BLCPLGCJEBJ = 9;</code>
+       * <code>uint32 BLCPLGCJEBJ = 2;</code>
        * @return The bLCPLGCJEBJ.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
         return bLCPLGCJEBJ_;
       }
       /**
-       * <code>uint32 BLCPLGCJEBJ = 9;</code>
+       * <code>uint32 BLCPLGCJEBJ = 2;</code>
        * @param value The bLCPLGCJEBJ to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BLCPLGCJEBJ = 9;</code>
+       * <code>uint32 BLCPLGCJEBJ = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearBLCPLGCJEBJ() {
@@ -554,7 +554,7 @@ public final class DPEEOGGEECKOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021DPEEOGGEECK.proto\"7\n\013DPEEOGGEECK\022\023\n\013KH" +
-      "JHFLNMNPC\030\004 \001(\r\022\023\n\013BLCPLGCJEBJ\030\t \001(\rB\033\n\031" +
+      "JHFLNMNPC\030\004 \001(\r\022\023\n\013BLCPLGCJEBJ\030\002 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

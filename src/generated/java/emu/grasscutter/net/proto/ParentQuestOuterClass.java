@@ -31,11 +31,11 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     int getTimeVarMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     boolean containsTimeVarMap(
         int key);
@@ -46,105 +46,105 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getTimeVarMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getTimeVarMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     int getTimeVarMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     int getTimeVarMapOrThrow(
         int key);
 
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> 
         getChildQuestListList();
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest getChildQuestList(int index);
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     int getChildQuestListCount();
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuestOrBuilder> 
         getChildQuestListOrBuilderList();
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuestOrBuilder getChildQuestListOrBuilder(
         int index);
 
     /**
-     * <code>.ParentQuestRandomInfo random_info = 15;</code>
+     * <code>.ParentQuestRandomInfo random_info = 13;</code>
      * @return Whether the randomInfo field is set.
      */
     boolean hasRandomInfo();
     /**
-     * <code>.ParentQuestRandomInfo random_info = 15;</code>
+     * <code>.ParentQuestRandomInfo random_info = 13;</code>
      * @return The randomInfo.
      */
     emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo getRandomInfo();
     /**
-     * <code>.ParentQuestRandomInfo random_info = 15;</code>
+     * <code>.ParentQuestRandomInfo random_info = 13;</code>
      */
     emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfoOrBuilder getRandomInfoOrBuilder();
 
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> 
         getInferencePageListList();
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo getInferencePageList(int index);
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     int getInferencePageListCount();
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfoOrBuilder> 
         getInferencePageListOrBuilderList();
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfoOrBuilder getInferencePageListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> 
         getGFFBOKNBJLCList();
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ getGFFBOKNBJLC(int index);
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     int getGFFBOKNBJLCCount();
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> 
         getGFFBOKNBJLCOrBuilderList();
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder getGFFBOKNBJLCOrBuilder(
         int index);
@@ -154,7 +154,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
      * </pre>
      *
-     * <code>string video_key_1 = 395;</code>
+     * <code>string video_key_1 = 804;</code>
      * @return The videoKey1.
      */
     java.lang.String getVideoKey1();
@@ -163,24 +163,24 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
      * </pre>
      *
-     * <code>string video_key_1 = 395;</code>
+     * <code>string video_key_1 = 804;</code>
      * @return The bytes for videoKey1.
      */
     com.google.protobuf.ByteString
         getVideoKey1Bytes();
 
     /**
-     * <code>repeated int32 quest_var = 6;</code>
+     * <code>repeated int32 quest_var = 3;</code>
      * @return A list containing the questVar.
      */
     java.util.List<java.lang.Integer> getQuestVarList();
     /**
-     * <code>repeated int32 quest_var = 6;</code>
+     * <code>repeated int32 quest_var = 3;</code>
      * @return The count of questVar.
      */
     int getQuestVarCount();
     /**
-     * <code>repeated int32 quest_var = 6;</code>
+     * <code>repeated int32 quest_var = 3;</code>
      * @param index The index of the element to return.
      * @return The questVar at the given index.
      */
@@ -191,7 +191,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
      * </pre>
      *
-     * <code>string video_key_2 = 773;</code>
+     * <code>string video_key_2 = 1140;</code>
      * @return The videoKey2.
      */
     java.lang.String getVideoKey2();
@@ -200,56 +200,56 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
      * </pre>
      *
-     * <code>string video_key_2 = 773;</code>
+     * <code>string video_key_2 = 1140;</code>
      * @return The bytes for videoKey2.
      */
     com.google.protobuf.ByteString
         getVideoKey2Bytes();
 
     /**
-     * <code>uint32 parent_quest_state = 1;</code>
+     * <code>uint32 parent_quest_state = 14;</code>
      * @return The parentQuestState.
      */
     int getParentQuestState();
 
     /**
-     * <code>uint32 accept_time = 8;</code>
+     * <code>uint32 accept_time = 2;</code>
      * @return The acceptTime.
      */
     int getAcceptTime();
 
     /**
-     * <code>bool is_random = 13;</code>
+     * <code>bool is_random = 7;</code>
      * @return The isRandom.
      */
     boolean getIsRandom();
 
     /**
-     * <code>bool is_finished = 10;</code>
+     * <code>bool is_finished = 11;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
 
     /**
-     * <code>bool _is_focus_mode = 9;</code>
+     * <code>bool _is_focus_mode = 6;</code>
      * @return The isFocusMode.
      */
     boolean getIsFocusMode();
 
     /**
-     * <code>bool DDHKDIOKFIF = 4;</code>
+     * <code>bool DDHKDIOKFIF = 9;</code>
      * @return The dDHKDIOKFIF.
      */
     boolean getDDHKDIOKFIF();
 
     /**
-     * <code>uint32 quest_var_seq = 14;</code>
+     * <code>uint32 quest_var_seq = 4;</code>
      * @return The questVarSeq.
      */
     int getQuestVarSeq();
 
     /**
-     * <code>uint32 parent_quest_id = 5;</code>
+     * <code>uint32 parent_quest_id = 10;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
@@ -299,7 +299,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 3:
+        case 15:
           return internalGetTimeVarMap();
         default:
           throw new RuntimeException(
@@ -315,7 +315,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int TIME_VAR_MAP_FIELD_NUMBER = 3;
+    public static final int TIME_VAR_MAP_FIELD_NUMBER = 15;
     private static final class TimeVarMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -342,7 +342,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return internalGetTimeVarMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     @java.lang.Override
     public boolean containsTimeVarMap(
@@ -359,14 +359,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return getTimeVarMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getTimeVarMapMap() {
       return internalGetTimeVarMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     @java.lang.Override
     public int getTimeVarMapOrDefault(
@@ -378,7 +378,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
      */
     @java.lang.Override
     public int getTimeVarMapOrThrow(
@@ -392,18 +392,18 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return map.get(key);
     }
 
-    public static final int CHILD_QUEST_LIST_FIELD_NUMBER = 12;
+    public static final int CHILD_QUEST_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> childQuestList_;
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> getChildQuestListList() {
       return childQuestList_;
     }
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuestOrBuilder> 
@@ -411,21 +411,21 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return childQuestList_;
     }
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     @java.lang.Override
     public int getChildQuestListCount() {
       return childQuestList_.size();
     }
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest getChildQuestList(int index) {
       return childQuestList_.get(index);
     }
     /**
-     * <code>repeated .ChildQuest child_quest_list = 12;</code>
+     * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuestOrBuilder getChildQuestListOrBuilder(
@@ -433,10 +433,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return childQuestList_.get(index);
     }
 
-    public static final int RANDOM_INFO_FIELD_NUMBER = 15;
+    public static final int RANDOM_INFO_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo randomInfo_;
     /**
-     * <code>.ParentQuestRandomInfo random_info = 15;</code>
+     * <code>.ParentQuestRandomInfo random_info = 13;</code>
      * @return Whether the randomInfo field is set.
      */
     @java.lang.Override
@@ -444,7 +444,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ParentQuestRandomInfo random_info = 15;</code>
+     * <code>.ParentQuestRandomInfo random_info = 13;</code>
      * @return The randomInfo.
      */
     @java.lang.Override
@@ -452,25 +452,25 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return randomInfo_ == null ? emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.getDefaultInstance() : randomInfo_;
     }
     /**
-     * <code>.ParentQuestRandomInfo random_info = 15;</code>
+     * <code>.ParentQuestRandomInfo random_info = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfoOrBuilder getRandomInfoOrBuilder() {
       return randomInfo_ == null ? emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.getDefaultInstance() : randomInfo_;
     }
 
-    public static final int INFERENCE_PAGE_LIST_FIELD_NUMBER = 11;
+    public static final int INFERENCE_PAGE_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_;
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> getInferencePageListList() {
       return inferencePageList_;
     }
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfoOrBuilder> 
@@ -478,21 +478,21 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return inferencePageList_;
     }
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     @java.lang.Override
     public int getInferencePageListCount() {
       return inferencePageList_.size();
     }
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo getInferencePageList(int index) {
       return inferencePageList_.get(index);
     }
     /**
-     * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+     * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfoOrBuilder getInferencePageListOrBuilder(
@@ -500,18 +500,18 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return inferencePageList_.get(index);
     }
 
-    public static final int GFFBOKNBJLC_FIELD_NUMBER = 7;
+    public static final int GFFBOKNBJLC_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> gFFBOKNBJLC_;
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> getGFFBOKNBJLCList() {
       return gFFBOKNBJLC_;
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> 
@@ -519,21 +519,21 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return gFFBOKNBJLC_;
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     @java.lang.Override
     public int getGFFBOKNBJLCCount() {
       return gFFBOKNBJLC_.size();
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ getGFFBOKNBJLC(int index) {
       return gFFBOKNBJLC_.get(index);
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder getGFFBOKNBJLCOrBuilder(
@@ -541,7 +541,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return gFFBOKNBJLC_.get(index);
     }
 
-    public static final int VIDEO_KEY_1_FIELD_NUMBER = 395;
+    public static final int VIDEO_KEY_1_FIELD_NUMBER = 804;
     @SuppressWarnings("serial")
     private volatile java.lang.Object videoKey1_ = "";
     /**
@@ -549,7 +549,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
      * </pre>
      *
-     * <code>string video_key_1 = 395;</code>
+     * <code>string video_key_1 = 804;</code>
      * @return The videoKey1.
      */
     @java.lang.Override
@@ -570,7 +570,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
      * </pre>
      *
-     * <code>string video_key_1 = 395;</code>
+     * <code>string video_key_1 = 804;</code>
      * @return The bytes for videoKey1.
      */
     @java.lang.Override
@@ -588,12 +588,12 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int QUEST_VAR_FIELD_NUMBER = 6;
+    public static final int QUEST_VAR_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList questVar_ =
         emptyIntList();
     /**
-     * <code>repeated int32 quest_var = 6;</code>
+     * <code>repeated int32 quest_var = 3;</code>
      * @return A list containing the questVar.
      */
     @java.lang.Override
@@ -602,14 +602,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return questVar_;
     }
     /**
-     * <code>repeated int32 quest_var = 6;</code>
+     * <code>repeated int32 quest_var = 3;</code>
      * @return The count of questVar.
      */
     public int getQuestVarCount() {
       return questVar_.size();
     }
     /**
-     * <code>repeated int32 quest_var = 6;</code>
+     * <code>repeated int32 quest_var = 3;</code>
      * @param index The index of the element to return.
      * @return The questVar at the given index.
      */
@@ -618,7 +618,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int questVarMemoizedSerializedSize = -1;
 
-    public static final int VIDEO_KEY_2_FIELD_NUMBER = 773;
+    public static final int VIDEO_KEY_2_FIELD_NUMBER = 1140;
     @SuppressWarnings("serial")
     private volatile java.lang.Object videoKey2_ = "";
     /**
@@ -626,7 +626,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
      * </pre>
      *
-     * <code>string video_key_2 = 773;</code>
+     * <code>string video_key_2 = 1140;</code>
      * @return The videoKey2.
      */
     @java.lang.Override
@@ -647,7 +647,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
      * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
      * </pre>
      *
-     * <code>string video_key_2 = 773;</code>
+     * <code>string video_key_2 = 1140;</code>
      * @return The bytes for videoKey2.
      */
     @java.lang.Override
@@ -665,10 +665,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int PARENT_QUEST_STATE_FIELD_NUMBER = 1;
+    public static final int PARENT_QUEST_STATE_FIELD_NUMBER = 14;
     private int parentQuestState_ = 0;
     /**
-     * <code>uint32 parent_quest_state = 1;</code>
+     * <code>uint32 parent_quest_state = 14;</code>
      * @return The parentQuestState.
      */
     @java.lang.Override
@@ -676,10 +676,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return parentQuestState_;
     }
 
-    public static final int ACCEPT_TIME_FIELD_NUMBER = 8;
+    public static final int ACCEPT_TIME_FIELD_NUMBER = 2;
     private int acceptTime_ = 0;
     /**
-     * <code>uint32 accept_time = 8;</code>
+     * <code>uint32 accept_time = 2;</code>
      * @return The acceptTime.
      */
     @java.lang.Override
@@ -687,10 +687,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return acceptTime_;
     }
 
-    public static final int IS_RANDOM_FIELD_NUMBER = 13;
+    public static final int IS_RANDOM_FIELD_NUMBER = 7;
     private boolean isRandom_ = false;
     /**
-     * <code>bool is_random = 13;</code>
+     * <code>bool is_random = 7;</code>
      * @return The isRandom.
      */
     @java.lang.Override
@@ -698,10 +698,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return isRandom_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 10;
+    public static final int IS_FINISHED_FIELD_NUMBER = 11;
     private boolean isFinished_ = false;
     /**
-     * <code>bool is_finished = 10;</code>
+     * <code>bool is_finished = 11;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -709,10 +709,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return isFinished_;
     }
 
-    public static final int _IS_FOCUS_MODE_FIELD_NUMBER = 9;
+    public static final int _IS_FOCUS_MODE_FIELD_NUMBER = 6;
     private boolean IsFocusMode_ = false;
     /**
-     * <code>bool _is_focus_mode = 9;</code>
+     * <code>bool _is_focus_mode = 6;</code>
      * @return The isFocusMode.
      */
     @java.lang.Override
@@ -720,10 +720,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return IsFocusMode_;
     }
 
-    public static final int DDHKDIOKFIF_FIELD_NUMBER = 4;
+    public static final int DDHKDIOKFIF_FIELD_NUMBER = 9;
     private boolean dDHKDIOKFIF_ = false;
     /**
-     * <code>bool DDHKDIOKFIF = 4;</code>
+     * <code>bool DDHKDIOKFIF = 9;</code>
      * @return The dDHKDIOKFIF.
      */
     @java.lang.Override
@@ -731,10 +731,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return dDHKDIOKFIF_;
     }
 
-    public static final int QUEST_VAR_SEQ_FIELD_NUMBER = 14;
+    public static final int QUEST_VAR_SEQ_FIELD_NUMBER = 4;
     private int questVarSeq_ = 0;
     /**
-     * <code>uint32 quest_var_seq = 14;</code>
+     * <code>uint32 quest_var_seq = 4;</code>
      * @return The questVarSeq.
      */
     @java.lang.Override
@@ -742,10 +742,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return questVarSeq_;
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 5;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 10;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 5;</code>
+     * <code>uint32 parent_quest_id = 10;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -768,86 +768,77 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < childQuestList_.size(); i++) {
+        output.writeMessage(1, childQuestList_.get(i));
+      }
+      if (acceptTime_ != 0) {
+        output.writeUInt32(2, acceptTime_);
+      }
+      if (getQuestVarList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(questVarMemoizedSerializedSize);
+      }
+      for (int i = 0; i < questVar_.size(); i++) {
+        output.writeInt32NoTag(questVar_.getInt(i));
+      }
+      if (questVarSeq_ != 0) {
+        output.writeUInt32(4, questVarSeq_);
+      }
+      for (int i = 0; i < inferencePageList_.size(); i++) {
+        output.writeMessage(5, inferencePageList_.get(i));
+      }
+      if (IsFocusMode_ != false) {
+        output.writeBool(6, IsFocusMode_);
+      }
+      if (isRandom_ != false) {
+        output.writeBool(7, isRandom_);
+      }
+      for (int i = 0; i < gFFBOKNBJLC_.size(); i++) {
+        output.writeMessage(8, gFFBOKNBJLC_.get(i));
+      }
+      if (dDHKDIOKFIF_ != false) {
+        output.writeBool(9, dDHKDIOKFIF_);
+      }
+      if (parentQuestId_ != 0) {
+        output.writeUInt32(10, parentQuestId_);
+      }
+      if (isFinished_ != false) {
+        output.writeBool(11, isFinished_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(13, getRandomInfo());
+      }
       if (parentQuestState_ != 0) {
-        output.writeUInt32(1, parentQuestState_);
+        output.writeUInt32(14, parentQuestState_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetTimeVarMap(),
           TimeVarMapDefaultEntryHolder.defaultEntry,
-          3);
-      if (dDHKDIOKFIF_ != false) {
-        output.writeBool(4, dDHKDIOKFIF_);
-      }
-      if (parentQuestId_ != 0) {
-        output.writeUInt32(5, parentQuestId_);
-      }
-      if (getQuestVarList().size() > 0) {
-        output.writeUInt32NoTag(50);
-        output.writeUInt32NoTag(questVarMemoizedSerializedSize);
-      }
-      for (int i = 0; i < questVar_.size(); i++) {
-        output.writeInt32NoTag(questVar_.getInt(i));
-      }
-      for (int i = 0; i < gFFBOKNBJLC_.size(); i++) {
-        output.writeMessage(7, gFFBOKNBJLC_.get(i));
-      }
-      if (acceptTime_ != 0) {
-        output.writeUInt32(8, acceptTime_);
-      }
-      if (IsFocusMode_ != false) {
-        output.writeBool(9, IsFocusMode_);
-      }
-      if (isFinished_ != false) {
-        output.writeBool(10, isFinished_);
-      }
-      for (int i = 0; i < inferencePageList_.size(); i++) {
-        output.writeMessage(11, inferencePageList_.get(i));
-      }
-      for (int i = 0; i < childQuestList_.size(); i++) {
-        output.writeMessage(12, childQuestList_.get(i));
-      }
-      if (isRandom_ != false) {
-        output.writeBool(13, isRandom_);
-      }
-      if (questVarSeq_ != 0) {
-        output.writeUInt32(14, questVarSeq_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getRandomInfo());
-      }
+          15);
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey1_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 395, videoKey1_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 804, videoKey1_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 773, videoKey2_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 1140, videoKey2_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (parentQuestState_ != 0) {
+
+          {
+            final int count = childQuestList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(childQuestList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (acceptTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, parentQuestState_);
-      }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetTimeVarMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        timeVarMap__ = TimeVarMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, timeVarMap__);
-      }
-      if (dDHKDIOKFIF_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, dDHKDIOKFIF_);
-      }
-      if (parentQuestId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, parentQuestId_);
+          .computeUInt32Size(2, acceptTime_);
       }
       {
         int dataSize = 0;
@@ -863,26 +854,9 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
         questVarMemoizedSerializedSize = dataSize;
       }
-
-          {
-            final int count = gFFBOKNBJLC_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(gFFBOKNBJLC_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (acceptTime_ != 0) {
+      if (questVarSeq_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, acceptTime_);
-      }
-      if (IsFocusMode_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, IsFocusMode_);
-      }
-      if (isFinished_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isFinished_);
+          .computeUInt32Size(4, questVarSeq_);
       }
 
           {
@@ -893,32 +867,58 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (IsFocusMode_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(6, IsFocusMode_);
+      }
+      if (isRandom_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isRandom_);
+      }
 
           {
-            final int count = childQuestList_.size();
+            final int count = gFFBOKNBJLC_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(childQuestList_.get(i));
+                .computeMessageSizeNoTag(gFFBOKNBJLC_.get(i));
             }
             size += 1 * count;
           }
-      if (isRandom_ != false) {
+      if (dDHKDIOKFIF_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isRandom_);
+          .computeBoolSize(9, dDHKDIOKFIF_);
       }
-      if (questVarSeq_ != 0) {
+      if (parentQuestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, questVarSeq_);
+          .computeUInt32Size(10, parentQuestId_);
+      }
+      if (isFinished_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isFinished_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getRandomInfo());
+          .computeMessageSize(13, getRandomInfo());
+      }
+      if (parentQuestState_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, parentQuestState_);
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetTimeVarMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        timeVarMap__ = TimeVarMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(15, timeVarMap__);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey1_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(395, videoKey1_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(804, videoKey1_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(773, videoKey2_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1140, videoKey2_);
       }
       return size;
     }
@@ -1151,7 +1151,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 15:
             return internalGetTimeVarMap();
           default:
             throw new RuntimeException(
@@ -1162,7 +1162,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 15:
             return internalGetMutableTimeVarMap();
           default:
             throw new RuntimeException(
@@ -1515,88 +1515,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                parentQuestState_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 8
-              case 26: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                timeVarMap__ = input.readMessage(
-                    TimeVarMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableTimeVarMap().getMutableMap().put(
-                    timeVarMap__.getKey(), timeVarMap__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 26
-              case 32: {
-                dDHKDIOKFIF_ = input.readBool();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 32
-              case 40: {
-                parentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
-                break;
-              } // case 40
-              case 48: {
-                int v = input.readInt32();
-                ensureQuestVarIsMutable();
-                questVar_.addInt(v);
-                break;
-              } // case 48
-              case 50: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureQuestVarIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  questVar_.addInt(input.readInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 50
-              case 58: {
-                emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.parser(),
-                        extensionRegistry);
-                if (gFFBOKNBJLCBuilder_ == null) {
-                  ensureGFFBOKNBJLCIsMutable();
-                  gFFBOKNBJLC_.add(m);
-                } else {
-                  gFFBOKNBJLCBuilder_.addMessage(m);
-                }
-                break;
-              } // case 58
-              case 64: {
-                acceptTime_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 64
-              case 72: {
-                IsFocusMode_ = input.readBool();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 72
-              case 80: {
-                isFinished_ = input.readBool();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 80
-              case 90: {
-                emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.parser(),
-                        extensionRegistry);
-                if (inferencePageListBuilder_ == null) {
-                  ensureInferencePageListIsMutable();
-                  inferencePageList_.add(m);
-                } else {
-                  inferencePageListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 90
-              case 98: {
+              case 10: {
                 emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.parser(),
@@ -1608,34 +1527,115 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
                   childQuestListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
-              case 104: {
-                isRandom_ = input.readBool();
-                bitField0_ |= 0x00000400;
+              } // case 10
+              case 16: {
+                acceptTime_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
                 break;
-              } // case 104
-              case 112: {
+              } // case 16
+              case 24: {
+                int v = input.readInt32();
+                ensureQuestVarIsMutable();
+                questVar_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureQuestVarIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  questVar_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 32: {
                 questVarSeq_ = input.readUInt32();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 112
-              case 122: {
+              } // case 32
+              case 42: {
+                emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.parser(),
+                        extensionRegistry);
+                if (inferencePageListBuilder_ == null) {
+                  ensureInferencePageListIsMutable();
+                  inferencePageList_.add(m);
+                } else {
+                  inferencePageListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 42
+              case 48: {
+                IsFocusMode_ = input.readBool();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 48
+              case 56: {
+                isRandom_ = input.readBool();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 56
+              case 66: {
+                emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.parser(),
+                        extensionRegistry);
+                if (gFFBOKNBJLCBuilder_ == null) {
+                  ensureGFFBOKNBJLCIsMutable();
+                  gFFBOKNBJLC_.add(m);
+                } else {
+                  gFFBOKNBJLCBuilder_.addMessage(m);
+                }
+                break;
+              } // case 66
+              case 72: {
+                dDHKDIOKFIF_ = input.readBool();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 72
+              case 80: {
+                parentQuestId_ = input.readUInt32();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 80
+              case 88: {
+                isFinished_ = input.readBool();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 88
+              case 106: {
                 input.readMessage(
                     internalGetRandomInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
+              } // case 106
+              case 112: {
+                parentQuestState_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 112
+              case 122: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                timeVarMap__ = input.readMessage(
+                    TimeVarMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableTimeVarMap().getMutableMap().put(
+                    timeVarMap__.getKey(), timeVarMap__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
               } // case 122
-              case 3162: {
+              case 6434: {
                 videoKey1_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 3162
-              case 6186: {
+              } // case 6434
+              case 9122: {
                 videoKey2_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 6186
+              } // case 9122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1680,7 +1680,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetTimeVarMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
        */
       @java.lang.Override
       public boolean containsTimeVarMap(
@@ -1697,14 +1697,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return getTimeVarMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getTimeVarMapMap() {
         return internalGetTimeVarMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
        */
       @java.lang.Override
       public int getTimeVarMapOrDefault(
@@ -1716,7 +1716,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
        */
       @java.lang.Override
       public int getTimeVarMapOrThrow(
@@ -1736,7 +1736,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
        */
       public Builder removeTimeVarMap(
           int key) {
@@ -1755,7 +1755,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMutableTimeVarMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
        */
       public Builder putTimeVarMap(
           int key,
@@ -1768,7 +1768,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; time_var_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; time_var_map = 15;</code>
        */
       public Builder putAllTimeVarMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -1791,7 +1791,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuestOrBuilder> childQuestListBuilder_;
 
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> getChildQuestListList() {
         if (childQuestListBuilder_ == null) {
@@ -1801,7 +1801,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public int getChildQuestListCount() {
         if (childQuestListBuilder_ == null) {
@@ -1811,7 +1811,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest getChildQuestList(int index) {
         if (childQuestListBuilder_ == null) {
@@ -1821,7 +1821,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder setChildQuestList(
           int index, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest value) {
@@ -1836,7 +1836,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder setChildQuestList(
           int index, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder builderForValue) {
@@ -1850,7 +1850,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder addChildQuestList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest value) {
         if (childQuestListBuilder_ == null) {
@@ -1864,7 +1864,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder addChildQuestList(
           int index, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest value) {
@@ -1879,7 +1879,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder addChildQuestList(
           emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder builderForValue) {
@@ -1893,7 +1893,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder addChildQuestList(
           int index, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder builderForValue) {
@@ -1907,7 +1907,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder addAllChildQuestList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> values) {
@@ -1922,7 +1922,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder clearChildQuestList() {
         if (childQuestListBuilder_ == null) {
@@ -1935,7 +1935,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public Builder removeChildQuestList(int index) {
         if (childQuestListBuilder_ == null) {
@@ -1948,14 +1948,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder getChildQuestListBuilder(
           int index) {
         return internalGetChildQuestListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuestOrBuilder getChildQuestListOrBuilder(
           int index) {
@@ -1965,7 +1965,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuestOrBuilder> 
            getChildQuestListOrBuilderList() {
@@ -1976,14 +1976,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder addChildQuestListBuilder() {
         return internalGetChildQuestListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.getDefaultInstance());
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder addChildQuestListBuilder(
           int index) {
@@ -1991,7 +1991,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.getDefaultInstance());
       }
       /**
-       * <code>repeated .ChildQuest child_quest_list = 12;</code>
+       * <code>repeated .ChildQuest child_quest_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.Builder> 
            getChildQuestListBuilderList() {
@@ -2016,14 +2016,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo, emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.Builder, emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfoOrBuilder> randomInfoBuilder_;
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        * @return Whether the randomInfo field is set.
        */
       public boolean hasRandomInfo() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        * @return The randomInfo.
        */
       public emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo getRandomInfo() {
@@ -2034,7 +2034,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        */
       public Builder setRandomInfo(emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo value) {
         if (randomInfoBuilder_ == null) {
@@ -2048,7 +2048,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        */
       public Builder setRandomInfo(
           emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.Builder builderForValue) {
@@ -2062,7 +2062,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        */
       public Builder mergeRandomInfo(emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo value) {
         if (randomInfoBuilder_ == null) {
@@ -2083,7 +2083,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        */
       public Builder clearRandomInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -2096,7 +2096,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        */
       public emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.Builder getRandomInfoBuilder() {
         bitField0_ |= 0x00000004;
@@ -2104,7 +2104,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetRandomInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        */
       public emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfoOrBuilder getRandomInfoOrBuilder() {
         if (randomInfoBuilder_ != null) {
@@ -2115,7 +2115,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ParentQuestRandomInfo random_info = 15;</code>
+       * <code>.ParentQuestRandomInfo random_info = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo, emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.Builder, emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfoOrBuilder> 
@@ -2144,7 +2144,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo, emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder, emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfoOrBuilder> inferencePageListBuilder_;
 
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> getInferencePageListList() {
         if (inferencePageListBuilder_ == null) {
@@ -2154,7 +2154,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public int getInferencePageListCount() {
         if (inferencePageListBuilder_ == null) {
@@ -2164,7 +2164,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo getInferencePageList(int index) {
         if (inferencePageListBuilder_ == null) {
@@ -2174,7 +2174,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder setInferencePageList(
           int index, emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo value) {
@@ -2189,7 +2189,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder setInferencePageList(
           int index, emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder builderForValue) {
@@ -2203,7 +2203,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder addInferencePageList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo value) {
         if (inferencePageListBuilder_ == null) {
@@ -2217,7 +2217,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder addInferencePageList(
           int index, emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo value) {
@@ -2232,7 +2232,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder addInferencePageList(
           emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder builderForValue) {
@@ -2246,7 +2246,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder addInferencePageList(
           int index, emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder builderForValue) {
@@ -2260,7 +2260,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder addAllInferencePageList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> values) {
@@ -2275,7 +2275,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder clearInferencePageList() {
         if (inferencePageListBuilder_ == null) {
@@ -2288,7 +2288,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public Builder removeInferencePageList(int index) {
         if (inferencePageListBuilder_ == null) {
@@ -2301,14 +2301,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder getInferencePageListBuilder(
           int index) {
         return internalGetInferencePageListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfoOrBuilder getInferencePageListOrBuilder(
           int index) {
@@ -2318,7 +2318,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfoOrBuilder> 
            getInferencePageListOrBuilderList() {
@@ -2329,14 +2329,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder addInferencePageListBuilder() {
         return internalGetInferencePageListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder addInferencePageListBuilder(
           int index) {
@@ -2344,7 +2344,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .InferencePageInfo inference_page_list = 11;</code>
+       * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.Builder> 
            getInferencePageListBuilderList() {
@@ -2378,7 +2378,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> gFFBOKNBJLCBuilder_;
 
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> getGFFBOKNBJLCList() {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2388,7 +2388,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public int getGFFBOKNBJLCCount() {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2398,7 +2398,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ getGFFBOKNBJLC(int index) {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2408,7 +2408,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder setGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ value) {
@@ -2423,7 +2423,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder setGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder builderForValue) {
@@ -2437,7 +2437,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder addGFFBOKNBJLC(emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ value) {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2451,7 +2451,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder addGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ value) {
@@ -2466,7 +2466,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder addGFFBOKNBJLC(
           emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder builderForValue) {
@@ -2480,7 +2480,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder addGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder builderForValue) {
@@ -2494,7 +2494,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder addAllGFFBOKNBJLC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> values) {
@@ -2509,7 +2509,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder clearGFFBOKNBJLC() {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2522,7 +2522,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public Builder removeGFFBOKNBJLC(int index) {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2535,14 +2535,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder getGFFBOKNBJLCBuilder(
           int index) {
         return internalGetGFFBOKNBJLCFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder getGFFBOKNBJLCOrBuilder(
           int index) {
@@ -2552,7 +2552,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> 
            getGFFBOKNBJLCOrBuilderList() {
@@ -2563,14 +2563,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder addGFFBOKNBJLCBuilder() {
         return internalGetGFFBOKNBJLCFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder addGFFBOKNBJLCBuilder(
           int index) {
@@ -2578,7 +2578,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder> 
            getGFFBOKNBJLCBuilderList() {
@@ -2605,7 +2605,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
        * </pre>
        *
-       * <code>string video_key_1 = 395;</code>
+       * <code>string video_key_1 = 804;</code>
        * @return The videoKey1.
        */
       public java.lang.String getVideoKey1() {
@@ -2625,7 +2625,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
        * </pre>
        *
-       * <code>string video_key_1 = 395;</code>
+       * <code>string video_key_1 = 804;</code>
        * @return The bytes for videoKey1.
        */
       public com.google.protobuf.ByteString
@@ -2646,7 +2646,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
        * </pre>
        *
-       * <code>string video_key_1 = 395;</code>
+       * <code>string video_key_1 = 804;</code>
        * @param value The videoKey1 to set.
        * @return This builder for chaining.
        */
@@ -2663,7 +2663,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
        * </pre>
        *
-       * <code>string video_key_1 = 395;</code>
+       * <code>string video_key_1 = 804;</code>
        * @return This builder for chaining.
        */
       public Builder clearVideoKey1() {
@@ -2677,7 +2677,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 IGLPPIEKGMH: first component of the client's parent video-key cache.
        * </pre>
        *
-       * <code>string video_key_1 = 395;</code>
+       * <code>string video_key_1 = 804;</code>
        * @param value The bytes for videoKey1 to set.
        * @return This builder for chaining.
        */
@@ -2699,7 +2699,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000040;
       }
       /**
-       * <code>repeated int32 quest_var = 6;</code>
+       * <code>repeated int32 quest_var = 3;</code>
        * @return A list containing the questVar.
        */
       public java.util.List<java.lang.Integer>
@@ -2708,14 +2708,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return questVar_;
       }
       /**
-       * <code>repeated int32 quest_var = 6;</code>
+       * <code>repeated int32 quest_var = 3;</code>
        * @return The count of questVar.
        */
       public int getQuestVarCount() {
         return questVar_.size();
       }
       /**
-       * <code>repeated int32 quest_var = 6;</code>
+       * <code>repeated int32 quest_var = 3;</code>
        * @param index The index of the element to return.
        * @return The questVar at the given index.
        */
@@ -2723,7 +2723,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return questVar_.getInt(index);
       }
       /**
-       * <code>repeated int32 quest_var = 6;</code>
+       * <code>repeated int32 quest_var = 3;</code>
        * @param index The index to set the value at.
        * @param value The questVar to set.
        * @return This builder for chaining.
@@ -2738,7 +2738,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated int32 quest_var = 6;</code>
+       * <code>repeated int32 quest_var = 3;</code>
        * @param value The questVar to add.
        * @return This builder for chaining.
        */
@@ -2751,7 +2751,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated int32 quest_var = 6;</code>
+       * <code>repeated int32 quest_var = 3;</code>
        * @param values The questVar to add.
        * @return This builder for chaining.
        */
@@ -2765,7 +2765,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated int32 quest_var = 6;</code>
+       * <code>repeated int32 quest_var = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestVar() {
@@ -2781,7 +2781,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
        * </pre>
        *
-       * <code>string video_key_2 = 773;</code>
+       * <code>string video_key_2 = 1140;</code>
        * @return The videoKey2.
        */
       public java.lang.String getVideoKey2() {
@@ -2801,7 +2801,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
        * </pre>
        *
-       * <code>string video_key_2 = 773;</code>
+       * <code>string video_key_2 = 1140;</code>
        * @return The bytes for videoKey2.
        */
       public com.google.protobuf.ByteString
@@ -2822,7 +2822,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
        * </pre>
        *
-       * <code>string video_key_2 = 773;</code>
+       * <code>string video_key_2 = 1140;</code>
        * @param value The videoKey2 to set.
        * @return This builder for chaining.
        */
@@ -2839,7 +2839,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
        * </pre>
        *
-       * <code>string video_key_2 = 773;</code>
+       * <code>string video_key_2 = 1140;</code>
        * @return This builder for chaining.
        */
       public Builder clearVideoKey2() {
@@ -2853,7 +2853,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * 7.2 MGKAKJNCIEI: second component, also sent in GetParentQuestVideoKeyRsp.
        * </pre>
        *
-       * <code>string video_key_2 = 773;</code>
+       * <code>string video_key_2 = 1140;</code>
        * @param value The bytes for videoKey2 to set.
        * @return This builder for chaining.
        */
@@ -2869,7 +2869,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private int parentQuestState_ ;
       /**
-       * <code>uint32 parent_quest_state = 1;</code>
+       * <code>uint32 parent_quest_state = 14;</code>
        * @return The parentQuestState.
        */
       @java.lang.Override
@@ -2877,7 +2877,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return parentQuestState_;
       }
       /**
-       * <code>uint32 parent_quest_state = 1;</code>
+       * <code>uint32 parent_quest_state = 14;</code>
        * @param value The parentQuestState to set.
        * @return This builder for chaining.
        */
@@ -2889,7 +2889,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 parent_quest_state = 1;</code>
+       * <code>uint32 parent_quest_state = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestState() {
@@ -2901,7 +2901,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private int acceptTime_ ;
       /**
-       * <code>uint32 accept_time = 8;</code>
+       * <code>uint32 accept_time = 2;</code>
        * @return The acceptTime.
        */
       @java.lang.Override
@@ -2909,7 +2909,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return acceptTime_;
       }
       /**
-       * <code>uint32 accept_time = 8;</code>
+       * <code>uint32 accept_time = 2;</code>
        * @param value The acceptTime to set.
        * @return This builder for chaining.
        */
@@ -2921,7 +2921,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 accept_time = 8;</code>
+       * <code>uint32 accept_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAcceptTime() {
@@ -2933,7 +2933,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isRandom_ ;
       /**
-       * <code>bool is_random = 13;</code>
+       * <code>bool is_random = 7;</code>
        * @return The isRandom.
        */
       @java.lang.Override
@@ -2941,7 +2941,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return isRandom_;
       }
       /**
-       * <code>bool is_random = 13;</code>
+       * <code>bool is_random = 7;</code>
        * @param value The isRandom to set.
        * @return This builder for chaining.
        */
@@ -2953,7 +2953,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_random = 13;</code>
+       * <code>bool is_random = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRandom() {
@@ -2965,7 +2965,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 10;</code>
+       * <code>bool is_finished = 11;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -2973,7 +2973,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 10;</code>
+       * <code>bool is_finished = 11;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -2985,7 +2985,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finished = 10;</code>
+       * <code>bool is_finished = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -2997,7 +2997,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean IsFocusMode_ ;
       /**
-       * <code>bool _is_focus_mode = 9;</code>
+       * <code>bool _is_focus_mode = 6;</code>
        * @return The isFocusMode.
        */
       @java.lang.Override
@@ -3005,7 +3005,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return IsFocusMode_;
       }
       /**
-       * <code>bool _is_focus_mode = 9;</code>
+       * <code>bool _is_focus_mode = 6;</code>
        * @param value The isFocusMode to set.
        * @return This builder for chaining.
        */
@@ -3017,7 +3017,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool _is_focus_mode = 9;</code>
+       * <code>bool _is_focus_mode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFocusMode() {
@@ -3029,7 +3029,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean dDHKDIOKFIF_ ;
       /**
-       * <code>bool DDHKDIOKFIF = 4;</code>
+       * <code>bool DDHKDIOKFIF = 9;</code>
        * @return The dDHKDIOKFIF.
        */
       @java.lang.Override
@@ -3037,7 +3037,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return dDHKDIOKFIF_;
       }
       /**
-       * <code>bool DDHKDIOKFIF = 4;</code>
+       * <code>bool DDHKDIOKFIF = 9;</code>
        * @param value The dDHKDIOKFIF to set.
        * @return This builder for chaining.
        */
@@ -3049,7 +3049,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool DDHKDIOKFIF = 4;</code>
+       * <code>bool DDHKDIOKFIF = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearDDHKDIOKFIF() {
@@ -3061,7 +3061,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private int questVarSeq_ ;
       /**
-       * <code>uint32 quest_var_seq = 14;</code>
+       * <code>uint32 quest_var_seq = 4;</code>
        * @return The questVarSeq.
        */
       @java.lang.Override
@@ -3069,7 +3069,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return questVarSeq_;
       }
       /**
-       * <code>uint32 quest_var_seq = 14;</code>
+       * <code>uint32 quest_var_seq = 4;</code>
        * @param value The questVarSeq to set.
        * @return This builder for chaining.
        */
@@ -3081,7 +3081,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 quest_var_seq = 14;</code>
+       * <code>uint32 quest_var_seq = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestVarSeq() {
@@ -3093,7 +3093,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 5;</code>
+       * <code>uint32 parent_quest_id = 10;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -3101,7 +3101,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 5;</code>
+       * <code>uint32 parent_quest_id = 10;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -3113,7 +3113,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 5;</code>
+       * <code>uint32 parent_quest_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -3196,18 +3196,18 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       "\n\021ParentQuest.proto\032\021CAHLGJBEIIJ.proto\032\020" +
       "ChildQuest.proto\032\027InferencePageInfo.prot" +
       "o\032\033ParentQuestRandomInfo.proto\"\221\004\n\013Paren" +
-      "tQuest\0222\n\014time_var_map\030\003 \003(\0132\034.ParentQue" +
-      "st.TimeVarMapEntry\022%\n\020child_quest_list\030\014" +
-      " \003(\0132\013.ChildQuest\022+\n\013random_info\030\017 \001(\0132\026" +
+      "tQuest\0222\n\014time_var_map\030\017 \003(\0132\034.ParentQue" +
+      "st.TimeVarMapEntry\022%\n\020child_quest_list\030\001" +
+      " \003(\0132\013.ChildQuest\022+\n\013random_info\030\r \001(\0132\026" +
       ".ParentQuestRandomInfo\022/\n\023inference_page" +
-      "_list\030\013 \003(\0132\022.InferencePageInfo\022!\n\013GFFBO" +
-      "KNBJLC\030\007 \003(\0132\014.CAHLGJBEIIJ\022\024\n\013video_key_" +
-      "1\030\213\003 \001(\t\022\021\n\tquest_var\030\006 \003(\005\022\024\n\013video_key" +
-      "_2\030\205\006 \001(\t\022\032\n\022parent_quest_state\030\001 \001(\r\022\023\n" +
-      "\013accept_time\030\010 \001(\r\022\021\n\tis_random\030\r \001(\010\022\023\n" +
-      "\013is_finished\030\n \001(\010\022\026\n\016_is_focus_mode\030\t \001" +
-      "(\010\022\023\n\013DDHKDIOKFIF\030\004 \001(\010\022\025\n\rquest_var_seq" +
-      "\030\016 \001(\r\022\027\n\017parent_quest_id\030\005 \001(\r\0321\n\017TimeV" +
+      "_list\030\005 \003(\0132\022.InferencePageInfo\022!\n\013GFFBO" +
+      "KNBJLC\030\010 \003(\0132\014.CAHLGJBEIIJ\022\024\n\013video_key_" +
+      "1\030\244\006 \001(\t\022\021\n\tquest_var\030\003 \003(\005\022\024\n\013video_key" +
+      "_2\030\364\010 \001(\t\022\032\n\022parent_quest_state\030\016 \001(\r\022\023\n" +
+      "\013accept_time\030\002 \001(\r\022\021\n\tis_random\030\007 \001(\010\022\023\n" +
+      "\013is_finished\030\013 \001(\010\022\026\n\016_is_focus_mode\030\006 \001" +
+      "(\010\022\023\n\013DDHKDIOKFIF\030\t \001(\010\022\025\n\rquest_var_seq" +
+      "\030\004 \001(\r\022\027\n\017parent_quest_id\030\n \001(\r\0321\n\017TimeV" +
       "arMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\002" +
       "8\001B\033\n\031emu.grasscutter.net.protob\006proto3"
     };

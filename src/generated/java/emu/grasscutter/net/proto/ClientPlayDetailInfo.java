@@ -31,332 +31,332 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
      * @return Whether the inazumaBadmintonLevelInfo field is set.
      */
     boolean hasInazumaBadmintonLevelInfo();
     /**
-     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
      * @return The inazumaBadmintonLevelInfo.
      */
     emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo getInazumaBadmintonLevelInfo();
     /**
-     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
      */
     emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfoOrBuilder getInazumaBadmintonLevelInfoOrBuilder();
 
     /**
-     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
      * @return Whether the dreamSwitchingLevelInfo field is set.
      */
     boolean hasDreamSwitchingLevelInfo();
     /**
-     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
      * @return The dreamSwitchingLevelInfo.
      */
     emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo getDreamSwitchingLevelInfo();
     /**
-     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
      */
     emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfoOrBuilder getDreamSwitchingLevelInfoOrBuilder();
 
     /**
-     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
      * @return Whether the doppelgangerPuzzleLevelInfo field is set.
      */
     boolean hasDoppelgangerPuzzleLevelInfo();
     /**
-     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
      * @return The doppelgangerPuzzleLevelInfo.
      */
     emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo getDoppelgangerPuzzleLevelInfo();
     /**
-     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
      */
     emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfoOrBuilder getDoppelgangerPuzzleLevelInfoOrBuilder();
 
     /**
-     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
      * @return Whether the natlanDrillBattleLevelInfo field is set.
      */
     boolean hasNatlanDrillBattleLevelInfo();
     /**
-     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
      * @return The natlanDrillBattleLevelInfo.
      */
     emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo getNatlanDrillBattleLevelInfo();
     /**
-     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
      */
     emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfoOrBuilder getNatlanDrillBattleLevelInfoOrBuilder();
 
     /**
-     * <code>._PartyLevelInfo party_level_info = 9395;</code>
+     * <code>._PartyLevelInfo party_level_info = 8353;</code>
      * @return Whether the partyLevelInfo field is set.
      */
     boolean hasPartyLevelInfo();
     /**
-     * <code>._PartyLevelInfo party_level_info = 9395;</code>
+     * <code>._PartyLevelInfo party_level_info = 8353;</code>
      * @return The partyLevelInfo.
      */
     emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo getPartyLevelInfo();
     /**
-     * <code>._PartyLevelInfo party_level_info = 9395;</code>
+     * <code>._PartyLevelInfo party_level_info = 8353;</code>
      */
     emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfoOrBuilder getPartyLevelInfoOrBuilder();
 
     /**
-     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
      * @return Whether the diversityBattleLevelInfo field is set.
      */
     boolean hasDiversityBattleLevelInfo();
     /**
-     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
      * @return The diversityBattleLevelInfo.
      */
     emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo getDiversityBattleLevelInfo();
     /**
-     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
      */
     emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfoOrBuilder getDiversityBattleLevelInfoOrBuilder();
 
     /**
-     * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+     * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
      * @return Whether the autochessLevelInfo field is set.
      */
     boolean hasAutochessLevelInfo();
     /**
-     * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+     * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
      * @return The autochessLevelInfo.
      */
     emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo getAutochessLevelInfo();
     /**
-     * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+     * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
      */
     emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfoOrBuilder getAutochessLevelInfoOrBuilder();
 
     /**
-     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
      * @return Whether the holidayResortAdventureLevelInfo field is set.
      */
     boolean hasHolidayResortAdventureLevelInfo();
     /**
-     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
      * @return The holidayResortAdventureLevelInfo.
      */
     emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo getHolidayResortAdventureLevelInfo();
     /**
-     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
      */
     emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfoOrBuilder getHolidayResortAdventureLevelInfoOrBuilder();
 
     /**
-     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
      * @return Whether the holidayResortBattleLevelInfo field is set.
      */
     boolean hasHolidayResortBattleLevelInfo();
     /**
-     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
      * @return The holidayResortBattleLevelInfo.
      */
     emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo getHolidayResortBattleLevelInfo();
     /**
-     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
      */
     emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfoOrBuilder getHolidayResortBattleLevelInfoOrBuilder();
 
     /**
-     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
      * @return Whether the holidayResortGraffitiLevelInfo field is set.
      */
     boolean hasHolidayResortGraffitiLevelInfo();
     /**
-     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
      * @return The holidayResortGraffitiLevelInfo.
      */
     emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo getHolidayResortGraffitiLevelInfo();
     /**
-     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
      */
     emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfoOrBuilder getHolidayResortGraffitiLevelInfoOrBuilder();
 
     /**
-     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
      * @return Whether the holidayResortSniperLevelInfo field is set.
      */
     boolean hasHolidayResortSniperLevelInfo();
     /**
-     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
      * @return The holidayResortSniperLevelInfo.
      */
     emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo getHolidayResortSniperLevelInfo();
     /**
-     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
      */
     emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfoOrBuilder getHolidayResortSniperLevelInfoOrBuilder();
 
     /**
-     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
      * @return Whether the sumeruAdventureGoalFightingLevelInfo field is set.
      */
     boolean hasSumeruAdventureGoalFightingLevelInfo();
     /**
-     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
      * @return The sumeruAdventureGoalFightingLevelInfo.
      */
     emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo getSumeruAdventureGoalFightingLevelInfo();
     /**
-     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
      */
     emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfoOrBuilder getSumeruAdventureGoalFightingLevelInfoOrBuilder();
 
     /**
-     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
      * @return Whether the bubbleDramaPhotoLevelInfo field is set.
      */
     boolean hasBubbleDramaPhotoLevelInfo();
     /**
-     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
      * @return The bubbleDramaPhotoLevelInfo.
      */
     emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo getBubbleDramaPhotoLevelInfo();
     /**
-     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
      */
     emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfoOrBuilder getBubbleDramaPhotoLevelInfoOrBuilder();
 
     /**
-     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
      * @return Whether the towerDefenseLevelInfo field is set.
      */
     boolean hasTowerDefenseLevelInfo();
     /**
-     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
      * @return The towerDefenseLevelInfo.
      */
     emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo getTowerDefenseLevelInfo();
     /**
-     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
      */
     emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfoOrBuilder getTowerDefenseLevelInfoOrBuilder();
 
     /**
-     * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+     * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
      * @return Whether the mapMarkLevelInfo field is set.
      */
     boolean hasMapMarkLevelInfo();
     /**
-     * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+     * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
      * @return The mapMarkLevelInfo.
      */
     emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo getMapMarkLevelInfo();
     /**
-     * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+     * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
      */
     emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfoOrBuilder getMapMarkLevelInfoOrBuilder();
 
     /**
-     * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+     * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
      * @return Whether the bladeHeartLevelInfo field is set.
      */
     boolean hasBladeHeartLevelInfo();
     /**
-     * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+     * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
      * @return The bladeHeartLevelInfo.
      */
     emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo getBladeHeartLevelInfo();
     /**
-     * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+     * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
      */
     emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfoOrBuilder getBladeHeartLevelInfoOrBuilder();
 
     /**
-     * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+     * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
      * @return Whether the loliJumpLevelInfo field is set.
      */
     boolean hasLoliJumpLevelInfo();
     /**
-     * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+     * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
      * @return The loliJumpLevelInfo.
      */
     emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo getLoliJumpLevelInfo();
     /**
-     * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+     * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
      */
     emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfoOrBuilder getLoliJumpLevelInfoOrBuilder();
 
     /**
-     * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+     * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
      * @return Whether the oneShotLevelInfo field is set.
      */
     boolean hasOneShotLevelInfo();
     /**
-     * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+     * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
      * @return The oneShotLevelInfo.
      */
     emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo getOneShotLevelInfo();
     /**
-     * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+     * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
      */
     emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfoOrBuilder getOneShotLevelInfoOrBuilder();
 
     /**
-     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
      * @return Whether the rankedMatchTrainLevelInfo field is set.
      */
     boolean hasRankedMatchTrainLevelInfo();
     /**
-     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
      * @return The rankedMatchTrainLevelInfo.
      */
     emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo getRankedMatchTrainLevelInfo();
     /**
-     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
      */
     emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfoOrBuilder getRankedMatchTrainLevelInfoOrBuilder();
 
     /**
-     * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+     * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
      * @return Whether the rogueBallLevelInfo field is set.
      */
     boolean hasRogueBallLevelInfo();
     /**
-     * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+     * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
      * @return The rogueBallLevelInfo.
      */
     emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo getRogueBallLevelInfo();
     /**
-     * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+     * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
      */
     emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfoOrBuilder getRogueBallLevelInfoOrBuilder();
 
     /**
-     * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+     * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
      * @return Whether the vineManRunLevelInfo field is set.
      */
     boolean hasVineManRunLevelInfo();
     /**
-     * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+     * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
      * @return The vineManRunLevelInfo.
      */
     emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo getVineManRunLevelInfo();
     /**
-     * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+     * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
      */
     emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfoOrBuilder getVineManRunLevelInfoOrBuilder();
 
     /**
-     * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+     * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
      * @return Whether the summonBattleLevelInfo field is set.
      */
     boolean hasSummonBattleLevelInfo();
     /**
-     * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+     * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
      * @return The summonBattleLevelInfo.
      */
     emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo getSummonBattleLevelInfo();
     /**
-     * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+     * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
      */
     emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfoOrBuilder getSummonBattleLevelInfoOrBuilder();
 
@@ -410,28 +410,28 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      INAZUMA_BADMINTON_LEVEL_INFO(12886),
-      DREAM_SWITCHING_LEVEL_INFO(7842),
-      DOPPELGANGER_PUZZLE_LEVEL_INFO(6442),
-      NATLAN_DRILL_BATTLE_LEVEL_INFO(6062),
-      PARTY_LEVEL_INFO(9395),
-      DIVERSITY_BATTLE_LEVEL_INFO(3013),
-      AUTOCHESS_LEVEL_INFO(13584),
-      HOLIDAY_RESORT_ADVENTURE_LEVEL_INFO(2512),
-      HOLIDAY_RESORT_BATTLE_LEVEL_INFO(18941),
-      HOLIDAY_RESORT_GRAFFITI_LEVEL_INFO(15730),
-      HOLIDAY_RESORT_SNIPER_LEVEL_INFO(9422),
-      SUMERU_ADVENTURE_GOAL_FIGHTING_LEVEL_INFO(3216),
-      BUBBLE_DRAMA_PHOTO_LEVEL_INFO(9115),
-      TOWER_DEFENSE_LEVEL_INFO(9333),
-      MAP_MARK_LEVEL_INFO(18482),
-      BLADE_HEART_LEVEL_INFO(3132),
-      LOLI_JUMP_LEVEL_INFO(9066),
-      ONE_SHOT_LEVEL_INFO(3738),
-      RANKED_MATCH_TRAIN_LEVEL_INFO(3363),
-      ROGUE_BALL_LEVEL_INFO(4343),
-      VINE_MAN_RUN_LEVEL_INFO(3791),
-      SUMMON_BATTLE_LEVEL_INFO(4680),
+      INAZUMA_BADMINTON_LEVEL_INFO(7107),
+      DREAM_SWITCHING_LEVEL_INFO(6400),
+      DOPPELGANGER_PUZZLE_LEVEL_INFO(10828),
+      NATLAN_DRILL_BATTLE_LEVEL_INFO(5089),
+      PARTY_LEVEL_INFO(8353),
+      DIVERSITY_BATTLE_LEVEL_INFO(3448),
+      AUTOCHESS_LEVEL_INFO(3149),
+      HOLIDAY_RESORT_ADVENTURE_LEVEL_INFO(12464),
+      HOLIDAY_RESORT_BATTLE_LEVEL_INFO(6663),
+      HOLIDAY_RESORT_GRAFFITI_LEVEL_INFO(16242),
+      HOLIDAY_RESORT_SNIPER_LEVEL_INFO(15628),
+      SUMERU_ADVENTURE_GOAL_FIGHTING_LEVEL_INFO(7651),
+      BUBBLE_DRAMA_PHOTO_LEVEL_INFO(3712),
+      TOWER_DEFENSE_LEVEL_INFO(15656),
+      MAP_MARK_LEVEL_INFO(11345),
+      BLADE_HEART_LEVEL_INFO(11519),
+      LOLI_JUMP_LEVEL_INFO(15511),
+      ONE_SHOT_LEVEL_INFO(2048),
+      RANKED_MATCH_TRAIN_LEVEL_INFO(18340),
+      ROGUE_BALL_LEVEL_INFO(8128),
+      VINE_MAN_RUN_LEVEL_INFO(4490),
+      SUMMON_BATTLE_LEVEL_INFO(13321),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -449,28 +449,28 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 12886: return INAZUMA_BADMINTON_LEVEL_INFO;
-          case 7842: return DREAM_SWITCHING_LEVEL_INFO;
-          case 6442: return DOPPELGANGER_PUZZLE_LEVEL_INFO;
-          case 6062: return NATLAN_DRILL_BATTLE_LEVEL_INFO;
-          case 9395: return PARTY_LEVEL_INFO;
-          case 3013: return DIVERSITY_BATTLE_LEVEL_INFO;
-          case 13584: return AUTOCHESS_LEVEL_INFO;
-          case 2512: return HOLIDAY_RESORT_ADVENTURE_LEVEL_INFO;
-          case 18941: return HOLIDAY_RESORT_BATTLE_LEVEL_INFO;
-          case 15730: return HOLIDAY_RESORT_GRAFFITI_LEVEL_INFO;
-          case 9422: return HOLIDAY_RESORT_SNIPER_LEVEL_INFO;
-          case 3216: return SUMERU_ADVENTURE_GOAL_FIGHTING_LEVEL_INFO;
-          case 9115: return BUBBLE_DRAMA_PHOTO_LEVEL_INFO;
-          case 9333: return TOWER_DEFENSE_LEVEL_INFO;
-          case 18482: return MAP_MARK_LEVEL_INFO;
-          case 3132: return BLADE_HEART_LEVEL_INFO;
-          case 9066: return LOLI_JUMP_LEVEL_INFO;
-          case 3738: return ONE_SHOT_LEVEL_INFO;
-          case 3363: return RANKED_MATCH_TRAIN_LEVEL_INFO;
-          case 4343: return ROGUE_BALL_LEVEL_INFO;
-          case 3791: return VINE_MAN_RUN_LEVEL_INFO;
-          case 4680: return SUMMON_BATTLE_LEVEL_INFO;
+          case 7107: return INAZUMA_BADMINTON_LEVEL_INFO;
+          case 6400: return DREAM_SWITCHING_LEVEL_INFO;
+          case 10828: return DOPPELGANGER_PUZZLE_LEVEL_INFO;
+          case 5089: return NATLAN_DRILL_BATTLE_LEVEL_INFO;
+          case 8353: return PARTY_LEVEL_INFO;
+          case 3448: return DIVERSITY_BATTLE_LEVEL_INFO;
+          case 3149: return AUTOCHESS_LEVEL_INFO;
+          case 12464: return HOLIDAY_RESORT_ADVENTURE_LEVEL_INFO;
+          case 6663: return HOLIDAY_RESORT_BATTLE_LEVEL_INFO;
+          case 16242: return HOLIDAY_RESORT_GRAFFITI_LEVEL_INFO;
+          case 15628: return HOLIDAY_RESORT_SNIPER_LEVEL_INFO;
+          case 7651: return SUMERU_ADVENTURE_GOAL_FIGHTING_LEVEL_INFO;
+          case 3712: return BUBBLE_DRAMA_PHOTO_LEVEL_INFO;
+          case 15656: return TOWER_DEFENSE_LEVEL_INFO;
+          case 11345: return MAP_MARK_LEVEL_INFO;
+          case 11519: return BLADE_HEART_LEVEL_INFO;
+          case 15511: return LOLI_JUMP_LEVEL_INFO;
+          case 2048: return ONE_SHOT_LEVEL_INFO;
+          case 18340: return RANKED_MATCH_TRAIN_LEVEL_INFO;
+          case 8128: return ROGUE_BALL_LEVEL_INFO;
+          case 4490: return VINE_MAN_RUN_LEVEL_INFO;
+          case 13321: return SUMMON_BATTLE_LEVEL_INFO;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -486,683 +486,683 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           detailCase_);
     }
 
-    public static final int INAZUMA_BADMINTON_LEVEL_INFO_FIELD_NUMBER = 12886;
+    public static final int INAZUMA_BADMINTON_LEVEL_INFO_FIELD_NUMBER = 7107;
     /**
-     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
      * @return Whether the inazumaBadmintonLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasInazumaBadmintonLevelInfo() {
-      return detailCase_ == 12886;
+      return detailCase_ == 7107;
     }
     /**
-     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
      * @return The inazumaBadmintonLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo getInazumaBadmintonLevelInfo() {
-      if (detailCase_ == 12886) {
+      if (detailCase_ == 7107) {
          return (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+     * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfoOrBuilder getInazumaBadmintonLevelInfoOrBuilder() {
-      if (detailCase_ == 12886) {
+      if (detailCase_ == 7107) {
          return (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance();
     }
 
-    public static final int DREAM_SWITCHING_LEVEL_INFO_FIELD_NUMBER = 7842;
+    public static final int DREAM_SWITCHING_LEVEL_INFO_FIELD_NUMBER = 6400;
     /**
-     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
      * @return Whether the dreamSwitchingLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasDreamSwitchingLevelInfo() {
-      return detailCase_ == 7842;
+      return detailCase_ == 6400;
     }
     /**
-     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
      * @return The dreamSwitchingLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo getDreamSwitchingLevelInfo() {
-      if (detailCase_ == 7842) {
+      if (detailCase_ == 6400) {
          return (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+     * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfoOrBuilder getDreamSwitchingLevelInfoOrBuilder() {
-      if (detailCase_ == 7842) {
+      if (detailCase_ == 6400) {
          return (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.getDefaultInstance();
     }
 
-    public static final int DOPPELGANGER_PUZZLE_LEVEL_INFO_FIELD_NUMBER = 6442;
+    public static final int DOPPELGANGER_PUZZLE_LEVEL_INFO_FIELD_NUMBER = 10828;
     /**
-     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
      * @return Whether the doppelgangerPuzzleLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasDoppelgangerPuzzleLevelInfo() {
-      return detailCase_ == 6442;
+      return detailCase_ == 10828;
     }
     /**
-     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
      * @return The doppelgangerPuzzleLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo getDoppelgangerPuzzleLevelInfo() {
-      if (detailCase_ == 6442) {
+      if (detailCase_ == 10828) {
          return (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+     * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfoOrBuilder getDoppelgangerPuzzleLevelInfoOrBuilder() {
-      if (detailCase_ == 6442) {
+      if (detailCase_ == 10828) {
          return (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.getDefaultInstance();
     }
 
-    public static final int NATLAN_DRILL_BATTLE_LEVEL_INFO_FIELD_NUMBER = 6062;
+    public static final int NATLAN_DRILL_BATTLE_LEVEL_INFO_FIELD_NUMBER = 5089;
     /**
-     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
      * @return Whether the natlanDrillBattleLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasNatlanDrillBattleLevelInfo() {
-      return detailCase_ == 6062;
+      return detailCase_ == 5089;
     }
     /**
-     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
      * @return The natlanDrillBattleLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo getNatlanDrillBattleLevelInfo() {
-      if (detailCase_ == 6062) {
+      if (detailCase_ == 5089) {
          return (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+     * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfoOrBuilder getNatlanDrillBattleLevelInfoOrBuilder() {
-      if (detailCase_ == 6062) {
+      if (detailCase_ == 5089) {
          return (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance();
     }
 
-    public static final int PARTY_LEVEL_INFO_FIELD_NUMBER = 9395;
+    public static final int PARTY_LEVEL_INFO_FIELD_NUMBER = 8353;
     /**
-     * <code>._PartyLevelInfo party_level_info = 9395;</code>
+     * <code>._PartyLevelInfo party_level_info = 8353;</code>
      * @return Whether the partyLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasPartyLevelInfo() {
-      return detailCase_ == 9395;
+      return detailCase_ == 8353;
     }
     /**
-     * <code>._PartyLevelInfo party_level_info = 9395;</code>
+     * <code>._PartyLevelInfo party_level_info = 8353;</code>
      * @return The partyLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo getPartyLevelInfo() {
-      if (detailCase_ == 9395) {
+      if (detailCase_ == 8353) {
          return (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._PartyLevelInfo party_level_info = 9395;</code>
+     * <code>._PartyLevelInfo party_level_info = 8353;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfoOrBuilder getPartyLevelInfoOrBuilder() {
-      if (detailCase_ == 9395) {
+      if (detailCase_ == 8353) {
          return (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance();
     }
 
-    public static final int DIVERSITY_BATTLE_LEVEL_INFO_FIELD_NUMBER = 3013;
+    public static final int DIVERSITY_BATTLE_LEVEL_INFO_FIELD_NUMBER = 3448;
     /**
-     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
      * @return Whether the diversityBattleLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasDiversityBattleLevelInfo() {
-      return detailCase_ == 3013;
+      return detailCase_ == 3448;
     }
     /**
-     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
      * @return The diversityBattleLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo getDiversityBattleLevelInfo() {
-      if (detailCase_ == 3013) {
+      if (detailCase_ == 3448) {
          return (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+     * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfoOrBuilder getDiversityBattleLevelInfoOrBuilder() {
-      if (detailCase_ == 3013) {
+      if (detailCase_ == 3448) {
          return (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.getDefaultInstance();
     }
 
-    public static final int AUTOCHESS_LEVEL_INFO_FIELD_NUMBER = 13584;
+    public static final int AUTOCHESS_LEVEL_INFO_FIELD_NUMBER = 3149;
     /**
-     * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+     * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
      * @return Whether the autochessLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasAutochessLevelInfo() {
-      return detailCase_ == 13584;
+      return detailCase_ == 3149;
     }
     /**
-     * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+     * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
      * @return The autochessLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo getAutochessLevelInfo() {
-      if (detailCase_ == 13584) {
+      if (detailCase_ == 3149) {
          return (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+     * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfoOrBuilder getAutochessLevelInfoOrBuilder() {
-      if (detailCase_ == 13584) {
+      if (detailCase_ == 3149) {
          return (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance();
     }
 
-    public static final int HOLIDAY_RESORT_ADVENTURE_LEVEL_INFO_FIELD_NUMBER = 2512;
+    public static final int HOLIDAY_RESORT_ADVENTURE_LEVEL_INFO_FIELD_NUMBER = 12464;
     /**
-     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
      * @return Whether the holidayResortAdventureLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasHolidayResortAdventureLevelInfo() {
-      return detailCase_ == 2512;
+      return detailCase_ == 12464;
     }
     /**
-     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
      * @return The holidayResortAdventureLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo getHolidayResortAdventureLevelInfo() {
-      if (detailCase_ == 2512) {
+      if (detailCase_ == 12464) {
          return (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+     * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfoOrBuilder getHolidayResortAdventureLevelInfoOrBuilder() {
-      if (detailCase_ == 2512) {
+      if (detailCase_ == 12464) {
          return (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.getDefaultInstance();
     }
 
-    public static final int HOLIDAY_RESORT_BATTLE_LEVEL_INFO_FIELD_NUMBER = 18941;
+    public static final int HOLIDAY_RESORT_BATTLE_LEVEL_INFO_FIELD_NUMBER = 6663;
     /**
-     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
      * @return Whether the holidayResortBattleLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasHolidayResortBattleLevelInfo() {
-      return detailCase_ == 18941;
+      return detailCase_ == 6663;
     }
     /**
-     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
      * @return The holidayResortBattleLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo getHolidayResortBattleLevelInfo() {
-      if (detailCase_ == 18941) {
+      if (detailCase_ == 6663) {
          return (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+     * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfoOrBuilder getHolidayResortBattleLevelInfoOrBuilder() {
-      if (detailCase_ == 18941) {
+      if (detailCase_ == 6663) {
          return (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.getDefaultInstance();
     }
 
-    public static final int HOLIDAY_RESORT_GRAFFITI_LEVEL_INFO_FIELD_NUMBER = 15730;
+    public static final int HOLIDAY_RESORT_GRAFFITI_LEVEL_INFO_FIELD_NUMBER = 16242;
     /**
-     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
      * @return Whether the holidayResortGraffitiLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasHolidayResortGraffitiLevelInfo() {
-      return detailCase_ == 15730;
+      return detailCase_ == 16242;
     }
     /**
-     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
      * @return The holidayResortGraffitiLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo getHolidayResortGraffitiLevelInfo() {
-      if (detailCase_ == 15730) {
+      if (detailCase_ == 16242) {
          return (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+     * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfoOrBuilder getHolidayResortGraffitiLevelInfoOrBuilder() {
-      if (detailCase_ == 15730) {
+      if (detailCase_ == 16242) {
          return (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.getDefaultInstance();
     }
 
-    public static final int HOLIDAY_RESORT_SNIPER_LEVEL_INFO_FIELD_NUMBER = 9422;
+    public static final int HOLIDAY_RESORT_SNIPER_LEVEL_INFO_FIELD_NUMBER = 15628;
     /**
-     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
      * @return Whether the holidayResortSniperLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasHolidayResortSniperLevelInfo() {
-      return detailCase_ == 9422;
+      return detailCase_ == 15628;
     }
     /**
-     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
      * @return The holidayResortSniperLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo getHolidayResortSniperLevelInfo() {
-      if (detailCase_ == 9422) {
+      if (detailCase_ == 15628) {
          return (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+     * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfoOrBuilder getHolidayResortSniperLevelInfoOrBuilder() {
-      if (detailCase_ == 9422) {
+      if (detailCase_ == 15628) {
          return (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.getDefaultInstance();
     }
 
-    public static final int SUMERU_ADVENTURE_GOAL_FIGHTING_LEVEL_INFO_FIELD_NUMBER = 3216;
+    public static final int SUMERU_ADVENTURE_GOAL_FIGHTING_LEVEL_INFO_FIELD_NUMBER = 7651;
     /**
-     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
      * @return Whether the sumeruAdventureGoalFightingLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasSumeruAdventureGoalFightingLevelInfo() {
-      return detailCase_ == 3216;
+      return detailCase_ == 7651;
     }
     /**
-     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
      * @return The sumeruAdventureGoalFightingLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo getSumeruAdventureGoalFightingLevelInfo() {
-      if (detailCase_ == 3216) {
+      if (detailCase_ == 7651) {
          return (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+     * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfoOrBuilder getSumeruAdventureGoalFightingLevelInfoOrBuilder() {
-      if (detailCase_ == 3216) {
+      if (detailCase_ == 7651) {
          return (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance();
     }
 
-    public static final int BUBBLE_DRAMA_PHOTO_LEVEL_INFO_FIELD_NUMBER = 9115;
+    public static final int BUBBLE_DRAMA_PHOTO_LEVEL_INFO_FIELD_NUMBER = 3712;
     /**
-     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
      * @return Whether the bubbleDramaPhotoLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasBubbleDramaPhotoLevelInfo() {
-      return detailCase_ == 9115;
+      return detailCase_ == 3712;
     }
     /**
-     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
      * @return The bubbleDramaPhotoLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo getBubbleDramaPhotoLevelInfo() {
-      if (detailCase_ == 9115) {
+      if (detailCase_ == 3712) {
          return (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+     * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfoOrBuilder getBubbleDramaPhotoLevelInfoOrBuilder() {
-      if (detailCase_ == 9115) {
+      if (detailCase_ == 3712) {
          return (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.getDefaultInstance();
     }
 
-    public static final int TOWER_DEFENSE_LEVEL_INFO_FIELD_NUMBER = 9333;
+    public static final int TOWER_DEFENSE_LEVEL_INFO_FIELD_NUMBER = 15656;
     /**
-     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
      * @return Whether the towerDefenseLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasTowerDefenseLevelInfo() {
-      return detailCase_ == 9333;
+      return detailCase_ == 15656;
     }
     /**
-     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
      * @return The towerDefenseLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo getTowerDefenseLevelInfo() {
-      if (detailCase_ == 9333) {
+      if (detailCase_ == 15656) {
          return (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+     * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfoOrBuilder getTowerDefenseLevelInfoOrBuilder() {
-      if (detailCase_ == 9333) {
+      if (detailCase_ == 15656) {
          return (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.getDefaultInstance();
     }
 
-    public static final int MAP_MARK_LEVEL_INFO_FIELD_NUMBER = 18482;
+    public static final int MAP_MARK_LEVEL_INFO_FIELD_NUMBER = 11345;
     /**
-     * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+     * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
      * @return Whether the mapMarkLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasMapMarkLevelInfo() {
-      return detailCase_ == 18482;
+      return detailCase_ == 11345;
     }
     /**
-     * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+     * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
      * @return The mapMarkLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo getMapMarkLevelInfo() {
-      if (detailCase_ == 18482) {
+      if (detailCase_ == 11345) {
          return (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+     * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfoOrBuilder getMapMarkLevelInfoOrBuilder() {
-      if (detailCase_ == 18482) {
+      if (detailCase_ == 11345) {
          return (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance();
     }
 
-    public static final int BLADE_HEART_LEVEL_INFO_FIELD_NUMBER = 3132;
+    public static final int BLADE_HEART_LEVEL_INFO_FIELD_NUMBER = 11519;
     /**
-     * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+     * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
      * @return Whether the bladeHeartLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasBladeHeartLevelInfo() {
-      return detailCase_ == 3132;
+      return detailCase_ == 11519;
     }
     /**
-     * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+     * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
      * @return The bladeHeartLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo getBladeHeartLevelInfo() {
-      if (detailCase_ == 3132) {
+      if (detailCase_ == 11519) {
          return (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+     * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfoOrBuilder getBladeHeartLevelInfoOrBuilder() {
-      if (detailCase_ == 3132) {
+      if (detailCase_ == 11519) {
          return (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance();
     }
 
-    public static final int LOLI_JUMP_LEVEL_INFO_FIELD_NUMBER = 9066;
+    public static final int LOLI_JUMP_LEVEL_INFO_FIELD_NUMBER = 15511;
     /**
-     * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+     * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
      * @return Whether the loliJumpLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasLoliJumpLevelInfo() {
-      return detailCase_ == 9066;
+      return detailCase_ == 15511;
     }
     /**
-     * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+     * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
      * @return The loliJumpLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo getLoliJumpLevelInfo() {
-      if (detailCase_ == 9066) {
+      if (detailCase_ == 15511) {
          return (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+     * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfoOrBuilder getLoliJumpLevelInfoOrBuilder() {
-      if (detailCase_ == 9066) {
+      if (detailCase_ == 15511) {
          return (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.getDefaultInstance();
     }
 
-    public static final int ONE_SHOT_LEVEL_INFO_FIELD_NUMBER = 3738;
+    public static final int ONE_SHOT_LEVEL_INFO_FIELD_NUMBER = 2048;
     /**
-     * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+     * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
      * @return Whether the oneShotLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasOneShotLevelInfo() {
-      return detailCase_ == 3738;
+      return detailCase_ == 2048;
     }
     /**
-     * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+     * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
      * @return The oneShotLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo getOneShotLevelInfo() {
-      if (detailCase_ == 3738) {
+      if (detailCase_ == 2048) {
          return (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+     * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfoOrBuilder getOneShotLevelInfoOrBuilder() {
-      if (detailCase_ == 3738) {
+      if (detailCase_ == 2048) {
          return (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance();
     }
 
-    public static final int RANKED_MATCH_TRAIN_LEVEL_INFO_FIELD_NUMBER = 3363;
+    public static final int RANKED_MATCH_TRAIN_LEVEL_INFO_FIELD_NUMBER = 18340;
     /**
-     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
      * @return Whether the rankedMatchTrainLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasRankedMatchTrainLevelInfo() {
-      return detailCase_ == 3363;
+      return detailCase_ == 18340;
     }
     /**
-     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
      * @return The rankedMatchTrainLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo getRankedMatchTrainLevelInfo() {
-      if (detailCase_ == 3363) {
+      if (detailCase_ == 18340) {
          return (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+     * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfoOrBuilder getRankedMatchTrainLevelInfoOrBuilder() {
-      if (detailCase_ == 3363) {
+      if (detailCase_ == 18340) {
          return (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.getDefaultInstance();
     }
 
-    public static final int ROGUE_BALL_LEVEL_INFO_FIELD_NUMBER = 4343;
+    public static final int ROGUE_BALL_LEVEL_INFO_FIELD_NUMBER = 8128;
     /**
-     * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+     * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
      * @return Whether the rogueBallLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasRogueBallLevelInfo() {
-      return detailCase_ == 4343;
+      return detailCase_ == 8128;
     }
     /**
-     * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+     * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
      * @return The rogueBallLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo getRogueBallLevelInfo() {
-      if (detailCase_ == 4343) {
+      if (detailCase_ == 8128) {
          return (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+     * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfoOrBuilder getRogueBallLevelInfoOrBuilder() {
-      if (detailCase_ == 4343) {
+      if (detailCase_ == 8128) {
          return (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.getDefaultInstance();
     }
 
-    public static final int VINE_MAN_RUN_LEVEL_INFO_FIELD_NUMBER = 3791;
+    public static final int VINE_MAN_RUN_LEVEL_INFO_FIELD_NUMBER = 4490;
     /**
-     * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+     * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
      * @return Whether the vineManRunLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasVineManRunLevelInfo() {
-      return detailCase_ == 3791;
+      return detailCase_ == 4490;
     }
     /**
-     * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+     * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
      * @return The vineManRunLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo getVineManRunLevelInfo() {
-      if (detailCase_ == 3791) {
+      if (detailCase_ == 4490) {
          return (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+     * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfoOrBuilder getVineManRunLevelInfoOrBuilder() {
-      if (detailCase_ == 3791) {
+      if (detailCase_ == 4490) {
          return (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.getDefaultInstance();
     }
 
-    public static final int SUMMON_BATTLE_LEVEL_INFO_FIELD_NUMBER = 4680;
+    public static final int SUMMON_BATTLE_LEVEL_INFO_FIELD_NUMBER = 13321;
     /**
-     * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+     * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
      * @return Whether the summonBattleLevelInfo field is set.
      */
     @java.lang.Override
     public boolean hasSummonBattleLevelInfo() {
-      return detailCase_ == 4680;
+      return detailCase_ == 13321;
     }
     /**
-     * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+     * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
      * @return The summonBattleLevelInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo getSummonBattleLevelInfo() {
-      if (detailCase_ == 4680) {
+      if (detailCase_ == 13321) {
          return (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.getDefaultInstance();
     }
     /**
-     * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+     * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfoOrBuilder getSummonBattleLevelInfoOrBuilder() {
-      if (detailCase_ == 4680) {
+      if (detailCase_ == 13321) {
          return (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_;
       }
       return emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.getDefaultInstance();
@@ -1182,163 +1182,163 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (detailCase_ == 2512) {
-        output.writeMessage(2512, (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_);
+      if (detailCase_ == 2048) {
+        output.writeMessage(2048, (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_);
       }
-      if (detailCase_ == 3013) {
-        output.writeMessage(3013, (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_);
+      if (detailCase_ == 3149) {
+        output.writeMessage(3149, (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_);
       }
-      if (detailCase_ == 3132) {
-        output.writeMessage(3132, (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_);
+      if (detailCase_ == 3448) {
+        output.writeMessage(3448, (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 3216) {
-        output.writeMessage(3216, (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_);
+      if (detailCase_ == 3712) {
+        output.writeMessage(3712, (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_);
       }
-      if (detailCase_ == 3363) {
-        output.writeMessage(3363, (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_);
+      if (detailCase_ == 4490) {
+        output.writeMessage(4490, (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_);
       }
-      if (detailCase_ == 3738) {
-        output.writeMessage(3738, (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_);
+      if (detailCase_ == 5089) {
+        output.writeMessage(5089, (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 3791) {
-        output.writeMessage(3791, (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_);
+      if (detailCase_ == 6400) {
+        output.writeMessage(6400, (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_);
       }
-      if (detailCase_ == 4343) {
-        output.writeMessage(4343, (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_);
+      if (detailCase_ == 6663) {
+        output.writeMessage(6663, (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 4680) {
-        output.writeMessage(4680, (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_);
+      if (detailCase_ == 7107) {
+        output.writeMessage(7107, (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_);
       }
-      if (detailCase_ == 6062) {
-        output.writeMessage(6062, (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_);
+      if (detailCase_ == 7651) {
+        output.writeMessage(7651, (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_);
       }
-      if (detailCase_ == 6442) {
-        output.writeMessage(6442, (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_);
+      if (detailCase_ == 8128) {
+        output.writeMessage(8128, (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_);
       }
-      if (detailCase_ == 7842) {
-        output.writeMessage(7842, (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_);
+      if (detailCase_ == 8353) {
+        output.writeMessage(8353, (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_);
       }
-      if (detailCase_ == 9066) {
-        output.writeMessage(9066, (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_);
+      if (detailCase_ == 10828) {
+        output.writeMessage(10828, (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_);
       }
-      if (detailCase_ == 9115) {
-        output.writeMessage(9115, (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_);
+      if (detailCase_ == 11345) {
+        output.writeMessage(11345, (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_);
       }
-      if (detailCase_ == 9333) {
-        output.writeMessage(9333, (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_);
+      if (detailCase_ == 11519) {
+        output.writeMessage(11519, (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_);
       }
-      if (detailCase_ == 9395) {
-        output.writeMessage(9395, (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_);
+      if (detailCase_ == 12464) {
+        output.writeMessage(12464, (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_);
       }
-      if (detailCase_ == 9422) {
-        output.writeMessage(9422, (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_);
+      if (detailCase_ == 13321) {
+        output.writeMessage(13321, (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 12886) {
-        output.writeMessage(12886, (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_);
+      if (detailCase_ == 15511) {
+        output.writeMessage(15511, (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_);
       }
-      if (detailCase_ == 13584) {
-        output.writeMessage(13584, (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_);
+      if (detailCase_ == 15628) {
+        output.writeMessage(15628, (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_);
       }
-      if (detailCase_ == 15730) {
-        output.writeMessage(15730, (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_);
+      if (detailCase_ == 15656) {
+        output.writeMessage(15656, (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_);
       }
-      if (detailCase_ == 18482) {
-        output.writeMessage(18482, (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_);
+      if (detailCase_ == 16242) {
+        output.writeMessage(16242, (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_);
       }
-      if (detailCase_ == 18941) {
-        output.writeMessage(18941, (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_);
+      if (detailCase_ == 18340) {
+        output.writeMessage(18340, (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (detailCase_ == 2512) {
+      if (detailCase_ == 2048) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2512, (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_);
+          .computeMessageSize(2048, (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_);
       }
-      if (detailCase_ == 3013) {
+      if (detailCase_ == 3149) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3013, (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_);
+          .computeMessageSize(3149, (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_);
       }
-      if (detailCase_ == 3132) {
+      if (detailCase_ == 3448) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3132, (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_);
+          .computeMessageSize(3448, (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 3216) {
+      if (detailCase_ == 3712) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3216, (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_);
+          .computeMessageSize(3712, (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_);
       }
-      if (detailCase_ == 3363) {
+      if (detailCase_ == 4490) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3363, (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_);
+          .computeMessageSize(4490, (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_);
       }
-      if (detailCase_ == 3738) {
+      if (detailCase_ == 5089) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3738, (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_);
+          .computeMessageSize(5089, (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 3791) {
+      if (detailCase_ == 6400) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3791, (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_);
+          .computeMessageSize(6400, (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_);
       }
-      if (detailCase_ == 4343) {
+      if (detailCase_ == 6663) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4343, (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_);
+          .computeMessageSize(6663, (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 4680) {
+      if (detailCase_ == 7107) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4680, (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_);
+          .computeMessageSize(7107, (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_);
       }
-      if (detailCase_ == 6062) {
+      if (detailCase_ == 7651) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6062, (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_);
+          .computeMessageSize(7651, (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_);
       }
-      if (detailCase_ == 6442) {
+      if (detailCase_ == 8128) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6442, (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_);
+          .computeMessageSize(8128, (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_);
       }
-      if (detailCase_ == 7842) {
+      if (detailCase_ == 8353) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7842, (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_);
+          .computeMessageSize(8353, (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_);
       }
-      if (detailCase_ == 9066) {
+      if (detailCase_ == 10828) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9066, (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_);
+          .computeMessageSize(10828, (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_);
       }
-      if (detailCase_ == 9115) {
+      if (detailCase_ == 11345) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9115, (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_);
+          .computeMessageSize(11345, (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_);
       }
-      if (detailCase_ == 9333) {
+      if (detailCase_ == 11519) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9333, (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_);
+          .computeMessageSize(11519, (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_);
       }
-      if (detailCase_ == 9395) {
+      if (detailCase_ == 12464) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9395, (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_);
+          .computeMessageSize(12464, (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_);
       }
-      if (detailCase_ == 9422) {
+      if (detailCase_ == 13321) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9422, (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_);
+          .computeMessageSize(13321, (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_);
       }
-      if (detailCase_ == 12886) {
+      if (detailCase_ == 15511) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12886, (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_);
+          .computeMessageSize(15511, (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_);
       }
-      if (detailCase_ == 13584) {
+      if (detailCase_ == 15628) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13584, (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_);
+          .computeMessageSize(15628, (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_);
       }
-      if (detailCase_ == 15730) {
+      if (detailCase_ == 15656) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15730, (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_);
+          .computeMessageSize(15656, (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_);
       }
-      if (detailCase_ == 18482) {
+      if (detailCase_ == 16242) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(18482, (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_);
+          .computeMessageSize(16242, (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_);
       }
-      if (detailCase_ == 18941) {
+      if (detailCase_ == 18340) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(18941, (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_);
+          .computeMessageSize(18340, (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_);
       }
       return size;
     }
@@ -1366,91 +1366,91 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
 
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 12886:
+        case 7107:
           if (!getInazumaBadmintonLevelInfo()
               .equals(other.getInazumaBadmintonLevelInfo())) return false;
           break;
-        case 7842:
+        case 6400:
           if (!getDreamSwitchingLevelInfo()
               .equals(other.getDreamSwitchingLevelInfo())) return false;
           break;
-        case 6442:
+        case 10828:
           if (!getDoppelgangerPuzzleLevelInfo()
               .equals(other.getDoppelgangerPuzzleLevelInfo())) return false;
           break;
-        case 6062:
+        case 5089:
           if (!getNatlanDrillBattleLevelInfo()
               .equals(other.getNatlanDrillBattleLevelInfo())) return false;
           break;
-        case 9395:
+        case 8353:
           if (!getPartyLevelInfo()
               .equals(other.getPartyLevelInfo())) return false;
           break;
-        case 3013:
+        case 3448:
           if (!getDiversityBattleLevelInfo()
               .equals(other.getDiversityBattleLevelInfo())) return false;
           break;
-        case 13584:
+        case 3149:
           if (!getAutochessLevelInfo()
               .equals(other.getAutochessLevelInfo())) return false;
           break;
-        case 2512:
+        case 12464:
           if (!getHolidayResortAdventureLevelInfo()
               .equals(other.getHolidayResortAdventureLevelInfo())) return false;
           break;
-        case 18941:
+        case 6663:
           if (!getHolidayResortBattleLevelInfo()
               .equals(other.getHolidayResortBattleLevelInfo())) return false;
           break;
-        case 15730:
+        case 16242:
           if (!getHolidayResortGraffitiLevelInfo()
               .equals(other.getHolidayResortGraffitiLevelInfo())) return false;
           break;
-        case 9422:
+        case 15628:
           if (!getHolidayResortSniperLevelInfo()
               .equals(other.getHolidayResortSniperLevelInfo())) return false;
           break;
-        case 3216:
+        case 7651:
           if (!getSumeruAdventureGoalFightingLevelInfo()
               .equals(other.getSumeruAdventureGoalFightingLevelInfo())) return false;
           break;
-        case 9115:
+        case 3712:
           if (!getBubbleDramaPhotoLevelInfo()
               .equals(other.getBubbleDramaPhotoLevelInfo())) return false;
           break;
-        case 9333:
+        case 15656:
           if (!getTowerDefenseLevelInfo()
               .equals(other.getTowerDefenseLevelInfo())) return false;
           break;
-        case 18482:
+        case 11345:
           if (!getMapMarkLevelInfo()
               .equals(other.getMapMarkLevelInfo())) return false;
           break;
-        case 3132:
+        case 11519:
           if (!getBladeHeartLevelInfo()
               .equals(other.getBladeHeartLevelInfo())) return false;
           break;
-        case 9066:
+        case 15511:
           if (!getLoliJumpLevelInfo()
               .equals(other.getLoliJumpLevelInfo())) return false;
           break;
-        case 3738:
+        case 2048:
           if (!getOneShotLevelInfo()
               .equals(other.getOneShotLevelInfo())) return false;
           break;
-        case 3363:
+        case 18340:
           if (!getRankedMatchTrainLevelInfo()
               .equals(other.getRankedMatchTrainLevelInfo())) return false;
           break;
-        case 4343:
+        case 8128:
           if (!getRogueBallLevelInfo()
               .equals(other.getRogueBallLevelInfo())) return false;
           break;
-        case 3791:
+        case 4490:
           if (!getVineManRunLevelInfo()
               .equals(other.getVineManRunLevelInfo())) return false;
           break;
-        case 4680:
+        case 13321:
           if (!getSummonBattleLevelInfo()
               .equals(other.getSummonBattleLevelInfo())) return false;
           break;
@@ -1469,91 +1469,91 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       switch (detailCase_) {
-        case 12886:
+        case 7107:
           hash = (37 * hash) + INAZUMA_BADMINTON_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getInazumaBadmintonLevelInfo().hashCode();
           break;
-        case 7842:
+        case 6400:
           hash = (37 * hash) + DREAM_SWITCHING_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getDreamSwitchingLevelInfo().hashCode();
           break;
-        case 6442:
+        case 10828:
           hash = (37 * hash) + DOPPELGANGER_PUZZLE_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getDoppelgangerPuzzleLevelInfo().hashCode();
           break;
-        case 6062:
+        case 5089:
           hash = (37 * hash) + NATLAN_DRILL_BATTLE_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getNatlanDrillBattleLevelInfo().hashCode();
           break;
-        case 9395:
+        case 8353:
           hash = (37 * hash) + PARTY_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getPartyLevelInfo().hashCode();
           break;
-        case 3013:
+        case 3448:
           hash = (37 * hash) + DIVERSITY_BATTLE_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getDiversityBattleLevelInfo().hashCode();
           break;
-        case 13584:
+        case 3149:
           hash = (37 * hash) + AUTOCHESS_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getAutochessLevelInfo().hashCode();
           break;
-        case 2512:
+        case 12464:
           hash = (37 * hash) + HOLIDAY_RESORT_ADVENTURE_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getHolidayResortAdventureLevelInfo().hashCode();
           break;
-        case 18941:
+        case 6663:
           hash = (37 * hash) + HOLIDAY_RESORT_BATTLE_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getHolidayResortBattleLevelInfo().hashCode();
           break;
-        case 15730:
+        case 16242:
           hash = (37 * hash) + HOLIDAY_RESORT_GRAFFITI_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getHolidayResortGraffitiLevelInfo().hashCode();
           break;
-        case 9422:
+        case 15628:
           hash = (37 * hash) + HOLIDAY_RESORT_SNIPER_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getHolidayResortSniperLevelInfo().hashCode();
           break;
-        case 3216:
+        case 7651:
           hash = (37 * hash) + SUMERU_ADVENTURE_GOAL_FIGHTING_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getSumeruAdventureGoalFightingLevelInfo().hashCode();
           break;
-        case 9115:
+        case 3712:
           hash = (37 * hash) + BUBBLE_DRAMA_PHOTO_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getBubbleDramaPhotoLevelInfo().hashCode();
           break;
-        case 9333:
+        case 15656:
           hash = (37 * hash) + TOWER_DEFENSE_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getTowerDefenseLevelInfo().hashCode();
           break;
-        case 18482:
+        case 11345:
           hash = (37 * hash) + MAP_MARK_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getMapMarkLevelInfo().hashCode();
           break;
-        case 3132:
+        case 11519:
           hash = (37 * hash) + BLADE_HEART_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getBladeHeartLevelInfo().hashCode();
           break;
-        case 9066:
+        case 15511:
           hash = (37 * hash) + LOLI_JUMP_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getLoliJumpLevelInfo().hashCode();
           break;
-        case 3738:
+        case 2048:
           hash = (37 * hash) + ONE_SHOT_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getOneShotLevelInfo().hashCode();
           break;
-        case 3363:
+        case 18340:
           hash = (37 * hash) + RANKED_MATCH_TRAIN_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getRankedMatchTrainLevelInfo().hashCode();
           break;
-        case 4343:
+        case 8128:
           hash = (37 * hash) + ROGUE_BALL_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getRogueBallLevelInfo().hashCode();
           break;
-        case 3791:
+        case 4490:
           hash = (37 * hash) + VINE_MAN_RUN_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getVineManRunLevelInfo().hashCode();
           break;
-        case 4680:
+        case 13321:
           hash = (37 * hash) + SUMMON_BATTLE_LEVEL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getSummonBattleLevelInfo().hashCode();
           break;
@@ -1798,91 +1798,91 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private void buildPartialOneofs(emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 12886 &&
+        if (detailCase_ == 7107 &&
             inazumaBadmintonLevelInfoBuilder_ != null) {
           result.detail_ = inazumaBadmintonLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 7842 &&
+        if (detailCase_ == 6400 &&
             dreamSwitchingLevelInfoBuilder_ != null) {
           result.detail_ = dreamSwitchingLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 6442 &&
+        if (detailCase_ == 10828 &&
             doppelgangerPuzzleLevelInfoBuilder_ != null) {
           result.detail_ = doppelgangerPuzzleLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 6062 &&
+        if (detailCase_ == 5089 &&
             natlanDrillBattleLevelInfoBuilder_ != null) {
           result.detail_ = natlanDrillBattleLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 9395 &&
+        if (detailCase_ == 8353 &&
             partyLevelInfoBuilder_ != null) {
           result.detail_ = partyLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 3013 &&
+        if (detailCase_ == 3448 &&
             diversityBattleLevelInfoBuilder_ != null) {
           result.detail_ = diversityBattleLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 13584 &&
+        if (detailCase_ == 3149 &&
             autochessLevelInfoBuilder_ != null) {
           result.detail_ = autochessLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 2512 &&
+        if (detailCase_ == 12464 &&
             holidayResortAdventureLevelInfoBuilder_ != null) {
           result.detail_ = holidayResortAdventureLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 18941 &&
+        if (detailCase_ == 6663 &&
             holidayResortBattleLevelInfoBuilder_ != null) {
           result.detail_ = holidayResortBattleLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 15730 &&
+        if (detailCase_ == 16242 &&
             holidayResortGraffitiLevelInfoBuilder_ != null) {
           result.detail_ = holidayResortGraffitiLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 9422 &&
+        if (detailCase_ == 15628 &&
             holidayResortSniperLevelInfoBuilder_ != null) {
           result.detail_ = holidayResortSniperLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 3216 &&
+        if (detailCase_ == 7651 &&
             sumeruAdventureGoalFightingLevelInfoBuilder_ != null) {
           result.detail_ = sumeruAdventureGoalFightingLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 9115 &&
+        if (detailCase_ == 3712 &&
             bubbleDramaPhotoLevelInfoBuilder_ != null) {
           result.detail_ = bubbleDramaPhotoLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 9333 &&
+        if (detailCase_ == 15656 &&
             towerDefenseLevelInfoBuilder_ != null) {
           result.detail_ = towerDefenseLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 18482 &&
+        if (detailCase_ == 11345 &&
             mapMarkLevelInfoBuilder_ != null) {
           result.detail_ = mapMarkLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 3132 &&
+        if (detailCase_ == 11519 &&
             bladeHeartLevelInfoBuilder_ != null) {
           result.detail_ = bladeHeartLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 9066 &&
+        if (detailCase_ == 15511 &&
             loliJumpLevelInfoBuilder_ != null) {
           result.detail_ = loliJumpLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 3738 &&
+        if (detailCase_ == 2048 &&
             oneShotLevelInfoBuilder_ != null) {
           result.detail_ = oneShotLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 3363 &&
+        if (detailCase_ == 18340 &&
             rankedMatchTrainLevelInfoBuilder_ != null) {
           result.detail_ = rankedMatchTrainLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 4343 &&
+        if (detailCase_ == 8128 &&
             rogueBallLevelInfoBuilder_ != null) {
           result.detail_ = rogueBallLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 3791 &&
+        if (detailCase_ == 4490 &&
             vineManRunLevelInfoBuilder_ != null) {
           result.detail_ = vineManRunLevelInfoBuilder_.build();
         }
-        if (detailCase_ == 4680 &&
+        if (detailCase_ == 13321 &&
             summonBattleLevelInfoBuilder_ != null) {
           result.detail_ = summonBattleLevelInfoBuilder_.build();
         }
@@ -2017,160 +2017,160 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 20098: {
-                input.readMessage(
-                    internalGetHolidayResortAdventureLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 2512;
-                break;
-              } // case 20098
-              case 24106: {
-                input.readMessage(
-                    internalGetDiversityBattleLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 3013;
-                break;
-              } // case 24106
-              case 25058: {
-                input.readMessage(
-                    internalGetBladeHeartLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 3132;
-                break;
-              } // case 25058
-              case 25730: {
-                input.readMessage(
-                    internalGetSumeruAdventureGoalFightingLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 3216;
-                break;
-              } // case 25730
-              case 26906: {
-                input.readMessage(
-                    internalGetRankedMatchTrainLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 3363;
-                break;
-              } // case 26906
-              case 29906: {
+              case 16386: {
                 input.readMessage(
                     internalGetOneShotLevelInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 3738;
+                detailCase_ = 2048;
                 break;
-              } // case 29906
-              case 30330: {
-                input.readMessage(
-                    internalGetVineManRunLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 3791;
-                break;
-              } // case 30330
-              case 34746: {
-                input.readMessage(
-                    internalGetRogueBallLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 4343;
-                break;
-              } // case 34746
-              case 37442: {
-                input.readMessage(
-                    internalGetSummonBattleLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 4680;
-                break;
-              } // case 37442
-              case 48498: {
-                input.readMessage(
-                    internalGetNatlanDrillBattleLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 6062;
-                break;
-              } // case 48498
-              case 51538: {
-                input.readMessage(
-                    internalGetDoppelgangerPuzzleLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 6442;
-                break;
-              } // case 51538
-              case 62738: {
-                input.readMessage(
-                    internalGetDreamSwitchingLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 7842;
-                break;
-              } // case 62738
-              case 72530: {
-                input.readMessage(
-                    internalGetLoliJumpLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 9066;
-                break;
-              } // case 72530
-              case 72922: {
-                input.readMessage(
-                    internalGetBubbleDramaPhotoLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 9115;
-                break;
-              } // case 72922
-              case 74666: {
-                input.readMessage(
-                    internalGetTowerDefenseLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 9333;
-                break;
-              } // case 74666
-              case 75162: {
-                input.readMessage(
-                    internalGetPartyLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 9395;
-                break;
-              } // case 75162
-              case 75378: {
-                input.readMessage(
-                    internalGetHolidayResortSniperLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 9422;
-                break;
-              } // case 75378
-              case 103090: {
-                input.readMessage(
-                    internalGetInazumaBadmintonLevelInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 12886;
-                break;
-              } // case 103090
-              case 108674: {
+              } // case 16386
+              case 25194: {
                 input.readMessage(
                     internalGetAutochessLevelInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 13584;
+                detailCase_ = 3149;
                 break;
-              } // case 108674
-              case 125842: {
+              } // case 25194
+              case 27586: {
                 input.readMessage(
-                    internalGetHolidayResortGraffitiLevelInfoFieldBuilder().getBuilder(),
+                    internalGetDiversityBattleLevelInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 15730;
+                detailCase_ = 3448;
                 break;
-              } // case 125842
-              case 147858: {
+              } // case 27586
+              case 29698: {
                 input.readMessage(
-                    internalGetMapMarkLevelInfoFieldBuilder().getBuilder(),
+                    internalGetBubbleDramaPhotoLevelInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 18482;
+                detailCase_ = 3712;
                 break;
-              } // case 147858
-              case 151530: {
+              } // case 29698
+              case 35922: {
+                input.readMessage(
+                    internalGetVineManRunLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 4490;
+                break;
+              } // case 35922
+              case 40714: {
+                input.readMessage(
+                    internalGetNatlanDrillBattleLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 5089;
+                break;
+              } // case 40714
+              case 51202: {
+                input.readMessage(
+                    internalGetDreamSwitchingLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 6400;
+                break;
+              } // case 51202
+              case 53306: {
                 input.readMessage(
                     internalGetHolidayResortBattleLevelInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 18941;
+                detailCase_ = 6663;
                 break;
-              } // case 151530
+              } // case 53306
+              case 56858: {
+                input.readMessage(
+                    internalGetInazumaBadmintonLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 7107;
+                break;
+              } // case 56858
+              case 61210: {
+                input.readMessage(
+                    internalGetSumeruAdventureGoalFightingLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 7651;
+                break;
+              } // case 61210
+              case 65026: {
+                input.readMessage(
+                    internalGetRogueBallLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 8128;
+                break;
+              } // case 65026
+              case 66826: {
+                input.readMessage(
+                    internalGetPartyLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 8353;
+                break;
+              } // case 66826
+              case 86626: {
+                input.readMessage(
+                    internalGetDoppelgangerPuzzleLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 10828;
+                break;
+              } // case 86626
+              case 90762: {
+                input.readMessage(
+                    internalGetMapMarkLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 11345;
+                break;
+              } // case 90762
+              case 92154: {
+                input.readMessage(
+                    internalGetBladeHeartLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 11519;
+                break;
+              } // case 92154
+              case 99714: {
+                input.readMessage(
+                    internalGetHolidayResortAdventureLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 12464;
+                break;
+              } // case 99714
+              case 106570: {
+                input.readMessage(
+                    internalGetSummonBattleLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 13321;
+                break;
+              } // case 106570
+              case 124090: {
+                input.readMessage(
+                    internalGetLoliJumpLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 15511;
+                break;
+              } // case 124090
+              case 125026: {
+                input.readMessage(
+                    internalGetHolidayResortSniperLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 15628;
+                break;
+              } // case 125026
+              case 125250: {
+                input.readMessage(
+                    internalGetTowerDefenseLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 15656;
+                break;
+              } // case 125250
+              case 129938: {
+                input.readMessage(
+                    internalGetHolidayResortGraffitiLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 16242;
+                break;
+              } // case 129938
+              case 146722: {
+                input.readMessage(
+                    internalGetRankedMatchTrainLevelInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 18340;
+                break;
+              } // case 146722
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2206,33 +2206,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo, emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.Builder, emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfoOrBuilder> inazumaBadmintonLevelInfoBuilder_;
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        * @return Whether the inazumaBadmintonLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasInazumaBadmintonLevelInfo() {
-        return detailCase_ == 12886;
+        return detailCase_ == 7107;
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        * @return The inazumaBadmintonLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo getInazumaBadmintonLevelInfo() {
         if (inazumaBadmintonLevelInfoBuilder_ == null) {
-          if (detailCase_ == 12886) {
+          if (detailCase_ == 7107) {
             return (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 12886) {
+          if (detailCase_ == 7107) {
             return inazumaBadmintonLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        */
       public Builder setInazumaBadmintonLevelInfo(emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo value) {
         if (inazumaBadmintonLevelInfoBuilder_ == null) {
@@ -2242,11 +2242,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           inazumaBadmintonLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 12886;
+        detailCase_ = 7107;
         return this;
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        */
       public Builder setInazumaBadmintonLevelInfo(
           emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.Builder builderForValue) {
@@ -2256,15 +2256,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           inazumaBadmintonLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 12886;
+        detailCase_ = 7107;
         return this;
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        */
       public Builder mergeInazumaBadmintonLevelInfo(emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo value) {
         if (inazumaBadmintonLevelInfoBuilder_ == null) {
-          if (detailCase_ == 12886 &&
+          if (detailCase_ == 7107 &&
               detail_ != emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.newBuilder((emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2273,27 +2273,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 12886) {
+          if (detailCase_ == 7107) {
             inazumaBadmintonLevelInfoBuilder_.mergeFrom(value);
           } else {
             inazumaBadmintonLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 12886;
+        detailCase_ = 7107;
         return this;
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        */
       public Builder clearInazumaBadmintonLevelInfo() {
         if (inazumaBadmintonLevelInfoBuilder_ == null) {
-          if (detailCase_ == 12886) {
+          if (detailCase_ == 7107) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 12886) {
+          if (detailCase_ == 7107) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2302,33 +2302,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        */
       public emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.Builder getInazumaBadmintonLevelInfoBuilder() {
         return internalGetInazumaBadmintonLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfoOrBuilder getInazumaBadmintonLevelInfoOrBuilder() {
-        if ((detailCase_ == 12886) && (inazumaBadmintonLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 7107) && (inazumaBadmintonLevelInfoBuilder_ != null)) {
           return inazumaBadmintonLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 12886) {
+          if (detailCase_ == 7107) {
             return (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 12886;</code>
+       * <code>._InazumaBadmintonLevelInfo inazuma_badminton_level_info = 7107;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo, emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.Builder, emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfoOrBuilder> 
           internalGetInazumaBadmintonLevelInfoFieldBuilder() {
         if (inazumaBadmintonLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 12886)) {
+          if (!(detailCase_ == 7107)) {
             detail_ = emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance();
           }
           inazumaBadmintonLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2338,7 +2338,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 12886;
+        detailCase_ = 7107;
         onChanged();
         return inazumaBadmintonLevelInfoBuilder_;
       }
@@ -2346,33 +2346,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo, emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.Builder, emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfoOrBuilder> dreamSwitchingLevelInfoBuilder_;
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        * @return Whether the dreamSwitchingLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasDreamSwitchingLevelInfo() {
-        return detailCase_ == 7842;
+        return detailCase_ == 6400;
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        * @return The dreamSwitchingLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo getDreamSwitchingLevelInfo() {
         if (dreamSwitchingLevelInfoBuilder_ == null) {
-          if (detailCase_ == 7842) {
+          if (detailCase_ == 6400) {
             return (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 7842) {
+          if (detailCase_ == 6400) {
             return dreamSwitchingLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        */
       public Builder setDreamSwitchingLevelInfo(emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo value) {
         if (dreamSwitchingLevelInfoBuilder_ == null) {
@@ -2382,11 +2382,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           dreamSwitchingLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 7842;
+        detailCase_ = 6400;
         return this;
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        */
       public Builder setDreamSwitchingLevelInfo(
           emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.Builder builderForValue) {
@@ -2396,15 +2396,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           dreamSwitchingLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 7842;
+        detailCase_ = 6400;
         return this;
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        */
       public Builder mergeDreamSwitchingLevelInfo(emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo value) {
         if (dreamSwitchingLevelInfoBuilder_ == null) {
-          if (detailCase_ == 7842 &&
+          if (detailCase_ == 6400 &&
               detail_ != emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.newBuilder((emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2413,27 +2413,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 7842) {
+          if (detailCase_ == 6400) {
             dreamSwitchingLevelInfoBuilder_.mergeFrom(value);
           } else {
             dreamSwitchingLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 7842;
+        detailCase_ = 6400;
         return this;
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        */
       public Builder clearDreamSwitchingLevelInfo() {
         if (dreamSwitchingLevelInfoBuilder_ == null) {
-          if (detailCase_ == 7842) {
+          if (detailCase_ == 6400) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 7842) {
+          if (detailCase_ == 6400) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2442,33 +2442,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        */
       public emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.Builder getDreamSwitchingLevelInfoBuilder() {
         return internalGetDreamSwitchingLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfoOrBuilder getDreamSwitchingLevelInfoOrBuilder() {
-        if ((detailCase_ == 7842) && (dreamSwitchingLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 6400) && (dreamSwitchingLevelInfoBuilder_ != null)) {
           return dreamSwitchingLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 7842) {
+          if (detailCase_ == 6400) {
             return (emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 7842;</code>
+       * <code>._DreamSwitchingLevelInfo dream_switching_level_info = 6400;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo, emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.Builder, emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfoOrBuilder> 
           internalGetDreamSwitchingLevelInfoFieldBuilder() {
         if (dreamSwitchingLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 7842)) {
+          if (!(detailCase_ == 6400)) {
             detail_ = emu.grasscutter.net.proto.DreamSwitchingLevelInfo._DreamSwitchingLevelInfo.getDefaultInstance();
           }
           dreamSwitchingLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2478,7 +2478,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 7842;
+        detailCase_ = 6400;
         onChanged();
         return dreamSwitchingLevelInfoBuilder_;
       }
@@ -2486,33 +2486,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo, emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.Builder, emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfoOrBuilder> doppelgangerPuzzleLevelInfoBuilder_;
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        * @return Whether the doppelgangerPuzzleLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasDoppelgangerPuzzleLevelInfo() {
-        return detailCase_ == 6442;
+        return detailCase_ == 10828;
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        * @return The doppelgangerPuzzleLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo getDoppelgangerPuzzleLevelInfo() {
         if (doppelgangerPuzzleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 6442) {
+          if (detailCase_ == 10828) {
             return (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 6442) {
+          if (detailCase_ == 10828) {
             return doppelgangerPuzzleLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        */
       public Builder setDoppelgangerPuzzleLevelInfo(emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo value) {
         if (doppelgangerPuzzleLevelInfoBuilder_ == null) {
@@ -2522,11 +2522,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           doppelgangerPuzzleLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 6442;
+        detailCase_ = 10828;
         return this;
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        */
       public Builder setDoppelgangerPuzzleLevelInfo(
           emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.Builder builderForValue) {
@@ -2536,15 +2536,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           doppelgangerPuzzleLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 6442;
+        detailCase_ = 10828;
         return this;
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        */
       public Builder mergeDoppelgangerPuzzleLevelInfo(emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo value) {
         if (doppelgangerPuzzleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 6442 &&
+          if (detailCase_ == 10828 &&
               detail_ != emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.newBuilder((emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2553,27 +2553,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 6442) {
+          if (detailCase_ == 10828) {
             doppelgangerPuzzleLevelInfoBuilder_.mergeFrom(value);
           } else {
             doppelgangerPuzzleLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 6442;
+        detailCase_ = 10828;
         return this;
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        */
       public Builder clearDoppelgangerPuzzleLevelInfo() {
         if (doppelgangerPuzzleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 6442) {
+          if (detailCase_ == 10828) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 6442) {
+          if (detailCase_ == 10828) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2582,33 +2582,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        */
       public emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.Builder getDoppelgangerPuzzleLevelInfoBuilder() {
         return internalGetDoppelgangerPuzzleLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfoOrBuilder getDoppelgangerPuzzleLevelInfoOrBuilder() {
-        if ((detailCase_ == 6442) && (doppelgangerPuzzleLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 10828) && (doppelgangerPuzzleLevelInfoBuilder_ != null)) {
           return doppelgangerPuzzleLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 6442) {
+          if (detailCase_ == 10828) {
             return (emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 6442;</code>
+       * <code>._DoppelgangerPuzzleLevelInfo doppelganger_puzzle_level_info = 10828;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo, emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.Builder, emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfoOrBuilder> 
           internalGetDoppelgangerPuzzleLevelInfoFieldBuilder() {
         if (doppelgangerPuzzleLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 6442)) {
+          if (!(detailCase_ == 10828)) {
             detail_ = emu.grasscutter.net.proto.DoppelgangerPuzzleLevelInfo._DoppelgangerPuzzleLevelInfo.getDefaultInstance();
           }
           doppelgangerPuzzleLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2618,7 +2618,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 6442;
+        detailCase_ = 10828;
         onChanged();
         return doppelgangerPuzzleLevelInfoBuilder_;
       }
@@ -2626,33 +2626,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo, emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.Builder, emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfoOrBuilder> natlanDrillBattleLevelInfoBuilder_;
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        * @return Whether the natlanDrillBattleLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasNatlanDrillBattleLevelInfo() {
-        return detailCase_ == 6062;
+        return detailCase_ == 5089;
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        * @return The natlanDrillBattleLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo getNatlanDrillBattleLevelInfo() {
         if (natlanDrillBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 6062) {
+          if (detailCase_ == 5089) {
             return (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 6062) {
+          if (detailCase_ == 5089) {
             return natlanDrillBattleLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        */
       public Builder setNatlanDrillBattleLevelInfo(emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo value) {
         if (natlanDrillBattleLevelInfoBuilder_ == null) {
@@ -2662,11 +2662,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           natlanDrillBattleLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 6062;
+        detailCase_ = 5089;
         return this;
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        */
       public Builder setNatlanDrillBattleLevelInfo(
           emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.Builder builderForValue) {
@@ -2676,15 +2676,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           natlanDrillBattleLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 6062;
+        detailCase_ = 5089;
         return this;
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        */
       public Builder mergeNatlanDrillBattleLevelInfo(emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo value) {
         if (natlanDrillBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 6062 &&
+          if (detailCase_ == 5089 &&
               detail_ != emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.newBuilder((emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2693,27 +2693,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 6062) {
+          if (detailCase_ == 5089) {
             natlanDrillBattleLevelInfoBuilder_.mergeFrom(value);
           } else {
             natlanDrillBattleLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 6062;
+        detailCase_ = 5089;
         return this;
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        */
       public Builder clearNatlanDrillBattleLevelInfo() {
         if (natlanDrillBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 6062) {
+          if (detailCase_ == 5089) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 6062) {
+          if (detailCase_ == 5089) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2722,33 +2722,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        */
       public emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.Builder getNatlanDrillBattleLevelInfoBuilder() {
         return internalGetNatlanDrillBattleLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfoOrBuilder getNatlanDrillBattleLevelInfoOrBuilder() {
-        if ((detailCase_ == 6062) && (natlanDrillBattleLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 5089) && (natlanDrillBattleLevelInfoBuilder_ != null)) {
           return natlanDrillBattleLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 6062) {
+          if (detailCase_ == 5089) {
             return (emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 6062;</code>
+       * <code>._NatlanDrillBattleLevelInfo natlan_drill_battle_level_info = 5089;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo, emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.Builder, emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfoOrBuilder> 
           internalGetNatlanDrillBattleLevelInfoFieldBuilder() {
         if (natlanDrillBattleLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 6062)) {
+          if (!(detailCase_ == 5089)) {
             detail_ = emu.grasscutter.net.proto.NatlanDrillBattleLevelInfo._NatlanDrillBattleLevelInfo.getDefaultInstance();
           }
           natlanDrillBattleLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2758,7 +2758,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 6062;
+        detailCase_ = 5089;
         onChanged();
         return natlanDrillBattleLevelInfoBuilder_;
       }
@@ -2766,33 +2766,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo, emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.Builder, emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfoOrBuilder> partyLevelInfoBuilder_;
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        * @return Whether the partyLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasPartyLevelInfo() {
-        return detailCase_ == 9395;
+        return detailCase_ == 8353;
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        * @return The partyLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo getPartyLevelInfo() {
         if (partyLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9395) {
+          if (detailCase_ == 8353) {
             return (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 9395) {
+          if (detailCase_ == 8353) {
             return partyLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        */
       public Builder setPartyLevelInfo(emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo value) {
         if (partyLevelInfoBuilder_ == null) {
@@ -2802,11 +2802,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           partyLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 9395;
+        detailCase_ = 8353;
         return this;
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        */
       public Builder setPartyLevelInfo(
           emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.Builder builderForValue) {
@@ -2816,15 +2816,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           partyLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 9395;
+        detailCase_ = 8353;
         return this;
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        */
       public Builder mergePartyLevelInfo(emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo value) {
         if (partyLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9395 &&
+          if (detailCase_ == 8353 &&
               detail_ != emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.newBuilder((emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2833,27 +2833,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 9395) {
+          if (detailCase_ == 8353) {
             partyLevelInfoBuilder_.mergeFrom(value);
           } else {
             partyLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 9395;
+        detailCase_ = 8353;
         return this;
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        */
       public Builder clearPartyLevelInfo() {
         if (partyLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9395) {
+          if (detailCase_ == 8353) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 9395) {
+          if (detailCase_ == 8353) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2862,33 +2862,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        */
       public emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.Builder getPartyLevelInfoBuilder() {
         return internalGetPartyLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfoOrBuilder getPartyLevelInfoOrBuilder() {
-        if ((detailCase_ == 9395) && (partyLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 8353) && (partyLevelInfoBuilder_ != null)) {
           return partyLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 9395) {
+          if (detailCase_ == 8353) {
             return (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._PartyLevelInfo party_level_info = 9395;</code>
+       * <code>._PartyLevelInfo party_level_info = 8353;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo, emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.Builder, emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfoOrBuilder> 
           internalGetPartyLevelInfoFieldBuilder() {
         if (partyLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 9395)) {
+          if (!(detailCase_ == 8353)) {
             detail_ = emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance();
           }
           partyLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2898,7 +2898,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 9395;
+        detailCase_ = 8353;
         onChanged();
         return partyLevelInfoBuilder_;
       }
@@ -2906,33 +2906,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo, emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.Builder, emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfoOrBuilder> diversityBattleLevelInfoBuilder_;
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        * @return Whether the diversityBattleLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasDiversityBattleLevelInfo() {
-        return detailCase_ == 3013;
+        return detailCase_ == 3448;
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        * @return The diversityBattleLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo getDiversityBattleLevelInfo() {
         if (diversityBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3013) {
+          if (detailCase_ == 3448) {
             return (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 3013) {
+          if (detailCase_ == 3448) {
             return diversityBattleLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        */
       public Builder setDiversityBattleLevelInfo(emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo value) {
         if (diversityBattleLevelInfoBuilder_ == null) {
@@ -2942,11 +2942,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           diversityBattleLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 3013;
+        detailCase_ = 3448;
         return this;
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        */
       public Builder setDiversityBattleLevelInfo(
           emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.Builder builderForValue) {
@@ -2956,15 +2956,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           diversityBattleLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 3013;
+        detailCase_ = 3448;
         return this;
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        */
       public Builder mergeDiversityBattleLevelInfo(emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo value) {
         if (diversityBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3013 &&
+          if (detailCase_ == 3448 &&
               detail_ != emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.newBuilder((emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2973,27 +2973,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 3013) {
+          if (detailCase_ == 3448) {
             diversityBattleLevelInfoBuilder_.mergeFrom(value);
           } else {
             diversityBattleLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 3013;
+        detailCase_ = 3448;
         return this;
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        */
       public Builder clearDiversityBattleLevelInfo() {
         if (diversityBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3013) {
+          if (detailCase_ == 3448) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 3013) {
+          if (detailCase_ == 3448) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3002,33 +3002,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        */
       public emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.Builder getDiversityBattleLevelInfoBuilder() {
         return internalGetDiversityBattleLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfoOrBuilder getDiversityBattleLevelInfoOrBuilder() {
-        if ((detailCase_ == 3013) && (diversityBattleLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 3448) && (diversityBattleLevelInfoBuilder_ != null)) {
           return diversityBattleLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 3013) {
+          if (detailCase_ == 3448) {
             return (emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3013;</code>
+       * <code>._DiversityBattleLevelInfo diversity_battle_level_info = 3448;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo, emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.Builder, emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfoOrBuilder> 
           internalGetDiversityBattleLevelInfoFieldBuilder() {
         if (diversityBattleLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 3013)) {
+          if (!(detailCase_ == 3448)) {
             detail_ = emu.grasscutter.net.proto.DiversityBattleLevelInfo._DiversityBattleLevelInfo.getDefaultInstance();
           }
           diversityBattleLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3038,7 +3038,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 3013;
+        detailCase_ = 3448;
         onChanged();
         return diversityBattleLevelInfoBuilder_;
       }
@@ -3046,33 +3046,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo, emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.Builder, emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfoOrBuilder> autochessLevelInfoBuilder_;
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        * @return Whether the autochessLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasAutochessLevelInfo() {
-        return detailCase_ == 13584;
+        return detailCase_ == 3149;
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        * @return The autochessLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo getAutochessLevelInfo() {
         if (autochessLevelInfoBuilder_ == null) {
-          if (detailCase_ == 13584) {
+          if (detailCase_ == 3149) {
             return (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 13584) {
+          if (detailCase_ == 3149) {
             return autochessLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        */
       public Builder setAutochessLevelInfo(emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo value) {
         if (autochessLevelInfoBuilder_ == null) {
@@ -3082,11 +3082,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           autochessLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 13584;
+        detailCase_ = 3149;
         return this;
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        */
       public Builder setAutochessLevelInfo(
           emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.Builder builderForValue) {
@@ -3096,15 +3096,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           autochessLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 13584;
+        detailCase_ = 3149;
         return this;
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        */
       public Builder mergeAutochessLevelInfo(emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo value) {
         if (autochessLevelInfoBuilder_ == null) {
-          if (detailCase_ == 13584 &&
+          if (detailCase_ == 3149 &&
               detail_ != emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.newBuilder((emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3113,27 +3113,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 13584) {
+          if (detailCase_ == 3149) {
             autochessLevelInfoBuilder_.mergeFrom(value);
           } else {
             autochessLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 13584;
+        detailCase_ = 3149;
         return this;
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        */
       public Builder clearAutochessLevelInfo() {
         if (autochessLevelInfoBuilder_ == null) {
-          if (detailCase_ == 13584) {
+          if (detailCase_ == 3149) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 13584) {
+          if (detailCase_ == 3149) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3142,33 +3142,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        */
       public emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.Builder getAutochessLevelInfoBuilder() {
         return internalGetAutochessLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfoOrBuilder getAutochessLevelInfoOrBuilder() {
-        if ((detailCase_ == 13584) && (autochessLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 3149) && (autochessLevelInfoBuilder_ != null)) {
           return autochessLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 13584) {
+          if (detailCase_ == 3149) {
             return (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._AutochessLevelInfo autochess_level_info = 13584;</code>
+       * <code>._AutochessLevelInfo autochess_level_info = 3149;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo, emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.Builder, emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfoOrBuilder> 
           internalGetAutochessLevelInfoFieldBuilder() {
         if (autochessLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 13584)) {
+          if (!(detailCase_ == 3149)) {
             detail_ = emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance();
           }
           autochessLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3178,7 +3178,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 13584;
+        detailCase_ = 3149;
         onChanged();
         return autochessLevelInfoBuilder_;
       }
@@ -3186,33 +3186,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo, emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfoOrBuilder> holidayResortAdventureLevelInfoBuilder_;
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        * @return Whether the holidayResortAdventureLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasHolidayResortAdventureLevelInfo() {
-        return detailCase_ == 2512;
+        return detailCase_ == 12464;
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        * @return The holidayResortAdventureLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo getHolidayResortAdventureLevelInfo() {
         if (holidayResortAdventureLevelInfoBuilder_ == null) {
-          if (detailCase_ == 2512) {
+          if (detailCase_ == 12464) {
             return (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 2512) {
+          if (detailCase_ == 12464) {
             return holidayResortAdventureLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        */
       public Builder setHolidayResortAdventureLevelInfo(emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo value) {
         if (holidayResortAdventureLevelInfoBuilder_ == null) {
@@ -3222,11 +3222,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortAdventureLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 2512;
+        detailCase_ = 12464;
         return this;
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        */
       public Builder setHolidayResortAdventureLevelInfo(
           emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.Builder builderForValue) {
@@ -3236,15 +3236,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortAdventureLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 2512;
+        detailCase_ = 12464;
         return this;
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        */
       public Builder mergeHolidayResortAdventureLevelInfo(emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo value) {
         if (holidayResortAdventureLevelInfoBuilder_ == null) {
-          if (detailCase_ == 2512 &&
+          if (detailCase_ == 12464 &&
               detail_ != emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.newBuilder((emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3253,27 +3253,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 2512) {
+          if (detailCase_ == 12464) {
             holidayResortAdventureLevelInfoBuilder_.mergeFrom(value);
           } else {
             holidayResortAdventureLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 2512;
+        detailCase_ = 12464;
         return this;
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        */
       public Builder clearHolidayResortAdventureLevelInfo() {
         if (holidayResortAdventureLevelInfoBuilder_ == null) {
-          if (detailCase_ == 2512) {
+          if (detailCase_ == 12464) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 2512) {
+          if (detailCase_ == 12464) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3282,33 +3282,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        */
       public emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.Builder getHolidayResortAdventureLevelInfoBuilder() {
         return internalGetHolidayResortAdventureLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfoOrBuilder getHolidayResortAdventureLevelInfoOrBuilder() {
-        if ((detailCase_ == 2512) && (holidayResortAdventureLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 12464) && (holidayResortAdventureLevelInfoBuilder_ != null)) {
           return holidayResortAdventureLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 2512) {
+          if (detailCase_ == 12464) {
             return (emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 2512;</code>
+       * <code>._HolidayResortAdventureLevelInfo holiday_resort_adventure_level_info = 12464;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo, emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfoOrBuilder> 
           internalGetHolidayResortAdventureLevelInfoFieldBuilder() {
         if (holidayResortAdventureLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 2512)) {
+          if (!(detailCase_ == 12464)) {
             detail_ = emu.grasscutter.net.proto.HolidayResortAdventureLevelInfo._HolidayResortAdventureLevelInfo.getDefaultInstance();
           }
           holidayResortAdventureLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3318,7 +3318,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 2512;
+        detailCase_ = 12464;
         onChanged();
         return holidayResortAdventureLevelInfoBuilder_;
       }
@@ -3326,33 +3326,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo, emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfoOrBuilder> holidayResortBattleLevelInfoBuilder_;
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        * @return Whether the holidayResortBattleLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasHolidayResortBattleLevelInfo() {
-        return detailCase_ == 18941;
+        return detailCase_ == 6663;
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        * @return The holidayResortBattleLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo getHolidayResortBattleLevelInfo() {
         if (holidayResortBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 18941) {
+          if (detailCase_ == 6663) {
             return (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 18941) {
+          if (detailCase_ == 6663) {
             return holidayResortBattleLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        */
       public Builder setHolidayResortBattleLevelInfo(emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo value) {
         if (holidayResortBattleLevelInfoBuilder_ == null) {
@@ -3362,11 +3362,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortBattleLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 18941;
+        detailCase_ = 6663;
         return this;
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        */
       public Builder setHolidayResortBattleLevelInfo(
           emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.Builder builderForValue) {
@@ -3376,15 +3376,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortBattleLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 18941;
+        detailCase_ = 6663;
         return this;
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        */
       public Builder mergeHolidayResortBattleLevelInfo(emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo value) {
         if (holidayResortBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 18941 &&
+          if (detailCase_ == 6663 &&
               detail_ != emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.newBuilder((emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3393,27 +3393,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 18941) {
+          if (detailCase_ == 6663) {
             holidayResortBattleLevelInfoBuilder_.mergeFrom(value);
           } else {
             holidayResortBattleLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 18941;
+        detailCase_ = 6663;
         return this;
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        */
       public Builder clearHolidayResortBattleLevelInfo() {
         if (holidayResortBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 18941) {
+          if (detailCase_ == 6663) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 18941) {
+          if (detailCase_ == 6663) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3422,33 +3422,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        */
       public emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.Builder getHolidayResortBattleLevelInfoBuilder() {
         return internalGetHolidayResortBattleLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfoOrBuilder getHolidayResortBattleLevelInfoOrBuilder() {
-        if ((detailCase_ == 18941) && (holidayResortBattleLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 6663) && (holidayResortBattleLevelInfoBuilder_ != null)) {
           return holidayResortBattleLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 18941) {
+          if (detailCase_ == 6663) {
             return (emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 18941;</code>
+       * <code>._HolidayResortBattleLevelInfo holiday_resort_battle_level_info = 6663;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo, emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfoOrBuilder> 
           internalGetHolidayResortBattleLevelInfoFieldBuilder() {
         if (holidayResortBattleLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 18941)) {
+          if (!(detailCase_ == 6663)) {
             detail_ = emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.getDefaultInstance();
           }
           holidayResortBattleLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3458,7 +3458,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 18941;
+        detailCase_ = 6663;
         onChanged();
         return holidayResortBattleLevelInfoBuilder_;
       }
@@ -3466,33 +3466,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo, emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfoOrBuilder> holidayResortGraffitiLevelInfoBuilder_;
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        * @return Whether the holidayResortGraffitiLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasHolidayResortGraffitiLevelInfo() {
-        return detailCase_ == 15730;
+        return detailCase_ == 16242;
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        * @return The holidayResortGraffitiLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo getHolidayResortGraffitiLevelInfo() {
         if (holidayResortGraffitiLevelInfoBuilder_ == null) {
-          if (detailCase_ == 15730) {
+          if (detailCase_ == 16242) {
             return (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 15730) {
+          if (detailCase_ == 16242) {
             return holidayResortGraffitiLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        */
       public Builder setHolidayResortGraffitiLevelInfo(emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo value) {
         if (holidayResortGraffitiLevelInfoBuilder_ == null) {
@@ -3502,11 +3502,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortGraffitiLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 15730;
+        detailCase_ = 16242;
         return this;
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        */
       public Builder setHolidayResortGraffitiLevelInfo(
           emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.Builder builderForValue) {
@@ -3516,15 +3516,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortGraffitiLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 15730;
+        detailCase_ = 16242;
         return this;
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        */
       public Builder mergeHolidayResortGraffitiLevelInfo(emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo value) {
         if (holidayResortGraffitiLevelInfoBuilder_ == null) {
-          if (detailCase_ == 15730 &&
+          if (detailCase_ == 16242 &&
               detail_ != emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.newBuilder((emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3533,27 +3533,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 15730) {
+          if (detailCase_ == 16242) {
             holidayResortGraffitiLevelInfoBuilder_.mergeFrom(value);
           } else {
             holidayResortGraffitiLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 15730;
+        detailCase_ = 16242;
         return this;
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        */
       public Builder clearHolidayResortGraffitiLevelInfo() {
         if (holidayResortGraffitiLevelInfoBuilder_ == null) {
-          if (detailCase_ == 15730) {
+          if (detailCase_ == 16242) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 15730) {
+          if (detailCase_ == 16242) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3562,33 +3562,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        */
       public emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.Builder getHolidayResortGraffitiLevelInfoBuilder() {
         return internalGetHolidayResortGraffitiLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfoOrBuilder getHolidayResortGraffitiLevelInfoOrBuilder() {
-        if ((detailCase_ == 15730) && (holidayResortGraffitiLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 16242) && (holidayResortGraffitiLevelInfoBuilder_ != null)) {
           return holidayResortGraffitiLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 15730) {
+          if (detailCase_ == 16242) {
             return (emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 15730;</code>
+       * <code>._HolidayResortGraffitiLevelInfo holiday_resort_graffiti_level_info = 16242;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo, emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfoOrBuilder> 
           internalGetHolidayResortGraffitiLevelInfoFieldBuilder() {
         if (holidayResortGraffitiLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 15730)) {
+          if (!(detailCase_ == 16242)) {
             detail_ = emu.grasscutter.net.proto.HolidayResortGraffitiLevelInfo._HolidayResortGraffitiLevelInfo.getDefaultInstance();
           }
           holidayResortGraffitiLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3598,7 +3598,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 15730;
+        detailCase_ = 16242;
         onChanged();
         return holidayResortGraffitiLevelInfoBuilder_;
       }
@@ -3606,33 +3606,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo, emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfoOrBuilder> holidayResortSniperLevelInfoBuilder_;
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        * @return Whether the holidayResortSniperLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasHolidayResortSniperLevelInfo() {
-        return detailCase_ == 9422;
+        return detailCase_ == 15628;
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        * @return The holidayResortSniperLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo getHolidayResortSniperLevelInfo() {
         if (holidayResortSniperLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9422) {
+          if (detailCase_ == 15628) {
             return (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 9422) {
+          if (detailCase_ == 15628) {
             return holidayResortSniperLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        */
       public Builder setHolidayResortSniperLevelInfo(emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo value) {
         if (holidayResortSniperLevelInfoBuilder_ == null) {
@@ -3642,11 +3642,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortSniperLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 9422;
+        detailCase_ = 15628;
         return this;
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        */
       public Builder setHolidayResortSniperLevelInfo(
           emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.Builder builderForValue) {
@@ -3656,15 +3656,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           holidayResortSniperLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 9422;
+        detailCase_ = 15628;
         return this;
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        */
       public Builder mergeHolidayResortSniperLevelInfo(emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo value) {
         if (holidayResortSniperLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9422 &&
+          if (detailCase_ == 15628 &&
               detail_ != emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.newBuilder((emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3673,27 +3673,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 9422) {
+          if (detailCase_ == 15628) {
             holidayResortSniperLevelInfoBuilder_.mergeFrom(value);
           } else {
             holidayResortSniperLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 9422;
+        detailCase_ = 15628;
         return this;
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        */
       public Builder clearHolidayResortSniperLevelInfo() {
         if (holidayResortSniperLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9422) {
+          if (detailCase_ == 15628) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 9422) {
+          if (detailCase_ == 15628) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3702,33 +3702,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        */
       public emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.Builder getHolidayResortSniperLevelInfoBuilder() {
         return internalGetHolidayResortSniperLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfoOrBuilder getHolidayResortSniperLevelInfoOrBuilder() {
-        if ((detailCase_ == 9422) && (holidayResortSniperLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 15628) && (holidayResortSniperLevelInfoBuilder_ != null)) {
           return holidayResortSniperLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 9422) {
+          if (detailCase_ == 15628) {
             return (emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 9422;</code>
+       * <code>._HolidayResortSniperLevelInfo holiday_resort_sniper_level_info = 15628;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo, emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.Builder, emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfoOrBuilder> 
           internalGetHolidayResortSniperLevelInfoFieldBuilder() {
         if (holidayResortSniperLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 9422)) {
+          if (!(detailCase_ == 15628)) {
             detail_ = emu.grasscutter.net.proto.HolidayResortSniperLevelInfo._HolidayResortSniperLevelInfo.getDefaultInstance();
           }
           holidayResortSniperLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3738,7 +3738,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 9422;
+        detailCase_ = 15628;
         onChanged();
         return holidayResortSniperLevelInfoBuilder_;
       }
@@ -3746,33 +3746,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo, emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.Builder, emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfoOrBuilder> sumeruAdventureGoalFightingLevelInfoBuilder_;
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        * @return Whether the sumeruAdventureGoalFightingLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasSumeruAdventureGoalFightingLevelInfo() {
-        return detailCase_ == 3216;
+        return detailCase_ == 7651;
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        * @return The sumeruAdventureGoalFightingLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo getSumeruAdventureGoalFightingLevelInfo() {
         if (sumeruAdventureGoalFightingLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3216) {
+          if (detailCase_ == 7651) {
             return (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 3216) {
+          if (detailCase_ == 7651) {
             return sumeruAdventureGoalFightingLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        */
       public Builder setSumeruAdventureGoalFightingLevelInfo(emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo value) {
         if (sumeruAdventureGoalFightingLevelInfoBuilder_ == null) {
@@ -3782,11 +3782,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           sumeruAdventureGoalFightingLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 3216;
+        detailCase_ = 7651;
         return this;
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        */
       public Builder setSumeruAdventureGoalFightingLevelInfo(
           emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.Builder builderForValue) {
@@ -3796,15 +3796,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           sumeruAdventureGoalFightingLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 3216;
+        detailCase_ = 7651;
         return this;
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        */
       public Builder mergeSumeruAdventureGoalFightingLevelInfo(emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo value) {
         if (sumeruAdventureGoalFightingLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3216 &&
+          if (detailCase_ == 7651 &&
               detail_ != emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.newBuilder((emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3813,27 +3813,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 3216) {
+          if (detailCase_ == 7651) {
             sumeruAdventureGoalFightingLevelInfoBuilder_.mergeFrom(value);
           } else {
             sumeruAdventureGoalFightingLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 3216;
+        detailCase_ = 7651;
         return this;
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        */
       public Builder clearSumeruAdventureGoalFightingLevelInfo() {
         if (sumeruAdventureGoalFightingLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3216) {
+          if (detailCase_ == 7651) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 3216) {
+          if (detailCase_ == 7651) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3842,33 +3842,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        */
       public emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.Builder getSumeruAdventureGoalFightingLevelInfoBuilder() {
         return internalGetSumeruAdventureGoalFightingLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfoOrBuilder getSumeruAdventureGoalFightingLevelInfoOrBuilder() {
-        if ((detailCase_ == 3216) && (sumeruAdventureGoalFightingLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 7651) && (sumeruAdventureGoalFightingLevelInfoBuilder_ != null)) {
           return sumeruAdventureGoalFightingLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 3216) {
+          if (detailCase_ == 7651) {
             return (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 3216;</code>
+       * <code>._SumeruAdventureGoalFightingLevelInfo sumeru_adventure_goal_fighting_level_info = 7651;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo, emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.Builder, emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfoOrBuilder> 
           internalGetSumeruAdventureGoalFightingLevelInfoFieldBuilder() {
         if (sumeruAdventureGoalFightingLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 3216)) {
+          if (!(detailCase_ == 7651)) {
             detail_ = emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance();
           }
           sumeruAdventureGoalFightingLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -3878,7 +3878,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 3216;
+        detailCase_ = 7651;
         onChanged();
         return sumeruAdventureGoalFightingLevelInfoBuilder_;
       }
@@ -3886,33 +3886,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo, emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.Builder, emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfoOrBuilder> bubbleDramaPhotoLevelInfoBuilder_;
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        * @return Whether the bubbleDramaPhotoLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasBubbleDramaPhotoLevelInfo() {
-        return detailCase_ == 9115;
+        return detailCase_ == 3712;
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        * @return The bubbleDramaPhotoLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo getBubbleDramaPhotoLevelInfo() {
         if (bubbleDramaPhotoLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9115) {
+          if (detailCase_ == 3712) {
             return (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 9115) {
+          if (detailCase_ == 3712) {
             return bubbleDramaPhotoLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        */
       public Builder setBubbleDramaPhotoLevelInfo(emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo value) {
         if (bubbleDramaPhotoLevelInfoBuilder_ == null) {
@@ -3922,11 +3922,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           bubbleDramaPhotoLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 9115;
+        detailCase_ = 3712;
         return this;
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        */
       public Builder setBubbleDramaPhotoLevelInfo(
           emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.Builder builderForValue) {
@@ -3936,15 +3936,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           bubbleDramaPhotoLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 9115;
+        detailCase_ = 3712;
         return this;
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        */
       public Builder mergeBubbleDramaPhotoLevelInfo(emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo value) {
         if (bubbleDramaPhotoLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9115 &&
+          if (detailCase_ == 3712 &&
               detail_ != emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.newBuilder((emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -3953,27 +3953,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 9115) {
+          if (detailCase_ == 3712) {
             bubbleDramaPhotoLevelInfoBuilder_.mergeFrom(value);
           } else {
             bubbleDramaPhotoLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 9115;
+        detailCase_ = 3712;
         return this;
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        */
       public Builder clearBubbleDramaPhotoLevelInfo() {
         if (bubbleDramaPhotoLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9115) {
+          if (detailCase_ == 3712) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 9115) {
+          if (detailCase_ == 3712) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -3982,33 +3982,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        */
       public emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.Builder getBubbleDramaPhotoLevelInfoBuilder() {
         return internalGetBubbleDramaPhotoLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfoOrBuilder getBubbleDramaPhotoLevelInfoOrBuilder() {
-        if ((detailCase_ == 9115) && (bubbleDramaPhotoLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 3712) && (bubbleDramaPhotoLevelInfoBuilder_ != null)) {
           return bubbleDramaPhotoLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 9115) {
+          if (detailCase_ == 3712) {
             return (emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 9115;</code>
+       * <code>._BubbleDramaPhotoLevelInfo bubble_drama_photo_level_info = 3712;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo, emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.Builder, emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfoOrBuilder> 
           internalGetBubbleDramaPhotoLevelInfoFieldBuilder() {
         if (bubbleDramaPhotoLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 9115)) {
+          if (!(detailCase_ == 3712)) {
             detail_ = emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.getDefaultInstance();
           }
           bubbleDramaPhotoLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4018,7 +4018,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 9115;
+        detailCase_ = 3712;
         onChanged();
         return bubbleDramaPhotoLevelInfoBuilder_;
       }
@@ -4026,33 +4026,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo, emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.Builder, emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfoOrBuilder> towerDefenseLevelInfoBuilder_;
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        * @return Whether the towerDefenseLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasTowerDefenseLevelInfo() {
-        return detailCase_ == 9333;
+        return detailCase_ == 15656;
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        * @return The towerDefenseLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo getTowerDefenseLevelInfo() {
         if (towerDefenseLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9333) {
+          if (detailCase_ == 15656) {
             return (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 9333) {
+          if (detailCase_ == 15656) {
             return towerDefenseLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        */
       public Builder setTowerDefenseLevelInfo(emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo value) {
         if (towerDefenseLevelInfoBuilder_ == null) {
@@ -4062,11 +4062,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           towerDefenseLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 9333;
+        detailCase_ = 15656;
         return this;
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        */
       public Builder setTowerDefenseLevelInfo(
           emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.Builder builderForValue) {
@@ -4076,15 +4076,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           towerDefenseLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 9333;
+        detailCase_ = 15656;
         return this;
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        */
       public Builder mergeTowerDefenseLevelInfo(emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo value) {
         if (towerDefenseLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9333 &&
+          if (detailCase_ == 15656 &&
               detail_ != emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.newBuilder((emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4093,27 +4093,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 9333) {
+          if (detailCase_ == 15656) {
             towerDefenseLevelInfoBuilder_.mergeFrom(value);
           } else {
             towerDefenseLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 9333;
+        detailCase_ = 15656;
         return this;
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        */
       public Builder clearTowerDefenseLevelInfo() {
         if (towerDefenseLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9333) {
+          if (detailCase_ == 15656) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 9333) {
+          if (detailCase_ == 15656) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4122,33 +4122,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        */
       public emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.Builder getTowerDefenseLevelInfoBuilder() {
         return internalGetTowerDefenseLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfoOrBuilder getTowerDefenseLevelInfoOrBuilder() {
-        if ((detailCase_ == 9333) && (towerDefenseLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 15656) && (towerDefenseLevelInfoBuilder_ != null)) {
           return towerDefenseLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 9333) {
+          if (detailCase_ == 15656) {
             return (emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 9333;</code>
+       * <code>._TowerDefenseLevelInfo tower_defense_level_info = 15656;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo, emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.Builder, emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfoOrBuilder> 
           internalGetTowerDefenseLevelInfoFieldBuilder() {
         if (towerDefenseLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 9333)) {
+          if (!(detailCase_ == 15656)) {
             detail_ = emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.getDefaultInstance();
           }
           towerDefenseLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4158,7 +4158,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 9333;
+        detailCase_ = 15656;
         onChanged();
         return towerDefenseLevelInfoBuilder_;
       }
@@ -4166,33 +4166,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.Builder, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfoOrBuilder> mapMarkLevelInfoBuilder_;
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        * @return Whether the mapMarkLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasMapMarkLevelInfo() {
-        return detailCase_ == 18482;
+        return detailCase_ == 11345;
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        * @return The mapMarkLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo getMapMarkLevelInfo() {
         if (mapMarkLevelInfoBuilder_ == null) {
-          if (detailCase_ == 18482) {
+          if (detailCase_ == 11345) {
             return (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 18482) {
+          if (detailCase_ == 11345) {
             return mapMarkLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        */
       public Builder setMapMarkLevelInfo(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo value) {
         if (mapMarkLevelInfoBuilder_ == null) {
@@ -4202,11 +4202,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           mapMarkLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 18482;
+        detailCase_ = 11345;
         return this;
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        */
       public Builder setMapMarkLevelInfo(
           emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.Builder builderForValue) {
@@ -4216,15 +4216,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           mapMarkLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 18482;
+        detailCase_ = 11345;
         return this;
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        */
       public Builder mergeMapMarkLevelInfo(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo value) {
         if (mapMarkLevelInfoBuilder_ == null) {
-          if (detailCase_ == 18482 &&
+          if (detailCase_ == 11345 &&
               detail_ != emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.newBuilder((emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4233,27 +4233,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 18482) {
+          if (detailCase_ == 11345) {
             mapMarkLevelInfoBuilder_.mergeFrom(value);
           } else {
             mapMarkLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 18482;
+        detailCase_ = 11345;
         return this;
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        */
       public Builder clearMapMarkLevelInfo() {
         if (mapMarkLevelInfoBuilder_ == null) {
-          if (detailCase_ == 18482) {
+          if (detailCase_ == 11345) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 18482) {
+          if (detailCase_ == 11345) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4262,33 +4262,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        */
       public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.Builder getMapMarkLevelInfoBuilder() {
         return internalGetMapMarkLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfoOrBuilder getMapMarkLevelInfoOrBuilder() {
-        if ((detailCase_ == 18482) && (mapMarkLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 11345) && (mapMarkLevelInfoBuilder_ != null)) {
           return mapMarkLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 18482) {
+          if (detailCase_ == 11345) {
             return (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._MapMarkLevelInfo map_mark_level_info = 18482;</code>
+       * <code>._MapMarkLevelInfo map_mark_level_info = 11345;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.Builder, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfoOrBuilder> 
           internalGetMapMarkLevelInfoFieldBuilder() {
         if (mapMarkLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 18482)) {
+          if (!(detailCase_ == 11345)) {
             detail_ = emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance();
           }
           mapMarkLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4298,7 +4298,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 18482;
+        detailCase_ = 11345;
         onChanged();
         return mapMarkLevelInfoBuilder_;
       }
@@ -4306,33 +4306,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo, emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.Builder, emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfoOrBuilder> bladeHeartLevelInfoBuilder_;
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        * @return Whether the bladeHeartLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasBladeHeartLevelInfo() {
-        return detailCase_ == 3132;
+        return detailCase_ == 11519;
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        * @return The bladeHeartLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo getBladeHeartLevelInfo() {
         if (bladeHeartLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3132) {
+          if (detailCase_ == 11519) {
             return (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 3132) {
+          if (detailCase_ == 11519) {
             return bladeHeartLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        */
       public Builder setBladeHeartLevelInfo(emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo value) {
         if (bladeHeartLevelInfoBuilder_ == null) {
@@ -4342,11 +4342,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           bladeHeartLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 3132;
+        detailCase_ = 11519;
         return this;
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        */
       public Builder setBladeHeartLevelInfo(
           emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.Builder builderForValue) {
@@ -4356,15 +4356,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           bladeHeartLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 3132;
+        detailCase_ = 11519;
         return this;
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        */
       public Builder mergeBladeHeartLevelInfo(emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo value) {
         if (bladeHeartLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3132 &&
+          if (detailCase_ == 11519 &&
               detail_ != emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.newBuilder((emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4373,27 +4373,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 3132) {
+          if (detailCase_ == 11519) {
             bladeHeartLevelInfoBuilder_.mergeFrom(value);
           } else {
             bladeHeartLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 3132;
+        detailCase_ = 11519;
         return this;
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        */
       public Builder clearBladeHeartLevelInfo() {
         if (bladeHeartLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3132) {
+          if (detailCase_ == 11519) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 3132) {
+          if (detailCase_ == 11519) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4402,33 +4402,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        */
       public emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.Builder getBladeHeartLevelInfoBuilder() {
         return internalGetBladeHeartLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfoOrBuilder getBladeHeartLevelInfoOrBuilder() {
-        if ((detailCase_ == 3132) && (bladeHeartLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 11519) && (bladeHeartLevelInfoBuilder_ != null)) {
           return bladeHeartLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 3132) {
+          if (detailCase_ == 11519) {
             return (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._BladeHeartLevelInfo blade_heart_level_info = 3132;</code>
+       * <code>._BladeHeartLevelInfo blade_heart_level_info = 11519;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo, emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.Builder, emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfoOrBuilder> 
           internalGetBladeHeartLevelInfoFieldBuilder() {
         if (bladeHeartLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 3132)) {
+          if (!(detailCase_ == 11519)) {
             detail_ = emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance();
           }
           bladeHeartLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4438,7 +4438,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 3132;
+        detailCase_ = 11519;
         onChanged();
         return bladeHeartLevelInfoBuilder_;
       }
@@ -4446,33 +4446,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo, emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.Builder, emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfoOrBuilder> loliJumpLevelInfoBuilder_;
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        * @return Whether the loliJumpLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasLoliJumpLevelInfo() {
-        return detailCase_ == 9066;
+        return detailCase_ == 15511;
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        * @return The loliJumpLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo getLoliJumpLevelInfo() {
         if (loliJumpLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9066) {
+          if (detailCase_ == 15511) {
             return (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 9066) {
+          if (detailCase_ == 15511) {
             return loliJumpLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        */
       public Builder setLoliJumpLevelInfo(emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo value) {
         if (loliJumpLevelInfoBuilder_ == null) {
@@ -4482,11 +4482,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           loliJumpLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 9066;
+        detailCase_ = 15511;
         return this;
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        */
       public Builder setLoliJumpLevelInfo(
           emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.Builder builderForValue) {
@@ -4496,15 +4496,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           loliJumpLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 9066;
+        detailCase_ = 15511;
         return this;
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        */
       public Builder mergeLoliJumpLevelInfo(emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo value) {
         if (loliJumpLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9066 &&
+          if (detailCase_ == 15511 &&
               detail_ != emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.newBuilder((emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4513,27 +4513,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 9066) {
+          if (detailCase_ == 15511) {
             loliJumpLevelInfoBuilder_.mergeFrom(value);
           } else {
             loliJumpLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 9066;
+        detailCase_ = 15511;
         return this;
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        */
       public Builder clearLoliJumpLevelInfo() {
         if (loliJumpLevelInfoBuilder_ == null) {
-          if (detailCase_ == 9066) {
+          if (detailCase_ == 15511) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 9066) {
+          if (detailCase_ == 15511) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4542,33 +4542,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        */
       public emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.Builder getLoliJumpLevelInfoBuilder() {
         return internalGetLoliJumpLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfoOrBuilder getLoliJumpLevelInfoOrBuilder() {
-        if ((detailCase_ == 9066) && (loliJumpLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 15511) && (loliJumpLevelInfoBuilder_ != null)) {
           return loliJumpLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 9066) {
+          if (detailCase_ == 15511) {
             return (emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._LoliJumpLevelInfo loli_jump_level_info = 9066;</code>
+       * <code>._LoliJumpLevelInfo loli_jump_level_info = 15511;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo, emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.Builder, emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfoOrBuilder> 
           internalGetLoliJumpLevelInfoFieldBuilder() {
         if (loliJumpLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 9066)) {
+          if (!(detailCase_ == 15511)) {
             detail_ = emu.grasscutter.net.proto.LoliJumpLevelInfo._LoliJumpLevelInfo.getDefaultInstance();
           }
           loliJumpLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4578,7 +4578,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 9066;
+        detailCase_ = 15511;
         onChanged();
         return loliJumpLevelInfoBuilder_;
       }
@@ -4586,33 +4586,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo, emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.Builder, emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfoOrBuilder> oneShotLevelInfoBuilder_;
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        * @return Whether the oneShotLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasOneShotLevelInfo() {
-        return detailCase_ == 3738;
+        return detailCase_ == 2048;
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        * @return The oneShotLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo getOneShotLevelInfo() {
         if (oneShotLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3738) {
+          if (detailCase_ == 2048) {
             return (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 3738) {
+          if (detailCase_ == 2048) {
             return oneShotLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        */
       public Builder setOneShotLevelInfo(emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo value) {
         if (oneShotLevelInfoBuilder_ == null) {
@@ -4622,11 +4622,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           oneShotLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 3738;
+        detailCase_ = 2048;
         return this;
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        */
       public Builder setOneShotLevelInfo(
           emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.Builder builderForValue) {
@@ -4636,15 +4636,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           oneShotLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 3738;
+        detailCase_ = 2048;
         return this;
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        */
       public Builder mergeOneShotLevelInfo(emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo value) {
         if (oneShotLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3738 &&
+          if (detailCase_ == 2048 &&
               detail_ != emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.newBuilder((emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4653,27 +4653,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 3738) {
+          if (detailCase_ == 2048) {
             oneShotLevelInfoBuilder_.mergeFrom(value);
           } else {
             oneShotLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 3738;
+        detailCase_ = 2048;
         return this;
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        */
       public Builder clearOneShotLevelInfo() {
         if (oneShotLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3738) {
+          if (detailCase_ == 2048) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 3738) {
+          if (detailCase_ == 2048) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4682,33 +4682,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        */
       public emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.Builder getOneShotLevelInfoBuilder() {
         return internalGetOneShotLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfoOrBuilder getOneShotLevelInfoOrBuilder() {
-        if ((detailCase_ == 3738) && (oneShotLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 2048) && (oneShotLevelInfoBuilder_ != null)) {
           return oneShotLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 3738) {
+          if (detailCase_ == 2048) {
             return (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._OneShotLevelInfo one_shot_level_info = 3738;</code>
+       * <code>._OneShotLevelInfo one_shot_level_info = 2048;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo, emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.Builder, emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfoOrBuilder> 
           internalGetOneShotLevelInfoFieldBuilder() {
         if (oneShotLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 3738)) {
+          if (!(detailCase_ == 2048)) {
             detail_ = emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance();
           }
           oneShotLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4718,7 +4718,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 3738;
+        detailCase_ = 2048;
         onChanged();
         return oneShotLevelInfoBuilder_;
       }
@@ -4726,33 +4726,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo, emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.Builder, emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfoOrBuilder> rankedMatchTrainLevelInfoBuilder_;
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        * @return Whether the rankedMatchTrainLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasRankedMatchTrainLevelInfo() {
-        return detailCase_ == 3363;
+        return detailCase_ == 18340;
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        * @return The rankedMatchTrainLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo getRankedMatchTrainLevelInfo() {
         if (rankedMatchTrainLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3363) {
+          if (detailCase_ == 18340) {
             return (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 3363) {
+          if (detailCase_ == 18340) {
             return rankedMatchTrainLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        */
       public Builder setRankedMatchTrainLevelInfo(emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo value) {
         if (rankedMatchTrainLevelInfoBuilder_ == null) {
@@ -4762,11 +4762,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           rankedMatchTrainLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 3363;
+        detailCase_ = 18340;
         return this;
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        */
       public Builder setRankedMatchTrainLevelInfo(
           emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.Builder builderForValue) {
@@ -4776,15 +4776,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           rankedMatchTrainLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 3363;
+        detailCase_ = 18340;
         return this;
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        */
       public Builder mergeRankedMatchTrainLevelInfo(emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo value) {
         if (rankedMatchTrainLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3363 &&
+          if (detailCase_ == 18340 &&
               detail_ != emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.newBuilder((emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4793,27 +4793,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 3363) {
+          if (detailCase_ == 18340) {
             rankedMatchTrainLevelInfoBuilder_.mergeFrom(value);
           } else {
             rankedMatchTrainLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 3363;
+        detailCase_ = 18340;
         return this;
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        */
       public Builder clearRankedMatchTrainLevelInfo() {
         if (rankedMatchTrainLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3363) {
+          if (detailCase_ == 18340) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 3363) {
+          if (detailCase_ == 18340) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4822,33 +4822,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        */
       public emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.Builder getRankedMatchTrainLevelInfoBuilder() {
         return internalGetRankedMatchTrainLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfoOrBuilder getRankedMatchTrainLevelInfoOrBuilder() {
-        if ((detailCase_ == 3363) && (rankedMatchTrainLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 18340) && (rankedMatchTrainLevelInfoBuilder_ != null)) {
           return rankedMatchTrainLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 3363) {
+          if (detailCase_ == 18340) {
             return (emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 3363;</code>
+       * <code>._RankedMatchTrainLevelInfo ranked_match_train_level_info = 18340;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo, emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.Builder, emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfoOrBuilder> 
           internalGetRankedMatchTrainLevelInfoFieldBuilder() {
         if (rankedMatchTrainLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 3363)) {
+          if (!(detailCase_ == 18340)) {
             detail_ = emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.getDefaultInstance();
           }
           rankedMatchTrainLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4858,7 +4858,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 3363;
+        detailCase_ = 18340;
         onChanged();
         return rankedMatchTrainLevelInfoBuilder_;
       }
@@ -4866,33 +4866,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo, emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.Builder, emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfoOrBuilder> rogueBallLevelInfoBuilder_;
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        * @return Whether the rogueBallLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasRogueBallLevelInfo() {
-        return detailCase_ == 4343;
+        return detailCase_ == 8128;
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        * @return The rogueBallLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo getRogueBallLevelInfo() {
         if (rogueBallLevelInfoBuilder_ == null) {
-          if (detailCase_ == 4343) {
+          if (detailCase_ == 8128) {
             return (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 4343) {
+          if (detailCase_ == 8128) {
             return rogueBallLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        */
       public Builder setRogueBallLevelInfo(emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo value) {
         if (rogueBallLevelInfoBuilder_ == null) {
@@ -4902,11 +4902,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           rogueBallLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 4343;
+        detailCase_ = 8128;
         return this;
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        */
       public Builder setRogueBallLevelInfo(
           emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.Builder builderForValue) {
@@ -4916,15 +4916,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           rogueBallLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 4343;
+        detailCase_ = 8128;
         return this;
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        */
       public Builder mergeRogueBallLevelInfo(emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo value) {
         if (rogueBallLevelInfoBuilder_ == null) {
-          if (detailCase_ == 4343 &&
+          if (detailCase_ == 8128 &&
               detail_ != emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.newBuilder((emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -4933,27 +4933,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 4343) {
+          if (detailCase_ == 8128) {
             rogueBallLevelInfoBuilder_.mergeFrom(value);
           } else {
             rogueBallLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 4343;
+        detailCase_ = 8128;
         return this;
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        */
       public Builder clearRogueBallLevelInfo() {
         if (rogueBallLevelInfoBuilder_ == null) {
-          if (detailCase_ == 4343) {
+          if (detailCase_ == 8128) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 4343) {
+          if (detailCase_ == 8128) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -4962,33 +4962,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        */
       public emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.Builder getRogueBallLevelInfoBuilder() {
         return internalGetRogueBallLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfoOrBuilder getRogueBallLevelInfoOrBuilder() {
-        if ((detailCase_ == 4343) && (rogueBallLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 8128) && (rogueBallLevelInfoBuilder_ != null)) {
           return rogueBallLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 4343) {
+          if (detailCase_ == 8128) {
             return (emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._RogueBallLevelInfo rogue_ball_level_info = 4343;</code>
+       * <code>._RogueBallLevelInfo rogue_ball_level_info = 8128;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo, emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.Builder, emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfoOrBuilder> 
           internalGetRogueBallLevelInfoFieldBuilder() {
         if (rogueBallLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 4343)) {
+          if (!(detailCase_ == 8128)) {
             detail_ = emu.grasscutter.net.proto.RogueBallLevelInfo._RogueBallLevelInfo.getDefaultInstance();
           }
           rogueBallLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -4998,7 +4998,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 4343;
+        detailCase_ = 8128;
         onChanged();
         return rogueBallLevelInfoBuilder_;
       }
@@ -5006,33 +5006,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo, emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.Builder, emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfoOrBuilder> vineManRunLevelInfoBuilder_;
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        * @return Whether the vineManRunLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasVineManRunLevelInfo() {
-        return detailCase_ == 3791;
+        return detailCase_ == 4490;
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        * @return The vineManRunLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo getVineManRunLevelInfo() {
         if (vineManRunLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3791) {
+          if (detailCase_ == 4490) {
             return (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 3791) {
+          if (detailCase_ == 4490) {
             return vineManRunLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        */
       public Builder setVineManRunLevelInfo(emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo value) {
         if (vineManRunLevelInfoBuilder_ == null) {
@@ -5042,11 +5042,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           vineManRunLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 3791;
+        detailCase_ = 4490;
         return this;
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        */
       public Builder setVineManRunLevelInfo(
           emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.Builder builderForValue) {
@@ -5056,15 +5056,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           vineManRunLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 3791;
+        detailCase_ = 4490;
         return this;
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        */
       public Builder mergeVineManRunLevelInfo(emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo value) {
         if (vineManRunLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3791 &&
+          if (detailCase_ == 4490 &&
               detail_ != emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.newBuilder((emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5073,27 +5073,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 3791) {
+          if (detailCase_ == 4490) {
             vineManRunLevelInfoBuilder_.mergeFrom(value);
           } else {
             vineManRunLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 3791;
+        detailCase_ = 4490;
         return this;
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        */
       public Builder clearVineManRunLevelInfo() {
         if (vineManRunLevelInfoBuilder_ == null) {
-          if (detailCase_ == 3791) {
+          if (detailCase_ == 4490) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 3791) {
+          if (detailCase_ == 4490) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5102,33 +5102,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        */
       public emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.Builder getVineManRunLevelInfoBuilder() {
         return internalGetVineManRunLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfoOrBuilder getVineManRunLevelInfoOrBuilder() {
-        if ((detailCase_ == 3791) && (vineManRunLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 4490) && (vineManRunLevelInfoBuilder_ != null)) {
           return vineManRunLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 3791) {
+          if (detailCase_ == 4490) {
             return (emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._VineManRunLevelInfo vine_man_run_level_info = 3791;</code>
+       * <code>._VineManRunLevelInfo vine_man_run_level_info = 4490;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo, emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.Builder, emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfoOrBuilder> 
           internalGetVineManRunLevelInfoFieldBuilder() {
         if (vineManRunLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 3791)) {
+          if (!(detailCase_ == 4490)) {
             detail_ = emu.grasscutter.net.proto.VineManRunLevelInfo._VineManRunLevelInfo.getDefaultInstance();
           }
           vineManRunLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5138,7 +5138,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 3791;
+        detailCase_ = 4490;
         onChanged();
         return vineManRunLevelInfoBuilder_;
       }
@@ -5146,33 +5146,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo, emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.Builder, emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfoOrBuilder> summonBattleLevelInfoBuilder_;
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        * @return Whether the summonBattleLevelInfo field is set.
        */
       @java.lang.Override
       public boolean hasSummonBattleLevelInfo() {
-        return detailCase_ == 4680;
+        return detailCase_ == 13321;
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        * @return The summonBattleLevelInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo getSummonBattleLevelInfo() {
         if (summonBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 4680) {
+          if (detailCase_ == 13321) {
             return (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 4680) {
+          if (detailCase_ == 13321) {
             return summonBattleLevelInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        */
       public Builder setSummonBattleLevelInfo(emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo value) {
         if (summonBattleLevelInfoBuilder_ == null) {
@@ -5182,11 +5182,11 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           summonBattleLevelInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 4680;
+        detailCase_ = 13321;
         return this;
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        */
       public Builder setSummonBattleLevelInfo(
           emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.Builder builderForValue) {
@@ -5196,15 +5196,15 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         } else {
           summonBattleLevelInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 4680;
+        detailCase_ = 13321;
         return this;
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        */
       public Builder mergeSummonBattleLevelInfo(emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo value) {
         if (summonBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 4680 &&
+          if (detailCase_ == 13321 &&
               detail_ != emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.newBuilder((emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -5213,27 +5213,27 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
           }
           onChanged();
         } else {
-          if (detailCase_ == 4680) {
+          if (detailCase_ == 13321) {
             summonBattleLevelInfoBuilder_.mergeFrom(value);
           } else {
             summonBattleLevelInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 4680;
+        detailCase_ = 13321;
         return this;
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        */
       public Builder clearSummonBattleLevelInfo() {
         if (summonBattleLevelInfoBuilder_ == null) {
-          if (detailCase_ == 4680) {
+          if (detailCase_ == 13321) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 4680) {
+          if (detailCase_ == 13321) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -5242,33 +5242,33 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        */
       public emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.Builder getSummonBattleLevelInfoBuilder() {
         return internalGetSummonBattleLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfoOrBuilder getSummonBattleLevelInfoOrBuilder() {
-        if ((detailCase_ == 4680) && (summonBattleLevelInfoBuilder_ != null)) {
+        if ((detailCase_ == 13321) && (summonBattleLevelInfoBuilder_ != null)) {
           return summonBattleLevelInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 4680) {
+          if (detailCase_ == 13321) {
             return (emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo) detail_;
           }
           return emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._SummonBattleLevelInfo summon_battle_level_info = 4680;</code>
+       * <code>._SummonBattleLevelInfo summon_battle_level_info = 13321;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo, emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.Builder, emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfoOrBuilder> 
           internalGetSummonBattleLevelInfoFieldBuilder() {
         if (summonBattleLevelInfoBuilder_ == null) {
-          if (!(detailCase_ == 4680)) {
+          if (!(detailCase_ == 13321)) {
             detail_ = emu.grasscutter.net.proto.SummonBattleLevelInfo._SummonBattleLevelInfo.getDefaultInstance();
           }
           summonBattleLevelInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -5278,7 +5278,7 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 4680;
+        detailCase_ = 13321;
         onChanged();
         return summonBattleLevelInfoBuilder_;
       }
@@ -5366,45 +5366,45 @@ public final class ClientPlayDetailInfo extends com.google.protobuf.GeneratedFil
       "to\032\025_PartyLevelInfo.proto\032 _RankedMatchT" +
       "rainLevelInfo.proto\032+_SumeruAdventureGoa" +
       "lFightingLevelInfo.proto\032\034_TowerDefenseL" +
-      "evelInfo.proto\"\331\013\n\025_ClientPlayDetailInfo" +
-      "\022D\n\034inazuma_badminton_level_info\030\326d \001(\0132" +
+      "evelInfo.proto\"\330\013\n\025_ClientPlayDetailInfo" +
+      "\022D\n\034inazuma_badminton_level_info\030\3037 \001(\0132" +
       "\033._InazumaBadmintonLevelInfoH\000\022@\n\032dream_" +
-      "switching_level_info\030\242= \001(\0132\031._DreamSwit" +
+      "switching_level_info\030\2002 \001(\0132\031._DreamSwit" +
       "chingLevelInfoH\000\022H\n\036doppelganger_puzzle_" +
-      "level_info\030\2522 \001(\0132\035._DoppelgangerPuzzleL" +
+      "level_info\030\314T \001(\0132\035._DoppelgangerPuzzleL" +
       "evelInfoH\000\022G\n\036natlan_drill_battle_level_" +
-      "info\030\256/ \001(\0132\034._NatlanDrillBattleLevelInf" +
-      "oH\000\022-\n\020party_level_info\030\263I \001(\0132\020._PartyL" +
+      "info\030\341\' \001(\0132\034._NatlanDrillBattleLevelInf" +
+      "oH\000\022-\n\020party_level_info\030\241A \001(\0132\020._PartyL" +
       "evelInfoH\000\022B\n\033diversity_battle_level_inf" +
-      "o\030\305\027 \001(\0132\032._DiversityBattleLevelInfoH\000\0225" +
-      "\n\024autochess_level_info\030\220j \001(\0132\024._Autoche" +
+      "o\030\370\032 \001(\0132\032._DiversityBattleLevelInfoH\000\0225" +
+      "\n\024autochess_level_info\030\315\030 \001(\0132\024._Autoche" +
       "ssLevelInfoH\000\022Q\n#holiday_resort_adventur" +
-      "e_level_info\030\320\023 \001(\0132!._HolidayResortAdve" +
-      "ntureLevelInfoH\000\022L\n holiday_resort_battl" +
-      "e_level_info\030\375\223\001 \001(\0132\036._HolidayResortBat" +
-      "tleLevelInfoH\000\022O\n\"holiday_resort_graffit" +
-      "i_level_info\030\362z \001(\0132 ._HolidayResortGraf" +
-      "fitiLevelInfoH\000\022K\n holiday_resort_sniper" +
-      "_level_info\030\316I \001(\0132\036._HolidayResortSnipe" +
-      "rLevelInfoH\000\022\\\n)sumeru_adventure_goal_fi" +
-      "ghting_level_info\030\220\031 \001(\0132&._SumeruAdvent" +
-      "ureGoalFightingLevelInfoH\000\022E\n\035bubble_dra" +
-      "ma_photo_level_info\030\233G \001(\0132\033._BubbleDram" +
-      "aPhotoLevelInfoH\000\022<\n\030tower_defense_level" +
-      "_info\030\365H \001(\0132\027._TowerDefenseLevelInfoH\000\022" +
-      "3\n\023map_mark_level_info\030\262\220\001 \001(\0132\022._MapMar" +
-      "kLevelInfoH\000\0228\n\026blade_heart_level_info\030\274" +
-      "\030 \001(\0132\025._BladeHeartLevelInfoH\000\0224\n\024loli_j" +
-      "ump_level_info\030\352F \001(\0132\023._LoliJumpLevelIn" +
-      "foH\000\0222\n\023one_shot_level_info\030\232\035 \001(\0132\022._On" +
-      "eShotLevelInfoH\000\022E\n\035ranked_match_train_l" +
-      "evel_info\030\243\032 \001(\0132\033._RankedMatchTrainLeve" +
-      "lInfoH\000\0226\n\025rogue_ball_level_info\030\367! \001(\0132" +
-      "\024._RogueBallLevelInfoH\000\0229\n\027vine_man_run_" +
-      "level_info\030\317\035 \001(\0132\025._VineManRunLevelInfo" +
-      "H\000\022<\n\030summon_battle_level_info\030\310$ \001(\0132\027." +
-      "_SummonBattleLevelInfoH\000B\010\n\006detailB\033\n\031em" +
-      "u.grasscutter.net.protob\006proto3"
+      "e_level_info\030\260a \001(\0132!._HolidayResortAdve" +
+      "ntureLevelInfoH\000\022K\n holiday_resort_battl" +
+      "e_level_info\030\2074 \001(\0132\036._HolidayResortBatt" +
+      "leLevelInfoH\000\022O\n\"holiday_resort_graffiti" +
+      "_level_info\030\362~ \001(\0132 ._HolidayResortGraff" +
+      "itiLevelInfoH\000\022K\n holiday_resort_sniper_" +
+      "level_info\030\214z \001(\0132\036._HolidayResortSniper" +
+      "LevelInfoH\000\022\\\n)sumeru_adventure_goal_fig" +
+      "hting_level_info\030\343; \001(\0132&._SumeruAdventu" +
+      "reGoalFightingLevelInfoH\000\022E\n\035bubble_dram" +
+      "a_photo_level_info\030\200\035 \001(\0132\033._BubbleDrama" +
+      "PhotoLevelInfoH\000\022<\n\030tower_defense_level_" +
+      "info\030\250z \001(\0132\027._TowerDefenseLevelInfoH\000\0222" +
+      "\n\023map_mark_level_info\030\321X \001(\0132\022._MapMarkL" +
+      "evelInfoH\000\0228\n\026blade_heart_level_info\030\377Y " +
+      "\001(\0132\025._BladeHeartLevelInfoH\000\0224\n\024loli_jum" +
+      "p_level_info\030\227y \001(\0132\023._LoliJumpLevelInfo" +
+      "H\000\0222\n\023one_shot_level_info\030\200\020 \001(\0132\022._OneS" +
+      "hotLevelInfoH\000\022F\n\035ranked_match_train_lev" +
+      "el_info\030\244\217\001 \001(\0132\033._RankedMatchTrainLevel" +
+      "InfoH\000\0226\n\025rogue_ball_level_info\030\300? \001(\0132\024" +
+      "._RogueBallLevelInfoH\000\0229\n\027vine_man_run_l" +
+      "evel_info\030\212# \001(\0132\025._VineManRunLevelInfoH" +
+      "\000\022<\n\030summon_battle_level_info\030\211h \001(\0132\027._" +
+      "SummonBattleLevelInfoH\000B\010\n\006detailB\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

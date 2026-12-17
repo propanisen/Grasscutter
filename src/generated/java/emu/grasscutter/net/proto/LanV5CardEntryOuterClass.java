@@ -31,49 +31,49 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 IPHHMCDGGCP = 7;</code>
+     * <code>uint32 IPHHMCDGGCP = 20000;</code>
      * @return The iPHHMCDGGCP.
      */
     int getIPHHMCDGGCP();
 
     /**
-     * <code>float MIFLBOMJLLO = 3;</code>
+     * <code>float MIFLBOMJLLO = 20001;</code>
      * @return The mIFLBOMJLLO.
      */
     float getMIFLBOMJLLO();
 
     /**
-     * <code>uint32 value = 8;</code>
+     * <code>uint32 value = 20002;</code>
      * @return The value.
      */
     int getValue();
 
     /**
-     * <code>uint32 id = 10;</code>
+     * <code>uint32 id = 20003;</code>
      * @return The id.
      */
     int getId();
 
     /**
-     * <code>float HGHDGAIHIHJ = 11;</code>
+     * <code>float HGHDGAIHIHJ = 20004;</code>
      * @return The hGHDGAIHIHJ.
      */
     float getHGHDGAIHIHJ();
 
     /**
-     * <code>float JADCKOMEOGC = 14;</code>
+     * <code>float JADCKOMEOGC = 13;</code>
      * @return The jADCKOMEOGC.
      */
     float getJADCKOMEOGC();
 
     /**
-     * <code>bool GDNALHJEFPE = 2;</code>
+     * <code>bool GDNALHJEFPE = 20005;</code>
      * @return The gDNALHJEFPE.
      */
     boolean getGDNALHJEFPE();
 
     /**
-     * <code>float rot = 4;</code>
+     * <code>float rot = 20006;</code>
      * @return The rot.
      */
     float getRot();
@@ -120,10 +120,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.class, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder.class);
     }
 
-    public static final int IPHHMCDGGCP_FIELD_NUMBER = 7;
+    public static final int IPHHMCDGGCP_FIELD_NUMBER = 20000;
     private int iPHHMCDGGCP_ = 0;
     /**
-     * <code>uint32 IPHHMCDGGCP = 7;</code>
+     * <code>uint32 IPHHMCDGGCP = 20000;</code>
      * @return The iPHHMCDGGCP.
      */
     @java.lang.Override
@@ -131,10 +131,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       return iPHHMCDGGCP_;
     }
 
-    public static final int MIFLBOMJLLO_FIELD_NUMBER = 3;
+    public static final int MIFLBOMJLLO_FIELD_NUMBER = 20001;
     private float mIFLBOMJLLO_ = 0F;
     /**
-     * <code>float MIFLBOMJLLO = 3;</code>
+     * <code>float MIFLBOMJLLO = 20001;</code>
      * @return The mIFLBOMJLLO.
      */
     @java.lang.Override
@@ -142,10 +142,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       return mIFLBOMJLLO_;
     }
 
-    public static final int VALUE_FIELD_NUMBER = 8;
+    public static final int VALUE_FIELD_NUMBER = 20002;
     private int value_ = 0;
     /**
-     * <code>uint32 value = 8;</code>
+     * <code>uint32 value = 20002;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -153,10 +153,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       return value_;
     }
 
-    public static final int ID_FIELD_NUMBER = 10;
+    public static final int ID_FIELD_NUMBER = 20003;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 10;</code>
+     * <code>uint32 id = 20003;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -164,10 +164,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       return id_;
     }
 
-    public static final int HGHDGAIHIHJ_FIELD_NUMBER = 11;
+    public static final int HGHDGAIHIHJ_FIELD_NUMBER = 20004;
     private float hGHDGAIHIHJ_ = 0F;
     /**
-     * <code>float HGHDGAIHIHJ = 11;</code>
+     * <code>float HGHDGAIHIHJ = 20004;</code>
      * @return The hGHDGAIHIHJ.
      */
     @java.lang.Override
@@ -175,10 +175,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       return hGHDGAIHIHJ_;
     }
 
-    public static final int JADCKOMEOGC_FIELD_NUMBER = 14;
+    public static final int JADCKOMEOGC_FIELD_NUMBER = 13;
     private float jADCKOMEOGC_ = 0F;
     /**
-     * <code>float JADCKOMEOGC = 14;</code>
+     * <code>float JADCKOMEOGC = 13;</code>
      * @return The jADCKOMEOGC.
      */
     @java.lang.Override
@@ -186,10 +186,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       return jADCKOMEOGC_;
     }
 
-    public static final int GDNALHJEFPE_FIELD_NUMBER = 2;
+    public static final int GDNALHJEFPE_FIELD_NUMBER = 20005;
     private boolean gDNALHJEFPE_ = false;
     /**
-     * <code>bool GDNALHJEFPE = 2;</code>
+     * <code>bool GDNALHJEFPE = 20005;</code>
      * @return The gDNALHJEFPE.
      */
     @java.lang.Override
@@ -197,10 +197,10 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       return gDNALHJEFPE_;
     }
 
-    public static final int ROT_FIELD_NUMBER = 4;
+    public static final int ROT_FIELD_NUMBER = 20006;
     private float rot_ = 0F;
     /**
-     * <code>float rot = 4;</code>
+     * <code>float rot = 20006;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -222,65 +222,65 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (gDNALHJEFPE_ != false) {
-        output.writeBool(2, gDNALHJEFPE_);
-      }
-      if (java.lang.Float.floatToRawIntBits(mIFLBOMJLLO_) != 0) {
-        output.writeFloat(3, mIFLBOMJLLO_);
-      }
-      if (java.lang.Float.floatToRawIntBits(rot_) != 0) {
-        output.writeFloat(4, rot_);
+      if (java.lang.Float.floatToRawIntBits(jADCKOMEOGC_) != 0) {
+        output.writeFloat(13, jADCKOMEOGC_);
       }
       if (iPHHMCDGGCP_ != 0) {
-        output.writeUInt32(7, iPHHMCDGGCP_);
+        output.writeUInt32(20000, iPHHMCDGGCP_);
+      }
+      if (java.lang.Float.floatToRawIntBits(mIFLBOMJLLO_) != 0) {
+        output.writeFloat(20001, mIFLBOMJLLO_);
       }
       if (value_ != 0) {
-        output.writeUInt32(8, value_);
+        output.writeUInt32(20002, value_);
       }
       if (id_ != 0) {
-        output.writeUInt32(10, id_);
+        output.writeUInt32(20003, id_);
       }
       if (java.lang.Float.floatToRawIntBits(hGHDGAIHIHJ_) != 0) {
-        output.writeFloat(11, hGHDGAIHIHJ_);
+        output.writeFloat(20004, hGHDGAIHIHJ_);
       }
-      if (java.lang.Float.floatToRawIntBits(jADCKOMEOGC_) != 0) {
-        output.writeFloat(14, jADCKOMEOGC_);
+      if (gDNALHJEFPE_ != false) {
+        output.writeBool(20005, gDNALHJEFPE_);
+      }
+      if (java.lang.Float.floatToRawIntBits(rot_) != 0) {
+        output.writeFloat(20006, rot_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (gDNALHJEFPE_ != false) {
+      if (java.lang.Float.floatToRawIntBits(jADCKOMEOGC_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, gDNALHJEFPE_);
-      }
-      if (java.lang.Float.floatToRawIntBits(mIFLBOMJLLO_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, mIFLBOMJLLO_);
-      }
-      if (java.lang.Float.floatToRawIntBits(rot_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(4, rot_);
+          .computeFloatSize(13, jADCKOMEOGC_);
       }
       if (iPHHMCDGGCP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, iPHHMCDGGCP_);
+          .computeUInt32Size(20000, iPHHMCDGGCP_);
+      }
+      if (java.lang.Float.floatToRawIntBits(mIFLBOMJLLO_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20001, mIFLBOMJLLO_);
       }
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, value_);
+          .computeUInt32Size(20002, value_);
       }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, id_);
+          .computeUInt32Size(20003, id_);
       }
       if (java.lang.Float.floatToRawIntBits(hGHDGAIHIHJ_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(11, hGHDGAIHIHJ_);
+          .computeFloatSize(20004, hGHDGAIHIHJ_);
       }
-      if (java.lang.Float.floatToRawIntBits(jADCKOMEOGC_) != 0) {
+      if (gDNALHJEFPE_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(14, jADCKOMEOGC_);
+          .computeBoolSize(20005, gDNALHJEFPE_);
+      }
+      if (java.lang.Float.floatToRawIntBits(rot_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20006, rot_);
       }
       return size;
     }
@@ -616,46 +616,46 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 16: {
-                gDNALHJEFPE_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 16
-              case 29: {
-                mIFLBOMJLLO_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 29
-              case 37: {
-                rot_ = input.readFloat();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 37
-              case 56: {
-                iPHHMCDGGCP_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 56
-              case 64: {
-                value_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 80: {
-                id_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 93: {
-                hGHDGAIHIHJ_ = input.readFloat();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 93
-              case 117: {
+              case 109: {
                 jADCKOMEOGC_ = input.readFloat();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 117
+              } // case 109
+              case 160000: {
+                iPHHMCDGGCP_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160000
+              case 160013: {
+                mIFLBOMJLLO_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160013
+              case 160016: {
+                value_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                id_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160037: {
+                hGHDGAIHIHJ_ = input.readFloat();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160037
+              case 160040: {
+                gDNALHJEFPE_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160040
+              case 160053: {
+                rot_ = input.readFloat();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160053
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -675,7 +675,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private int iPHHMCDGGCP_ ;
       /**
-       * <code>uint32 IPHHMCDGGCP = 7;</code>
+       * <code>uint32 IPHHMCDGGCP = 20000;</code>
        * @return The iPHHMCDGGCP.
        */
       @java.lang.Override
@@ -683,7 +683,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return iPHHMCDGGCP_;
       }
       /**
-       * <code>uint32 IPHHMCDGGCP = 7;</code>
+       * <code>uint32 IPHHMCDGGCP = 20000;</code>
        * @param value The iPHHMCDGGCP to set.
        * @return This builder for chaining.
        */
@@ -695,7 +695,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 IPHHMCDGGCP = 7;</code>
+       * <code>uint32 IPHHMCDGGCP = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIPHHMCDGGCP() {
@@ -707,7 +707,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private float mIFLBOMJLLO_ ;
       /**
-       * <code>float MIFLBOMJLLO = 3;</code>
+       * <code>float MIFLBOMJLLO = 20001;</code>
        * @return The mIFLBOMJLLO.
        */
       @java.lang.Override
@@ -715,7 +715,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return mIFLBOMJLLO_;
       }
       /**
-       * <code>float MIFLBOMJLLO = 3;</code>
+       * <code>float MIFLBOMJLLO = 20001;</code>
        * @param value The mIFLBOMJLLO to set.
        * @return This builder for chaining.
        */
@@ -727,7 +727,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>float MIFLBOMJLLO = 3;</code>
+       * <code>float MIFLBOMJLLO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMIFLBOMJLLO() {
@@ -739,7 +739,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private int value_ ;
       /**
-       * <code>uint32 value = 8;</code>
+       * <code>uint32 value = 20002;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -747,7 +747,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return value_;
       }
       /**
-       * <code>uint32 value = 8;</code>
+       * <code>uint32 value = 20002;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -759,7 +759,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 value = 8;</code>
+       * <code>uint32 value = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -771,7 +771,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private int id_ ;
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 20003;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -779,7 +779,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return id_;
       }
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 20003;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -791,7 +791,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -803,7 +803,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private float hGHDGAIHIHJ_ ;
       /**
-       * <code>float HGHDGAIHIHJ = 11;</code>
+       * <code>float HGHDGAIHIHJ = 20004;</code>
        * @return The hGHDGAIHIHJ.
        */
       @java.lang.Override
@@ -811,7 +811,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return hGHDGAIHIHJ_;
       }
       /**
-       * <code>float HGHDGAIHIHJ = 11;</code>
+       * <code>float HGHDGAIHIHJ = 20004;</code>
        * @param value The hGHDGAIHIHJ to set.
        * @return This builder for chaining.
        */
@@ -823,7 +823,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>float HGHDGAIHIHJ = 11;</code>
+       * <code>float HGHDGAIHIHJ = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearHGHDGAIHIHJ() {
@@ -835,7 +835,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private float jADCKOMEOGC_ ;
       /**
-       * <code>float JADCKOMEOGC = 14;</code>
+       * <code>float JADCKOMEOGC = 13;</code>
        * @return The jADCKOMEOGC.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return jADCKOMEOGC_;
       }
       /**
-       * <code>float JADCKOMEOGC = 14;</code>
+       * <code>float JADCKOMEOGC = 13;</code>
        * @param value The jADCKOMEOGC to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>float JADCKOMEOGC = 14;</code>
+       * <code>float JADCKOMEOGC = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearJADCKOMEOGC() {
@@ -867,7 +867,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private boolean gDNALHJEFPE_ ;
       /**
-       * <code>bool GDNALHJEFPE = 2;</code>
+       * <code>bool GDNALHJEFPE = 20005;</code>
        * @return The gDNALHJEFPE.
        */
       @java.lang.Override
@@ -875,7 +875,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return gDNALHJEFPE_;
       }
       /**
-       * <code>bool GDNALHJEFPE = 2;</code>
+       * <code>bool GDNALHJEFPE = 20005;</code>
        * @param value The gDNALHJEFPE to set.
        * @return This builder for chaining.
        */
@@ -887,7 +887,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool GDNALHJEFPE = 2;</code>
+       * <code>bool GDNALHJEFPE = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearGDNALHJEFPE() {
@@ -899,7 +899,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
 
       private float rot_ ;
       /**
-       * <code>float rot = 4;</code>
+       * <code>float rot = 20006;</code>
        * @return The rot.
        */
       @java.lang.Override
@@ -907,7 +907,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return rot_;
       }
       /**
-       * <code>float rot = 4;</code>
+       * <code>float rot = 20006;</code>
        * @param value The rot to set.
        * @return This builder for chaining.
        */
@@ -919,7 +919,7 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>float rot = 4;</code>
+       * <code>float rot = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearRot() {
@@ -994,12 +994,12 @@ public final class LanV5CardEntryOuterClass extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024LanV5CardEntry.proto\"\241\001\n\016LanV5CardEntr" +
-      "y\022\023\n\013IPHHMCDGGCP\030\007 \001(\r\022\023\n\013MIFLBOMJLLO\030\003 " +
-      "\001(\002\022\r\n\005value\030\010 \001(\r\022\n\n\002id\030\n \001(\r\022\023\n\013HGHDGA" +
-      "IHIHJ\030\013 \001(\002\022\023\n\013JADCKOMEOGC\030\016 \001(\002\022\023\n\013GDNA" +
-      "LHJEFPE\030\002 \001(\010\022\013\n\003rot\030\004 \001(\002B\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n\024LanV5CardEntry.proto\"\257\001\n\016LanV5CardEntr" +
+      "y\022\025\n\013IPHHMCDGGCP\030\240\234\001 \001(\r\022\025\n\013MIFLBOMJLLO\030" +
+      "\241\234\001 \001(\002\022\017\n\005value\030\242\234\001 \001(\r\022\014\n\002id\030\243\234\001 \001(\r\022\025" +
+      "\n\013HGHDGAIHIHJ\030\244\234\001 \001(\002\022\023\n\013JADCKOMEOGC\030\r \001" +
+      "(\002\022\025\n\013GDNALHJEFPE\030\245\234\001 \001(\010\022\r\n\003rot\030\246\234\001 \001(\002" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

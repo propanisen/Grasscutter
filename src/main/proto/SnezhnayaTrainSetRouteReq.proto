@@ -3,12 +3,12 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message SnezhnayaTrainSetRouteReq {
-  uint32 source_id = 2;
-  repeated uint32 station_list = 4;
-  uint32 dest_station_id = 6;
-  repeated SnezhnayaTrainRoute route_list = 7;
+  uint32 source_id = 20000;
+  repeated uint32 station_list = 20001;
+  uint32 dest_station_id = 20002;
+  repeated SnezhnayaTrainRoute route_list = 20003;
 }
 
 message SnezhnayaTrainRoute {
-  repeated uint32 point_list = 1;
+  repeated uint32 point_list = 20000;
 }

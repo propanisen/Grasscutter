@@ -6,10 +6,10 @@ import "_ActionPointsNoCostInfo.proto";
 import "_RevenueBonusInfo.proto";
 
 message GKOENKALADA {
-  bool HFFJGFBKIFL = 6;
-  uint32 buff_id = 13;
+  bool HFFJGFBKIFL = 20000;
+  uint32 buff_id = 20001;
   oneof detail {
-    _RevenueBonusInfo revenue_bonus_info = 923;
-    _ActionPointsNoCostInfo action_points_no_cost_info = 1139;
+    _RevenueBonusInfo revenue_bonus_info = 20002;
+    _ActionPointsNoCostInfo action_points_no_cost_info = 20003;
   }
 }

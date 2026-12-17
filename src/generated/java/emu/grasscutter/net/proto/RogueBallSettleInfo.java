@@ -31,28 +31,28 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._RogueBallSnapshot snapshot = 7;</code>
+     * <code>._RogueBallSnapshot snapshot = 10;</code>
      * @return Whether the snapshot field is set.
      */
     boolean hasSnapshot();
     /**
-     * <code>._RogueBallSnapshot snapshot = 7;</code>
+     * <code>._RogueBallSnapshot snapshot = 10;</code>
      * @return The snapshot.
      */
     emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot getSnapshot();
     /**
-     * <code>._RogueBallSnapshot snapshot = 7;</code>
+     * <code>._RogueBallSnapshot snapshot = 10;</code>
      */
     emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getSnapshotOrBuilder();
 
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 5;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_new_record = 4;</code>
+     * <code>bool is_new_record = 9;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -100,10 +100,10 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
     }
 
     private int bitField0_;
-    public static final int SNAPSHOT_FIELD_NUMBER = 7;
+    public static final int SNAPSHOT_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot snapshot_;
     /**
-     * <code>._RogueBallSnapshot snapshot = 7;</code>
+     * <code>._RogueBallSnapshot snapshot = 10;</code>
      * @return Whether the snapshot field is set.
      */
     @java.lang.Override
@@ -111,7 +111,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._RogueBallSnapshot snapshot = 7;</code>
+     * <code>._RogueBallSnapshot snapshot = 10;</code>
      * @return The snapshot.
      */
     @java.lang.Override
@@ -119,17 +119,17 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
       return snapshot_ == null ? emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.getDefaultInstance() : snapshot_;
     }
     /**
-     * <code>._RogueBallSnapshot snapshot = 7;</code>
+     * <code>._RogueBallSnapshot snapshot = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getSnapshotOrBuilder() {
       return snapshot_ == null ? emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.getDefaultInstance() : snapshot_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 14;
+    public static final int LEVEL_ID_FIELD_NUMBER = 5;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 5;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -137,10 +137,10 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
       return levelId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 9;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 4;</code>
+     * <code>bool is_new_record = 9;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -162,30 +162,30 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (levelId_ != 0) {
+        output.writeUInt32(5, levelId_);
+      }
       if (isNewRecord_ != false) {
-        output.writeBool(4, isNewRecord_);
+        output.writeBool(9, isNewRecord_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(7, getSnapshot());
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(14, levelId_);
+        output.writeMessage(10, getSnapshot());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, levelId_);
+      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isNewRecord_);
+          .computeBoolSize(9, isNewRecord_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getSnapshot());
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, levelId_);
+          .computeMessageSize(10, getSnapshot());
       }
       return size;
     }
@@ -478,23 +478,23 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 40: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 72: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 58: {
+              } // case 72
+              case 82: {
                 input.readMessage(
                     internalGetSnapshotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 58
-              case 112: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -516,14 +516,14 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder> snapshotBuilder_;
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        * @return Whether the snapshot field is set.
        */
       public boolean hasSnapshot() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        * @return The snapshot.
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot getSnapshot() {
@@ -534,7 +534,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        */
       public Builder setSnapshot(emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot value) {
         if (snapshotBuilder_ == null) {
@@ -548,7 +548,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        */
       public Builder setSnapshot(
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder builderForValue) {
@@ -562,7 +562,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        */
       public Builder mergeSnapshot(emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot value) {
         if (snapshotBuilder_ == null) {
@@ -583,7 +583,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        */
       public Builder clearSnapshot() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -596,7 +596,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder getSnapshotBuilder() {
         bitField0_ |= 0x00000001;
@@ -604,7 +604,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return internalGetSnapshotFieldBuilder().getBuilder();
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getSnapshotOrBuilder() {
         if (snapshotBuilder_ != null) {
@@ -615,7 +615,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 7;</code>
+       * <code>._RogueBallSnapshot snapshot = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder> 
@@ -633,7 +633,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 5;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -641,7 +641,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 5;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -653,7 +653,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -665,7 +665,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 9;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -673,7 +673,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 9;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -685,7 +685,7 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -762,8 +762,8 @@ public final class RogueBallSettleInfo extends com.google.protobuf.GeneratedFile
     java.lang.String[] descriptorData = {
       "\n\032_RogueBallSettleInfo.proto\032\030_RogueBall" +
       "Snapshot.proto\"f\n\024_RogueBallSettleInfo\022%" +
-      "\n\010snapshot\030\007 \001(\0132\023._RogueBallSnapshot\022\020\n" +
-      "\010level_id\030\016 \001(\r\022\025\n\ris_new_record\030\004 \001(\010B\033" +
+      "\n\010snapshot\030\n \001(\0132\023._RogueBallSnapshot\022\020\n" +
+      "\010level_id\030\005 \001(\r\022\025\n\ris_new_record\030\t \001(\010B\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

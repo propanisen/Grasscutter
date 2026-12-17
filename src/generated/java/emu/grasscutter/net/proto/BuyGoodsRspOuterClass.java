@@ -31,43 +31,43 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> 
         getGoodsListList();
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index);
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     int getGoodsListCount();
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
         getGoodsListOrBuilderList();
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 shop_type = 6;</code>
+     * <code>uint32 shop_type = 10;</code>
      * @return The shopType.
      */
     int getShopType();
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 buy_count = 8;</code>
+     * <code>uint32 buy_count = 7;</code>
      * @return The buyCount.
      */
     int getBuyCount();
@@ -115,18 +115,18 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BuyGoodsRspOuterClass.BuyGoodsRsp.class, emu.grasscutter.net.proto.BuyGoodsRspOuterClass.BuyGoodsRsp.Builder.class);
     }
 
-    public static final int GOODS_LIST_FIELD_NUMBER = 7;
+    public static final int GOODS_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_;
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> getGoodsListList() {
       return goodsList_;
     }
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
@@ -134,21 +134,21 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       return goodsList_;
     }
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     @java.lang.Override
     public int getGoodsListCount() {
       return goodsList_.size();
     }
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index) {
       return goodsList_.get(index);
     }
     /**
-     * <code>repeated .ShopGoods goods_list = 7;</code>
+     * <code>repeated .ShopGoods goods_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
@@ -156,10 +156,10 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       return goodsList_.get(index);
     }
 
-    public static final int SHOP_TYPE_FIELD_NUMBER = 6;
+    public static final int SHOP_TYPE_FIELD_NUMBER = 10;
     private int shopType_ = 0;
     /**
-     * <code>uint32 shop_type = 6;</code>
+     * <code>uint32 shop_type = 10;</code>
      * @return The shopType.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       return shopType_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       return retcode_;
     }
 
-    public static final int BUY_COUNT_FIELD_NUMBER = 8;
+    public static final int BUY_COUNT_FIELD_NUMBER = 7;
     private int buyCount_ = 0;
     /**
-     * <code>uint32 buy_count = 8;</code>
+     * <code>uint32 buy_count = 7;</code>
      * @return The buyCount.
      */
     @java.lang.Override
@@ -203,26 +203,22 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (shopType_ != 0) {
-        output.writeUInt32(6, shopType_);
-      }
       for (int i = 0; i < goodsList_.size(); i++) {
-        output.writeMessage(7, goodsList_.get(i));
+        output.writeMessage(4, goodsList_.get(i));
       }
       if (buyCount_ != 0) {
-        output.writeUInt32(8, buyCount_);
+        output.writeUInt32(7, buyCount_);
+      }
+      if (shopType_ != 0) {
+        output.writeUInt32(10, shopType_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (shopType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, shopType_);
-      }
 
           {
             final int count = goodsList_.size();
@@ -234,11 +230,15 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
           }
       if (buyCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, buyCount_);
+          .computeUInt32Size(7, buyCount_);
+      }
+      if (shopType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, shopType_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -562,12 +562,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
-                shopType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 58: {
+              case 34: {
                 emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.parser(),
@@ -579,17 +574,22 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
                   goodsListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 64: {
+              } // case 34
+              case 56: {
                 buyCount_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 64
-              case 96: {
+              } // case 56
+              case 80: {
+                shopType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 88: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -620,7 +620,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> goodsListBuilder_;
 
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> getGoodsListList() {
         if (goodsListBuilder_ == null) {
@@ -630,7 +630,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public int getGoodsListCount() {
         if (goodsListBuilder_ == null) {
@@ -640,7 +640,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index) {
         if (goodsListBuilder_ == null) {
@@ -650,7 +650,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder setGoodsList(
           int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
@@ -665,7 +665,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder setGoodsList(
           int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder addGoodsList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
         if (goodsListBuilder_ == null) {
@@ -693,7 +693,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder addGoodsList(
           int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
@@ -708,7 +708,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder addGoodsList(
           emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder addGoodsList(
           int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
@@ -736,7 +736,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder addAllGoodsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> values) {
@@ -751,7 +751,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder clearGoodsList() {
         if (goodsListBuilder_ == null) {
@@ -764,7 +764,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public Builder removeGoodsList(int index) {
         if (goodsListBuilder_ == null) {
@@ -777,14 +777,14 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder getGoodsListBuilder(
           int index) {
         return internalGetGoodsListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
           int index) {
@@ -794,7 +794,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
            getGoodsListOrBuilderList() {
@@ -805,14 +805,14 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder addGoodsListBuilder() {
         return internalGetGoodsListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder addGoodsListBuilder(
           int index) {
@@ -820,7 +820,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopGoods goods_list = 7;</code>
+       * <code>repeated .ShopGoods goods_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder> 
            getGoodsListBuilderList() {
@@ -843,7 +843,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
 
       private int shopType_ ;
       /**
-       * <code>uint32 shop_type = 6;</code>
+       * <code>uint32 shop_type = 10;</code>
        * @return The shopType.
        */
       @java.lang.Override
@@ -851,7 +851,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return shopType_;
       }
       /**
-       * <code>uint32 shop_type = 6;</code>
+       * <code>uint32 shop_type = 10;</code>
        * @param value The shopType to set.
        * @return This builder for chaining.
        */
@@ -863,7 +863,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 shop_type = 6;</code>
+       * <code>uint32 shop_type = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearShopType() {
@@ -875,7 +875,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -883,7 +883,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -895,7 +895,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -907,7 +907,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
 
       private int buyCount_ ;
       /**
-       * <code>uint32 buy_count = 8;</code>
+       * <code>uint32 buy_count = 7;</code>
        * @return The buyCount.
        */
       @java.lang.Override
@@ -915,7 +915,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return buyCount_;
       }
       /**
-       * <code>uint32 buy_count = 8;</code>
+       * <code>uint32 buy_count = 7;</code>
        * @param value The buyCount to set.
        * @return This builder for chaining.
        */
@@ -927,7 +927,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 buy_count = 8;</code>
+       * <code>uint32 buy_count = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearBuyCount() {
@@ -1003,9 +1003,9 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021BuyGoodsRsp.proto\032\017ShopGoods.proto\"d\n\013" +
-      "BuyGoodsRsp\022\036\n\ngoods_list\030\007 \003(\0132\n.ShopGo" +
-      "ods\022\021\n\tshop_type\030\006 \001(\r\022\017\n\007retcode\030\014 \001(\005\022" +
-      "\021\n\tbuy_count\030\010 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "BuyGoodsRsp\022\036\n\ngoods_list\030\004 \003(\0132\n.ShopGo" +
+      "ods\022\021\n\tshop_type\030\n \001(\r\022\017\n\007retcode\030\013 \001(\005\022" +
+      "\021\n\tbuy_count\030\007 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

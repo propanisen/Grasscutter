@@ -31,19 +31,19 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 KBIAOLBOADB = 5;</code>
+     * <code>uint32 KBIAOLBOADB = 20000;</code>
      * @return The kBIAOLBOADB.
      */
     int getKBIAOLBOADB();
 
     /**
-     * <code>uint32 _obtain_time = 7;</code>
+     * <code>uint32 _obtain_time = 20001;</code>
      * @return The obtainTime.
      */
     int getObtainTime();
 
     /**
-     * <code>uint32 MDIGNPFOJLO = 11;</code>
+     * <code>uint32 MDIGNPFOJLO = 20002;</code>
      * @return The mDIGNPFOJLO.
      */
     int getMDIGNPFOJLO();
@@ -94,10 +94,10 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB.class, emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB.Builder.class);
     }
 
-    public static final int KBIAOLBOADB_FIELD_NUMBER = 5;
+    public static final int KBIAOLBOADB_FIELD_NUMBER = 20000;
     private int kBIAOLBOADB_ = 0;
     /**
-     * <code>uint32 KBIAOLBOADB = 5;</code>
+     * <code>uint32 KBIAOLBOADB = 20000;</code>
      * @return The kBIAOLBOADB.
      */
     @java.lang.Override
@@ -105,10 +105,10 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       return kBIAOLBOADB_;
     }
 
-    public static final int _OBTAIN_TIME_FIELD_NUMBER = 7;
+    public static final int _OBTAIN_TIME_FIELD_NUMBER = 20001;
     private int ObtainTime_ = 0;
     /**
-     * <code>uint32 _obtain_time = 7;</code>
+     * <code>uint32 _obtain_time = 20001;</code>
      * @return The obtainTime.
      */
     @java.lang.Override
@@ -116,10 +116,10 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       return ObtainTime_;
     }
 
-    public static final int MDIGNPFOJLO_FIELD_NUMBER = 11;
+    public static final int MDIGNPFOJLO_FIELD_NUMBER = 20002;
     private int mDIGNPFOJLO_ = 0;
     /**
-     * <code>uint32 MDIGNPFOJLO = 11;</code>
+     * <code>uint32 MDIGNPFOJLO = 20002;</code>
      * @return The mDIGNPFOJLO.
      */
     @java.lang.Override
@@ -142,13 +142,13 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (kBIAOLBOADB_ != 0) {
-        output.writeUInt32(5, kBIAOLBOADB_);
+        output.writeUInt32(20000, kBIAOLBOADB_);
       }
       if (ObtainTime_ != 0) {
-        output.writeUInt32(7, ObtainTime_);
+        output.writeUInt32(20001, ObtainTime_);
       }
       if (mDIGNPFOJLO_ != 0) {
-        output.writeUInt32(11, mDIGNPFOJLO_);
+        output.writeUInt32(20002, mDIGNPFOJLO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -156,15 +156,15 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (kBIAOLBOADB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, kBIAOLBOADB_);
+          .computeUInt32Size(20000, kBIAOLBOADB_);
       }
       if (ObtainTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, ObtainTime_);
+          .computeUInt32Size(20001, ObtainTime_);
       }
       if (mDIGNPFOJLO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, mDIGNPFOJLO_);
+          .computeUInt32Size(20002, mDIGNPFOJLO_);
       }
       return size;
     }
@@ -440,21 +440,21 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 160000: {
                 kBIAOLBOADB_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 56: {
+              } // case 160000
+              case 160008: {
                 ObtainTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 88: {
+              } // case 160008
+              case 160016: {
                 mDIGNPFOJLO_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -474,7 +474,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kBIAOLBOADB_ ;
       /**
-       * <code>uint32 KBIAOLBOADB = 5;</code>
+       * <code>uint32 KBIAOLBOADB = 20000;</code>
        * @return The kBIAOLBOADB.
        */
       @java.lang.Override
@@ -482,7 +482,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
         return kBIAOLBOADB_;
       }
       /**
-       * <code>uint32 KBIAOLBOADB = 5;</code>
+       * <code>uint32 KBIAOLBOADB = 20000;</code>
        * @param value The kBIAOLBOADB to set.
        * @return This builder for chaining.
        */
@@ -494,7 +494,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 KBIAOLBOADB = 5;</code>
+       * <code>uint32 KBIAOLBOADB = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKBIAOLBOADB() {
@@ -506,7 +506,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ObtainTime_ ;
       /**
-       * <code>uint32 _obtain_time = 7;</code>
+       * <code>uint32 _obtain_time = 20001;</code>
        * @return The obtainTime.
        */
       @java.lang.Override
@@ -514,7 +514,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
         return ObtainTime_;
       }
       /**
-       * <code>uint32 _obtain_time = 7;</code>
+       * <code>uint32 _obtain_time = 20001;</code>
        * @param value The obtainTime to set.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _obtain_time = 7;</code>
+       * <code>uint32 _obtain_time = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearObtainTime() {
@@ -538,7 +538,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mDIGNPFOJLO_ ;
       /**
-       * <code>uint32 MDIGNPFOJLO = 11;</code>
+       * <code>uint32 MDIGNPFOJLO = 20002;</code>
        * @return The mDIGNPFOJLO.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
         return mDIGNPFOJLO_;
       }
       /**
-       * <code>uint32 MDIGNPFOJLO = 11;</code>
+       * <code>uint32 MDIGNPFOJLO = 20002;</code>
        * @param value The mDIGNPFOJLO to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 MDIGNPFOJLO = 11;</code>
+       * <code>uint32 MDIGNPFOJLO = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMDIGNPFOJLO() {
@@ -633,10 +633,10 @@ public final class BDCGCFADGKBOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BDCGCFADGKB.proto\"M\n\013BDCGCFADGKB\022\023\n\013KB" +
-      "IAOLBOADB\030\005 \001(\r\022\024\n\014_obtain_time\030\007 \001(\r\022\023\n" +
-      "\013MDIGNPFOJLO\030\013 \001(\rB\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\021BDCGCFADGKB.proto\"S\n\013BDCGCFADGKB\022\025\n\013KB" +
+      "IAOLBOADB\030\240\234\001 \001(\r\022\026\n\014_obtain_time\030\241\234\001 \001(" +
+      "\r\022\025\n\013MDIGNPFOJLO\030\242\234\001 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

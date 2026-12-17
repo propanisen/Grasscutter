@@ -31,13 +31,13 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_perfect = 12;</code>
+     * <code>bool is_perfect = 13;</code>
      * @return The isPerfect.
      */
     boolean getIsPerfect();
 
     /**
-     * <code>bool _is_cutscene_viewed = 7;</code>
+     * <code>bool _is_cutscene_viewed = 3;</code>
      * @return The isCutsceneViewed.
      */
     boolean getIsCutsceneViewed();
@@ -84,10 +84,10 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.class, emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.Builder.class);
     }
 
-    public static final int IS_PERFECT_FIELD_NUMBER = 12;
+    public static final int IS_PERFECT_FIELD_NUMBER = 13;
     private boolean isPerfect_ = false;
     /**
-     * <code>bool is_perfect = 12;</code>
+     * <code>bool is_perfect = 13;</code>
      * @return The isPerfect.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       return isPerfect_;
     }
 
-    public static final int _IS_CUTSCENE_VIEWED_FIELD_NUMBER = 7;
+    public static final int _IS_CUTSCENE_VIEWED_FIELD_NUMBER = 3;
     private boolean IsCutsceneViewed_ = false;
     /**
-     * <code>bool _is_cutscene_viewed = 7;</code>
+     * <code>bool _is_cutscene_viewed = 3;</code>
      * @return The isCutsceneViewed.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (IsCutsceneViewed_ != false) {
-        output.writeBool(7, IsCutsceneViewed_);
+        output.writeBool(3, IsCutsceneViewed_);
       }
       if (isPerfect_ != false) {
-        output.writeBool(12, isPerfect_);
+        output.writeBool(13, isPerfect_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       int size = 0;
       if (IsCutsceneViewed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, IsCutsceneViewed_);
+          .computeBoolSize(3, IsCutsceneViewed_);
       }
       if (isPerfect_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isPerfect_);
+          .computeBoolSize(13, isPerfect_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 24: {
                 IsCutsceneViewed_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 96: {
+              } // case 24
+              case 104: {
                 isPerfect_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
 
       private boolean isPerfect_ ;
       /**
-       * <code>bool is_perfect = 12;</code>
+       * <code>bool is_perfect = 13;</code>
        * @return The isPerfect.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
         return isPerfect_;
       }
       /**
-       * <code>bool is_perfect = 12;</code>
+       * <code>bool is_perfect = 13;</code>
        * @param value The isPerfect to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>bool is_perfect = 12;</code>
+       * <code>bool is_perfect = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPerfect() {
@@ -460,7 +460,7 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
 
       private boolean IsCutsceneViewed_ ;
       /**
-       * <code>bool _is_cutscene_viewed = 7;</code>
+       * <code>bool _is_cutscene_viewed = 3;</code>
        * @return The isCutsceneViewed.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
         return IsCutsceneViewed_;
       }
       /**
-       * <code>bool _is_cutscene_viewed = 7;</code>
+       * <code>bool _is_cutscene_viewed = 3;</code>
        * @param value The isCutsceneViewed to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>bool _is_cutscene_viewed = 7;</code>
+       * <code>bool _is_cutscene_viewed = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsCutsceneViewed() {
@@ -556,8 +556,8 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_BladeHeartLevelInfo.proto\"G\n\024_BladeHe" +
-      "artLevelInfo\022\022\n\nis_perfect\030\014 \001(\010\022\033\n\023_is_" +
-      "cutscene_viewed\030\007 \001(\010B\033\n\031emu.grasscutter" +
+      "artLevelInfo\022\022\n\nis_perfect\030\r \001(\010\022\033\n\023_is_" +
+      "cutscene_viewed\030\003 \001(\010B\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,43 +31,43 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA> 
         getLHFPBEBAGKGList();
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA getLHFPBEBAGKG(int index);
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     int getLHFPBEBAGKGCount();
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPAOrBuilder> 
         getLHFPBEBAGKGOrBuilderList();
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPAOrBuilder getLHFPBEBAGKGOrBuilder(
         int index);
 
     /**
-     * <code>uint32 stage = 2;</code>
+     * <code>uint32 stage = 20001;</code>
      * @return The stage.
      */
     int getStage();
 
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 20002;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 FBAPNDJKIBO = 10;</code>
+     * <code>uint32 FBAPNDJKIBO = 20003;</code>
      * @return The fBAPNDJKIBO.
      */
     int getFBAPNDJKIBO();
@@ -115,18 +115,18 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HKGHMIFOALHOuterClass.HKGHMIFOALH.class, emu.grasscutter.net.proto.HKGHMIFOALHOuterClass.HKGHMIFOALH.Builder.class);
     }
 
-    public static final int LHFPBEBAGKG_FIELD_NUMBER = 3;
+    public static final int LHFPBEBAGKG_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA> lHFPBEBAGKG_;
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA> getLHFPBEBAGKGList() {
       return lHFPBEBAGKG_;
     }
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPAOrBuilder> 
@@ -134,21 +134,21 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
       return lHFPBEBAGKG_;
     }
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     @java.lang.Override
     public int getLHFPBEBAGKGCount() {
       return lHFPBEBAGKG_.size();
     }
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA getLHFPBEBAGKG(int index) {
       return lHFPBEBAGKG_.get(index);
     }
     /**
-     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+     * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPAOrBuilder getLHFPBEBAGKGOrBuilder(
@@ -156,10 +156,10 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
       return lHFPBEBAGKG_.get(index);
     }
 
-    public static final int STAGE_FIELD_NUMBER = 2;
+    public static final int STAGE_FIELD_NUMBER = 20001;
     private int stage_ = 0;
     /**
-     * <code>uint32 stage = 2;</code>
+     * <code>uint32 stage = 20001;</code>
      * @return The stage.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
       return stage_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 7;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20002;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 20002;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int FBAPNDJKIBO_FIELD_NUMBER = 10;
+    public static final int FBAPNDJKIBO_FIELD_NUMBER = 20003;
     private int fBAPNDJKIBO_ = 0;
     /**
-     * <code>uint32 FBAPNDJKIBO = 10;</code>
+     * <code>uint32 FBAPNDJKIBO = 20003;</code>
      * @return The fBAPNDJKIBO.
      */
     @java.lang.Override
@@ -203,26 +203,22 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (stage_ != 0) {
-        output.writeUInt32(2, stage_);
-      }
       for (int i = 0; i < lHFPBEBAGKG_.size(); i++) {
-        output.writeMessage(3, lHFPBEBAGKG_.get(i));
+        output.writeMessage(20000, lHFPBEBAGKG_.get(i));
+      }
+      if (stage_ != 0) {
+        output.writeUInt32(20001, stage_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(7, levelId_);
+        output.writeUInt32(20002, levelId_);
       }
       if (fBAPNDJKIBO_ != 0) {
-        output.writeUInt32(10, fBAPNDJKIBO_);
+        output.writeUInt32(20003, fBAPNDJKIBO_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (stage_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, stage_);
-      }
 
           {
             final int count = lHFPBEBAGKG_.size();
@@ -230,15 +226,19 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(lHFPBEBAGKG_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
+      if (stage_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, stage_);
+      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, levelId_);
+          .computeUInt32Size(20002, levelId_);
       }
       if (fBAPNDJKIBO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, fBAPNDJKIBO_);
+          .computeUInt32Size(20003, fBAPNDJKIBO_);
       }
       return size;
     }
@@ -562,12 +562,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                stage_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 26: {
+              case 160002: {
                 emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.parser(),
@@ -579,17 +574,22 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
                   lHFPBEBAGKGBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
-              case 56: {
+              } // case 160002
+              case 160008: {
+                stage_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 56
-              case 80: {
+              } // case 160016
+              case 160024: {
                 fBAPNDJKIBO_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 80
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -620,7 +620,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPAOrBuilder> lHFPBEBAGKGBuilder_;
 
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA> getLHFPBEBAGKGList() {
         if (lHFPBEBAGKGBuilder_ == null) {
@@ -630,7 +630,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public int getLHFPBEBAGKGCount() {
         if (lHFPBEBAGKGBuilder_ == null) {
@@ -640,7 +640,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA getLHFPBEBAGKG(int index) {
         if (lHFPBEBAGKGBuilder_ == null) {
@@ -650,7 +650,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder setLHFPBEBAGKG(
           int index, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA value) {
@@ -665,7 +665,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder setLHFPBEBAGKG(
           int index, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder addLHFPBEBAGKG(emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA value) {
         if (lHFPBEBAGKGBuilder_ == null) {
@@ -693,7 +693,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder addLHFPBEBAGKG(
           int index, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA value) {
@@ -708,7 +708,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder addLHFPBEBAGKG(
           emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder addLHFPBEBAGKG(
           int index, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder builderForValue) {
@@ -736,7 +736,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder addAllLHFPBEBAGKG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA> values) {
@@ -751,7 +751,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder clearLHFPBEBAGKG() {
         if (lHFPBEBAGKGBuilder_ == null) {
@@ -764,7 +764,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public Builder removeLHFPBEBAGKG(int index) {
         if (lHFPBEBAGKGBuilder_ == null) {
@@ -777,14 +777,14 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder getLHFPBEBAGKGBuilder(
           int index) {
         return internalGetLHFPBEBAGKGFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPAOrBuilder getLHFPBEBAGKGOrBuilder(
           int index) {
@@ -794,7 +794,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPAOrBuilder> 
            getLHFPBEBAGKGOrBuilderList() {
@@ -805,14 +805,14 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder addLHFPBEBAGKGBuilder() {
         return internalGetLHFPBEBAGKGFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.getDefaultInstance());
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder addLHFPBEBAGKGBuilder(
           int index) {
@@ -820,7 +820,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.getDefaultInstance());
       }
       /**
-       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 3;</code>
+       * <code>repeated .AOACBHIACPA LHFPBEBAGKG = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AOACBHIACPAOuterClass.AOACBHIACPA.Builder> 
            getLHFPBEBAGKGBuilderList() {
@@ -843,7 +843,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int stage_ ;
       /**
-       * <code>uint32 stage = 2;</code>
+       * <code>uint32 stage = 20001;</code>
        * @return The stage.
        */
       @java.lang.Override
@@ -851,7 +851,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return stage_;
       }
       /**
-       * <code>uint32 stage = 2;</code>
+       * <code>uint32 stage = 20001;</code>
        * @param value The stage to set.
        * @return This builder for chaining.
        */
@@ -863,7 +863,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 stage = 2;</code>
+       * <code>uint32 stage = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearStage() {
@@ -875,7 +875,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -883,7 +883,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -895,7 +895,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -907,7 +907,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fBAPNDJKIBO_ ;
       /**
-       * <code>uint32 FBAPNDJKIBO = 10;</code>
+       * <code>uint32 FBAPNDJKIBO = 20003;</code>
        * @return The fBAPNDJKIBO.
        */
       @java.lang.Override
@@ -915,7 +915,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return fBAPNDJKIBO_;
       }
       /**
-       * <code>uint32 FBAPNDJKIBO = 10;</code>
+       * <code>uint32 FBAPNDJKIBO = 20003;</code>
        * @param value The fBAPNDJKIBO to set.
        * @return This builder for chaining.
        */
@@ -927,7 +927,7 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FBAPNDJKIBO = 10;</code>
+       * <code>uint32 FBAPNDJKIBO = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearFBAPNDJKIBO() {
@@ -1002,11 +1002,11 @@ public final class HKGHMIFOALHOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HKGHMIFOALH.proto\032\021AOACBHIACPA.proto\"f" +
-      "\n\013HKGHMIFOALH\022!\n\013LHFPBEBAGKG\030\003 \003(\0132\014.AOA" +
-      "CBHIACPA\022\r\n\005stage\030\002 \001(\r\022\020\n\010level_id\030\007 \001(" +
-      "\r\022\023\n\013FBAPNDJKIBO\030\n \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\n\021HKGHMIFOALH.proto\032\021AOACBHIACPA.proto\"n" +
+      "\n\013HKGHMIFOALH\022#\n\013LHFPBEBAGKG\030\240\234\001 \003(\0132\014.A" +
+      "OACBHIACPA\022\017\n\005stage\030\241\234\001 \001(\r\022\022\n\010level_id\030" +
+      "\242\234\001 \001(\r\022\025\n\013FBAPNDJKIBO\030\243\234\001 \001(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

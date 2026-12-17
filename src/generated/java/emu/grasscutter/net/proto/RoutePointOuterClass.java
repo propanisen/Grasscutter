@@ -84,19 +84,19 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
     float getArriveRange();
 
     /**
-     * <code>bool MGNMPMKHHEI = 29;</code>
+     * <code>bool MGNMPMKHHEI = 20000;</code>
      * @return The mGNMPMKHHEI.
      */
     boolean getMGNMPMKHHEI();
 
     /**
-     * <code>bool PLKKAGBMEHC = 28;</code>
+     * <code>bool PLKKAGBMEHC = 20001;</code>
      * @return The pLKKAGBMEHC.
      */
     boolean getPLKKAGBMEHC();
 
     /**
-     * <code>bool OJHGMEPOMPO = 26;</code>
+     * <code>bool OJHGMEPOMPO = 20002;</code>
      * @return The oJHGMEPOMPO.
      */
     boolean getOJHGMEPOMPO();
@@ -544,10 +544,10 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       return arriveRange_;
     }
 
-    public static final int MGNMPMKHHEI_FIELD_NUMBER = 29;
+    public static final int MGNMPMKHHEI_FIELD_NUMBER = 20000;
     private boolean mGNMPMKHHEI_ = false;
     /**
-     * <code>bool MGNMPMKHHEI = 29;</code>
+     * <code>bool MGNMPMKHHEI = 20000;</code>
      * @return The mGNMPMKHHEI.
      */
     @java.lang.Override
@@ -555,10 +555,10 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       return mGNMPMKHHEI_;
     }
 
-    public static final int PLKKAGBMEHC_FIELD_NUMBER = 28;
+    public static final int PLKKAGBMEHC_FIELD_NUMBER = 20001;
     private boolean pLKKAGBMEHC_ = false;
     /**
-     * <code>bool PLKKAGBMEHC = 28;</code>
+     * <code>bool PLKKAGBMEHC = 20001;</code>
      * @return The pLKKAGBMEHC.
      */
     @java.lang.Override
@@ -566,10 +566,10 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       return pLKKAGBMEHC_;
     }
 
-    public static final int OJHGMEPOMPO_FIELD_NUMBER = 26;
+    public static final int OJHGMEPOMPO_FIELD_NUMBER = 20002;
     private boolean oJHGMEPOMPO_ = false;
     /**
-     * <code>bool OJHGMEPOMPO = 26;</code>
+     * <code>bool OJHGMEPOMPO = 20002;</code>
      * @return The oJHGMEPOMPO.
      */
     @java.lang.Override
@@ -801,20 +801,20 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(25, getAction());
       }
-      if (oJHGMEPOMPO_ != false) {
-        output.writeBool(26, oJHGMEPOMPO_);
-      }
       if (eIHOHLKAHMF_ != 0) {
         output.writeUInt32(27, eIHOHLKAHMF_);
       }
-      if (pLKKAGBMEHC_ != false) {
-        output.writeBool(28, pLKKAGBMEHC_);
-      }
-      if (mGNMPMKHHEI_ != false) {
-        output.writeBool(29, mGNMPMKHHEI_);
-      }
       if (lNDBCAEOICD_ != emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.IGDEDOLNAKF_KEEP_MOVE.getNumber()) {
         output.writeEnum(30, lNDBCAEOICD_);
+      }
+      if (mGNMPMKHHEI_ != false) {
+        output.writeBool(20000, mGNMPMKHHEI_);
+      }
+      if (pLKKAGBMEHC_ != false) {
+        output.writeBool(20001, pLKKAGBMEHC_);
+      }
+      if (oJHGMEPOMPO_ != false) {
+        output.writeBool(20002, oJHGMEPOMPO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -866,25 +866,25 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(25, getAction());
       }
-      if (oJHGMEPOMPO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(26, oJHGMEPOMPO_);
-      }
       if (eIHOHLKAHMF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(27, eIHOHLKAHMF_);
       }
-      if (pLKKAGBMEHC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(28, pLKKAGBMEHC_);
-      }
-      if (mGNMPMKHHEI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(29, mGNMPMKHHEI_);
-      }
       if (lNDBCAEOICD_ != emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.IGDEDOLNAKF_KEEP_MOVE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(30, lNDBCAEOICD_);
+      }
+      if (mGNMPMKHHEI_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20000, mGNMPMKHHEI_);
+      }
+      if (pLKKAGBMEHC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, pLKKAGBMEHC_);
+      }
+      if (oJHGMEPOMPO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, oJHGMEPOMPO_);
       }
       return size;
     }
@@ -1471,31 +1471,31 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00000001;
                 break;
               } // case 202
-              case 208: {
-                oJHGMEPOMPO_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 208
               case 216: {
                 eIHOHLKAHMF_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 216
-              case 224: {
-                pLKKAGBMEHC_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 224
-              case 232: {
-                mGNMPMKHHEI_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 232
               case 240: {
                 lNDBCAEOICD_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 240
+              case 160000: {
+                mGNMPMKHHEI_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160000
+              case 160008: {
+                pLKKAGBMEHC_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160008
+              case 160016: {
+                oJHGMEPOMPO_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1899,7 +1899,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
 
       private boolean mGNMPMKHHEI_ ;
       /**
-       * <code>bool MGNMPMKHHEI = 29;</code>
+       * <code>bool MGNMPMKHHEI = 20000;</code>
        * @return The mGNMPMKHHEI.
        */
       @java.lang.Override
@@ -1907,7 +1907,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return mGNMPMKHHEI_;
       }
       /**
-       * <code>bool MGNMPMKHHEI = 29;</code>
+       * <code>bool MGNMPMKHHEI = 20000;</code>
        * @param value The mGNMPMKHHEI to set.
        * @return This builder for chaining.
        */
@@ -1919,7 +1919,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool MGNMPMKHHEI = 29;</code>
+       * <code>bool MGNMPMKHHEI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMGNMPMKHHEI() {
@@ -1931,7 +1931,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
 
       private boolean pLKKAGBMEHC_ ;
       /**
-       * <code>bool PLKKAGBMEHC = 28;</code>
+       * <code>bool PLKKAGBMEHC = 20001;</code>
        * @return The pLKKAGBMEHC.
        */
       @java.lang.Override
@@ -1939,7 +1939,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return pLKKAGBMEHC_;
       }
       /**
-       * <code>bool PLKKAGBMEHC = 28;</code>
+       * <code>bool PLKKAGBMEHC = 20001;</code>
        * @param value The pLKKAGBMEHC to set.
        * @return This builder for chaining.
        */
@@ -1951,7 +1951,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool PLKKAGBMEHC = 28;</code>
+       * <code>bool PLKKAGBMEHC = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPLKKAGBMEHC() {
@@ -1963,7 +1963,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
 
       private boolean oJHGMEPOMPO_ ;
       /**
-       * <code>bool OJHGMEPOMPO = 26;</code>
+       * <code>bool OJHGMEPOMPO = 20002;</code>
        * @return The oJHGMEPOMPO.
        */
       @java.lang.Override
@@ -1971,7 +1971,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return oJHGMEPOMPO_;
       }
       /**
-       * <code>bool OJHGMEPOMPO = 26;</code>
+       * <code>bool OJHGMEPOMPO = 20002;</code>
        * @param value The oJHGMEPOMPO to set.
        * @return This builder for chaining.
        */
@@ -1983,7 +1983,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool OJHGMEPOMPO = 26;</code>
+       * <code>bool OJHGMEPOMPO = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearOJHGMEPOMPO() {
@@ -2680,23 +2680,23 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\020RoutePoint.proto\032\021EMEJENPCHLO.proto\032\024M" +
       "athQuaternion.proto\032\021PHCHPFLPIFL.proto\032\014" +
-      "Vector.proto\"\343\004\n\nRoutePoint\022\034\n\006action\030\031 " +
+      "Vector.proto\"\351\004\n\nRoutePoint\022\034\n\006action\030\031 " +
       "\001(\0132\014.EMEJENPCHLO\022\031\n\010position\030\001 \001(\0132\007.Ve" +
       "ctor\022,\n\013LNDBCAEOICD\030\036 \001(\0162\027.RoutePoint.I" +
       "GDEDOLNAKF\022\023\n\013EIHOHLKAHMF\030\033 \001(\r\022\024\n\014arriv" +
-      "e_range\030\002 \001(\002\022\023\n\013MGNMPMKHHEI\030\035 \001(\010\022\023\n\013PL" +
-      "KKAGBMEHC\030\034 \001(\010\022\023\n\013OJHGMEPOMPO\030\032 \001(\010\022\027\n\017" +
-      "has_reach_event\030\003 \001(\010\022\023\n\013speed_level\030\004 \001" +
-      "(\005\022 \n\npoint_type\030\030 \001(\0162\014.PHCHPFLPIFL\022\033\n\010" +
-      "rotation\030\025 \001(\0132\007.VectorH\000\022)\n\016rotation_sp" +
-      "eed\030\026 \001(\0132\017.MathQuaternionH\000\022%\n\naxis_spe" +
-      "ed\030\027 \001(\0132\017.MathQuaternionH\000\022\022\n\010velocity\030" +
-      "\013 \001(\002H\001\022\016\n\004time\030\014 \001(\002H\001\"\200\001\n\013IGDEDOLNAKF\022" +
-      "\031\n\025IGDEDOLNAKF_KEEP_MOVE\020\000\022$\n IGDEDOLNAK" +
-      "F_TELEPORT_BY_OBSTACLE\020\001\0220\n,IGDEDOLNAKF_" +
-      "FADE_IN_OUT_TELEPORT_BY_OBSTACLE\020\002B\017\n\rro" +
-      "tate_paramsB\r\n\013move_paramsB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "e_range\030\002 \001(\002\022\025\n\013MGNMPMKHHEI\030\240\234\001 \001(\010\022\025\n\013" +
+      "PLKKAGBMEHC\030\241\234\001 \001(\010\022\025\n\013OJHGMEPOMPO\030\242\234\001 \001" +
+      "(\010\022\027\n\017has_reach_event\030\003 \001(\010\022\023\n\013speed_lev" +
+      "el\030\004 \001(\005\022 \n\npoint_type\030\030 \001(\0162\014.PHCHPFLPI" +
+      "FL\022\033\n\010rotation\030\025 \001(\0132\007.VectorH\000\022)\n\016rotat" +
+      "ion_speed\030\026 \001(\0132\017.MathQuaternionH\000\022%\n\nax" +
+      "is_speed\030\027 \001(\0132\017.MathQuaternionH\000\022\022\n\010vel" +
+      "ocity\030\013 \001(\002H\001\022\016\n\004time\030\014 \001(\002H\001\"\200\001\n\013IGDEDO" +
+      "LNAKF\022\031\n\025IGDEDOLNAKF_KEEP_MOVE\020\000\022$\n IGDE" +
+      "DOLNAKF_TELEPORT_BY_OBSTACLE\020\001\0220\n,IGDEDO" +
+      "LNAKF_FADE_IN_OUT_TELEPORT_BY_OBSTACLE\020\002" +
+      "B\017\n\rrotate_paramsB\r\n\013move_paramsB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

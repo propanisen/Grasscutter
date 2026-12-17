@@ -1,6 +1,6 @@
 # What works and what does not
 
-The state of each part of the game on this server with the 7.2.0 client. For the story and
+The state of each part of the game on this server with the 7.3.0 client. For the story and
 quests, see [story.md](story.md). What changed when is in the [changelog](../CHANGELOG.md).
 
 | Mark | Meaning |
@@ -39,7 +39,7 @@ Last updated: 2026-12-15.
 | | Part | Notes |
 | --- | --- | --- |
 | ✅ | Login | With the app from [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android). |
-| ✅ | Game download from the server | About 54 GB, see [android-mirror](../tools/android-mirror-7.2.0/README.md). |
+| ✅ | Game download from the server | About 80 GB with all voice languages, see [Android download mirror](setup.md#android-download-mirror). |
 | ✅ | Playing | |
 
 ## Story and quests
@@ -108,7 +108,7 @@ the map follows is not tested yet.
 | ✅ | Cooking | |
 | 🟡 | Domains | See below. |
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 cleared. The rest is not tested yet. |
-| 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels, tasks or rewards. |
+| ❌ | Miliastra Wonderland | Worked in 7.2 (lobby, costumes and items; no levels, tasks or rewards). With 7.3 it does not open yet: the game says it is not possible in multiplayer. |
 | ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
 | 🟡 | Serenitea Pot | Choosing a realm and entering work; placing furniture is not tested yet. |

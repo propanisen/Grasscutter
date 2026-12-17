@@ -31,36 +31,36 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string upgrade_product_id = 3;</code>
+     * <code>string upgrade_product_id = 15;</code>
      * @return The upgradeProductId.
      */
     java.lang.String getUpgradeProductId();
     /**
-     * <code>string upgrade_product_id = 3;</code>
+     * <code>string upgrade_product_id = 15;</code>
      * @return The bytes for upgradeProductId.
      */
     com.google.protobuf.ByteString
         getUpgradeProductIdBytes();
 
     /**
-     * <code>string normal_product_id = 8;</code>
+     * <code>string normal_product_id = 3;</code>
      * @return The normalProductId.
      */
     java.lang.String getNormalProductId();
     /**
-     * <code>string normal_product_id = 8;</code>
+     * <code>string normal_product_id = 3;</code>
      * @return The bytes for normalProductId.
      */
     com.google.protobuf.ByteString
         getNormalProductIdBytes();
 
     /**
-     * <code>string NBPELODCADF = 15;</code>
+     * <code>string NBPELODCADF = 20002;</code>
      * @return The nBPELODCADF.
      */
     java.lang.String getNBPELODCADF();
     /**
-     * <code>string NBPELODCADF = 15;</code>
+     * <code>string NBPELODCADF = 20002;</code>
      * @return The bytes for nBPELODCADF.
      */
     com.google.protobuf.ByteString
@@ -111,11 +111,11 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.class, emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.Builder.class);
     }
 
-    public static final int UPGRADE_PRODUCT_ID_FIELD_NUMBER = 3;
+    public static final int UPGRADE_PRODUCT_ID_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object upgradeProductId_ = "";
     /**
-     * <code>string upgrade_product_id = 3;</code>
+     * <code>string upgrade_product_id = 15;</code>
      * @return The upgradeProductId.
      */
     @java.lang.Override
@@ -132,7 +132,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
       }
     }
     /**
-     * <code>string upgrade_product_id = 3;</code>
+     * <code>string upgrade_product_id = 15;</code>
      * @return The bytes for upgradeProductId.
      */
     @java.lang.Override
@@ -150,11 +150,11 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
       }
     }
 
-    public static final int NORMAL_PRODUCT_ID_FIELD_NUMBER = 8;
+    public static final int NORMAL_PRODUCT_ID_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object normalProductId_ = "";
     /**
-     * <code>string normal_product_id = 8;</code>
+     * <code>string normal_product_id = 3;</code>
      * @return The normalProductId.
      */
     @java.lang.Override
@@ -171,7 +171,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
       }
     }
     /**
-     * <code>string normal_product_id = 8;</code>
+     * <code>string normal_product_id = 3;</code>
      * @return The bytes for normalProductId.
      */
     @java.lang.Override
@@ -189,11 +189,11 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
       }
     }
 
-    public static final int NBPELODCADF_FIELD_NUMBER = 15;
+    public static final int NBPELODCADF_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nBPELODCADF_ = "";
     /**
-     * <code>string NBPELODCADF = 15;</code>
+     * <code>string NBPELODCADF = 20002;</code>
      * @return The nBPELODCADF.
      */
     @java.lang.Override
@@ -210,7 +210,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
       }
     }
     /**
-     * <code>string NBPELODCADF = 15;</code>
+     * <code>string NBPELODCADF = 20002;</code>
      * @return The bytes for nBPELODCADF.
      */
     @java.lang.Override
@@ -242,27 +242,27 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, upgradeProductId_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(normalProductId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, normalProductId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, normalProductId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 15, upgradeProductId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nBPELODCADF_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 15, nBPELODCADF_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20002, nBPELODCADF_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, upgradeProductId_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(normalProductId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, normalProductId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, normalProductId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(upgradeProductId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, upgradeProductId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nBPELODCADF_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, nBPELODCADF_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, nBPELODCADF_);
       }
       return size;
     }
@@ -541,20 +541,20 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
                 done = true;
                 break;
               case 26: {
-                upgradeProductId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 26
-              case 66: {
                 normalProductId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 66
+              } // case 26
               case 122: {
+                upgradeProductId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 122
+              case 160018: {
                 nBPELODCADF_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 122
+              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -574,7 +574,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
 
       private java.lang.Object upgradeProductId_ = "";
       /**
-       * <code>string upgrade_product_id = 3;</code>
+       * <code>string upgrade_product_id = 15;</code>
        * @return The upgradeProductId.
        */
       public java.lang.String getUpgradeProductId() {
@@ -590,7 +590,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string upgrade_product_id = 3;</code>
+       * <code>string upgrade_product_id = 15;</code>
        * @return The bytes for upgradeProductId.
        */
       public com.google.protobuf.ByteString
@@ -607,7 +607,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string upgrade_product_id = 3;</code>
+       * <code>string upgrade_product_id = 15;</code>
        * @param value The upgradeProductId to set.
        * @return This builder for chaining.
        */
@@ -620,7 +620,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string upgrade_product_id = 3;</code>
+       * <code>string upgrade_product_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpgradeProductId() {
@@ -630,7 +630,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string upgrade_product_id = 3;</code>
+       * <code>string upgrade_product_id = 15;</code>
        * @param value The bytes for upgradeProductId to set.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
 
       private java.lang.Object normalProductId_ = "";
       /**
-       * <code>string normal_product_id = 8;</code>
+       * <code>string normal_product_id = 3;</code>
        * @return The normalProductId.
        */
       public java.lang.String getNormalProductId() {
@@ -662,7 +662,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string normal_product_id = 8;</code>
+       * <code>string normal_product_id = 3;</code>
        * @return The bytes for normalProductId.
        */
       public com.google.protobuf.ByteString
@@ -679,7 +679,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string normal_product_id = 8;</code>
+       * <code>string normal_product_id = 3;</code>
        * @param value The normalProductId to set.
        * @return This builder for chaining.
        */
@@ -692,7 +692,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string normal_product_id = 8;</code>
+       * <code>string normal_product_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearNormalProductId() {
@@ -702,7 +702,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string normal_product_id = 8;</code>
+       * <code>string normal_product_id = 3;</code>
        * @param value The bytes for normalProductId to set.
        * @return This builder for chaining.
        */
@@ -718,7 +718,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
 
       private java.lang.Object nBPELODCADF_ = "";
       /**
-       * <code>string NBPELODCADF = 15;</code>
+       * <code>string NBPELODCADF = 20002;</code>
        * @return The nBPELODCADF.
        */
       public java.lang.String getNBPELODCADF() {
@@ -734,7 +734,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string NBPELODCADF = 15;</code>
+       * <code>string NBPELODCADF = 20002;</code>
        * @return The bytes for nBPELODCADF.
        */
       public com.google.protobuf.ByteString
@@ -751,7 +751,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>string NBPELODCADF = 15;</code>
+       * <code>string NBPELODCADF = 20002;</code>
        * @param value The nBPELODCADF to set.
        * @return This builder for chaining.
        */
@@ -764,7 +764,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string NBPELODCADF = 15;</code>
+       * <code>string NBPELODCADF = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearNBPELODCADF() {
@@ -774,7 +774,7 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>string NBPELODCADF = 15;</code>
+       * <code>string NBPELODCADF = 20002;</code>
        * @param value The bytes for nBPELODCADF to set.
        * @return This builder for chaining.
        */
@@ -853,11 +853,11 @@ public final class BeyondBattlePassProduct extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036_BeyondBattlePassProduct.proto\"f\n\030_Bey" +
+      "\n\036_BeyondBattlePassProduct.proto\"h\n\030_Bey" +
       "ondBattlePassProduct\022\032\n\022upgrade_product_" +
-      "id\030\003 \001(\t\022\031\n\021normal_product_id\030\010 \001(\t\022\023\n\013N" +
-      "BPELODCADF\030\017 \001(\tB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "id\030\017 \001(\t\022\031\n\021normal_product_id\030\003 \001(\t\022\025\n\013N" +
+      "BPELODCADF\030\242\234\001 \001(\tB\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

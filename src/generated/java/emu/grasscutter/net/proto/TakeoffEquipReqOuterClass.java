@@ -31,13 +31,13 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 slot = 15;</code>
+     * <code>uint32 slot = 10;</code>
      * @return The slot.
      */
     int getSlot();
 
     /**
-     * <code>uint64 avatar_guid = 9;</code>
+     * <code>uint64 avatar_guid = 8;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
@@ -84,10 +84,10 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.TakeoffEquipReqOuterClass.TakeoffEquipReq.class, emu.grasscutter.net.proto.TakeoffEquipReqOuterClass.TakeoffEquipReq.Builder.class);
     }
 
-    public static final int SLOT_FIELD_NUMBER = 15;
+    public static final int SLOT_FIELD_NUMBER = 10;
     private int slot_ = 0;
     /**
-     * <code>uint32 slot = 15;</code>
+     * <code>uint32 slot = 10;</code>
      * @return The slot.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
       return slot_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 9;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 8;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 9;</code>
+     * <code>uint64 avatar_guid = 8;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(9, avatarGuid_);
+        output.writeUInt64(8, avatarGuid_);
       }
       if (slot_ != 0) {
-        output.writeUInt32(15, slot_);
+        output.writeUInt32(10, slot_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(9, avatarGuid_);
+          .computeUInt64Size(8, avatarGuid_);
       }
       if (slot_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, slot_);
+          .computeUInt32Size(10, slot_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 64: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 120: {
+              } // case 64
+              case 80: {
                 slot_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
 
       private int slot_ ;
       /**
-       * <code>uint32 slot = 15;</code>
+       * <code>uint32 slot = 10;</code>
        * @return The slot.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
         return slot_;
       }
       /**
-       * <code>uint32 slot = 15;</code>
+       * <code>uint32 slot = 10;</code>
        * @param value The slot to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 slot = 15;</code>
+       * <code>uint32 slot = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSlot() {
@@ -459,7 +459,7 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 9;</code>
+       * <code>uint64 avatar_guid = 8;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 9;</code>
+       * <code>uint64 avatar_guid = 8;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 9;</code>
+       * <code>uint64 avatar_guid = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -555,7 +555,7 @@ public final class TakeoffEquipReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025TakeoffEquipReq.proto\"4\n\017TakeoffEquipR" +
-      "eq\022\014\n\004slot\030\017 \001(\r\022\023\n\013avatar_guid\030\t \001(\004B\033\n" +
+      "eq\022\014\n\004slot\030\n \001(\r\022\023\n\013avatar_guid\030\010 \001(\004B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message PostEnterSceneRsp {
-  uint32 enter_scene_token = 2;
-  int32 retcode = 6;
+  uint32 enter_scene_token = 10;
+  int32 retcode = 7;
 }

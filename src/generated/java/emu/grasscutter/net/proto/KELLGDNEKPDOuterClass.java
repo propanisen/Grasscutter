@@ -31,7 +31,7 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float DHJHIMJIGNG = 1;</code>
+     * <code>float DHJHIMJIGNG = 20000;</code>
      * @return The dHJHIMJIGNG.
      */
     float getDHJHIMJIGNG();
@@ -78,10 +78,10 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.class, emu.grasscutter.net.proto.KELLGDNEKPDOuterClass.KELLGDNEKPD.Builder.class);
     }
 
-    public static final int DHJHIMJIGNG_FIELD_NUMBER = 1;
+    public static final int DHJHIMJIGNG_FIELD_NUMBER = 20000;
     private float dHJHIMJIGNG_ = 0F;
     /**
-     * <code>float DHJHIMJIGNG = 1;</code>
+     * <code>float DHJHIMJIGNG = 20000;</code>
      * @return The dHJHIMJIGNG.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (java.lang.Float.floatToRawIntBits(dHJHIMJIGNG_) != 0) {
-        output.writeFloat(1, dHJHIMJIGNG_);
+        output.writeFloat(20000, dHJHIMJIGNG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (java.lang.Float.floatToRawIntBits(dHJHIMJIGNG_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, dHJHIMJIGNG_);
+          .computeFloatSize(20000, dHJHIMJIGNG_);
       }
       return size;
     }
@@ -364,11 +364,11 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 13: {
+              case 160005: {
                 dHJHIMJIGNG_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 13
+              } // case 160005
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -388,7 +388,7 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
 
       private float dHJHIMJIGNG_ ;
       /**
-       * <code>float DHJHIMJIGNG = 1;</code>
+       * <code>float DHJHIMJIGNG = 20000;</code>
        * @return The dHJHIMJIGNG.
        */
       @java.lang.Override
@@ -396,7 +396,7 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
         return dHJHIMJIGNG_;
       }
       /**
-       * <code>float DHJHIMJIGNG = 1;</code>
+       * <code>float DHJHIMJIGNG = 20000;</code>
        * @param value The dHJHIMJIGNG to set.
        * @return This builder for chaining.
        */
@@ -408,7 +408,7 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float DHJHIMJIGNG = 1;</code>
+       * <code>float DHJHIMJIGNG = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDHJHIMJIGNG() {
@@ -483,9 +483,9 @@ public final class KELLGDNEKPDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KELLGDNEKPD.proto\"\"\n\013KELLGDNEKPD\022\023\n\013DH" +
-      "JHIMJIGNG\030\001 \001(\002B\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021KELLGDNEKPD.proto\"$\n\013KELLGDNEKPD\022\025\n\013DH" +
+      "JHIMJIGNG\030\240\234\001 \001(\002B\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

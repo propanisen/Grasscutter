@@ -31,31 +31,31 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 FJDBPKDKOEF = 13;</code>
+     * <code>uint32 FJDBPKDKOEF = 20000;</code>
      * @return The fJDBPKDKOEF.
      */
     int getFJDBPKDKOEF();
 
     /**
-     * <code>uint32 HFMJFHBOGDB = 6;</code>
+     * <code>uint32 HFMJFHBOGDB = 20001;</code>
      * @return The hFMJFHBOGDB.
      */
     int getHFMJFHBOGDB();
 
     /**
-     * <code>uint32 group_id = 14;</code>
+     * <code>uint32 group_id = 20002;</code>
      * @return The groupId.
      */
     int getGroupId();
 
     /**
-     * <code>uint32 config_id = 10;</code>
+     * <code>uint32 config_id = 20003;</code>
      * @return The configId.
      */
     int getConfigId();
 
     /**
-     * <code>uint32 DOAOCNIJGNK = 12;</code>
+     * <code>uint32 DOAOCNIJGNK = 20004;</code>
      * @return The dOAOCNIJGNK.
      */
     int getDOAOCNIJGNK();
@@ -102,10 +102,10 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.class, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder.class);
     }
 
-    public static final int FJDBPKDKOEF_FIELD_NUMBER = 13;
+    public static final int FJDBPKDKOEF_FIELD_NUMBER = 20000;
     private int fJDBPKDKOEF_ = 0;
     /**
-     * <code>uint32 FJDBPKDKOEF = 13;</code>
+     * <code>uint32 FJDBPKDKOEF = 20000;</code>
      * @return The fJDBPKDKOEF.
      */
     @java.lang.Override
@@ -113,10 +113,10 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
       return fJDBPKDKOEF_;
     }
 
-    public static final int HFMJFHBOGDB_FIELD_NUMBER = 6;
+    public static final int HFMJFHBOGDB_FIELD_NUMBER = 20001;
     private int hFMJFHBOGDB_ = 0;
     /**
-     * <code>uint32 HFMJFHBOGDB = 6;</code>
+     * <code>uint32 HFMJFHBOGDB = 20001;</code>
      * @return The hFMJFHBOGDB.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
       return hFMJFHBOGDB_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 14;
+    public static final int GROUP_ID_FIELD_NUMBER = 20002;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 14;</code>
+     * <code>uint32 group_id = 20002;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
       return groupId_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 10;
+    public static final int CONFIG_ID_FIELD_NUMBER = 20003;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 10;</code>
+     * <code>uint32 config_id = 20003;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
       return configId_;
     }
 
-    public static final int DOAOCNIJGNK_FIELD_NUMBER = 12;
+    public static final int DOAOCNIJGNK_FIELD_NUMBER = 20004;
     private int dOAOCNIJGNK_ = 0;
     /**
-     * <code>uint32 DOAOCNIJGNK = 12;</code>
+     * <code>uint32 DOAOCNIJGNK = 20004;</code>
      * @return The dOAOCNIJGNK.
      */
     @java.lang.Override
@@ -171,44 +171,44 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hFMJFHBOGDB_ != 0) {
-        output.writeUInt32(6, hFMJFHBOGDB_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(10, configId_);
-      }
-      if (dOAOCNIJGNK_ != 0) {
-        output.writeUInt32(12, dOAOCNIJGNK_);
-      }
       if (fJDBPKDKOEF_ != 0) {
-        output.writeUInt32(13, fJDBPKDKOEF_);
+        output.writeUInt32(20000, fJDBPKDKOEF_);
+      }
+      if (hFMJFHBOGDB_ != 0) {
+        output.writeUInt32(20001, hFMJFHBOGDB_);
       }
       if (groupId_ != 0) {
-        output.writeUInt32(14, groupId_);
+        output.writeUInt32(20002, groupId_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(20003, configId_);
+      }
+      if (dOAOCNIJGNK_ != 0) {
+        output.writeUInt32(20004, dOAOCNIJGNK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hFMJFHBOGDB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, hFMJFHBOGDB_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, configId_);
-      }
-      if (dOAOCNIJGNK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, dOAOCNIJGNK_);
-      }
       if (fJDBPKDKOEF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, fJDBPKDKOEF_);
+          .computeUInt32Size(20000, fJDBPKDKOEF_);
+      }
+      if (hFMJFHBOGDB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, hFMJFHBOGDB_);
       }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, groupId_);
+          .computeUInt32Size(20002, groupId_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, configId_);
+      }
+      if (dOAOCNIJGNK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, dOAOCNIJGNK_);
       }
       return size;
     }
@@ -502,31 +502,31 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
-                hFMJFHBOGDB_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 80: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 96: {
-                dOAOCNIJGNK_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 104: {
+              case 160000: {
                 fJDBPKDKOEF_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
-              case 112: {
+              } // case 160000
+              case 160008: {
+                hFMJFHBOGDB_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 groupId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 160016
+              case 160024: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                dOAOCNIJGNK_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -546,7 +546,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fJDBPKDKOEF_ ;
       /**
-       * <code>uint32 FJDBPKDKOEF = 13;</code>
+       * <code>uint32 FJDBPKDKOEF = 20000;</code>
        * @return The fJDBPKDKOEF.
        */
       @java.lang.Override
@@ -554,7 +554,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return fJDBPKDKOEF_;
       }
       /**
-       * <code>uint32 FJDBPKDKOEF = 13;</code>
+       * <code>uint32 FJDBPKDKOEF = 20000;</code>
        * @param value The fJDBPKDKOEF to set.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FJDBPKDKOEF = 13;</code>
+       * <code>uint32 FJDBPKDKOEF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearFJDBPKDKOEF() {
@@ -578,7 +578,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hFMJFHBOGDB_ ;
       /**
-       * <code>uint32 HFMJFHBOGDB = 6;</code>
+       * <code>uint32 HFMJFHBOGDB = 20001;</code>
        * @return The hFMJFHBOGDB.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return hFMJFHBOGDB_;
       }
       /**
-       * <code>uint32 HFMJFHBOGDB = 6;</code>
+       * <code>uint32 HFMJFHBOGDB = 20001;</code>
        * @param value The hFMJFHBOGDB to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HFMJFHBOGDB = 6;</code>
+       * <code>uint32 HFMJFHBOGDB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearHFMJFHBOGDB() {
@@ -610,7 +610,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 14;</code>
+       * <code>uint32 group_id = 20002;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -618,7 +618,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 14;</code>
+       * <code>uint32 group_id = 20002;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -630,7 +630,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 group_id = 14;</code>
+       * <code>uint32 group_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -642,7 +642,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 10;</code>
+       * <code>uint32 config_id = 20003;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -650,7 +650,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 10;</code>
+       * <code>uint32 config_id = 20003;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -662,7 +662,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 config_id = 10;</code>
+       * <code>uint32 config_id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -674,7 +674,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dOAOCNIJGNK_ ;
       /**
-       * <code>uint32 DOAOCNIJGNK = 12;</code>
+       * <code>uint32 DOAOCNIJGNK = 20004;</code>
        * @return The dOAOCNIJGNK.
        */
       @java.lang.Override
@@ -682,7 +682,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return dOAOCNIJGNK_;
       }
       /**
-       * <code>uint32 DOAOCNIJGNK = 12;</code>
+       * <code>uint32 DOAOCNIJGNK = 20004;</code>
        * @param value The dOAOCNIJGNK to set.
        * @return This builder for chaining.
        */
@@ -694,7 +694,7 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DOAOCNIJGNK = 12;</code>
+       * <code>uint32 DOAOCNIJGNK = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearDOAOCNIJGNK() {
@@ -769,11 +769,11 @@ public final class ADMKLIPHAHGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021ADMKLIPHAHG.proto\"q\n\013ADMKLIPHAHG\022\023\n\013FJ" +
-      "DBPKDKOEF\030\r \001(\r\022\023\n\013HFMJFHBOGDB\030\006 \001(\r\022\020\n\010" +
-      "group_id\030\016 \001(\r\022\021\n\tconfig_id\030\n \001(\r\022\023\n\013DOA" +
-      "OCNIJGNK\030\014 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\021ADMKLIPHAHG.proto\"{\n\013ADMKLIPHAHG\022\025\n\013FJ" +
+      "DBPKDKOEF\030\240\234\001 \001(\r\022\025\n\013HFMJFHBOGDB\030\241\234\001 \001(\r" +
+      "\022\022\n\010group_id\030\242\234\001 \001(\r\022\023\n\tconfig_id\030\243\234\001 \001(" +
+      "\r\022\025\n\013DOAOCNIJGNK\030\244\234\001 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

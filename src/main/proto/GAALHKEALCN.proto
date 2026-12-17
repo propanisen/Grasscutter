@@ -7,15 +7,15 @@ import "ShowAvatarInfo.proto";
 
 message GAALHKEALCN {
   repeated uint32 ODGDINNDMGE = 20000;
-  repeated ShowAvatarInfo show_avatar_info_list = 1;
+  repeated ShowAvatarInfo show_avatar_info_list = 5;
   repeated uint32 AGFGCHIHNEE = 20001;
-  repeated NMPMEMFEOMA EPLCNHFNDPA = 7;
-  uint32 level_id = 10;
-  uint32 cost_time = 6;
-  uint32 AKCPFFADDOP = 15;
-  bool is_open = 8;
-  bool OGBLPLNCKIF = 13;
-  bool is_finish = 3;
-  uint32 EGGHBMLGLHC = 11;
-  uint32 DEADDOKKEHM = 4;
+  repeated NMPMEMFEOMA EPLCNHFNDPA = 13;
+  uint32 level_id = 3;
+  uint32 cost_time = 10;
+  uint32 AKCPFFADDOP = 20002;
+  bool is_open = 7;
+  bool OGBLPLNCKIF = 2;
+  bool is_finish = 12;
+  uint32 EGGHBMLGLHC = 20003;
+  uint32 DEADDOKKEHM = 14;
 }

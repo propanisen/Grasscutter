@@ -31,19 +31,19 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_active = 1;</code>
+     * <code>bool is_active = 20000;</code>
      * @return The isActive.
      */
     boolean getIsActive();
 
     /**
-     * <code>bool is_show = 2;</code>
+     * <code>bool is_show = 20001;</code>
      * @return The isShow.
      */
     boolean getIsShow();
 
     /**
-     * <code>bool LGHFIJLEMJE = 3;</code>
+     * <code>bool LGHFIJLEMJE = 20002;</code>
      * @return The lGHFIJLEMJE.
      */
     boolean getLGHFIJLEMJE();
@@ -90,10 +90,10 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.OKFJJLCHAAMOuterClass.OKFJJLCHAAM.class, emu.grasscutter.net.proto.OKFJJLCHAAMOuterClass.OKFJJLCHAAM.Builder.class);
     }
 
-    public static final int IS_ACTIVE_FIELD_NUMBER = 1;
+    public static final int IS_ACTIVE_FIELD_NUMBER = 20000;
     private boolean isActive_ = false;
     /**
-     * <code>bool is_active = 1;</code>
+     * <code>bool is_active = 20000;</code>
      * @return The isActive.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
       return isActive_;
     }
 
-    public static final int IS_SHOW_FIELD_NUMBER = 2;
+    public static final int IS_SHOW_FIELD_NUMBER = 20001;
     private boolean isShow_ = false;
     /**
-     * <code>bool is_show = 2;</code>
+     * <code>bool is_show = 20001;</code>
      * @return The isShow.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
       return isShow_;
     }
 
-    public static final int LGHFIJLEMJE_FIELD_NUMBER = 3;
+    public static final int LGHFIJLEMJE_FIELD_NUMBER = 20002;
     private boolean lGHFIJLEMJE_ = false;
     /**
-     * <code>bool LGHFIJLEMJE = 3;</code>
+     * <code>bool LGHFIJLEMJE = 20002;</code>
      * @return The lGHFIJLEMJE.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isActive_ != false) {
-        output.writeBool(1, isActive_);
+        output.writeBool(20000, isActive_);
       }
       if (isShow_ != false) {
-        output.writeBool(2, isShow_);
+        output.writeBool(20001, isShow_);
       }
       if (lGHFIJLEMJE_ != false) {
-        output.writeBool(3, lGHFIJLEMJE_);
+        output.writeBool(20002, lGHFIJLEMJE_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (isActive_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isActive_);
+          .computeBoolSize(20000, isActive_);
       }
       if (isShow_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isShow_);
+          .computeBoolSize(20001, isShow_);
       }
       if (lGHFIJLEMJE_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, lGHFIJLEMJE_);
+          .computeBoolSize(20002, lGHFIJLEMJE_);
       }
       return size;
     }
@@ -435,21 +435,21 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 isActive_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
+              } // case 160000
+              case 160008: {
                 isShow_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 24: {
+              } // case 160008
+              case 160016: {
                 lGHFIJLEMJE_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -469,7 +469,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isActive_ ;
       /**
-       * <code>bool is_active = 1;</code>
+       * <code>bool is_active = 20000;</code>
        * @return The isActive.
        */
       @java.lang.Override
@@ -477,7 +477,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
         return isActive_;
       }
       /**
-       * <code>bool is_active = 1;</code>
+       * <code>bool is_active = 20000;</code>
        * @param value The isActive to set.
        * @return This builder for chaining.
        */
@@ -489,7 +489,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_active = 1;</code>
+       * <code>bool is_active = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsActive() {
@@ -501,7 +501,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isShow_ ;
       /**
-       * <code>bool is_show = 2;</code>
+       * <code>bool is_show = 20001;</code>
        * @return The isShow.
        */
       @java.lang.Override
@@ -509,7 +509,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
         return isShow_;
       }
       /**
-       * <code>bool is_show = 2;</code>
+       * <code>bool is_show = 20001;</code>
        * @param value The isShow to set.
        * @return This builder for chaining.
        */
@@ -521,7 +521,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_show = 2;</code>
+       * <code>bool is_show = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsShow() {
@@ -533,7 +533,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean lGHFIJLEMJE_ ;
       /**
-       * <code>bool LGHFIJLEMJE = 3;</code>
+       * <code>bool LGHFIJLEMJE = 20002;</code>
        * @return The lGHFIJLEMJE.
        */
       @java.lang.Override
@@ -541,7 +541,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
         return lGHFIJLEMJE_;
       }
       /**
-       * <code>bool LGHFIJLEMJE = 3;</code>
+       * <code>bool LGHFIJLEMJE = 20002;</code>
        * @param value The lGHFIJLEMJE to set.
        * @return This builder for chaining.
        */
@@ -553,7 +553,7 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool LGHFIJLEMJE = 3;</code>
+       * <code>bool LGHFIJLEMJE = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLGHFIJLEMJE() {
@@ -628,10 +628,10 @@ public final class OKFJJLCHAAMOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021OKFJJLCHAAM.proto\"F\n\013OKFJJLCHAAM\022\021\n\tis" +
-      "_active\030\001 \001(\010\022\017\n\007is_show\030\002 \001(\010\022\023\n\013LGHFIJ" +
-      "LEMJE\030\003 \001(\010B\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "\n\021OKFJJLCHAAM.proto\"L\n\013OKFJJLCHAAM\022\023\n\tis" +
+      "_active\030\240\234\001 \001(\010\022\021\n\007is_show\030\241\234\001 \001(\010\022\025\n\013LG" +
+      "HFIJLEMJE\030\242\234\001 \001(\010B\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

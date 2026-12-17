@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HomeModuleSeenRsp {
-  repeated uint32 seen_module_id_list = 10;
-  int32 retcode = 11;
+  repeated uint32 seen_module_id_list = 8;
+  int32 retcode = 6;
 }

@@ -31,13 +31,13 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float qte_range_ratio = 15;</code>
+     * <code>float qte_range_ratio = 5;</code>
      * @return The qteRangeRatio.
      */
     float getQteRangeRatio();
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -84,10 +84,10 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.PlayerCookArgsRspOuterClass.PlayerCookArgsRsp.class, emu.grasscutter.net.proto.PlayerCookArgsRspOuterClass.PlayerCookArgsRsp.Builder.class);
     }
 
-    public static final int QTE_RANGE_RATIO_FIELD_NUMBER = 15;
+    public static final int QTE_RANGE_RATIO_FIELD_NUMBER = 5;
     private float qteRangeRatio_ = 0F;
     /**
-     * <code>float qte_range_ratio = 15;</code>
+     * <code>float qte_range_ratio = 5;</code>
      * @return The qteRangeRatio.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
       return qteRangeRatio_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
       if (java.lang.Float.floatToRawIntBits(qteRangeRatio_) != 0) {
-        output.writeFloat(15, qteRangeRatio_);
+        output.writeFloat(5, qteRangeRatio_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
       if (java.lang.Float.floatToRawIntBits(qteRangeRatio_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(15, qteRangeRatio_);
+          .computeFloatSize(5, qteRangeRatio_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 125: {
+              case 45: {
                 qteRangeRatio_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 125
+              } // case 45
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
 
       private float qteRangeRatio_ ;
       /**
-       * <code>float qte_range_ratio = 15;</code>
+       * <code>float qte_range_ratio = 5;</code>
        * @return The qteRangeRatio.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
         return qteRangeRatio_;
       }
       /**
-       * <code>float qte_range_ratio = 15;</code>
+       * <code>float qte_range_ratio = 5;</code>
        * @param value The qteRangeRatio to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>float qte_range_ratio = 15;</code>
+       * <code>float qte_range_ratio = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearQteRangeRatio() {
@@ -460,7 +460,7 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -556,8 +556,8 @@ public final class PlayerCookArgsRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027PlayerCookArgsRsp.proto\"=\n\021PlayerCookA" +
-      "rgsRsp\022\027\n\017qte_range_ratio\030\017 \001(\002\022\017\n\007retco" +
-      "de\030\003 \001(\005B\033\n\031emu.grasscutter.net.protob\006p" +
+      "rgsRsp\022\027\n\017qte_range_ratio\030\005 \001(\002\022\017\n\007retco" +
+      "de\030\013 \001(\005B\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

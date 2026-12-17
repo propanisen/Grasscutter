@@ -31,17 +31,17 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.DBMABEGBDEN data = 20000;</code>
      * @return Whether the data field is set.
      */
     boolean hasData();
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.DBMABEGBDEN data = 20000;</code>
      * @return The data.
      */
     emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN getData();
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.DBMABEGBDEN data = 20000;</code>
      */
     emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder getDataOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int DATA_FIELD_NUMBER = 1;
+    public static final int DATA_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN data_;
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.DBMABEGBDEN data = 20000;</code>
      * @return Whether the data field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.DBMABEGBDEN data = 20000;</code>
      * @return The data.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       return data_ == null ? emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.getDefaultInstance() : data_;
     }
     /**
-     * <code>.DBMABEGBDEN data = 1;</code>
+     * <code>.DBMABEGBDEN data = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder getDataOrBuilder() {
@@ -129,7 +129,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getData());
+        output.writeMessage(20000, getData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getData());
+          .computeMessageSize(20000, getData());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 input.readMessage(
                     internalGetDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder> dataBuilder_;
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        * @return Whether the data field is set.
        */
       public boolean hasData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        * @return The data.
        */
       public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN getData() {
@@ -453,7 +453,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        */
       public Builder setData(emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN value) {
         if (dataBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        */
       public Builder setData(
           emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        */
       public Builder mergeData(emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN value) {
         if (dataBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        */
       public Builder clearData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        */
       public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder getDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         return internalGetDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        */
       public emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder getDataOrBuilder() {
         if (dataBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.DBMABEGBDEN data = 1;</code>
+       * <code>.DBMABEGBDEN data = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDEN.Builder, emu.grasscutter.net.proto.DBMABEGBDENOuterClass.DBMABEGBDENOrBuilder> 
@@ -616,9 +616,9 @@ public final class AchievementData extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_AchievementData.proto\032\021DBMABEGBDEN.pr" +
-      "oto\".\n\020_AchievementData\022\032\n\004data\030\001 \001(\0132\014." +
-      "DBMABEGBDENB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "oto\"0\n\020_AchievementData\022\034\n\004data\030\240\234\001 \001(\0132" +
+      "\014.DBMABEGBDENB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

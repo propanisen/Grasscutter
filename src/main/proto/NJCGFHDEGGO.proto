@@ -3,6 +3,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 // Pinned 7.2 reference; unresolved field names retained.
 message NJCGFHDEGGO {
-  uint64 MLCOHNLKLIK = 1;
-  int32 retcode = 9;
+  uint64 MLCOHNLKLIK = 20000;
+  int32 retcode = 20001;
 }

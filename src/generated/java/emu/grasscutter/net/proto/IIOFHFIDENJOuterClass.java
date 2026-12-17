@@ -31,19 +31,19 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 DEMKCGALOEB = 5;</code>
+     * <code>uint32 DEMKCGALOEB = 20000;</code>
      * @return The dEMKCGALOEB.
      */
     int getDEMKCGALOEB();
 
     /**
-     * <code>uint32 item_id = 10;</code>
+     * <code>uint32 item_id = 20001;</code>
      * @return The itemId.
      */
     int getItemId();
 
     /**
-     * <code>uint32 ECNLAOHFCKA = 7;</code>
+     * <code>uint32 ECNLAOHFCKA = 20002;</code>
      * @return The eCNLAOHFCKA.
      */
     int getECNLAOHFCKA();
@@ -90,10 +90,10 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IIOFHFIDENJOuterClass.IIOFHFIDENJ.class, emu.grasscutter.net.proto.IIOFHFIDENJOuterClass.IIOFHFIDENJ.Builder.class);
     }
 
-    public static final int DEMKCGALOEB_FIELD_NUMBER = 5;
+    public static final int DEMKCGALOEB_FIELD_NUMBER = 20000;
     private int dEMKCGALOEB_ = 0;
     /**
-     * <code>uint32 DEMKCGALOEB = 5;</code>
+     * <code>uint32 DEMKCGALOEB = 20000;</code>
      * @return The dEMKCGALOEB.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
       return dEMKCGALOEB_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 10;
+    public static final int ITEM_ID_FIELD_NUMBER = 20001;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 10;</code>
+     * <code>uint32 item_id = 20001;</code>
      * @return The itemId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
       return itemId_;
     }
 
-    public static final int ECNLAOHFCKA_FIELD_NUMBER = 7;
+    public static final int ECNLAOHFCKA_FIELD_NUMBER = 20002;
     private int eCNLAOHFCKA_ = 0;
     /**
-     * <code>uint32 ECNLAOHFCKA = 7;</code>
+     * <code>uint32 ECNLAOHFCKA = 20002;</code>
      * @return The eCNLAOHFCKA.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (dEMKCGALOEB_ != 0) {
-        output.writeUInt32(5, dEMKCGALOEB_);
-      }
-      if (eCNLAOHFCKA_ != 0) {
-        output.writeUInt32(7, eCNLAOHFCKA_);
+        output.writeUInt32(20000, dEMKCGALOEB_);
       }
       if (itemId_ != 0) {
-        output.writeUInt32(10, itemId_);
+        output.writeUInt32(20001, itemId_);
+      }
+      if (eCNLAOHFCKA_ != 0) {
+        output.writeUInt32(20002, eCNLAOHFCKA_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (dEMKCGALOEB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, dEMKCGALOEB_);
-      }
-      if (eCNLAOHFCKA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, eCNLAOHFCKA_);
+          .computeUInt32Size(20000, dEMKCGALOEB_);
       }
       if (itemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, itemId_);
+          .computeUInt32Size(20001, itemId_);
+      }
+      if (eCNLAOHFCKA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, eCNLAOHFCKA_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 160000: {
                 dEMKCGALOEB_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 56: {
-                eCNLAOHFCKA_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 80: {
+              } // case 160000
+              case 160008: {
                 itemId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 160008
+              case 160016: {
+                eCNLAOHFCKA_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dEMKCGALOEB_ ;
       /**
-       * <code>uint32 DEMKCGALOEB = 5;</code>
+       * <code>uint32 DEMKCGALOEB = 20000;</code>
        * @return The dEMKCGALOEB.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
         return dEMKCGALOEB_;
       }
       /**
-       * <code>uint32 DEMKCGALOEB = 5;</code>
+       * <code>uint32 DEMKCGALOEB = 20000;</code>
        * @param value The dEMKCGALOEB to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DEMKCGALOEB = 5;</code>
+       * <code>uint32 DEMKCGALOEB = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDEMKCGALOEB() {
@@ -498,7 +498,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int itemId_ ;
       /**
-       * <code>uint32 item_id = 10;</code>
+       * <code>uint32 item_id = 20001;</code>
        * @return The itemId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
         return itemId_;
       }
       /**
-       * <code>uint32 item_id = 10;</code>
+       * <code>uint32 item_id = 20001;</code>
        * @param value The itemId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 item_id = 10;</code>
+       * <code>uint32 item_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemId() {
@@ -530,7 +530,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int eCNLAOHFCKA_ ;
       /**
-       * <code>uint32 ECNLAOHFCKA = 7;</code>
+       * <code>uint32 ECNLAOHFCKA = 20002;</code>
        * @return The eCNLAOHFCKA.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
         return eCNLAOHFCKA_;
       }
       /**
-       * <code>uint32 ECNLAOHFCKA = 7;</code>
+       * <code>uint32 ECNLAOHFCKA = 20002;</code>
        * @param value The eCNLAOHFCKA to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 ECNLAOHFCKA = 7;</code>
+       * <code>uint32 ECNLAOHFCKA = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearECNLAOHFCKA() {
@@ -625,10 +625,10 @@ public final class IIOFHFIDENJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021IIOFHFIDENJ.proto\"H\n\013IIOFHFIDENJ\022\023\n\013DE" +
-      "MKCGALOEB\030\005 \001(\r\022\017\n\007item_id\030\n \001(\r\022\023\n\013ECNL" +
-      "AOHFCKA\030\007 \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\021IIOFHFIDENJ.proto\"N\n\013IIOFHFIDENJ\022\025\n\013DE" +
+      "MKCGALOEB\030\240\234\001 \001(\r\022\021\n\007item_id\030\241\234\001 \001(\r\022\025\n\013" +
+      "ECNLAOHFCKA\030\242\234\001 \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

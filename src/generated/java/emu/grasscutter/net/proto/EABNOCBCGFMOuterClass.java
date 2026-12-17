@@ -31,49 +31,49 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
      * @return Whether the fOHNJKCKKPC field is set.
      */
     boolean hasFOHNJKCKKPC();
     /**
-     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
      * @return The fOHNJKCKKPC.
      */
     emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC getFOHNJKCKKPC();
     /**
-     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
      */
     emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPCOrBuilder getFOHNJKCKKPCOrBuilder();
 
     /**
-     * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+     * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
      * @return Whether the eJGAEGAPEBA field is set.
      */
     boolean hasEJGAEGAPEBA();
     /**
-     * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+     * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
      * @return The eJGAEGAPEBA.
      */
     emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC getEJGAEGAPEBA();
     /**
-     * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+     * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
      */
     emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKCOrBuilder getEJGAEGAPEBAOrBuilder();
 
     /**
-     * <code>uint32 GEPHOFOGHJC = 10;</code>
+     * <code>uint32 GEPHOFOGHJC = 20002;</code>
      * @return The gEPHOFOGHJC.
      */
     int getGEPHOFOGHJC();
 
     /**
-     * <code>uint32 round = 14;</code>
+     * <code>uint32 round = 20003;</code>
      * @return The round.
      */
     int getRound();
 
     /**
-     * <code>uint32 PHDOCOKGBOF = 13;</code>
+     * <code>uint32 PHDOCOKGBOF = 20004;</code>
      * @return The pHDOCOKGBOF.
      */
     int getPHDOCOKGBOF();
@@ -121,10 +121,10 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int FOHNJKCKKPC_FIELD_NUMBER = 3;
+    public static final int FOHNJKCKKPC_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC fOHNJKCKKPC_;
     /**
-     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
      * @return Whether the fOHNJKCKKPC field is set.
      */
     @java.lang.Override
@@ -132,7 +132,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
      * @return The fOHNJKCKKPC.
      */
     @java.lang.Override
@@ -140,17 +140,17 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       return fOHNJKCKKPC_ == null ? emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC.getDefaultInstance() : fOHNJKCKKPC_;
     }
     /**
-     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+     * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPCOrBuilder getFOHNJKCKKPCOrBuilder() {
       return fOHNJKCKKPC_ == null ? emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC.getDefaultInstance() : fOHNJKCKKPC_;
     }
 
-    public static final int EJGAEGAPEBA_FIELD_NUMBER = 15;
+    public static final int EJGAEGAPEBA_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC eJGAEGAPEBA_;
     /**
-     * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+     * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
      * @return Whether the eJGAEGAPEBA field is set.
      */
     @java.lang.Override
@@ -158,7 +158,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+     * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
      * @return The eJGAEGAPEBA.
      */
     @java.lang.Override
@@ -166,17 +166,17 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       return eJGAEGAPEBA_ == null ? emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.getDefaultInstance() : eJGAEGAPEBA_;
     }
     /**
-     * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+     * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKCOrBuilder getEJGAEGAPEBAOrBuilder() {
       return eJGAEGAPEBA_ == null ? emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.getDefaultInstance() : eJGAEGAPEBA_;
     }
 
-    public static final int GEPHOFOGHJC_FIELD_NUMBER = 10;
+    public static final int GEPHOFOGHJC_FIELD_NUMBER = 20002;
     private int gEPHOFOGHJC_ = 0;
     /**
-     * <code>uint32 GEPHOFOGHJC = 10;</code>
+     * <code>uint32 GEPHOFOGHJC = 20002;</code>
      * @return The gEPHOFOGHJC.
      */
     @java.lang.Override
@@ -184,10 +184,10 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       return gEPHOFOGHJC_;
     }
 
-    public static final int ROUND_FIELD_NUMBER = 14;
+    public static final int ROUND_FIELD_NUMBER = 20003;
     private int round_ = 0;
     /**
-     * <code>uint32 round = 14;</code>
+     * <code>uint32 round = 20003;</code>
      * @return The round.
      */
     @java.lang.Override
@@ -195,10 +195,10 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       return round_;
     }
 
-    public static final int PHDOCOKGBOF_FIELD_NUMBER = 13;
+    public static final int PHDOCOKGBOF_FIELD_NUMBER = 20004;
     private int pHDOCOKGBOF_ = 0;
     /**
-     * <code>uint32 PHDOCOKGBOF = 13;</code>
+     * <code>uint32 PHDOCOKGBOF = 20004;</code>
      * @return The pHDOCOKGBOF.
      */
     @java.lang.Override
@@ -221,19 +221,19 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getFOHNJKCKKPC());
-      }
-      if (gEPHOFOGHJC_ != 0) {
-        output.writeUInt32(10, gEPHOFOGHJC_);
-      }
-      if (pHDOCOKGBOF_ != 0) {
-        output.writeUInt32(13, pHDOCOKGBOF_);
-      }
-      if (round_ != 0) {
-        output.writeUInt32(14, round_);
+        output.writeMessage(20000, getFOHNJKCKKPC());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(15, getEJGAEGAPEBA());
+        output.writeMessage(20001, getEJGAEGAPEBA());
+      }
+      if (gEPHOFOGHJC_ != 0) {
+        output.writeUInt32(20002, gEPHOFOGHJC_);
+      }
+      if (round_ != 0) {
+        output.writeUInt32(20003, round_);
+      }
+      if (pHDOCOKGBOF_ != 0) {
+        output.writeUInt32(20004, pHDOCOKGBOF_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -241,23 +241,23 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getFOHNJKCKKPC());
-      }
-      if (gEPHOFOGHJC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, gEPHOFOGHJC_);
-      }
-      if (pHDOCOKGBOF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, pHDOCOKGBOF_);
-      }
-      if (round_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, round_);
+          .computeMessageSize(20000, getFOHNJKCKKPC());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getEJGAEGAPEBA());
+          .computeMessageSize(20001, getEJGAEGAPEBA());
+      }
+      if (gEPHOFOGHJC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, gEPHOFOGHJC_);
+      }
+      if (round_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, round_);
+      }
+      if (pHDOCOKGBOF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, pHDOCOKGBOF_);
       }
       return size;
     }
@@ -584,35 +584,35 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 160002: {
                 input.readMessage(
                     internalGetFOHNJKCKKPCFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
-              case 80: {
-                gEPHOFOGHJC_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 80
-              case 104: {
-                pHDOCOKGBOF_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 104
-              case 112: {
-                round_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
-              case 122: {
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetEJGAEGAPEBAFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 122
+              } // case 160010
+              case 160016: {
+                gEPHOFOGHJC_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                round_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                pHDOCOKGBOF_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -634,14 +634,14 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC, emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC.Builder, emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPCOrBuilder> fOHNJKCKKPCBuilder_;
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        * @return Whether the fOHNJKCKKPC field is set.
        */
       public boolean hasFOHNJKCKKPC() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        * @return The fOHNJKCKKPC.
        */
       public emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC getFOHNJKCKKPC() {
@@ -652,7 +652,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        */
       public Builder setFOHNJKCKKPC(emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC value) {
         if (fOHNJKCKKPCBuilder_ == null) {
@@ -666,7 +666,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        */
       public Builder setFOHNJKCKKPC(
           emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC.Builder builderForValue) {
@@ -680,7 +680,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        */
       public Builder mergeFOHNJKCKKPC(emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC value) {
         if (fOHNJKCKKPCBuilder_ == null) {
@@ -701,7 +701,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        */
       public Builder clearFOHNJKCKKPC() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -714,7 +714,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        */
       public emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC.Builder getFOHNJKCKKPCBuilder() {
         bitField0_ |= 0x00000001;
@@ -722,7 +722,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetFOHNJKCKKPCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        */
       public emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPCOrBuilder getFOHNJKCKKPCOrBuilder() {
         if (fOHNJKCKKPCBuilder_ != null) {
@@ -733,7 +733,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 3;</code>
+       * <code>.EEEPOOPKBPC FOHNJKCKKPC = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC, emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPC.Builder, emu.grasscutter.net.proto.EEEPOOPKBPCOuterClass.EEEPOOPKBPCOrBuilder> 
@@ -753,14 +753,14 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC, emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.Builder, emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKCOrBuilder> eJGAEGAPEBABuilder_;
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        * @return Whether the eJGAEGAPEBA field is set.
        */
       public boolean hasEJGAEGAPEBA() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        * @return The eJGAEGAPEBA.
        */
       public emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC getEJGAEGAPEBA() {
@@ -771,7 +771,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        */
       public Builder setEJGAEGAPEBA(emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC value) {
         if (eJGAEGAPEBABuilder_ == null) {
@@ -785,7 +785,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        */
       public Builder setEJGAEGAPEBA(
           emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.Builder builderForValue) {
@@ -799,7 +799,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        */
       public Builder mergeEJGAEGAPEBA(emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC value) {
         if (eJGAEGAPEBABuilder_ == null) {
@@ -820,7 +820,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        */
       public Builder clearEJGAEGAPEBA() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -833,7 +833,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        */
       public emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.Builder getEJGAEGAPEBABuilder() {
         bitField0_ |= 0x00000002;
@@ -841,7 +841,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetEJGAEGAPEBAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        */
       public emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKCOrBuilder getEJGAEGAPEBAOrBuilder() {
         if (eJGAEGAPEBABuilder_ != null) {
@@ -852,7 +852,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.AFCJANIEJKC EJGAEGAPEBA = 15;</code>
+       * <code>.AFCJANIEJKC EJGAEGAPEBA = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC, emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.Builder, emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKCOrBuilder> 
@@ -870,7 +870,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int gEPHOFOGHJC_ ;
       /**
-       * <code>uint32 GEPHOFOGHJC = 10;</code>
+       * <code>uint32 GEPHOFOGHJC = 20002;</code>
        * @return The gEPHOFOGHJC.
        */
       @java.lang.Override
@@ -878,7 +878,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return gEPHOFOGHJC_;
       }
       /**
-       * <code>uint32 GEPHOFOGHJC = 10;</code>
+       * <code>uint32 GEPHOFOGHJC = 20002;</code>
        * @param value The gEPHOFOGHJC to set.
        * @return This builder for chaining.
        */
@@ -890,7 +890,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 GEPHOFOGHJC = 10;</code>
+       * <code>uint32 GEPHOFOGHJC = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearGEPHOFOGHJC() {
@@ -902,7 +902,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int round_ ;
       /**
-       * <code>uint32 round = 14;</code>
+       * <code>uint32 round = 20003;</code>
        * @return The round.
        */
       @java.lang.Override
@@ -910,7 +910,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return round_;
       }
       /**
-       * <code>uint32 round = 14;</code>
+       * <code>uint32 round = 20003;</code>
        * @param value The round to set.
        * @return This builder for chaining.
        */
@@ -922,7 +922,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 round = 14;</code>
+       * <code>uint32 round = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearRound() {
@@ -934,7 +934,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pHDOCOKGBOF_ ;
       /**
-       * <code>uint32 PHDOCOKGBOF = 13;</code>
+       * <code>uint32 PHDOCOKGBOF = 20004;</code>
        * @return The pHDOCOKGBOF.
        */
       @java.lang.Override
@@ -942,7 +942,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return pHDOCOKGBOF_;
       }
       /**
-       * <code>uint32 PHDOCOKGBOF = 13;</code>
+       * <code>uint32 PHDOCOKGBOF = 20004;</code>
        * @param value The pHDOCOKGBOF to set.
        * @return This builder for chaining.
        */
@@ -954,7 +954,7 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PHDOCOKGBOF = 13;</code>
+       * <code>uint32 PHDOCOKGBOF = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearPHDOCOKGBOF() {
@@ -1030,11 +1030,12 @@ public final class EABNOCBCGFMOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021EABNOCBCGFM.proto\032\021AFCJANIEJKC.proto\032\021" +
-      "EEEPOOPKBPC.proto\"\214\001\n\013EABNOCBCGFM\022!\n\013FOH" +
-      "NJKCKKPC\030\003 \001(\0132\014.EEEPOOPKBPC\022!\n\013EJGAEGAP" +
-      "EBA\030\017 \001(\0132\014.AFCJANIEJKC\022\023\n\013GEPHOFOGHJC\030\n" +
-      " \001(\r\022\r\n\005round\030\016 \001(\r\022\023\n\013PHDOCOKGBOF\030\r \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "EEEPOOPKBPC.proto\"\226\001\n\013EABNOCBCGFM\022#\n\013FOH" +
+      "NJKCKKPC\030\240\234\001 \001(\0132\014.EEEPOOPKBPC\022#\n\013EJGAEG" +
+      "APEBA\030\241\234\001 \001(\0132\014.AFCJANIEJKC\022\025\n\013GEPHOFOGH" +
+      "JC\030\242\234\001 \001(\r\022\017\n\005round\030\243\234\001 \001(\r\022\025\n\013PHDOCOKGB" +
+      "OF\030\244\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

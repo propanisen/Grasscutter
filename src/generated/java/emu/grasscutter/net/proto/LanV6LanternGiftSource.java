@@ -31,44 +31,44 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>fixed32 BNBMJMEHPLJ = 7;</code>
+     * <code>fixed32 BNBMJMEHPLJ = 14;</code>
      * @return The bNBMJMEHPLJ.
      */
     int getBNBMJMEHPLJ();
 
     /**
-     * <code>fixed32 timestamp = 9;</code>
+     * <code>fixed32 timestamp = 15;</code>
      * @return The timestamp.
      */
     int getTimestamp();
 
     /**
-     * <code>.EDLMACJNHGP player = 550;</code>
+     * <code>.EDLMACJNHGP player = 1741;</code>
      * @return Whether the player field is set.
      */
     boolean hasPlayer();
     /**
-     * <code>.EDLMACJNHGP player = 550;</code>
+     * <code>.EDLMACJNHGP player = 1741;</code>
      * @return The player.
      */
     emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP getPlayer();
     /**
-     * <code>.EDLMACJNHGP player = 550;</code>
+     * <code>.EDLMACJNHGP player = 1741;</code>
      */
     emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGPOrBuilder getPlayerOrBuilder();
 
     /**
-     * <code>.FIEHCAPFKFI npc = 173;</code>
+     * <code>.FIEHCAPFKFI npc = 1271;</code>
      * @return Whether the npc field is set.
      */
     boolean hasNpc();
     /**
-     * <code>.FIEHCAPFKFI npc = 173;</code>
+     * <code>.FIEHCAPFKFI npc = 1271;</code>
      * @return The npc.
      */
     emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI getNpc();
     /**
-     * <code>.FIEHCAPFKFI npc = 173;</code>
+     * <code>.FIEHCAPFKFI npc = 1271;</code>
      */
     emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFIOrBuilder getNpcOrBuilder();
 
@@ -122,8 +122,8 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      PLAYER(550),
-      NPC(173),
+      PLAYER(1741),
+      NPC(1271),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -141,8 +141,8 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 550: return PLAYER;
-          case 173: return NPC;
+          case 1741: return PLAYER;
+          case 1271: return NPC;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -158,10 +158,10 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
           detailCase_);
     }
 
-    public static final int BNBMJMEHPLJ_FIELD_NUMBER = 7;
+    public static final int BNBMJMEHPLJ_FIELD_NUMBER = 14;
     private int bNBMJMEHPLJ_ = 0;
     /**
-     * <code>fixed32 BNBMJMEHPLJ = 7;</code>
+     * <code>fixed32 BNBMJMEHPLJ = 14;</code>
      * @return The bNBMJMEHPLJ.
      */
     @java.lang.Override
@@ -169,10 +169,10 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       return bNBMJMEHPLJ_;
     }
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 9;
+    public static final int TIMESTAMP_FIELD_NUMBER = 15;
     private int timestamp_ = 0;
     /**
-     * <code>fixed32 timestamp = 9;</code>
+     * <code>fixed32 timestamp = 15;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -180,63 +180,63 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       return timestamp_;
     }
 
-    public static final int PLAYER_FIELD_NUMBER = 550;
+    public static final int PLAYER_FIELD_NUMBER = 1741;
     /**
-     * <code>.EDLMACJNHGP player = 550;</code>
+     * <code>.EDLMACJNHGP player = 1741;</code>
      * @return Whether the player field is set.
      */
     @java.lang.Override
     public boolean hasPlayer() {
-      return detailCase_ == 550;
+      return detailCase_ == 1741;
     }
     /**
-     * <code>.EDLMACJNHGP player = 550;</code>
+     * <code>.EDLMACJNHGP player = 1741;</code>
      * @return The player.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP getPlayer() {
-      if (detailCase_ == 550) {
+      if (detailCase_ == 1741) {
          return (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_;
       }
       return emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.getDefaultInstance();
     }
     /**
-     * <code>.EDLMACJNHGP player = 550;</code>
+     * <code>.EDLMACJNHGP player = 1741;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGPOrBuilder getPlayerOrBuilder() {
-      if (detailCase_ == 550) {
+      if (detailCase_ == 1741) {
          return (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_;
       }
       return emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.getDefaultInstance();
     }
 
-    public static final int NPC_FIELD_NUMBER = 173;
+    public static final int NPC_FIELD_NUMBER = 1271;
     /**
-     * <code>.FIEHCAPFKFI npc = 173;</code>
+     * <code>.FIEHCAPFKFI npc = 1271;</code>
      * @return Whether the npc field is set.
      */
     @java.lang.Override
     public boolean hasNpc() {
-      return detailCase_ == 173;
+      return detailCase_ == 1271;
     }
     /**
-     * <code>.FIEHCAPFKFI npc = 173;</code>
+     * <code>.FIEHCAPFKFI npc = 1271;</code>
      * @return The npc.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI getNpc() {
-      if (detailCase_ == 173) {
+      if (detailCase_ == 1271) {
          return (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_;
       }
       return emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.getDefaultInstance();
     }
     /**
-     * <code>.FIEHCAPFKFI npc = 173;</code>
+     * <code>.FIEHCAPFKFI npc = 1271;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFIOrBuilder getNpcOrBuilder() {
-      if (detailCase_ == 173) {
+      if (detailCase_ == 1271) {
          return (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_;
       }
       return emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.getDefaultInstance();
@@ -257,16 +257,16 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (bNBMJMEHPLJ_ != 0) {
-        output.writeFixed32(7, bNBMJMEHPLJ_);
+        output.writeFixed32(14, bNBMJMEHPLJ_);
       }
       if (timestamp_ != 0) {
-        output.writeFixed32(9, timestamp_);
+        output.writeFixed32(15, timestamp_);
       }
-      if (detailCase_ == 173) {
-        output.writeMessage(173, (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_);
+      if (detailCase_ == 1271) {
+        output.writeMessage(1271, (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_);
       }
-      if (detailCase_ == 550) {
-        output.writeMessage(550, (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_);
+      if (detailCase_ == 1741) {
+        output.writeMessage(1741, (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -274,19 +274,19 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       int size = 0;
       if (bNBMJMEHPLJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(7, bNBMJMEHPLJ_);
+          .computeFixed32Size(14, bNBMJMEHPLJ_);
       }
       if (timestamp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(9, timestamp_);
+          .computeFixed32Size(15, timestamp_);
       }
-      if (detailCase_ == 173) {
+      if (detailCase_ == 1271) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(173, (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_);
+          .computeMessageSize(1271, (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_);
       }
-      if (detailCase_ == 550) {
+      if (detailCase_ == 1741) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(550, (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_);
+          .computeMessageSize(1741, (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_);
       }
       return size;
     }
@@ -318,11 +318,11 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
           != other.getTimestamp()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 550:
+        case 1741:
           if (!getPlayer()
               .equals(other.getPlayer())) return false;
           break;
-        case 173:
+        case 1271:
           if (!getNpc()
               .equals(other.getNpc())) return false;
           break;
@@ -345,11 +345,11 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       hash = (37 * hash) + TIMESTAMP_FIELD_NUMBER;
       hash = (53 * hash) + getTimestamp();
       switch (detailCase_) {
-        case 550:
+        case 1741:
           hash = (37 * hash) + PLAYER_FIELD_NUMBER;
           hash = (53 * hash) + getPlayer().hashCode();
           break;
-        case 173:
+        case 1271:
           hash = (37 * hash) + NPC_FIELD_NUMBER;
           hash = (53 * hash) + getNpc().hashCode();
           break;
@@ -542,11 +542,11 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       private void buildPartialOneofs(emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 550 &&
+        if (detailCase_ == 1741 &&
             playerBuilder_ != null) {
           result.detail_ = playerBuilder_.build();
         }
-        if (detailCase_ == 173 &&
+        if (detailCase_ == 1271 &&
             npcBuilder_ != null) {
           result.detail_ = npcBuilder_.build();
         }
@@ -607,30 +607,30 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 61: {
+              case 117: {
                 bNBMJMEHPLJ_ = input.readFixed32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 61
-              case 77: {
+              } // case 117
+              case 125: {
                 timestamp_ = input.readFixed32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 77
-              case 1386: {
+              } // case 125
+              case 10170: {
                 input.readMessage(
                     internalGetNpcFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 173;
+                detailCase_ = 1271;
                 break;
-              } // case 1386
-              case 4402: {
+              } // case 10170
+              case 13930: {
                 input.readMessage(
                     internalGetPlayerFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 550;
+                detailCase_ = 1741;
                 break;
-              } // case 4402
+              } // case 13930
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -665,7 +665,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
 
       private int bNBMJMEHPLJ_ ;
       /**
-       * <code>fixed32 BNBMJMEHPLJ = 7;</code>
+       * <code>fixed32 BNBMJMEHPLJ = 14;</code>
        * @return The bNBMJMEHPLJ.
        */
       @java.lang.Override
@@ -673,7 +673,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return bNBMJMEHPLJ_;
       }
       /**
-       * <code>fixed32 BNBMJMEHPLJ = 7;</code>
+       * <code>fixed32 BNBMJMEHPLJ = 14;</code>
        * @param value The bNBMJMEHPLJ to set.
        * @return This builder for chaining.
        */
@@ -685,7 +685,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>fixed32 BNBMJMEHPLJ = 7;</code>
+       * <code>fixed32 BNBMJMEHPLJ = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearBNBMJMEHPLJ() {
@@ -697,7 +697,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
 
       private int timestamp_ ;
       /**
-       * <code>fixed32 timestamp = 9;</code>
+       * <code>fixed32 timestamp = 15;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -705,7 +705,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return timestamp_;
       }
       /**
-       * <code>fixed32 timestamp = 9;</code>
+       * <code>fixed32 timestamp = 15;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -717,7 +717,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>fixed32 timestamp = 9;</code>
+       * <code>fixed32 timestamp = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -730,33 +730,33 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP, emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.Builder, emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGPOrBuilder> playerBuilder_;
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        * @return Whether the player field is set.
        */
       @java.lang.Override
       public boolean hasPlayer() {
-        return detailCase_ == 550;
+        return detailCase_ == 1741;
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        * @return The player.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP getPlayer() {
         if (playerBuilder_ == null) {
-          if (detailCase_ == 550) {
+          if (detailCase_ == 1741) {
             return (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_;
           }
           return emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.getDefaultInstance();
         } else {
-          if (detailCase_ == 550) {
+          if (detailCase_ == 1741) {
             return playerBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.getDefaultInstance();
         }
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        */
       public Builder setPlayer(emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP value) {
         if (playerBuilder_ == null) {
@@ -766,11 +766,11 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         } else {
           playerBuilder_.setMessage(value);
         }
-        detailCase_ = 550;
+        detailCase_ = 1741;
         return this;
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        */
       public Builder setPlayer(
           emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.Builder builderForValue) {
@@ -780,15 +780,15 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         } else {
           playerBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 550;
+        detailCase_ = 1741;
         return this;
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        */
       public Builder mergePlayer(emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP value) {
         if (playerBuilder_ == null) {
-          if (detailCase_ == 550 &&
+          if (detailCase_ == 1741 &&
               detail_ != emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.newBuilder((emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_)
                 .mergeFrom(value).buildPartial();
@@ -797,27 +797,27 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
           }
           onChanged();
         } else {
-          if (detailCase_ == 550) {
+          if (detailCase_ == 1741) {
             playerBuilder_.mergeFrom(value);
           } else {
             playerBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 550;
+        detailCase_ = 1741;
         return this;
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        */
       public Builder clearPlayer() {
         if (playerBuilder_ == null) {
-          if (detailCase_ == 550) {
+          if (detailCase_ == 1741) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 550) {
+          if (detailCase_ == 1741) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -826,33 +826,33 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        */
       public emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.Builder getPlayerBuilder() {
         return internalGetPlayerFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGPOrBuilder getPlayerOrBuilder() {
-        if ((detailCase_ == 550) && (playerBuilder_ != null)) {
+        if ((detailCase_ == 1741) && (playerBuilder_ != null)) {
           return playerBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 550) {
+          if (detailCase_ == 1741) {
             return (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_;
           }
           return emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.getDefaultInstance();
         }
       }
       /**
-       * <code>.EDLMACJNHGP player = 550;</code>
+       * <code>.EDLMACJNHGP player = 1741;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP, emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.Builder, emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGPOrBuilder> 
           internalGetPlayerFieldBuilder() {
         if (playerBuilder_ == null) {
-          if (!(detailCase_ == 550)) {
+          if (!(detailCase_ == 1741)) {
             detail_ = emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP.getDefaultInstance();
           }
           playerBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -862,7 +862,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 550;
+        detailCase_ = 1741;
         onChanged();
         return playerBuilder_;
       }
@@ -870,33 +870,33 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI, emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.Builder, emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFIOrBuilder> npcBuilder_;
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        * @return Whether the npc field is set.
        */
       @java.lang.Override
       public boolean hasNpc() {
-        return detailCase_ == 173;
+        return detailCase_ == 1271;
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        * @return The npc.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI getNpc() {
         if (npcBuilder_ == null) {
-          if (detailCase_ == 173) {
+          if (detailCase_ == 1271) {
             return (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_;
           }
           return emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.getDefaultInstance();
         } else {
-          if (detailCase_ == 173) {
+          if (detailCase_ == 1271) {
             return npcBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.getDefaultInstance();
         }
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        */
       public Builder setNpc(emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI value) {
         if (npcBuilder_ == null) {
@@ -906,11 +906,11 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         } else {
           npcBuilder_.setMessage(value);
         }
-        detailCase_ = 173;
+        detailCase_ = 1271;
         return this;
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        */
       public Builder setNpc(
           emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.Builder builderForValue) {
@@ -920,15 +920,15 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         } else {
           npcBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 173;
+        detailCase_ = 1271;
         return this;
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        */
       public Builder mergeNpc(emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI value) {
         if (npcBuilder_ == null) {
-          if (detailCase_ == 173 &&
+          if (detailCase_ == 1271 &&
               detail_ != emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.newBuilder((emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_)
                 .mergeFrom(value).buildPartial();
@@ -937,27 +937,27 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
           }
           onChanged();
         } else {
-          if (detailCase_ == 173) {
+          if (detailCase_ == 1271) {
             npcBuilder_.mergeFrom(value);
           } else {
             npcBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 173;
+        detailCase_ = 1271;
         return this;
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        */
       public Builder clearNpc() {
         if (npcBuilder_ == null) {
-          if (detailCase_ == 173) {
+          if (detailCase_ == 1271) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 173) {
+          if (detailCase_ == 1271) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -966,33 +966,33 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        */
       public emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.Builder getNpcBuilder() {
         return internalGetNpcFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFIOrBuilder getNpcOrBuilder() {
-        if ((detailCase_ == 173) && (npcBuilder_ != null)) {
+        if ((detailCase_ == 1271) && (npcBuilder_ != null)) {
           return npcBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 173) {
+          if (detailCase_ == 1271) {
             return (emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI) detail_;
           }
           return emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.getDefaultInstance();
         }
       }
       /**
-       * <code>.FIEHCAPFKFI npc = 173;</code>
+       * <code>.FIEHCAPFKFI npc = 1271;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI, emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.Builder, emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFIOrBuilder> 
           internalGetNpcFieldBuilder() {
         if (npcBuilder_ == null) {
-          if (!(detailCase_ == 173)) {
+          if (!(detailCase_ == 1271)) {
             detail_ = emu.grasscutter.net.proto.FIEHCAPFKFIOuterClass.FIEHCAPFKFI.getDefaultInstance();
           }
           npcBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1002,7 +1002,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 173;
+        detailCase_ = 1271;
         onChanged();
         return npcBuilder_;
       }
@@ -1074,9 +1074,9 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_LanV6LanternGiftSource.proto\032\021EDLMACJ" +
       "NHGP.proto\032\021FIEHCAPFKFI.proto\"\212\001\n\027_LanV6" +
-      "LanternGiftSource\022\023\n\013BNBMJMEHPLJ\030\007 \001(\007\022\021" +
-      "\n\ttimestamp\030\t \001(\007\022\037\n\006player\030\246\004 \001(\0132\014.EDL" +
-      "MACJNHGPH\000\022\034\n\003npc\030\255\001 \001(\0132\014.FIEHCAPFKFIH\000" +
+      "LanternGiftSource\022\023\n\013BNBMJMEHPLJ\030\016 \001(\007\022\021" +
+      "\n\ttimestamp\030\017 \001(\007\022\037\n\006player\030\315\r \001(\0132\014.EDL" +
+      "MACJNHGPH\000\022\034\n\003npc\030\367\t \001(\0132\014.FIEHCAPFKFIH\000" +
       "B\010\n\006detailB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };

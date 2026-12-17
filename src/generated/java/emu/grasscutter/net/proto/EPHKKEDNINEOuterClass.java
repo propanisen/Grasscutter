@@ -31,13 +31,13 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _chess_level_up_id = 10;</code>
+     * <code>uint32 _chess_level_up_id = 20000;</code>
      * @return The chessLevelUpId.
      */
     int getChessLevelUpId();
 
     /**
-     * <code>uint32 _auto_chess_chess_id = 4;</code>
+     * <code>uint32 _auto_chess_chess_id = 20001;</code>
      * @return The autoChessChessId.
      */
     int getAutoChessChessId();
@@ -84,10 +84,10 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.class, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder.class);
     }
 
-    public static final int _CHESS_LEVEL_UP_ID_FIELD_NUMBER = 10;
+    public static final int _CHESS_LEVEL_UP_ID_FIELD_NUMBER = 20000;
     private int ChessLevelUpId_ = 0;
     /**
-     * <code>uint32 _chess_level_up_id = 10;</code>
+     * <code>uint32 _chess_level_up_id = 20000;</code>
      * @return The chessLevelUpId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
       return ChessLevelUpId_;
     }
 
-    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 4;
+    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 20001;
     private int AutoChessChessId_ = 0;
     /**
-     * <code>uint32 _auto_chess_chess_id = 4;</code>
+     * <code>uint32 _auto_chess_chess_id = 20001;</code>
      * @return The autoChessChessId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (AutoChessChessId_ != 0) {
-        output.writeUInt32(4, AutoChessChessId_);
-      }
       if (ChessLevelUpId_ != 0) {
-        output.writeUInt32(10, ChessLevelUpId_);
+        output.writeUInt32(20000, ChessLevelUpId_);
+      }
+      if (AutoChessChessId_ != 0) {
+        output.writeUInt32(20001, AutoChessChessId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (AutoChessChessId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, AutoChessChessId_);
-      }
       if (ChessLevelUpId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, ChessLevelUpId_);
+          .computeUInt32Size(20000, ChessLevelUpId_);
+      }
+      if (AutoChessChessId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, AutoChessChessId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
-                AutoChessChessId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 80: {
+              case 160000: {
                 ChessLevelUpId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 160000
+              case 160008: {
+                AutoChessChessId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ChessLevelUpId_ ;
       /**
-       * <code>uint32 _chess_level_up_id = 10;</code>
+       * <code>uint32 _chess_level_up_id = 20000;</code>
        * @return The chessLevelUpId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
         return ChessLevelUpId_;
       }
       /**
-       * <code>uint32 _chess_level_up_id = 10;</code>
+       * <code>uint32 _chess_level_up_id = 20000;</code>
        * @param value The chessLevelUpId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _chess_level_up_id = 10;</code>
+       * <code>uint32 _chess_level_up_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearChessLevelUpId() {
@@ -458,7 +458,7 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int AutoChessChessId_ ;
       /**
-       * <code>uint32 _auto_chess_chess_id = 4;</code>
+       * <code>uint32 _auto_chess_chess_id = 20001;</code>
        * @return The autoChessChessId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
         return AutoChessChessId_;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 4;</code>
+       * <code>uint32 _auto_chess_chess_id = 20001;</code>
        * @param value The autoChessChessId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 4;</code>
+       * <code>uint32 _auto_chess_chess_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearAutoChessChessId() {
@@ -553,10 +553,10 @@ public final class EPHKKEDNINEOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021EPHKKEDNINE.proto\"G\n\013EPHKKEDNINE\022\032\n\022_c" +
-      "hess_level_up_id\030\n \001(\r\022\034\n\024_auto_chess_ch" +
-      "ess_id\030\004 \001(\rB\033\n\031emu.grasscutter.net.prot" +
-      "ob\006proto3"
+      "\n\021EPHKKEDNINE.proto\"K\n\013EPHKKEDNINE\022\034\n\022_c" +
+      "hess_level_up_id\030\240\234\001 \001(\r\022\036\n\024_auto_chess_" +
+      "chess_id\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

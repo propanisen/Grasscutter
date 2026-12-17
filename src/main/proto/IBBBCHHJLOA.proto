@@ -20,24 +20,24 @@ import "_MonsterSteer.proto";
 import "_SpecialStateDoSkill.proto";
 
 message IBBBCHHJLOA {
-  bool OJPHIPCONHJ = 2;
-  int32 AKHGCHLPBOE = 1;
+  bool OJPHIPCONHJ = 20000;
+  int32 AKHGCHLPBOE = 20001;
   oneof detail {
-    NCKAKJEKMGN attach_effect = 11;
-    LAHCJMJCHCO avatar_levitate = 12;
-    KELLGDNEKPD avatar_steer_by_camera = 13;
-    _CancelInterval cancel_interval = 14;
-    _CanDoSkill can_do_skill = 15;
-    _BranchJump branch_jump = 16;
-    _ComboJump combo_jump = 17;
-    _AvatarEnterFocus avatar_enter_focus = 18;
-    AGFPHAHBDCG aim_ui = 19;
-    _AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20;
-    _MonsterSteer monster_steer = 21;
-    _AirBranchJump air_branch_jump = 22;
-    _SpecialStateDoSkill special_state_do_skill = 23;
-    HOBFDAJFJLP modify_cast_speed_ratio = 24;
-    MLNJNMGHEIN ability_drag_force = 25;
-    MCMHHFNNGOC pre_targeting = 26;
+    NCKAKJEKMGN attach_effect = 20002;
+    LAHCJMJCHCO avatar_levitate = 20003;
+    KELLGDNEKPD avatar_steer_by_camera = 20004;
+    _CancelInterval cancel_interval = 20005;
+    _CanDoSkill can_do_skill = 20006;
+    _BranchJump branch_jump = 20007;
+    _ComboJump combo_jump = 20008;
+    _AvatarEnterFocus avatar_enter_focus = 20009;
+    AGFPHAHBDCG aim_ui = 20010;
+    _AttachShootHelperBydeffect attach_shoot_helper_bydeffect = 20011;
+    _MonsterSteer monster_steer = 20012;
+    _AirBranchJump air_branch_jump = 20013;
+    _SpecialStateDoSkill special_state_do_skill = 20014;
+    HOBFDAJFJLP modify_cast_speed_ratio = 20015;
+    MLNJNMGHEIN ability_drag_force = 20016;
+    MCMHHFNNGOC pre_targeting = 20017;
   }
 }

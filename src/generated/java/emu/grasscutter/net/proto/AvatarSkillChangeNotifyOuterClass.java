@@ -31,37 +31,37 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 13;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 skill_depot_id = 9;</code>
+     * <code>uint32 skill_depot_id = 12;</code>
      * @return The skillDepotId.
      */
     int getSkillDepotId();
 
     /**
-     * <code>uint64 avatar_guid = 8;</code>
+     * <code>uint64 avatar_guid = 9;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 cur_level = 1;</code>
+     * <code>uint32 cur_level = 3;</code>
      * @return The curLevel.
      */
     int getCurLevel();
 
     /**
-     * <code>uint32 old_level = 3;</code>
+     * <code>uint32 old_level = 11;</code>
      * @return The oldLevel.
      */
     int getOldLevel();
 
     /**
-     * <code>uint32 avatar_skill_id = 11;</code>
+     * <code>uint32 avatar_skill_id = 14;</code>
      * @return The avatarSkillId.
      */
     int getAvatarSkillId();
@@ -108,10 +108,10 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.AvatarSkillChangeNotifyOuterClass.AvatarSkillChangeNotify.class, emu.grasscutter.net.proto.AvatarSkillChangeNotifyOuterClass.AvatarSkillChangeNotify.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 13;
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 13;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -119,10 +119,10 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
       return entityId_;
     }
 
-    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 9;
+    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 12;
     private int skillDepotId_ = 0;
     /**
-     * <code>uint32 skill_depot_id = 9;</code>
+     * <code>uint32 skill_depot_id = 12;</code>
      * @return The skillDepotId.
      */
     @java.lang.Override
@@ -130,10 +130,10 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
       return skillDepotId_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 8;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 9;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 8;</code>
+     * <code>uint64 avatar_guid = 9;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -141,10 +141,10 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
       return avatarGuid_;
     }
 
-    public static final int CUR_LEVEL_FIELD_NUMBER = 1;
+    public static final int CUR_LEVEL_FIELD_NUMBER = 3;
     private int curLevel_ = 0;
     /**
-     * <code>uint32 cur_level = 1;</code>
+     * <code>uint32 cur_level = 3;</code>
      * @return The curLevel.
      */
     @java.lang.Override
@@ -152,10 +152,10 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
       return curLevel_;
     }
 
-    public static final int OLD_LEVEL_FIELD_NUMBER = 3;
+    public static final int OLD_LEVEL_FIELD_NUMBER = 11;
     private int oldLevel_ = 0;
     /**
-     * <code>uint32 old_level = 3;</code>
+     * <code>uint32 old_level = 11;</code>
      * @return The oldLevel.
      */
     @java.lang.Override
@@ -163,10 +163,10 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
       return oldLevel_;
     }
 
-    public static final int AVATAR_SKILL_ID_FIELD_NUMBER = 11;
+    public static final int AVATAR_SKILL_ID_FIELD_NUMBER = 14;
     private int avatarSkillId_ = 0;
     /**
-     * <code>uint32 avatar_skill_id = 11;</code>
+     * <code>uint32 avatar_skill_id = 14;</code>
      * @return The avatarSkillId.
      */
     @java.lang.Override
@@ -189,22 +189,22 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (curLevel_ != 0) {
-        output.writeUInt32(1, curLevel_);
-      }
-      if (oldLevel_ != 0) {
-        output.writeUInt32(3, oldLevel_);
+        output.writeUInt32(3, curLevel_);
       }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(8, avatarGuid_);
-      }
-      if (skillDepotId_ != 0) {
-        output.writeUInt32(9, skillDepotId_);
-      }
-      if (avatarSkillId_ != 0) {
-        output.writeUInt32(11, avatarSkillId_);
+        output.writeUInt64(9, avatarGuid_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(13, entityId_);
+        output.writeUInt32(10, entityId_);
+      }
+      if (oldLevel_ != 0) {
+        output.writeUInt32(11, oldLevel_);
+      }
+      if (skillDepotId_ != 0) {
+        output.writeUInt32(12, skillDepotId_);
+      }
+      if (avatarSkillId_ != 0) {
+        output.writeUInt32(14, avatarSkillId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -212,27 +212,27 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
       int size = 0;
       if (curLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, curLevel_);
-      }
-      if (oldLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, oldLevel_);
+          .computeUInt32Size(3, curLevel_);
       }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(8, avatarGuid_);
-      }
-      if (skillDepotId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, skillDepotId_);
-      }
-      if (avatarSkillId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, avatarSkillId_);
+          .computeUInt64Size(9, avatarGuid_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, entityId_);
+          .computeUInt32Size(10, entityId_);
+      }
+      if (oldLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, oldLevel_);
+      }
+      if (skillDepotId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, skillDepotId_);
+      }
+      if (avatarSkillId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, avatarSkillId_);
       }
       return size;
     }
@@ -538,36 +538,36 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 24: {
                 curLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 8
-              case 24: {
-                oldLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
               } // case 24
-              case 64: {
+              case 72: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
-              case 72: {
-                skillDepotId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
               } // case 72
-              case 88: {
-                avatarSkillId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 88
-              case 104: {
+              case 80: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 80
+              case 88: {
+                oldLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 88
+              case 96: {
+                skillDepotId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
+              case 112: {
+                avatarSkillId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -587,7 +587,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 13;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -595,7 +595,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 13;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -607,7 +607,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 entity_id = 13;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -619,7 +619,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
 
       private int skillDepotId_ ;
       /**
-       * <code>uint32 skill_depot_id = 9;</code>
+       * <code>uint32 skill_depot_id = 12;</code>
        * @return The skillDepotId.
        */
       @java.lang.Override
@@ -627,7 +627,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return skillDepotId_;
       }
       /**
-       * <code>uint32 skill_depot_id = 9;</code>
+       * <code>uint32 skill_depot_id = 12;</code>
        * @param value The skillDepotId to set.
        * @return This builder for chaining.
        */
@@ -639,7 +639,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 skill_depot_id = 9;</code>
+       * <code>uint32 skill_depot_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearSkillDepotId() {
@@ -651,7 +651,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 8;</code>
+       * <code>uint64 avatar_guid = 9;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -659,7 +659,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 8;</code>
+       * <code>uint64 avatar_guid = 9;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -671,7 +671,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 8;</code>
+       * <code>uint64 avatar_guid = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -683,7 +683,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
 
       private int curLevel_ ;
       /**
-       * <code>uint32 cur_level = 1;</code>
+       * <code>uint32 cur_level = 3;</code>
        * @return The curLevel.
        */
       @java.lang.Override
@@ -691,7 +691,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return curLevel_;
       }
       /**
-       * <code>uint32 cur_level = 1;</code>
+       * <code>uint32 cur_level = 3;</code>
        * @param value The curLevel to set.
        * @return This builder for chaining.
        */
@@ -703,7 +703,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 cur_level = 1;</code>
+       * <code>uint32 cur_level = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurLevel() {
@@ -715,7 +715,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
 
       private int oldLevel_ ;
       /**
-       * <code>uint32 old_level = 3;</code>
+       * <code>uint32 old_level = 11;</code>
        * @return The oldLevel.
        */
       @java.lang.Override
@@ -723,7 +723,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return oldLevel_;
       }
       /**
-       * <code>uint32 old_level = 3;</code>
+       * <code>uint32 old_level = 11;</code>
        * @param value The oldLevel to set.
        * @return This builder for chaining.
        */
@@ -735,7 +735,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 old_level = 3;</code>
+       * <code>uint32 old_level = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldLevel() {
@@ -747,7 +747,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
 
       private int avatarSkillId_ ;
       /**
-       * <code>uint32 avatar_skill_id = 11;</code>
+       * <code>uint32 avatar_skill_id = 14;</code>
        * @return The avatarSkillId.
        */
       @java.lang.Override
@@ -755,7 +755,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return avatarSkillId_;
       }
       /**
-       * <code>uint32 avatar_skill_id = 11;</code>
+       * <code>uint32 avatar_skill_id = 14;</code>
        * @param value The avatarSkillId to set.
        * @return This builder for chaining.
        */
@@ -767,7 +767,7 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 avatar_skill_id = 11;</code>
+       * <code>uint32 avatar_skill_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarSkillId() {
@@ -843,10 +843,10 @@ public final class AvatarSkillChangeNotifyOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035AvatarSkillChangeNotify.proto\"\230\001\n\027Avat" +
-      "arSkillChangeNotify\022\021\n\tentity_id\030\r \001(\r\022\026" +
-      "\n\016skill_depot_id\030\t \001(\r\022\023\n\013avatar_guid\030\010 " +
-      "\001(\004\022\021\n\tcur_level\030\001 \001(\r\022\021\n\told_level\030\003 \001(" +
-      "\r\022\027\n\017avatar_skill_id\030\013 \001(\rB\033\n\031emu.grassc" +
+      "arSkillChangeNotify\022\021\n\tentity_id\030\n \001(\r\022\026" +
+      "\n\016skill_depot_id\030\014 \001(\r\022\023\n\013avatar_guid\030\t " +
+      "\001(\004\022\021\n\tcur_level\030\003 \001(\r\022\021\n\told_level\030\013 \001(" +
+      "\r\022\027\n\017avatar_skill_id\030\016 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

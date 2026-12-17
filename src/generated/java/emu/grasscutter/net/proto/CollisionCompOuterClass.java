@@ -31,25 +31,25 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK> 
         getEMBHEEONLNKList();
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK getEMBHEEONLNK(int index);
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     int getEMBHEEONLNKCount();
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAKOrBuilder> 
         getEMBHEEONLNKOrBuilderList();
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAKOrBuilder getEMBHEEONLNKOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.class, emu.grasscutter.net.proto.CollisionCompOuterClass.CollisionComp.Builder.class);
     }
 
-    public static final int EMBHEEONLNK_FIELD_NUMBER = 5;
+    public static final int EMBHEEONLNK_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK> eMBHEEONLNK_;
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK> getEMBHEEONLNKList() {
       return eMBHEEONLNK_;
     }
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAKOrBuilder> 
@@ -116,21 +116,21 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
       return eMBHEEONLNK_;
     }
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     @java.lang.Override
     public int getEMBHEEONLNKCount() {
       return eMBHEEONLNK_.size();
     }
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK getEMBHEEONLNK(int index) {
       return eMBHEEONLNK_.get(index);
     }
     /**
-     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+     * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAKOrBuilder getEMBHEEONLNKOrBuilder(
@@ -153,7 +153,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < eMBHEEONLNK_.size(); i++) {
-        output.writeMessage(5, eMBHEEONLNK_.get(i));
+        output.writeMessage(1, eMBHEEONLNK_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 10: {
                 emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.parser(),
@@ -469,7 +469,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
                   eMBHEEONLNKBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
           emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK, emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder, emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAKOrBuilder> eMBHEEONLNKBuilder_;
 
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK> getEMBHEEONLNKList() {
         if (eMBHEEONLNKBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public int getEMBHEEONLNKCount() {
         if (eMBHEEONLNKBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK getEMBHEEONLNK(int index) {
         if (eMBHEEONLNKBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder setEMBHEEONLNK(
           int index, emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK value) {
@@ -545,7 +545,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder setEMBHEEONLNK(
           int index, emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder addEMBHEEONLNK(emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK value) {
         if (eMBHEEONLNKBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder addEMBHEEONLNK(
           int index, emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK value) {
@@ -588,7 +588,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder addEMBHEEONLNK(
           emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder addEMBHEEONLNK(
           int index, emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder addAllEMBHEEONLNK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK> values) {
@@ -631,7 +631,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder clearEMBHEEONLNK() {
         if (eMBHEEONLNKBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public Builder removeEMBHEEONLNK(int index) {
         if (eMBHEEONLNKBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder getEMBHEEONLNKBuilder(
           int index) {
         return internalGetEMBHEEONLNKFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAKOrBuilder getEMBHEEONLNKOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAKOrBuilder> 
            getEMBHEEONLNKOrBuilderList() {
@@ -685,14 +685,14 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder addEMBHEEONLNKBuilder() {
         return internalGetEMBHEEONLNKFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.getDefaultInstance());
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder addEMBHEEONLNKBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
             index, emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.getDefaultInstance());
       }
       /**
-       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 5;</code>
+       * <code>repeated .BFCAIKCBBAK EMBHEEONLNK = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BFCAIKCBBAKOuterClass.BFCAIKCBBAK.Builder> 
            getEMBHEEONLNKBuilderList() {
@@ -787,7 +787,7 @@ public final class CollisionCompOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023CollisionComp.proto\032\021BFCAIKCBBAK.proto" +
-      "\"2\n\rCollisionComp\022!\n\013EMBHEEONLNK\030\005 \003(\0132\014" +
+      "\"2\n\rCollisionComp\022!\n\013EMBHEEONLNK\030\001 \003(\0132\014" +
       ".BFCAIKCBBAKB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };

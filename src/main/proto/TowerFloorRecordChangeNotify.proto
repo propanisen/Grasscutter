@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "TowerFloorRecord.proto";
 
 message TowerFloorRecordChangeNotify {
-  repeated TowerFloorRecord tower_floor_record_list = 3;
-  bool is_finished_entrance_floor = 1;
+  repeated TowerFloorRecord tower_floor_record_list = 13;
+  bool is_finished_entrance_floor = 14;
 }

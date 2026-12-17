@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "_CityReputationRewardType.proto";
 
 message _CityReputationRewardInfo {
-  repeated uint32 NKEIGBLMELD = 5;
+  repeated uint32 NKEIGBLMELD = 20001;
   repeated uint32 reward_city_list = 20000;
-  _CityReputationRewardType type = 6;
+  _CityReputationRewardType type = 10;
 }

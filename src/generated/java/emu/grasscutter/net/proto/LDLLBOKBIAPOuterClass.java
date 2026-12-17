@@ -31,17 +31,17 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return Whether the fHPGHEEEFOK field is set.
      */
     boolean hasFHPGHEEEFOK();
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return The fHPGHEEEFOK.
      */
     emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA getFHPGHEEEFOK();
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      */
     emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder getFHPGHEEEFOKOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int FHPGHEEEFOK_FIELD_NUMBER = 21;
+    public static final int FHPGHEEEFOK_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA fHPGHEEEFOK_;
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return Whether the fHPGHEEEFOK field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return The fHPGHEEEFOK.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
       return fHPGHEEEFOK_ == null ? emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.getDefaultInstance() : fHPGHEEEFOK_;
     }
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder getFHPGHEEEFOKOrBuilder() {
@@ -129,7 +129,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(21, getFHPGHEEEFOK());
+        output.writeMessage(20000, getFHPGHEEEFOK());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(21, getFHPGHEEEFOK());
+          .computeMessageSize(20000, getFHPGHEEEFOK());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 170: {
+              case 160002: {
                 input.readMessage(
                     internalGetFHPGHEEEFOKFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 170
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder> fHPGHEEEFOKBuilder_;
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        * @return Whether the fHPGHEEEFOK field is set.
        */
       public boolean hasFHPGHEEEFOK() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        * @return The fHPGHEEEFOK.
        */
       public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA getFHPGHEEEFOK() {
@@ -453,7 +453,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder setFHPGHEEEFOK(emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA value) {
         if (fHPGHEEEFOKBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder setFHPGHEEEFOK(
           emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder mergeFHPGHEEEFOK(emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA value) {
         if (fHPGHEEEFOKBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder clearFHPGHEEEFOK() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder getFHPGHEEEFOKBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetFHPGHEEEFOKFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder getFHPGHEEEFOKOrBuilder() {
         if (fHPGHEEEFOKBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder> 
@@ -615,10 +615,10 @@ public final class LDLLBOKBIAPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LDLLBOKBIAP.proto\032\021IBBBCHHJLOA.proto\"0" +
-      "\n\013LDLLBOKBIAP\022!\n\013FHPGHEEEFOK\030\025 \001(\0132\014.IBB" +
-      "BCHHJLOAB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021LDLLBOKBIAP.proto\032\021IBBBCHHJLOA.proto\"2" +
+      "\n\013LDLLBOKBIAP\022#\n\013FHPGHEEEFOK\030\240\234\001 \001(\0132\014.I" +
+      "BBBCHHJLOAB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

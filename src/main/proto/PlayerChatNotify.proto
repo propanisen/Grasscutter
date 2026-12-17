@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "ChatInfo.proto";
 
 message PlayerChatNotify {
-  ChatInfo chat_info = 4;
-  uint32 channel_id = 1;
+  ChatInfo chat_info = 2;
+  uint32 channel_id = 4;
 }

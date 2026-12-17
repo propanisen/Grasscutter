@@ -31,25 +31,25 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 BMCALLFEGGA = 3;</code>
+     * <code>uint32 BMCALLFEGGA = 20000;</code>
      * @return The bMCALLFEGGA.
      */
     int getBMCALLFEGGA();
 
     /**
-     * <code>uint32 KFCEFONLBEO = 8;</code>
+     * <code>uint32 KFCEFONLBEO = 20001;</code>
      * @return The kFCEFONLBEO.
      */
     int getKFCEFONLBEO();
 
     /**
-     * <code>uint64 PFAKLCNHFBM = 10;</code>
+     * <code>uint64 PFAKLCNHFBM = 1;</code>
      * @return The pFAKLCNHFBM.
      */
     long getPFAKLCNHFBM();
 
     /**
-     * <code>uint32 CKKDALGPNAC = 12;</code>
+     * <code>uint32 CKKDALGPNAC = 20002;</code>
      * @return The cKKDALGPNAC.
      */
     int getCKKDALGPNAC();
@@ -96,10 +96,10 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LNHPDECBPMOOuterClass.LNHPDECBPMO.class, emu.grasscutter.net.proto.LNHPDECBPMOOuterClass.LNHPDECBPMO.Builder.class);
     }
 
-    public static final int BMCALLFEGGA_FIELD_NUMBER = 3;
+    public static final int BMCALLFEGGA_FIELD_NUMBER = 20000;
     private int bMCALLFEGGA_ = 0;
     /**
-     * <code>uint32 BMCALLFEGGA = 3;</code>
+     * <code>uint32 BMCALLFEGGA = 20000;</code>
      * @return The bMCALLFEGGA.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
       return bMCALLFEGGA_;
     }
 
-    public static final int KFCEFONLBEO_FIELD_NUMBER = 8;
+    public static final int KFCEFONLBEO_FIELD_NUMBER = 20001;
     private int kFCEFONLBEO_ = 0;
     /**
-     * <code>uint32 KFCEFONLBEO = 8;</code>
+     * <code>uint32 KFCEFONLBEO = 20001;</code>
      * @return The kFCEFONLBEO.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
       return kFCEFONLBEO_;
     }
 
-    public static final int PFAKLCNHFBM_FIELD_NUMBER = 10;
+    public static final int PFAKLCNHFBM_FIELD_NUMBER = 1;
     private long pFAKLCNHFBM_ = 0L;
     /**
-     * <code>uint64 PFAKLCNHFBM = 10;</code>
+     * <code>uint64 PFAKLCNHFBM = 1;</code>
      * @return The pFAKLCNHFBM.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
       return pFAKLCNHFBM_;
     }
 
-    public static final int CKKDALGPNAC_FIELD_NUMBER = 12;
+    public static final int CKKDALGPNAC_FIELD_NUMBER = 20002;
     private int cKKDALGPNAC_ = 0;
     /**
-     * <code>uint32 CKKDALGPNAC = 12;</code>
+     * <code>uint32 CKKDALGPNAC = 20002;</code>
      * @return The cKKDALGPNAC.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (pFAKLCNHFBM_ != 0L) {
+        output.writeUInt64(1, pFAKLCNHFBM_);
+      }
       if (bMCALLFEGGA_ != 0) {
-        output.writeUInt32(3, bMCALLFEGGA_);
+        output.writeUInt32(20000, bMCALLFEGGA_);
       }
       if (kFCEFONLBEO_ != 0) {
-        output.writeUInt32(8, kFCEFONLBEO_);
-      }
-      if (pFAKLCNHFBM_ != 0L) {
-        output.writeUInt64(10, pFAKLCNHFBM_);
+        output.writeUInt32(20001, kFCEFONLBEO_);
       }
       if (cKKDALGPNAC_ != 0) {
-        output.writeUInt32(12, cKKDALGPNAC_);
+        output.writeUInt32(20002, cKKDALGPNAC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (pFAKLCNHFBM_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(1, pFAKLCNHFBM_);
+      }
       if (bMCALLFEGGA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, bMCALLFEGGA_);
+          .computeUInt32Size(20000, bMCALLFEGGA_);
       }
       if (kFCEFONLBEO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, kFCEFONLBEO_);
-      }
-      if (pFAKLCNHFBM_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(10, pFAKLCNHFBM_);
+          .computeUInt32Size(20001, kFCEFONLBEO_);
       }
       if (cKKDALGPNAC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, cKKDALGPNAC_);
+          .computeUInt32Size(20002, cKKDALGPNAC_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                bMCALLFEGGA_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 64: {
-                kFCEFONLBEO_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 80: {
+              case 8: {
                 pFAKLCNHFBM_ = input.readUInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 96: {
+              } // case 8
+              case 160000: {
+                bMCALLFEGGA_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160000
+              case 160008: {
+                kFCEFONLBEO_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 cKKDALGPNAC_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 96
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bMCALLFEGGA_ ;
       /**
-       * <code>uint32 BMCALLFEGGA = 3;</code>
+       * <code>uint32 BMCALLFEGGA = 20000;</code>
        * @return The bMCALLFEGGA.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return bMCALLFEGGA_;
       }
       /**
-       * <code>uint32 BMCALLFEGGA = 3;</code>
+       * <code>uint32 BMCALLFEGGA = 20000;</code>
        * @param value The bMCALLFEGGA to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BMCALLFEGGA = 3;</code>
+       * <code>uint32 BMCALLFEGGA = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBMCALLFEGGA() {
@@ -539,7 +539,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kFCEFONLBEO_ ;
       /**
-       * <code>uint32 KFCEFONLBEO = 8;</code>
+       * <code>uint32 KFCEFONLBEO = 20001;</code>
        * @return The kFCEFONLBEO.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return kFCEFONLBEO_;
       }
       /**
-       * <code>uint32 KFCEFONLBEO = 8;</code>
+       * <code>uint32 KFCEFONLBEO = 20001;</code>
        * @param value The kFCEFONLBEO to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 KFCEFONLBEO = 8;</code>
+       * <code>uint32 KFCEFONLBEO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearKFCEFONLBEO() {
@@ -571,7 +571,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
 
       private long pFAKLCNHFBM_ ;
       /**
-       * <code>uint64 PFAKLCNHFBM = 10;</code>
+       * <code>uint64 PFAKLCNHFBM = 1;</code>
        * @return The pFAKLCNHFBM.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return pFAKLCNHFBM_;
       }
       /**
-       * <code>uint64 PFAKLCNHFBM = 10;</code>
+       * <code>uint64 PFAKLCNHFBM = 1;</code>
        * @param value The pFAKLCNHFBM to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 PFAKLCNHFBM = 10;</code>
+       * <code>uint64 PFAKLCNHFBM = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPFAKLCNHFBM() {
@@ -603,7 +603,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cKKDALGPNAC_ ;
       /**
-       * <code>uint32 CKKDALGPNAC = 12;</code>
+       * <code>uint32 CKKDALGPNAC = 20002;</code>
        * @return The cKKDALGPNAC.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return cKKDALGPNAC_;
       }
       /**
-       * <code>uint32 CKKDALGPNAC = 12;</code>
+       * <code>uint32 CKKDALGPNAC = 20002;</code>
        * @param value The cKKDALGPNAC to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CKKDALGPNAC = 12;</code>
+       * <code>uint32 CKKDALGPNAC = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKKDALGPNAC() {
@@ -698,10 +698,11 @@ public final class LNHPDECBPMOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LNHPDECBPMO.proto\"a\n\013LNHPDECBPMO\022\023\n\013BM" +
-      "CALLFEGGA\030\003 \001(\r\022\023\n\013KFCEFONLBEO\030\010 \001(\r\022\023\n\013" +
-      "PFAKLCNHFBM\030\n \001(\004\022\023\n\013CKKDALGPNAC\030\014 \001(\rB\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021LNHPDECBPMO.proto\"g\n\013LNHPDECBPMO\022\025\n\013BM" +
+      "CALLFEGGA\030\240\234\001 \001(\r\022\025\n\013KFCEFONLBEO\030\241\234\001 \001(\r" +
+      "\022\023\n\013PFAKLCNHFBM\030\001 \001(\004\022\025\n\013CKKDALGPNAC\030\242\234\001" +
+      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

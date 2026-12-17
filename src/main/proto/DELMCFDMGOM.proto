@@ -3,12 +3,12 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message DELMCFDMGOM {
-  string AAIDBMEOLNM = 3;
-  uint32 BGJCFBHJHND = 1;
-  int32 IAHEMLEBGPH = 2;
-  uint32 IPFBNDPBJMB = 6;
-  uint32 AENPIDPILAB = 5;
-  float LGGICGBDDFO = 4;
-  uint32 DKFKKAPOECB = 7;
-  bool OJPHIPCONHJ = 8;
+  string AAIDBMEOLNM = 20000;
+  uint32 BGJCFBHJHND = 20001;
+  int32 IAHEMLEBGPH = 20002;
+  uint32 IPFBNDPBJMB = 20003;
+  uint32 AENPIDPILAB = 20004;
+  float LGGICGBDDFO = 20005;
+  uint32 DKFKKAPOECB = 20006;
+  bool OJPHIPCONHJ = 20007;
 }

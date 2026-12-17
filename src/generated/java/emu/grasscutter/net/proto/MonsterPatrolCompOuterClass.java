@@ -31,19 +31,19 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 JJAJJAMGHLA = 2;</code>
+     * <code>int32 JJAJJAMGHLA = 20000;</code>
      * @return The jJAJJAMGHLA.
      */
     int getJJAJJAMGHLA();
 
     /**
-     * <code>int32 EFNELBEGNJO = 1;</code>
+     * <code>int32 EFNELBEGNJO = 20001;</code>
      * @return The eFNELBEGNJO.
      */
     int getEFNELBEGNJO();
 
     /**
-     * <code>int32 HEIOKEEONME = 3;</code>
+     * <code>int32 HEIOKEEONME = 20002;</code>
      * @return The hEIOKEEONME.
      */
     int getHEIOKEEONME();
@@ -90,10 +90,10 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.class, emu.grasscutter.net.proto.MonsterPatrolCompOuterClass.MonsterPatrolComp.Builder.class);
     }
 
-    public static final int JJAJJAMGHLA_FIELD_NUMBER = 2;
+    public static final int JJAJJAMGHLA_FIELD_NUMBER = 20000;
     private int jJAJJAMGHLA_ = 0;
     /**
-     * <code>int32 JJAJJAMGHLA = 2;</code>
+     * <code>int32 JJAJJAMGHLA = 20000;</code>
      * @return The jJAJJAMGHLA.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       return jJAJJAMGHLA_;
     }
 
-    public static final int EFNELBEGNJO_FIELD_NUMBER = 1;
+    public static final int EFNELBEGNJO_FIELD_NUMBER = 20001;
     private int eFNELBEGNJO_ = 0;
     /**
-     * <code>int32 EFNELBEGNJO = 1;</code>
+     * <code>int32 EFNELBEGNJO = 20001;</code>
      * @return The eFNELBEGNJO.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       return eFNELBEGNJO_;
     }
 
-    public static final int HEIOKEEONME_FIELD_NUMBER = 3;
+    public static final int HEIOKEEONME_FIELD_NUMBER = 20002;
     private int hEIOKEEONME_ = 0;
     /**
-     * <code>int32 HEIOKEEONME = 3;</code>
+     * <code>int32 HEIOKEEONME = 20002;</code>
      * @return The hEIOKEEONME.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eFNELBEGNJO_ != 0) {
-        output.writeInt32(1, eFNELBEGNJO_);
-      }
       if (jJAJJAMGHLA_ != 0) {
-        output.writeInt32(2, jJAJJAMGHLA_);
+        output.writeInt32(20000, jJAJJAMGHLA_);
+      }
+      if (eFNELBEGNJO_ != 0) {
+        output.writeInt32(20001, eFNELBEGNJO_);
       }
       if (hEIOKEEONME_ != 0) {
-        output.writeInt32(3, hEIOKEEONME_);
+        output.writeInt32(20002, hEIOKEEONME_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eFNELBEGNJO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, eFNELBEGNJO_);
-      }
       if (jJAJJAMGHLA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, jJAJJAMGHLA_);
+          .computeInt32Size(20000, jJAJJAMGHLA_);
+      }
+      if (eFNELBEGNJO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20001, eFNELBEGNJO_);
       }
       if (hEIOKEEONME_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, hEIOKEEONME_);
+          .computeInt32Size(20002, hEIOKEEONME_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
-                eFNELBEGNJO_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 jJAJJAMGHLA_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
+              } // case 160000
+              case 160008: {
+                eFNELBEGNJO_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 hEIOKEEONME_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
 
       private int jJAJJAMGHLA_ ;
       /**
-       * <code>int32 JJAJJAMGHLA = 2;</code>
+       * <code>int32 JJAJJAMGHLA = 20000;</code>
        * @return The jJAJJAMGHLA.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
         return jJAJJAMGHLA_;
       }
       /**
-       * <code>int32 JJAJJAMGHLA = 2;</code>
+       * <code>int32 JJAJJAMGHLA = 20000;</code>
        * @param value The jJAJJAMGHLA to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 JJAJJAMGHLA = 2;</code>
+       * <code>int32 JJAJJAMGHLA = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearJJAJJAMGHLA() {
@@ -498,7 +498,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
 
       private int eFNELBEGNJO_ ;
       /**
-       * <code>int32 EFNELBEGNJO = 1;</code>
+       * <code>int32 EFNELBEGNJO = 20001;</code>
        * @return The eFNELBEGNJO.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
         return eFNELBEGNJO_;
       }
       /**
-       * <code>int32 EFNELBEGNJO = 1;</code>
+       * <code>int32 EFNELBEGNJO = 20001;</code>
        * @param value The eFNELBEGNJO to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 EFNELBEGNJO = 1;</code>
+       * <code>int32 EFNELBEGNJO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEFNELBEGNJO() {
@@ -530,7 +530,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
 
       private int hEIOKEEONME_ ;
       /**
-       * <code>int32 HEIOKEEONME = 3;</code>
+       * <code>int32 HEIOKEEONME = 20002;</code>
        * @return The hEIOKEEONME.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
         return hEIOKEEONME_;
       }
       /**
-       * <code>int32 HEIOKEEONME = 3;</code>
+       * <code>int32 HEIOKEEONME = 20002;</code>
        * @param value The hEIOKEEONME to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 HEIOKEEONME = 3;</code>
+       * <code>int32 HEIOKEEONME = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearHEIOKEEONME() {
@@ -625,10 +625,10 @@ public final class MonsterPatrolCompOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027MonsterPatrolComp.proto\"R\n\021MonsterPatr" +
-      "olComp\022\023\n\013JJAJJAMGHLA\030\002 \001(\005\022\023\n\013EFNELBEGN" +
-      "JO\030\001 \001(\005\022\023\n\013HEIOKEEONME\030\003 \001(\005B\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\027MonsterPatrolComp.proto\"X\n\021MonsterPatr" +
+      "olComp\022\025\n\013JJAJJAMGHLA\030\240\234\001 \001(\005\022\025\n\013EFNELBE" +
+      "GNJO\030\241\234\001 \001(\005\022\025\n\013HEIOKEEONME\030\242\234\001 \001(\005B\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

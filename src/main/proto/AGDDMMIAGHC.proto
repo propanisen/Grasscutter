@@ -8,10 +8,10 @@ import "_CurrentPhase.proto";
 import "_TacticReturnToBornPosInfo.proto";
 
 message AGDDMMIAGHC {
-  _CurrentPhase AMEILFAPLBD = 1;
-  _TacticReturnToBornPosInfo HNIIHEABBNM = 3;
-  repeated SkillCdInfo PKHBKFNODPI = 4;
-  repeated SkillCdInfo GJMIADFNGDF = 5;
-  BGNBJMCFEEM JDFIPNGEHHG = 6;
+  _CurrentPhase AMEILFAPLBD = 20000;
+  _TacticReturnToBornPosInfo HNIIHEABBNM = 20001;
+  repeated SkillCdInfo PKHBKFNODPI = 20002;
+  repeated SkillCdInfo GJMIADFNGDF = 20003;
+  BGNBJMCFEEM JDFIPNGEHHG = 20004;
   uint32 AIFNFGFAJOC = 2;
 }

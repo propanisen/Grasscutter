@@ -6,8 +6,8 @@ import "FHDOGFCDKDK.proto";
 
 message FIIHDNCNDHH {
   repeated FHDOGFCDKDK COKFKPJNKHC = 20000;
-  repeated uint32 winner_uid_list = 3;
-  uint32 start_time = 15;
-  uint32 finish_time = 14;
-  uint64 guid = 1;
+  repeated uint32 winner_uid_list = 20001;
+  uint32 start_time = 20002;
+  uint32 finish_time = 20003;
+  uint64 guid = 20004;
 }

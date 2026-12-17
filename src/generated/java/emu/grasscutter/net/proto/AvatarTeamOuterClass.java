@@ -31,29 +31,29 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string team_name = 2;</code>
+     * <code>string team_name = 15;</code>
      * @return The teamName.
      */
     java.lang.String getTeamName();
     /**
-     * <code>string team_name = 2;</code>
+     * <code>string team_name = 15;</code>
      * @return The bytes for teamName.
      */
     com.google.protobuf.ByteString
         getTeamNameBytes();
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 12;</code>
+     * <code>repeated uint64 avatar_guid_list = 2;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 12;</code>
+     * <code>repeated uint64 avatar_guid_list = 2;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 12;</code>
+     * <code>repeated uint64 avatar_guid_list = 2;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -103,11 +103,11 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam.class, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam.Builder.class);
     }
 
-    public static final int TEAM_NAME_FIELD_NUMBER = 2;
+    public static final int TEAM_NAME_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object teamName_ = "";
     /**
-     * <code>string team_name = 2;</code>
+     * <code>string team_name = 15;</code>
      * @return The teamName.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string team_name = 2;</code>
+     * <code>string team_name = 15;</code>
      * @return The bytes for teamName.
      */
     @java.lang.Override
@@ -142,12 +142,12 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 12;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 12;</code>
+     * <code>repeated uint64 avatar_guid_list = 2;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -156,14 +156,14 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 12;</code>
+     * <code>repeated uint64 avatar_guid_list = 2;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 12;</code>
+     * <code>repeated uint64 avatar_guid_list = 2;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -187,23 +187,20 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, teamName_);
-      }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
         output.writeUInt64NoTag(avatarGuidList_.getLong(i));
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 15, teamName_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, teamName_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -217,6 +214,9 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
               .computeInt32SizeNoTag(dataSize);
         }
         avatarGuidListMemoizedSerializedSize = dataSize;
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, teamName_);
       }
       return size;
     }
@@ -490,18 +490,13 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 18: {
-                teamName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 96: {
+              case 16: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
                 avatarGuidList_.addLong(v);
                 break;
-              } // case 96
-              case 98: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarGuidListIsMutable();
@@ -510,7 +505,12 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
                 }
                 input.popLimit(limit);
                 break;
-              } // case 98
+              } // case 18
+              case 122: {
+                teamName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -530,7 +530,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object teamName_ = "";
       /**
-       * <code>string team_name = 2;</code>
+       * <code>string team_name = 15;</code>
        * @return The teamName.
        */
       public java.lang.String getTeamName() {
@@ -546,7 +546,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string team_name = 2;</code>
+       * <code>string team_name = 15;</code>
        * @return The bytes for teamName.
        */
       public com.google.protobuf.ByteString
@@ -563,7 +563,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string team_name = 2;</code>
+       * <code>string team_name = 15;</code>
        * @param value The teamName to set.
        * @return This builder for chaining.
        */
@@ -576,7 +576,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string team_name = 2;</code>
+       * <code>string team_name = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTeamName() {
@@ -586,7 +586,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string team_name = 2;</code>
+       * <code>string team_name = 15;</code>
        * @param value The bytes for teamName to set.
        * @return This builder for chaining.
        */
@@ -608,7 +608,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 12;</code>
+       * <code>repeated uint64 avatar_guid_list = 2;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -617,14 +617,14 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 12;</code>
+       * <code>repeated uint64 avatar_guid_list = 2;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 12;</code>
+       * <code>repeated uint64 avatar_guid_list = 2;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -632,7 +632,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 12;</code>
+       * <code>repeated uint64 avatar_guid_list = 2;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -647,7 +647,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 12;</code>
+       * <code>repeated uint64 avatar_guid_list = 2;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -660,7 +660,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 12;</code>
+       * <code>repeated uint64 avatar_guid_list = 2;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -674,7 +674,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 12;</code>
+       * <code>repeated uint64 avatar_guid_list = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -750,7 +750,7 @@ public final class AvatarTeamOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020AvatarTeam.proto\"9\n\nAvatarTeam\022\021\n\tteam" +
-      "_name\030\002 \001(\t\022\030\n\020avatar_guid_list\030\014 \003(\004B\033\n" +
+      "_name\030\017 \001(\t\022\030\n\020avatar_guid_list\030\002 \003(\004B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

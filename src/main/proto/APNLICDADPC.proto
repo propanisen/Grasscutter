@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message APNLICDADPC {
-  repeated float ENLJFAGNPDG = 2;
-  int32 key_hash = 1;
+  repeated float ENLJFAGNPDG = 20000;
+  int32 key_hash = 20001;
 }

@@ -31,13 +31,13 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 add_progress = 7;</code>
+     * <code>uint32 add_progress = 13;</code>
      * @return The addProgress.
      */
     int getAddProgress();
 
     /**
-     * <code>uint32 watcher_id = 11;</code>
+     * <code>uint32 watcher_id = 8;</code>
      * @return The watcherId.
      */
     int getWatcherId();
@@ -84,10 +84,10 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.WatcherEventNotifyOuterClass.WatcherEventNotify.class, emu.grasscutter.net.proto.WatcherEventNotifyOuterClass.WatcherEventNotify.Builder.class);
     }
 
-    public static final int ADD_PROGRESS_FIELD_NUMBER = 7;
+    public static final int ADD_PROGRESS_FIELD_NUMBER = 13;
     private int addProgress_ = 0;
     /**
-     * <code>uint32 add_progress = 7;</code>
+     * <code>uint32 add_progress = 13;</code>
      * @return The addProgress.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
       return addProgress_;
     }
 
-    public static final int WATCHER_ID_FIELD_NUMBER = 11;
+    public static final int WATCHER_ID_FIELD_NUMBER = 8;
     private int watcherId_ = 0;
     /**
-     * <code>uint32 watcher_id = 11;</code>
+     * <code>uint32 watcher_id = 8;</code>
      * @return The watcherId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (addProgress_ != 0) {
-        output.writeUInt32(7, addProgress_);
-      }
       if (watcherId_ != 0) {
-        output.writeUInt32(11, watcherId_);
+        output.writeUInt32(8, watcherId_);
+      }
+      if (addProgress_ != 0) {
+        output.writeUInt32(13, addProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (addProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, addProgress_);
-      }
       if (watcherId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, watcherId_);
+          .computeUInt32Size(8, watcherId_);
+      }
+      if (addProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, addProgress_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 56: {
-                addProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 56
-              case 88: {
+              case 64: {
                 watcherId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 64
+              case 104: {
+                addProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
 
       private int addProgress_ ;
       /**
-       * <code>uint32 add_progress = 7;</code>
+       * <code>uint32 add_progress = 13;</code>
        * @return The addProgress.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
         return addProgress_;
       }
       /**
-       * <code>uint32 add_progress = 7;</code>
+       * <code>uint32 add_progress = 13;</code>
        * @param value The addProgress to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 add_progress = 7;</code>
+       * <code>uint32 add_progress = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAddProgress() {
@@ -458,7 +458,7 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
 
       private int watcherId_ ;
       /**
-       * <code>uint32 watcher_id = 11;</code>
+       * <code>uint32 watcher_id = 8;</code>
        * @return The watcherId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
         return watcherId_;
       }
       /**
-       * <code>uint32 watcher_id = 11;</code>
+       * <code>uint32 watcher_id = 8;</code>
        * @param value The watcherId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 watcher_id = 11;</code>
+       * <code>uint32 watcher_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearWatcherId() {
@@ -554,8 +554,8 @@ public final class WatcherEventNotifyOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030WatcherEventNotify.proto\">\n\022WatcherEve" +
-      "ntNotify\022\024\n\014add_progress\030\007 \001(\r\022\022\n\nwatche" +
-      "r_id\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "ntNotify\022\024\n\014add_progress\030\r \001(\r\022\022\n\nwatche" +
+      "r_id\030\010 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

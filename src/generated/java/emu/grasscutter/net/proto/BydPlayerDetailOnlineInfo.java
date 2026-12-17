@@ -31,37 +31,37 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+     * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
      * @return Whether the mKODMDPGDHK field is set.
      */
     boolean hasMKODMDPGDHK();
     /**
-     * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+     * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
      * @return The mKODMDPGDHK.
      */
     emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO getMKODMDPGDHK();
     /**
-     * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+     * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
      */
     emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEOOrBuilder getMKODMDPGDHKOrBuilder();
 
     /**
-     * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+     * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
      * @return Whether the jGJNGLBJLJO field is set.
      */
     boolean hasJGJNGLBJLJO();
     /**
-     * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+     * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
      * @return The jGJNGLBJLJO.
      */
     emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML getJGJNGLBJLJO();
     /**
-     * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+     * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
      */
     emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOMLOrBuilder getJGJNGLBJLJOOrBuilder();
 
     /**
-     * <code>uint64 JKBOBLJFKBP = 7;</code>
+     * <code>uint64 JKBOBLJFKBP = 20003;</code>
      * @return The jKBOBLJFKBP.
      */
     long getJKBOBLJFKBP();
@@ -90,13 +90,13 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
     boolean getLEGKLKCNKJB();
 
     /**
-     * <code>uint64 LBFGNBPFNIH = 4;</code>
+     * <code>uint64 LBFGNBPFNIH = 20004;</code>
      * @return The lBFGNBPFNIH.
      */
     long getLBFGNBPFNIH();
 
     /**
-     * <code>uint64 HPLGJAAJOGG = 8;</code>
+     * <code>uint64 HPLGJAAJOGG = 20005;</code>
      * @return The hPLGJAAJOGG.
      */
     long getHPLGJAAJOGG();
@@ -280,10 +280,10 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
     }
 
     private int bitField0_;
-    public static final int MKODMDPGDHK_FIELD_NUMBER = 6;
+    public static final int MKODMDPGDHK_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO mKODMDPGDHK_;
     /**
-     * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+     * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
      * @return Whether the mKODMDPGDHK field is set.
      */
     @java.lang.Override
@@ -291,7 +291,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+     * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
      * @return The mKODMDPGDHK.
      */
     @java.lang.Override
@@ -299,17 +299,17 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       return mKODMDPGDHK_ == null ? emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO.getDefaultInstance() : mKODMDPGDHK_;
     }
     /**
-     * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+     * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEOOrBuilder getMKODMDPGDHKOrBuilder() {
       return mKODMDPGDHK_ == null ? emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO.getDefaultInstance() : mKODMDPGDHK_;
     }
 
-    public static final int JGJNGLBJLJO_FIELD_NUMBER = 3;
+    public static final int JGJNGLBJLJO_FIELD_NUMBER = 20002;
     private emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML jGJNGLBJLJO_;
     /**
-     * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+     * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
      * @return Whether the jGJNGLBJLJO field is set.
      */
     @java.lang.Override
@@ -317,7 +317,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+     * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
      * @return The jGJNGLBJLJO.
      */
     @java.lang.Override
@@ -325,17 +325,17 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       return jGJNGLBJLJO_ == null ? emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML.getDefaultInstance() : jGJNGLBJLJO_;
     }
     /**
-     * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+     * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOMLOrBuilder getJGJNGLBJLJOOrBuilder() {
       return jGJNGLBJLJO_ == null ? emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML.getDefaultInstance() : jGJNGLBJLJO_;
     }
 
-    public static final int JKBOBLJFKBP_FIELD_NUMBER = 7;
+    public static final int JKBOBLJFKBP_FIELD_NUMBER = 20003;
     private long jKBOBLJFKBP_ = 0L;
     /**
-     * <code>uint64 JKBOBLJFKBP = 7;</code>
+     * <code>uint64 JKBOBLJFKBP = 20003;</code>
      * @return The jKBOBLJFKBP.
      */
     @java.lang.Override
@@ -383,10 +383,10 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       return lEGKLKCNKJB_;
     }
 
-    public static final int LBFGNBPFNIH_FIELD_NUMBER = 4;
+    public static final int LBFGNBPFNIH_FIELD_NUMBER = 20004;
     private long lBFGNBPFNIH_ = 0L;
     /**
-     * <code>uint64 LBFGNBPFNIH = 4;</code>
+     * <code>uint64 LBFGNBPFNIH = 20004;</code>
      * @return The lBFGNBPFNIH.
      */
     @java.lang.Override
@@ -394,10 +394,10 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       return lBFGNBPFNIH_;
     }
 
-    public static final int HPLGJAAJOGG_FIELD_NUMBER = 8;
+    public static final int HPLGJAAJOGG_FIELD_NUMBER = 20005;
     private long hPLGJAAJOGG_ = 0L;
     /**
-     * <code>uint64 HPLGJAAJOGG = 8;</code>
+     * <code>uint64 HPLGJAAJOGG = 20005;</code>
      * @return The hPLGJAAJOGG.
      */
     @java.lang.Override
@@ -422,26 +422,26 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       if (isInTeam_ != false) {
         output.writeBool(2, isInTeam_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(3, getJGJNGLBJLJO());
-      }
-      if (lBFGNBPFNIH_ != 0L) {
-        output.writeUInt64(4, lBFGNBPFNIH_);
-      }
       if (lEGKLKCNKJB_ != false) {
         output.writeBool(5, lEGKLKCNKJB_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getMKODMDPGDHK());
-      }
-      if (jKBOBLJFKBP_ != 0L) {
-        output.writeUInt64(7, jKBOBLJFKBP_);
-      }
-      if (hPLGJAAJOGG_ != 0L) {
-        output.writeUInt64(8, hPLGJAAJOGG_);
-      }
       if (jCEIDIDBFHM_ != emu.grasscutter.net.proto.BydPlayerDetailOnlineInfo._BydPlayerDetailOnlineInfo.HHKELHAFBIE.HHKELHAFBIE_NONE.getNumber()) {
         output.writeEnum(20000, jCEIDIDBFHM_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20001, getMKODMDPGDHK());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(20002, getJGJNGLBJLJO());
+      }
+      if (jKBOBLJFKBP_ != 0L) {
+        output.writeUInt64(20003, jKBOBLJFKBP_);
+      }
+      if (lBFGNBPFNIH_ != 0L) {
+        output.writeUInt64(20004, lBFGNBPFNIH_);
+      }
+      if (hPLGJAAJOGG_ != 0L) {
+        output.writeUInt64(20005, hPLGJAAJOGG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -451,33 +451,33 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isInTeam_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getJGJNGLBJLJO());
-      }
-      if (lBFGNBPFNIH_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, lBFGNBPFNIH_);
-      }
       if (lEGKLKCNKJB_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(5, lEGKLKCNKJB_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getMKODMDPGDHK());
-      }
-      if (jKBOBLJFKBP_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, jKBOBLJFKBP_);
-      }
-      if (hPLGJAAJOGG_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(8, hPLGJAAJOGG_);
-      }
       if (jCEIDIDBFHM_ != emu.grasscutter.net.proto.BydPlayerDetailOnlineInfo._BydPlayerDetailOnlineInfo.HHKELHAFBIE.HHKELHAFBIE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(20000, jCEIDIDBFHM_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getMKODMDPGDHK());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20002, getJGJNGLBJLJO());
+      }
+      if (jKBOBLJFKBP_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20003, jKBOBLJFKBP_);
+      }
+      if (lBFGNBPFNIH_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20004, lBFGNBPFNIH_);
+      }
+      if (hPLGJAAJOGG_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20005, hPLGJAAJOGG_);
       }
       return size;
     }
@@ -846,45 +846,45 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000010;
                 break;
               } // case 16
-              case 26: {
-                input.readMessage(
-                    internalGetJGJNGLBJLJOFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 32: {
-                lBFGNBPFNIH_ = input.readUInt64();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 32
               case 40: {
                 lEGKLKCNKJB_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 40
-              case 50: {
-                input.readMessage(
-                    internalGetMKODMDPGDHKFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 50
-              case 56: {
-                jKBOBLJFKBP_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 64: {
-                hPLGJAAJOGG_ = input.readUInt64();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 64
               case 160000: {
                 jCEIDIDBFHM_ = input.readEnum();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 160000
+              case 160010: {
+                input.readMessage(
+                    internalGetMKODMDPGDHKFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160010
+              case 160018: {
+                input.readMessage(
+                    internalGetJGJNGLBJLJOFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160018
+              case 160024: {
+                jKBOBLJFKBP_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160024
+              case 160032: {
+                lBFGNBPFNIH_ = input.readUInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160032
+              case 160040: {
+                hPLGJAAJOGG_ = input.readUInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -906,14 +906,14 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO, emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO.Builder, emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEOOrBuilder> mKODMDPGDHKBuilder_;
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        * @return Whether the mKODMDPGDHK field is set.
        */
       public boolean hasMKODMDPGDHK() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        * @return The mKODMDPGDHK.
        */
       public emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO getMKODMDPGDHK() {
@@ -924,7 +924,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        */
       public Builder setMKODMDPGDHK(emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO value) {
         if (mKODMDPGDHKBuilder_ == null) {
@@ -938,7 +938,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        */
       public Builder setMKODMDPGDHK(
           emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO.Builder builderForValue) {
@@ -952,7 +952,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        */
       public Builder mergeMKODMDPGDHK(emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO value) {
         if (mKODMDPGDHKBuilder_ == null) {
@@ -973,7 +973,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        */
       public Builder clearMKODMDPGDHK() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -986,7 +986,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        */
       public emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO.Builder getMKODMDPGDHKBuilder() {
         bitField0_ |= 0x00000001;
@@ -994,7 +994,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return internalGetMKODMDPGDHKFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        */
       public emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEOOrBuilder getMKODMDPGDHKOrBuilder() {
         if (mKODMDPGDHKBuilder_ != null) {
@@ -1005,7 +1005,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.DEDHCCHNKEO MKODMDPGDHK = 6;</code>
+       * <code>.DEDHCCHNKEO MKODMDPGDHK = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO, emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEO.Builder, emu.grasscutter.net.proto.DEDHCCHNKEOOuterClass.DEDHCCHNKEOOrBuilder> 
@@ -1025,14 +1025,14 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML, emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML.Builder, emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOMLOrBuilder> jGJNGLBJLJOBuilder_;
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        * @return Whether the jGJNGLBJLJO field is set.
        */
       public boolean hasJGJNGLBJLJO() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        * @return The jGJNGLBJLJO.
        */
       public emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML getJGJNGLBJLJO() {
@@ -1043,7 +1043,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        */
       public Builder setJGJNGLBJLJO(emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML value) {
         if (jGJNGLBJLJOBuilder_ == null) {
@@ -1057,7 +1057,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        */
       public Builder setJGJNGLBJLJO(
           emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML.Builder builderForValue) {
@@ -1071,7 +1071,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        */
       public Builder mergeJGJNGLBJLJO(emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML value) {
         if (jGJNGLBJLJOBuilder_ == null) {
@@ -1092,7 +1092,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        */
       public Builder clearJGJNGLBJLJO() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1105,7 +1105,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        */
       public emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML.Builder getJGJNGLBJLJOBuilder() {
         bitField0_ |= 0x00000002;
@@ -1113,7 +1113,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return internalGetJGJNGLBJLJOFieldBuilder().getBuilder();
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        */
       public emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOMLOrBuilder getJGJNGLBJLJOOrBuilder() {
         if (jGJNGLBJLJOBuilder_ != null) {
@@ -1124,7 +1124,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.KFMCDDAIOML JGJNGLBJLJO = 3;</code>
+       * <code>.KFMCDDAIOML JGJNGLBJLJO = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML, emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOML.Builder, emu.grasscutter.net.proto.KFMCDDAIOMLOuterClass.KFMCDDAIOMLOrBuilder> 
@@ -1142,7 +1142,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
 
       private long jKBOBLJFKBP_ ;
       /**
-       * <code>uint64 JKBOBLJFKBP = 7;</code>
+       * <code>uint64 JKBOBLJFKBP = 20003;</code>
        * @return The jKBOBLJFKBP.
        */
       @java.lang.Override
@@ -1150,7 +1150,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return jKBOBLJFKBP_;
       }
       /**
-       * <code>uint64 JKBOBLJFKBP = 7;</code>
+       * <code>uint64 JKBOBLJFKBP = 20003;</code>
        * @param value The jKBOBLJFKBP to set.
        * @return This builder for chaining.
        */
@@ -1162,7 +1162,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 JKBOBLJFKBP = 7;</code>
+       * <code>uint64 JKBOBLJFKBP = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearJKBOBLJFKBP() {
@@ -1290,7 +1290,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
 
       private long lBFGNBPFNIH_ ;
       /**
-       * <code>uint64 LBFGNBPFNIH = 4;</code>
+       * <code>uint64 LBFGNBPFNIH = 20004;</code>
        * @return The lBFGNBPFNIH.
        */
       @java.lang.Override
@@ -1298,7 +1298,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return lBFGNBPFNIH_;
       }
       /**
-       * <code>uint64 LBFGNBPFNIH = 4;</code>
+       * <code>uint64 LBFGNBPFNIH = 20004;</code>
        * @param value The lBFGNBPFNIH to set.
        * @return This builder for chaining.
        */
@@ -1310,7 +1310,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 LBFGNBPFNIH = 4;</code>
+       * <code>uint64 LBFGNBPFNIH = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearLBFGNBPFNIH() {
@@ -1322,7 +1322,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
 
       private long hPLGJAAJOGG_ ;
       /**
-       * <code>uint64 HPLGJAAJOGG = 8;</code>
+       * <code>uint64 HPLGJAAJOGG = 20005;</code>
        * @return The hPLGJAAJOGG.
        */
       @java.lang.Override
@@ -1330,7 +1330,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return hPLGJAAJOGG_;
       }
       /**
-       * <code>uint64 HPLGJAAJOGG = 8;</code>
+       * <code>uint64 HPLGJAAJOGG = 20005;</code>
        * @param value The hPLGJAAJOGG to set.
        * @return This builder for chaining.
        */
@@ -1342,7 +1342,7 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 HPLGJAAJOGG = 8;</code>
+       * <code>uint64 HPLGJAAJOGG = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearHPLGJAAJOGG() {
@@ -1418,18 +1418,18 @@ public final class BydPlayerDetailOnlineInfo extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n _BydPlayerDetailOnlineInfo.proto\032\021DEDH" +
-      "CCHNKEO.proto\032\021KFMCDDAIOML.proto\"\364\002\n\032_By" +
-      "dPlayerDetailOnlineInfo\022!\n\013MKODMDPGDHK\030\006" +
-      " \001(\0132\014.DEDHCCHNKEO\022!\n\013JGJNGLBJLJO\030\003 \001(\0132" +
-      "\014.KFMCDDAIOML\022\023\n\013JKBOBLJFKBP\030\007 \001(\004\022>\n\013JC" +
-      "EIDIDBFHM\030\240\234\001 \001(\0162\'._BydPlayerDetailOnli" +
-      "neInfo.HHKELHAFBIE\022\022\n\nis_in_team\030\002 \001(\010\022\023" +
-      "\n\013LEGKLKCNKJB\030\005 \001(\010\022\023\n\013LBFGNBPFNIH\030\004 \001(\004" +
-      "\022\023\n\013HPLGJAAJOGG\030\010 \001(\004\"h\n\013HHKELHAFBIE\022\024\n\020" +
-      "HHKELHAFBIE_NONE\020\000\022\024\n\020HHKELHAFBIE_HALL\020\001" +
-      "\022\027\n\023HHKELHAFBIE_DUNGEON\020\002\022\024\n\020HHKELHAFBIE" +
-      "_EDIT\020\003B\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "CCHNKEO.proto\032\021KFMCDDAIOML.proto\"\376\002\n\032_By" +
+      "dPlayerDetailOnlineInfo\022#\n\013MKODMDPGDHK\030\241" +
+      "\234\001 \001(\0132\014.DEDHCCHNKEO\022#\n\013JGJNGLBJLJO\030\242\234\001 " +
+      "\001(\0132\014.KFMCDDAIOML\022\025\n\013JKBOBLJFKBP\030\243\234\001 \001(\004" +
+      "\022>\n\013JCEIDIDBFHM\030\240\234\001 \001(\0162\'._BydPlayerDeta" +
+      "ilOnlineInfo.HHKELHAFBIE\022\022\n\nis_in_team\030\002" +
+      " \001(\010\022\023\n\013LEGKLKCNKJB\030\005 \001(\010\022\025\n\013LBFGNBPFNIH" +
+      "\030\244\234\001 \001(\004\022\025\n\013HPLGJAAJOGG\030\245\234\001 \001(\004\"h\n\013HHKEL" +
+      "HAFBIE\022\024\n\020HHKELHAFBIE_NONE\020\000\022\024\n\020HHKELHAF" +
+      "BIE_HALL\020\001\022\027\n\023HHKELHAFBIE_DUNGEON\020\002\022\024\n\020H" +
+      "HKELHAFBIE_EDIT\020\003B\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

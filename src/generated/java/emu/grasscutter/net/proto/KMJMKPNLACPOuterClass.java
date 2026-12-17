@@ -31,22 +31,22 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+     * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
      * @return Whether the hDKPAGFBNGK field is set.
      */
     boolean hasHDKPAGFBNGK();
     /**
-     * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+     * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
      * @return The hDKPAGFBNGK.
      */
     emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH getHDKPAGFBNGK();
     /**
-     * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+     * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
      */
     emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNHOrBuilder getHDKPAGFBNGKOrBuilder();
 
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>uint32 scene_id = 20001;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -98,10 +98,10 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int HDKPAGFBNGK_FIELD_NUMBER = 10;
+    public static final int HDKPAGFBNGK_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH hDKPAGFBNGK_;
     /**
-     * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+     * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
      * @return Whether the hDKPAGFBNGK field is set.
      */
     @java.lang.Override
@@ -109,7 +109,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+     * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
      * @return The hDKPAGFBNGK.
      */
     @java.lang.Override
@@ -117,17 +117,17 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
       return hDKPAGFBNGK_ == null ? emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH.getDefaultInstance() : hDKPAGFBNGK_;
     }
     /**
-     * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+     * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNHOrBuilder getHDKPAGFBNGKOrBuilder() {
       return hDKPAGFBNGK_ == null ? emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH.getDefaultInstance() : hDKPAGFBNGK_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 12;
+    public static final int SCENE_ID_FIELD_NUMBER = 20001;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>uint32 scene_id = 20001;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getHDKPAGFBNGK());
+        output.writeMessage(20000, getHDKPAGFBNGK());
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(12, sceneId_);
+        output.writeUInt32(20001, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -161,11 +161,11 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getHDKPAGFBNGK());
+          .computeMessageSize(20000, getHDKPAGFBNGK());
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, sceneId_);
+          .computeUInt32Size(20001, sceneId_);
       }
       return size;
     }
@@ -450,18 +450,18 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 160002: {
                 input.readMessage(
                     internalGetHDKPAGFBNGKFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
-              case 96: {
+              } // case 160002
+              case 160008: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -483,14 +483,14 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH, emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH.Builder, emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNHOrBuilder> hDKPAGFBNGKBuilder_;
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        * @return Whether the hDKPAGFBNGK field is set.
        */
       public boolean hasHDKPAGFBNGK() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        * @return The hDKPAGFBNGK.
        */
       public emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH getHDKPAGFBNGK() {
@@ -501,7 +501,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        */
       public Builder setHDKPAGFBNGK(emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH value) {
         if (hDKPAGFBNGKBuilder_ == null) {
@@ -515,7 +515,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        */
       public Builder setHDKPAGFBNGK(
           emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH.Builder builderForValue) {
@@ -529,7 +529,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        */
       public Builder mergeHDKPAGFBNGK(emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH value) {
         if (hDKPAGFBNGKBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        */
       public Builder clearHDKPAGFBNGK() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -563,7 +563,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        */
       public emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH.Builder getHDKPAGFBNGKBuilder() {
         bitField0_ |= 0x00000001;
@@ -571,7 +571,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetHDKPAGFBNGKFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        */
       public emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNHOrBuilder getHDKPAGFBNGKOrBuilder() {
         if (hDKPAGFBNGKBuilder_ != null) {
@@ -582,7 +582,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BGPMKIPANNH HDKPAGFBNGK = 10;</code>
+       * <code>.BGPMKIPANNH HDKPAGFBNGK = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH, emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNH.Builder, emu.grasscutter.net.proto.BGPMKIPANNHOuterClass.BGPMKIPANNHOrBuilder> 
@@ -600,7 +600,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 20001;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -608,7 +608,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 20001;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -620,7 +620,7 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -695,10 +695,10 @@ public final class KMJMKPNLACPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KMJMKPNLACP.proto\032\021BGPMKIPANNH.proto\"B" +
-      "\n\013KMJMKPNLACP\022!\n\013HDKPAGFBNGK\030\n \001(\0132\014.BGP" +
-      "MKIPANNH\022\020\n\010scene_id\030\014 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n\021KMJMKPNLACP.proto\032\021BGPMKIPANNH.proto\"F" +
+      "\n\013KMJMKPNLACP\022#\n\013HDKPAGFBNGK\030\240\234\001 \001(\0132\014.B" +
+      "GPMKIPANNH\022\022\n\010scene_id\030\241\234\001 \001(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

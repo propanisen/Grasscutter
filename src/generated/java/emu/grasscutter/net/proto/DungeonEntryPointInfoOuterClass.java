@@ -31,37 +31,37 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> 
         getDungeonEntryListList();
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo getDungeonEntryList(int index);
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     int getDungeonEntryListCount();
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder> 
         getDungeonEntryListOrBuilderList();
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder getDungeonEntryListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 _first_pass_reward_status = 2;</code>
+     * <code>uint32 _first_pass_reward_status = 14;</code>
      * @return The firstPassRewardStatus.
      */
     int getFirstPassRewardStatus();
 
     /**
-     * <code>uint32 point_id = 5;</code>
+     * <code>uint32 point_id = 11;</code>
      * @return The pointId.
      */
     int getPointId();
@@ -73,7 +73,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
     int getSceneId();
 
     /**
-     * <code>uint32 recommend_dungeon_id = 7;</code>
+     * <code>uint32 recommend_dungeon_id = 8;</code>
      * @return The recommendDungeonId.
      */
     int getRecommendDungeonId();
@@ -121,18 +121,18 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class, emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.Builder.class);
     }
 
-    public static final int DUNGEON_ENTRY_LIST_FIELD_NUMBER = 3;
+    public static final int DUNGEON_ENTRY_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> dungeonEntryList_;
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> getDungeonEntryListList() {
       return dungeonEntryList_;
     }
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder> 
@@ -140,21 +140,21 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
       return dungeonEntryList_;
     }
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     @java.lang.Override
     public int getDungeonEntryListCount() {
       return dungeonEntryList_.size();
     }
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo getDungeonEntryList(int index) {
       return dungeonEntryList_.get(index);
     }
     /**
-     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+     * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder getDungeonEntryListOrBuilder(
@@ -162,10 +162,10 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
       return dungeonEntryList_.get(index);
     }
 
-    public static final int _FIRST_PASS_REWARD_STATUS_FIELD_NUMBER = 2;
+    public static final int _FIRST_PASS_REWARD_STATUS_FIELD_NUMBER = 14;
     private int FirstPassRewardStatus_ = 0;
     /**
-     * <code>uint32 _first_pass_reward_status = 2;</code>
+     * <code>uint32 _first_pass_reward_status = 14;</code>
      * @return The firstPassRewardStatus.
      */
     @java.lang.Override
@@ -173,10 +173,10 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
       return FirstPassRewardStatus_;
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 5;
+    public static final int POINT_ID_FIELD_NUMBER = 11;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 5;</code>
+     * <code>uint32 point_id = 11;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -195,10 +195,10 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
       return sceneId_;
     }
 
-    public static final int RECOMMEND_DUNGEON_ID_FIELD_NUMBER = 7;
+    public static final int RECOMMEND_DUNGEON_ID_FIELD_NUMBER = 8;
     private int recommendDungeonId_ = 0;
     /**
-     * <code>uint32 recommend_dungeon_id = 7;</code>
+     * <code>uint32 recommend_dungeon_id = 8;</code>
      * @return The recommendDungeonId.
      */
     @java.lang.Override
@@ -220,28 +220,36 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (FirstPassRewardStatus_ != 0) {
-        output.writeUInt32(2, FirstPassRewardStatus_);
-      }
-      for (int i = 0; i < dungeonEntryList_.size(); i++) {
-        output.writeMessage(3, dungeonEntryList_.get(i));
-      }
       if (sceneId_ != 0) {
         output.writeUInt32(4, sceneId_);
       }
-      if (pointId_ != 0) {
-        output.writeUInt32(5, pointId_);
-      }
       if (recommendDungeonId_ != 0) {
-        output.writeUInt32(7, recommendDungeonId_);
+        output.writeUInt32(8, recommendDungeonId_);
+      }
+      if (pointId_ != 0) {
+        output.writeUInt32(11, pointId_);
+      }
+      for (int i = 0; i < dungeonEntryList_.size(); i++) {
+        output.writeMessage(13, dungeonEntryList_.get(i));
+      }
+      if (FirstPassRewardStatus_ != 0) {
+        output.writeUInt32(14, FirstPassRewardStatus_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (FirstPassRewardStatus_ != 0) {
+      if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, FirstPassRewardStatus_);
+          .computeUInt32Size(4, sceneId_);
+      }
+      if (recommendDungeonId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, recommendDungeonId_);
+      }
+      if (pointId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, pointId_);
       }
 
           {
@@ -252,17 +260,9 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
             }
             size += 1 * count;
           }
-      if (sceneId_ != 0) {
+      if (FirstPassRewardStatus_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sceneId_);
-      }
-      if (pointId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, pointId_);
-      }
-      if (recommendDungeonId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, recommendDungeonId_);
+          .computeUInt32Size(14, FirstPassRewardStatus_);
       }
       return size;
     }
@@ -597,12 +597,22 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 16: {
-                FirstPassRewardStatus_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+              case 32: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 16
-              case 26: {
+              } // case 32
+              case 64: {
+                recommendDungeonId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 64
+              case 88: {
+                pointId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 106: {
                 emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.parser(),
@@ -614,22 +624,12 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
                   dungeonEntryListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
-              case 32: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              } // case 106
+              case 112: {
+                FirstPassRewardStatus_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 40: {
-                pointId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 56: {
-                recommendDungeonId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 56
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -660,7 +660,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder> dungeonEntryListBuilder_;
 
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> getDungeonEntryListList() {
         if (dungeonEntryListBuilder_ == null) {
@@ -670,7 +670,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public int getDungeonEntryListCount() {
         if (dungeonEntryListBuilder_ == null) {
@@ -680,7 +680,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo getDungeonEntryList(int index) {
         if (dungeonEntryListBuilder_ == null) {
@@ -690,7 +690,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder setDungeonEntryList(
           int index, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo value) {
@@ -705,7 +705,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder setDungeonEntryList(
           int index, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder builderForValue) {
@@ -719,7 +719,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder addDungeonEntryList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo value) {
         if (dungeonEntryListBuilder_ == null) {
@@ -733,7 +733,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder addDungeonEntryList(
           int index, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo value) {
@@ -748,7 +748,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder addDungeonEntryList(
           emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder builderForValue) {
@@ -762,7 +762,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder addDungeonEntryList(
           int index, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder builderForValue) {
@@ -776,7 +776,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder addAllDungeonEntryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> values) {
@@ -791,7 +791,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder clearDungeonEntryList() {
         if (dungeonEntryListBuilder_ == null) {
@@ -804,7 +804,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public Builder removeDungeonEntryList(int index) {
         if (dungeonEntryListBuilder_ == null) {
@@ -817,14 +817,14 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder getDungeonEntryListBuilder(
           int index) {
         return internalGetDungeonEntryListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder getDungeonEntryListOrBuilder(
           int index) {
@@ -834,7 +834,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder> 
            getDungeonEntryListOrBuilderList() {
@@ -845,14 +845,14 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder addDungeonEntryListBuilder() {
         return internalGetDungeonEntryListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder addDungeonEntryListBuilder(
           int index) {
@@ -860,7 +860,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 3;</code>
+       * <code>repeated .DungeonEntryInfo dungeon_entry_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder> 
            getDungeonEntryListBuilderList() {
@@ -883,7 +883,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
 
       private int FirstPassRewardStatus_ ;
       /**
-       * <code>uint32 _first_pass_reward_status = 2;</code>
+       * <code>uint32 _first_pass_reward_status = 14;</code>
        * @return The firstPassRewardStatus.
        */
       @java.lang.Override
@@ -891,7 +891,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return FirstPassRewardStatus_;
       }
       /**
-       * <code>uint32 _first_pass_reward_status = 2;</code>
+       * <code>uint32 _first_pass_reward_status = 14;</code>
        * @param value The firstPassRewardStatus to set.
        * @return This builder for chaining.
        */
@@ -903,7 +903,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 _first_pass_reward_status = 2;</code>
+       * <code>uint32 _first_pass_reward_status = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearFirstPassRewardStatus() {
@@ -915,7 +915,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 5;</code>
+       * <code>uint32 point_id = 11;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -923,7 +923,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 5;</code>
+       * <code>uint32 point_id = 11;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -935,7 +935,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 point_id = 5;</code>
+       * <code>uint32 point_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -979,7 +979,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
 
       private int recommendDungeonId_ ;
       /**
-       * <code>uint32 recommend_dungeon_id = 7;</code>
+       * <code>uint32 recommend_dungeon_id = 8;</code>
        * @return The recommendDungeonId.
        */
       @java.lang.Override
@@ -987,7 +987,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return recommendDungeonId_;
       }
       /**
-       * <code>uint32 recommend_dungeon_id = 7;</code>
+       * <code>uint32 recommend_dungeon_id = 8;</code>
        * @param value The recommendDungeonId to set.
        * @return This builder for chaining.
        */
@@ -999,7 +999,7 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 recommend_dungeon_id = 7;</code>
+       * <code>uint32 recommend_dungeon_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRecommendDungeonId() {
@@ -1076,10 +1076,10 @@ public final class DungeonEntryPointInfoOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033DungeonEntryPointInfo.proto\032\026DungeonEn" +
       "tryInfo.proto\"\253\001\n\025DungeonEntryPointInfo\022" +
-      "-\n\022dungeon_entry_list\030\003 \003(\0132\021.DungeonEnt" +
-      "ryInfo\022!\n\031_first_pass_reward_status\030\002 \001(" +
-      "\r\022\020\n\010point_id\030\005 \001(\r\022\020\n\010scene_id\030\004 \001(\r\022\034\n" +
-      "\024recommend_dungeon_id\030\007 \001(\rB\033\n\031emu.grass" +
+      "-\n\022dungeon_entry_list\030\r \003(\0132\021.DungeonEnt" +
+      "ryInfo\022!\n\031_first_pass_reward_status\030\016 \001(" +
+      "\r\022\020\n\010point_id\030\013 \001(\r\022\020\n\010scene_id\030\004 \001(\r\022\034\n" +
+      "\024recommend_dungeon_id\030\010 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

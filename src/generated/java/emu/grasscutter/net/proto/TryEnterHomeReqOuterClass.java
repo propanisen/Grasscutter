@@ -31,25 +31,25 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_point = 8;</code>
+     * <code>uint32 target_point = 6;</code>
      * @return The targetPoint.
      */
     int getTargetPoint();
 
     /**
-     * <code>bool is_transfer_to_safe_point = 14;</code>
+     * <code>bool is_transfer_to_safe_point = 1;</code>
      * @return The isTransferToSafePoint.
      */
     boolean getIsTransferToSafePoint();
 
     /**
-     * <code>bool _is_transfer_to_main_house_point = 2;</code>
+     * <code>bool _is_transfer_to_main_house_point = 11;</code>
      * @return The isTransferToMainHousePoint.
      */
     boolean getIsTransferToMainHousePoint();
 
     /**
-     * <code>uint32 target_uid = 10;</code>
+     * <code>uint32 target_uid = 14;</code>
      * @return The targetUid.
      */
     int getTargetUid();
@@ -96,10 +96,10 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.TryEnterHomeReqOuterClass.TryEnterHomeReq.class, emu.grasscutter.net.proto.TryEnterHomeReqOuterClass.TryEnterHomeReq.Builder.class);
     }
 
-    public static final int TARGET_POINT_FIELD_NUMBER = 8;
+    public static final int TARGET_POINT_FIELD_NUMBER = 6;
     private int targetPoint_ = 0;
     /**
-     * <code>uint32 target_point = 8;</code>
+     * <code>uint32 target_point = 6;</code>
      * @return The targetPoint.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
       return targetPoint_;
     }
 
-    public static final int IS_TRANSFER_TO_SAFE_POINT_FIELD_NUMBER = 14;
+    public static final int IS_TRANSFER_TO_SAFE_POINT_FIELD_NUMBER = 1;
     private boolean isTransferToSafePoint_ = false;
     /**
-     * <code>bool is_transfer_to_safe_point = 14;</code>
+     * <code>bool is_transfer_to_safe_point = 1;</code>
      * @return The isTransferToSafePoint.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
       return isTransferToSafePoint_;
     }
 
-    public static final int _IS_TRANSFER_TO_MAIN_HOUSE_POINT_FIELD_NUMBER = 2;
+    public static final int _IS_TRANSFER_TO_MAIN_HOUSE_POINT_FIELD_NUMBER = 11;
     private boolean IsTransferToMainHousePoint_ = false;
     /**
-     * <code>bool _is_transfer_to_main_house_point = 2;</code>
+     * <code>bool _is_transfer_to_main_house_point = 11;</code>
      * @return The isTransferToMainHousePoint.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
       return IsTransferToMainHousePoint_;
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 10;
+    public static final int TARGET_UID_FIELD_NUMBER = 14;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 10;</code>
+     * <code>uint32 target_uid = 14;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (IsTransferToMainHousePoint_ != false) {
-        output.writeBool(2, IsTransferToMainHousePoint_);
+      if (isTransferToSafePoint_ != false) {
+        output.writeBool(1, isTransferToSafePoint_);
       }
       if (targetPoint_ != 0) {
-        output.writeUInt32(8, targetPoint_);
+        output.writeUInt32(6, targetPoint_);
+      }
+      if (IsTransferToMainHousePoint_ != false) {
+        output.writeBool(11, IsTransferToMainHousePoint_);
       }
       if (targetUid_ != 0) {
-        output.writeUInt32(10, targetUid_);
-      }
-      if (isTransferToSafePoint_ != false) {
-        output.writeBool(14, isTransferToSafePoint_);
+        output.writeUInt32(14, targetUid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (IsTransferToMainHousePoint_ != false) {
+      if (isTransferToSafePoint_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, IsTransferToMainHousePoint_);
+          .computeBoolSize(1, isTransferToSafePoint_);
       }
       if (targetPoint_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, targetPoint_);
+          .computeUInt32Size(6, targetPoint_);
+      }
+      if (IsTransferToMainHousePoint_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, IsTransferToMainHousePoint_);
       }
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, targetUid_);
-      }
-      if (isTransferToSafePoint_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isTransferToSafePoint_);
+          .computeUInt32Size(14, targetUid_);
       }
       return size;
     }
@@ -469,24 +469,24 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 16: {
-                IsTransferToMainHousePoint_ = input.readBool();
-                bitField0_ |= 0x00000004;
+              case 8: {
+                isTransferToSafePoint_ = input.readBool();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 64: {
+              } // case 8
+              case 48: {
                 targetPoint_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 80: {
+              } // case 48
+              case 88: {
+                IsTransferToMainHousePoint_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 112: {
                 targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 112: {
-                isTransferToSafePoint_ = input.readBool();
-                bitField0_ |= 0x00000002;
                 break;
               } // case 112
               default: {
@@ -508,7 +508,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
 
       private int targetPoint_ ;
       /**
-       * <code>uint32 target_point = 8;</code>
+       * <code>uint32 target_point = 6;</code>
        * @return The targetPoint.
        */
       @java.lang.Override
@@ -516,7 +516,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return targetPoint_;
       }
       /**
-       * <code>uint32 target_point = 8;</code>
+       * <code>uint32 target_point = 6;</code>
        * @param value The targetPoint to set.
        * @return This builder for chaining.
        */
@@ -528,7 +528,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 target_point = 8;</code>
+       * <code>uint32 target_point = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetPoint() {
@@ -540,7 +540,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
 
       private boolean isTransferToSafePoint_ ;
       /**
-       * <code>bool is_transfer_to_safe_point = 14;</code>
+       * <code>bool is_transfer_to_safe_point = 1;</code>
        * @return The isTransferToSafePoint.
        */
       @java.lang.Override
@@ -548,7 +548,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return isTransferToSafePoint_;
       }
       /**
-       * <code>bool is_transfer_to_safe_point = 14;</code>
+       * <code>bool is_transfer_to_safe_point = 1;</code>
        * @param value The isTransferToSafePoint to set.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool is_transfer_to_safe_point = 14;</code>
+       * <code>bool is_transfer_to_safe_point = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTransferToSafePoint() {
@@ -572,7 +572,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
 
       private boolean IsTransferToMainHousePoint_ ;
       /**
-       * <code>bool _is_transfer_to_main_house_point = 2;</code>
+       * <code>bool _is_transfer_to_main_house_point = 11;</code>
        * @return The isTransferToMainHousePoint.
        */
       @java.lang.Override
@@ -580,7 +580,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return IsTransferToMainHousePoint_;
       }
       /**
-       * <code>bool _is_transfer_to_main_house_point = 2;</code>
+       * <code>bool _is_transfer_to_main_house_point = 11;</code>
        * @param value The isTransferToMainHousePoint to set.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool _is_transfer_to_main_house_point = 2;</code>
+       * <code>bool _is_transfer_to_main_house_point = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTransferToMainHousePoint() {
@@ -604,7 +604,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 10;</code>
+       * <code>uint32 target_uid = 14;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -612,7 +612,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 10;</code>
+       * <code>uint32 target_uid = 14;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 target_uid = 10;</code>
+       * <code>uint32 target_uid = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -700,9 +700,9 @@ public final class TryEnterHomeReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025TryEnterHomeReq.proto\"\210\001\n\017TryEnterHome" +
-      "Req\022\024\n\014target_point\030\010 \001(\r\022!\n\031is_transfer" +
-      "_to_safe_point\030\016 \001(\010\022(\n _is_transfer_to_" +
-      "main_house_point\030\002 \001(\010\022\022\n\ntarget_uid\030\n \001" +
+      "Req\022\024\n\014target_point\030\006 \001(\r\022!\n\031is_transfer" +
+      "_to_safe_point\030\001 \001(\010\022(\n _is_transfer_to_" +
+      "main_house_point\030\013 \001(\010\022\022\n\ntarget_uid\030\016 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

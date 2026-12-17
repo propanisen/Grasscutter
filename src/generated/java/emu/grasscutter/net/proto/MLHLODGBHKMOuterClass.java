@@ -55,13 +55,13 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>bool is_open = 2;</code>
+     * <code>bool is_open = 15;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 11;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
@@ -85,7 +85,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
     int getPBBBLFJECID();
 
     /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 14;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -186,10 +186,10 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
       return lIFIMBEPICC_.get(index);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    public static final int IS_OPEN_FIELD_NUMBER = 15;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 2;</code>
+     * <code>bool is_open = 15;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -197,10 +197,10 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 3;
+    public static final int IS_FINISH_FIELD_NUMBER = 11;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 3;</code>
+     * <code>bool is_finish = 11;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -241,10 +241,10 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
       return pBBBLFJECID_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 5;
+    public static final int LEVEL_ID_FIELD_NUMBER = 14;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 14;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -288,17 +288,17 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isOpen_ != false) {
-        output.writeBool(2, isOpen_);
-      }
-      if (isFinish_ != false) {
-        output.writeBool(3, isFinish_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(5, levelId_);
-      }
       for (int i = 0; i < lIFIMBEPICC_.size(); i++) {
         output.writeMessage(6, lIFIMBEPICC_.get(i));
+      }
+      if (isFinish_ != false) {
+        output.writeBool(11, isFinish_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(14, levelId_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(15, isOpen_);
       }
       if (pAEIDOBHKMA_ != 0) {
         output.writeUInt32(20001, pAEIDOBHKMA_);
@@ -319,18 +319,6 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isOpen_);
-      }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isFinish_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, levelId_);
-      }
 
           {
             final int count = lIFIMBEPICC_.size();
@@ -340,6 +328,18 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isFinish_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, levelId_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isOpen_);
+      }
       if (pAEIDOBHKMA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20001, pAEIDOBHKMA_);
@@ -739,21 +739,6 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 24: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 40: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 40
               case 50: {
                 emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo m =
                     input.readMessage(
@@ -767,6 +752,21 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 50
+              case 88: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 112: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 112
+              case 120: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               case 160008: {
                 pAEIDOBHKMA_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
@@ -1045,7 +1045,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 2;</code>
+       * <code>bool is_open = 15;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -1053,7 +1053,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 2;</code>
+       * <code>bool is_open = 15;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -1065,7 +1065,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 2;</code>
+       * <code>bool is_open = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -1077,7 +1077,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 11;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -1085,7 +1085,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 11;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -1097,7 +1097,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>bool is_finish = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -1205,7 +1205,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 14;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1213,7 +1213,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 14;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1225,7 +1225,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1366,10 +1366,10 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021MLHLODGBHKM.proto\032\024ShowAvatarInfo.prot" +
       "o\"\334\001\n\013MLHLODGBHKM\022$\n\013LIFIMBEPICC\030\006 \003(\0132\017" +
-      ".ShowAvatarInfo\022\017\n\007is_open\030\002 \001(\010\022\021\n\tis_f" +
-      "inish\030\003 \001(\010\022\025\n\013PAEIDOBHKMA\030\241\234\001 \001(\r\022\025\n\013FC" +
+      ".ShowAvatarInfo\022\017\n\007is_open\030\017 \001(\010\022\021\n\tis_f" +
+      "inish\030\013 \001(\010\022\025\n\013PAEIDOBHKMA\030\241\234\001 \001(\r\022\025\n\013FC" +
       "JFGPBEEKD\030\242\234\001 \001(\r\022\025\n\013PBBBLFJECID\030\243\234\001 \001(\r" +
-      "\022\020\n\010level_id\030\005 \001(\r\022\025\n\013GHNIABHCKPO\030\244\234\001 \001(" +
+      "\022\020\n\010level_id\030\016 \001(\r\022\025\n\013GHNIABHCKPO\030\244\234\001 \001(" +
       "\r\022\025\n\013MLIINJCDNGJ\030\245\234\001 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };

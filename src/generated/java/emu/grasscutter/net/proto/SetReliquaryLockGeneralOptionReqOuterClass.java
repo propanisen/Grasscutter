@@ -31,13 +31,13 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 option_id = 4;</code>
+     * <code>uint32 option_id = 3;</code>
      * @return The optionId.
      */
     int getOptionId();
 
     /**
-     * <code>bool is_open = 9;</code>
+     * <code>bool is_open = 6;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
@@ -84,10 +84,10 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
               emu.grasscutter.net.proto.SetReliquaryLockGeneralOptionReqOuterClass.SetReliquaryLockGeneralOptionReq.class, emu.grasscutter.net.proto.SetReliquaryLockGeneralOptionReqOuterClass.SetReliquaryLockGeneralOptionReq.Builder.class);
     }
 
-    public static final int OPTION_ID_FIELD_NUMBER = 4;
+    public static final int OPTION_ID_FIELD_NUMBER = 3;
     private int optionId_ = 0;
     /**
-     * <code>uint32 option_id = 4;</code>
+     * <code>uint32 option_id = 3;</code>
      * @return The optionId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
       return optionId_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 9;
+    public static final int IS_OPEN_FIELD_NUMBER = 6;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 9;</code>
+     * <code>bool is_open = 6;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (optionId_ != 0) {
-        output.writeUInt32(4, optionId_);
+        output.writeUInt32(3, optionId_);
       }
       if (isOpen_ != false) {
-        output.writeBool(9, isOpen_);
+        output.writeBool(6, isOpen_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
       int size = 0;
       if (optionId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, optionId_);
+          .computeUInt32Size(3, optionId_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isOpen_);
+          .computeBoolSize(6, isOpen_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 24: {
                 optionId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 72: {
+              } // case 24
+              case 48: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
 
       private int optionId_ ;
       /**
-       * <code>uint32 option_id = 4;</code>
+       * <code>uint32 option_id = 3;</code>
        * @return The optionId.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
         return optionId_;
       }
       /**
-       * <code>uint32 option_id = 4;</code>
+       * <code>uint32 option_id = 3;</code>
        * @param value The optionId to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
         return this;
       }
       /**
-       * <code>uint32 option_id = 4;</code>
+       * <code>uint32 option_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOptionId() {
@@ -459,7 +459,7 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 6;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 6;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
         return this;
       }
       /**
-       * <code>bool is_open = 9;</code>
+       * <code>bool is_open = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -556,7 +556,7 @@ public final class SetReliquaryLockGeneralOptionReqOuterClass extends com.google
     java.lang.String[] descriptorData = {
       "\n&SetReliquaryLockGeneralOptionReq.proto" +
       "\"F\n SetReliquaryLockGeneralOptionReq\022\021\n\t" +
-      "option_id\030\004 \001(\r\022\017\n\007is_open\030\t \001(\010B\033\n\031emu." +
+      "option_id\030\003 \001(\r\022\017\n\007is_open\030\006 \001(\010B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

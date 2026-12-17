@@ -3,5 +3,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message _GameplayRecommendationElementWeaponRequest {
-  uint32 element_type = 6;
+  uint32 element_type = 3;
 }

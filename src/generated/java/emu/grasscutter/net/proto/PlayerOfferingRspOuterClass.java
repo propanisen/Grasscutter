@@ -31,41 +31,41 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>.PlayerOfferingData offering_data = 14;</code>
+     * <code>.PlayerOfferingData offering_data = 1;</code>
      * @return Whether the offeringData field is set.
      */
     boolean hasOfferingData();
     /**
-     * <code>.PlayerOfferingData offering_data = 14;</code>
+     * <code>.PlayerOfferingData offering_data = 1;</code>
      * @return The offeringData.
      */
     emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData getOfferingData();
     /**
-     * <code>.PlayerOfferingData offering_data = 14;</code>
+     * <code>.PlayerOfferingData offering_data = 1;</code>
      */
     emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder getOfferingDataOrBuilder();
 
@@ -119,18 +119,18 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int ITEM_LIST_FIELD_NUMBER = 10;
+    public static final int ITEM_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -138,21 +138,21 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -160,10 +160,10 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
       return itemList_.get(index);
     }
 
-    public static final int OFFERING_DATA_FIELD_NUMBER = 14;
+    public static final int OFFERING_DATA_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData offeringData_;
     /**
-     * <code>.PlayerOfferingData offering_data = 14;</code>
+     * <code>.PlayerOfferingData offering_data = 1;</code>
      * @return Whether the offeringData field is set.
      */
     @java.lang.Override
@@ -171,7 +171,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.PlayerOfferingData offering_data = 14;</code>
+     * <code>.PlayerOfferingData offering_data = 1;</code>
      * @return The offeringData.
      */
     @java.lang.Override
@@ -179,7 +179,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
       return offeringData_ == null ? emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.getDefaultInstance() : offeringData_;
     }
     /**
-     * <code>.PlayerOfferingData offering_data = 14;</code>
+     * <code>.PlayerOfferingData offering_data = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder getOfferingDataOrBuilder() {
@@ -211,19 +211,23 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getOfferingData());
+      }
       if (retcode_ != 0) {
         output.writeInt32(2, retcode_);
       }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(10, itemList_.get(i));
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getOfferingData());
+        output.writeMessage(15, itemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getOfferingData());
+      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, retcode_);
@@ -237,10 +241,6 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getOfferingData());
-      }
       return size;
     }
     @java.lang.Override
@@ -573,12 +573,19 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
+              case 10: {
+                input.readMessage(
+                    internalGetOfferingDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 10
               case 16: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 16
-              case 82: {
+              case 122: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -590,14 +597,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 114: {
-                input.readMessage(
-                    internalGetOfferingDataFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 114
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -628,7 +628,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -638,7 +638,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -648,7 +648,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -658,7 +658,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -673,7 +673,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -687,7 +687,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -701,7 +701,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -716,7 +716,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -730,7 +730,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -744,7 +744,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -759,7 +759,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -772,7 +772,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -785,14 +785,14 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -802,7 +802,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -813,14 +813,14 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -828,7 +828,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -853,14 +853,14 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder> offeringDataBuilder_;
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        * @return Whether the offeringData field is set.
        */
       public boolean hasOfferingData() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        * @return The offeringData.
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData getOfferingData() {
@@ -871,7 +871,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        */
       public Builder setOfferingData(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData value) {
         if (offeringDataBuilder_ == null) {
@@ -885,7 +885,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        */
       public Builder setOfferingData(
           emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder builderForValue) {
@@ -899,7 +899,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        */
       public Builder mergeOfferingData(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData value) {
         if (offeringDataBuilder_ == null) {
@@ -920,7 +920,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        */
       public Builder clearOfferingData() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -933,7 +933,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder getOfferingDataBuilder() {
         bitField0_ |= 0x00000002;
@@ -941,7 +941,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         return internalGetOfferingDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        */
       public emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder getOfferingDataOrBuilder() {
         if (offeringDataBuilder_ != null) {
@@ -952,7 +952,7 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.PlayerOfferingData offering_data = 14;</code>
+       * <code>.PlayerOfferingData offering_data = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.Builder, emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingDataOrBuilder> 
@@ -1067,8 +1067,8 @@ public final class PlayerOfferingRspOuterClass extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\027PlayerOfferingRsp.proto\032\017ItemParam.pro" +
       "to\032\030PlayerOfferingData.proto\"o\n\021PlayerOf" +
-      "feringRsp\022\035\n\titem_list\030\n \003(\0132\n.ItemParam" +
-      "\022*\n\roffering_data\030\016 \001(\0132\023.PlayerOffering" +
+      "feringRsp\022\035\n\titem_list\030\017 \003(\0132\n.ItemParam" +
+      "\022*\n\roffering_data\030\001 \001(\0132\023.PlayerOffering" +
       "Data\022\017\n\007retcode\030\002 \001(\005B\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };

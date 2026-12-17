@@ -31,43 +31,43 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> 
         getQuestVarOpListList();
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp getQuestVarOpList(int index);
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     int getQuestVarOpListCount();
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOpOrBuilder> 
         getQuestVarOpListOrBuilderList();
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOpOrBuilder getQuestVarOpListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 quest_id = 1;</code>
+     * <code>uint32 quest_id = 3;</code>
      * @return The questId.
      */
     int getQuestId();
 
     /**
-     * <code>uint32 parent_quest_var_seq = 4;</code>
+     * <code>uint32 parent_quest_var_seq = 13;</code>
      * @return The parentQuestVarSeq.
      */
     int getParentQuestVarSeq();
 
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 1;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
@@ -115,18 +115,18 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.QuestUpdateQuestVarReqOuterClass.QuestUpdateQuestVarReq.class, emu.grasscutter.net.proto.QuestUpdateQuestVarReqOuterClass.QuestUpdateQuestVarReq.Builder.class);
     }
 
-    public static final int QUEST_VAR_OP_LIST_FIELD_NUMBER = 3;
+    public static final int QUEST_VAR_OP_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> questVarOpList_;
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> getQuestVarOpListList() {
       return questVarOpList_;
     }
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOpOrBuilder> 
@@ -134,21 +134,21 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
       return questVarOpList_;
     }
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     @java.lang.Override
     public int getQuestVarOpListCount() {
       return questVarOpList_.size();
     }
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp getQuestVarOpList(int index) {
       return questVarOpList_.get(index);
     }
     /**
-     * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+     * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOpOrBuilder getQuestVarOpListOrBuilder(
@@ -156,10 +156,10 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
       return questVarOpList_.get(index);
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 1;
+    public static final int QUEST_ID_FIELD_NUMBER = 3;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 1;</code>
+     * <code>uint32 quest_id = 3;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -167,10 +167,10 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
       return questId_;
     }
 
-    public static final int PARENT_QUEST_VAR_SEQ_FIELD_NUMBER = 4;
+    public static final int PARENT_QUEST_VAR_SEQ_FIELD_NUMBER = 13;
     private int parentQuestVarSeq_ = 0;
     /**
-     * <code>uint32 parent_quest_var_seq = 4;</code>
+     * <code>uint32 parent_quest_var_seq = 13;</code>
      * @return The parentQuestVarSeq.
      */
     @java.lang.Override
@@ -178,10 +178,10 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
       return parentQuestVarSeq_;
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 9;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 1;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 1;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -203,25 +203,29 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (parentQuestId_ != 0) {
+        output.writeUInt32(1, parentQuestId_);
+      }
       if (questId_ != 0) {
-        output.writeUInt32(1, questId_);
+        output.writeUInt32(3, questId_);
       }
       for (int i = 0; i < questVarOpList_.size(); i++) {
-        output.writeMessage(3, questVarOpList_.get(i));
+        output.writeMessage(5, questVarOpList_.get(i));
       }
       if (parentQuestVarSeq_ != 0) {
-        output.writeUInt32(4, parentQuestVarSeq_);
-      }
-      if (parentQuestId_ != 0) {
-        output.writeUInt32(9, parentQuestId_);
+        output.writeUInt32(13, parentQuestVarSeq_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (parentQuestId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, parentQuestId_);
+      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, questId_);
+          .computeUInt32Size(3, questId_);
       }
 
           {
@@ -234,11 +238,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
           }
       if (parentQuestVarSeq_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, parentQuestVarSeq_);
-      }
-      if (parentQuestId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, parentQuestId_);
+          .computeUInt32Size(13, parentQuestVarSeq_);
       }
       return size;
     }
@@ -563,11 +563,16 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 8: {
+                parentQuestId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 8
+              case 24: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 8
-              case 26: {
+              } // case 24
+              case 42: {
                 emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp m =
                     input.readMessage(
                         emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.parser(),
@@ -579,17 +584,12 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
                   questVarOpListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
-              case 32: {
+              } // case 42
+              case 104: {
                 parentQuestVarSeq_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 72: {
-                parentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -620,7 +620,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOpOrBuilder> questVarOpListBuilder_;
 
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> getQuestVarOpListList() {
         if (questVarOpListBuilder_ == null) {
@@ -630,7 +630,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public int getQuestVarOpListCount() {
         if (questVarOpListBuilder_ == null) {
@@ -640,7 +640,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp getQuestVarOpList(int index) {
         if (questVarOpListBuilder_ == null) {
@@ -650,7 +650,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder setQuestVarOpList(
           int index, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp value) {
@@ -665,7 +665,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder setQuestVarOpList(
           int index, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder addQuestVarOpList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp value) {
         if (questVarOpListBuilder_ == null) {
@@ -693,7 +693,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder addQuestVarOpList(
           int index, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp value) {
@@ -708,7 +708,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder addQuestVarOpList(
           emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder addQuestVarOpList(
           int index, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder builderForValue) {
@@ -736,7 +736,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder addAllQuestVarOpList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> values) {
@@ -751,7 +751,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder clearQuestVarOpList() {
         if (questVarOpListBuilder_ == null) {
@@ -764,7 +764,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public Builder removeQuestVarOpList(int index) {
         if (questVarOpListBuilder_ == null) {
@@ -777,14 +777,14 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder getQuestVarOpListBuilder(
           int index) {
         return internalGetQuestVarOpListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOpOrBuilder getQuestVarOpListOrBuilder(
           int index) {
@@ -794,7 +794,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOpOrBuilder> 
            getQuestVarOpListOrBuilderList() {
@@ -805,14 +805,14 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder addQuestVarOpListBuilder() {
         return internalGetQuestVarOpListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.getDefaultInstance());
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder addQuestVarOpListBuilder(
           int index) {
@@ -820,7 +820,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
             index, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.getDefaultInstance());
       }
       /**
-       * <code>repeated .QuestVarOp quest_var_op_list = 3;</code>
+       * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder> 
            getQuestVarOpListBuilderList() {
@@ -843,7 +843,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 1;</code>
+       * <code>uint32 quest_id = 3;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -851,7 +851,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 1;</code>
+       * <code>uint32 quest_id = 3;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -863,7 +863,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 quest_id = 1;</code>
+       * <code>uint32 quest_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -875,7 +875,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
 
       private int parentQuestVarSeq_ ;
       /**
-       * <code>uint32 parent_quest_var_seq = 4;</code>
+       * <code>uint32 parent_quest_var_seq = 13;</code>
        * @return The parentQuestVarSeq.
        */
       @java.lang.Override
@@ -883,7 +883,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return parentQuestVarSeq_;
       }
       /**
-       * <code>uint32 parent_quest_var_seq = 4;</code>
+       * <code>uint32 parent_quest_var_seq = 13;</code>
        * @param value The parentQuestVarSeq to set.
        * @return This builder for chaining.
        */
@@ -895,7 +895,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 parent_quest_var_seq = 4;</code>
+       * <code>uint32 parent_quest_var_seq = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestVarSeq() {
@@ -907,7 +907,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 1;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -915,7 +915,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 1;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -927,7 +927,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -1004,9 +1004,9 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034QuestUpdateQuestVarReq.proto\032\020QuestVar" +
       "Op.proto\"\211\001\n\026QuestUpdateQuestVarReq\022&\n\021q" +
-      "uest_var_op_list\030\003 \003(\0132\013.QuestVarOp\022\020\n\010q" +
-      "uest_id\030\001 \001(\r\022\034\n\024parent_quest_var_seq\030\004 " +
-      "\001(\r\022\027\n\017parent_quest_id\030\t \001(\rB\033\n\031emu.gras" +
+      "uest_var_op_list\030\005 \003(\0132\013.QuestVarOp\022\020\n\010q" +
+      "uest_id\030\003 \001(\r\022\034\n\024parent_quest_var_seq\030\r " +
+      "\001(\r\022\027\n\017parent_quest_id\030\001 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

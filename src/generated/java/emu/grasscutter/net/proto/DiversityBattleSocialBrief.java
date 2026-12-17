@@ -31,37 +31,37 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN> 
         getTeamListList();
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN getTeamList(int index);
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     int getTeamListCount();
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBENOrBuilder> 
         getTeamListOrBuilderList();
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBENOrBuilder getTeamListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 difficulty_id = 13;</code>
+     * <code>uint32 difficulty_id = 10;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>uint32 score = 9;</code>
+     * <code>uint32 score = 15;</code>
      * @return The score.
      */
     int getScore();
@@ -109,18 +109,18 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.DiversityBattleSocialBrief._DiversityBattleSocialBrief.class, emu.grasscutter.net.proto.DiversityBattleSocialBrief._DiversityBattleSocialBrief.Builder.class);
     }
 
-    public static final int TEAM_LIST_FIELD_NUMBER = 2;
+    public static final int TEAM_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN> teamList_;
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN> getTeamListList() {
       return teamList_;
     }
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBENOrBuilder> 
@@ -128,21 +128,21 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
       return teamList_;
     }
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     @java.lang.Override
     public int getTeamListCount() {
       return teamList_.size();
     }
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN getTeamList(int index) {
       return teamList_.get(index);
     }
     /**
-     * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+     * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBENOrBuilder getTeamListOrBuilder(
@@ -150,10 +150,10 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
       return teamList_.get(index);
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 13;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 10;
     private int difficultyId_ = 0;
     /**
-     * <code>uint32 difficulty_id = 13;</code>
+     * <code>uint32 difficulty_id = 10;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
       return difficultyId_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 9;
+    public static final int SCORE_FIELD_NUMBER = 15;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 9;</code>
+     * <code>uint32 score = 15;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -186,19 +186,23 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (difficultyId_ != 0) {
+        output.writeUInt32(10, difficultyId_);
+      }
       for (int i = 0; i < teamList_.size(); i++) {
-        output.writeMessage(2, teamList_.get(i));
+        output.writeMessage(14, teamList_.get(i));
       }
       if (score_ != 0) {
-        output.writeUInt32(9, score_);
-      }
-      if (difficultyId_ != 0) {
-        output.writeUInt32(13, difficultyId_);
+        output.writeUInt32(15, score_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (difficultyId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, difficultyId_);
+      }
 
           {
             final int count = teamList_.size();
@@ -210,11 +214,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
           }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, score_);
-      }
-      if (difficultyId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, difficultyId_);
+          .computeUInt32Size(15, score_);
       }
       return size;
     }
@@ -527,7 +527,12 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 80: {
+                difficultyId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 114: {
                 emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN m =
                     input.readMessage(
                         emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.parser(),
@@ -539,17 +544,12 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
                   teamListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 72: {
+              } // case 114
+              case 120: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
-              case 104: {
-                difficultyId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN, emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder, emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBENOrBuilder> teamListBuilder_;
 
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN> getTeamListList() {
         if (teamListBuilder_ == null) {
@@ -590,7 +590,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public int getTeamListCount() {
         if (teamListBuilder_ == null) {
@@ -600,7 +600,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN getTeamList(int index) {
         if (teamListBuilder_ == null) {
@@ -610,7 +610,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder setTeamList(
           int index, emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN value) {
@@ -625,7 +625,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder setTeamList(
           int index, emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder addTeamList(emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN value) {
         if (teamListBuilder_ == null) {
@@ -653,7 +653,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder addTeamList(
           int index, emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN value) {
@@ -668,7 +668,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder addTeamList(
           emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder builderForValue) {
@@ -682,7 +682,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder addTeamList(
           int index, emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder builderForValue) {
@@ -696,7 +696,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder addAllTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN> values) {
@@ -711,7 +711,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder clearTeamList() {
         if (teamListBuilder_ == null) {
@@ -724,7 +724,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public Builder removeTeamList(int index) {
         if (teamListBuilder_ == null) {
@@ -737,14 +737,14 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder getTeamListBuilder(
           int index) {
         return internalGetTeamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBENOrBuilder getTeamListOrBuilder(
           int index) {
@@ -754,7 +754,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBENOrBuilder> 
            getTeamListOrBuilderList() {
@@ -765,14 +765,14 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder addTeamListBuilder() {
         return internalGetTeamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.getDefaultInstance());
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder addTeamListBuilder(
           int index) {
@@ -780,7 +780,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.getDefaultInstance());
       }
       /**
-       * <code>repeated .JHJLAHGFBEN team_list = 2;</code>
+       * <code>repeated .JHJLAHGFBEN team_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JHJLAHGFBENOuterClass.JHJLAHGFBEN.Builder> 
            getTeamListBuilderList() {
@@ -803,7 +803,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 13;</code>
+       * <code>uint32 difficulty_id = 10;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -811,7 +811,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 13;</code>
+       * <code>uint32 difficulty_id = 10;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -823,7 +823,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 13;</code>
+       * <code>uint32 difficulty_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -835,7 +835,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
 
       private int score_ ;
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return score_;
       }
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -932,8 +932,8 @@ public final class DiversityBattleSocialBrief extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_DiversityBattleSocialBrief.proto\032\021JHJ" +
       "LAHGFBEN.proto\"d\n\033_DiversityBattleSocial" +
-      "Brief\022\037\n\tteam_list\030\002 \003(\0132\014.JHJLAHGFBEN\022\025" +
-      "\n\rdifficulty_id\030\r \001(\r\022\r\n\005score\030\t \001(\rB\033\n\031" +
+      "Brief\022\037\n\tteam_list\030\016 \003(\0132\014.JHJLAHGFBEN\022\025" +
+      "\n\rdifficulty_id\030\n \001(\r\022\r\n\005score\030\017 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

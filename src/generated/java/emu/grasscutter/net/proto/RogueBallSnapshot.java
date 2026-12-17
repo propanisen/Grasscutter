@@ -253,13 +253,13 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         int index);
 
     /**
-     * <code>uint32 cost_time = 3;</code>
+     * <code>uint32 cost_time = 4;</code>
      * @return The costTime.
      */
     int getCostTime();
 
     /**
-     * <code>uint32 _auto_chess_equip_id = 1;</code>
+     * <code>uint32 _auto_chess_equip_id = 15;</code>
      * @return The autoChessEquipId.
      */
     int getAutoChessEquipId();
@@ -271,7 +271,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
     int getLFODBPELIAH();
 
     /**
-     * <code>uint32 score = 14;</code>
+     * <code>uint32 score = 13;</code>
      * @return The score.
      */
     int getScore();
@@ -283,7 +283,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
     int getEJAFLLJLJAH();
 
     /**
-     * <code>bool is_finish = 1840;</code>
+     * <code>bool is_finish = 2039;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
@@ -295,7 +295,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
     boolean getKLGNBKEEEIE();
 
     /**
-     * <code>bool is_succ = 361;</code>
+     * <code>bool is_succ = 1058;</code>
      * @return The isSucc.
      */
     boolean getIsSucc();
@@ -331,13 +331,13 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
     int getGOGAJJBGNGA();
 
     /**
-     * <code>uint32 kill_num = 1987;</code>
+     * <code>uint32 kill_num = 733;</code>
      * @return The killNum.
      */
     int getKillNum();
 
     /**
-     * <code>uint32 AAKAOLKKNGC = 15;</code>
+     * <code>uint32 AAKAOLKKNGC = 20026;</code>
      * @return The aAKAOLKKNGC.
      */
     int getAAKAOLKKNGC();
@@ -349,7 +349,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
     int getHMEOCELGIHL();
 
     /**
-     * <code>uint32 player_level = 7;</code>
+     * <code>uint32 player_level = 9;</code>
      * @return The playerLevel.
      */
     int getPlayerLevel();
@@ -367,7 +367,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
     int getPLEOIAMMEDC();
 
     /**
-     * <code>uint32 element_ball_num = 4;</code>
+     * <code>uint32 element_ball_num = 8;</code>
      * @return The elementBallNum.
      */
     int getElementBallNum();
@@ -821,10 +821,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return kEHHDOKBFFD_.get(index);
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 3;
+    public static final int COST_TIME_FIELD_NUMBER = 4;
     private int costTime_ = 0;
     /**
-     * <code>uint32 cost_time = 3;</code>
+     * <code>uint32 cost_time = 4;</code>
      * @return The costTime.
      */
     @java.lang.Override
@@ -832,10 +832,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return costTime_;
     }
 
-    public static final int _AUTO_CHESS_EQUIP_ID_FIELD_NUMBER = 1;
+    public static final int _AUTO_CHESS_EQUIP_ID_FIELD_NUMBER = 15;
     private int AutoChessEquipId_ = 0;
     /**
-     * <code>uint32 _auto_chess_equip_id = 1;</code>
+     * <code>uint32 _auto_chess_equip_id = 15;</code>
      * @return The autoChessEquipId.
      */
     @java.lang.Override
@@ -854,10 +854,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return lFODBPELIAH_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 14;
+    public static final int SCORE_FIELD_NUMBER = 13;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 14;</code>
+     * <code>uint32 score = 13;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -876,10 +876,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return eJAFLLJLJAH_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 1840;
+    public static final int IS_FINISH_FIELD_NUMBER = 2039;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 1840;</code>
+     * <code>bool is_finish = 2039;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -898,10 +898,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return kLGNBKEEEIE_;
     }
 
-    public static final int IS_SUCC_FIELD_NUMBER = 361;
+    public static final int IS_SUCC_FIELD_NUMBER = 1058;
     private boolean isSucc_ = false;
     /**
-     * <code>bool is_succ = 361;</code>
+     * <code>bool is_succ = 1058;</code>
      * @return The isSucc.
      */
     @java.lang.Override
@@ -964,10 +964,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return gOGAJJBGNGA_;
     }
 
-    public static final int KILL_NUM_FIELD_NUMBER = 1987;
+    public static final int KILL_NUM_FIELD_NUMBER = 733;
     private int killNum_ = 0;
     /**
-     * <code>uint32 kill_num = 1987;</code>
+     * <code>uint32 kill_num = 733;</code>
      * @return The killNum.
      */
     @java.lang.Override
@@ -975,10 +975,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return killNum_;
     }
 
-    public static final int AAKAOLKKNGC_FIELD_NUMBER = 15;
+    public static final int AAKAOLKKNGC_FIELD_NUMBER = 20026;
     private int aAKAOLKKNGC_ = 0;
     /**
-     * <code>uint32 AAKAOLKKNGC = 15;</code>
+     * <code>uint32 AAKAOLKKNGC = 20026;</code>
      * @return The aAKAOLKKNGC.
      */
     @java.lang.Override
@@ -997,10 +997,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return hMEOCELGIHL_;
     }
 
-    public static final int PLAYER_LEVEL_FIELD_NUMBER = 7;
+    public static final int PLAYER_LEVEL_FIELD_NUMBER = 9;
     private int playerLevel_ = 0;
     /**
-     * <code>uint32 player_level = 7;</code>
+     * <code>uint32 player_level = 9;</code>
      * @return The playerLevel.
      */
     @java.lang.Override
@@ -1030,10 +1030,10 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       return pLEOIAMMEDC_;
     }
 
-    public static final int ELEMENT_BALL_NUM_FIELD_NUMBER = 4;
+    public static final int ELEMENT_BALL_NUM_FIELD_NUMBER = 8;
     private int elementBallNum_ = 0;
     /**
-     * <code>uint32 element_ball_num = 4;</code>
+     * <code>uint32 element_ball_num = 8;</code>
      * @return The elementBallNum.
      */
     @java.lang.Override
@@ -1088,32 +1088,29 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (AutoChessEquipId_ != 0) {
-        output.writeUInt32(1, AutoChessEquipId_);
-      }
       if (costTime_ != 0) {
-        output.writeUInt32(3, costTime_);
+        output.writeUInt32(4, costTime_);
       }
       if (elementBallNum_ != 0) {
-        output.writeUInt32(4, elementBallNum_);
+        output.writeUInt32(8, elementBallNum_);
       }
       if (playerLevel_ != 0) {
-        output.writeUInt32(7, playerLevel_);
+        output.writeUInt32(9, playerLevel_);
       }
       if (score_ != 0) {
-        output.writeUInt32(14, score_);
+        output.writeUInt32(13, score_);
       }
-      if (aAKAOLKKNGC_ != 0) {
-        output.writeUInt32(15, aAKAOLKKNGC_);
-      }
-      if (isSucc_ != false) {
-        output.writeBool(361, isSucc_);
-      }
-      if (isFinish_ != false) {
-        output.writeBool(1840, isFinish_);
+      if (AutoChessEquipId_ != 0) {
+        output.writeUInt32(15, AutoChessEquipId_);
       }
       if (killNum_ != 0) {
-        output.writeUInt32(1987, killNum_);
+        output.writeUInt32(733, killNum_);
+      }
+      if (isSucc_ != false) {
+        output.writeBool(1058, isSucc_);
+      }
+      if (isFinish_ != false) {
+        output.writeBool(2039, isFinish_);
       }
       for (int i = 0; i < dAIIEJDGBBG_.size(); i++) {
         output.writeMessage(20000, dAIIEJDGBBG_.get(i));
@@ -1187,45 +1184,44 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       if (iAPKLIIEINM_ != 0) {
         output.writeUInt32(20024, iAPKLIIEINM_);
       }
+      if (aAKAOLKKNGC_ != 0) {
+        output.writeUInt32(20026, aAKAOLKKNGC_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (AutoChessEquipId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, AutoChessEquipId_);
-      }
       if (costTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, costTime_);
+          .computeUInt32Size(4, costTime_);
       }
       if (elementBallNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, elementBallNum_);
+          .computeUInt32Size(8, elementBallNum_);
       }
       if (playerLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, playerLevel_);
+          .computeUInt32Size(9, playerLevel_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, score_);
+          .computeUInt32Size(13, score_);
       }
-      if (aAKAOLKKNGC_ != 0) {
+      if (AutoChessEquipId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, aAKAOLKKNGC_);
-      }
-      if (isSucc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(361, isSucc_);
-      }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1840, isFinish_);
+          .computeUInt32Size(15, AutoChessEquipId_);
       }
       if (killNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1987, killNum_);
+          .computeUInt32Size(733, killNum_);
+      }
+      if (isSucc_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1058, isSucc_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(2039, isFinish_);
       }
 
           {
@@ -1359,13 +1355,17 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20023, dNGACHHMPBL_);
       }
+      if (iAPKLIIEINM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20024, iAPKLIIEINM_);
+      }
       return size;
     }
     private int computeSerializedSize_1() {
       int size = 0;
-      if (iAPKLIIEINM_ != 0) {
+      if (aAKAOLKKNGC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20024, iAPKLIIEINM_);
+          .computeUInt32Size(20026, aAKAOLKKNGC_);
       }
       return size;
     }
@@ -2319,51 +2319,46 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                AutoChessEquipId_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 8
-              case 24: {
+              case 32: {
                 costTime_ = input.readUInt32();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 24
-              case 32: {
+              } // case 32
+              case 64: {
                 elementBallNum_ = input.readUInt32();
                 bitField0_ |= 0x20000000;
                 break;
-              } // case 32
-              case 56: {
+              } // case 64
+              case 72: {
                 playerLevel_ = input.readUInt32();
                 bitField0_ |= 0x04000000;
                 break;
-              } // case 56
-              case 112: {
+              } // case 72
+              case 104: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 112
+              } // case 104
               case 120: {
-                aAKAOLKKNGC_ = input.readUInt32();
-                bitField0_ |= 0x01000000;
+                AutoChessEquipId_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
                 break;
               } // case 120
-              case 2888: {
-                isSucc_ = input.readBool();
-                bitField0_ |= 0x00020000;
-                break;
-              } // case 2888
-              case 14720: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00008000;
-                break;
-              } // case 14720
-              case 15896: {
+              case 5864: {
                 killNum_ = input.readUInt32();
                 bitField0_ |= 0x00800000;
                 break;
-              } // case 15896
+              } // case 5864
+              case 8464: {
+                isSucc_ = input.readBool();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 8464
+              case 16312: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 16312
               case 160002: {
                 emu.grasscutter.net.proto.GIBOKGAOIPMOuterClass.GIBOKGAOIPM m =
                     input.readMessage(
@@ -2552,6 +2547,11 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
                 bitField1_ |= 0x00000001;
                 break;
               } // case 160192
+              case 160208: {
+                aAKAOLKKNGC_ = input.readUInt32();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 160208
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4682,7 +4682,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 3;</code>
+       * <code>uint32 cost_time = 4;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -4690,7 +4690,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 3;</code>
+       * <code>uint32 cost_time = 4;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
@@ -4702,7 +4702,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 cost_time = 3;</code>
+       * <code>uint32 cost_time = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
@@ -4714,7 +4714,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private int AutoChessEquipId_ ;
       /**
-       * <code>uint32 _auto_chess_equip_id = 1;</code>
+       * <code>uint32 _auto_chess_equip_id = 15;</code>
        * @return The autoChessEquipId.
        */
       @java.lang.Override
@@ -4722,7 +4722,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return AutoChessEquipId_;
       }
       /**
-       * <code>uint32 _auto_chess_equip_id = 1;</code>
+       * <code>uint32 _auto_chess_equip_id = 15;</code>
        * @param value The autoChessEquipId to set.
        * @return This builder for chaining.
        */
@@ -4734,7 +4734,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _auto_chess_equip_id = 1;</code>
+       * <code>uint32 _auto_chess_equip_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearAutoChessEquipId() {
@@ -4778,7 +4778,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 14;</code>
+       * <code>uint32 score = 13;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -4786,7 +4786,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return score_;
       }
       /**
-       * <code>uint32 score = 14;</code>
+       * <code>uint32 score = 13;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -4798,7 +4798,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 score = 14;</code>
+       * <code>uint32 score = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -4842,7 +4842,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 1840;</code>
+       * <code>bool is_finish = 2039;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -4850,7 +4850,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 1840;</code>
+       * <code>bool is_finish = 2039;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -4862,7 +4862,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool is_finish = 1840;</code>
+       * <code>bool is_finish = 2039;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -4906,7 +4906,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private boolean isSucc_ ;
       /**
-       * <code>bool is_succ = 361;</code>
+       * <code>bool is_succ = 1058;</code>
        * @return The isSucc.
        */
       @java.lang.Override
@@ -4914,7 +4914,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return isSucc_;
       }
       /**
-       * <code>bool is_succ = 361;</code>
+       * <code>bool is_succ = 1058;</code>
        * @param value The isSucc to set.
        * @return This builder for chaining.
        */
@@ -4926,7 +4926,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool is_succ = 361;</code>
+       * <code>bool is_succ = 1058;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSucc() {
@@ -5098,7 +5098,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private int killNum_ ;
       /**
-       * <code>uint32 kill_num = 1987;</code>
+       * <code>uint32 kill_num = 733;</code>
        * @return The killNum.
        */
       @java.lang.Override
@@ -5106,7 +5106,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return killNum_;
       }
       /**
-       * <code>uint32 kill_num = 1987;</code>
+       * <code>uint32 kill_num = 733;</code>
        * @param value The killNum to set.
        * @return This builder for chaining.
        */
@@ -5118,7 +5118,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 kill_num = 1987;</code>
+       * <code>uint32 kill_num = 733;</code>
        * @return This builder for chaining.
        */
       public Builder clearKillNum() {
@@ -5130,7 +5130,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private int aAKAOLKKNGC_ ;
       /**
-       * <code>uint32 AAKAOLKKNGC = 15;</code>
+       * <code>uint32 AAKAOLKKNGC = 20026;</code>
        * @return The aAKAOLKKNGC.
        */
       @java.lang.Override
@@ -5138,7 +5138,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return aAKAOLKKNGC_;
       }
       /**
-       * <code>uint32 AAKAOLKKNGC = 15;</code>
+       * <code>uint32 AAKAOLKKNGC = 20026;</code>
        * @param value The aAKAOLKKNGC to set.
        * @return This builder for chaining.
        */
@@ -5150,7 +5150,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 AAKAOLKKNGC = 15;</code>
+       * <code>uint32 AAKAOLKKNGC = 20026;</code>
        * @return This builder for chaining.
        */
       public Builder clearAAKAOLKKNGC() {
@@ -5194,7 +5194,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private int playerLevel_ ;
       /**
-       * <code>uint32 player_level = 7;</code>
+       * <code>uint32 player_level = 9;</code>
        * @return The playerLevel.
        */
       @java.lang.Override
@@ -5202,7 +5202,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return playerLevel_;
       }
       /**
-       * <code>uint32 player_level = 7;</code>
+       * <code>uint32 player_level = 9;</code>
        * @param value The playerLevel to set.
        * @return This builder for chaining.
        */
@@ -5214,7 +5214,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 player_level = 7;</code>
+       * <code>uint32 player_level = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerLevel() {
@@ -5290,7 +5290,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
 
       private int elementBallNum_ ;
       /**
-       * <code>uint32 element_ball_num = 4;</code>
+       * <code>uint32 element_ball_num = 8;</code>
        * @return The elementBallNum.
        */
       @java.lang.Override
@@ -5298,7 +5298,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return elementBallNum_;
       }
       /**
-       * <code>uint32 element_ball_num = 4;</code>
+       * <code>uint32 element_ball_num = 8;</code>
        * @param value The elementBallNum to set.
        * @return This builder for chaining.
        */
@@ -5310,7 +5310,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 element_ball_num = 4;</code>
+       * <code>uint32 element_ball_num = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearElementBallNum() {
@@ -5485,7 +5485,7 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       "proto\032\021FPDFKKCLABC.proto\032\021GIBOKGAOIPM.pr" +
       "oto\032\021HGJIDLNNCFH.proto\032\021HNHADJKJBDG.prot" +
       "o\032\021KBEDMDPADOA.proto\032\021KMNMLECJJPL.proto\"" +
-      "\206\007\n\022_RogueBallSnapshot\022#\n\013DAIIEJDGBBG\030\240\234" +
+      "\210\007\n\022_RogueBallSnapshot\022#\n\013DAIIEJDGBBG\030\240\234" +
       "\001 \003(\0132\014.GIBOKGAOIPM\022#\n\013AMBJOPDFKJL\030\241\234\001 \001" +
       "(\0132\014.FPDFKKCLABC\022#\n\013NHCBKFECGCC\030\242\234\001 \003(\0132" +
       "\014.DPIFNBBLBCI\022#\n\013PAEFJALLLNP\030\243\234\001 \003(\0132\014.K" +
@@ -5495,20 +5495,20 @@ public final class RogueBallSnapshot extends com.google.protobuf.GeneratedFile {
       "C\022#\n\013HAJFLJAGDIA\030\247\234\001 \003(\0132\014.KBEDMDPADOA\022#" +
       "\n\013CEKKJFILBDE\030\250\234\001 \003(\0132\014.HNHADJKJBDG\022#\n\013K" +
       "EHHDOKBFFD\030\251\234\001 \003(\0132\014.GIBOKGAOIPM\022\021\n\tcost" +
-      "_time\030\003 \001(\r\022\034\n\024_auto_chess_equip_id\030\001 \001(" +
-      "\r\022\025\n\013LFODBPELIAH\030\252\234\001 \001(\r\022\r\n\005score\030\016 \001(\r\022" +
-      "\025\n\013EJAFLLJLJAH\030\253\234\001 \001(\007\022\022\n\tis_finish\030\260\016 \001" +
-      "(\010\022\025\n\013KLGNBKEEEIE\030\254\234\001 \001(\010\022\020\n\007is_succ\030\351\002 " +
+      "_time\030\004 \001(\r\022\034\n\024_auto_chess_equip_id\030\017 \001(" +
+      "\r\022\025\n\013LFODBPELIAH\030\252\234\001 \001(\r\022\r\n\005score\030\r \001(\r\022" +
+      "\025\n\013EJAFLLJLJAH\030\253\234\001 \001(\007\022\022\n\tis_finish\030\367\017 \001" +
+      "(\010\022\025\n\013KLGNBKEEEIE\030\254\234\001 \001(\010\022\020\n\007is_succ\030\242\010 " +
       "\001(\010\022\025\n\013OEIMBKPACKF\030\255\234\001 \001(\010\022\025\n\013FPBLBCKIKI" +
       "K\030\256\234\001 \001(\r\022\025\n\013IKJMLCNHBIM\030\257\234\001 \001(\r\022\025\n\013LHIG" +
       "KHHFONB\030\260\234\001 \001(\r\022\025\n\013GOGAJJBGNGA\030\261\234\001 \001(\007\022\021" +
-      "\n\010kill_num\030\303\017 \001(\r\022\023\n\013AAKAOLKKNGC\030\017 \001(\r\022\025" +
-      "\n\013HMEOCELGIHL\030\263\234\001 \001(\r\022\024\n\014player_level\030\007 " +
-      "\001(\r\022\025\n\013IOLDKPFFJMM\030\264\234\001 \001(\r\022\025\n\013PLEOIAMMED" +
-      "C\030\265\234\001 \001(\r\022\030\n\020element_ball_num\030\004 \001(\r\022\025\n\013C" +
-      "PGIKKNENKA\030\266\234\001 \001(\r\022\025\n\013DNGACHHMPBL\030\267\234\001 \001(" +
-      "\r\022\025\n\013IAPKLIIEINM\030\270\234\001 \001(\rB\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "\n\010kill_num\030\335\005 \001(\r\022\025\n\013AAKAOLKKNGC\030\272\234\001 \001(\r" +
+      "\022\025\n\013HMEOCELGIHL\030\263\234\001 \001(\r\022\024\n\014player_level\030" +
+      "\t \001(\r\022\025\n\013IOLDKPFFJMM\030\264\234\001 \001(\r\022\025\n\013PLEOIAMM" +
+      "EDC\030\265\234\001 \001(\r\022\030\n\020element_ball_num\030\010 \001(\r\022\025\n" +
+      "\013CPGIKKNENKA\030\266\234\001 \001(\r\022\025\n\013DNGACHHMPBL\030\267\234\001 " +
+      "\001(\r\022\025\n\013IAPKLIIEINM\030\270\234\001 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

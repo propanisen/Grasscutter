@@ -31,19 +31,19 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_finished = 3;</code>
+     * <code>bool is_finished = 20000;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
 
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 LNBCBJKMHCO = 8;</code>
+     * <code>uint32 LNBCBJKMHCO = 20002;</code>
      * @return The lNBCBJKMHCO.
      */
     int getLNBCBJKMHCO();
@@ -90,10 +90,10 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.class, emu.grasscutter.net.proto.HEEIDHNNCDMOuterClass.HEEIDHNNCDM.Builder.class);
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 3;
+    public static final int IS_FINISHED_FIELD_NUMBER = 20000;
     private boolean isFinished_ = false;
     /**
-     * <code>bool is_finished = 3;</code>
+     * <code>bool is_finished = 20000;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
       return isFinished_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20001;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int LNBCBJKMHCO_FIELD_NUMBER = 8;
+    public static final int LNBCBJKMHCO_FIELD_NUMBER = 20002;
     private int lNBCBJKMHCO_ = 0;
     /**
-     * <code>uint32 LNBCBJKMHCO = 8;</code>
+     * <code>uint32 LNBCBJKMHCO = 20002;</code>
      * @return The lNBCBJKMHCO.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isFinished_ != false) {
-        output.writeBool(3, isFinished_);
+        output.writeBool(20000, isFinished_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
+        output.writeUInt32(20001, levelId_);
       }
       if (lNBCBJKMHCO_ != 0) {
-        output.writeUInt32(8, lNBCBJKMHCO_);
+        output.writeUInt32(20002, lNBCBJKMHCO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (isFinished_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isFinished_);
+          .computeBoolSize(20000, isFinished_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
+          .computeUInt32Size(20001, levelId_);
       }
       if (lNBCBJKMHCO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, lNBCBJKMHCO_);
+          .computeUInt32Size(20002, lNBCBJKMHCO_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 160000: {
                 isFinished_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 48: {
+              } // case 160000
+              case 160008: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 64: {
+              } // case 160008
+              case 160016: {
                 lNBCBJKMHCO_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 3;</code>
+       * <code>bool is_finished = 20000;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 3;</code>
+       * <code>bool is_finished = 20000;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finished = 3;</code>
+       * <code>bool is_finished = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -499,7 +499,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -531,7 +531,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lNBCBJKMHCO_ ;
       /**
-       * <code>uint32 LNBCBJKMHCO = 8;</code>
+       * <code>uint32 LNBCBJKMHCO = 20002;</code>
        * @return The lNBCBJKMHCO.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
         return lNBCBJKMHCO_;
       }
       /**
-       * <code>uint32 LNBCBJKMHCO = 8;</code>
+       * <code>uint32 LNBCBJKMHCO = 20002;</code>
        * @param value The lNBCBJKMHCO to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LNBCBJKMHCO = 8;</code>
+       * <code>uint32 LNBCBJKMHCO = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLNBCBJKMHCO() {
@@ -626,10 +626,10 @@ public final class HEEIDHNNCDMOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021HEEIDHNNCDM.proto\"I\n\013HEEIDHNNCDM\022\023\n\013is" +
-      "_finished\030\003 \001(\010\022\020\n\010level_id\030\006 \001(\r\022\023\n\013LNB" +
-      "CBJKMHCO\030\010 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\021HEEIDHNNCDM.proto\"O\n\013HEEIDHNNCDM\022\025\n\013is" +
+      "_finished\030\240\234\001 \001(\010\022\022\n\010level_id\030\241\234\001 \001(\r\022\025\n" +
+      "\013LNBCBJKMHCO\030\242\234\001 \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

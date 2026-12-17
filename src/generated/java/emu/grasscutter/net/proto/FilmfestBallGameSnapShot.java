@@ -141,7 +141,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
     long getClientGameTime();
 
     /**
-     * <code>int32 GIFKGKALNLN = 12;</code>
+     * <code>int32 GIFKGKALNLN = 20000;</code>
      * @return The gIFKGKALNLN.
      */
     int getGIFKGKALNLN();
@@ -153,7 +153,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
     int getStageIndex();
 
     /**
-     * <code>uint32 FPDAOCDFDBD = 16;</code>
+     * <code>uint32 FPDAOCDFDBD = 20001;</code>
      * @return The fPDAOCDFDBD.
      */
     int getFPDAOCDFDBD();
@@ -165,13 +165,13 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
     int getRawClientGameTime();
 
     /**
-     * <code>uint32 BPELMIOKONI = 13;</code>
+     * <code>uint32 BPELMIOKONI = 20002;</code>
      * @return The bPELMIOKONI.
      */
     int getBPELMIOKONI();
 
     /**
-     * <code>int32 ODBIBEOODJI = 11;</code>
+     * <code>int32 ODBIBEOODJI = 20003;</code>
      * @return The oDBIBEOODJI.
      */
     int getODBIBEOODJI();
@@ -183,7 +183,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
     int getWaveIndex();
 
     /**
-     * <code>uint32 KPBOJGIHHKJ = 14;</code>
+     * <code>uint32 KPBOJGIHHKJ = 20004;</code>
      * @return The kPBOJGIHHKJ.
      */
     int getKPBOJGIHHKJ();
@@ -195,13 +195,13 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
     long getServerGameTime();
 
     /**
-     * <code>int32 CHNDKFKCHDL = 18;</code>
+     * <code>int32 CHNDKFKCHDL = 20005;</code>
      * @return The cHNDKFKCHDL.
      */
     int getCHNDKFKCHDL();
 
     /**
-     * <code>uint32 FDEKNDHGJDC = 15;</code>
+     * <code>uint32 FDEKNDHGJDC = 20006;</code>
      * @return The fDEKNDHGJDC.
      */
     int getFDEKNDHGJDC();
@@ -449,10 +449,10 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       return clientGameTime_;
     }
 
-    public static final int GIFKGKALNLN_FIELD_NUMBER = 12;
+    public static final int GIFKGKALNLN_FIELD_NUMBER = 20000;
     private int gIFKGKALNLN_ = 0;
     /**
-     * <code>int32 GIFKGKALNLN = 12;</code>
+     * <code>int32 GIFKGKALNLN = 20000;</code>
      * @return The gIFKGKALNLN.
      */
     @java.lang.Override
@@ -471,10 +471,10 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       return stageIndex_;
     }
 
-    public static final int FPDAOCDFDBD_FIELD_NUMBER = 16;
+    public static final int FPDAOCDFDBD_FIELD_NUMBER = 20001;
     private int fPDAOCDFDBD_ = 0;
     /**
-     * <code>uint32 FPDAOCDFDBD = 16;</code>
+     * <code>uint32 FPDAOCDFDBD = 20001;</code>
      * @return The fPDAOCDFDBD.
      */
     @java.lang.Override
@@ -493,10 +493,10 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       return rawClientGameTime_;
     }
 
-    public static final int BPELMIOKONI_FIELD_NUMBER = 13;
+    public static final int BPELMIOKONI_FIELD_NUMBER = 20002;
     private int bPELMIOKONI_ = 0;
     /**
-     * <code>uint32 BPELMIOKONI = 13;</code>
+     * <code>uint32 BPELMIOKONI = 20002;</code>
      * @return The bPELMIOKONI.
      */
     @java.lang.Override
@@ -504,10 +504,10 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       return bPELMIOKONI_;
     }
 
-    public static final int ODBIBEOODJI_FIELD_NUMBER = 11;
+    public static final int ODBIBEOODJI_FIELD_NUMBER = 20003;
     private int oDBIBEOODJI_ = 0;
     /**
-     * <code>int32 ODBIBEOODJI = 11;</code>
+     * <code>int32 ODBIBEOODJI = 20003;</code>
      * @return The oDBIBEOODJI.
      */
     @java.lang.Override
@@ -526,10 +526,10 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       return waveIndex_;
     }
 
-    public static final int KPBOJGIHHKJ_FIELD_NUMBER = 14;
+    public static final int KPBOJGIHHKJ_FIELD_NUMBER = 20004;
     private int kPBOJGIHHKJ_ = 0;
     /**
-     * <code>uint32 KPBOJGIHHKJ = 14;</code>
+     * <code>uint32 KPBOJGIHHKJ = 20004;</code>
      * @return The kPBOJGIHHKJ.
      */
     @java.lang.Override
@@ -548,10 +548,10 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       return serverGameTime_;
     }
 
-    public static final int CHNDKFKCHDL_FIELD_NUMBER = 18;
+    public static final int CHNDKFKCHDL_FIELD_NUMBER = 20005;
     private int cHNDKFKCHDL_ = 0;
     /**
-     * <code>int32 CHNDKFKCHDL = 18;</code>
+     * <code>int32 CHNDKFKCHDL = 20005;</code>
      * @return The cHNDKFKCHDL.
      */
     @java.lang.Override
@@ -559,10 +559,10 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       return cHNDKFKCHDL_;
     }
 
-    public static final int FDEKNDHGJDC_FIELD_NUMBER = 15;
+    public static final int FDEKNDHGJDC_FIELD_NUMBER = 20006;
     private int fDEKNDHGJDC_ = 0;
     /**
-     * <code>uint32 FDEKNDHGJDC = 15;</code>
+     * <code>uint32 FDEKNDHGJDC = 20006;</code>
      * @return The fDEKNDHGJDC.
      */
     @java.lang.Override
@@ -630,29 +630,29 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(10, getJKKCIDJMDFG());
       }
-      if (oDBIBEOODJI_ != 0) {
-        output.writeInt32(11, oDBIBEOODJI_);
-      }
-      if (gIFKGKALNLN_ != 0) {
-        output.writeInt32(12, gIFKGKALNLN_);
-      }
-      if (bPELMIOKONI_ != 0) {
-        output.writeUInt32(13, bPELMIOKONI_);
-      }
-      if (kPBOJGIHHKJ_ != 0) {
-        output.writeUInt32(14, kPBOJGIHHKJ_);
-      }
-      if (fDEKNDHGJDC_ != 0) {
-        output.writeUInt32(15, fDEKNDHGJDC_);
-      }
-      if (fPDAOCDFDBD_ != 0) {
-        output.writeUInt32(16, fPDAOCDFDBD_);
-      }
       if (stageIndex_ != 0) {
         output.writeUInt32(17, stageIndex_);
       }
+      if (gIFKGKALNLN_ != 0) {
+        output.writeInt32(20000, gIFKGKALNLN_);
+      }
+      if (fPDAOCDFDBD_ != 0) {
+        output.writeUInt32(20001, fPDAOCDFDBD_);
+      }
+      if (bPELMIOKONI_ != 0) {
+        output.writeUInt32(20002, bPELMIOKONI_);
+      }
+      if (oDBIBEOODJI_ != 0) {
+        output.writeInt32(20003, oDBIBEOODJI_);
+      }
+      if (kPBOJGIHHKJ_ != 0) {
+        output.writeUInt32(20004, kPBOJGIHHKJ_);
+      }
       if (cHNDKFKCHDL_ != 0) {
-        output.writeInt32(18, cHNDKFKCHDL_);
+        output.writeInt32(20005, cHNDKFKCHDL_);
+      }
+      if (fDEKNDHGJDC_ != 0) {
+        output.writeUInt32(20006, fDEKNDHGJDC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -723,37 +723,37 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(10, getJKKCIDJMDFG());
       }
-      if (oDBIBEOODJI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, oDBIBEOODJI_);
-      }
-      if (gIFKGKALNLN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, gIFKGKALNLN_);
-      }
-      if (bPELMIOKONI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, bPELMIOKONI_);
-      }
-      if (kPBOJGIHHKJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, kPBOJGIHHKJ_);
-      }
-      if (fDEKNDHGJDC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, fDEKNDHGJDC_);
-      }
-      if (fPDAOCDFDBD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(16, fPDAOCDFDBD_);
-      }
       if (stageIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(17, stageIndex_);
       }
+      if (gIFKGKALNLN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20000, gIFKGKALNLN_);
+      }
+      if (fPDAOCDFDBD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, fPDAOCDFDBD_);
+      }
+      if (bPELMIOKONI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, bPELMIOKONI_);
+      }
+      if (oDBIBEOODJI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20003, oDBIBEOODJI_);
+      }
+      if (kPBOJGIHHKJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, kPBOJGIHHKJ_);
+      }
       if (cHNDKFKCHDL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(18, cHNDKFKCHDL_);
+          .computeInt32Size(20005, cHNDKFKCHDL_);
+      }
+      if (fDEKNDHGJDC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20006, fDEKNDHGJDC_);
       }
       return size;
     }
@@ -1429,46 +1429,46 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000010;
                 break;
               } // case 82
-              case 88: {
-                oDBIBEOODJI_ = input.readInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 88
-              case 96: {
-                gIFKGKALNLN_ = input.readInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 96
-              case 104: {
-                bPELMIOKONI_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 104
-              case 112: {
-                kPBOJGIHHKJ_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 112
-              case 120: {
-                fDEKNDHGJDC_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 120
-              case 128: {
-                fPDAOCDFDBD_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 128
               case 136: {
                 stageIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 136
-              case 144: {
+              case 160000: {
+                gIFKGKALNLN_ = input.readInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160000
+              case 160008: {
+                fPDAOCDFDBD_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160008
+              case 160016: {
+                bPELMIOKONI_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160016
+              case 160024: {
+                oDBIBEOODJI_ = input.readInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 160024
+              case 160032: {
+                kPBOJGIHHKJ_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 160032
+              case 160040: {
                 cHNDKFKCHDL_ = input.readInt32();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 144
+              } // case 160040
+              case 160048: {
+                fDEKNDHGJDC_ = input.readUInt32();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 160048
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2425,7 +2425,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
 
       private int gIFKGKALNLN_ ;
       /**
-       * <code>int32 GIFKGKALNLN = 12;</code>
+       * <code>int32 GIFKGKALNLN = 20000;</code>
        * @return The gIFKGKALNLN.
        */
       @java.lang.Override
@@ -2433,7 +2433,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return gIFKGKALNLN_;
       }
       /**
-       * <code>int32 GIFKGKALNLN = 12;</code>
+       * <code>int32 GIFKGKALNLN = 20000;</code>
        * @param value The gIFKGKALNLN to set.
        * @return This builder for chaining.
        */
@@ -2445,7 +2445,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>int32 GIFKGKALNLN = 12;</code>
+       * <code>int32 GIFKGKALNLN = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearGIFKGKALNLN() {
@@ -2489,7 +2489,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
 
       private int fPDAOCDFDBD_ ;
       /**
-       * <code>uint32 FPDAOCDFDBD = 16;</code>
+       * <code>uint32 FPDAOCDFDBD = 20001;</code>
        * @return The fPDAOCDFDBD.
        */
       @java.lang.Override
@@ -2497,7 +2497,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return fPDAOCDFDBD_;
       }
       /**
-       * <code>uint32 FPDAOCDFDBD = 16;</code>
+       * <code>uint32 FPDAOCDFDBD = 20001;</code>
        * @param value The fPDAOCDFDBD to set.
        * @return This builder for chaining.
        */
@@ -2509,7 +2509,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 FPDAOCDFDBD = 16;</code>
+       * <code>uint32 FPDAOCDFDBD = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearFPDAOCDFDBD() {
@@ -2553,7 +2553,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
 
       private int bPELMIOKONI_ ;
       /**
-       * <code>uint32 BPELMIOKONI = 13;</code>
+       * <code>uint32 BPELMIOKONI = 20002;</code>
        * @return The bPELMIOKONI.
        */
       @java.lang.Override
@@ -2561,7 +2561,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return bPELMIOKONI_;
       }
       /**
-       * <code>uint32 BPELMIOKONI = 13;</code>
+       * <code>uint32 BPELMIOKONI = 20002;</code>
        * @param value The bPELMIOKONI to set.
        * @return This builder for chaining.
        */
@@ -2573,7 +2573,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 BPELMIOKONI = 13;</code>
+       * <code>uint32 BPELMIOKONI = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearBPELMIOKONI() {
@@ -2585,7 +2585,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
 
       private int oDBIBEOODJI_ ;
       /**
-       * <code>int32 ODBIBEOODJI = 11;</code>
+       * <code>int32 ODBIBEOODJI = 20003;</code>
        * @return The oDBIBEOODJI.
        */
       @java.lang.Override
@@ -2593,7 +2593,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return oDBIBEOODJI_;
       }
       /**
-       * <code>int32 ODBIBEOODJI = 11;</code>
+       * <code>int32 ODBIBEOODJI = 20003;</code>
        * @param value The oDBIBEOODJI to set.
        * @return This builder for chaining.
        */
@@ -2605,7 +2605,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>int32 ODBIBEOODJI = 11;</code>
+       * <code>int32 ODBIBEOODJI = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearODBIBEOODJI() {
@@ -2649,7 +2649,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
 
       private int kPBOJGIHHKJ_ ;
       /**
-       * <code>uint32 KPBOJGIHHKJ = 14;</code>
+       * <code>uint32 KPBOJGIHHKJ = 20004;</code>
        * @return The kPBOJGIHHKJ.
        */
       @java.lang.Override
@@ -2657,7 +2657,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return kPBOJGIHHKJ_;
       }
       /**
-       * <code>uint32 KPBOJGIHHKJ = 14;</code>
+       * <code>uint32 KPBOJGIHHKJ = 20004;</code>
        * @param value The kPBOJGIHHKJ to set.
        * @return This builder for chaining.
        */
@@ -2669,7 +2669,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 KPBOJGIHHKJ = 14;</code>
+       * <code>uint32 KPBOJGIHHKJ = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearKPBOJGIHHKJ() {
@@ -2713,7 +2713,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
 
       private int cHNDKFKCHDL_ ;
       /**
-       * <code>int32 CHNDKFKCHDL = 18;</code>
+       * <code>int32 CHNDKFKCHDL = 20005;</code>
        * @return The cHNDKFKCHDL.
        */
       @java.lang.Override
@@ -2721,7 +2721,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return cHNDKFKCHDL_;
       }
       /**
-       * <code>int32 CHNDKFKCHDL = 18;</code>
+       * <code>int32 CHNDKFKCHDL = 20005;</code>
        * @param value The cHNDKFKCHDL to set.
        * @return This builder for chaining.
        */
@@ -2733,7 +2733,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>int32 CHNDKFKCHDL = 18;</code>
+       * <code>int32 CHNDKFKCHDL = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearCHNDKFKCHDL() {
@@ -2745,7 +2745,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
 
       private int fDEKNDHGJDC_ ;
       /**
-       * <code>uint32 FDEKNDHGJDC = 15;</code>
+       * <code>uint32 FDEKNDHGJDC = 20006;</code>
        * @return The fDEKNDHGJDC.
        */
       @java.lang.Override
@@ -2753,7 +2753,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return fDEKNDHGJDC_;
       }
       /**
-       * <code>uint32 FDEKNDHGJDC = 15;</code>
+       * <code>uint32 FDEKNDHGJDC = 20006;</code>
        * @param value The fDEKNDHGJDC to set.
        * @return This builder for chaining.
        */
@@ -2765,7 +2765,7 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 FDEKNDHGJDC = 15;</code>
+       * <code>uint32 FDEKNDHGJDC = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearFDEKNDHGJDC() {
@@ -2875,21 +2875,21 @@ public final class FilmfestBallGameSnapShot extends com.google.protobuf.Generate
       "\n\037_FilmfestBallGameSnapShot.proto\032\021INKBF" +
       "LJAEJP.proto\032\021LKILCHLHHLL.proto\032\035_Filmfe" +
       "stBallGameAction.proto\032(_FilmfestBallGam" +
-      "eSyncCreateConnect.proto\"\207\004\n\031_FilmfestBa" +
+      "eSyncCreateConnect.proto\"\225\004\n\031_FilmfestBa" +
       "llGameSnapShot\022&\n\020player_info_list\030\010 \003(\013" +
       "2\014.INKBFLJAEJP\022-\n\013action_list\030\004 \003(\0132\030._F" +
       "ilmfestBallGameAction\022!\n\013entity_list\030\003 \003" +
       "(\0132\014.LKILCHLHHLL\022\025\n\rid_index_list\030\006 \003(\r\022" +
       "8\n\013JKKCIDJMDFG\030\n \001(\0132#._FilmfestBallGame" +
       "SyncCreateConnect\022\030\n\020client_game_time\030\001 " +
-      "\001(\004\022\023\n\013GIFKGKALNLN\030\014 \001(\005\022\023\n\013stage_index\030" +
-      "\021 \001(\r\022\023\n\013FPDAOCDFDBD\030\020 \001(\r\022\034\n\024raw_client" +
-      "_game_time\030\007 \001(\005\022\023\n\013BPELMIOKONI\030\r \001(\r\022\023\n" +
-      "\013ODBIBEOODJI\030\013 \001(\005\022\022\n\nwave_index\030\t \001(\005\022\023" +
-      "\n\013KPBOJGIHHKJ\030\016 \001(\r\022\030\n\020server_game_time\030" +
-      "\002 \001(\004\022\023\n\013CHNDKFKCHDL\030\022 \001(\005\022\023\n\013FDEKNDHGJD" +
-      "C\030\017 \001(\r\022\021\n\tis_finish\030\005 \001(\010B\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\001(\004\022\025\n\013GIFKGKALNLN\030\240\234\001 \001(\005\022\023\n\013stage_inde" +
+      "x\030\021 \001(\r\022\025\n\013FPDAOCDFDBD\030\241\234\001 \001(\r\022\034\n\024raw_cl" +
+      "ient_game_time\030\007 \001(\005\022\025\n\013BPELMIOKONI\030\242\234\001 " +
+      "\001(\r\022\025\n\013ODBIBEOODJI\030\243\234\001 \001(\005\022\022\n\nwave_index" +
+      "\030\t \001(\005\022\025\n\013KPBOJGIHHKJ\030\244\234\001 \001(\r\022\030\n\020server_" +
+      "game_time\030\002 \001(\004\022\025\n\013CHNDKFKCHDL\030\245\234\001 \001(\005\022\025" +
+      "\n\013FDEKNDHGJDC\030\246\234\001 \001(\r\022\021\n\tis_finish\030\005 \001(\010" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

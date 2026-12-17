@@ -58,7 +58,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
     emu.grasscutter.net.proto.FJFKBKCECBCOuterClass.FJFKBKCECBCOrBuilder getFFHNLIMFNEGOrBuilder();
 
     /**
-     * <code>uint64 OBNGABCMBPB = 3;</code>
+     * <code>uint64 OBNGABCMBPB = 20000;</code>
      * @return The oBNGABCMBPB.
      */
     long getOBNGABCMBPB();
@@ -70,35 +70,35 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
     long getStartSceneTimeMs();
 
     /**
-     * <code>uint64 ENEDFBGGNOG = 6;</code>
+     * <code>uint64 ENEDFBGGNOG = 20001;</code>
      * @return The eNEDFBGGNOG.
      */
     long getENEDFBGGNOG();
 
     /**
-     * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+     * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
      * @return The enum numeric value on the wire for eKKALFHAEHH.
      */
     int getEKKALFHAEHHValue();
     /**
-     * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+     * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
      * @return The eKKALFHAEHH.
      */
     emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK getEKKALFHAEHH();
 
     /**
-     * <code>uint64 DJHMPDJCLGI = 5;</code>
+     * <code>uint64 DJHMPDJCLGI = 20003;</code>
      * @return The dJHMPDJCLGI.
      */
     long getDJHMPDJCLGI();
 
     /**
-     * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+     * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
      * @return The enum numeric value on the wire for mNMMABEPJBH.
      */
     int getMNMMABEPJBHValue();
     /**
-     * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+     * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
      * @return The mNMMABEPJBH.
      */
     emu.grasscutter.net.proto.HOKPFMBPOMBOuterClass.HOKPFMBPOMB getMNMMABEPJBH();
@@ -322,10 +322,10 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       return fFHNLIMFNEG_ == null ? emu.grasscutter.net.proto.FJFKBKCECBCOuterClass.FJFKBKCECBC.getDefaultInstance() : fFHNLIMFNEG_;
     }
 
-    public static final int OBNGABCMBPB_FIELD_NUMBER = 3;
+    public static final int OBNGABCMBPB_FIELD_NUMBER = 20000;
     private long oBNGABCMBPB_ = 0L;
     /**
-     * <code>uint64 OBNGABCMBPB = 3;</code>
+     * <code>uint64 OBNGABCMBPB = 20000;</code>
      * @return The oBNGABCMBPB.
      */
     @java.lang.Override
@@ -344,10 +344,10 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       return startSceneTimeMs_;
     }
 
-    public static final int ENEDFBGGNOG_FIELD_NUMBER = 6;
+    public static final int ENEDFBGGNOG_FIELD_NUMBER = 20001;
     private long eNEDFBGGNOG_ = 0L;
     /**
-     * <code>uint64 ENEDFBGGNOG = 6;</code>
+     * <code>uint64 ENEDFBGGNOG = 20001;</code>
      * @return The eNEDFBGGNOG.
      */
     @java.lang.Override
@@ -355,17 +355,17 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       return eNEDFBGGNOG_;
     }
 
-    public static final int EKKALFHAEHH_FIELD_NUMBER = 7;
+    public static final int EKKALFHAEHH_FIELD_NUMBER = 20002;
     private int eKKALFHAEHH_ = 0;
     /**
-     * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+     * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
      * @return The enum numeric value on the wire for eKKALFHAEHH.
      */
     @java.lang.Override public int getEKKALFHAEHHValue() {
       return eKKALFHAEHH_;
     }
     /**
-     * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+     * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
      * @return The eKKALFHAEHH.
      */
     @java.lang.Override public emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK getEKKALFHAEHH() {
@@ -373,10 +373,10 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK.UNRECOGNIZED : result;
     }
 
-    public static final int DJHMPDJCLGI_FIELD_NUMBER = 5;
+    public static final int DJHMPDJCLGI_FIELD_NUMBER = 20003;
     private long dJHMPDJCLGI_ = 0L;
     /**
-     * <code>uint64 DJHMPDJCLGI = 5;</code>
+     * <code>uint64 DJHMPDJCLGI = 20003;</code>
      * @return The dJHMPDJCLGI.
      */
     @java.lang.Override
@@ -384,17 +384,17 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       return dJHMPDJCLGI_;
     }
 
-    public static final int MNMMABEPJBH_FIELD_NUMBER = 1;
+    public static final int MNMMABEPJBH_FIELD_NUMBER = 20004;
     private int mNMMABEPJBH_ = 0;
     /**
-     * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+     * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
      * @return The enum numeric value on the wire for mNMMABEPJBH.
      */
     @java.lang.Override public int getMNMMABEPJBHValue() {
       return mNMMABEPJBH_;
     }
     /**
-     * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+     * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
      * @return The mNMMABEPJBH.
      */
     @java.lang.Override public emu.grasscutter.net.proto.HOKPFMBPOMBOuterClass.HOKPFMBPOMB getMNMMABEPJBH() {
@@ -540,26 +540,11 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (mNMMABEPJBH_ != emu.grasscutter.net.proto.HOKPFMBPOMBOuterClass.HOKPFMBPOMB.HOKPFMBPOMB_BEYOND_MOVER_VECTOR.getNumber()) {
-        output.writeEnum(1, mNMMABEPJBH_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 2, name_);
       }
-      if (oBNGABCMBPB_ != 0L) {
-        output.writeUInt64(3, oBNGABCMBPB_);
-      }
       if (startSceneTimeMs_ != 0L) {
         output.writeUInt64(4, startSceneTimeMs_);
-      }
-      if (dJHMPDJCLGI_ != 0L) {
-        output.writeUInt64(5, dJHMPDJCLGI_);
-      }
-      if (eNEDFBGGNOG_ != 0L) {
-        output.writeUInt64(6, eNEDFBGGNOG_);
-      }
-      if (eKKALFHAEHH_ != emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK.DBLIIMFBJKK_NONE.getNumber()) {
-        output.writeEnum(7, eKKALFHAEHH_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(8, getFFHNLIMFNEG());
@@ -576,36 +561,31 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       if (detailCase_ == 14) {
         output.writeMessage(14, (emu.grasscutter.net.proto.FixedMoverInfo._FixedMoverInfo) detail_);
       }
+      if (oBNGABCMBPB_ != 0L) {
+        output.writeUInt64(20000, oBNGABCMBPB_);
+      }
+      if (eNEDFBGGNOG_ != 0L) {
+        output.writeUInt64(20001, eNEDFBGGNOG_);
+      }
+      if (eKKALFHAEHH_ != emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK.DBLIIMFBJKK_NONE.getNumber()) {
+        output.writeEnum(20002, eKKALFHAEHH_);
+      }
+      if (dJHMPDJCLGI_ != 0L) {
+        output.writeUInt64(20003, dJHMPDJCLGI_);
+      }
+      if (mNMMABEPJBH_ != emu.grasscutter.net.proto.HOKPFMBPOMBOuterClass.HOKPFMBPOMB.HOKPFMBPOMB_BEYOND_MOVER_VECTOR.getNumber()) {
+        output.writeEnum(20004, mNMMABEPJBH_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mNMMABEPJBH_ != emu.grasscutter.net.proto.HOKPFMBPOMBOuterClass.HOKPFMBPOMB.HOKPFMBPOMB_BEYOND_MOVER_VECTOR.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, mNMMABEPJBH_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(2, name_);
-      }
-      if (oBNGABCMBPB_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, oBNGABCMBPB_);
       }
       if (startSceneTimeMs_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(4, startSceneTimeMs_);
-      }
-      if (dJHMPDJCLGI_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, dJHMPDJCLGI_);
-      }
-      if (eNEDFBGGNOG_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(6, eNEDFBGGNOG_);
-      }
-      if (eKKALFHAEHH_ != emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK.DBLIIMFBJKK_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, eKKALFHAEHH_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -626,6 +606,26 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       if (detailCase_ == 14) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(14, (emu.grasscutter.net.proto.FixedMoverInfo._FixedMoverInfo) detail_);
+      }
+      if (oBNGABCMBPB_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20000, oBNGABCMBPB_);
+      }
+      if (eNEDFBGGNOG_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20001, eNEDFBGGNOG_);
+      }
+      if (eKKALFHAEHH_ != emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK.DBLIIMFBJKK_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(20002, eKKALFHAEHH_);
+      }
+      if (dJHMPDJCLGI_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20003, dJHMPDJCLGI_);
+      }
+      if (mNMMABEPJBH_ != emu.grasscutter.net.proto.HOKPFMBPOMBOuterClass.HOKPFMBPOMB.HOKPFMBPOMB_BEYOND_MOVER_VECTOR.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(20004, mNMMABEPJBH_);
       }
       return size;
     }
@@ -1074,41 +1074,16 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                mNMMABEPJBH_ = input.readEnum();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 8
               case 18: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 18
-              case 24: {
-                oBNGABCMBPB_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
               case 32: {
                 startSceneTimeMs_ = input.readUInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 40: {
-                dJHMPDJCLGI_ = input.readUInt64();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 40
-              case 48: {
-                eNEDFBGGNOG_ = input.readUInt64();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 48
-              case 56: {
-                eKKALFHAEHH_ = input.readEnum();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 56
               case 66: {
                 input.readMessage(
                     internalGetFFHNLIMFNEGFieldBuilder().getBuilder(),
@@ -1144,6 +1119,31 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
                 detailCase_ = 14;
                 break;
               } // case 114
+              case 160000: {
+                oBNGABCMBPB_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160000
+              case 160008: {
+                eNEDFBGGNOG_ = input.readUInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160008
+              case 160016: {
+                eKKALFHAEHH_ = input.readEnum();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160016
+              case 160024: {
+                dJHMPDJCLGI_ = input.readUInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160024
+              case 160032: {
+                mNMMABEPJBH_ = input.readEnum();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1369,7 +1369,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
 
       private long oBNGABCMBPB_ ;
       /**
-       * <code>uint64 OBNGABCMBPB = 3;</code>
+       * <code>uint64 OBNGABCMBPB = 20000;</code>
        * @return The oBNGABCMBPB.
        */
       @java.lang.Override
@@ -1377,7 +1377,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return oBNGABCMBPB_;
       }
       /**
-       * <code>uint64 OBNGABCMBPB = 3;</code>
+       * <code>uint64 OBNGABCMBPB = 20000;</code>
        * @param value The oBNGABCMBPB to set.
        * @return This builder for chaining.
        */
@@ -1389,7 +1389,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 OBNGABCMBPB = 3;</code>
+       * <code>uint64 OBNGABCMBPB = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearOBNGABCMBPB() {
@@ -1433,7 +1433,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
 
       private long eNEDFBGGNOG_ ;
       /**
-       * <code>uint64 ENEDFBGGNOG = 6;</code>
+       * <code>uint64 ENEDFBGGNOG = 20001;</code>
        * @return The eNEDFBGGNOG.
        */
       @java.lang.Override
@@ -1441,7 +1441,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return eNEDFBGGNOG_;
       }
       /**
-       * <code>uint64 ENEDFBGGNOG = 6;</code>
+       * <code>uint64 ENEDFBGGNOG = 20001;</code>
        * @param value The eNEDFBGGNOG to set.
        * @return This builder for chaining.
        */
@@ -1453,7 +1453,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 ENEDFBGGNOG = 6;</code>
+       * <code>uint64 ENEDFBGGNOG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearENEDFBGGNOG() {
@@ -1465,14 +1465,14 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int eKKALFHAEHH_ = 0;
       /**
-       * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+       * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
        * @return The enum numeric value on the wire for eKKALFHAEHH.
        */
       @java.lang.Override public int getEKKALFHAEHHValue() {
         return eKKALFHAEHH_;
       }
       /**
-       * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+       * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
        * @param value The enum numeric value on the wire for eKKALFHAEHH to set.
        * @return This builder for chaining.
        */
@@ -1483,7 +1483,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+       * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
        * @return The eKKALFHAEHH.
        */
       @java.lang.Override
@@ -1492,7 +1492,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.DBLIIMFBJKKOuterClass.DBLIIMFBJKK.UNRECOGNIZED : result;
       }
       /**
-       * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+       * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
        * @param value The eKKALFHAEHH to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1505,7 +1505,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DBLIIMFBJKK EKKALFHAEHH = 7;</code>
+       * <code>.DBLIIMFBJKK EKKALFHAEHH = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearEKKALFHAEHH() {
@@ -1517,7 +1517,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
 
       private long dJHMPDJCLGI_ ;
       /**
-       * <code>uint64 DJHMPDJCLGI = 5;</code>
+       * <code>uint64 DJHMPDJCLGI = 20003;</code>
        * @return The dJHMPDJCLGI.
        */
       @java.lang.Override
@@ -1525,7 +1525,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return dJHMPDJCLGI_;
       }
       /**
-       * <code>uint64 DJHMPDJCLGI = 5;</code>
+       * <code>uint64 DJHMPDJCLGI = 20003;</code>
        * @param value The dJHMPDJCLGI to set.
        * @return This builder for chaining.
        */
@@ -1537,7 +1537,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 DJHMPDJCLGI = 5;</code>
+       * <code>uint64 DJHMPDJCLGI = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearDJHMPDJCLGI() {
@@ -1549,14 +1549,14 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mNMMABEPJBH_ = 0;
       /**
-       * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+       * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
        * @return The enum numeric value on the wire for mNMMABEPJBH.
        */
       @java.lang.Override public int getMNMMABEPJBHValue() {
         return mNMMABEPJBH_;
       }
       /**
-       * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+       * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
        * @param value The enum numeric value on the wire for mNMMABEPJBH to set.
        * @return This builder for chaining.
        */
@@ -1567,7 +1567,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+       * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
        * @return The mNMMABEPJBH.
        */
       @java.lang.Override
@@ -1576,7 +1576,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.HOKPFMBPOMBOuterClass.HOKPFMBPOMB.UNRECOGNIZED : result;
       }
       /**
-       * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+       * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
        * @param value The mNMMABEPJBH to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1589,7 +1589,7 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.HOKPFMBPOMB MNMMABEPJBH = 1;</code>
+       * <code>.HOKPFMBPOMB MNMMABEPJBH = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearMNMMABEPJBH() {
@@ -2228,18 +2228,19 @@ public final class OLDIEOFBBMLOuterClass extends com.google.protobuf.GeneratedFi
       "FJFKBKCECBC.proto\032\021HOKPFMBPOMB.proto\032\025_F" +
       "ixedMoverInfo.proto\032\026_RotateMoverInfo.pr" +
       "oto\032\025_RouteMoverInfo.proto\032\026_VectorMover" +
-      "Info.proto\"\246\003\n\013OLDIEOFBBML\022\014\n\004name\030\002 \001(\t" +
-      "\022!\n\013FFHNLIMFNEG\030\010 \001(\0132\014.FJFKBKCECBC\022\023\n\013O" +
-      "BNGABCMBPB\030\003 \001(\004\022\033\n\023start_scene_time_ms\030" +
-      "\004 \001(\004\022\023\n\013ENEDFBGGNOG\030\006 \001(\004\022!\n\013EKKALFHAEH" +
-      "H\030\007 \001(\0162\014.DBLIIMFBJKK\022\023\n\013DJHMPDJCLGI\030\005 \001" +
-      "(\004\022!\n\013MNMMABEPJBH\030\001 \001(\0162\014.HOKPFMBPOMB\022.\n" +
-      "\021vector_mover_info\030\013 \001(\0132\021._VectorMoverI" +
-      "nfoH\000\022.\n\021rotate_mover_info\030\014 \001(\0132\021._Rota" +
-      "teMoverInfoH\000\022,\n\020route_mover_info\030\r \001(\0132" +
-      "\020._RouteMoverInfoH\000\022,\n\020fixed_mover_info\030" +
-      "\016 \001(\0132\020._FixedMoverInfoH\000B\010\n\006detailB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "Info.proto\"\260\003\n\013OLDIEOFBBML\022\014\n\004name\030\002 \001(\t" +
+      "\022!\n\013FFHNLIMFNEG\030\010 \001(\0132\014.FJFKBKCECBC\022\025\n\013O" +
+      "BNGABCMBPB\030\240\234\001 \001(\004\022\033\n\023start_scene_time_m" +
+      "s\030\004 \001(\004\022\025\n\013ENEDFBGGNOG\030\241\234\001 \001(\004\022#\n\013EKKALF" +
+      "HAEHH\030\242\234\001 \001(\0162\014.DBLIIMFBJKK\022\025\n\013DJHMPDJCL" +
+      "GI\030\243\234\001 \001(\004\022#\n\013MNMMABEPJBH\030\244\234\001 \001(\0162\014.HOKP" +
+      "FMBPOMB\022.\n\021vector_mover_info\030\013 \001(\0132\021._Ve" +
+      "ctorMoverInfoH\000\022.\n\021rotate_mover_info\030\014 \001" +
+      "(\0132\021._RotateMoverInfoH\000\022,\n\020route_mover_i" +
+      "nfo\030\r \001(\0132\020._RouteMoverInfoH\000\022,\n\020fixed_m" +
+      "over_info\030\016 \001(\0132\020._FixedMoverInfoH\000B\010\n\006d" +
+      "etailB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

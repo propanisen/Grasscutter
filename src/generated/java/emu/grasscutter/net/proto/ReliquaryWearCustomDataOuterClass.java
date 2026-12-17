@@ -31,77 +31,77 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 main_prop_type_list = 1;</code>
+     * <code>repeated uint32 main_prop_type_list = 20000;</code>
      * @return A list containing the mainPropTypeList.
      */
     java.util.List<java.lang.Integer> getMainPropTypeListList();
     /**
-     * <code>repeated uint32 main_prop_type_list = 1;</code>
+     * <code>repeated uint32 main_prop_type_list = 20000;</code>
      * @return The count of mainPropTypeList.
      */
     int getMainPropTypeListCount();
     /**
-     * <code>repeated uint32 main_prop_type_list = 1;</code>
+     * <code>repeated uint32 main_prop_type_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The mainPropTypeList at the given index.
      */
     int getMainPropTypeList(int index);
 
     /**
-     * <code>uint32 _avatar_element_type = 3;</code>
+     * <code>uint32 _avatar_element_type = 6;</code>
      * @return The avatarElementType.
      */
     int getAvatarElementType();
 
     /**
-     * <code>uint32 index = 4;</code>
+     * <code>uint32 index = 1;</code>
      * @return The index.
      */
     int getIndex();
 
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 5;</code>
      * @return A list containing the reliquarySetIdList.
      */
     java.util.List<java.lang.Integer> getReliquarySetIdListList();
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 5;</code>
      * @return The count of reliquarySetIdList.
      */
     int getReliquarySetIdListCount();
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The reliquarySetIdList at the given index.
      */
     int getReliquarySetIdList(int index);
 
     /**
-     * <code>bool is_all = 8;</code>
+     * <code>bool is_all = 14;</code>
      * @return The isAll.
      */
     boolean getIsAll();
 
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getMainPropTypeMapList();
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getMainPropTypeMap(int index);
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     int getMainPropTypeMapCount();
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getMainPropTypeMapOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getMainPropTypeMapOrBuilder(
         int index);
@@ -113,17 +113,17 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     int getAvatarId();
 
     /**
-     * <code>repeated uint32 append_prop_type_list = 14;</code>
+     * <code>repeated uint32 append_prop_type_list = 20002;</code>
      * @return A list containing the appendPropTypeList.
      */
     java.util.List<java.lang.Integer> getAppendPropTypeListList();
     /**
-     * <code>repeated uint32 append_prop_type_list = 14;</code>
+     * <code>repeated uint32 append_prop_type_list = 20002;</code>
      * @return The count of appendPropTypeList.
      */
     int getAppendPropTypeListCount();
     /**
-     * <code>repeated uint32 append_prop_type_list = 14;</code>
+     * <code>repeated uint32 append_prop_type_list = 20002;</code>
      * @param index The index of the element to return.
      * @return The appendPropTypeList at the given index.
      */
@@ -175,12 +175,12 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder.class);
     }
 
-    public static final int MAIN_PROP_TYPE_LIST_FIELD_NUMBER = 1;
+    public static final int MAIN_PROP_TYPE_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mainPropTypeList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 main_prop_type_list = 1;</code>
+     * <code>repeated uint32 main_prop_type_list = 20000;</code>
      * @return A list containing the mainPropTypeList.
      */
     @java.lang.Override
@@ -189,14 +189,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return mainPropTypeList_;
     }
     /**
-     * <code>repeated uint32 main_prop_type_list = 1;</code>
+     * <code>repeated uint32 main_prop_type_list = 20000;</code>
      * @return The count of mainPropTypeList.
      */
     public int getMainPropTypeListCount() {
       return mainPropTypeList_.size();
     }
     /**
-     * <code>repeated uint32 main_prop_type_list = 1;</code>
+     * <code>repeated uint32 main_prop_type_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The mainPropTypeList at the given index.
      */
@@ -205,10 +205,10 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     }
     private int mainPropTypeListMemoizedSerializedSize = -1;
 
-    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 3;
+    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 6;
     private int AvatarElementType_ = 0;
     /**
-     * <code>uint32 _avatar_element_type = 3;</code>
+     * <code>uint32 _avatar_element_type = 6;</code>
      * @return The avatarElementType.
      */
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return AvatarElementType_;
     }
 
-    public static final int INDEX_FIELD_NUMBER = 4;
+    public static final int INDEX_FIELD_NUMBER = 1;
     private int index_ = 0;
     /**
-     * <code>uint32 index = 4;</code>
+     * <code>uint32 index = 1;</code>
      * @return The index.
      */
     @java.lang.Override
@@ -227,12 +227,12 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return index_;
     }
 
-    public static final int RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 6;
+    public static final int RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList reliquarySetIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 5;</code>
      * @return A list containing the reliquarySetIdList.
      */
     @java.lang.Override
@@ -241,14 +241,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return reliquarySetIdList_;
     }
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 5;</code>
      * @return The count of reliquarySetIdList.
      */
     public int getReliquarySetIdListCount() {
       return reliquarySetIdList_.size();
     }
     /**
-     * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+     * <code>repeated uint32 reliquary_set_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The reliquarySetIdList at the given index.
      */
@@ -257,10 +257,10 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     }
     private int reliquarySetIdListMemoizedSerializedSize = -1;
 
-    public static final int IS_ALL_FIELD_NUMBER = 8;
+    public static final int IS_ALL_FIELD_NUMBER = 14;
     private boolean isAll_ = false;
     /**
-     * <code>bool is_all = 8;</code>
+     * <code>bool is_all = 14;</code>
      * @return The isAll.
      */
     @java.lang.Override
@@ -268,18 +268,18 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return isAll_;
     }
 
-    public static final int MAIN_PROP_TYPE_MAP_FIELD_NUMBER = 10;
+    public static final int MAIN_PROP_TYPE_MAP_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mainPropTypeMap_;
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getMainPropTypeMapList() {
       return mainPropTypeMap_;
     }
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -287,21 +287,21 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return mainPropTypeMap_;
     }
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     @java.lang.Override
     public int getMainPropTypeMapCount() {
       return mainPropTypeMap_.size();
     }
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getMainPropTypeMap(int index) {
       return mainPropTypeMap_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+     * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getMainPropTypeMapOrBuilder(
@@ -320,12 +320,12 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return avatarId_;
     }
 
-    public static final int APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 14;
+    public static final int APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList appendPropTypeList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 append_prop_type_list = 14;</code>
+     * <code>repeated uint32 append_prop_type_list = 20002;</code>
      * @return A list containing the appendPropTypeList.
      */
     @java.lang.Override
@@ -334,14 +334,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       return appendPropTypeList_;
     }
     /**
-     * <code>repeated uint32 append_prop_type_list = 14;</code>
+     * <code>repeated uint32 append_prop_type_list = 20002;</code>
      * @return The count of appendPropTypeList.
      */
     public int getAppendPropTypeListCount() {
       return appendPropTypeList_.size();
     }
     /**
-     * <code>repeated uint32 append_prop_type_list = 14;</code>
+     * <code>repeated uint32 append_prop_type_list = 20002;</code>
      * @param index The index of the element to return.
      * @return The appendPropTypeList at the given index.
      */
@@ -365,37 +365,37 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getMainPropTypeListList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(mainPropTypeListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < mainPropTypeList_.size(); i++) {
-        output.writeUInt32NoTag(mainPropTypeList_.getInt(i));
-      }
-      if (AvatarElementType_ != 0) {
-        output.writeUInt32(3, AvatarElementType_);
-      }
       if (index_ != 0) {
-        output.writeUInt32(4, index_);
+        output.writeUInt32(1, index_);
       }
       if (getReliquarySetIdListList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(reliquarySetIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < reliquarySetIdList_.size(); i++) {
         output.writeUInt32NoTag(reliquarySetIdList_.getInt(i));
       }
-      if (isAll_ != false) {
-        output.writeBool(8, isAll_);
-      }
-      for (int i = 0; i < mainPropTypeMap_.size(); i++) {
-        output.writeMessage(10, mainPropTypeMap_.get(i));
+      if (AvatarElementType_ != 0) {
+        output.writeUInt32(6, AvatarElementType_);
       }
       if (avatarId_ != 0) {
         output.writeUInt32(11, avatarId_);
       }
+      for (int i = 0; i < mainPropTypeMap_.size(); i++) {
+        output.writeMessage(12, mainPropTypeMap_.get(i));
+      }
+      if (isAll_ != false) {
+        output.writeBool(14, isAll_);
+      }
+      if (getMainPropTypeListList().size() > 0) {
+        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(mainPropTypeListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < mainPropTypeList_.size(); i++) {
+        output.writeUInt32NoTag(mainPropTypeList_.getInt(i));
+      }
       if (getAppendPropTypeListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(160018);
         output.writeUInt32NoTag(appendPropTypeListMemoizedSerializedSize);
       }
       for (int i = 0; i < appendPropTypeList_.size(); i++) {
@@ -405,27 +405,9 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < mainPropTypeList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mainPropTypeList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getMainPropTypeListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        mainPropTypeListMemoizedSerializedSize = dataSize;
-      }
-      if (AvatarElementType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, AvatarElementType_);
-      }
       if (index_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, index_);
+          .computeUInt32Size(1, index_);
       }
       {
         int dataSize = 0;
@@ -441,9 +423,13 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         }
         reliquarySetIdListMemoizedSerializedSize = dataSize;
       }
-      if (isAll_ != false) {
+      if (AvatarElementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isAll_);
+          .computeUInt32Size(6, AvatarElementType_);
+      }
+      if (avatarId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, avatarId_);
       }
 
           {
@@ -454,9 +440,23 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
-      if (avatarId_ != 0) {
+      if (isAll_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, avatarId_);
+          .computeBoolSize(14, isAll_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < mainPropTypeList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(mainPropTypeList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getMainPropTypeListList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        mainPropTypeListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -466,7 +466,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         }
         size += dataSize;
         if (!getAppendPropTypeListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -873,38 +873,17 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
                 done = true;
                 break;
               case 8: {
-                int v = input.readUInt32();
-                ensureMainPropTypeListIsMutable();
-                mainPropTypeList_.addInt(v);
-                break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureMainPropTypeListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  mainPropTypeList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 24: {
-                AvatarElementType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 32: {
                 index_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 48: {
+              } // case 8
+              case 40: {
                 int v = input.readUInt32();
                 ensureReliquarySetIdListIsMutable();
                 reliquarySetIdList_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 40
+              case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureReliquarySetIdListIsMutable();
@@ -913,13 +892,18 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
-              case 64: {
-                isAll_ = input.readBool();
-                bitField0_ |= 0x00000010;
+              } // case 42
+              case 48: {
+                AvatarElementType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 82: {
+              } // case 48
+              case 88: {
+                avatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 88
+              case 98: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -931,19 +915,35 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
                   mainPropTypeMapBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 88: {
-                avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 88
+              } // case 98
               case 112: {
+                isAll_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 112
+              case 160000: {
+                int v = input.readUInt32();
+                ensureMainPropTypeListIsMutable();
+                mainPropTypeList_.addInt(v);
+                break;
+              } // case 160000
+              case 160002: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureMainPropTypeListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  mainPropTypeList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160002
+              case 160016: {
                 int v = input.readUInt32();
                 ensureAppendPropTypeListIsMutable();
                 appendPropTypeList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 160016
+              case 160018: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAppendPropTypeListIsMutable();
@@ -952,7 +952,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -978,7 +978,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 1;</code>
+       * <code>repeated uint32 main_prop_type_list = 20000;</code>
        * @return A list containing the mainPropTypeList.
        */
       public java.util.List<java.lang.Integer>
@@ -987,14 +987,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return mainPropTypeList_;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 1;</code>
+       * <code>repeated uint32 main_prop_type_list = 20000;</code>
        * @return The count of mainPropTypeList.
        */
       public int getMainPropTypeListCount() {
         return mainPropTypeList_.size();
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 1;</code>
+       * <code>repeated uint32 main_prop_type_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The mainPropTypeList at the given index.
        */
@@ -1002,7 +1002,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return mainPropTypeList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 1;</code>
+       * <code>repeated uint32 main_prop_type_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The mainPropTypeList to set.
        * @return This builder for chaining.
@@ -1017,7 +1017,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 1;</code>
+       * <code>repeated uint32 main_prop_type_list = 20000;</code>
        * @param value The mainPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -1030,7 +1030,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 1;</code>
+       * <code>repeated uint32 main_prop_type_list = 20000;</code>
        * @param values The mainPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -1044,7 +1044,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 1;</code>
+       * <code>repeated uint32 main_prop_type_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMainPropTypeList() {
@@ -1056,7 +1056,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
 
       private int AvatarElementType_ ;
       /**
-       * <code>uint32 _avatar_element_type = 3;</code>
+       * <code>uint32 _avatar_element_type = 6;</code>
        * @return The avatarElementType.
        */
       @java.lang.Override
@@ -1064,7 +1064,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return AvatarElementType_;
       }
       /**
-       * <code>uint32 _avatar_element_type = 3;</code>
+       * <code>uint32 _avatar_element_type = 6;</code>
        * @param value The avatarElementType to set.
        * @return This builder for chaining.
        */
@@ -1076,7 +1076,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 _avatar_element_type = 3;</code>
+       * <code>uint32 _avatar_element_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarElementType() {
@@ -1088,7 +1088,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
 
       private int index_ ;
       /**
-       * <code>uint32 index = 4;</code>
+       * <code>uint32 index = 1;</code>
        * @return The index.
        */
       @java.lang.Override
@@ -1096,7 +1096,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return index_;
       }
       /**
-       * <code>uint32 index = 4;</code>
+       * <code>uint32 index = 1;</code>
        * @param value The index to set.
        * @return This builder for chaining.
        */
@@ -1108,7 +1108,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 index = 4;</code>
+       * <code>uint32 index = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
@@ -1126,7 +1126,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 5;</code>
        * @return A list containing the reliquarySetIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1135,14 +1135,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return reliquarySetIdList_;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 5;</code>
        * @return The count of reliquarySetIdList.
        */
       public int getReliquarySetIdListCount() {
         return reliquarySetIdList_.size();
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 5;</code>
        * @param index The index of the element to return.
        * @return The reliquarySetIdList at the given index.
        */
@@ -1150,7 +1150,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return reliquarySetIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 5;</code>
        * @param index The index to set the value at.
        * @param value The reliquarySetIdList to set.
        * @return This builder for chaining.
@@ -1165,7 +1165,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 5;</code>
        * @param value The reliquarySetIdList to add.
        * @return This builder for chaining.
        */
@@ -1178,7 +1178,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 5;</code>
        * @param values The reliquarySetIdList to add.
        * @return This builder for chaining.
        */
@@ -1192,7 +1192,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 reliquary_set_id_list = 6;</code>
+       * <code>repeated uint32 reliquary_set_id_list = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearReliquarySetIdList() {
@@ -1204,7 +1204,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
 
       private boolean isAll_ ;
       /**
-       * <code>bool is_all = 8;</code>
+       * <code>bool is_all = 14;</code>
        * @return The isAll.
        */
       @java.lang.Override
@@ -1212,7 +1212,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return isAll_;
       }
       /**
-       * <code>bool is_all = 8;</code>
+       * <code>bool is_all = 14;</code>
        * @param value The isAll to set.
        * @return This builder for chaining.
        */
@@ -1224,7 +1224,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>bool is_all = 8;</code>
+       * <code>bool is_all = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAll() {
@@ -1247,7 +1247,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> mainPropTypeMapBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getMainPropTypeMapList() {
         if (mainPropTypeMapBuilder_ == null) {
@@ -1257,7 +1257,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public int getMainPropTypeMapCount() {
         if (mainPropTypeMapBuilder_ == null) {
@@ -1267,7 +1267,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getMainPropTypeMap(int index) {
         if (mainPropTypeMapBuilder_ == null) {
@@ -1277,7 +1277,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder setMainPropTypeMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -1292,7 +1292,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder setMainPropTypeMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -1306,7 +1306,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder addMainPropTypeMap(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (mainPropTypeMapBuilder_ == null) {
@@ -1320,7 +1320,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder addMainPropTypeMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -1335,7 +1335,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder addMainPropTypeMap(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -1349,7 +1349,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder addMainPropTypeMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -1363,7 +1363,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder addAllMainPropTypeMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -1378,7 +1378,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder clearMainPropTypeMap() {
         if (mainPropTypeMapBuilder_ == null) {
@@ -1391,7 +1391,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public Builder removeMainPropTypeMap(int index) {
         if (mainPropTypeMapBuilder_ == null) {
@@ -1404,14 +1404,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getMainPropTypeMapBuilder(
           int index) {
         return internalGetMainPropTypeMapFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getMainPropTypeMapOrBuilder(
           int index) {
@@ -1421,7 +1421,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getMainPropTypeMapOrBuilderList() {
@@ -1432,14 +1432,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addMainPropTypeMapBuilder() {
         return internalGetMainPropTypeMapFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addMainPropTypeMapBuilder(
           int index) {
@@ -1447,7 +1447,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair main_prop_type_map = 10;</code>
+       * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getMainPropTypeMapBuilderList() {
@@ -1508,7 +1508,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000080;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 14;</code>
+       * <code>repeated uint32 append_prop_type_list = 20002;</code>
        * @return A list containing the appendPropTypeList.
        */
       public java.util.List<java.lang.Integer>
@@ -1517,14 +1517,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return appendPropTypeList_;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 14;</code>
+       * <code>repeated uint32 append_prop_type_list = 20002;</code>
        * @return The count of appendPropTypeList.
        */
       public int getAppendPropTypeListCount() {
         return appendPropTypeList_.size();
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 14;</code>
+       * <code>repeated uint32 append_prop_type_list = 20002;</code>
        * @param index The index of the element to return.
        * @return The appendPropTypeList at the given index.
        */
@@ -1532,7 +1532,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return appendPropTypeList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 14;</code>
+       * <code>repeated uint32 append_prop_type_list = 20002;</code>
        * @param index The index to set the value at.
        * @param value The appendPropTypeList to set.
        * @return This builder for chaining.
@@ -1547,7 +1547,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 14;</code>
+       * <code>repeated uint32 append_prop_type_list = 20002;</code>
        * @param value The appendPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -1560,7 +1560,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 14;</code>
+       * <code>repeated uint32 append_prop_type_list = 20002;</code>
        * @param values The appendPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -1574,7 +1574,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_type_list = 14;</code>
+       * <code>repeated uint32 append_prop_type_list = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppendPropTypeList() {
@@ -1650,14 +1650,14 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035ReliquaryWearCustomData.proto\032\020Uint32P" +
-      "air.proto\"\355\001\n\027ReliquaryWearCustomData\022\033\n" +
-      "\023main_prop_type_list\030\001 \003(\r\022\034\n\024_avatar_el" +
-      "ement_type\030\003 \001(\r\022\r\n\005index\030\004 \001(\r\022\035\n\025reliq" +
-      "uary_set_id_list\030\006 \003(\r\022\016\n\006is_all\030\010 \001(\010\022\'" +
-      "\n\022main_prop_type_map\030\n \003(\0132\013.Uint32Pair\022" +
-      "\021\n\tavatar_id\030\013 \001(\r\022\035\n\025append_prop_type_l" +
-      "ist\030\016 \003(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "air.proto\"\361\001\n\027ReliquaryWearCustomData\022\035\n" +
+      "\023main_prop_type_list\030\240\234\001 \003(\r\022\034\n\024_avatar_" +
+      "element_type\030\006 \001(\r\022\r\n\005index\030\001 \001(\r\022\035\n\025rel" +
+      "iquary_set_id_list\030\005 \003(\r\022\016\n\006is_all\030\016 \001(\010" +
+      "\022\'\n\022main_prop_type_map\030\014 \003(\0132\013.Uint32Pai" +
+      "r\022\021\n\tavatar_id\030\013 \001(\r\022\037\n\025append_prop_type" +
+      "_list\030\242\234\001 \003(\rB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

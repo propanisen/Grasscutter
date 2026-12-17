@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "_CurrentPhase.proto";
 
 message BECFBHPNDKD {
-  _CurrentPhase KDPEFOBKJON = 1;
-  uint64 JPAEFHKLODM = 2;
+  _CurrentPhase KDPEFOBKJON = 20000;
+  uint64 JPAEFHKLODM = 20001;
 }

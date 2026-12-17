@@ -31,25 +31,25 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getLevelRecordTimeListList();
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getLevelRecordTimeList(int index);
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     int getLevelRecordTimeListCount();
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getLevelRecordTimeListOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getLevelRecordTimeListOrBuilder(
         int index);
@@ -115,18 +115,18 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord.class, emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord.Builder.class);
     }
 
-    public static final int _LEVEL_RECORD_TIME_LIST_FIELD_NUMBER = 1;
+    public static final int _LEVEL_RECORD_TIME_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> LevelRecordTimeList_;
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getLevelRecordTimeListList() {
       return LevelRecordTimeList_;
     }
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -134,21 +134,21 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
       return LevelRecordTimeList_;
     }
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     @java.lang.Override
     public int getLevelRecordTimeListCount() {
       return LevelRecordTimeList_.size();
     }
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getLevelRecordTimeList(int index) {
       return LevelRecordTimeList_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+     * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getLevelRecordTimeListOrBuilder(
@@ -204,7 +204,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < LevelRecordTimeList_.size(); i++) {
-        output.writeMessage(1, LevelRecordTimeList_.get(i));
+        output.writeMessage(4, LevelRecordTimeList_.get(i));
       }
       if (iJGJCFGFPFE_ != 0) {
         output.writeUInt32(20000, iJGJCFGFPFE_);
@@ -562,7 +562,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 34: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -574,7 +574,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
                   LevelRecordTimeListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 34
               case 160000: {
                 iJGJCFGFPFE_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
@@ -620,7 +620,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> LevelRecordTimeListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getLevelRecordTimeListList() {
         if (LevelRecordTimeListBuilder_ == null) {
@@ -630,7 +630,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public int getLevelRecordTimeListCount() {
         if (LevelRecordTimeListBuilder_ == null) {
@@ -640,7 +640,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getLevelRecordTimeList(int index) {
         if (LevelRecordTimeListBuilder_ == null) {
@@ -650,7 +650,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder setLevelRecordTimeList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -665,7 +665,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder setLevelRecordTimeList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder addLevelRecordTimeList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (LevelRecordTimeListBuilder_ == null) {
@@ -693,7 +693,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder addLevelRecordTimeList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -708,7 +708,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder addLevelRecordTimeList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder addLevelRecordTimeList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -736,7 +736,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder addAllLevelRecordTimeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -751,7 +751,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder clearLevelRecordTimeList() {
         if (LevelRecordTimeListBuilder_ == null) {
@@ -764,7 +764,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public Builder removeLevelRecordTimeList(int index) {
         if (LevelRecordTimeListBuilder_ == null) {
@@ -777,14 +777,14 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getLevelRecordTimeListBuilder(
           int index) {
         return internalGetLevelRecordTimeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getLevelRecordTimeListOrBuilder(
           int index) {
@@ -794,7 +794,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getLevelRecordTimeListOrBuilderList() {
@@ -805,14 +805,14 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addLevelRecordTimeListBuilder() {
         return internalGetLevelRecordTimeListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addLevelRecordTimeListBuilder(
           int index) {
@@ -820,7 +820,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _level_record_time_list = 1;</code>
+       * <code>repeated .Uint32Pair _level_record_time_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getLevelRecordTimeListBuilderList() {
@@ -1004,7 +1004,7 @@ public final class LanternRiteV6DanmakuRecord extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_LanternRiteV6DanmakuRecord.proto\032\020Uin" +
       "t32Pair.proto\"\220\001\n\033_LanternRiteV6DanmakuR" +
-      "ecord\022,\n\027_level_record_time_list\030\001 \003(\0132\013" +
+      "ecord\022,\n\027_level_record_time_list\030\004 \003(\0132\013" +
       ".Uint32Pair\022\025\n\013IJGJCFGFPFE\030\240\234\001 \001(\r\022\025\n\013BG" +
       "FHONDHLIF\030\241\234\001 \001(\r\022\025\n\013FAMHJPHJKPE\030\242\234\001 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"

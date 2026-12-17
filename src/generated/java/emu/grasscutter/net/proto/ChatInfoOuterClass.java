@@ -31,25 +31,25 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string _xuid = 5;</code>
+     * <code>string _xuid = 1;</code>
      * @return The xuid.
      */
     java.lang.String getXuid();
     /**
-     * <code>string _xuid = 5;</code>
+     * <code>string _xuid = 1;</code>
      * @return The bytes for xuid.
      */
     com.google.protobuf.ByteString
         getXuidBytes();
 
     /**
-     * <code>bool is_read = 7;</code>
+     * <code>bool is_read = 8;</code>
      * @return The isRead.
      */
     boolean getIsRead();
 
     /**
-     * <code>uint32 time = 2;</code>
+     * <code>uint32 time = 15;</code>
      * @return The time.
      */
     int getTime();
@@ -61,7 +61,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
     int getALKIPKCAPFL();
 
     /**
-     * <code>uint32 sequence = 15;</code>
+     * <code>uint32 sequence = 14;</code>
      * @return The sequence.
      */
     int getSequence();
@@ -73,250 +73,250 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
     int getToUid();
 
     /**
-     * <code>uint32 uid = 1;</code>
+     * <code>uint32 uid = 11;</code>
      * @return The uid.
      */
     int getUid();
 
     /**
-     * <code>uint32 platform_type = 11;</code>
+     * <code>uint32 platform_type = 12;</code>
      * @return The platformType.
      */
     int getPlatformType();
 
     /**
-     * <code>uint64 OIEHJMHHCFB = 10;</code>
+     * <code>uint64 OIEHJMHHCFB = 2;</code>
      * @return The oIEHJMHHCFB.
      */
     long getOIEHJMHHCFB();
 
     /**
-     * <code>uint32 mentioned_uid = 9;</code>
+     * <code>uint32 mentioned_uid = 5;</code>
      * @return Whether the mentionedUid field is set.
      */
     boolean hasMentionedUid();
     /**
-     * <code>uint32 mentioned_uid = 9;</code>
+     * <code>uint32 mentioned_uid = 5;</code>
      * @return The mentionedUid.
      */
     int getMentionedUid();
 
     /**
-     * <code>bool is_mention_all = 8;</code>
+     * <code>bool is_mention_all = 7;</code>
      * @return Whether the isMentionAll field is set.
      */
     boolean hasIsMentionAll();
     /**
-     * <code>bool is_mention_all = 8;</code>
+     * <code>bool is_mention_all = 7;</code>
      * @return The isMentionAll.
      */
     boolean getIsMentionAll();
 
     /**
-     * <code>string text = 630;</code>
+     * <code>string text = 1822;</code>
      * @return Whether the text field is set.
      */
     boolean hasText();
     /**
-     * <code>string text = 630;</code>
+     * <code>string text = 1822;</code>
      * @return The text.
      */
     java.lang.String getText();
     /**
-     * <code>string text = 630;</code>
+     * <code>string text = 1822;</code>
      * @return The bytes for text.
      */
     com.google.protobuf.ByteString
         getTextBytes();
 
     /**
-     * <code>uint32 icon = 323;</code>
+     * <code>uint32 icon = 1490;</code>
      * @return Whether the icon field is set.
      */
     boolean hasIcon();
     /**
-     * <code>uint32 icon = 323;</code>
+     * <code>uint32 icon = 1490;</code>
      * @return The icon.
      */
     int getIcon();
 
     /**
-     * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+     * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
      * @return Whether the systemHint field is set.
      */
     boolean hasSystemHint();
     /**
-     * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+     * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
      * @return The systemHint.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint getSystemHint();
     /**
-     * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+     * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHintOrBuilder getSystemHintOrBuilder();
 
     /**
-     * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+     * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
      * @return Whether the hallInvitation field is set.
      */
     boolean hasHallInvitation();
     /**
-     * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+     * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
      * @return The hallInvitation.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation getHallInvitation();
     /**
-     * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+     * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitationOrBuilder getHallInvitationOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
      * @return Whether the beyondTeamInvitation field is set.
      */
     boolean hasBeyondTeamInvitation();
     /**
-     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
      * @return The beyondTeamInvitation.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation getBeyondTeamInvitation();
     /**
-     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitationOrBuilder getBeyondTeamInvitationOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
      * @return Whether the beyondTeamApplication field is set.
      */
     boolean hasBeyondTeamApplication();
     /**
-     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
      * @return The beyondTeamApplication.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication getBeyondTeamApplication();
     /**
-     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplicationOrBuilder getBeyondTeamApplicationOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
      * @return Whether the beyondTeamRecruitment field is set.
      */
     boolean hasBeyondTeamRecruitment();
     /**
-     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
      * @return The beyondTeamRecruitment.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment getBeyondTeamRecruitment();
     /**
-     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitmentOrBuilder getBeyondTeamRecruitmentOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
      * @return Whether the beyondCollectionNewCaptain field is set.
      */
     boolean hasBeyondCollectionNewCaptain();
     /**
-     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
      * @return The beyondCollectionNewCaptain.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain getBeyondCollectionNewCaptain();
     /**
-     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptainOrBuilder getBeyondCollectionNewCaptainOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
      * @return Whether the beyondRoomInvitation field is set.
      */
     boolean hasBeyondRoomInvitation();
     /**
-     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
      * @return The beyondRoomInvitation.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation getBeyondRoomInvitation();
     /**
-     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitationOrBuilder getBeyondRoomInvitationOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
      * @return Whether the beyondGachaGift field is set.
      */
     boolean hasBeyondGachaGift();
     /**
-     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
      * @return The beyondGachaGift.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift getBeyondGachaGift();
     /**
-     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGiftOrBuilder getBeyondGachaGiftOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
      * @return Whether the beyondCostumeShareCode field is set.
      */
     boolean hasBeyondCostumeShareCode();
     /**
-     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
      * @return The beyondCostumeShareCode.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode getBeyondCostumeShareCode();
     /**
-     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder();
 
     /**
-     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
      * @return Whether the hallRecruitingInvitation field is set.
      */
     boolean hasHallRecruitingInvitation();
     /**
-     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
      * @return The hallRecruitingInvitation.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation getHallRecruitingInvitation();
     /**
-     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitationOrBuilder getHallRecruitingInvitationOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
      * @return Whether the beyondRoomRecruitment field is set.
      */
     boolean hasBeyondRoomRecruitment();
     /**
-     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
      * @return The beyondRoomRecruitment.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment getBeyondRoomRecruitment();
     /**
-     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitmentOrBuilder getBeyondRoomRecruitmentOrBuilder();
 
     /**
-     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
      * @return Whether the beyondLevelShare field is set.
      */
     boolean hasBeyondLevelShare();
     /**
-     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
      * @return The beyondLevelShare.
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare getBeyondLevelShare();
     /**
-     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
      */
     emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShareOrBuilder getBeyondLevelShareOrBuilder();
 
@@ -372,24 +372,24 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>repeated uint32 uid_list = 6;</code>
+       * <code>repeated uint32 uid_list = 10;</code>
        * @return A list containing the uidList.
        */
       java.util.List<java.lang.Integer> getUidListList();
       /**
-       * <code>repeated uint32 uid_list = 6;</code>
+       * <code>repeated uint32 uid_list = 10;</code>
        * @return The count of uidList.
        */
       int getUidListCount();
       /**
-       * <code>repeated uint32 uid_list = 6;</code>
+       * <code>repeated uint32 uid_list = 10;</code>
        * @param index The index of the element to return.
        * @return The uidList at the given index.
        */
       int getUidList(int index);
 
       /**
-       * <code>uint32 type = 5;</code>
+       * <code>uint32 type = 12;</code>
        * @return The type.
        */
       int getType();
@@ -437,12 +437,12 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.Builder.class);
       }
 
-      public static final int UID_LIST_FIELD_NUMBER = 6;
+      public static final int UID_LIST_FIELD_NUMBER = 10;
       @SuppressWarnings("serial")
       private com.google.protobuf.Internal.IntList uidList_ =
           emptyIntList();
       /**
-       * <code>repeated uint32 uid_list = 6;</code>
+       * <code>repeated uint32 uid_list = 10;</code>
        * @return A list containing the uidList.
        */
       @java.lang.Override
@@ -451,14 +451,14 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return uidList_;
       }
       /**
-       * <code>repeated uint32 uid_list = 6;</code>
+       * <code>repeated uint32 uid_list = 10;</code>
        * @return The count of uidList.
        */
       public int getUidListCount() {
         return uidList_.size();
       }
       /**
-       * <code>repeated uint32 uid_list = 6;</code>
+       * <code>repeated uint32 uid_list = 10;</code>
        * @param index The index of the element to return.
        * @return The uidList at the given index.
        */
@@ -467,10 +467,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int uidListMemoizedSerializedSize = -1;
 
-      public static final int TYPE_FIELD_NUMBER = 5;
+      public static final int TYPE_FIELD_NUMBER = 12;
       private int type_ = 0;
       /**
-       * <code>uint32 type = 5;</code>
+       * <code>uint32 type = 12;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -493,24 +493,20 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         getSerializedSize();
-        if (type_ != 0) {
-          output.writeUInt32(5, type_);
-        }
         if (getUidListList().size() > 0) {
-          output.writeUInt32NoTag(50);
+          output.writeUInt32NoTag(82);
           output.writeUInt32NoTag(uidListMemoizedSerializedSize);
         }
         for (int i = 0; i < uidList_.size(); i++) {
           output.writeUInt32NoTag(uidList_.getInt(i));
         }
+        if (type_ != 0) {
+          output.writeUInt32(12, type_);
+        }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (type_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(5, type_);
-        }
         {
           int dataSize = 0;
           for (int i = 0; i < uidList_.size(); i++) {
@@ -524,6 +520,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 .computeInt32SizeNoTag(dataSize);
           }
           uidListMemoizedSerializedSize = dataSize;
+        }
+        if (type_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(12, type_);
         }
         return size;
       }
@@ -795,18 +795,13 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 40: {
-                  type_ = input.readUInt32();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 40
-                case 48: {
+                case 80: {
                   int v = input.readUInt32();
                   ensureUidListIsMutable();
                   uidList_.addInt(v);
                   break;
-                } // case 48
-                case 50: {
+                } // case 80
+                case 82: {
                   int length = input.readRawVarint32();
                   int limit = input.pushLimit(length);
                   ensureUidListIsMutable();
@@ -815,7 +810,12 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   }
                   input.popLimit(limit);
                   break;
-                } // case 50
+                } // case 82
+                case 96: {
+                  type_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 96
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -841,7 +841,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           bitField0_ |= 0x00000001;
         }
         /**
-         * <code>repeated uint32 uid_list = 6;</code>
+         * <code>repeated uint32 uid_list = 10;</code>
          * @return A list containing the uidList.
          */
         public java.util.List<java.lang.Integer>
@@ -850,14 +850,14 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return uidList_;
         }
         /**
-         * <code>repeated uint32 uid_list = 6;</code>
+         * <code>repeated uint32 uid_list = 10;</code>
          * @return The count of uidList.
          */
         public int getUidListCount() {
           return uidList_.size();
         }
         /**
-         * <code>repeated uint32 uid_list = 6;</code>
+         * <code>repeated uint32 uid_list = 10;</code>
          * @param index The index of the element to return.
          * @return The uidList at the given index.
          */
@@ -865,7 +865,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return uidList_.getInt(index);
         }
         /**
-         * <code>repeated uint32 uid_list = 6;</code>
+         * <code>repeated uint32 uid_list = 10;</code>
          * @param index The index to set the value at.
          * @param value The uidList to set.
          * @return This builder for chaining.
@@ -880,7 +880,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 uid_list = 6;</code>
+         * <code>repeated uint32 uid_list = 10;</code>
          * @param value The uidList to add.
          * @return This builder for chaining.
          */
@@ -893,7 +893,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 uid_list = 6;</code>
+         * <code>repeated uint32 uid_list = 10;</code>
          * @param values The uidList to add.
          * @return This builder for chaining.
          */
@@ -907,7 +907,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 uid_list = 6;</code>
+         * <code>repeated uint32 uid_list = 10;</code>
          * @return This builder for chaining.
          */
         public Builder clearUidList() {
@@ -919,7 +919,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int type_ ;
         /**
-         * <code>uint32 type = 5;</code>
+         * <code>uint32 type = 12;</code>
          * @return The type.
          */
         @java.lang.Override
@@ -927,7 +927,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return type_;
         }
         /**
-         * <code>uint32 type = 5;</code>
+         * <code>uint32 type = 12;</code>
          * @param value The type to set.
          * @return This builder for chaining.
          */
@@ -939,7 +939,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 type = 5;</code>
+         * <code>uint32 type = 12;</code>
          * @return This builder for chaining.
          */
         public Builder clearType() {
@@ -1005,25 +1005,25 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>string PCLIOFOLGJG = 10;</code>
+       * <code>string PCLIOFOLGJG = 20000;</code>
        * @return The pCLIOFOLGJG.
        */
       java.lang.String getPCLIOFOLGJG();
       /**
-       * <code>string PCLIOFOLGJG = 10;</code>
+       * <code>string PCLIOFOLGJG = 20000;</code>
        * @return The bytes for pCLIOFOLGJG.
        */
       com.google.protobuf.ByteString
           getPCLIOFOLGJGBytes();
 
       /**
-       * <code>uint32 PIIDPLPGDOJ = 6;</code>
+       * <code>uint32 PIIDPLPGDOJ = 20001;</code>
        * @return The pIIDPLPGDOJ.
        */
       int getPIIDPLPGDOJ();
 
       /**
-       * <code>uint32 OHANCMMCDHI = 11;</code>
+       * <code>uint32 OHANCMMCDHI = 20002;</code>
        * @return The oHANCMMCDHI.
        */
       int getOHANCMMCDHI();
@@ -1071,11 +1071,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.Builder.class);
       }
 
-      public static final int PCLIOFOLGJG_FIELD_NUMBER = 10;
+      public static final int PCLIOFOLGJG_FIELD_NUMBER = 20000;
       @SuppressWarnings("serial")
       private volatile java.lang.Object pCLIOFOLGJG_ = "";
       /**
-       * <code>string PCLIOFOLGJG = 10;</code>
+       * <code>string PCLIOFOLGJG = 20000;</code>
        * @return The pCLIOFOLGJG.
        */
       @java.lang.Override
@@ -1092,7 +1092,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string PCLIOFOLGJG = 10;</code>
+       * <code>string PCLIOFOLGJG = 20000;</code>
        * @return The bytes for pCLIOFOLGJG.
        */
       @java.lang.Override
@@ -1110,10 +1110,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
 
-      public static final int PIIDPLPGDOJ_FIELD_NUMBER = 6;
+      public static final int PIIDPLPGDOJ_FIELD_NUMBER = 20001;
       private int pIIDPLPGDOJ_ = 0;
       /**
-       * <code>uint32 PIIDPLPGDOJ = 6;</code>
+       * <code>uint32 PIIDPLPGDOJ = 20001;</code>
        * @return The pIIDPLPGDOJ.
        */
       @java.lang.Override
@@ -1121,10 +1121,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return pIIDPLPGDOJ_;
       }
 
-      public static final int OHANCMMCDHI_FIELD_NUMBER = 11;
+      public static final int OHANCMMCDHI_FIELD_NUMBER = 20002;
       private int oHANCMMCDHI_ = 0;
       /**
-       * <code>uint32 OHANCMMCDHI = 11;</code>
+       * <code>uint32 OHANCMMCDHI = 20002;</code>
        * @return The oHANCMMCDHI.
        */
       @java.lang.Override
@@ -1146,29 +1146,29 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (pIIDPLPGDOJ_ != 0) {
-          output.writeUInt32(6, pIIDPLPGDOJ_);
-        }
         if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pCLIOFOLGJG_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 10, pCLIOFOLGJG_);
+          com.google.protobuf.GeneratedMessage.writeString(output, 20000, pCLIOFOLGJG_);
+        }
+        if (pIIDPLPGDOJ_ != 0) {
+          output.writeUInt32(20001, pIIDPLPGDOJ_);
         }
         if (oHANCMMCDHI_ != 0) {
-          output.writeUInt32(11, oHANCMMCDHI_);
+          output.writeUInt32(20002, oHANCMMCDHI_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pCLIOFOLGJG_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, pCLIOFOLGJG_);
+        }
         if (pIIDPLPGDOJ_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(6, pIIDPLPGDOJ_);
-        }
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pCLIOFOLGJG_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(10, pCLIOFOLGJG_);
+            .computeUInt32Size(20001, pIIDPLPGDOJ_);
         }
         if (oHANCMMCDHI_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(11, oHANCMMCDHI_);
+            .computeUInt32Size(20002, oHANCMMCDHI_);
         }
         return size;
       }
@@ -1442,21 +1442,21 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 48: {
-                  pIIDPLPGDOJ_ = input.readUInt32();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 48
-                case 82: {
+                case 160002: {
                   pCLIOFOLGJG_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 82
-                case 88: {
+                } // case 160002
+                case 160008: {
+                  pIIDPLPGDOJ_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 160008
+                case 160016: {
                   oHANCMMCDHI_ = input.readUInt32();
                   bitField0_ |= 0x00000004;
                   break;
-                } // case 88
+                } // case 160016
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -1476,7 +1476,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private java.lang.Object pCLIOFOLGJG_ = "";
         /**
-         * <code>string PCLIOFOLGJG = 10;</code>
+         * <code>string PCLIOFOLGJG = 20000;</code>
          * @return The pCLIOFOLGJG.
          */
         public java.lang.String getPCLIOFOLGJG() {
@@ -1492,7 +1492,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string PCLIOFOLGJG = 10;</code>
+         * <code>string PCLIOFOLGJG = 20000;</code>
          * @return The bytes for pCLIOFOLGJG.
          */
         public com.google.protobuf.ByteString
@@ -1509,7 +1509,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string PCLIOFOLGJG = 10;</code>
+         * <code>string PCLIOFOLGJG = 20000;</code>
          * @param value The pCLIOFOLGJG to set.
          * @return This builder for chaining.
          */
@@ -1522,7 +1522,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string PCLIOFOLGJG = 10;</code>
+         * <code>string PCLIOFOLGJG = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearPCLIOFOLGJG() {
@@ -1532,7 +1532,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string PCLIOFOLGJG = 10;</code>
+         * <code>string PCLIOFOLGJG = 20000;</code>
          * @param value The bytes for pCLIOFOLGJG to set.
          * @return This builder for chaining.
          */
@@ -1548,7 +1548,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int pIIDPLPGDOJ_ ;
         /**
-         * <code>uint32 PIIDPLPGDOJ = 6;</code>
+         * <code>uint32 PIIDPLPGDOJ = 20001;</code>
          * @return The pIIDPLPGDOJ.
          */
         @java.lang.Override
@@ -1556,7 +1556,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return pIIDPLPGDOJ_;
         }
         /**
-         * <code>uint32 PIIDPLPGDOJ = 6;</code>
+         * <code>uint32 PIIDPLPGDOJ = 20001;</code>
          * @param value The pIIDPLPGDOJ to set.
          * @return This builder for chaining.
          */
@@ -1568,7 +1568,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 PIIDPLPGDOJ = 6;</code>
+         * <code>uint32 PIIDPLPGDOJ = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearPIIDPLPGDOJ() {
@@ -1580,7 +1580,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int oHANCMMCDHI_ ;
         /**
-         * <code>uint32 OHANCMMCDHI = 11;</code>
+         * <code>uint32 OHANCMMCDHI = 20002;</code>
          * @return The oHANCMMCDHI.
          */
         @java.lang.Override
@@ -1588,7 +1588,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return oHANCMMCDHI_;
         }
         /**
-         * <code>uint32 OHANCMMCDHI = 11;</code>
+         * <code>uint32 OHANCMMCDHI = 20002;</code>
          * @param value The oHANCMMCDHI to set.
          * @return This builder for chaining.
          */
@@ -1600,7 +1600,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 OHANCMMCDHI = 11;</code>
+         * <code>uint32 OHANCMMCDHI = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearOHANCMMCDHI() {
@@ -1666,54 +1666,54 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+       * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
        * @return A list containing the cFPLKFNPNAM.
        */
       java.util.List<java.lang.Integer> getCFPLKFNPNAMList();
       /**
-       * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+       * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
        * @return The count of cFPLKFNPNAM.
        */
       int getCFPLKFNPNAMCount();
       /**
-       * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+       * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
        * @param index The index of the element to return.
        * @return The cFPLKFNPNAM at the given index.
        */
       int getCFPLKFNPNAM(int index);
 
       /**
-       * <code>uint64 BJFFLGDNMPL = 1;</code>
+       * <code>uint64 BJFFLGDNMPL = 20001;</code>
        * @return The bJFFLGDNMPL.
        */
       long getBJFFLGDNMPL();
 
       /**
-       * <code>uint32 DGNNJCJPGEO = 14;</code>
+       * <code>uint32 DGNNJCJPGEO = 20002;</code>
        * @return The dGNNJCJPGEO.
        */
       int getDGNNJCJPGEO();
 
       /**
-       * <code>uint32 EPHGOMPBKJA = 9;</code>
+       * <code>uint32 EPHGOMPBKJA = 20003;</code>
        * @return The ePHGOMPBKJA.
        */
       int getEPHGOMPBKJA();
 
       /**
-       * <code>uint64 BOJNPHONGMP = 12;</code>
+       * <code>uint64 BOJNPHONGMP = 20004;</code>
        * @return The bOJNPHONGMP.
        */
       long getBOJNPHONGMP();
 
       /**
-       * <code>uint32 GHNMBPLBBFN = 5;</code>
+       * <code>uint32 GHNMBPLBBFN = 20005;</code>
        * @return The gHNMBPLBBFN.
        */
       int getGHNMBPLBBFN();
 
       /**
-       * <code>uint32 CNFEBIOPANP = 3;</code>
+       * <code>uint32 CNFEBIOPANP = 20006;</code>
        * @return The cNFEBIOPANP.
        */
       int getCNFEBIOPANP();
@@ -1761,12 +1761,12 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.Builder.class);
       }
 
-      public static final int CFPLKFNPNAM_FIELD_NUMBER = 7;
+      public static final int CFPLKFNPNAM_FIELD_NUMBER = 20000;
       @SuppressWarnings("serial")
       private com.google.protobuf.Internal.IntList cFPLKFNPNAM_ =
           emptyIntList();
       /**
-       * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+       * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
        * @return A list containing the cFPLKFNPNAM.
        */
       @java.lang.Override
@@ -1775,14 +1775,14 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return cFPLKFNPNAM_;
       }
       /**
-       * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+       * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
        * @return The count of cFPLKFNPNAM.
        */
       public int getCFPLKFNPNAMCount() {
         return cFPLKFNPNAM_.size();
       }
       /**
-       * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+       * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
        * @param index The index of the element to return.
        * @return The cFPLKFNPNAM at the given index.
        */
@@ -1791,10 +1791,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int cFPLKFNPNAMMemoizedSerializedSize = -1;
 
-      public static final int BJFFLGDNMPL_FIELD_NUMBER = 1;
+      public static final int BJFFLGDNMPL_FIELD_NUMBER = 20001;
       private long bJFFLGDNMPL_ = 0L;
       /**
-       * <code>uint64 BJFFLGDNMPL = 1;</code>
+       * <code>uint64 BJFFLGDNMPL = 20001;</code>
        * @return The bJFFLGDNMPL.
        */
       @java.lang.Override
@@ -1802,10 +1802,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return bJFFLGDNMPL_;
       }
 
-      public static final int DGNNJCJPGEO_FIELD_NUMBER = 14;
+      public static final int DGNNJCJPGEO_FIELD_NUMBER = 20002;
       private int dGNNJCJPGEO_ = 0;
       /**
-       * <code>uint32 DGNNJCJPGEO = 14;</code>
+       * <code>uint32 DGNNJCJPGEO = 20002;</code>
        * @return The dGNNJCJPGEO.
        */
       @java.lang.Override
@@ -1813,10 +1813,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return dGNNJCJPGEO_;
       }
 
-      public static final int EPHGOMPBKJA_FIELD_NUMBER = 9;
+      public static final int EPHGOMPBKJA_FIELD_NUMBER = 20003;
       private int ePHGOMPBKJA_ = 0;
       /**
-       * <code>uint32 EPHGOMPBKJA = 9;</code>
+       * <code>uint32 EPHGOMPBKJA = 20003;</code>
        * @return The ePHGOMPBKJA.
        */
       @java.lang.Override
@@ -1824,10 +1824,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return ePHGOMPBKJA_;
       }
 
-      public static final int BOJNPHONGMP_FIELD_NUMBER = 12;
+      public static final int BOJNPHONGMP_FIELD_NUMBER = 20004;
       private long bOJNPHONGMP_ = 0L;
       /**
-       * <code>uint64 BOJNPHONGMP = 12;</code>
+       * <code>uint64 BOJNPHONGMP = 20004;</code>
        * @return The bOJNPHONGMP.
        */
       @java.lang.Override
@@ -1835,10 +1835,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return bOJNPHONGMP_;
       }
 
-      public static final int GHNMBPLBBFN_FIELD_NUMBER = 5;
+      public static final int GHNMBPLBBFN_FIELD_NUMBER = 20005;
       private int gHNMBPLBBFN_ = 0;
       /**
-       * <code>uint32 GHNMBPLBBFN = 5;</code>
+       * <code>uint32 GHNMBPLBBFN = 20005;</code>
        * @return The gHNMBPLBBFN.
        */
       @java.lang.Override
@@ -1846,10 +1846,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return gHNMBPLBBFN_;
       }
 
-      public static final int CNFEBIOPANP_FIELD_NUMBER = 3;
+      public static final int CNFEBIOPANP_FIELD_NUMBER = 20006;
       private int cNFEBIOPANP_ = 0;
       /**
-       * <code>uint32 CNFEBIOPANP = 3;</code>
+       * <code>uint32 CNFEBIOPANP = 20006;</code>
        * @return The cNFEBIOPANP.
        */
       @java.lang.Override
@@ -1872,47 +1872,35 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         getSerializedSize();
-        if (bJFFLGDNMPL_ != 0L) {
-          output.writeUInt64(1, bJFFLGDNMPL_);
-        }
-        if (cNFEBIOPANP_ != 0) {
-          output.writeUInt32(3, cNFEBIOPANP_);
-        }
-        if (gHNMBPLBBFN_ != 0) {
-          output.writeUInt32(5, gHNMBPLBBFN_);
-        }
         if (getCFPLKFNPNAMList().size() > 0) {
-          output.writeUInt32NoTag(58);
+          output.writeUInt32NoTag(160002);
           output.writeUInt32NoTag(cFPLKFNPNAMMemoizedSerializedSize);
         }
         for (int i = 0; i < cFPLKFNPNAM_.size(); i++) {
           output.writeUInt32NoTag(cFPLKFNPNAM_.getInt(i));
         }
-        if (ePHGOMPBKJA_ != 0) {
-          output.writeUInt32(9, ePHGOMPBKJA_);
-        }
-        if (bOJNPHONGMP_ != 0L) {
-          output.writeUInt64(12, bOJNPHONGMP_);
+        if (bJFFLGDNMPL_ != 0L) {
+          output.writeUInt64(20001, bJFFLGDNMPL_);
         }
         if (dGNNJCJPGEO_ != 0) {
-          output.writeUInt32(14, dGNNJCJPGEO_);
+          output.writeUInt32(20002, dGNNJCJPGEO_);
+        }
+        if (ePHGOMPBKJA_ != 0) {
+          output.writeUInt32(20003, ePHGOMPBKJA_);
+        }
+        if (bOJNPHONGMP_ != 0L) {
+          output.writeUInt64(20004, bOJNPHONGMP_);
+        }
+        if (gHNMBPLBBFN_ != 0) {
+          output.writeUInt32(20005, gHNMBPLBBFN_);
+        }
+        if (cNFEBIOPANP_ != 0) {
+          output.writeUInt32(20006, cNFEBIOPANP_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (bJFFLGDNMPL_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(1, bJFFLGDNMPL_);
-        }
-        if (cNFEBIOPANP_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(3, cNFEBIOPANP_);
-        }
-        if (gHNMBPLBBFN_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(5, gHNMBPLBBFN_);
-        }
         {
           int dataSize = 0;
           for (int i = 0; i < cFPLKFNPNAM_.size(); i++) {
@@ -1921,23 +1909,35 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           size += dataSize;
           if (!getCFPLKFNPNAMList().isEmpty()) {
-            size += 1;
+            size += 3;
             size += com.google.protobuf.CodedOutputStream
                 .computeInt32SizeNoTag(dataSize);
           }
           cFPLKFNPNAMMemoizedSerializedSize = dataSize;
         }
-        if (ePHGOMPBKJA_ != 0) {
+        if (bJFFLGDNMPL_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(9, ePHGOMPBKJA_);
-        }
-        if (bOJNPHONGMP_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(12, bOJNPHONGMP_);
+            .computeUInt64Size(20001, bJFFLGDNMPL_);
         }
         if (dGNNJCJPGEO_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(14, dGNNJCJPGEO_);
+            .computeUInt32Size(20002, dGNNJCJPGEO_);
+        }
+        if (ePHGOMPBKJA_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20003, ePHGOMPBKJA_);
+        }
+        if (bOJNPHONGMP_ != 0L) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt64Size(20004, bOJNPHONGMP_);
+        }
+        if (gHNMBPLBBFN_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20005, gHNMBPLBBFN_);
+        }
+        if (cNFEBIOPANP_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20006, cNFEBIOPANP_);
         }
         return size;
       }
@@ -2266,28 +2266,13 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 8: {
-                  bJFFLGDNMPL_ = input.readUInt64();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 8
-                case 24: {
-                  cNFEBIOPANP_ = input.readUInt32();
-                  bitField0_ |= 0x00000040;
-                  break;
-                } // case 24
-                case 40: {
-                  gHNMBPLBBFN_ = input.readUInt32();
-                  bitField0_ |= 0x00000020;
-                  break;
-                } // case 40
-                case 56: {
+                case 160000: {
                   int v = input.readUInt32();
                   ensureCFPLKFNPNAMIsMutable();
                   cFPLKFNPNAM_.addInt(v);
                   break;
-                } // case 56
-                case 58: {
+                } // case 160000
+                case 160002: {
                   int length = input.readRawVarint32();
                   int limit = input.pushLimit(length);
                   ensureCFPLKFNPNAMIsMutable();
@@ -2296,22 +2281,37 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   }
                   input.popLimit(limit);
                   break;
-                } // case 58
-                case 72: {
-                  ePHGOMPBKJA_ = input.readUInt32();
-                  bitField0_ |= 0x00000008;
+                } // case 160002
+                case 160008: {
+                  bJFFLGDNMPL_ = input.readUInt64();
+                  bitField0_ |= 0x00000002;
                   break;
-                } // case 72
-                case 96: {
-                  bOJNPHONGMP_ = input.readUInt64();
-                  bitField0_ |= 0x00000010;
-                  break;
-                } // case 96
-                case 112: {
+                } // case 160008
+                case 160016: {
                   dGNNJCJPGEO_ = input.readUInt32();
                   bitField0_ |= 0x00000004;
                   break;
-                } // case 112
+                } // case 160016
+                case 160024: {
+                  ePHGOMPBKJA_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 160024
+                case 160032: {
+                  bOJNPHONGMP_ = input.readUInt64();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 160032
+                case 160040: {
+                  gHNMBPLBBFN_ = input.readUInt32();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 160040
+                case 160048: {
+                  cNFEBIOPANP_ = input.readUInt32();
+                  bitField0_ |= 0x00000040;
+                  break;
+                } // case 160048
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -2337,7 +2337,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           bitField0_ |= 0x00000001;
         }
         /**
-         * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+         * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
          * @return A list containing the cFPLKFNPNAM.
          */
         public java.util.List<java.lang.Integer>
@@ -2346,14 +2346,14 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return cFPLKFNPNAM_;
         }
         /**
-         * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+         * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
          * @return The count of cFPLKFNPNAM.
          */
         public int getCFPLKFNPNAMCount() {
           return cFPLKFNPNAM_.size();
         }
         /**
-         * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+         * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
          * @param index The index of the element to return.
          * @return The cFPLKFNPNAM at the given index.
          */
@@ -2361,7 +2361,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return cFPLKFNPNAM_.getInt(index);
         }
         /**
-         * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+         * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
          * @param index The index to set the value at.
          * @param value The cFPLKFNPNAM to set.
          * @return This builder for chaining.
@@ -2376,7 +2376,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+         * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
          * @param value The cFPLKFNPNAM to add.
          * @return This builder for chaining.
          */
@@ -2389,7 +2389,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+         * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
          * @param values The cFPLKFNPNAM to add.
          * @return This builder for chaining.
          */
@@ -2403,7 +2403,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 CFPLKFNPNAM = 7;</code>
+         * <code>repeated uint32 CFPLKFNPNAM = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearCFPLKFNPNAM() {
@@ -2415,7 +2415,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long bJFFLGDNMPL_ ;
         /**
-         * <code>uint64 BJFFLGDNMPL = 1;</code>
+         * <code>uint64 BJFFLGDNMPL = 20001;</code>
          * @return The bJFFLGDNMPL.
          */
         @java.lang.Override
@@ -2423,7 +2423,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return bJFFLGDNMPL_;
         }
         /**
-         * <code>uint64 BJFFLGDNMPL = 1;</code>
+         * <code>uint64 BJFFLGDNMPL = 20001;</code>
          * @param value The bJFFLGDNMPL to set.
          * @return This builder for chaining.
          */
@@ -2435,7 +2435,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 BJFFLGDNMPL = 1;</code>
+         * <code>uint64 BJFFLGDNMPL = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearBJFFLGDNMPL() {
@@ -2447,7 +2447,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int dGNNJCJPGEO_ ;
         /**
-         * <code>uint32 DGNNJCJPGEO = 14;</code>
+         * <code>uint32 DGNNJCJPGEO = 20002;</code>
          * @return The dGNNJCJPGEO.
          */
         @java.lang.Override
@@ -2455,7 +2455,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return dGNNJCJPGEO_;
         }
         /**
-         * <code>uint32 DGNNJCJPGEO = 14;</code>
+         * <code>uint32 DGNNJCJPGEO = 20002;</code>
          * @param value The dGNNJCJPGEO to set.
          * @return This builder for chaining.
          */
@@ -2467,7 +2467,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 DGNNJCJPGEO = 14;</code>
+         * <code>uint32 DGNNJCJPGEO = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearDGNNJCJPGEO() {
@@ -2479,7 +2479,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int ePHGOMPBKJA_ ;
         /**
-         * <code>uint32 EPHGOMPBKJA = 9;</code>
+         * <code>uint32 EPHGOMPBKJA = 20003;</code>
          * @return The ePHGOMPBKJA.
          */
         @java.lang.Override
@@ -2487,7 +2487,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return ePHGOMPBKJA_;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 9;</code>
+         * <code>uint32 EPHGOMPBKJA = 20003;</code>
          * @param value The ePHGOMPBKJA to set.
          * @return This builder for chaining.
          */
@@ -2499,7 +2499,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 9;</code>
+         * <code>uint32 EPHGOMPBKJA = 20003;</code>
          * @return This builder for chaining.
          */
         public Builder clearEPHGOMPBKJA() {
@@ -2511,7 +2511,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long bOJNPHONGMP_ ;
         /**
-         * <code>uint64 BOJNPHONGMP = 12;</code>
+         * <code>uint64 BOJNPHONGMP = 20004;</code>
          * @return The bOJNPHONGMP.
          */
         @java.lang.Override
@@ -2519,7 +2519,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return bOJNPHONGMP_;
         }
         /**
-         * <code>uint64 BOJNPHONGMP = 12;</code>
+         * <code>uint64 BOJNPHONGMP = 20004;</code>
          * @param value The bOJNPHONGMP to set.
          * @return This builder for chaining.
          */
@@ -2531,7 +2531,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 BOJNPHONGMP = 12;</code>
+         * <code>uint64 BOJNPHONGMP = 20004;</code>
          * @return This builder for chaining.
          */
         public Builder clearBOJNPHONGMP() {
@@ -2543,7 +2543,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int gHNMBPLBBFN_ ;
         /**
-         * <code>uint32 GHNMBPLBBFN = 5;</code>
+         * <code>uint32 GHNMBPLBBFN = 20005;</code>
          * @return The gHNMBPLBBFN.
          */
         @java.lang.Override
@@ -2551,7 +2551,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return gHNMBPLBBFN_;
         }
         /**
-         * <code>uint32 GHNMBPLBBFN = 5;</code>
+         * <code>uint32 GHNMBPLBBFN = 20005;</code>
          * @param value The gHNMBPLBBFN to set.
          * @return This builder for chaining.
          */
@@ -2563,7 +2563,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 GHNMBPLBBFN = 5;</code>
+         * <code>uint32 GHNMBPLBBFN = 20005;</code>
          * @return This builder for chaining.
          */
         public Builder clearGHNMBPLBBFN() {
@@ -2575,7 +2575,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int cNFEBIOPANP_ ;
         /**
-         * <code>uint32 CNFEBIOPANP = 3;</code>
+         * <code>uint32 CNFEBIOPANP = 20006;</code>
          * @return The cNFEBIOPANP.
          */
         @java.lang.Override
@@ -2583,7 +2583,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return cNFEBIOPANP_;
         }
         /**
-         * <code>uint32 CNFEBIOPANP = 3;</code>
+         * <code>uint32 CNFEBIOPANP = 20006;</code>
          * @param value The cNFEBIOPANP to set.
          * @return This builder for chaining.
          */
@@ -2595,7 +2595,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 CNFEBIOPANP = 3;</code>
+         * <code>uint32 CNFEBIOPANP = 20006;</code>
          * @return This builder for chaining.
          */
         public Builder clearCNFEBIOPANP() {
@@ -2661,25 +2661,25 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>uint32 EPHGOMPBKJA = 7;</code>
+       * <code>uint32 EPHGOMPBKJA = 20000;</code>
        * @return The ePHGOMPBKJA.
        */
       int getEPHGOMPBKJA();
 
       /**
-       * <code>uint64 BOJNPHONGMP = 8;</code>
+       * <code>uint64 BOJNPHONGMP = 20001;</code>
        * @return The bOJNPHONGMP.
        */
       long getBOJNPHONGMP();
 
       /**
-       * <code>uint32 GHNMBPLBBFN = 10;</code>
+       * <code>uint32 GHNMBPLBBFN = 20002;</code>
        * @return The gHNMBPLBBFN.
        */
       int getGHNMBPLBBFN();
 
       /**
-       * <code>uint32 CNFEBIOPANP = 1;</code>
+       * <code>uint32 CNFEBIOPANP = 20003;</code>
        * @return The cNFEBIOPANP.
        */
       int getCNFEBIOPANP();
@@ -2726,10 +2726,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.Builder.class);
       }
 
-      public static final int EPHGOMPBKJA_FIELD_NUMBER = 7;
+      public static final int EPHGOMPBKJA_FIELD_NUMBER = 20000;
       private int ePHGOMPBKJA_ = 0;
       /**
-       * <code>uint32 EPHGOMPBKJA = 7;</code>
+       * <code>uint32 EPHGOMPBKJA = 20000;</code>
        * @return The ePHGOMPBKJA.
        */
       @java.lang.Override
@@ -2737,10 +2737,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return ePHGOMPBKJA_;
       }
 
-      public static final int BOJNPHONGMP_FIELD_NUMBER = 8;
+      public static final int BOJNPHONGMP_FIELD_NUMBER = 20001;
       private long bOJNPHONGMP_ = 0L;
       /**
-       * <code>uint64 BOJNPHONGMP = 8;</code>
+       * <code>uint64 BOJNPHONGMP = 20001;</code>
        * @return The bOJNPHONGMP.
        */
       @java.lang.Override
@@ -2748,10 +2748,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return bOJNPHONGMP_;
       }
 
-      public static final int GHNMBPLBBFN_FIELD_NUMBER = 10;
+      public static final int GHNMBPLBBFN_FIELD_NUMBER = 20002;
       private int gHNMBPLBBFN_ = 0;
       /**
-       * <code>uint32 GHNMBPLBBFN = 10;</code>
+       * <code>uint32 GHNMBPLBBFN = 20002;</code>
        * @return The gHNMBPLBBFN.
        */
       @java.lang.Override
@@ -2759,10 +2759,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return gHNMBPLBBFN_;
       }
 
-      public static final int CNFEBIOPANP_FIELD_NUMBER = 1;
+      public static final int CNFEBIOPANP_FIELD_NUMBER = 20003;
       private int cNFEBIOPANP_ = 0;
       /**
-       * <code>uint32 CNFEBIOPANP = 1;</code>
+       * <code>uint32 CNFEBIOPANP = 20003;</code>
        * @return The cNFEBIOPANP.
        */
       @java.lang.Override
@@ -2784,37 +2784,37 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (cNFEBIOPANP_ != 0) {
-          output.writeUInt32(1, cNFEBIOPANP_);
-        }
         if (ePHGOMPBKJA_ != 0) {
-          output.writeUInt32(7, ePHGOMPBKJA_);
+          output.writeUInt32(20000, ePHGOMPBKJA_);
         }
         if (bOJNPHONGMP_ != 0L) {
-          output.writeUInt64(8, bOJNPHONGMP_);
+          output.writeUInt64(20001, bOJNPHONGMP_);
         }
         if (gHNMBPLBBFN_ != 0) {
-          output.writeUInt32(10, gHNMBPLBBFN_);
+          output.writeUInt32(20002, gHNMBPLBBFN_);
+        }
+        if (cNFEBIOPANP_ != 0) {
+          output.writeUInt32(20003, cNFEBIOPANP_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (cNFEBIOPANP_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(1, cNFEBIOPANP_);
-        }
         if (ePHGOMPBKJA_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(7, ePHGOMPBKJA_);
+            .computeUInt32Size(20000, ePHGOMPBKJA_);
         }
         if (bOJNPHONGMP_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(8, bOJNPHONGMP_);
+            .computeUInt64Size(20001, bOJNPHONGMP_);
         }
         if (gHNMBPLBBFN_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(10, gHNMBPLBBFN_);
+            .computeUInt32Size(20002, gHNMBPLBBFN_);
+        }
+        if (cNFEBIOPANP_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20003, cNFEBIOPANP_);
         }
         return size;
       }
@@ -3098,26 +3098,26 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 8: {
-                  cNFEBIOPANP_ = input.readUInt32();
-                  bitField0_ |= 0x00000008;
-                  break;
-                } // case 8
-                case 56: {
+                case 160000: {
                   ePHGOMPBKJA_ = input.readUInt32();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 56
-                case 64: {
+                } // case 160000
+                case 160008: {
                   bOJNPHONGMP_ = input.readUInt64();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 64
-                case 80: {
+                } // case 160008
+                case 160016: {
                   gHNMBPLBBFN_ = input.readUInt32();
                   bitField0_ |= 0x00000004;
                   break;
-                } // case 80
+                } // case 160016
+                case 160024: {
+                  cNFEBIOPANP_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 160024
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -3137,7 +3137,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int ePHGOMPBKJA_ ;
         /**
-         * <code>uint32 EPHGOMPBKJA = 7;</code>
+         * <code>uint32 EPHGOMPBKJA = 20000;</code>
          * @return The ePHGOMPBKJA.
          */
         @java.lang.Override
@@ -3145,7 +3145,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return ePHGOMPBKJA_;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 7;</code>
+         * <code>uint32 EPHGOMPBKJA = 20000;</code>
          * @param value The ePHGOMPBKJA to set.
          * @return This builder for chaining.
          */
@@ -3157,7 +3157,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 7;</code>
+         * <code>uint32 EPHGOMPBKJA = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearEPHGOMPBKJA() {
@@ -3169,7 +3169,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long bOJNPHONGMP_ ;
         /**
-         * <code>uint64 BOJNPHONGMP = 8;</code>
+         * <code>uint64 BOJNPHONGMP = 20001;</code>
          * @return The bOJNPHONGMP.
          */
         @java.lang.Override
@@ -3177,7 +3177,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return bOJNPHONGMP_;
         }
         /**
-         * <code>uint64 BOJNPHONGMP = 8;</code>
+         * <code>uint64 BOJNPHONGMP = 20001;</code>
          * @param value The bOJNPHONGMP to set.
          * @return This builder for chaining.
          */
@@ -3189,7 +3189,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 BOJNPHONGMP = 8;</code>
+         * <code>uint64 BOJNPHONGMP = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearBOJNPHONGMP() {
@@ -3201,7 +3201,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int gHNMBPLBBFN_ ;
         /**
-         * <code>uint32 GHNMBPLBBFN = 10;</code>
+         * <code>uint32 GHNMBPLBBFN = 20002;</code>
          * @return The gHNMBPLBBFN.
          */
         @java.lang.Override
@@ -3209,7 +3209,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return gHNMBPLBBFN_;
         }
         /**
-         * <code>uint32 GHNMBPLBBFN = 10;</code>
+         * <code>uint32 GHNMBPLBBFN = 20002;</code>
          * @param value The gHNMBPLBBFN to set.
          * @return This builder for chaining.
          */
@@ -3221,7 +3221,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 GHNMBPLBBFN = 10;</code>
+         * <code>uint32 GHNMBPLBBFN = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearGHNMBPLBBFN() {
@@ -3233,7 +3233,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int cNFEBIOPANP_ ;
         /**
-         * <code>uint32 CNFEBIOPANP = 1;</code>
+         * <code>uint32 CNFEBIOPANP = 20003;</code>
          * @return The cNFEBIOPANP.
          */
         @java.lang.Override
@@ -3241,7 +3241,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return cNFEBIOPANP_;
         }
         /**
-         * <code>uint32 CNFEBIOPANP = 1;</code>
+         * <code>uint32 CNFEBIOPANP = 20003;</code>
          * @param value The cNFEBIOPANP to set.
          * @return This builder for chaining.
          */
@@ -3253,7 +3253,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 CNFEBIOPANP = 1;</code>
+         * <code>uint32 CNFEBIOPANP = 20003;</code>
          * @return This builder for chaining.
          */
         public Builder clearCNFEBIOPANP() {
@@ -3319,25 +3319,25 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>uint32 HDMBGALJFMK = 10;</code>
+       * <code>uint32 HDMBGALJFMK = 20000;</code>
        * @return The hDMBGALJFMK.
        */
       int getHDMBGALJFMK();
 
       /**
-       * <code>uint32 target_uid = 14;</code>
+       * <code>uint32 target_uid = 4;</code>
        * @return The targetUid.
        */
       int getTargetUid();
 
       /**
-       * <code>uint32 GJNLFEJCKPA = 2;</code>
+       * <code>uint32 GJNLFEJCKPA = 20002;</code>
        * @return The gJNLFEJCKPA.
        */
       int getGJNLFEJCKPA();
 
       /**
-       * <code>uint64 MIHICCAEFOM = 12;</code>
+       * <code>uint64 MIHICCAEFOM = 20003;</code>
        * @return The mIHICCAEFOM.
        */
       long getMIHICCAEFOM();
@@ -3384,10 +3384,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.Builder.class);
       }
 
-      public static final int HDMBGALJFMK_FIELD_NUMBER = 10;
+      public static final int HDMBGALJFMK_FIELD_NUMBER = 20000;
       private int hDMBGALJFMK_ = 0;
       /**
-       * <code>uint32 HDMBGALJFMK = 10;</code>
+       * <code>uint32 HDMBGALJFMK = 20000;</code>
        * @return The hDMBGALJFMK.
        */
       @java.lang.Override
@@ -3395,10 +3395,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return hDMBGALJFMK_;
       }
 
-      public static final int TARGET_UID_FIELD_NUMBER = 14;
+      public static final int TARGET_UID_FIELD_NUMBER = 4;
       private int targetUid_ = 0;
       /**
-       * <code>uint32 target_uid = 14;</code>
+       * <code>uint32 target_uid = 4;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -3406,10 +3406,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return targetUid_;
       }
 
-      public static final int GJNLFEJCKPA_FIELD_NUMBER = 2;
+      public static final int GJNLFEJCKPA_FIELD_NUMBER = 20002;
       private int gJNLFEJCKPA_ = 0;
       /**
-       * <code>uint32 GJNLFEJCKPA = 2;</code>
+       * <code>uint32 GJNLFEJCKPA = 20002;</code>
        * @return The gJNLFEJCKPA.
        */
       @java.lang.Override
@@ -3417,10 +3417,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return gJNLFEJCKPA_;
       }
 
-      public static final int MIHICCAEFOM_FIELD_NUMBER = 12;
+      public static final int MIHICCAEFOM_FIELD_NUMBER = 20003;
       private long mIHICCAEFOM_ = 0L;
       /**
-       * <code>uint64 MIHICCAEFOM = 12;</code>
+       * <code>uint64 MIHICCAEFOM = 20003;</code>
        * @return The mIHICCAEFOM.
        */
       @java.lang.Override
@@ -3442,37 +3442,37 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (gJNLFEJCKPA_ != 0) {
-          output.writeUInt32(2, gJNLFEJCKPA_);
+        if (targetUid_ != 0) {
+          output.writeUInt32(4, targetUid_);
         }
         if (hDMBGALJFMK_ != 0) {
-          output.writeUInt32(10, hDMBGALJFMK_);
+          output.writeUInt32(20000, hDMBGALJFMK_);
+        }
+        if (gJNLFEJCKPA_ != 0) {
+          output.writeUInt32(20002, gJNLFEJCKPA_);
         }
         if (mIHICCAEFOM_ != 0L) {
-          output.writeUInt64(12, mIHICCAEFOM_);
-        }
-        if (targetUid_ != 0) {
-          output.writeUInt32(14, targetUid_);
+          output.writeUInt64(20003, mIHICCAEFOM_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (gJNLFEJCKPA_ != 0) {
+        if (targetUid_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(2, gJNLFEJCKPA_);
+            .computeUInt32Size(4, targetUid_);
         }
         if (hDMBGALJFMK_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(10, hDMBGALJFMK_);
+            .computeUInt32Size(20000, hDMBGALJFMK_);
+        }
+        if (gJNLFEJCKPA_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20002, gJNLFEJCKPA_);
         }
         if (mIHICCAEFOM_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(12, mIHICCAEFOM_);
-        }
-        if (targetUid_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(14, targetUid_);
+            .computeUInt64Size(20003, mIHICCAEFOM_);
         }
         return size;
       }
@@ -3756,26 +3756,26 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 16: {
-                  gJNLFEJCKPA_ = input.readUInt32();
-                  bitField0_ |= 0x00000004;
-                  break;
-                } // case 16
-                case 80: {
-                  hDMBGALJFMK_ = input.readUInt32();
-                  bitField0_ |= 0x00000001;
-                  break;
-                } // case 80
-                case 96: {
-                  mIHICCAEFOM_ = input.readUInt64();
-                  bitField0_ |= 0x00000008;
-                  break;
-                } // case 96
-                case 112: {
+                case 32: {
                   targetUid_ = input.readUInt32();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 112
+                } // case 32
+                case 160000: {
+                  hDMBGALJFMK_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 160000
+                case 160016: {
+                  gJNLFEJCKPA_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 160016
+                case 160024: {
+                  mIHICCAEFOM_ = input.readUInt64();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 160024
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -3795,7 +3795,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int hDMBGALJFMK_ ;
         /**
-         * <code>uint32 HDMBGALJFMK = 10;</code>
+         * <code>uint32 HDMBGALJFMK = 20000;</code>
          * @return The hDMBGALJFMK.
          */
         @java.lang.Override
@@ -3803,7 +3803,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return hDMBGALJFMK_;
         }
         /**
-         * <code>uint32 HDMBGALJFMK = 10;</code>
+         * <code>uint32 HDMBGALJFMK = 20000;</code>
          * @param value The hDMBGALJFMK to set.
          * @return This builder for chaining.
          */
@@ -3815,7 +3815,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 HDMBGALJFMK = 10;</code>
+         * <code>uint32 HDMBGALJFMK = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearHDMBGALJFMK() {
@@ -3827,7 +3827,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int targetUid_ ;
         /**
-         * <code>uint32 target_uid = 14;</code>
+         * <code>uint32 target_uid = 4;</code>
          * @return The targetUid.
          */
         @java.lang.Override
@@ -3835,7 +3835,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return targetUid_;
         }
         /**
-         * <code>uint32 target_uid = 14;</code>
+         * <code>uint32 target_uid = 4;</code>
          * @param value The targetUid to set.
          * @return This builder for chaining.
          */
@@ -3847,7 +3847,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 target_uid = 14;</code>
+         * <code>uint32 target_uid = 4;</code>
          * @return This builder for chaining.
          */
         public Builder clearTargetUid() {
@@ -3859,7 +3859,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int gJNLFEJCKPA_ ;
         /**
-         * <code>uint32 GJNLFEJCKPA = 2;</code>
+         * <code>uint32 GJNLFEJCKPA = 20002;</code>
          * @return The gJNLFEJCKPA.
          */
         @java.lang.Override
@@ -3867,7 +3867,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return gJNLFEJCKPA_;
         }
         /**
-         * <code>uint32 GJNLFEJCKPA = 2;</code>
+         * <code>uint32 GJNLFEJCKPA = 20002;</code>
          * @param value The gJNLFEJCKPA to set.
          * @return This builder for chaining.
          */
@@ -3879,7 +3879,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 GJNLFEJCKPA = 2;</code>
+         * <code>uint32 GJNLFEJCKPA = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearGJNLFEJCKPA() {
@@ -3891,7 +3891,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long mIHICCAEFOM_ ;
         /**
-         * <code>uint64 MIHICCAEFOM = 12;</code>
+         * <code>uint64 MIHICCAEFOM = 20003;</code>
          * @return The mIHICCAEFOM.
          */
         @java.lang.Override
@@ -3899,7 +3899,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return mIHICCAEFOM_;
         }
         /**
-         * <code>uint64 MIHICCAEFOM = 12;</code>
+         * <code>uint64 MIHICCAEFOM = 20003;</code>
          * @param value The mIHICCAEFOM to set.
          * @return This builder for chaining.
          */
@@ -3911,7 +3911,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 MIHICCAEFOM = 12;</code>
+         * <code>uint64 MIHICCAEFOM = 20003;</code>
          * @return This builder for chaining.
          */
         public Builder clearMIHICCAEFOM() {
@@ -3977,19 +3977,19 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>uint32 EILHBPNLEFB = 10;</code>
+       * <code>uint32 EILHBPNLEFB = 20000;</code>
        * @return The eILHBPNLEFB.
        */
       int getEILHBPNLEFB();
 
       /**
-       * <code>uint32 OJDIIPKINNL = 4;</code>
+       * <code>uint32 OJDIIPKINNL = 20001;</code>
        * @return The oJDIIPKINNL.
        */
       int getOJDIIPKINNL();
 
       /**
-       * <code>uint32 FDIFPEHDKFD = 14;</code>
+       * <code>uint32 FDIFPEHDKFD = 20002;</code>
        * @return The fDIFPEHDKFD.
        */
       int getFDIFPEHDKFD();
@@ -4036,10 +4036,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.Builder.class);
       }
 
-      public static final int EILHBPNLEFB_FIELD_NUMBER = 10;
+      public static final int EILHBPNLEFB_FIELD_NUMBER = 20000;
       private int eILHBPNLEFB_ = 0;
       /**
-       * <code>uint32 EILHBPNLEFB = 10;</code>
+       * <code>uint32 EILHBPNLEFB = 20000;</code>
        * @return The eILHBPNLEFB.
        */
       @java.lang.Override
@@ -4047,10 +4047,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return eILHBPNLEFB_;
       }
 
-      public static final int OJDIIPKINNL_FIELD_NUMBER = 4;
+      public static final int OJDIIPKINNL_FIELD_NUMBER = 20001;
       private int oJDIIPKINNL_ = 0;
       /**
-       * <code>uint32 OJDIIPKINNL = 4;</code>
+       * <code>uint32 OJDIIPKINNL = 20001;</code>
        * @return The oJDIIPKINNL.
        */
       @java.lang.Override
@@ -4058,10 +4058,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return oJDIIPKINNL_;
       }
 
-      public static final int FDIFPEHDKFD_FIELD_NUMBER = 14;
+      public static final int FDIFPEHDKFD_FIELD_NUMBER = 20002;
       private int fDIFPEHDKFD_ = 0;
       /**
-       * <code>uint32 FDIFPEHDKFD = 14;</code>
+       * <code>uint32 FDIFPEHDKFD = 20002;</code>
        * @return The fDIFPEHDKFD.
        */
       @java.lang.Override
@@ -4083,30 +4083,30 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (oJDIIPKINNL_ != 0) {
-          output.writeUInt32(4, oJDIIPKINNL_);
-        }
         if (eILHBPNLEFB_ != 0) {
-          output.writeUInt32(10, eILHBPNLEFB_);
+          output.writeUInt32(20000, eILHBPNLEFB_);
+        }
+        if (oJDIIPKINNL_ != 0) {
+          output.writeUInt32(20001, oJDIIPKINNL_);
         }
         if (fDIFPEHDKFD_ != 0) {
-          output.writeUInt32(14, fDIFPEHDKFD_);
+          output.writeUInt32(20002, fDIFPEHDKFD_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (oJDIIPKINNL_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(4, oJDIIPKINNL_);
-        }
         if (eILHBPNLEFB_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(10, eILHBPNLEFB_);
+            .computeUInt32Size(20000, eILHBPNLEFB_);
+        }
+        if (oJDIIPKINNL_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20001, oJDIIPKINNL_);
         }
         if (fDIFPEHDKFD_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(14, fDIFPEHDKFD_);
+            .computeUInt32Size(20002, fDIFPEHDKFD_);
         }
         return size;
       }
@@ -4378,21 +4378,21 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 32: {
-                  oJDIIPKINNL_ = input.readUInt32();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 32
-                case 80: {
+                case 160000: {
                   eILHBPNLEFB_ = input.readUInt32();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 80
-                case 112: {
+                } // case 160000
+                case 160008: {
+                  oJDIIPKINNL_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 160008
+                case 160016: {
                   fDIFPEHDKFD_ = input.readUInt32();
                   bitField0_ |= 0x00000004;
                   break;
-                } // case 112
+                } // case 160016
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -4412,7 +4412,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int eILHBPNLEFB_ ;
         /**
-         * <code>uint32 EILHBPNLEFB = 10;</code>
+         * <code>uint32 EILHBPNLEFB = 20000;</code>
          * @return The eILHBPNLEFB.
          */
         @java.lang.Override
@@ -4420,7 +4420,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return eILHBPNLEFB_;
         }
         /**
-         * <code>uint32 EILHBPNLEFB = 10;</code>
+         * <code>uint32 EILHBPNLEFB = 20000;</code>
          * @param value The eILHBPNLEFB to set.
          * @return This builder for chaining.
          */
@@ -4432,7 +4432,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 EILHBPNLEFB = 10;</code>
+         * <code>uint32 EILHBPNLEFB = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearEILHBPNLEFB() {
@@ -4444,7 +4444,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int oJDIIPKINNL_ ;
         /**
-         * <code>uint32 OJDIIPKINNL = 4;</code>
+         * <code>uint32 OJDIIPKINNL = 20001;</code>
          * @return The oJDIIPKINNL.
          */
         @java.lang.Override
@@ -4452,7 +4452,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return oJDIIPKINNL_;
         }
         /**
-         * <code>uint32 OJDIIPKINNL = 4;</code>
+         * <code>uint32 OJDIIPKINNL = 20001;</code>
          * @param value The oJDIIPKINNL to set.
          * @return This builder for chaining.
          */
@@ -4464,7 +4464,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 OJDIIPKINNL = 4;</code>
+         * <code>uint32 OJDIIPKINNL = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearOJDIIPKINNL() {
@@ -4476,7 +4476,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int fDIFPEHDKFD_ ;
         /**
-         * <code>uint32 FDIFPEHDKFD = 14;</code>
+         * <code>uint32 FDIFPEHDKFD = 20002;</code>
          * @return The fDIFPEHDKFD.
          */
         @java.lang.Override
@@ -4484,7 +4484,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return fDIFPEHDKFD_;
         }
         /**
-         * <code>uint32 FDIFPEHDKFD = 14;</code>
+         * <code>uint32 FDIFPEHDKFD = 20002;</code>
          * @param value The fDIFPEHDKFD to set.
          * @return This builder for chaining.
          */
@@ -4496,7 +4496,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 FDIFPEHDKFD = 14;</code>
+         * <code>uint32 FDIFPEHDKFD = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearFDIFPEHDKFD() {
@@ -4562,31 +4562,31 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>uint32 GHNMBPLBBFN = 5;</code>
+       * <code>uint32 GHNMBPLBBFN = 20000;</code>
        * @return The gHNMBPLBBFN.
        */
       int getGHNMBPLBBFN();
 
       /**
-       * <code>uint64 BOJNPHONGMP = 14;</code>
+       * <code>uint64 BOJNPHONGMP = 20001;</code>
        * @return The bOJNPHONGMP.
        */
       long getBOJNPHONGMP();
 
       /**
-       * <code>uint32 CNFEBIOPANP = 7;</code>
+       * <code>uint32 CNFEBIOPANP = 20002;</code>
        * @return The cNFEBIOPANP.
        */
       int getCNFEBIOPANP();
 
       /**
-       * <code>uint32 EPHGOMPBKJA = 8;</code>
+       * <code>uint32 EPHGOMPBKJA = 20003;</code>
        * @return The ePHGOMPBKJA.
        */
       int getEPHGOMPBKJA();
 
       /**
-       * <code>uint64 NMAOGMMKNBG = 10;</code>
+       * <code>uint64 NMAOGMMKNBG = 20004;</code>
        * @return The nMAOGMMKNBG.
        */
       long getNMAOGMMKNBG();
@@ -4633,10 +4633,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.Builder.class);
       }
 
-      public static final int GHNMBPLBBFN_FIELD_NUMBER = 5;
+      public static final int GHNMBPLBBFN_FIELD_NUMBER = 20000;
       private int gHNMBPLBBFN_ = 0;
       /**
-       * <code>uint32 GHNMBPLBBFN = 5;</code>
+       * <code>uint32 GHNMBPLBBFN = 20000;</code>
        * @return The gHNMBPLBBFN.
        */
       @java.lang.Override
@@ -4644,10 +4644,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return gHNMBPLBBFN_;
       }
 
-      public static final int BOJNPHONGMP_FIELD_NUMBER = 14;
+      public static final int BOJNPHONGMP_FIELD_NUMBER = 20001;
       private long bOJNPHONGMP_ = 0L;
       /**
-       * <code>uint64 BOJNPHONGMP = 14;</code>
+       * <code>uint64 BOJNPHONGMP = 20001;</code>
        * @return The bOJNPHONGMP.
        */
       @java.lang.Override
@@ -4655,10 +4655,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return bOJNPHONGMP_;
       }
 
-      public static final int CNFEBIOPANP_FIELD_NUMBER = 7;
+      public static final int CNFEBIOPANP_FIELD_NUMBER = 20002;
       private int cNFEBIOPANP_ = 0;
       /**
-       * <code>uint32 CNFEBIOPANP = 7;</code>
+       * <code>uint32 CNFEBIOPANP = 20002;</code>
        * @return The cNFEBIOPANP.
        */
       @java.lang.Override
@@ -4666,10 +4666,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return cNFEBIOPANP_;
       }
 
-      public static final int EPHGOMPBKJA_FIELD_NUMBER = 8;
+      public static final int EPHGOMPBKJA_FIELD_NUMBER = 20003;
       private int ePHGOMPBKJA_ = 0;
       /**
-       * <code>uint32 EPHGOMPBKJA = 8;</code>
+       * <code>uint32 EPHGOMPBKJA = 20003;</code>
        * @return The ePHGOMPBKJA.
        */
       @java.lang.Override
@@ -4677,10 +4677,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return ePHGOMPBKJA_;
       }
 
-      public static final int NMAOGMMKNBG_FIELD_NUMBER = 10;
+      public static final int NMAOGMMKNBG_FIELD_NUMBER = 20004;
       private long nMAOGMMKNBG_ = 0L;
       /**
-       * <code>uint64 NMAOGMMKNBG = 10;</code>
+       * <code>uint64 NMAOGMMKNBG = 20004;</code>
        * @return The nMAOGMMKNBG.
        */
       @java.lang.Override
@@ -4703,19 +4703,19 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         if (gHNMBPLBBFN_ != 0) {
-          output.writeUInt32(5, gHNMBPLBBFN_);
-        }
-        if (cNFEBIOPANP_ != 0) {
-          output.writeUInt32(7, cNFEBIOPANP_);
-        }
-        if (ePHGOMPBKJA_ != 0) {
-          output.writeUInt32(8, ePHGOMPBKJA_);
-        }
-        if (nMAOGMMKNBG_ != 0L) {
-          output.writeUInt64(10, nMAOGMMKNBG_);
+          output.writeUInt32(20000, gHNMBPLBBFN_);
         }
         if (bOJNPHONGMP_ != 0L) {
-          output.writeUInt64(14, bOJNPHONGMP_);
+          output.writeUInt64(20001, bOJNPHONGMP_);
+        }
+        if (cNFEBIOPANP_ != 0) {
+          output.writeUInt32(20002, cNFEBIOPANP_);
+        }
+        if (ePHGOMPBKJA_ != 0) {
+          output.writeUInt32(20003, ePHGOMPBKJA_);
+        }
+        if (nMAOGMMKNBG_ != 0L) {
+          output.writeUInt64(20004, nMAOGMMKNBG_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -4723,23 +4723,23 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         int size = 0;
         if (gHNMBPLBBFN_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(5, gHNMBPLBBFN_);
-        }
-        if (cNFEBIOPANP_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(7, cNFEBIOPANP_);
-        }
-        if (ePHGOMPBKJA_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(8, ePHGOMPBKJA_);
-        }
-        if (nMAOGMMKNBG_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(10, nMAOGMMKNBG_);
+            .computeUInt32Size(20000, gHNMBPLBBFN_);
         }
         if (bOJNPHONGMP_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(14, bOJNPHONGMP_);
+            .computeUInt64Size(20001, bOJNPHONGMP_);
+        }
+        if (cNFEBIOPANP_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20002, cNFEBIOPANP_);
+        }
+        if (ePHGOMPBKJA_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20003, ePHGOMPBKJA_);
+        }
+        if (nMAOGMMKNBG_ != 0L) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt64Size(20004, nMAOGMMKNBG_);
         }
         return size;
       }
@@ -5035,31 +5035,31 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 40: {
+                case 160000: {
                   gHNMBPLBBFN_ = input.readUInt32();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 40
-                case 56: {
-                  cNFEBIOPANP_ = input.readUInt32();
-                  bitField0_ |= 0x00000004;
-                  break;
-                } // case 56
-                case 64: {
-                  ePHGOMPBKJA_ = input.readUInt32();
-                  bitField0_ |= 0x00000008;
-                  break;
-                } // case 64
-                case 80: {
-                  nMAOGMMKNBG_ = input.readUInt64();
-                  bitField0_ |= 0x00000010;
-                  break;
-                } // case 80
-                case 112: {
+                } // case 160000
+                case 160008: {
                   bOJNPHONGMP_ = input.readUInt64();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 112
+                } // case 160008
+                case 160016: {
+                  cNFEBIOPANP_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 160016
+                case 160024: {
+                  ePHGOMPBKJA_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 160024
+                case 160032: {
+                  nMAOGMMKNBG_ = input.readUInt64();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 160032
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -5079,7 +5079,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int gHNMBPLBBFN_ ;
         /**
-         * <code>uint32 GHNMBPLBBFN = 5;</code>
+         * <code>uint32 GHNMBPLBBFN = 20000;</code>
          * @return The gHNMBPLBBFN.
          */
         @java.lang.Override
@@ -5087,7 +5087,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return gHNMBPLBBFN_;
         }
         /**
-         * <code>uint32 GHNMBPLBBFN = 5;</code>
+         * <code>uint32 GHNMBPLBBFN = 20000;</code>
          * @param value The gHNMBPLBBFN to set.
          * @return This builder for chaining.
          */
@@ -5099,7 +5099,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 GHNMBPLBBFN = 5;</code>
+         * <code>uint32 GHNMBPLBBFN = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearGHNMBPLBBFN() {
@@ -5111,7 +5111,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long bOJNPHONGMP_ ;
         /**
-         * <code>uint64 BOJNPHONGMP = 14;</code>
+         * <code>uint64 BOJNPHONGMP = 20001;</code>
          * @return The bOJNPHONGMP.
          */
         @java.lang.Override
@@ -5119,7 +5119,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return bOJNPHONGMP_;
         }
         /**
-         * <code>uint64 BOJNPHONGMP = 14;</code>
+         * <code>uint64 BOJNPHONGMP = 20001;</code>
          * @param value The bOJNPHONGMP to set.
          * @return This builder for chaining.
          */
@@ -5131,7 +5131,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 BOJNPHONGMP = 14;</code>
+         * <code>uint64 BOJNPHONGMP = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearBOJNPHONGMP() {
@@ -5143,7 +5143,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int cNFEBIOPANP_ ;
         /**
-         * <code>uint32 CNFEBIOPANP = 7;</code>
+         * <code>uint32 CNFEBIOPANP = 20002;</code>
          * @return The cNFEBIOPANP.
          */
         @java.lang.Override
@@ -5151,7 +5151,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return cNFEBIOPANP_;
         }
         /**
-         * <code>uint32 CNFEBIOPANP = 7;</code>
+         * <code>uint32 CNFEBIOPANP = 20002;</code>
          * @param value The cNFEBIOPANP to set.
          * @return This builder for chaining.
          */
@@ -5163,7 +5163,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 CNFEBIOPANP = 7;</code>
+         * <code>uint32 CNFEBIOPANP = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearCNFEBIOPANP() {
@@ -5175,7 +5175,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int ePHGOMPBKJA_ ;
         /**
-         * <code>uint32 EPHGOMPBKJA = 8;</code>
+         * <code>uint32 EPHGOMPBKJA = 20003;</code>
          * @return The ePHGOMPBKJA.
          */
         @java.lang.Override
@@ -5183,7 +5183,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return ePHGOMPBKJA_;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 8;</code>
+         * <code>uint32 EPHGOMPBKJA = 20003;</code>
          * @param value The ePHGOMPBKJA to set.
          * @return This builder for chaining.
          */
@@ -5195,7 +5195,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 8;</code>
+         * <code>uint32 EPHGOMPBKJA = 20003;</code>
          * @return This builder for chaining.
          */
         public Builder clearEPHGOMPBKJA() {
@@ -5207,7 +5207,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long nMAOGMMKNBG_ ;
         /**
-         * <code>uint64 NMAOGMMKNBG = 10;</code>
+         * <code>uint64 NMAOGMMKNBG = 20004;</code>
          * @return The nMAOGMMKNBG.
          */
         @java.lang.Override
@@ -5215,7 +5215,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return nMAOGMMKNBG_;
         }
         /**
-         * <code>uint64 NMAOGMMKNBG = 10;</code>
+         * <code>uint64 NMAOGMMKNBG = 20004;</code>
          * @param value The nMAOGMMKNBG to set.
          * @return This builder for chaining.
          */
@@ -5227,7 +5227,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 NMAOGMMKNBG = 10;</code>
+         * <code>uint64 NMAOGMMKNBG = 20004;</code>
          * @return This builder for chaining.
          */
         public Builder clearNMAOGMMKNBG() {
@@ -5293,12 +5293,12 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>string transaction = 14;</code>
+       * <code>string transaction = 7;</code>
        * @return The transaction.
        */
       java.lang.String getTransaction();
       /**
-       * <code>string transaction = 14;</code>
+       * <code>string transaction = 7;</code>
        * @return The bytes for transaction.
        */
       com.google.protobuf.ByteString
@@ -5347,11 +5347,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.Builder.class);
       }
 
-      public static final int TRANSACTION_FIELD_NUMBER = 14;
+      public static final int TRANSACTION_FIELD_NUMBER = 7;
       @SuppressWarnings("serial")
       private volatile java.lang.Object transaction_ = "";
       /**
-       * <code>string transaction = 14;</code>
+       * <code>string transaction = 7;</code>
        * @return The transaction.
        */
       @java.lang.Override
@@ -5368,7 +5368,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string transaction = 14;</code>
+       * <code>string transaction = 7;</code>
        * @return The bytes for transaction.
        */
       @java.lang.Override
@@ -5401,14 +5401,14 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         if (!com.google.protobuf.GeneratedMessage.isStringEmpty(transaction_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 14, transaction_);
+          com.google.protobuf.GeneratedMessage.writeString(output, 7, transaction_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
         if (!com.google.protobuf.GeneratedMessage.isStringEmpty(transaction_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(14, transaction_);
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(7, transaction_);
         }
         return size;
       }
@@ -5660,11 +5660,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 114: {
+                case 58: {
                   transaction_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 114
+                } // case 58
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -5684,7 +5684,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private java.lang.Object transaction_ = "";
         /**
-         * <code>string transaction = 14;</code>
+         * <code>string transaction = 7;</code>
          * @return The transaction.
          */
         public java.lang.String getTransaction() {
@@ -5700,7 +5700,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string transaction = 14;</code>
+         * <code>string transaction = 7;</code>
          * @return The bytes for transaction.
          */
         public com.google.protobuf.ByteString
@@ -5717,7 +5717,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string transaction = 14;</code>
+         * <code>string transaction = 7;</code>
          * @param value The transaction to set.
          * @return This builder for chaining.
          */
@@ -5730,7 +5730,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string transaction = 14;</code>
+         * <code>string transaction = 7;</code>
          * @return This builder for chaining.
          */
         public Builder clearTransaction() {
@@ -5740,7 +5740,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string transaction = 14;</code>
+         * <code>string transaction = 7;</code>
          * @param value The bytes for transaction to set.
          * @return This builder for chaining.
          */
@@ -5810,7 +5810,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>bytes FEPAFANMNLK = 1;</code>
+       * <code>bytes FEPAFANMNLK = 20000;</code>
        * @return The fEPAFANMNLK.
        */
       com.google.protobuf.ByteString getFEPAFANMNLK();
@@ -5858,10 +5858,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.Builder.class);
       }
 
-      public static final int FEPAFANMNLK_FIELD_NUMBER = 1;
+      public static final int FEPAFANMNLK_FIELD_NUMBER = 20000;
       private com.google.protobuf.ByteString fEPAFANMNLK_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes FEPAFANMNLK = 1;</code>
+       * <code>bytes FEPAFANMNLK = 20000;</code>
        * @return The fEPAFANMNLK.
        */
       @java.lang.Override
@@ -5884,7 +5884,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         if (!fEPAFANMNLK_.isEmpty()) {
-          output.writeBytes(1, fEPAFANMNLK_);
+          output.writeBytes(20000, fEPAFANMNLK_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -5892,7 +5892,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         int size = 0;
         if (!fEPAFANMNLK_.isEmpty()) {
           size += com.google.protobuf.CodedOutputStream
-            .computeBytesSize(1, fEPAFANMNLK_);
+            .computeBytesSize(20000, fEPAFANMNLK_);
         }
         return size;
       }
@@ -6142,11 +6142,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 10: {
+                case 160002: {
                   fEPAFANMNLK_ = input.readBytes();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 10
+                } // case 160002
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -6166,7 +6166,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private com.google.protobuf.ByteString fEPAFANMNLK_ = com.google.protobuf.ByteString.EMPTY;
         /**
-         * <code>bytes FEPAFANMNLK = 1;</code>
+         * <code>bytes FEPAFANMNLK = 20000;</code>
          * @return The fEPAFANMNLK.
          */
         @java.lang.Override
@@ -6174,7 +6174,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return fEPAFANMNLK_;
         }
         /**
-         * <code>bytes FEPAFANMNLK = 1;</code>
+         * <code>bytes FEPAFANMNLK = 20000;</code>
          * @param value The fEPAFANMNLK to set.
          * @return This builder for chaining.
          */
@@ -6186,7 +6186,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>bytes FEPAFANMNLK = 1;</code>
+         * <code>bytes FEPAFANMNLK = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearFEPAFANMNLK() {
@@ -6252,48 +6252,48 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+       * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
        * @return A list containing the gOFEPGIPJNF.
        */
       java.util.List<java.lang.Integer> getGOFEPGIPJNFList();
       /**
-       * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+       * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
        * @return The count of gOFEPGIPJNF.
        */
       int getGOFEPGIPJNFCount();
       /**
-       * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+       * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
        * @param index The index of the element to return.
        * @return The gOFEPGIPJNF at the given index.
        */
       int getGOFEPGIPJNF(int index);
 
       /**
-       * <code>uint64 OJDIIPKINNL = 5;</code>
+       * <code>uint64 OJDIIPKINNL = 20001;</code>
        * @return The oJDIIPKINNL.
        */
       long getOJDIIPKINNL();
 
       /**
-       * <code>uint64 DKLMLPNMIHN = 14;</code>
+       * <code>uint64 DKLMLPNMIHN = 20002;</code>
        * @return The dKLMLPNMIHN.
        */
       long getDKLMLPNMIHN();
 
       /**
-       * <code>uint32 DELCBHHBDCJ = 13;</code>
+       * <code>uint32 DELCBHHBDCJ = 20003;</code>
        * @return The dELCBHHBDCJ.
        */
       int getDELCBHHBDCJ();
 
       /**
-       * <code>uint32 EILHBPNLEFB = 11;</code>
+       * <code>uint32 EILHBPNLEFB = 20004;</code>
        * @return The eILHBPNLEFB.
        */
       int getEILHBPNLEFB();
 
       /**
-       * <code>uint32 LMNLLOEFBOM = 15;</code>
+       * <code>uint32 LMNLLOEFBOM = 20005;</code>
        * @return The lMNLLOEFBOM.
        */
       int getLMNLLOEFBOM();
@@ -6341,12 +6341,12 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.Builder.class);
       }
 
-      public static final int GOFEPGIPJNF_FIELD_NUMBER = 7;
+      public static final int GOFEPGIPJNF_FIELD_NUMBER = 20000;
       @SuppressWarnings("serial")
       private com.google.protobuf.Internal.IntList gOFEPGIPJNF_ =
           emptyIntList();
       /**
-       * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+       * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
        * @return A list containing the gOFEPGIPJNF.
        */
       @java.lang.Override
@@ -6355,14 +6355,14 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return gOFEPGIPJNF_;
       }
       /**
-       * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+       * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
        * @return The count of gOFEPGIPJNF.
        */
       public int getGOFEPGIPJNFCount() {
         return gOFEPGIPJNF_.size();
       }
       /**
-       * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+       * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
        * @param index The index of the element to return.
        * @return The gOFEPGIPJNF at the given index.
        */
@@ -6371,10 +6371,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int gOFEPGIPJNFMemoizedSerializedSize = -1;
 
-      public static final int OJDIIPKINNL_FIELD_NUMBER = 5;
+      public static final int OJDIIPKINNL_FIELD_NUMBER = 20001;
       private long oJDIIPKINNL_ = 0L;
       /**
-       * <code>uint64 OJDIIPKINNL = 5;</code>
+       * <code>uint64 OJDIIPKINNL = 20001;</code>
        * @return The oJDIIPKINNL.
        */
       @java.lang.Override
@@ -6382,10 +6382,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return oJDIIPKINNL_;
       }
 
-      public static final int DKLMLPNMIHN_FIELD_NUMBER = 14;
+      public static final int DKLMLPNMIHN_FIELD_NUMBER = 20002;
       private long dKLMLPNMIHN_ = 0L;
       /**
-       * <code>uint64 DKLMLPNMIHN = 14;</code>
+       * <code>uint64 DKLMLPNMIHN = 20002;</code>
        * @return The dKLMLPNMIHN.
        */
       @java.lang.Override
@@ -6393,10 +6393,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return dKLMLPNMIHN_;
       }
 
-      public static final int DELCBHHBDCJ_FIELD_NUMBER = 13;
+      public static final int DELCBHHBDCJ_FIELD_NUMBER = 20003;
       private int dELCBHHBDCJ_ = 0;
       /**
-       * <code>uint32 DELCBHHBDCJ = 13;</code>
+       * <code>uint32 DELCBHHBDCJ = 20003;</code>
        * @return The dELCBHHBDCJ.
        */
       @java.lang.Override
@@ -6404,10 +6404,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return dELCBHHBDCJ_;
       }
 
-      public static final int EILHBPNLEFB_FIELD_NUMBER = 11;
+      public static final int EILHBPNLEFB_FIELD_NUMBER = 20004;
       private int eILHBPNLEFB_ = 0;
       /**
-       * <code>uint32 EILHBPNLEFB = 11;</code>
+       * <code>uint32 EILHBPNLEFB = 20004;</code>
        * @return The eILHBPNLEFB.
        */
       @java.lang.Override
@@ -6415,10 +6415,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return eILHBPNLEFB_;
       }
 
-      public static final int LMNLLOEFBOM_FIELD_NUMBER = 15;
+      public static final int LMNLLOEFBOM_FIELD_NUMBER = 20005;
       private int lMNLLOEFBOM_ = 0;
       /**
-       * <code>uint32 LMNLLOEFBOM = 15;</code>
+       * <code>uint32 LMNLLOEFBOM = 20005;</code>
        * @return The lMNLLOEFBOM.
        */
       @java.lang.Override
@@ -6441,36 +6441,32 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         getSerializedSize();
-        if (oJDIIPKINNL_ != 0L) {
-          output.writeUInt64(5, oJDIIPKINNL_);
-        }
         if (getGOFEPGIPJNFList().size() > 0) {
-          output.writeUInt32NoTag(58);
+          output.writeUInt32NoTag(160002);
           output.writeUInt32NoTag(gOFEPGIPJNFMemoizedSerializedSize);
         }
         for (int i = 0; i < gOFEPGIPJNF_.size(); i++) {
           output.writeUInt32NoTag(gOFEPGIPJNF_.getInt(i));
         }
-        if (eILHBPNLEFB_ != 0) {
-          output.writeUInt32(11, eILHBPNLEFB_);
-        }
-        if (dELCBHHBDCJ_ != 0) {
-          output.writeUInt32(13, dELCBHHBDCJ_);
+        if (oJDIIPKINNL_ != 0L) {
+          output.writeUInt64(20001, oJDIIPKINNL_);
         }
         if (dKLMLPNMIHN_ != 0L) {
-          output.writeUInt64(14, dKLMLPNMIHN_);
+          output.writeUInt64(20002, dKLMLPNMIHN_);
+        }
+        if (dELCBHHBDCJ_ != 0) {
+          output.writeUInt32(20003, dELCBHHBDCJ_);
+        }
+        if (eILHBPNLEFB_ != 0) {
+          output.writeUInt32(20004, eILHBPNLEFB_);
         }
         if (lMNLLOEFBOM_ != 0) {
-          output.writeUInt32(15, lMNLLOEFBOM_);
+          output.writeUInt32(20005, lMNLLOEFBOM_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (oJDIIPKINNL_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(5, oJDIIPKINNL_);
-        }
         {
           int dataSize = 0;
           for (int i = 0; i < gOFEPGIPJNF_.size(); i++) {
@@ -6479,27 +6475,31 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           size += dataSize;
           if (!getGOFEPGIPJNFList().isEmpty()) {
-            size += 1;
+            size += 3;
             size += com.google.protobuf.CodedOutputStream
                 .computeInt32SizeNoTag(dataSize);
           }
           gOFEPGIPJNFMemoizedSerializedSize = dataSize;
         }
-        if (eILHBPNLEFB_ != 0) {
+        if (oJDIIPKINNL_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(11, eILHBPNLEFB_);
-        }
-        if (dELCBHHBDCJ_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(13, dELCBHHBDCJ_);
+            .computeUInt64Size(20001, oJDIIPKINNL_);
         }
         if (dKLMLPNMIHN_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(14, dKLMLPNMIHN_);
+            .computeUInt64Size(20002, dKLMLPNMIHN_);
+        }
+        if (dELCBHHBDCJ_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20003, dELCBHHBDCJ_);
+        }
+        if (eILHBPNLEFB_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20004, eILHBPNLEFB_);
         }
         if (lMNLLOEFBOM_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(15, lMNLLOEFBOM_);
+            .computeUInt32Size(20005, lMNLLOEFBOM_);
         }
         return size;
       }
@@ -6817,18 +6817,13 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 40: {
-                  oJDIIPKINNL_ = input.readUInt64();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 40
-                case 56: {
+                case 160000: {
                   int v = input.readUInt32();
                   ensureGOFEPGIPJNFIsMutable();
                   gOFEPGIPJNF_.addInt(v);
                   break;
-                } // case 56
-                case 58: {
+                } // case 160000
+                case 160002: {
                   int length = input.readRawVarint32();
                   int limit = input.pushLimit(length);
                   ensureGOFEPGIPJNFIsMutable();
@@ -6837,27 +6832,32 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   }
                   input.popLimit(limit);
                   break;
-                } // case 58
-                case 88: {
-                  eILHBPNLEFB_ = input.readUInt32();
-                  bitField0_ |= 0x00000010;
+                } // case 160002
+                case 160008: {
+                  oJDIIPKINNL_ = input.readUInt64();
+                  bitField0_ |= 0x00000002;
                   break;
-                } // case 88
-                case 104: {
-                  dELCBHHBDCJ_ = input.readUInt32();
-                  bitField0_ |= 0x00000008;
-                  break;
-                } // case 104
-                case 112: {
+                } // case 160008
+                case 160016: {
                   dKLMLPNMIHN_ = input.readUInt64();
                   bitField0_ |= 0x00000004;
                   break;
-                } // case 112
-                case 120: {
+                } // case 160016
+                case 160024: {
+                  dELCBHHBDCJ_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 160024
+                case 160032: {
+                  eILHBPNLEFB_ = input.readUInt32();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 160032
+                case 160040: {
                   lMNLLOEFBOM_ = input.readUInt32();
                   bitField0_ |= 0x00000020;
                   break;
-                } // case 120
+                } // case 160040
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -6883,7 +6883,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           bitField0_ |= 0x00000001;
         }
         /**
-         * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+         * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
          * @return A list containing the gOFEPGIPJNF.
          */
         public java.util.List<java.lang.Integer>
@@ -6892,14 +6892,14 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return gOFEPGIPJNF_;
         }
         /**
-         * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+         * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
          * @return The count of gOFEPGIPJNF.
          */
         public int getGOFEPGIPJNFCount() {
           return gOFEPGIPJNF_.size();
         }
         /**
-         * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+         * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
          * @param index The index of the element to return.
          * @return The gOFEPGIPJNF at the given index.
          */
@@ -6907,7 +6907,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return gOFEPGIPJNF_.getInt(index);
         }
         /**
-         * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+         * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
          * @param index The index to set the value at.
          * @param value The gOFEPGIPJNF to set.
          * @return This builder for chaining.
@@ -6922,7 +6922,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+         * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
          * @param value The gOFEPGIPJNF to add.
          * @return This builder for chaining.
          */
@@ -6935,7 +6935,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+         * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
          * @param values The gOFEPGIPJNF to add.
          * @return This builder for chaining.
          */
@@ -6949,7 +6949,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>repeated uint32 GOFEPGIPJNF = 7;</code>
+         * <code>repeated uint32 GOFEPGIPJNF = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearGOFEPGIPJNF() {
@@ -6961,7 +6961,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long oJDIIPKINNL_ ;
         /**
-         * <code>uint64 OJDIIPKINNL = 5;</code>
+         * <code>uint64 OJDIIPKINNL = 20001;</code>
          * @return The oJDIIPKINNL.
          */
         @java.lang.Override
@@ -6969,7 +6969,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return oJDIIPKINNL_;
         }
         /**
-         * <code>uint64 OJDIIPKINNL = 5;</code>
+         * <code>uint64 OJDIIPKINNL = 20001;</code>
          * @param value The oJDIIPKINNL to set.
          * @return This builder for chaining.
          */
@@ -6981,7 +6981,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 OJDIIPKINNL = 5;</code>
+         * <code>uint64 OJDIIPKINNL = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearOJDIIPKINNL() {
@@ -6993,7 +6993,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long dKLMLPNMIHN_ ;
         /**
-         * <code>uint64 DKLMLPNMIHN = 14;</code>
+         * <code>uint64 DKLMLPNMIHN = 20002;</code>
          * @return The dKLMLPNMIHN.
          */
         @java.lang.Override
@@ -7001,7 +7001,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return dKLMLPNMIHN_;
         }
         /**
-         * <code>uint64 DKLMLPNMIHN = 14;</code>
+         * <code>uint64 DKLMLPNMIHN = 20002;</code>
          * @param value The dKLMLPNMIHN to set.
          * @return This builder for chaining.
          */
@@ -7013,7 +7013,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 DKLMLPNMIHN = 14;</code>
+         * <code>uint64 DKLMLPNMIHN = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearDKLMLPNMIHN() {
@@ -7025,7 +7025,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int dELCBHHBDCJ_ ;
         /**
-         * <code>uint32 DELCBHHBDCJ = 13;</code>
+         * <code>uint32 DELCBHHBDCJ = 20003;</code>
          * @return The dELCBHHBDCJ.
          */
         @java.lang.Override
@@ -7033,7 +7033,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return dELCBHHBDCJ_;
         }
         /**
-         * <code>uint32 DELCBHHBDCJ = 13;</code>
+         * <code>uint32 DELCBHHBDCJ = 20003;</code>
          * @param value The dELCBHHBDCJ to set.
          * @return This builder for chaining.
          */
@@ -7045,7 +7045,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 DELCBHHBDCJ = 13;</code>
+         * <code>uint32 DELCBHHBDCJ = 20003;</code>
          * @return This builder for chaining.
          */
         public Builder clearDELCBHHBDCJ() {
@@ -7057,7 +7057,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int eILHBPNLEFB_ ;
         /**
-         * <code>uint32 EILHBPNLEFB = 11;</code>
+         * <code>uint32 EILHBPNLEFB = 20004;</code>
          * @return The eILHBPNLEFB.
          */
         @java.lang.Override
@@ -7065,7 +7065,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return eILHBPNLEFB_;
         }
         /**
-         * <code>uint32 EILHBPNLEFB = 11;</code>
+         * <code>uint32 EILHBPNLEFB = 20004;</code>
          * @param value The eILHBPNLEFB to set.
          * @return This builder for chaining.
          */
@@ -7077,7 +7077,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 EILHBPNLEFB = 11;</code>
+         * <code>uint32 EILHBPNLEFB = 20004;</code>
          * @return This builder for chaining.
          */
         public Builder clearEILHBPNLEFB() {
@@ -7089,7 +7089,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int lMNLLOEFBOM_ ;
         /**
-         * <code>uint32 LMNLLOEFBOM = 15;</code>
+         * <code>uint32 LMNLLOEFBOM = 20005;</code>
          * @return The lMNLLOEFBOM.
          */
         @java.lang.Override
@@ -7097,7 +7097,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return lMNLLOEFBOM_;
         }
         /**
-         * <code>uint32 LMNLLOEFBOM = 15;</code>
+         * <code>uint32 LMNLLOEFBOM = 20005;</code>
          * @param value The lMNLLOEFBOM to set.
          * @return This builder for chaining.
          */
@@ -7109,7 +7109,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 LMNLLOEFBOM = 15;</code>
+         * <code>uint32 LMNLLOEFBOM = 20005;</code>
          * @return This builder for chaining.
          */
         public Builder clearLMNLLOEFBOM() {
@@ -7175,55 +7175,55 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>string IENEGFFPHHO = 14;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The iENEGFFPHHO.
        */
       java.lang.String getIENEGFFPHHO();
       /**
-       * <code>string IENEGFFPHHO = 14;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The bytes for iENEGFFPHHO.
        */
       com.google.protobuf.ByteString
           getIENEGFFPHHOBytes();
 
       /**
-       * <code>uint64 OJDIIPKINNL = 15;</code>
+       * <code>uint64 OJDIIPKINNL = 20001;</code>
        * @return The oJDIIPKINNL.
        */
       long getOJDIIPKINNL();
 
       /**
-       * <code>uint64 dungeon_guid = 1;</code>
+       * <code>uint64 dungeon_guid = 20002;</code>
        * @return The dungeonGuid.
        */
       long getDungeonGuid();
 
       /**
-       * <code>uint64 KAEOBNBFIDL = 12;</code>
+       * <code>uint64 KAEOBNBFIDL = 20003;</code>
        * @return The kAEOBNBFIDL.
        */
       long getKAEOBNBFIDL();
 
       /**
-       * <code>uint32 EPHGOMPBKJA = 4;</code>
+       * <code>uint32 EPHGOMPBKJA = 20004;</code>
        * @return The ePHGOMPBKJA.
        */
       int getEPHGOMPBKJA();
 
       /**
-       * <code>uint32 JDFMJOMAOLF = 10;</code>
+       * <code>uint32 JDFMJOMAOLF = 8;</code>
        * @return The jDFMJOMAOLF.
        */
       int getJDFMJOMAOLF();
 
       /**
-       * <code>uint32 EILHBPNLEFB = 9;</code>
+       * <code>uint32 EILHBPNLEFB = 20005;</code>
        * @return The eILHBPNLEFB.
        */
       int getEILHBPNLEFB();
 
       /**
-       * <code>uint32 GLLFGIOCJHH = 7;</code>
+       * <code>uint32 GLLFGIOCJHH = 20006;</code>
        * @return The gLLFGIOCJHH.
        */
       int getGLLFGIOCJHH();
@@ -7271,11 +7271,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.Builder.class);
       }
 
-      public static final int IENEGFFPHHO_FIELD_NUMBER = 14;
+      public static final int IENEGFFPHHO_FIELD_NUMBER = 20000;
       @SuppressWarnings("serial")
       private volatile java.lang.Object iENEGFFPHHO_ = "";
       /**
-       * <code>string IENEGFFPHHO = 14;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The iENEGFFPHHO.
        */
       @java.lang.Override
@@ -7292,7 +7292,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string IENEGFFPHHO = 14;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The bytes for iENEGFFPHHO.
        */
       @java.lang.Override
@@ -7310,10 +7310,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
 
-      public static final int OJDIIPKINNL_FIELD_NUMBER = 15;
+      public static final int OJDIIPKINNL_FIELD_NUMBER = 20001;
       private long oJDIIPKINNL_ = 0L;
       /**
-       * <code>uint64 OJDIIPKINNL = 15;</code>
+       * <code>uint64 OJDIIPKINNL = 20001;</code>
        * @return The oJDIIPKINNL.
        */
       @java.lang.Override
@@ -7321,10 +7321,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return oJDIIPKINNL_;
       }
 
-      public static final int DUNGEON_GUID_FIELD_NUMBER = 1;
+      public static final int DUNGEON_GUID_FIELD_NUMBER = 20002;
       private long dungeonGuid_ = 0L;
       /**
-       * <code>uint64 dungeon_guid = 1;</code>
+       * <code>uint64 dungeon_guid = 20002;</code>
        * @return The dungeonGuid.
        */
       @java.lang.Override
@@ -7332,10 +7332,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return dungeonGuid_;
       }
 
-      public static final int KAEOBNBFIDL_FIELD_NUMBER = 12;
+      public static final int KAEOBNBFIDL_FIELD_NUMBER = 20003;
       private long kAEOBNBFIDL_ = 0L;
       /**
-       * <code>uint64 KAEOBNBFIDL = 12;</code>
+       * <code>uint64 KAEOBNBFIDL = 20003;</code>
        * @return The kAEOBNBFIDL.
        */
       @java.lang.Override
@@ -7343,10 +7343,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return kAEOBNBFIDL_;
       }
 
-      public static final int EPHGOMPBKJA_FIELD_NUMBER = 4;
+      public static final int EPHGOMPBKJA_FIELD_NUMBER = 20004;
       private int ePHGOMPBKJA_ = 0;
       /**
-       * <code>uint32 EPHGOMPBKJA = 4;</code>
+       * <code>uint32 EPHGOMPBKJA = 20004;</code>
        * @return The ePHGOMPBKJA.
        */
       @java.lang.Override
@@ -7354,10 +7354,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return ePHGOMPBKJA_;
       }
 
-      public static final int JDFMJOMAOLF_FIELD_NUMBER = 10;
+      public static final int JDFMJOMAOLF_FIELD_NUMBER = 8;
       private int jDFMJOMAOLF_ = 0;
       /**
-       * <code>uint32 JDFMJOMAOLF = 10;</code>
+       * <code>uint32 JDFMJOMAOLF = 8;</code>
        * @return The jDFMJOMAOLF.
        */
       @java.lang.Override
@@ -7365,10 +7365,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return jDFMJOMAOLF_;
       }
 
-      public static final int EILHBPNLEFB_FIELD_NUMBER = 9;
+      public static final int EILHBPNLEFB_FIELD_NUMBER = 20005;
       private int eILHBPNLEFB_ = 0;
       /**
-       * <code>uint32 EILHBPNLEFB = 9;</code>
+       * <code>uint32 EILHBPNLEFB = 20005;</code>
        * @return The eILHBPNLEFB.
        */
       @java.lang.Override
@@ -7376,10 +7376,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return eILHBPNLEFB_;
       }
 
-      public static final int GLLFGIOCJHH_FIELD_NUMBER = 7;
+      public static final int GLLFGIOCJHH_FIELD_NUMBER = 20006;
       private int gLLFGIOCJHH_ = 0;
       /**
-       * <code>uint32 GLLFGIOCJHH = 7;</code>
+       * <code>uint32 GLLFGIOCJHH = 20006;</code>
        * @return The gLLFGIOCJHH.
        */
       @java.lang.Override
@@ -7401,64 +7401,64 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (dungeonGuid_ != 0L) {
-          output.writeUInt64(1, dungeonGuid_);
-        }
-        if (ePHGOMPBKJA_ != 0) {
-          output.writeUInt32(4, ePHGOMPBKJA_);
-        }
-        if (gLLFGIOCJHH_ != 0) {
-          output.writeUInt32(7, gLLFGIOCJHH_);
-        }
-        if (eILHBPNLEFB_ != 0) {
-          output.writeUInt32(9, eILHBPNLEFB_);
-        }
         if (jDFMJOMAOLF_ != 0) {
-          output.writeUInt32(10, jDFMJOMAOLF_);
-        }
-        if (kAEOBNBFIDL_ != 0L) {
-          output.writeUInt64(12, kAEOBNBFIDL_);
+          output.writeUInt32(8, jDFMJOMAOLF_);
         }
         if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 14, iENEGFFPHHO_);
+          com.google.protobuf.GeneratedMessage.writeString(output, 20000, iENEGFFPHHO_);
         }
         if (oJDIIPKINNL_ != 0L) {
-          output.writeUInt64(15, oJDIIPKINNL_);
+          output.writeUInt64(20001, oJDIIPKINNL_);
+        }
+        if (dungeonGuid_ != 0L) {
+          output.writeUInt64(20002, dungeonGuid_);
+        }
+        if (kAEOBNBFIDL_ != 0L) {
+          output.writeUInt64(20003, kAEOBNBFIDL_);
+        }
+        if (ePHGOMPBKJA_ != 0) {
+          output.writeUInt32(20004, ePHGOMPBKJA_);
+        }
+        if (eILHBPNLEFB_ != 0) {
+          output.writeUInt32(20005, eILHBPNLEFB_);
+        }
+        if (gLLFGIOCJHH_ != 0) {
+          output.writeUInt32(20006, gLLFGIOCJHH_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (dungeonGuid_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(1, dungeonGuid_);
-        }
-        if (ePHGOMPBKJA_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(4, ePHGOMPBKJA_);
-        }
-        if (gLLFGIOCJHH_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(7, gLLFGIOCJHH_);
-        }
-        if (eILHBPNLEFB_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(9, eILHBPNLEFB_);
-        }
         if (jDFMJOMAOLF_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(10, jDFMJOMAOLF_);
-        }
-        if (kAEOBNBFIDL_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(12, kAEOBNBFIDL_);
+            .computeUInt32Size(8, jDFMJOMAOLF_);
         }
         if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(14, iENEGFFPHHO_);
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, iENEGFFPHHO_);
         }
         if (oJDIIPKINNL_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(15, oJDIIPKINNL_);
+            .computeUInt64Size(20001, oJDIIPKINNL_);
+        }
+        if (dungeonGuid_ != 0L) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt64Size(20002, dungeonGuid_);
+        }
+        if (kAEOBNBFIDL_ != 0L) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt64Size(20003, kAEOBNBFIDL_);
+        }
+        if (ePHGOMPBKJA_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20004, ePHGOMPBKJA_);
+        }
+        if (eILHBPNLEFB_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20005, eILHBPNLEFB_);
+        }
+        if (gLLFGIOCJHH_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20006, gLLFGIOCJHH_);
         }
         return size;
       }
@@ -7790,46 +7790,46 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 8: {
-                  dungeonGuid_ = input.readUInt64();
-                  bitField0_ |= 0x00000004;
-                  break;
-                } // case 8
-                case 32: {
-                  ePHGOMPBKJA_ = input.readUInt32();
-                  bitField0_ |= 0x00000010;
-                  break;
-                } // case 32
-                case 56: {
-                  gLLFGIOCJHH_ = input.readUInt32();
-                  bitField0_ |= 0x00000080;
-                  break;
-                } // case 56
-                case 72: {
-                  eILHBPNLEFB_ = input.readUInt32();
-                  bitField0_ |= 0x00000040;
-                  break;
-                } // case 72
-                case 80: {
+                case 64: {
                   jDFMJOMAOLF_ = input.readUInt32();
                   bitField0_ |= 0x00000020;
                   break;
-                } // case 80
-                case 96: {
-                  kAEOBNBFIDL_ = input.readUInt64();
-                  bitField0_ |= 0x00000008;
-                  break;
-                } // case 96
-                case 114: {
+                } // case 64
+                case 160002: {
                   iENEGFFPHHO_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 114
-                case 120: {
+                } // case 160002
+                case 160008: {
                   oJDIIPKINNL_ = input.readUInt64();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 120
+                } // case 160008
+                case 160016: {
+                  dungeonGuid_ = input.readUInt64();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 160016
+                case 160024: {
+                  kAEOBNBFIDL_ = input.readUInt64();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 160024
+                case 160032: {
+                  ePHGOMPBKJA_ = input.readUInt32();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 160032
+                case 160040: {
+                  eILHBPNLEFB_ = input.readUInt32();
+                  bitField0_ |= 0x00000040;
+                  break;
+                } // case 160040
+                case 160048: {
+                  gLLFGIOCJHH_ = input.readUInt32();
+                  bitField0_ |= 0x00000080;
+                  break;
+                } // case 160048
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -7849,7 +7849,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private java.lang.Object iENEGFFPHHO_ = "";
         /**
-         * <code>string IENEGFFPHHO = 14;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @return The iENEGFFPHHO.
          */
         public java.lang.String getIENEGFFPHHO() {
@@ -7865,7 +7865,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string IENEGFFPHHO = 14;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @return The bytes for iENEGFFPHHO.
          */
         public com.google.protobuf.ByteString
@@ -7882,7 +7882,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string IENEGFFPHHO = 14;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @param value The iENEGFFPHHO to set.
          * @return This builder for chaining.
          */
@@ -7895,7 +7895,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string IENEGFFPHHO = 14;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearIENEGFFPHHO() {
@@ -7905,7 +7905,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string IENEGFFPHHO = 14;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @param value The bytes for iENEGFFPHHO to set.
          * @return This builder for chaining.
          */
@@ -7921,7 +7921,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long oJDIIPKINNL_ ;
         /**
-         * <code>uint64 OJDIIPKINNL = 15;</code>
+         * <code>uint64 OJDIIPKINNL = 20001;</code>
          * @return The oJDIIPKINNL.
          */
         @java.lang.Override
@@ -7929,7 +7929,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return oJDIIPKINNL_;
         }
         /**
-         * <code>uint64 OJDIIPKINNL = 15;</code>
+         * <code>uint64 OJDIIPKINNL = 20001;</code>
          * @param value The oJDIIPKINNL to set.
          * @return This builder for chaining.
          */
@@ -7941,7 +7941,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 OJDIIPKINNL = 15;</code>
+         * <code>uint64 OJDIIPKINNL = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearOJDIIPKINNL() {
@@ -7953,7 +7953,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long dungeonGuid_ ;
         /**
-         * <code>uint64 dungeon_guid = 1;</code>
+         * <code>uint64 dungeon_guid = 20002;</code>
          * @return The dungeonGuid.
          */
         @java.lang.Override
@@ -7961,7 +7961,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return dungeonGuid_;
         }
         /**
-         * <code>uint64 dungeon_guid = 1;</code>
+         * <code>uint64 dungeon_guid = 20002;</code>
          * @param value The dungeonGuid to set.
          * @return This builder for chaining.
          */
@@ -7973,7 +7973,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 dungeon_guid = 1;</code>
+         * <code>uint64 dungeon_guid = 20002;</code>
          * @return This builder for chaining.
          */
         public Builder clearDungeonGuid() {
@@ -7985,7 +7985,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long kAEOBNBFIDL_ ;
         /**
-         * <code>uint64 KAEOBNBFIDL = 12;</code>
+         * <code>uint64 KAEOBNBFIDL = 20003;</code>
          * @return The kAEOBNBFIDL.
          */
         @java.lang.Override
@@ -7993,7 +7993,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return kAEOBNBFIDL_;
         }
         /**
-         * <code>uint64 KAEOBNBFIDL = 12;</code>
+         * <code>uint64 KAEOBNBFIDL = 20003;</code>
          * @param value The kAEOBNBFIDL to set.
          * @return This builder for chaining.
          */
@@ -8005,7 +8005,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 KAEOBNBFIDL = 12;</code>
+         * <code>uint64 KAEOBNBFIDL = 20003;</code>
          * @return This builder for chaining.
          */
         public Builder clearKAEOBNBFIDL() {
@@ -8017,7 +8017,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int ePHGOMPBKJA_ ;
         /**
-         * <code>uint32 EPHGOMPBKJA = 4;</code>
+         * <code>uint32 EPHGOMPBKJA = 20004;</code>
          * @return The ePHGOMPBKJA.
          */
         @java.lang.Override
@@ -8025,7 +8025,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return ePHGOMPBKJA_;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 4;</code>
+         * <code>uint32 EPHGOMPBKJA = 20004;</code>
          * @param value The ePHGOMPBKJA to set.
          * @return This builder for chaining.
          */
@@ -8037,7 +8037,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 EPHGOMPBKJA = 4;</code>
+         * <code>uint32 EPHGOMPBKJA = 20004;</code>
          * @return This builder for chaining.
          */
         public Builder clearEPHGOMPBKJA() {
@@ -8049,7 +8049,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int jDFMJOMAOLF_ ;
         /**
-         * <code>uint32 JDFMJOMAOLF = 10;</code>
+         * <code>uint32 JDFMJOMAOLF = 8;</code>
          * @return The jDFMJOMAOLF.
          */
         @java.lang.Override
@@ -8057,7 +8057,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return jDFMJOMAOLF_;
         }
         /**
-         * <code>uint32 JDFMJOMAOLF = 10;</code>
+         * <code>uint32 JDFMJOMAOLF = 8;</code>
          * @param value The jDFMJOMAOLF to set.
          * @return This builder for chaining.
          */
@@ -8069,7 +8069,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 JDFMJOMAOLF = 10;</code>
+         * <code>uint32 JDFMJOMAOLF = 8;</code>
          * @return This builder for chaining.
          */
         public Builder clearJDFMJOMAOLF() {
@@ -8081,7 +8081,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int eILHBPNLEFB_ ;
         /**
-         * <code>uint32 EILHBPNLEFB = 9;</code>
+         * <code>uint32 EILHBPNLEFB = 20005;</code>
          * @return The eILHBPNLEFB.
          */
         @java.lang.Override
@@ -8089,7 +8089,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return eILHBPNLEFB_;
         }
         /**
-         * <code>uint32 EILHBPNLEFB = 9;</code>
+         * <code>uint32 EILHBPNLEFB = 20005;</code>
          * @param value The eILHBPNLEFB to set.
          * @return This builder for chaining.
          */
@@ -8101,7 +8101,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 EILHBPNLEFB = 9;</code>
+         * <code>uint32 EILHBPNLEFB = 20005;</code>
          * @return This builder for chaining.
          */
         public Builder clearEILHBPNLEFB() {
@@ -8113,7 +8113,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private int gLLFGIOCJHH_ ;
         /**
-         * <code>uint32 GLLFGIOCJHH = 7;</code>
+         * <code>uint32 GLLFGIOCJHH = 20006;</code>
          * @return The gLLFGIOCJHH.
          */
         @java.lang.Override
@@ -8121,7 +8121,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return gLLFGIOCJHH_;
         }
         /**
-         * <code>uint32 GLLFGIOCJHH = 7;</code>
+         * <code>uint32 GLLFGIOCJHH = 20006;</code>
          * @param value The gLLFGIOCJHH to set.
          * @return This builder for chaining.
          */
@@ -8133,7 +8133,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint32 GLLFGIOCJHH = 7;</code>
+         * <code>uint32 GLLFGIOCJHH = 20006;</code>
          * @return This builder for chaining.
          */
         public Builder clearGLLFGIOCJHH() {
@@ -8199,19 +8199,19 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>string IENEGFFPHHO = 7;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The iENEGFFPHHO.
        */
       java.lang.String getIENEGFFPHHO();
       /**
-       * <code>string IENEGFFPHHO = 7;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The bytes for iENEGFFPHHO.
        */
       com.google.protobuf.ByteString
           getIENEGFFPHHOBytes();
 
       /**
-       * <code>uint64 dungeon_guid = 10;</code>
+       * <code>uint64 dungeon_guid = 2;</code>
        * @return The dungeonGuid.
        */
       long getDungeonGuid();
@@ -8259,11 +8259,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.class, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.Builder.class);
       }
 
-      public static final int IENEGFFPHHO_FIELD_NUMBER = 7;
+      public static final int IENEGFFPHHO_FIELD_NUMBER = 20000;
       @SuppressWarnings("serial")
       private volatile java.lang.Object iENEGFFPHHO_ = "";
       /**
-       * <code>string IENEGFFPHHO = 7;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The iENEGFFPHHO.
        */
       @java.lang.Override
@@ -8280,7 +8280,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string IENEGFFPHHO = 7;</code>
+       * <code>string IENEGFFPHHO = 20000;</code>
        * @return The bytes for iENEGFFPHHO.
        */
       @java.lang.Override
@@ -8298,10 +8298,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
 
-      public static final int DUNGEON_GUID_FIELD_NUMBER = 10;
+      public static final int DUNGEON_GUID_FIELD_NUMBER = 2;
       private long dungeonGuid_ = 0L;
       /**
-       * <code>uint64 dungeon_guid = 10;</code>
+       * <code>uint64 dungeon_guid = 2;</code>
        * @return The dungeonGuid.
        */
       @java.lang.Override
@@ -8323,22 +8323,22 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 7, iENEGFFPHHO_);
-        }
         if (dungeonGuid_ != 0L) {
-          output.writeUInt64(10, dungeonGuid_);
+          output.writeUInt64(2, dungeonGuid_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 20000, iENEGFFPHHO_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(7, iENEGFFPHHO_);
-        }
         if (dungeonGuid_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt64Size(10, dungeonGuid_);
+            .computeUInt64Size(2, dungeonGuid_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iENEGFFPHHO_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, iENEGFFPHHO_);
         }
         return size;
       }
@@ -8602,16 +8602,16 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                 case 0:
                   done = true;
                   break;
-                case 58: {
-                  iENEGFFPHHO_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000001;
-                  break;
-                } // case 58
-                case 80: {
+                case 16: {
                   dungeonGuid_ = input.readUInt64();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 80
+                } // case 16
+                case 160002: {
+                  iENEGFFPHHO_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 160002
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -8631,7 +8631,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private java.lang.Object iENEGFFPHHO_ = "";
         /**
-         * <code>string IENEGFFPHHO = 7;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @return The iENEGFFPHHO.
          */
         public java.lang.String getIENEGFFPHHO() {
@@ -8647,7 +8647,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string IENEGFFPHHO = 7;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @return The bytes for iENEGFFPHHO.
          */
         public com.google.protobuf.ByteString
@@ -8664,7 +8664,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
         }
         /**
-         * <code>string IENEGFFPHHO = 7;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @param value The iENEGFFPHHO to set.
          * @return This builder for chaining.
          */
@@ -8677,7 +8677,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string IENEGFFPHHO = 7;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearIENEGFFPHHO() {
@@ -8687,7 +8687,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>string IENEGFFPHHO = 7;</code>
+         * <code>string IENEGFFPHHO = 20000;</code>
          * @param value The bytes for iENEGFFPHHO to set.
          * @return This builder for chaining.
          */
@@ -8703,7 +8703,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         private long dungeonGuid_ ;
         /**
-         * <code>uint64 dungeon_guid = 10;</code>
+         * <code>uint64 dungeon_guid = 2;</code>
          * @return The dungeonGuid.
          */
         @java.lang.Override
@@ -8711,7 +8711,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return dungeonGuid_;
         }
         /**
-         * <code>uint64 dungeon_guid = 10;</code>
+         * <code>uint64 dungeon_guid = 2;</code>
          * @param value The dungeonGuid to set.
          * @return This builder for chaining.
          */
@@ -8723,7 +8723,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
         /**
-         * <code>uint64 dungeon_guid = 10;</code>
+         * <code>uint64 dungeon_guid = 2;</code>
          * @return This builder for chaining.
          */
         public Builder clearDungeonGuid() {
@@ -8790,8 +8790,8 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
     public enum MentionCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      MENTIONED_UID(9),
-      IS_MENTION_ALL(8),
+      MENTIONED_UID(5),
+      IS_MENTION_ALL(7),
       MENTION_NOT_SET(0);
       private final int value;
       private MentionCase(int value) {
@@ -8809,8 +8809,8 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       public static MentionCase forNumber(int value) {
         switch (value) {
-          case 9: return MENTIONED_UID;
-          case 8: return IS_MENTION_ALL;
+          case 5: return MENTIONED_UID;
+          case 7: return IS_MENTION_ALL;
           case 0: return MENTION_NOT_SET;
           default: return null;
         }
@@ -8832,20 +8832,20 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
     public enum ContentCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      TEXT(630),
-      ICON(323),
-      SYSTEM_HINT(1538),
-      HALL_INVITATION(1242),
-      BEYOND_TEAM_INVITATION(1319),
-      BEYOND_TEAM_APPLICATION(1536),
-      BEYOND_TEAM_RECRUITMENT(836),
-      BEYOND_COLLECTION_NEW_CAPTAIN(717),
-      BEYOND_ROOM_INVITATION(1559),
-      BEYOND_GACHA_GIFT(91),
-      BEYOND_COSTUME_SHARE_CODE(654),
-      HALL_RECRUITING_INVITATION(366),
-      BEYOND_ROOM_RECRUITMENT(2030),
-      BEYOND_LEVEL_SHARE(867),
+      TEXT(1822),
+      ICON(1490),
+      SYSTEM_HINT(1629),
+      HALL_INVITATION(1676),
+      BEYOND_TEAM_INVITATION(2018),
+      BEYOND_TEAM_APPLICATION(2024),
+      BEYOND_TEAM_RECRUITMENT(1302),
+      BEYOND_COLLECTION_NEW_CAPTAIN(934),
+      BEYOND_ROOM_INVITATION(218),
+      BEYOND_GACHA_GIFT(1534),
+      BEYOND_COSTUME_SHARE_CODE(1250),
+      HALL_RECRUITING_INVITATION(750),
+      BEYOND_ROOM_RECRUITMENT(527),
+      BEYOND_LEVEL_SHARE(1783),
       CONTENT_NOT_SET(0);
       private final int value;
       private ContentCase(int value) {
@@ -8863,20 +8863,20 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       public static ContentCase forNumber(int value) {
         switch (value) {
-          case 630: return TEXT;
-          case 323: return ICON;
-          case 1538: return SYSTEM_HINT;
-          case 1242: return HALL_INVITATION;
-          case 1319: return BEYOND_TEAM_INVITATION;
-          case 1536: return BEYOND_TEAM_APPLICATION;
-          case 836: return BEYOND_TEAM_RECRUITMENT;
-          case 717: return BEYOND_COLLECTION_NEW_CAPTAIN;
-          case 1559: return BEYOND_ROOM_INVITATION;
-          case 91: return BEYOND_GACHA_GIFT;
-          case 654: return BEYOND_COSTUME_SHARE_CODE;
-          case 366: return HALL_RECRUITING_INVITATION;
-          case 2030: return BEYOND_ROOM_RECRUITMENT;
-          case 867: return BEYOND_LEVEL_SHARE;
+          case 1822: return TEXT;
+          case 1490: return ICON;
+          case 1629: return SYSTEM_HINT;
+          case 1676: return HALL_INVITATION;
+          case 2018: return BEYOND_TEAM_INVITATION;
+          case 2024: return BEYOND_TEAM_APPLICATION;
+          case 1302: return BEYOND_TEAM_RECRUITMENT;
+          case 934: return BEYOND_COLLECTION_NEW_CAPTAIN;
+          case 218: return BEYOND_ROOM_INVITATION;
+          case 1534: return BEYOND_GACHA_GIFT;
+          case 1250: return BEYOND_COSTUME_SHARE_CODE;
+          case 750: return HALL_RECRUITING_INVITATION;
+          case 527: return BEYOND_ROOM_RECRUITMENT;
+          case 1783: return BEYOND_LEVEL_SHARE;
           case 0: return CONTENT_NOT_SET;
           default: return null;
         }
@@ -8892,11 +8892,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           contentCase_);
     }
 
-    public static final int _XUID_FIELD_NUMBER = 5;
+    public static final int _XUID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object Xuid_ = "";
     /**
-     * <code>string _xuid = 5;</code>
+     * <code>string _xuid = 1;</code>
      * @return The xuid.
      */
     @java.lang.Override
@@ -8913,7 +8913,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
     }
     /**
-     * <code>string _xuid = 5;</code>
+     * <code>string _xuid = 1;</code>
      * @return The bytes for xuid.
      */
     @java.lang.Override
@@ -8931,10 +8931,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
     }
 
-    public static final int IS_READ_FIELD_NUMBER = 7;
+    public static final int IS_READ_FIELD_NUMBER = 8;
     private boolean isRead_ = false;
     /**
-     * <code>bool is_read = 7;</code>
+     * <code>bool is_read = 8;</code>
      * @return The isRead.
      */
     @java.lang.Override
@@ -8942,10 +8942,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return isRead_;
     }
 
-    public static final int TIME_FIELD_NUMBER = 2;
+    public static final int TIME_FIELD_NUMBER = 15;
     private int time_ = 0;
     /**
-     * <code>uint32 time = 2;</code>
+     * <code>uint32 time = 15;</code>
      * @return The time.
      */
     @java.lang.Override
@@ -8964,10 +8964,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return aLKIPKCAPFL_;
     }
 
-    public static final int SEQUENCE_FIELD_NUMBER = 15;
+    public static final int SEQUENCE_FIELD_NUMBER = 14;
     private int sequence_ = 0;
     /**
-     * <code>uint32 sequence = 15;</code>
+     * <code>uint32 sequence = 14;</code>
      * @return The sequence.
      */
     @java.lang.Override
@@ -8986,10 +8986,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return toUid_;
     }
 
-    public static final int UID_FIELD_NUMBER = 1;
+    public static final int UID_FIELD_NUMBER = 11;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 1;</code>
+     * <code>uint32 uid = 11;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -8997,10 +8997,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return uid_;
     }
 
-    public static final int PLATFORM_TYPE_FIELD_NUMBER = 11;
+    public static final int PLATFORM_TYPE_FIELD_NUMBER = 12;
     private int platformType_ = 0;
     /**
-     * <code>uint32 platform_type = 11;</code>
+     * <code>uint32 platform_type = 12;</code>
      * @return The platformType.
      */
     @java.lang.Override
@@ -9008,10 +9008,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return platformType_;
     }
 
-    public static final int OIEHJMHHCFB_FIELD_NUMBER = 10;
+    public static final int OIEHJMHHCFB_FIELD_NUMBER = 2;
     private long oIEHJMHHCFB_ = 0L;
     /**
-     * <code>uint64 OIEHJMHHCFB = 10;</code>
+     * <code>uint64 OIEHJMHHCFB = 2;</code>
      * @return The oIEHJMHHCFB.
      */
     @java.lang.Override
@@ -9019,62 +9019,62 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       return oIEHJMHHCFB_;
     }
 
-    public static final int MENTIONED_UID_FIELD_NUMBER = 9;
+    public static final int MENTIONED_UID_FIELD_NUMBER = 5;
     /**
-     * <code>uint32 mentioned_uid = 9;</code>
+     * <code>uint32 mentioned_uid = 5;</code>
      * @return Whether the mentionedUid field is set.
      */
     @java.lang.Override
     public boolean hasMentionedUid() {
-      return mentionCase_ == 9;
+      return mentionCase_ == 5;
     }
     /**
-     * <code>uint32 mentioned_uid = 9;</code>
+     * <code>uint32 mentioned_uid = 5;</code>
      * @return The mentionedUid.
      */
     @java.lang.Override
     public int getMentionedUid() {
-      if (mentionCase_ == 9) {
+      if (mentionCase_ == 5) {
         return (java.lang.Integer) mention_;
       }
       return 0;
     }
 
-    public static final int IS_MENTION_ALL_FIELD_NUMBER = 8;
+    public static final int IS_MENTION_ALL_FIELD_NUMBER = 7;
     /**
-     * <code>bool is_mention_all = 8;</code>
+     * <code>bool is_mention_all = 7;</code>
      * @return Whether the isMentionAll field is set.
      */
     @java.lang.Override
     public boolean hasIsMentionAll() {
-      return mentionCase_ == 8;
+      return mentionCase_ == 7;
     }
     /**
-     * <code>bool is_mention_all = 8;</code>
+     * <code>bool is_mention_all = 7;</code>
      * @return The isMentionAll.
      */
     @java.lang.Override
     public boolean getIsMentionAll() {
-      if (mentionCase_ == 8) {
+      if (mentionCase_ == 7) {
         return (java.lang.Boolean) mention_;
       }
       return false;
     }
 
-    public static final int TEXT_FIELD_NUMBER = 630;
+    public static final int TEXT_FIELD_NUMBER = 1822;
     /**
-     * <code>string text = 630;</code>
+     * <code>string text = 1822;</code>
      * @return Whether the text field is set.
      */
     public boolean hasText() {
-      return contentCase_ == 630;
+      return contentCase_ == 1822;
     }
     /**
-     * <code>string text = 630;</code>
+     * <code>string text = 1822;</code>
      * @return The text.
      */
     public java.lang.String getText() {
-      if (contentCase_ != 630) {
+      if (contentCase_ != 1822) {
         return "";
       }
       java.lang.Object ref = content_;
@@ -9089,12 +9089,12 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
     }
     /**
-     * <code>string text = 630;</code>
+     * <code>string text = 1822;</code>
      * @return The bytes for text.
      */
     public com.google.protobuf.ByteString
         getTextBytes() {
-      if (contentCase_ != 630) {
+      if (contentCase_ != 1822) {
         return com.google.protobuf.ByteString.copyFromUtf8("");
       }
       java.lang.Object ref = content_;
@@ -9109,394 +9109,394 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
     }
 
-    public static final int ICON_FIELD_NUMBER = 323;
+    public static final int ICON_FIELD_NUMBER = 1490;
     /**
-     * <code>uint32 icon = 323;</code>
+     * <code>uint32 icon = 1490;</code>
      * @return Whether the icon field is set.
      */
     @java.lang.Override
     public boolean hasIcon() {
-      return contentCase_ == 323;
+      return contentCase_ == 1490;
     }
     /**
-     * <code>uint32 icon = 323;</code>
+     * <code>uint32 icon = 1490;</code>
      * @return The icon.
      */
     @java.lang.Override
     public int getIcon() {
-      if (contentCase_ == 323) {
+      if (contentCase_ == 1490) {
         return (java.lang.Integer) content_;
       }
       return 0;
     }
 
-    public static final int SYSTEM_HINT_FIELD_NUMBER = 1538;
+    public static final int SYSTEM_HINT_FIELD_NUMBER = 1629;
     /**
-     * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+     * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
      * @return Whether the systemHint field is set.
      */
     @java.lang.Override
     public boolean hasSystemHint() {
-      return contentCase_ == 1538;
+      return contentCase_ == 1629;
     }
     /**
-     * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+     * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
      * @return The systemHint.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint getSystemHint() {
-      if (contentCase_ == 1538) {
+      if (contentCase_ == 1629) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+     * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHintOrBuilder getSystemHintOrBuilder() {
-      if (contentCase_ == 1538) {
+      if (contentCase_ == 1629) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.getDefaultInstance();
     }
 
-    public static final int HALL_INVITATION_FIELD_NUMBER = 1242;
+    public static final int HALL_INVITATION_FIELD_NUMBER = 1676;
     /**
-     * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+     * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
      * @return Whether the hallInvitation field is set.
      */
     @java.lang.Override
     public boolean hasHallInvitation() {
-      return contentCase_ == 1242;
+      return contentCase_ == 1676;
     }
     /**
-     * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+     * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
      * @return The hallInvitation.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation getHallInvitation() {
-      if (contentCase_ == 1242) {
+      if (contentCase_ == 1676) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+     * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitationOrBuilder getHallInvitationOrBuilder() {
-      if (contentCase_ == 1242) {
+      if (contentCase_ == 1676) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.getDefaultInstance();
     }
 
-    public static final int BEYOND_TEAM_INVITATION_FIELD_NUMBER = 1319;
+    public static final int BEYOND_TEAM_INVITATION_FIELD_NUMBER = 2018;
     /**
-     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
      * @return Whether the beyondTeamInvitation field is set.
      */
     @java.lang.Override
     public boolean hasBeyondTeamInvitation() {
-      return contentCase_ == 1319;
+      return contentCase_ == 2018;
     }
     /**
-     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
      * @return The beyondTeamInvitation.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation getBeyondTeamInvitation() {
-      if (contentCase_ == 1319) {
+      if (contentCase_ == 2018) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+     * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitationOrBuilder getBeyondTeamInvitationOrBuilder() {
-      if (contentCase_ == 1319) {
+      if (contentCase_ == 2018) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.getDefaultInstance();
     }
 
-    public static final int BEYOND_TEAM_APPLICATION_FIELD_NUMBER = 1536;
+    public static final int BEYOND_TEAM_APPLICATION_FIELD_NUMBER = 2024;
     /**
-     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
      * @return Whether the beyondTeamApplication field is set.
      */
     @java.lang.Override
     public boolean hasBeyondTeamApplication() {
-      return contentCase_ == 1536;
+      return contentCase_ == 2024;
     }
     /**
-     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
      * @return The beyondTeamApplication.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication getBeyondTeamApplication() {
-      if (contentCase_ == 1536) {
+      if (contentCase_ == 2024) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+     * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplicationOrBuilder getBeyondTeamApplicationOrBuilder() {
-      if (contentCase_ == 1536) {
+      if (contentCase_ == 2024) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.getDefaultInstance();
     }
 
-    public static final int BEYOND_TEAM_RECRUITMENT_FIELD_NUMBER = 836;
+    public static final int BEYOND_TEAM_RECRUITMENT_FIELD_NUMBER = 1302;
     /**
-     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
      * @return Whether the beyondTeamRecruitment field is set.
      */
     @java.lang.Override
     public boolean hasBeyondTeamRecruitment() {
-      return contentCase_ == 836;
+      return contentCase_ == 1302;
     }
     /**
-     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
      * @return The beyondTeamRecruitment.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment getBeyondTeamRecruitment() {
-      if (contentCase_ == 836) {
+      if (contentCase_ == 1302) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+     * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitmentOrBuilder getBeyondTeamRecruitmentOrBuilder() {
-      if (contentCase_ == 836) {
+      if (contentCase_ == 1302) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.getDefaultInstance();
     }
 
-    public static final int BEYOND_COLLECTION_NEW_CAPTAIN_FIELD_NUMBER = 717;
+    public static final int BEYOND_COLLECTION_NEW_CAPTAIN_FIELD_NUMBER = 934;
     /**
-     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
      * @return Whether the beyondCollectionNewCaptain field is set.
      */
     @java.lang.Override
     public boolean hasBeyondCollectionNewCaptain() {
-      return contentCase_ == 717;
+      return contentCase_ == 934;
     }
     /**
-     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
      * @return The beyondCollectionNewCaptain.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain getBeyondCollectionNewCaptain() {
-      if (contentCase_ == 717) {
+      if (contentCase_ == 934) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+     * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptainOrBuilder getBeyondCollectionNewCaptainOrBuilder() {
-      if (contentCase_ == 717) {
+      if (contentCase_ == 934) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.getDefaultInstance();
     }
 
-    public static final int BEYOND_ROOM_INVITATION_FIELD_NUMBER = 1559;
+    public static final int BEYOND_ROOM_INVITATION_FIELD_NUMBER = 218;
     /**
-     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
      * @return Whether the beyondRoomInvitation field is set.
      */
     @java.lang.Override
     public boolean hasBeyondRoomInvitation() {
-      return contentCase_ == 1559;
+      return contentCase_ == 218;
     }
     /**
-     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
      * @return The beyondRoomInvitation.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation getBeyondRoomInvitation() {
-      if (contentCase_ == 1559) {
+      if (contentCase_ == 218) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+     * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitationOrBuilder getBeyondRoomInvitationOrBuilder() {
-      if (contentCase_ == 1559) {
+      if (contentCase_ == 218) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.getDefaultInstance();
     }
 
-    public static final int BEYOND_GACHA_GIFT_FIELD_NUMBER = 91;
+    public static final int BEYOND_GACHA_GIFT_FIELD_NUMBER = 1534;
     /**
-     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
      * @return Whether the beyondGachaGift field is set.
      */
     @java.lang.Override
     public boolean hasBeyondGachaGift() {
-      return contentCase_ == 91;
+      return contentCase_ == 1534;
     }
     /**
-     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
      * @return The beyondGachaGift.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift getBeyondGachaGift() {
-      if (contentCase_ == 91) {
+      if (contentCase_ == 1534) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+     * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGiftOrBuilder getBeyondGachaGiftOrBuilder() {
-      if (contentCase_ == 91) {
+      if (contentCase_ == 1534) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.getDefaultInstance();
     }
 
-    public static final int BEYOND_COSTUME_SHARE_CODE_FIELD_NUMBER = 654;
+    public static final int BEYOND_COSTUME_SHARE_CODE_FIELD_NUMBER = 1250;
     /**
-     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
      * @return Whether the beyondCostumeShareCode field is set.
      */
     @java.lang.Override
     public boolean hasBeyondCostumeShareCode() {
-      return contentCase_ == 654;
+      return contentCase_ == 1250;
     }
     /**
-     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
      * @return The beyondCostumeShareCode.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode getBeyondCostumeShareCode() {
-      if (contentCase_ == 654) {
+      if (contentCase_ == 1250) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+     * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder() {
-      if (contentCase_ == 654) {
+      if (contentCase_ == 1250) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.getDefaultInstance();
     }
 
-    public static final int HALL_RECRUITING_INVITATION_FIELD_NUMBER = 366;
+    public static final int HALL_RECRUITING_INVITATION_FIELD_NUMBER = 750;
     /**
-     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
      * @return Whether the hallRecruitingInvitation field is set.
      */
     @java.lang.Override
     public boolean hasHallRecruitingInvitation() {
-      return contentCase_ == 366;
+      return contentCase_ == 750;
     }
     /**
-     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
      * @return The hallRecruitingInvitation.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation getHallRecruitingInvitation() {
-      if (contentCase_ == 366) {
+      if (contentCase_ == 750) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+     * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitationOrBuilder getHallRecruitingInvitationOrBuilder() {
-      if (contentCase_ == 366) {
+      if (contentCase_ == 750) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.getDefaultInstance();
     }
 
-    public static final int BEYOND_ROOM_RECRUITMENT_FIELD_NUMBER = 2030;
+    public static final int BEYOND_ROOM_RECRUITMENT_FIELD_NUMBER = 527;
     /**
-     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
      * @return Whether the beyondRoomRecruitment field is set.
      */
     @java.lang.Override
     public boolean hasBeyondRoomRecruitment() {
-      return contentCase_ == 2030;
+      return contentCase_ == 527;
     }
     /**
-     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
      * @return The beyondRoomRecruitment.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment getBeyondRoomRecruitment() {
-      if (contentCase_ == 2030) {
+      if (contentCase_ == 527) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+     * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitmentOrBuilder getBeyondRoomRecruitmentOrBuilder() {
-      if (contentCase_ == 2030) {
+      if (contentCase_ == 527) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.getDefaultInstance();
     }
 
-    public static final int BEYOND_LEVEL_SHARE_FIELD_NUMBER = 867;
+    public static final int BEYOND_LEVEL_SHARE_FIELD_NUMBER = 1783;
     /**
-     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
      * @return Whether the beyondLevelShare field is set.
      */
     @java.lang.Override
     public boolean hasBeyondLevelShare() {
-      return contentCase_ == 867;
+      return contentCase_ == 1783;
     }
     /**
-     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
      * @return The beyondLevelShare.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare getBeyondLevelShare() {
-      if (contentCase_ == 867) {
+      if (contentCase_ == 1783) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.getDefaultInstance();
     }
     /**
-     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+     * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShareOrBuilder getBeyondLevelShareOrBuilder() {
-      if (contentCase_ == 867) {
+      if (contentCase_ == 1783) {
          return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_;
       }
       return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.getDefaultInstance();
@@ -9516,80 +9516,80 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (uid_ != 0) {
-        output.writeUInt32(1, uid_);
-      }
-      if (time_ != 0) {
-        output.writeUInt32(2, time_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 5, Xuid_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, Xuid_);
+      }
+      if (oIEHJMHHCFB_ != 0L) {
+        output.writeUInt64(2, oIEHJMHHCFB_);
+      }
+      if (mentionCase_ == 5) {
+        output.writeUInt32(
+            5, (int)((java.lang.Integer) mention_));
       }
       if (toUid_ != 0) {
         output.writeUInt32(6, toUid_);
       }
-      if (isRead_ != false) {
-        output.writeBool(7, isRead_);
-      }
-      if (mentionCase_ == 8) {
+      if (mentionCase_ == 7) {
         output.writeBool(
-            8, (boolean)((java.lang.Boolean) mention_));
+            7, (boolean)((java.lang.Boolean) mention_));
       }
-      if (mentionCase_ == 9) {
-        output.writeUInt32(
-            9, (int)((java.lang.Integer) mention_));
+      if (isRead_ != false) {
+        output.writeBool(8, isRead_);
       }
-      if (oIEHJMHHCFB_ != 0L) {
-        output.writeUInt64(10, oIEHJMHHCFB_);
+      if (uid_ != 0) {
+        output.writeUInt32(11, uid_);
       }
       if (platformType_ != 0) {
-        output.writeUInt32(11, platformType_);
+        output.writeUInt32(12, platformType_);
       }
       if (sequence_ != 0) {
-        output.writeUInt32(15, sequence_);
+        output.writeUInt32(14, sequence_);
       }
-      if (contentCase_ == 91) {
-        output.writeMessage(91, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_);
+      if (time_ != 0) {
+        output.writeUInt32(15, time_);
       }
-      if (contentCase_ == 323) {
+      if (contentCase_ == 218) {
+        output.writeMessage(218, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_);
+      }
+      if (contentCase_ == 527) {
+        output.writeMessage(527, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_);
+      }
+      if (contentCase_ == 750) {
+        output.writeMessage(750, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_);
+      }
+      if (contentCase_ == 934) {
+        output.writeMessage(934, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_);
+      }
+      if (contentCase_ == 1250) {
+        output.writeMessage(1250, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_);
+      }
+      if (contentCase_ == 1302) {
+        output.writeMessage(1302, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_);
+      }
+      if (contentCase_ == 1490) {
         output.writeUInt32(
-            323, (int)((java.lang.Integer) content_));
+            1490, (int)((java.lang.Integer) content_));
       }
-      if (contentCase_ == 366) {
-        output.writeMessage(366, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_);
+      if (contentCase_ == 1534) {
+        output.writeMessage(1534, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_);
       }
-      if (contentCase_ == 630) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 630, content_);
+      if (contentCase_ == 1629) {
+        output.writeMessage(1629, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_);
       }
-      if (contentCase_ == 654) {
-        output.writeMessage(654, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_);
+      if (contentCase_ == 1676) {
+        output.writeMessage(1676, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_);
       }
-      if (contentCase_ == 717) {
-        output.writeMessage(717, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_);
+      if (contentCase_ == 1783) {
+        output.writeMessage(1783, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_);
       }
-      if (contentCase_ == 836) {
-        output.writeMessage(836, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_);
+      if (contentCase_ == 1822) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1822, content_);
       }
-      if (contentCase_ == 867) {
-        output.writeMessage(867, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_);
+      if (contentCase_ == 2018) {
+        output.writeMessage(2018, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_);
       }
-      if (contentCase_ == 1242) {
-        output.writeMessage(1242, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_);
-      }
-      if (contentCase_ == 1319) {
-        output.writeMessage(1319, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_);
-      }
-      if (contentCase_ == 1536) {
-        output.writeMessage(1536, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_);
-      }
-      if (contentCase_ == 1538) {
-        output.writeMessage(1538, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_);
-      }
-      if (contentCase_ == 1559) {
-        output.writeMessage(1559, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_);
-      }
-      if (contentCase_ == 2030) {
-        output.writeMessage(2030, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_);
+      if (contentCase_ == 2024) {
+        output.writeMessage(2024, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_);
       }
       if (aLKIPKCAPFL_ != 0) {
         output.writeUInt32(20000, aLKIPKCAPFL_);
@@ -9598,102 +9598,102 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (uid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, uid_);
-      }
-      if (time_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, time_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, Xuid_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, Xuid_);
+      }
+      if (oIEHJMHHCFB_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(2, oIEHJMHHCFB_);
+      }
+      if (mentionCase_ == 5) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(
+              5, (int)((java.lang.Integer) mention_));
       }
       if (toUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, toUid_);
       }
-      if (isRead_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isRead_);
-      }
-      if (mentionCase_ == 8) {
+      if (mentionCase_ == 7) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(
-              8, (boolean)((java.lang.Boolean) mention_));
+              7, (boolean)((java.lang.Boolean) mention_));
       }
-      if (mentionCase_ == 9) {
+      if (isRead_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(
-              9, (int)((java.lang.Integer) mention_));
+          .computeBoolSize(8, isRead_);
       }
-      if (oIEHJMHHCFB_ != 0L) {
+      if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(10, oIEHJMHHCFB_);
+          .computeUInt32Size(11, uid_);
       }
       if (platformType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, platformType_);
+          .computeUInt32Size(12, platformType_);
       }
       if (sequence_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, sequence_);
+          .computeUInt32Size(14, sequence_);
       }
-      if (contentCase_ == 91) {
+      if (time_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(91, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_);
+          .computeUInt32Size(15, time_);
       }
-      if (contentCase_ == 323) {
+      if (contentCase_ == 218) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(218, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_);
+      }
+      if (contentCase_ == 527) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(527, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_);
+      }
+      if (contentCase_ == 750) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(750, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_);
+      }
+      if (contentCase_ == 934) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(934, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_);
+      }
+      if (contentCase_ == 1250) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1250, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_);
+      }
+      if (contentCase_ == 1302) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1302, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_);
+      }
+      if (contentCase_ == 1490) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(
-              323, (int)((java.lang.Integer) content_));
+              1490, (int)((java.lang.Integer) content_));
       }
-      if (contentCase_ == 366) {
+      if (contentCase_ == 1534) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(366, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_);
+          .computeMessageSize(1534, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_);
       }
-      if (contentCase_ == 630) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(630, content_);
-      }
-      if (contentCase_ == 654) {
+      if (contentCase_ == 1629) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(654, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_);
+          .computeMessageSize(1629, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_);
       }
-      if (contentCase_ == 717) {
+      if (contentCase_ == 1676) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(717, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_);
+          .computeMessageSize(1676, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_);
       }
-      if (contentCase_ == 836) {
+      if (contentCase_ == 1783) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(836, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_);
+          .computeMessageSize(1783, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_);
       }
-      if (contentCase_ == 867) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(867, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_);
+      if (contentCase_ == 1822) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1822, content_);
       }
-      if (contentCase_ == 1242) {
+      if (contentCase_ == 2018) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1242, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_);
+          .computeMessageSize(2018, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_);
       }
-      if (contentCase_ == 1319) {
+      if (contentCase_ == 2024) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1319, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_);
-      }
-      if (contentCase_ == 1536) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1536, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_);
-      }
-      if (contentCase_ == 1538) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1538, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_);
-      }
-      if (contentCase_ == 1559) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1559, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_);
-      }
-      if (contentCase_ == 2030) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2030, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_);
+          .computeMessageSize(2024, (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_);
       }
       if (aLKIPKCAPFL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -9743,11 +9743,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           != other.getOIEHJMHHCFB()) return false;
       if (!getMentionCase().equals(other.getMentionCase())) return false;
       switch (mentionCase_) {
-        case 9:
+        case 5:
           if (getMentionedUid()
               != other.getMentionedUid()) return false;
           break;
-        case 8:
+        case 7:
           if (getIsMentionAll()
               != other.getIsMentionAll()) return false;
           break;
@@ -9756,59 +9756,59 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
       if (!getContentCase().equals(other.getContentCase())) return false;
       switch (contentCase_) {
-        case 630:
+        case 1822:
           if (!getText()
               .equals(other.getText())) return false;
           break;
-        case 323:
+        case 1490:
           if (getIcon()
               != other.getIcon()) return false;
           break;
-        case 1538:
+        case 1629:
           if (!getSystemHint()
               .equals(other.getSystemHint())) return false;
           break;
-        case 1242:
+        case 1676:
           if (!getHallInvitation()
               .equals(other.getHallInvitation())) return false;
           break;
-        case 1319:
+        case 2018:
           if (!getBeyondTeamInvitation()
               .equals(other.getBeyondTeamInvitation())) return false;
           break;
-        case 1536:
+        case 2024:
           if (!getBeyondTeamApplication()
               .equals(other.getBeyondTeamApplication())) return false;
           break;
-        case 836:
+        case 1302:
           if (!getBeyondTeamRecruitment()
               .equals(other.getBeyondTeamRecruitment())) return false;
           break;
-        case 717:
+        case 934:
           if (!getBeyondCollectionNewCaptain()
               .equals(other.getBeyondCollectionNewCaptain())) return false;
           break;
-        case 1559:
+        case 218:
           if (!getBeyondRoomInvitation()
               .equals(other.getBeyondRoomInvitation())) return false;
           break;
-        case 91:
+        case 1534:
           if (!getBeyondGachaGift()
               .equals(other.getBeyondGachaGift())) return false;
           break;
-        case 654:
+        case 1250:
           if (!getBeyondCostumeShareCode()
               .equals(other.getBeyondCostumeShareCode())) return false;
           break;
-        case 366:
+        case 750:
           if (!getHallRecruitingInvitation()
               .equals(other.getHallRecruitingInvitation())) return false;
           break;
-        case 2030:
+        case 527:
           if (!getBeyondRoomRecruitment()
               .equals(other.getBeyondRoomRecruitment())) return false;
           break;
-        case 867:
+        case 1783:
           if (!getBeyondLevelShare()
               .equals(other.getBeyondLevelShare())) return false;
           break;
@@ -9847,11 +9847,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getOIEHJMHHCFB());
       switch (mentionCase_) {
-        case 9:
+        case 5:
           hash = (37 * hash) + MENTIONED_UID_FIELD_NUMBER;
           hash = (53 * hash) + getMentionedUid();
           break;
-        case 8:
+        case 7:
           hash = (37 * hash) + IS_MENTION_ALL_FIELD_NUMBER;
           hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
               getIsMentionAll());
@@ -9860,59 +9860,59 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         default:
       }
       switch (contentCase_) {
-        case 630:
+        case 1822:
           hash = (37 * hash) + TEXT_FIELD_NUMBER;
           hash = (53 * hash) + getText().hashCode();
           break;
-        case 323:
+        case 1490:
           hash = (37 * hash) + ICON_FIELD_NUMBER;
           hash = (53 * hash) + getIcon();
           break;
-        case 1538:
+        case 1629:
           hash = (37 * hash) + SYSTEM_HINT_FIELD_NUMBER;
           hash = (53 * hash) + getSystemHint().hashCode();
           break;
-        case 1242:
+        case 1676:
           hash = (37 * hash) + HALL_INVITATION_FIELD_NUMBER;
           hash = (53 * hash) + getHallInvitation().hashCode();
           break;
-        case 1319:
+        case 2018:
           hash = (37 * hash) + BEYOND_TEAM_INVITATION_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondTeamInvitation().hashCode();
           break;
-        case 1536:
+        case 2024:
           hash = (37 * hash) + BEYOND_TEAM_APPLICATION_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondTeamApplication().hashCode();
           break;
-        case 836:
+        case 1302:
           hash = (37 * hash) + BEYOND_TEAM_RECRUITMENT_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondTeamRecruitment().hashCode();
           break;
-        case 717:
+        case 934:
           hash = (37 * hash) + BEYOND_COLLECTION_NEW_CAPTAIN_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondCollectionNewCaptain().hashCode();
           break;
-        case 1559:
+        case 218:
           hash = (37 * hash) + BEYOND_ROOM_INVITATION_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondRoomInvitation().hashCode();
           break;
-        case 91:
+        case 1534:
           hash = (37 * hash) + BEYOND_GACHA_GIFT_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondGachaGift().hashCode();
           break;
-        case 654:
+        case 1250:
           hash = (37 * hash) + BEYOND_COSTUME_SHARE_CODE_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondCostumeShareCode().hashCode();
           break;
-        case 366:
+        case 750:
           hash = (37 * hash) + HALL_RECRUITING_INVITATION_FIELD_NUMBER;
           hash = (53 * hash) + getHallRecruitingInvitation().hashCode();
           break;
-        case 2030:
+        case 527:
           hash = (37 * hash) + BEYOND_ROOM_RECRUITMENT_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondRoomRecruitment().hashCode();
           break;
-        case 867:
+        case 1783:
           hash = (37 * hash) + BEYOND_LEVEL_SHARE_FIELD_NUMBER;
           hash = (53 * hash) + getBeyondLevelShare().hashCode();
           break;
@@ -10167,51 +10167,51 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         result.mention_ = this.mention_;
         result.contentCase_ = contentCase_;
         result.content_ = this.content_;
-        if (contentCase_ == 1538 &&
+        if (contentCase_ == 1629 &&
             systemHintBuilder_ != null) {
           result.content_ = systemHintBuilder_.build();
         }
-        if (contentCase_ == 1242 &&
+        if (contentCase_ == 1676 &&
             hallInvitationBuilder_ != null) {
           result.content_ = hallInvitationBuilder_.build();
         }
-        if (contentCase_ == 1319 &&
+        if (contentCase_ == 2018 &&
             beyondTeamInvitationBuilder_ != null) {
           result.content_ = beyondTeamInvitationBuilder_.build();
         }
-        if (contentCase_ == 1536 &&
+        if (contentCase_ == 2024 &&
             beyondTeamApplicationBuilder_ != null) {
           result.content_ = beyondTeamApplicationBuilder_.build();
         }
-        if (contentCase_ == 836 &&
+        if (contentCase_ == 1302 &&
             beyondTeamRecruitmentBuilder_ != null) {
           result.content_ = beyondTeamRecruitmentBuilder_.build();
         }
-        if (contentCase_ == 717 &&
+        if (contentCase_ == 934 &&
             beyondCollectionNewCaptainBuilder_ != null) {
           result.content_ = beyondCollectionNewCaptainBuilder_.build();
         }
-        if (contentCase_ == 1559 &&
+        if (contentCase_ == 218 &&
             beyondRoomInvitationBuilder_ != null) {
           result.content_ = beyondRoomInvitationBuilder_.build();
         }
-        if (contentCase_ == 91 &&
+        if (contentCase_ == 1534 &&
             beyondGachaGiftBuilder_ != null) {
           result.content_ = beyondGachaGiftBuilder_.build();
         }
-        if (contentCase_ == 654 &&
+        if (contentCase_ == 1250 &&
             beyondCostumeShareCodeBuilder_ != null) {
           result.content_ = beyondCostumeShareCodeBuilder_.build();
         }
-        if (contentCase_ == 366 &&
+        if (contentCase_ == 750 &&
             hallRecruitingInvitationBuilder_ != null) {
           result.content_ = hallRecruitingInvitationBuilder_.build();
         }
-        if (contentCase_ == 2030 &&
+        if (contentCase_ == 527 &&
             beyondRoomRecruitmentBuilder_ != null) {
           result.content_ = beyondRoomRecruitmentBuilder_.build();
         }
-        if (contentCase_ == 867 &&
+        if (contentCase_ == 1783 &&
             beyondLevelShareBuilder_ != null) {
           result.content_ = beyondLevelShareBuilder_.build();
         }
@@ -10273,7 +10273,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (other.getContentCase()) {
           case TEXT: {
-            contentCase_ = 630;
+            contentCase_ = 1822;
             content_ = other.content_;
             onChanged();
             break;
@@ -10358,150 +10358,150 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 8: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 8
-              case 16: {
-                time_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 42: {
+              case 10: {
                 Xuid_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 42
+              } // case 10
+              case 16: {
+                oIEHJMHHCFB_ = input.readUInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 16
+              case 40: {
+                mention_ = input.readUInt32();
+                mentionCase_ = 5;
+                break;
+              } // case 40
               case 48: {
                 toUid_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
-                isRead_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                mention_ = input.readBool();
+                mentionCase_ = 7;
                 break;
               } // case 56
               case 64: {
-                mention_ = input.readBool();
-                mentionCase_ = 8;
+                isRead_ = input.readBool();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 64
-              case 72: {
-                mention_ = input.readUInt32();
-                mentionCase_ = 9;
-                break;
-              } // case 72
-              case 80: {
-                oIEHJMHHCFB_ = input.readUInt64();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 80
               case 88: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 88
+              case 96: {
                 platformType_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 88
-              case 120: {
+              } // case 96
+              case 112: {
                 sequence_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
+              } // case 112
+              case 120: {
+                time_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
               } // case 120
-              case 730: {
-                input.readMessage(
-                    internalGetBeyondGachaGiftFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 91;
-                break;
-              } // case 730
-              case 2584: {
-                content_ = input.readUInt32();
-                contentCase_ = 323;
-                break;
-              } // case 2584
-              case 2930: {
-                input.readMessage(
-                    internalGetHallRecruitingInvitationFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 366;
-                break;
-              } // case 2930
-              case 5042: {
-                contentCase_ = 630;
-                content_ = input.readStringRequireUtf8();
-                break;
-              } // case 5042
-              case 5234: {
-                input.readMessage(
-                    internalGetBeyondCostumeShareCodeFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 654;
-                break;
-              } // case 5234
-              case 5738: {
-                input.readMessage(
-                    internalGetBeyondCollectionNewCaptainFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 717;
-                break;
-              } // case 5738
-              case 6690: {
-                input.readMessage(
-                    internalGetBeyondTeamRecruitmentFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 836;
-                break;
-              } // case 6690
-              case 6938: {
-                input.readMessage(
-                    internalGetBeyondLevelShareFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 867;
-                break;
-              } // case 6938
-              case 9938: {
-                input.readMessage(
-                    internalGetHallInvitationFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 1242;
-                break;
-              } // case 9938
-              case 10554: {
-                input.readMessage(
-                    internalGetBeyondTeamInvitationFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 1319;
-                break;
-              } // case 10554
-              case 12290: {
-                input.readMessage(
-                    internalGetBeyondTeamApplicationFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 1536;
-                break;
-              } // case 12290
-              case 12306: {
-                input.readMessage(
-                    internalGetSystemHintFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                contentCase_ = 1538;
-                break;
-              } // case 12306
-              case 12474: {
+              case 1746: {
                 input.readMessage(
                     internalGetBeyondRoomInvitationFieldBuilder().getBuilder(),
                     extensionRegistry);
-                contentCase_ = 1559;
+                contentCase_ = 218;
                 break;
-              } // case 12474
-              case 16242: {
+              } // case 1746
+              case 4218: {
                 input.readMessage(
                     internalGetBeyondRoomRecruitmentFieldBuilder().getBuilder(),
                     extensionRegistry);
-                contentCase_ = 2030;
+                contentCase_ = 527;
                 break;
-              } // case 16242
+              } // case 4218
+              case 6002: {
+                input.readMessage(
+                    internalGetHallRecruitingInvitationFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 750;
+                break;
+              } // case 6002
+              case 7474: {
+                input.readMessage(
+                    internalGetBeyondCollectionNewCaptainFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 934;
+                break;
+              } // case 7474
+              case 10002: {
+                input.readMessage(
+                    internalGetBeyondCostumeShareCodeFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 1250;
+                break;
+              } // case 10002
+              case 10418: {
+                input.readMessage(
+                    internalGetBeyondTeamRecruitmentFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 1302;
+                break;
+              } // case 10418
+              case 11920: {
+                content_ = input.readUInt32();
+                contentCase_ = 1490;
+                break;
+              } // case 11920
+              case 12274: {
+                input.readMessage(
+                    internalGetBeyondGachaGiftFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 1534;
+                break;
+              } // case 12274
+              case 13034: {
+                input.readMessage(
+                    internalGetSystemHintFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 1629;
+                break;
+              } // case 13034
+              case 13410: {
+                input.readMessage(
+                    internalGetHallInvitationFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 1676;
+                break;
+              } // case 13410
+              case 14266: {
+                input.readMessage(
+                    internalGetBeyondLevelShareFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 1783;
+                break;
+              } // case 14266
+              case 14578: {
+                contentCase_ = 1822;
+                content_ = input.readStringRequireUtf8();
+                break;
+              } // case 14578
+              case 16146: {
+                input.readMessage(
+                    internalGetBeyondTeamInvitationFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 2018;
+                break;
+              } // case 16146
+              case 16194: {
+                input.readMessage(
+                    internalGetBeyondTeamApplicationFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                contentCase_ = 2024;
+                break;
+              } // case 16194
               case 160000: {
                 aLKIPKCAPFL_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
@@ -10556,7 +10556,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private java.lang.Object Xuid_ = "";
       /**
-       * <code>string _xuid = 5;</code>
+       * <code>string _xuid = 1;</code>
        * @return The xuid.
        */
       public java.lang.String getXuid() {
@@ -10572,7 +10572,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string _xuid = 5;</code>
+       * <code>string _xuid = 1;</code>
        * @return The bytes for xuid.
        */
       public com.google.protobuf.ByteString
@@ -10589,7 +10589,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string _xuid = 5;</code>
+       * <code>string _xuid = 1;</code>
        * @param value The xuid to set.
        * @return This builder for chaining.
        */
@@ -10602,7 +10602,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>string _xuid = 5;</code>
+       * <code>string _xuid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearXuid() {
@@ -10612,7 +10612,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>string _xuid = 5;</code>
+       * <code>string _xuid = 1;</code>
        * @param value The bytes for xuid to set.
        * @return This builder for chaining.
        */
@@ -10628,7 +10628,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private boolean isRead_ ;
       /**
-       * <code>bool is_read = 7;</code>
+       * <code>bool is_read = 8;</code>
        * @return The isRead.
        */
       @java.lang.Override
@@ -10636,7 +10636,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return isRead_;
       }
       /**
-       * <code>bool is_read = 7;</code>
+       * <code>bool is_read = 8;</code>
        * @param value The isRead to set.
        * @return This builder for chaining.
        */
@@ -10648,7 +10648,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>bool is_read = 7;</code>
+       * <code>bool is_read = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRead() {
@@ -10660,7 +10660,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int time_ ;
       /**
-       * <code>uint32 time = 2;</code>
+       * <code>uint32 time = 15;</code>
        * @return The time.
        */
       @java.lang.Override
@@ -10668,7 +10668,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return time_;
       }
       /**
-       * <code>uint32 time = 2;</code>
+       * <code>uint32 time = 15;</code>
        * @param value The time to set.
        * @return This builder for chaining.
        */
@@ -10680,7 +10680,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 time = 2;</code>
+       * <code>uint32 time = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTime() {
@@ -10724,7 +10724,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int sequence_ ;
       /**
-       * <code>uint32 sequence = 15;</code>
+       * <code>uint32 sequence = 14;</code>
        * @return The sequence.
        */
       @java.lang.Override
@@ -10732,7 +10732,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return sequence_;
       }
       /**
-       * <code>uint32 sequence = 15;</code>
+       * <code>uint32 sequence = 14;</code>
        * @param value The sequence to set.
        * @return This builder for chaining.
        */
@@ -10744,7 +10744,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 sequence = 15;</code>
+       * <code>uint32 sequence = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSequence() {
@@ -10788,7 +10788,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 1;</code>
+       * <code>uint32 uid = 11;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -10796,7 +10796,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return uid_;
       }
       /**
-       * <code>uint32 uid = 1;</code>
+       * <code>uint32 uid = 11;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -10808,7 +10808,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 uid = 1;</code>
+       * <code>uint32 uid = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -10820,7 +10820,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int platformType_ ;
       /**
-       * <code>uint32 platform_type = 11;</code>
+       * <code>uint32 platform_type = 12;</code>
        * @return The platformType.
        */
       @java.lang.Override
@@ -10828,7 +10828,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return platformType_;
       }
       /**
-       * <code>uint32 platform_type = 11;</code>
+       * <code>uint32 platform_type = 12;</code>
        * @param value The platformType to set.
        * @return This builder for chaining.
        */
@@ -10840,7 +10840,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 platform_type = 11;</code>
+       * <code>uint32 platform_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlatformType() {
@@ -10852,7 +10852,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private long oIEHJMHHCFB_ ;
       /**
-       * <code>uint64 OIEHJMHHCFB = 10;</code>
+       * <code>uint64 OIEHJMHHCFB = 2;</code>
        * @return The oIEHJMHHCFB.
        */
       @java.lang.Override
@@ -10860,7 +10860,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return oIEHJMHHCFB_;
       }
       /**
-       * <code>uint64 OIEHJMHHCFB = 10;</code>
+       * <code>uint64 OIEHJMHHCFB = 2;</code>
        * @param value The oIEHJMHHCFB to set.
        * @return This builder for chaining.
        */
@@ -10872,7 +10872,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint64 OIEHJMHHCFB = 10;</code>
+       * <code>uint64 OIEHJMHHCFB = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOIEHJMHHCFB() {
@@ -10883,40 +10883,40 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
 
       /**
-       * <code>uint32 mentioned_uid = 9;</code>
+       * <code>uint32 mentioned_uid = 5;</code>
        * @return Whether the mentionedUid field is set.
        */
       public boolean hasMentionedUid() {
-        return mentionCase_ == 9;
+        return mentionCase_ == 5;
       }
       /**
-       * <code>uint32 mentioned_uid = 9;</code>
+       * <code>uint32 mentioned_uid = 5;</code>
        * @return The mentionedUid.
        */
       public int getMentionedUid() {
-        if (mentionCase_ == 9) {
+        if (mentionCase_ == 5) {
           return (java.lang.Integer) mention_;
         }
         return 0;
       }
       /**
-       * <code>uint32 mentioned_uid = 9;</code>
+       * <code>uint32 mentioned_uid = 5;</code>
        * @param value The mentionedUid to set.
        * @return This builder for chaining.
        */
       public Builder setMentionedUid(int value) {
 
-        mentionCase_ = 9;
+        mentionCase_ = 5;
         mention_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 mentioned_uid = 9;</code>
+       * <code>uint32 mentioned_uid = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMentionedUid() {
-        if (mentionCase_ == 9) {
+        if (mentionCase_ == 5) {
           mentionCase_ = 0;
           mention_ = null;
           onChanged();
@@ -10925,40 +10925,40 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
 
       /**
-       * <code>bool is_mention_all = 8;</code>
+       * <code>bool is_mention_all = 7;</code>
        * @return Whether the isMentionAll field is set.
        */
       public boolean hasIsMentionAll() {
-        return mentionCase_ == 8;
+        return mentionCase_ == 7;
       }
       /**
-       * <code>bool is_mention_all = 8;</code>
+       * <code>bool is_mention_all = 7;</code>
        * @return The isMentionAll.
        */
       public boolean getIsMentionAll() {
-        if (mentionCase_ == 8) {
+        if (mentionCase_ == 7) {
           return (java.lang.Boolean) mention_;
         }
         return false;
       }
       /**
-       * <code>bool is_mention_all = 8;</code>
+       * <code>bool is_mention_all = 7;</code>
        * @param value The isMentionAll to set.
        * @return This builder for chaining.
        */
       public Builder setIsMentionAll(boolean value) {
 
-        mentionCase_ = 8;
+        mentionCase_ = 7;
         mention_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_mention_all = 8;</code>
+       * <code>bool is_mention_all = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsMentionAll() {
-        if (mentionCase_ == 8) {
+        if (mentionCase_ == 7) {
           mentionCase_ = 0;
           mention_ = null;
           onChanged();
@@ -10967,20 +10967,20 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
 
       /**
-       * <code>string text = 630;</code>
+       * <code>string text = 1822;</code>
        * @return Whether the text field is set.
        */
       @java.lang.Override
       public boolean hasText() {
-        return contentCase_ == 630;
+        return contentCase_ == 1822;
       }
       /**
-       * <code>string text = 630;</code>
+       * <code>string text = 1822;</code>
        * @return The text.
        */
       @java.lang.Override
       public java.lang.String getText() {
-        if (contentCase_ != 630) {
+        if (contentCase_ != 1822) {
           return "";
         }
         java.lang.Object ref = content_;
@@ -10995,13 +10995,13 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string text = 630;</code>
+       * <code>string text = 1822;</code>
        * @return The bytes for text.
        */
       @java.lang.Override
       public com.google.protobuf.ByteString
           getTextBytes() {
-        if (contentCase_ != 630) {
+        if (contentCase_ != 1822) {
           return com.google.protobuf.ByteString.copyFromUtf8(        "");
         }
         java.lang.Object ref = content_;
@@ -11016,24 +11016,24 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>string text = 630;</code>
+       * <code>string text = 1822;</code>
        * @param value The text to set.
        * @return This builder for chaining.
        */
       public Builder setText(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        contentCase_ = 630;
+        contentCase_ = 1822;
         content_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>string text = 630;</code>
+       * <code>string text = 1822;</code>
        * @return This builder for chaining.
        */
       public Builder clearText() {
-        if (contentCase_ == 630) {
+        if (contentCase_ == 1822) {
           contentCase_ = 0;
           content_ = null;
           onChanged();
@@ -11041,7 +11041,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>string text = 630;</code>
+       * <code>string text = 1822;</code>
        * @param value The bytes for text to set.
        * @return This builder for chaining.
        */
@@ -11049,47 +11049,47 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        contentCase_ = 630;
+        contentCase_ = 1822;
         content_ = value;
         onChanged();
         return this;
       }
 
       /**
-       * <code>uint32 icon = 323;</code>
+       * <code>uint32 icon = 1490;</code>
        * @return Whether the icon field is set.
        */
       public boolean hasIcon() {
-        return contentCase_ == 323;
+        return contentCase_ == 1490;
       }
       /**
-       * <code>uint32 icon = 323;</code>
+       * <code>uint32 icon = 1490;</code>
        * @return The icon.
        */
       public int getIcon() {
-        if (contentCase_ == 323) {
+        if (contentCase_ == 1490) {
           return (java.lang.Integer) content_;
         }
         return 0;
       }
       /**
-       * <code>uint32 icon = 323;</code>
+       * <code>uint32 icon = 1490;</code>
        * @param value The icon to set.
        * @return This builder for chaining.
        */
       public Builder setIcon(int value) {
 
-        contentCase_ = 323;
+        contentCase_ = 1490;
         content_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 icon = 323;</code>
+       * <code>uint32 icon = 1490;</code>
        * @return This builder for chaining.
        */
       public Builder clearIcon() {
-        if (contentCase_ == 323) {
+        if (contentCase_ == 1490) {
           contentCase_ = 0;
           content_ = null;
           onChanged();
@@ -11100,33 +11100,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHintOrBuilder> systemHintBuilder_;
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        * @return Whether the systemHint field is set.
        */
       @java.lang.Override
       public boolean hasSystemHint() {
-        return contentCase_ == 1538;
+        return contentCase_ == 1629;
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        * @return The systemHint.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint getSystemHint() {
         if (systemHintBuilder_ == null) {
-          if (contentCase_ == 1538) {
+          if (contentCase_ == 1629) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.getDefaultInstance();
         } else {
-          if (contentCase_ == 1538) {
+          if (contentCase_ == 1629) {
             return systemHintBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        */
       public Builder setSystemHint(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint value) {
         if (systemHintBuilder_ == null) {
@@ -11136,11 +11136,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           systemHintBuilder_.setMessage(value);
         }
-        contentCase_ = 1538;
+        contentCase_ = 1629;
         return this;
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        */
       public Builder setSystemHint(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.Builder builderForValue) {
@@ -11150,15 +11150,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           systemHintBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 1538;
+        contentCase_ = 1629;
         return this;
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        */
       public Builder mergeSystemHint(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint value) {
         if (systemHintBuilder_ == null) {
-          if (contentCase_ == 1538 &&
+          if (contentCase_ == 1629 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_)
                 .mergeFrom(value).buildPartial();
@@ -11167,27 +11167,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 1538) {
+          if (contentCase_ == 1629) {
             systemHintBuilder_.mergeFrom(value);
           } else {
             systemHintBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 1538;
+        contentCase_ = 1629;
         return this;
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        */
       public Builder clearSystemHint() {
         if (systemHintBuilder_ == null) {
-          if (contentCase_ == 1538) {
+          if (contentCase_ == 1629) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 1538) {
+          if (contentCase_ == 1629) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -11196,33 +11196,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.Builder getSystemHintBuilder() {
         return internalGetSystemHintFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHintOrBuilder getSystemHintOrBuilder() {
-        if ((contentCase_ == 1538) && (systemHintBuilder_ != null)) {
+        if ((contentCase_ == 1629) && (systemHintBuilder_ != null)) {
           return systemHintBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 1538) {
+          if (contentCase_ == 1629) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo.SystemHint system_hint = 1538;</code>
+       * <code>.ChatInfo.SystemHint system_hint = 1629;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHintOrBuilder> 
           internalGetSystemHintFieldBuilder() {
         if (systemHintBuilder_ == null) {
-          if (!(contentCase_ == 1538)) {
+          if (!(contentCase_ == 1629)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint.getDefaultInstance();
           }
           systemHintBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -11232,7 +11232,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 1538;
+        contentCase_ = 1629;
         onChanged();
         return systemHintBuilder_;
       }
@@ -11240,33 +11240,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitationOrBuilder> hallInvitationBuilder_;
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        * @return Whether the hallInvitation field is set.
        */
       @java.lang.Override
       public boolean hasHallInvitation() {
-        return contentCase_ == 1242;
+        return contentCase_ == 1676;
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        * @return The hallInvitation.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation getHallInvitation() {
         if (hallInvitationBuilder_ == null) {
-          if (contentCase_ == 1242) {
+          if (contentCase_ == 1676) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.getDefaultInstance();
         } else {
-          if (contentCase_ == 1242) {
+          if (contentCase_ == 1676) {
             return hallInvitationBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        */
       public Builder setHallInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation value) {
         if (hallInvitationBuilder_ == null) {
@@ -11276,11 +11276,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           hallInvitationBuilder_.setMessage(value);
         }
-        contentCase_ = 1242;
+        contentCase_ = 1676;
         return this;
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        */
       public Builder setHallInvitation(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.Builder builderForValue) {
@@ -11290,15 +11290,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           hallInvitationBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 1242;
+        contentCase_ = 1676;
         return this;
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        */
       public Builder mergeHallInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation value) {
         if (hallInvitationBuilder_ == null) {
-          if (contentCase_ == 1242 &&
+          if (contentCase_ == 1676 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_)
                 .mergeFrom(value).buildPartial();
@@ -11307,27 +11307,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 1242) {
+          if (contentCase_ == 1676) {
             hallInvitationBuilder_.mergeFrom(value);
           } else {
             hallInvitationBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 1242;
+        contentCase_ = 1676;
         return this;
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        */
       public Builder clearHallInvitation() {
         if (hallInvitationBuilder_ == null) {
-          if (contentCase_ == 1242) {
+          if (contentCase_ == 1676) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 1242) {
+          if (contentCase_ == 1676) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -11336,33 +11336,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.Builder getHallInvitationBuilder() {
         return internalGetHallInvitationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitationOrBuilder getHallInvitationOrBuilder() {
-        if ((contentCase_ == 1242) && (hallInvitationBuilder_ != null)) {
+        if ((contentCase_ == 1676) && (hallInvitationBuilder_ != null)) {
           return hallInvitationBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 1242) {
+          if (contentCase_ == 1676) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._HallInvitation hall_invitation = 1242;</code>
+       * <code>.ChatInfo._HallInvitation hall_invitation = 1676;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitationOrBuilder> 
           internalGetHallInvitationFieldBuilder() {
         if (hallInvitationBuilder_ == null) {
-          if (!(contentCase_ == 1242)) {
+          if (!(contentCase_ == 1676)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallInvitation.getDefaultInstance();
           }
           hallInvitationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -11372,7 +11372,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 1242;
+        contentCase_ = 1676;
         onChanged();
         return hallInvitationBuilder_;
       }
@@ -11380,33 +11380,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitationOrBuilder> beyondTeamInvitationBuilder_;
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        * @return Whether the beyondTeamInvitation field is set.
        */
       @java.lang.Override
       public boolean hasBeyondTeamInvitation() {
-        return contentCase_ == 1319;
+        return contentCase_ == 2018;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        * @return The beyondTeamInvitation.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation getBeyondTeamInvitation() {
         if (beyondTeamInvitationBuilder_ == null) {
-          if (contentCase_ == 1319) {
+          if (contentCase_ == 2018) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.getDefaultInstance();
         } else {
-          if (contentCase_ == 1319) {
+          if (contentCase_ == 2018) {
             return beyondTeamInvitationBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        */
       public Builder setBeyondTeamInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation value) {
         if (beyondTeamInvitationBuilder_ == null) {
@@ -11416,11 +11416,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondTeamInvitationBuilder_.setMessage(value);
         }
-        contentCase_ = 1319;
+        contentCase_ = 2018;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        */
       public Builder setBeyondTeamInvitation(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.Builder builderForValue) {
@@ -11430,15 +11430,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondTeamInvitationBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 1319;
+        contentCase_ = 2018;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        */
       public Builder mergeBeyondTeamInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation value) {
         if (beyondTeamInvitationBuilder_ == null) {
-          if (contentCase_ == 1319 &&
+          if (contentCase_ == 2018 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_)
                 .mergeFrom(value).buildPartial();
@@ -11447,27 +11447,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 1319) {
+          if (contentCase_ == 2018) {
             beyondTeamInvitationBuilder_.mergeFrom(value);
           } else {
             beyondTeamInvitationBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 1319;
+        contentCase_ = 2018;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        */
       public Builder clearBeyondTeamInvitation() {
         if (beyondTeamInvitationBuilder_ == null) {
-          if (contentCase_ == 1319) {
+          if (contentCase_ == 2018) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 1319) {
+          if (contentCase_ == 2018) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -11476,33 +11476,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.Builder getBeyondTeamInvitationBuilder() {
         return internalGetBeyondTeamInvitationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitationOrBuilder getBeyondTeamInvitationOrBuilder() {
-        if ((contentCase_ == 1319) && (beyondTeamInvitationBuilder_ != null)) {
+        if ((contentCase_ == 2018) && (beyondTeamInvitationBuilder_ != null)) {
           return beyondTeamInvitationBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 1319) {
+          if (contentCase_ == 2018) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 1319;</code>
+       * <code>.ChatInfo._BeyondTeamInvitation beyond_team_invitation = 2018;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitationOrBuilder> 
           internalGetBeyondTeamInvitationFieldBuilder() {
         if (beyondTeamInvitationBuilder_ == null) {
-          if (!(contentCase_ == 1319)) {
+          if (!(contentCase_ == 2018)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamInvitation.getDefaultInstance();
           }
           beyondTeamInvitationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -11512,7 +11512,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 1319;
+        contentCase_ = 2018;
         onChanged();
         return beyondTeamInvitationBuilder_;
       }
@@ -11520,33 +11520,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplicationOrBuilder> beyondTeamApplicationBuilder_;
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        * @return Whether the beyondTeamApplication field is set.
        */
       @java.lang.Override
       public boolean hasBeyondTeamApplication() {
-        return contentCase_ == 1536;
+        return contentCase_ == 2024;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        * @return The beyondTeamApplication.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication getBeyondTeamApplication() {
         if (beyondTeamApplicationBuilder_ == null) {
-          if (contentCase_ == 1536) {
+          if (contentCase_ == 2024) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.getDefaultInstance();
         } else {
-          if (contentCase_ == 1536) {
+          if (contentCase_ == 2024) {
             return beyondTeamApplicationBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        */
       public Builder setBeyondTeamApplication(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication value) {
         if (beyondTeamApplicationBuilder_ == null) {
@@ -11556,11 +11556,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondTeamApplicationBuilder_.setMessage(value);
         }
-        contentCase_ = 1536;
+        contentCase_ = 2024;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        */
       public Builder setBeyondTeamApplication(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.Builder builderForValue) {
@@ -11570,15 +11570,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondTeamApplicationBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 1536;
+        contentCase_ = 2024;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        */
       public Builder mergeBeyondTeamApplication(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication value) {
         if (beyondTeamApplicationBuilder_ == null) {
-          if (contentCase_ == 1536 &&
+          if (contentCase_ == 2024 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_)
                 .mergeFrom(value).buildPartial();
@@ -11587,27 +11587,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 1536) {
+          if (contentCase_ == 2024) {
             beyondTeamApplicationBuilder_.mergeFrom(value);
           } else {
             beyondTeamApplicationBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 1536;
+        contentCase_ = 2024;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        */
       public Builder clearBeyondTeamApplication() {
         if (beyondTeamApplicationBuilder_ == null) {
-          if (contentCase_ == 1536) {
+          if (contentCase_ == 2024) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 1536) {
+          if (contentCase_ == 2024) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -11616,33 +11616,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.Builder getBeyondTeamApplicationBuilder() {
         return internalGetBeyondTeamApplicationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplicationOrBuilder getBeyondTeamApplicationOrBuilder() {
-        if ((contentCase_ == 1536) && (beyondTeamApplicationBuilder_ != null)) {
+        if ((contentCase_ == 2024) && (beyondTeamApplicationBuilder_ != null)) {
           return beyondTeamApplicationBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 1536) {
+          if (contentCase_ == 2024) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 1536;</code>
+       * <code>.ChatInfo._BeyondTeamApplication beyond_team_application = 2024;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplicationOrBuilder> 
           internalGetBeyondTeamApplicationFieldBuilder() {
         if (beyondTeamApplicationBuilder_ == null) {
-          if (!(contentCase_ == 1536)) {
+          if (!(contentCase_ == 2024)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamApplication.getDefaultInstance();
           }
           beyondTeamApplicationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -11652,7 +11652,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 1536;
+        contentCase_ = 2024;
         onChanged();
         return beyondTeamApplicationBuilder_;
       }
@@ -11660,33 +11660,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitmentOrBuilder> beyondTeamRecruitmentBuilder_;
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        * @return Whether the beyondTeamRecruitment field is set.
        */
       @java.lang.Override
       public boolean hasBeyondTeamRecruitment() {
-        return contentCase_ == 836;
+        return contentCase_ == 1302;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        * @return The beyondTeamRecruitment.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment getBeyondTeamRecruitment() {
         if (beyondTeamRecruitmentBuilder_ == null) {
-          if (contentCase_ == 836) {
+          if (contentCase_ == 1302) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.getDefaultInstance();
         } else {
-          if (contentCase_ == 836) {
+          if (contentCase_ == 1302) {
             return beyondTeamRecruitmentBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        */
       public Builder setBeyondTeamRecruitment(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment value) {
         if (beyondTeamRecruitmentBuilder_ == null) {
@@ -11696,11 +11696,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondTeamRecruitmentBuilder_.setMessage(value);
         }
-        contentCase_ = 836;
+        contentCase_ = 1302;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        */
       public Builder setBeyondTeamRecruitment(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.Builder builderForValue) {
@@ -11710,15 +11710,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondTeamRecruitmentBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 836;
+        contentCase_ = 1302;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        */
       public Builder mergeBeyondTeamRecruitment(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment value) {
         if (beyondTeamRecruitmentBuilder_ == null) {
-          if (contentCase_ == 836 &&
+          if (contentCase_ == 1302 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_)
                 .mergeFrom(value).buildPartial();
@@ -11727,27 +11727,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 836) {
+          if (contentCase_ == 1302) {
             beyondTeamRecruitmentBuilder_.mergeFrom(value);
           } else {
             beyondTeamRecruitmentBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 836;
+        contentCase_ = 1302;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        */
       public Builder clearBeyondTeamRecruitment() {
         if (beyondTeamRecruitmentBuilder_ == null) {
-          if (contentCase_ == 836) {
+          if (contentCase_ == 1302) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 836) {
+          if (contentCase_ == 1302) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -11756,33 +11756,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.Builder getBeyondTeamRecruitmentBuilder() {
         return internalGetBeyondTeamRecruitmentFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitmentOrBuilder getBeyondTeamRecruitmentOrBuilder() {
-        if ((contentCase_ == 836) && (beyondTeamRecruitmentBuilder_ != null)) {
+        if ((contentCase_ == 1302) && (beyondTeamRecruitmentBuilder_ != null)) {
           return beyondTeamRecruitmentBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 836) {
+          if (contentCase_ == 1302) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 836;</code>
+       * <code>.ChatInfo._BeyondTeamRecruitment beyond_team_recruitment = 1302;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitmentOrBuilder> 
           internalGetBeyondTeamRecruitmentFieldBuilder() {
         if (beyondTeamRecruitmentBuilder_ == null) {
-          if (!(contentCase_ == 836)) {
+          if (!(contentCase_ == 1302)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondTeamRecruitment.getDefaultInstance();
           }
           beyondTeamRecruitmentBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -11792,7 +11792,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 836;
+        contentCase_ = 1302;
         onChanged();
         return beyondTeamRecruitmentBuilder_;
       }
@@ -11800,33 +11800,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptainOrBuilder> beyondCollectionNewCaptainBuilder_;
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        * @return Whether the beyondCollectionNewCaptain field is set.
        */
       @java.lang.Override
       public boolean hasBeyondCollectionNewCaptain() {
-        return contentCase_ == 717;
+        return contentCase_ == 934;
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        * @return The beyondCollectionNewCaptain.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain getBeyondCollectionNewCaptain() {
         if (beyondCollectionNewCaptainBuilder_ == null) {
-          if (contentCase_ == 717) {
+          if (contentCase_ == 934) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.getDefaultInstance();
         } else {
-          if (contentCase_ == 717) {
+          if (contentCase_ == 934) {
             return beyondCollectionNewCaptainBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        */
       public Builder setBeyondCollectionNewCaptain(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain value) {
         if (beyondCollectionNewCaptainBuilder_ == null) {
@@ -11836,11 +11836,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondCollectionNewCaptainBuilder_.setMessage(value);
         }
-        contentCase_ = 717;
+        contentCase_ = 934;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        */
       public Builder setBeyondCollectionNewCaptain(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.Builder builderForValue) {
@@ -11850,15 +11850,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondCollectionNewCaptainBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 717;
+        contentCase_ = 934;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        */
       public Builder mergeBeyondCollectionNewCaptain(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain value) {
         if (beyondCollectionNewCaptainBuilder_ == null) {
-          if (contentCase_ == 717 &&
+          if (contentCase_ == 934 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_)
                 .mergeFrom(value).buildPartial();
@@ -11867,27 +11867,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 717) {
+          if (contentCase_ == 934) {
             beyondCollectionNewCaptainBuilder_.mergeFrom(value);
           } else {
             beyondCollectionNewCaptainBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 717;
+        contentCase_ = 934;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        */
       public Builder clearBeyondCollectionNewCaptain() {
         if (beyondCollectionNewCaptainBuilder_ == null) {
-          if (contentCase_ == 717) {
+          if (contentCase_ == 934) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 717) {
+          if (contentCase_ == 934) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -11896,33 +11896,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.Builder getBeyondCollectionNewCaptainBuilder() {
         return internalGetBeyondCollectionNewCaptainFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptainOrBuilder getBeyondCollectionNewCaptainOrBuilder() {
-        if ((contentCase_ == 717) && (beyondCollectionNewCaptainBuilder_ != null)) {
+        if ((contentCase_ == 934) && (beyondCollectionNewCaptainBuilder_ != null)) {
           return beyondCollectionNewCaptainBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 717) {
+          if (contentCase_ == 934) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 717;</code>
+       * <code>.ChatInfo._BeyondCollectionNewCaptain beyond_collection_new_captain = 934;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptainOrBuilder> 
           internalGetBeyondCollectionNewCaptainFieldBuilder() {
         if (beyondCollectionNewCaptainBuilder_ == null) {
-          if (!(contentCase_ == 717)) {
+          if (!(contentCase_ == 934)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCollectionNewCaptain.getDefaultInstance();
           }
           beyondCollectionNewCaptainBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -11932,7 +11932,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 717;
+        contentCase_ = 934;
         onChanged();
         return beyondCollectionNewCaptainBuilder_;
       }
@@ -11940,33 +11940,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitationOrBuilder> beyondRoomInvitationBuilder_;
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        * @return Whether the beyondRoomInvitation field is set.
        */
       @java.lang.Override
       public boolean hasBeyondRoomInvitation() {
-        return contentCase_ == 1559;
+        return contentCase_ == 218;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        * @return The beyondRoomInvitation.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation getBeyondRoomInvitation() {
         if (beyondRoomInvitationBuilder_ == null) {
-          if (contentCase_ == 1559) {
+          if (contentCase_ == 218) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.getDefaultInstance();
         } else {
-          if (contentCase_ == 1559) {
+          if (contentCase_ == 218) {
             return beyondRoomInvitationBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        */
       public Builder setBeyondRoomInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation value) {
         if (beyondRoomInvitationBuilder_ == null) {
@@ -11976,11 +11976,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondRoomInvitationBuilder_.setMessage(value);
         }
-        contentCase_ = 1559;
+        contentCase_ = 218;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        */
       public Builder setBeyondRoomInvitation(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.Builder builderForValue) {
@@ -11990,15 +11990,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondRoomInvitationBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 1559;
+        contentCase_ = 218;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        */
       public Builder mergeBeyondRoomInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation value) {
         if (beyondRoomInvitationBuilder_ == null) {
-          if (contentCase_ == 1559 &&
+          if (contentCase_ == 218 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_)
                 .mergeFrom(value).buildPartial();
@@ -12007,27 +12007,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 1559) {
+          if (contentCase_ == 218) {
             beyondRoomInvitationBuilder_.mergeFrom(value);
           } else {
             beyondRoomInvitationBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 1559;
+        contentCase_ = 218;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        */
       public Builder clearBeyondRoomInvitation() {
         if (beyondRoomInvitationBuilder_ == null) {
-          if (contentCase_ == 1559) {
+          if (contentCase_ == 218) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 1559) {
+          if (contentCase_ == 218) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -12036,33 +12036,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.Builder getBeyondRoomInvitationBuilder() {
         return internalGetBeyondRoomInvitationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitationOrBuilder getBeyondRoomInvitationOrBuilder() {
-        if ((contentCase_ == 1559) && (beyondRoomInvitationBuilder_ != null)) {
+        if ((contentCase_ == 218) && (beyondRoomInvitationBuilder_ != null)) {
           return beyondRoomInvitationBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 1559) {
+          if (contentCase_ == 218) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 1559;</code>
+       * <code>.ChatInfo._BeyondRoomInvitation beyond_room_invitation = 218;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitationOrBuilder> 
           internalGetBeyondRoomInvitationFieldBuilder() {
         if (beyondRoomInvitationBuilder_ == null) {
-          if (!(contentCase_ == 1559)) {
+          if (!(contentCase_ == 218)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomInvitation.getDefaultInstance();
           }
           beyondRoomInvitationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -12072,7 +12072,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 1559;
+        contentCase_ = 218;
         onChanged();
         return beyondRoomInvitationBuilder_;
       }
@@ -12080,33 +12080,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGiftOrBuilder> beyondGachaGiftBuilder_;
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        * @return Whether the beyondGachaGift field is set.
        */
       @java.lang.Override
       public boolean hasBeyondGachaGift() {
-        return contentCase_ == 91;
+        return contentCase_ == 1534;
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        * @return The beyondGachaGift.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift getBeyondGachaGift() {
         if (beyondGachaGiftBuilder_ == null) {
-          if (contentCase_ == 91) {
+          if (contentCase_ == 1534) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.getDefaultInstance();
         } else {
-          if (contentCase_ == 91) {
+          if (contentCase_ == 1534) {
             return beyondGachaGiftBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        */
       public Builder setBeyondGachaGift(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift value) {
         if (beyondGachaGiftBuilder_ == null) {
@@ -12116,11 +12116,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondGachaGiftBuilder_.setMessage(value);
         }
-        contentCase_ = 91;
+        contentCase_ = 1534;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        */
       public Builder setBeyondGachaGift(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.Builder builderForValue) {
@@ -12130,15 +12130,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondGachaGiftBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 91;
+        contentCase_ = 1534;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        */
       public Builder mergeBeyondGachaGift(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift value) {
         if (beyondGachaGiftBuilder_ == null) {
-          if (contentCase_ == 91 &&
+          if (contentCase_ == 1534 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_)
                 .mergeFrom(value).buildPartial();
@@ -12147,27 +12147,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 91) {
+          if (contentCase_ == 1534) {
             beyondGachaGiftBuilder_.mergeFrom(value);
           } else {
             beyondGachaGiftBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 91;
+        contentCase_ = 1534;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        */
       public Builder clearBeyondGachaGift() {
         if (beyondGachaGiftBuilder_ == null) {
-          if (contentCase_ == 91) {
+          if (contentCase_ == 1534) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 91) {
+          if (contentCase_ == 1534) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -12176,33 +12176,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.Builder getBeyondGachaGiftBuilder() {
         return internalGetBeyondGachaGiftFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGiftOrBuilder getBeyondGachaGiftOrBuilder() {
-        if ((contentCase_ == 91) && (beyondGachaGiftBuilder_ != null)) {
+        if ((contentCase_ == 1534) && (beyondGachaGiftBuilder_ != null)) {
           return beyondGachaGiftBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 91) {
+          if (contentCase_ == 1534) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 91;</code>
+       * <code>.ChatInfo._BeyondGachaGift beyond_gacha_gift = 1534;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGiftOrBuilder> 
           internalGetBeyondGachaGiftFieldBuilder() {
         if (beyondGachaGiftBuilder_ == null) {
-          if (!(contentCase_ == 91)) {
+          if (!(contentCase_ == 1534)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondGachaGift.getDefaultInstance();
           }
           beyondGachaGiftBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -12212,7 +12212,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 91;
+        contentCase_ = 1534;
         onChanged();
         return beyondGachaGiftBuilder_;
       }
@@ -12220,33 +12220,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCodeOrBuilder> beyondCostumeShareCodeBuilder_;
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        * @return Whether the beyondCostumeShareCode field is set.
        */
       @java.lang.Override
       public boolean hasBeyondCostumeShareCode() {
-        return contentCase_ == 654;
+        return contentCase_ == 1250;
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        * @return The beyondCostumeShareCode.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode getBeyondCostumeShareCode() {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (contentCase_ == 654) {
+          if (contentCase_ == 1250) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.getDefaultInstance();
         } else {
-          if (contentCase_ == 654) {
+          if (contentCase_ == 1250) {
             return beyondCostumeShareCodeBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        */
       public Builder setBeyondCostumeShareCode(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode value) {
         if (beyondCostumeShareCodeBuilder_ == null) {
@@ -12256,11 +12256,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondCostumeShareCodeBuilder_.setMessage(value);
         }
-        contentCase_ = 654;
+        contentCase_ = 1250;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        */
       public Builder setBeyondCostumeShareCode(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.Builder builderForValue) {
@@ -12270,15 +12270,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondCostumeShareCodeBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 654;
+        contentCase_ = 1250;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        */
       public Builder mergeBeyondCostumeShareCode(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode value) {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (contentCase_ == 654 &&
+          if (contentCase_ == 1250 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_)
                 .mergeFrom(value).buildPartial();
@@ -12287,27 +12287,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 654) {
+          if (contentCase_ == 1250) {
             beyondCostumeShareCodeBuilder_.mergeFrom(value);
           } else {
             beyondCostumeShareCodeBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 654;
+        contentCase_ = 1250;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        */
       public Builder clearBeyondCostumeShareCode() {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (contentCase_ == 654) {
+          if (contentCase_ == 1250) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 654) {
+          if (contentCase_ == 1250) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -12316,33 +12316,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.Builder getBeyondCostumeShareCodeBuilder() {
         return internalGetBeyondCostumeShareCodeFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCodeOrBuilder getBeyondCostumeShareCodeOrBuilder() {
-        if ((contentCase_ == 654) && (beyondCostumeShareCodeBuilder_ != null)) {
+        if ((contentCase_ == 1250) && (beyondCostumeShareCodeBuilder_ != null)) {
           return beyondCostumeShareCodeBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 654) {
+          if (contentCase_ == 1250) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 654;</code>
+       * <code>.ChatInfo._BeyondCostumeShareCode beyond_costume_share_code = 1250;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCodeOrBuilder> 
           internalGetBeyondCostumeShareCodeFieldBuilder() {
         if (beyondCostumeShareCodeBuilder_ == null) {
-          if (!(contentCase_ == 654)) {
+          if (!(contentCase_ == 1250)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondCostumeShareCode.getDefaultInstance();
           }
           beyondCostumeShareCodeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -12352,7 +12352,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 654;
+        contentCase_ = 1250;
         onChanged();
         return beyondCostumeShareCodeBuilder_;
       }
@@ -12360,33 +12360,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitationOrBuilder> hallRecruitingInvitationBuilder_;
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        * @return Whether the hallRecruitingInvitation field is set.
        */
       @java.lang.Override
       public boolean hasHallRecruitingInvitation() {
-        return contentCase_ == 366;
+        return contentCase_ == 750;
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        * @return The hallRecruitingInvitation.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation getHallRecruitingInvitation() {
         if (hallRecruitingInvitationBuilder_ == null) {
-          if (contentCase_ == 366) {
+          if (contentCase_ == 750) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.getDefaultInstance();
         } else {
-          if (contentCase_ == 366) {
+          if (contentCase_ == 750) {
             return hallRecruitingInvitationBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        */
       public Builder setHallRecruitingInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation value) {
         if (hallRecruitingInvitationBuilder_ == null) {
@@ -12396,11 +12396,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           hallRecruitingInvitationBuilder_.setMessage(value);
         }
-        contentCase_ = 366;
+        contentCase_ = 750;
         return this;
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        */
       public Builder setHallRecruitingInvitation(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.Builder builderForValue) {
@@ -12410,15 +12410,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           hallRecruitingInvitationBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 366;
+        contentCase_ = 750;
         return this;
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        */
       public Builder mergeHallRecruitingInvitation(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation value) {
         if (hallRecruitingInvitationBuilder_ == null) {
-          if (contentCase_ == 366 &&
+          if (contentCase_ == 750 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_)
                 .mergeFrom(value).buildPartial();
@@ -12427,27 +12427,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 366) {
+          if (contentCase_ == 750) {
             hallRecruitingInvitationBuilder_.mergeFrom(value);
           } else {
             hallRecruitingInvitationBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 366;
+        contentCase_ = 750;
         return this;
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        */
       public Builder clearHallRecruitingInvitation() {
         if (hallRecruitingInvitationBuilder_ == null) {
-          if (contentCase_ == 366) {
+          if (contentCase_ == 750) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 366) {
+          if (contentCase_ == 750) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -12456,33 +12456,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.Builder getHallRecruitingInvitationBuilder() {
         return internalGetHallRecruitingInvitationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitationOrBuilder getHallRecruitingInvitationOrBuilder() {
-        if ((contentCase_ == 366) && (hallRecruitingInvitationBuilder_ != null)) {
+        if ((contentCase_ == 750) && (hallRecruitingInvitationBuilder_ != null)) {
           return hallRecruitingInvitationBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 366) {
+          if (contentCase_ == 750) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 366;</code>
+       * <code>.ChatInfo._HallRecruitingInvitation hall_recruiting_invitation = 750;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitationOrBuilder> 
           internalGetHallRecruitingInvitationFieldBuilder() {
         if (hallRecruitingInvitationBuilder_ == null) {
-          if (!(contentCase_ == 366)) {
+          if (!(contentCase_ == 750)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._HallRecruitingInvitation.getDefaultInstance();
           }
           hallRecruitingInvitationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -12492,7 +12492,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 366;
+        contentCase_ = 750;
         onChanged();
         return hallRecruitingInvitationBuilder_;
       }
@@ -12500,33 +12500,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitmentOrBuilder> beyondRoomRecruitmentBuilder_;
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        * @return Whether the beyondRoomRecruitment field is set.
        */
       @java.lang.Override
       public boolean hasBeyondRoomRecruitment() {
-        return contentCase_ == 2030;
+        return contentCase_ == 527;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        * @return The beyondRoomRecruitment.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment getBeyondRoomRecruitment() {
         if (beyondRoomRecruitmentBuilder_ == null) {
-          if (contentCase_ == 2030) {
+          if (contentCase_ == 527) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.getDefaultInstance();
         } else {
-          if (contentCase_ == 2030) {
+          if (contentCase_ == 527) {
             return beyondRoomRecruitmentBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        */
       public Builder setBeyondRoomRecruitment(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment value) {
         if (beyondRoomRecruitmentBuilder_ == null) {
@@ -12536,11 +12536,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondRoomRecruitmentBuilder_.setMessage(value);
         }
-        contentCase_ = 2030;
+        contentCase_ = 527;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        */
       public Builder setBeyondRoomRecruitment(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.Builder builderForValue) {
@@ -12550,15 +12550,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondRoomRecruitmentBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 2030;
+        contentCase_ = 527;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        */
       public Builder mergeBeyondRoomRecruitment(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment value) {
         if (beyondRoomRecruitmentBuilder_ == null) {
-          if (contentCase_ == 2030 &&
+          if (contentCase_ == 527 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_)
                 .mergeFrom(value).buildPartial();
@@ -12567,27 +12567,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 2030) {
+          if (contentCase_ == 527) {
             beyondRoomRecruitmentBuilder_.mergeFrom(value);
           } else {
             beyondRoomRecruitmentBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 2030;
+        contentCase_ = 527;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        */
       public Builder clearBeyondRoomRecruitment() {
         if (beyondRoomRecruitmentBuilder_ == null) {
-          if (contentCase_ == 2030) {
+          if (contentCase_ == 527) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 2030) {
+          if (contentCase_ == 527) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -12596,33 +12596,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.Builder getBeyondRoomRecruitmentBuilder() {
         return internalGetBeyondRoomRecruitmentFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitmentOrBuilder getBeyondRoomRecruitmentOrBuilder() {
-        if ((contentCase_ == 2030) && (beyondRoomRecruitmentBuilder_ != null)) {
+        if ((contentCase_ == 527) && (beyondRoomRecruitmentBuilder_ != null)) {
           return beyondRoomRecruitmentBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 2030) {
+          if (contentCase_ == 527) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 2030;</code>
+       * <code>.ChatInfo._BeyondRoomRecruitment beyond_room_recruitment = 527;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitmentOrBuilder> 
           internalGetBeyondRoomRecruitmentFieldBuilder() {
         if (beyondRoomRecruitmentBuilder_ == null) {
-          if (!(contentCase_ == 2030)) {
+          if (!(contentCase_ == 527)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondRoomRecruitment.getDefaultInstance();
           }
           beyondRoomRecruitmentBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -12632,7 +12632,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 2030;
+        contentCase_ = 527;
         onChanged();
         return beyondRoomRecruitmentBuilder_;
       }
@@ -12640,33 +12640,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShareOrBuilder> beyondLevelShareBuilder_;
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        * @return Whether the beyondLevelShare field is set.
        */
       @java.lang.Override
       public boolean hasBeyondLevelShare() {
-        return contentCase_ == 867;
+        return contentCase_ == 1783;
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        * @return The beyondLevelShare.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare getBeyondLevelShare() {
         if (beyondLevelShareBuilder_ == null) {
-          if (contentCase_ == 867) {
+          if (contentCase_ == 1783) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.getDefaultInstance();
         } else {
-          if (contentCase_ == 867) {
+          if (contentCase_ == 1783) {
             return beyondLevelShareBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        */
       public Builder setBeyondLevelShare(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare value) {
         if (beyondLevelShareBuilder_ == null) {
@@ -12676,11 +12676,11 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondLevelShareBuilder_.setMessage(value);
         }
-        contentCase_ = 867;
+        contentCase_ = 1783;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        */
       public Builder setBeyondLevelShare(
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.Builder builderForValue) {
@@ -12690,15 +12690,15 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           beyondLevelShareBuilder_.setMessage(builderForValue.build());
         }
-        contentCase_ = 867;
+        contentCase_ = 1783;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        */
       public Builder mergeBeyondLevelShare(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare value) {
         if (beyondLevelShareBuilder_ == null) {
-          if (contentCase_ == 867 &&
+          if (contentCase_ == 1783 &&
               content_ != emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.getDefaultInstance()) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.newBuilder((emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_)
                 .mergeFrom(value).buildPartial();
@@ -12707,27 +12707,27 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           }
           onChanged();
         } else {
-          if (contentCase_ == 867) {
+          if (contentCase_ == 1783) {
             beyondLevelShareBuilder_.mergeFrom(value);
           } else {
             beyondLevelShareBuilder_.setMessage(value);
           }
         }
-        contentCase_ = 867;
+        contentCase_ = 1783;
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        */
       public Builder clearBeyondLevelShare() {
         if (beyondLevelShareBuilder_ == null) {
-          if (contentCase_ == 867) {
+          if (contentCase_ == 1783) {
             contentCase_ = 0;
             content_ = null;
             onChanged();
           }
         } else {
-          if (contentCase_ == 867) {
+          if (contentCase_ == 1783) {
             contentCase_ = 0;
             content_ = null;
           }
@@ -12736,33 +12736,33 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        */
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.Builder getBeyondLevelShareBuilder() {
         return internalGetBeyondLevelShareFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShareOrBuilder getBeyondLevelShareOrBuilder() {
-        if ((contentCase_ == 867) && (beyondLevelShareBuilder_ != null)) {
+        if ((contentCase_ == 1783) && (beyondLevelShareBuilder_ != null)) {
           return beyondLevelShareBuilder_.getMessageOrBuilder();
         } else {
-          if (contentCase_ == 867) {
+          if (contentCase_ == 1783) {
             return (emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare) content_;
           }
           return emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.getDefaultInstance();
         }
       }
       /**
-       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 867;</code>
+       * <code>.ChatInfo._BeyondLevelShare beyond_level_share = 1783;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.Builder, emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShareOrBuilder> 
           internalGetBeyondLevelShareFieldBuilder() {
         if (beyondLevelShareBuilder_ == null) {
-          if (!(contentCase_ == 867)) {
+          if (!(contentCase_ == 1783)) {
             content_ = emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo._BeyondLevelShare.getDefaultInstance();
           }
           beyondLevelShareBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -12772,7 +12772,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
                   isClean());
           content_ = null;
         }
-        contentCase_ = 867;
+        contentCase_ = 1783;
         onChanged();
         return beyondLevelShareBuilder_;
       }
@@ -12902,66 +12902,68 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\016ChatInfo.proto\"\221\022\n\010ChatInfo\022\r\n\005_xuid\030\005" +
-      " \001(\t\022\017\n\007is_read\030\007 \001(\010\022\014\n\004time\030\002 \001(\r\022\025\n\013A" +
-      "LKIPKCAPFL\030\240\234\001 \001(\r\022\020\n\010sequence\030\017 \001(\r\022\016\n\006" +
-      "to_uid\030\006 \001(\r\022\013\n\003uid\030\001 \001(\r\022\025\n\rplatform_ty" +
-      "pe\030\013 \001(\r\022\023\n\013OIEHJMHHCFB\030\n \001(\004\022\027\n\rmention" +
-      "ed_uid\030\t \001(\rH\000\022\030\n\016is_mention_all\030\010 \001(\010H\000" +
-      "\022\017\n\004text\030\366\004 \001(\tH\001\022\017\n\004icon\030\303\002 \001(\rH\001\022,\n\013sy" +
-      "stem_hint\030\202\014 \001(\0132\024.ChatInfo.SystemHintH\001" +
-      "\0225\n\017hall_invitation\030\332\t \001(\0132\031.ChatInfo._H" +
+      "\n\016ChatInfo.proto\"\342\022\n\010ChatInfo\022\r\n\005_xuid\030\001" +
+      " \001(\t\022\017\n\007is_read\030\010 \001(\010\022\014\n\004time\030\017 \001(\r\022\025\n\013A" +
+      "LKIPKCAPFL\030\240\234\001 \001(\r\022\020\n\010sequence\030\016 \001(\r\022\016\n\006" +
+      "to_uid\030\006 \001(\r\022\013\n\003uid\030\013 \001(\r\022\025\n\rplatform_ty" +
+      "pe\030\014 \001(\r\022\023\n\013OIEHJMHHCFB\030\002 \001(\004\022\027\n\rmention" +
+      "ed_uid\030\005 \001(\rH\000\022\030\n\016is_mention_all\030\007 \001(\010H\000" +
+      "\022\017\n\004text\030\236\016 \001(\tH\001\022\017\n\004icon\030\322\013 \001(\rH\001\022,\n\013sy" +
+      "stem_hint\030\335\014 \001(\0132\024.ChatInfo.SystemHintH\001" +
+      "\0225\n\017hall_invitation\030\214\r \001(\0132\031.ChatInfo._H" +
       "allInvitationH\001\022B\n\026beyond_team_invitatio" +
-      "n\030\247\n \001(\0132\037.ChatInfo._BeyondTeamInvitatio" +
-      "nH\001\022D\n\027beyond_team_application\030\200\014 \001(\0132 ." +
+      "n\030\342\017 \001(\0132\037.ChatInfo._BeyondTeamInvitatio" +
+      "nH\001\022D\n\027beyond_team_application\030\350\017 \001(\0132 ." +
       "ChatInfo._BeyondTeamApplicationH\001\022D\n\027bey" +
-      "ond_team_recruitment\030\304\006 \001(\0132 .ChatInfo._" +
+      "ond_team_recruitment\030\226\n \001(\0132 .ChatInfo._" +
       "BeyondTeamRecruitmentH\001\022O\n\035beyond_collec" +
-      "tion_new_captain\030\315\005 \001(\0132%.ChatInfo._Beyo" +
+      "tion_new_captain\030\246\007 \001(\0132%.ChatInfo._Beyo" +
       "ndCollectionNewCaptainH\001\022B\n\026beyond_room_" +
-      "invitation\030\227\014 \001(\0132\037.ChatInfo._BeyondRoom" +
-      "InvitationH\001\0227\n\021beyond_gacha_gift\030[ \001(\0132" +
-      "\032.ChatInfo._BeyondGachaGiftH\001\022G\n\031beyond_" +
-      "costume_share_code\030\216\005 \001(\0132!.ChatInfo._Be" +
-      "yondCostumeShareCodeH\001\022J\n\032hall_recruitin" +
-      "g_invitation\030\356\002 \001(\0132#.ChatInfo._HallRecr" +
-      "uitingInvitationH\001\022D\n\027beyond_room_recrui" +
-      "tment\030\356\017 \001(\0132 .ChatInfo._BeyondRoomRecru" +
-      "itmentH\001\022:\n\022beyond_level_share\030\343\006 \001(\0132\033." +
-      "ChatInfo._BeyondLevelShareH\001\032,\n\nSystemHi" +
-      "nt\022\020\n\010uid_list\030\006 \003(\r\022\014\n\004type\030\005 \001(\r\032\\\n\033_B" +
-      "eyondCollectionNewCaptain\022\023\n\013PCLIOFOLGJG" +
-      "\030\n \001(\t\022\023\n\013PIIDPLPGDOJ\030\006 \001(\r\022\023\n\013OHANCMMCD" +
-      "HI\030\013 \001(\r\032\244\001\n\017_HallInvitation\022\023\n\013CFPLKFNP" +
-      "NAM\030\007 \003(\r\022\023\n\013BJFFLGDNMPL\030\001 \001(\004\022\023\n\013DGNNJC" +
-      "JPGEO\030\016 \001(\r\022\023\n\013EPHGOMPBKJA\030\t \001(\r\022\023\n\013BOJN" +
-      "PHONGMP\030\014 \001(\004\022\023\n\013GHNMBPLBBFN\030\005 \001(\r\022\023\n\013CN" +
-      "FEBIOPANP\030\003 \001(\r\032k\n\025_BeyondTeamInvitation" +
-      "\022\023\n\013EPHGOMPBKJA\030\007 \001(\r\022\023\n\013BOJNPHONGMP\030\010 \001" +
-      "(\004\022\023\n\013GHNMBPLBBFN\030\n \001(\r\022\023\n\013CNFEBIOPANP\030\001" +
-      " \001(\r\032k\n\026_BeyondTeamApplication\022\023\n\013HDMBGA" +
-      "LJFMK\030\n \001(\r\022\022\n\ntarget_uid\030\016 \001(\r\022\023\n\013GJNLF" +
-      "EJCKPA\030\002 \001(\r\022\023\n\013MIHICCAEFOM\030\014 \001(\004\032W\n\026_Be" +
-      "yondTeamRecruitment\022\023\n\013EILHBPNLEFB\030\n \001(\r" +
-      "\022\023\n\013OJDIIPKINNL\030\004 \001(\r\022\023\n\013FDIFPEHDKFD\030\016 \001" +
-      "(\r\032\200\001\n\025_BeyondRoomInvitation\022\023\n\013GHNMBPLB" +
-      "BFN\030\005 \001(\r\022\023\n\013BOJNPHONGMP\030\016 \001(\004\022\023\n\013CNFEBI" +
-      "OPANP\030\007 \001(\r\022\023\n\013EPHGOMPBKJA\030\010 \001(\r\022\023\n\013NMAO" +
-      "GMMKNBG\030\n \001(\004\032\'\n\020_BeyondGachaGift\022\023\n\013tra" +
-      "nsaction\030\016 \001(\t\032.\n\027_BeyondCostumeShareCod" +
-      "e\022\023\n\013FEPAFANMNLK\030\001 \001(\014\032\231\001\n\031_HallRecruiti" +
-      "ngInvitation\022\023\n\013GOFEPGIPJNF\030\007 \003(\r\022\023\n\013OJD" +
-      "IIPKINNL\030\005 \001(\004\022\023\n\013DKLMLPNMIHN\030\016 \001(\004\022\023\n\013D" +
-      "ELCBHHBDCJ\030\r \001(\r\022\023\n\013EILHBPNLEFB\030\013 \001(\r\022\023\n" +
-      "\013LMNLLOEFBOM\030\017 \001(\r\032\301\001\n\026_BeyondRoomRecrui" +
-      "tment\022\023\n\013IENEGFFPHHO\030\016 \001(\t\022\023\n\013OJDIIPKINN" +
-      "L\030\017 \001(\004\022\024\n\014dungeon_guid\030\001 \001(\004\022\023\n\013KAEOBNB" +
-      "FIDL\030\014 \001(\004\022\023\n\013EPHGOMPBKJA\030\004 \001(\r\022\023\n\013JDFMJ" +
-      "OMAOLF\030\n \001(\r\022\023\n\013EILHBPNLEFB\030\t \001(\r\022\023\n\013GLL" +
-      "FGIOCJHH\030\007 \001(\r\032>\n\021_BeyondLevelShare\022\023\n\013I" +
-      "ENEGFFPHHO\030\007 \001(\t\022\024\n\014dungeon_guid\030\n \001(\004B\t" +
-      "\n\007mentionB\t\n\007contentB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "invitation\030\332\001 \001(\0132\037.ChatInfo._BeyondRoom" +
+      "InvitationH\001\0228\n\021beyond_gacha_gift\030\376\013 \001(\013" +
+      "2\032.ChatInfo._BeyondGachaGiftH\001\022G\n\031beyond" +
+      "_costume_share_code\030\342\t \001(\0132!.ChatInfo._B" +
+      "eyondCostumeShareCodeH\001\022J\n\032hall_recruiti" +
+      "ng_invitation\030\356\005 \001(\0132#.ChatInfo._HallRec" +
+      "ruitingInvitationH\001\022D\n\027beyond_room_recru" +
+      "itment\030\217\004 \001(\0132 .ChatInfo._BeyondRoomRecr" +
+      "uitmentH\001\022:\n\022beyond_level_share\030\367\r \001(\0132\033" +
+      ".ChatInfo._BeyondLevelShareH\001\032,\n\nSystemH" +
+      "int\022\020\n\010uid_list\030\n \003(\r\022\014\n\004type\030\014 \001(\r\032b\n\033_" +
+      "BeyondCollectionNewCaptain\022\025\n\013PCLIOFOLGJ" +
+      "G\030\240\234\001 \001(\t\022\025\n\013PIIDPLPGDOJ\030\241\234\001 \001(\r\022\025\n\013OHAN" +
+      "CMMCDHI\030\242\234\001 \001(\r\032\262\001\n\017_HallInvitation\022\025\n\013C" +
+      "FPLKFNPNAM\030\240\234\001 \003(\r\022\025\n\013BJFFLGDNMPL\030\241\234\001 \001(" +
+      "\004\022\025\n\013DGNNJCJPGEO\030\242\234\001 \001(\r\022\025\n\013EPHGOMPBKJA\030" +
+      "\243\234\001 \001(\r\022\025\n\013BOJNPHONGMP\030\244\234\001 \001(\004\022\025\n\013GHNMBP" +
+      "LBBFN\030\245\234\001 \001(\r\022\025\n\013CNFEBIOPANP\030\246\234\001 \001(\r\032s\n\025" +
+      "_BeyondTeamInvitation\022\025\n\013EPHGOMPBKJA\030\240\234\001" +
+      " \001(\r\022\025\n\013BOJNPHONGMP\030\241\234\001 \001(\004\022\025\n\013GHNMBPLBB" +
+      "FN\030\242\234\001 \001(\r\022\025\n\013CNFEBIOPANP\030\243\234\001 \001(\r\032q\n\026_Be" +
+      "yondTeamApplication\022\025\n\013HDMBGALJFMK\030\240\234\001 \001" +
+      "(\r\022\022\n\ntarget_uid\030\004 \001(\r\022\025\n\013GJNLFEJCKPA\030\242\234" +
+      "\001 \001(\r\022\025\n\013MIHICCAEFOM\030\243\234\001 \001(\004\032]\n\026_BeyondT" +
+      "eamRecruitment\022\025\n\013EILHBPNLEFB\030\240\234\001 \001(\r\022\025\n" +
+      "\013OJDIIPKINNL\030\241\234\001 \001(\r\022\025\n\013FDIFPEHDKFD\030\242\234\001 " +
+      "\001(\r\032\212\001\n\025_BeyondRoomInvitation\022\025\n\013GHNMBPL" +
+      "BBFN\030\240\234\001 \001(\r\022\025\n\013BOJNPHONGMP\030\241\234\001 \001(\004\022\025\n\013C" +
+      "NFEBIOPANP\030\242\234\001 \001(\r\022\025\n\013EPHGOMPBKJA\030\243\234\001 \001(" +
+      "\r\022\025\n\013NMAOGMMKNBG\030\244\234\001 \001(\004\032\'\n\020_BeyondGacha" +
+      "Gift\022\023\n\013transaction\030\007 \001(\t\0320\n\027_BeyondCost" +
+      "umeShareCode\022\025\n\013FEPAFANMNLK\030\240\234\001 \001(\014\032\245\001\n\031" +
+      "_HallRecruitingInvitation\022\025\n\013GOFEPGIPJNF" +
+      "\030\240\234\001 \003(\r\022\025\n\013OJDIIPKINNL\030\241\234\001 \001(\004\022\025\n\013DKLML" +
+      "PNMIHN\030\242\234\001 \001(\004\022\025\n\013DELCBHHBDCJ\030\243\234\001 \001(\r\022\025\n" +
+      "\013EILHBPNLEFB\030\244\234\001 \001(\r\022\025\n\013LMNLLOEFBOM\030\245\234\001 " +
+      "\001(\r\032\317\001\n\026_BeyondRoomRecruitment\022\025\n\013IENEGF" +
+      "FPHHO\030\240\234\001 \001(\t\022\025\n\013OJDIIPKINNL\030\241\234\001 \001(\004\022\026\n\014" +
+      "dungeon_guid\030\242\234\001 \001(\004\022\025\n\013KAEOBNBFIDL\030\243\234\001 " +
+      "\001(\004\022\025\n\013EPHGOMPBKJA\030\244\234\001 \001(\r\022\023\n\013JDFMJOMAOL" +
+      "F\030\010 \001(\r\022\025\n\013EILHBPNLEFB\030\245\234\001 \001(\r\022\025\n\013GLLFGI" +
+      "OCJHH\030\246\234\001 \001(\r\032@\n\021_BeyondLevelShare\022\025\n\013IE" +
+      "NEGFFPHHO\030\240\234\001 \001(\t\022\024\n\014dungeon_guid\030\002 \001(\004B" +
+      "\t\n\007mentionB\t\n\007contentB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

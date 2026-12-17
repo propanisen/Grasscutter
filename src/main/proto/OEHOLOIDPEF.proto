@@ -11,18 +11,18 @@ import "_RevenueBonusBuffInfo.proto";
 import "_UpgradeToBonusFacilityRevenueBuffInfo.proto";
 
 message OEHOLOIDPEF {
-  uint32 NNPEIMCDGIP = 6;
-  uint32 level = 9;
-  uint32 JCACGOEHBOA = 5;
-  uint32 guid = 15;
-  uint32 buff_id = 11;
+  uint32 NNPEIMCDGIP = 20000;
+  uint32 level = 20001;
+  uint32 JCACGOEHBOA = 20002;
+  uint32 guid = 20003;
+  uint32 buff_id = 20004;
   oneof detail {
-    _HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 1184;
-    _ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 698;
-    _NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 471;
-    _RevenueBonusBuffInfo revenue_bonus_buff_info = 610;
-    _AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 297;
-    _UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 1120;
-    _ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 1319;
+    _HireLevelUpgradeBuffInfo hire_level_upgrade_buff_info = 20005;
+    _ActionPointsNoCostBuffInfo action_points_no_cost_buff_info = 20006;
+    _NoQuestApCostAfterQuestFinishBuffInfo no_quest_ap_cost_after_quest_finish_buff_info = 20007;
+    _RevenueBonusBuffInfo revenue_bonus_buff_info = 20008;
+    _AddTotalRevenueAfterActionsExecBuffInfo add_total_revenue_after_actions_exec_buff_info = 20009;
+    _UpgradeToBonusFacilityRevenueBuffInfo upgrade_to_bonus_facility_revenue_buff_info = 20010;
+    _ExpandToReduceUpgradeCostBuffInfo expand_to_reduce_upgrade_cost_buff_info = 20011;
   }
 }

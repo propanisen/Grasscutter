@@ -31,11 +31,11 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     int getSlotMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     boolean containsSlotMap(
         int key);
@@ -46,30 +46,30 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSlotMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSlotMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     int getSlotMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     int getSlotMapOrThrow(
         int key);
 
     /**
-     * <code>uint32 KIKHIHCADBE = 11;</code>
+     * <code>uint32 KIKHIHCADBE = 20001;</code>
      * @return The kIKHIHCADBE.
      */
     int getKIKHIHCADBE();
 
     /**
-     * <code>uint32 HMOJNKFILLP = 9;</code>
+     * <code>uint32 HMOJNKFILLP = 20002;</code>
      * @return The hMOJNKFILLP.
      */
     int getHMOJNKFILLP();
@@ -113,7 +113,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 3:
+        case 20000:
           return internalGetSlotMap();
         default:
           throw new RuntimeException(
@@ -128,7 +128,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
               emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.class, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder.class);
     }
 
-    public static final int SLOT_MAP_FIELD_NUMBER = 3;
+    public static final int SLOT_MAP_FIELD_NUMBER = 20000;
     private static final class SlotMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -155,7 +155,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       return internalGetSlotMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     @java.lang.Override
     public boolean containsSlotMap(
@@ -172,14 +172,14 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       return getSlotMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getSlotMapMap() {
       return internalGetSlotMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     @java.lang.Override
     public int getSlotMapOrDefault(
@@ -191,7 +191,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
      */
     @java.lang.Override
     public int getSlotMapOrThrow(
@@ -205,10 +205,10 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       return map.get(key);
     }
 
-    public static final int KIKHIHCADBE_FIELD_NUMBER = 11;
+    public static final int KIKHIHCADBE_FIELD_NUMBER = 20001;
     private int kIKHIHCADBE_ = 0;
     /**
-     * <code>uint32 KIKHIHCADBE = 11;</code>
+     * <code>uint32 KIKHIHCADBE = 20001;</code>
      * @return The kIKHIHCADBE.
      */
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       return kIKHIHCADBE_;
     }
 
-    public static final int HMOJNKFILLP_FIELD_NUMBER = 9;
+    public static final int HMOJNKFILLP_FIELD_NUMBER = 20002;
     private int hMOJNKFILLP_ = 0;
     /**
-     * <code>uint32 HMOJNKFILLP = 9;</code>
+     * <code>uint32 HMOJNKFILLP = 20002;</code>
      * @return The hMOJNKFILLP.
      */
     @java.lang.Override
@@ -246,12 +246,12 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
           output,
           internalGetSlotMap(),
           SlotMapDefaultEntryHolder.defaultEntry,
-          3);
-      if (hMOJNKFILLP_ != 0) {
-        output.writeUInt32(9, hMOJNKFILLP_);
-      }
+          20000);
       if (kIKHIHCADBE_ != 0) {
-        output.writeUInt32(11, kIKHIHCADBE_);
+        output.writeUInt32(20001, kIKHIHCADBE_);
+      }
+      if (hMOJNKFILLP_ != 0) {
+        output.writeUInt32(20002, hMOJNKFILLP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -265,15 +265,15 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, slotMap__);
-      }
-      if (hMOJNKFILLP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, hMOJNKFILLP_);
+            .computeMessageSize(20000, slotMap__);
       }
       if (kIKHIHCADBE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, kIKHIHCADBE_);
+          .computeUInt32Size(20001, kIKHIHCADBE_);
+      }
+      if (hMOJNKFILLP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, hMOJNKFILLP_);
       }
       return size;
     }
@@ -437,7 +437,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 20000:
             return internalGetSlotMap();
           default:
             throw new RuntimeException(
@@ -448,7 +448,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 20000:
             return internalGetMutableSlotMap();
           default:
             throw new RuntimeException(
@@ -570,7 +570,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 160002: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 slotMap__ = input.readMessage(
                     SlotMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -578,17 +578,17 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
                     slotMap__.getKey(), slotMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
-              case 72: {
-                hMOJNKFILLP_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 88: {
+              } // case 160002
+              case 160008: {
                 kIKHIHCADBE_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 160008
+              case 160016: {
+                hMOJNKFILLP_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -633,7 +633,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return internalGetSlotMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
        */
       @java.lang.Override
       public boolean containsSlotMap(
@@ -650,14 +650,14 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return getSlotMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getSlotMapMap() {
         return internalGetSlotMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
        */
       @java.lang.Override
       public int getSlotMapOrDefault(
@@ -669,7 +669,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
        */
       @java.lang.Override
       public int getSlotMapOrThrow(
@@ -689,7 +689,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
        */
       public Builder removeSlotMap(
           int key) {
@@ -708,7 +708,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return internalGetMutableSlotMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
        */
       public Builder putSlotMap(
           int key,
@@ -721,7 +721,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_map = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_map = 20000;</code>
        */
       public Builder putAllSlotMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -733,7 +733,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
 
       private int kIKHIHCADBE_ ;
       /**
-       * <code>uint32 KIKHIHCADBE = 11;</code>
+       * <code>uint32 KIKHIHCADBE = 20001;</code>
        * @return The kIKHIHCADBE.
        */
       @java.lang.Override
@@ -741,7 +741,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return kIKHIHCADBE_;
       }
       /**
-       * <code>uint32 KIKHIHCADBE = 11;</code>
+       * <code>uint32 KIKHIHCADBE = 20001;</code>
        * @param value The kIKHIHCADBE to set.
        * @return This builder for chaining.
        */
@@ -753,7 +753,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 KIKHIHCADBE = 11;</code>
+       * <code>uint32 KIKHIHCADBE = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearKIKHIHCADBE() {
@@ -765,7 +765,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
 
       private int hMOJNKFILLP_ ;
       /**
-       * <code>uint32 HMOJNKFILLP = 9;</code>
+       * <code>uint32 HMOJNKFILLP = 20002;</code>
        * @return The hMOJNKFILLP.
        */
       @java.lang.Override
@@ -773,7 +773,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return hMOJNKFILLP_;
       }
       /**
-       * <code>uint32 HMOJNKFILLP = 9;</code>
+       * <code>uint32 HMOJNKFILLP = 20002;</code>
        * @param value The hMOJNKFILLP to set.
        * @return This builder for chaining.
        */
@@ -785,7 +785,7 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 HMOJNKFILLP = 9;</code>
+       * <code>uint32 HMOJNKFILLP = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearHMOJNKFILLP() {
@@ -865,13 +865,13 @@ public final class ChannelerSlabBuffSchemeInfoOuterClass extends com.google.prot
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!ChannelerSlabBuffSchemeInfo.proto\"\264\001\n\033" +
-      "ChannelerSlabBuffSchemeInfo\022;\n\010slot_map\030" +
-      "\003 \003(\0132).ChannelerSlabBuffSchemeInfo.Slot" +
-      "MapEntry\022\023\n\013KIKHIHCADBE\030\013 \001(\r\022\023\n\013HMOJNKF" +
-      "ILLP\030\t \001(\r\032.\n\014SlotMapEntry\022\013\n\003key\030\001 \001(\r\022" +
-      "\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n!ChannelerSlabBuffSchemeInfo.proto\"\272\001\n\033" +
+      "ChannelerSlabBuffSchemeInfo\022=\n\010slot_map\030" +
+      "\240\234\001 \003(\0132).ChannelerSlabBuffSchemeInfo.Sl" +
+      "otMapEntry\022\025\n\013KIKHIHCADBE\030\241\234\001 \001(\r\022\025\n\013HMO" +
+      "JNKFILLP\030\242\234\001 \001(\r\032.\n\014SlotMapEntry\022\013\n\003key\030" +
+      "\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

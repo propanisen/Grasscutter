@@ -31,17 +31,17 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+     * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
      * @return A list containing the lBFEIKNJNPM.
      */
     java.util.List<java.lang.Integer> getLBFEIKNJNPMList();
     /**
-     * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+     * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
      * @return The count of lBFEIKNJNPM.
      */
     int getLBFEIKNJNPMCount();
     /**
-     * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+     * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
      * @param index The index of the element to return.
      * @return The lBFEIKNJNPM at the given index.
      */
@@ -90,12 +90,12 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FMDFIKLPPGOOuterClass.FMDFIKLPPGO.class, emu.grasscutter.net.proto.FMDFIKLPPGOOuterClass.FMDFIKLPPGO.Builder.class);
     }
 
-    public static final int LBFEIKNJNPM_FIELD_NUMBER = 10;
+    public static final int LBFEIKNJNPM_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lBFEIKNJNPM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+     * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
      * @return A list containing the lBFEIKNJNPM.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
       return lBFEIKNJNPM_;
     }
     /**
-     * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+     * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
      * @return The count of lBFEIKNJNPM.
      */
     public int getLBFEIKNJNPMCount() {
       return lBFEIKNJNPM_.size();
     }
     /**
-     * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+     * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
      * @param index The index of the element to return.
      * @return The lBFEIKNJNPM at the given index.
      */
@@ -136,7 +136,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       if (getLBFEIKNJNPMList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(lBFEIKNJNPMMemoizedSerializedSize);
       }
       for (int i = 0; i < lBFEIKNJNPM_.size(); i++) {
@@ -154,7 +154,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getLBFEIKNJNPMList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -419,13 +419,13 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureLBFEIKNJNPMIsMutable();
                 lBFEIKNJNPM_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLBFEIKNJNPMIsMutable();
@@ -434,7 +434,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +460,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+       * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
        * @return A list containing the lBFEIKNJNPM.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +469,14 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
         return lBFEIKNJNPM_;
       }
       /**
-       * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+       * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
        * @return The count of lBFEIKNJNPM.
        */
       public int getLBFEIKNJNPMCount() {
         return lBFEIKNJNPM_.size();
       }
       /**
-       * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+       * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
        * @param index The index of the element to return.
        * @return The lBFEIKNJNPM at the given index.
        */
@@ -484,7 +484,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
         return lBFEIKNJNPM_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+       * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
        * @param index The index to set the value at.
        * @param value The lBFEIKNJNPM to set.
        * @return This builder for chaining.
@@ -499,7 +499,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+       * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
        * @param value The lBFEIKNJNPM to add.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+       * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
        * @param values The lBFEIKNJNPM to add.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LBFEIKNJNPM = 10;</code>
+       * <code>repeated uint32 LBFEIKNJNPM = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLBFEIKNJNPM() {
@@ -601,9 +601,9 @@ public final class FMDFIKLPPGOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FMDFIKLPPGO.proto\"\"\n\013FMDFIKLPPGO\022\023\n\013LB" +
-      "FEIKNJNPM\030\n \003(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021FMDFIKLPPGO.proto\"$\n\013FMDFIKLPPGO\022\025\n\013LB" +
+      "FEIKNJNPM\030\240\234\001 \003(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

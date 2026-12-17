@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "DailyDungeonEntryInfo.proto";
 
 message GetDailyDungeonEntryInfoRsp {
-  repeated DailyDungeonEntryInfo daily_dungeon_info_list = 7;
-  int32 retcode = 12;
+  repeated DailyDungeonEntryInfo daily_dungeon_info_list = 8;
+  int32 retcode = 4;
 }

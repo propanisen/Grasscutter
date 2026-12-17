@@ -6,5 +6,5 @@ import "Retcode.proto";
 
 message DungeonSlipRevivePointActivateRsp {
   uint32 slip_revive_point_id = 9;
-  int32 retcode = 14;
+  int32 retcode = 7;
 }

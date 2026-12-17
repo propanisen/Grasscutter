@@ -31,41 +31,41 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> 
         getCardListList();
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index);
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     int getCardListCount();
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
         getCardListOrBuilderList();
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
         int index);
 
     /**
-     * <code>.OnlinePlayerInfo player_info = 13;</code>
+     * <code>.OnlinePlayerInfo player_info = 12;</code>
      * @return Whether the playerInfo field is set.
      */
     boolean hasPlayerInfo();
     /**
-     * <code>.OnlinePlayerInfo player_info = 13;</code>
+     * <code>.OnlinePlayerInfo player_info = 12;</code>
      * @return The playerInfo.
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfo();
     /**
-     * <code>.OnlinePlayerInfo player_info = 13;</code>
+     * <code>.OnlinePlayerInfo player_info = 12;</code>
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoOrBuilder();
   }
@@ -113,18 +113,18 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
     }
 
     private int bitField0_;
-    public static final int CARD_LIST_FIELD_NUMBER = 10;
+    public static final int CARD_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_;
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getCardListList() {
       return cardList_;
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
@@ -132,21 +132,21 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
       return cardList_;
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     @java.lang.Override
     public int getCardListCount() {
       return cardList_.size();
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index) {
       return cardList_.get(index);
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+     * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
@@ -154,10 +154,10 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
       return cardList_.get(index);
     }
 
-    public static final int PLAYER_INFO_FIELD_NUMBER = 13;
+    public static final int PLAYER_INFO_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo playerInfo_;
     /**
-     * <code>.OnlinePlayerInfo player_info = 13;</code>
+     * <code>.OnlinePlayerInfo player_info = 12;</code>
      * @return Whether the playerInfo field is set.
      */
     @java.lang.Override
@@ -165,7 +165,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.OnlinePlayerInfo player_info = 13;</code>
+     * <code>.OnlinePlayerInfo player_info = 12;</code>
      * @return The playerInfo.
      */
     @java.lang.Override
@@ -173,7 +173,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
       return playerInfo_ == null ? emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance() : playerInfo_;
     }
     /**
-     * <code>.OnlinePlayerInfo player_info = 13;</code>
+     * <code>.OnlinePlayerInfo player_info = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoOrBuilder() {
@@ -194,16 +194,20 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < cardList_.size(); i++) {
-        output.writeMessage(10, cardList_.get(i));
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getPlayerInfo());
+        output.writeMessage(12, getPlayerInfo());
+      }
+      for (int i = 0; i < cardList_.size(); i++) {
+        output.writeMessage(14, cardList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(12, getPlayerInfo());
+      }
 
           {
             final int count = cardList_.size();
@@ -213,10 +217,6 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getPlayerInfo());
-      }
       return size;
     }
     @java.lang.Override
@@ -538,7 +538,14 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 98: {
+                input.readMessage(
+                    internalGetPlayerInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 98
+              case 114: {
                 emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.parser(),
@@ -550,14 +557,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
                   cardListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 106: {
-                input.readMessage(
-                    internalGetPlayerInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 106
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -588,7 +588,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> cardListBuilder_;
 
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getCardListList() {
         if (cardListBuilder_ == null) {
@@ -598,7 +598,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public int getCardListCount() {
         if (cardListBuilder_ == null) {
@@ -608,7 +608,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index) {
         if (cardListBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder setCardList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
@@ -633,7 +633,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder setCardList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -647,7 +647,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder addCardList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
         if (cardListBuilder_ == null) {
@@ -661,7 +661,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder addCardList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
@@ -676,7 +676,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder addCardList(
           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -690,7 +690,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder addCardList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -704,7 +704,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder addAllCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
@@ -719,7 +719,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder clearCardList() {
         if (cardListBuilder_ == null) {
@@ -732,7 +732,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public Builder removeCardList(int index) {
         if (cardListBuilder_ == null) {
@@ -745,14 +745,14 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder getCardListBuilder(
           int index) {
         return internalGetCardListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
           int index) {
@@ -762,7 +762,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
            getCardListOrBuilderList() {
@@ -773,14 +773,14 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addCardListBuilder() {
         return internalGetCardListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addCardListBuilder(
           int index) {
@@ -788,7 +788,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
             index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 10;</code>
+       * <code>repeated .ExhibitionDisplayInfo card_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder> 
            getCardListBuilderList() {
@@ -813,14 +813,14 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> playerInfoBuilder_;
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        * @return Whether the playerInfo field is set.
        */
       public boolean hasPlayerInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        * @return The playerInfo.
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfo() {
@@ -831,7 +831,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        */
       public Builder setPlayerInfo(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (playerInfoBuilder_ == null) {
@@ -845,7 +845,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        */
       public Builder setPlayerInfo(
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -859,7 +859,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        */
       public Builder mergePlayerInfo(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (playerInfoBuilder_ == null) {
@@ -880,7 +880,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        */
       public Builder clearPlayerInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -893,7 +893,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder getPlayerInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -901,7 +901,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         return internalGetPlayerInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoOrBuilder() {
         if (playerInfoBuilder_ != null) {
@@ -912,7 +912,7 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 13;</code>
+       * <code>.OnlinePlayerInfo player_info = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
@@ -996,8 +996,8 @@ public final class DungeonSettleExhibitionInfoOuterClass extends com.google.prot
       "\n!DungeonSettleExhibitionInfo.proto\032\033Exh" +
       "ibitionDisplayInfo.proto\032\026OnlinePlayerIn" +
       "fo.proto\"p\n\033DungeonSettleExhibitionInfo\022" +
-      ")\n\tcard_list\030\n \003(\0132\026.ExhibitionDisplayIn" +
-      "fo\022&\n\013player_info\030\r \001(\0132\021.OnlinePlayerIn" +
+      ")\n\tcard_list\030\016 \003(\0132\026.ExhibitionDisplayIn" +
+      "fo\022&\n\013player_info\030\014 \001(\0132\021.OnlinePlayerIn" +
       "foB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

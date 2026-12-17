@@ -3,9 +3,9 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message PBBCDKFGPFF {
-  uint32 best_score = 12;
-  uint32 level_id = 5;
-  bool is_open = 9;
-  bool is_succ = 7;
-  bool is_finish = 15;
+  uint32 best_score = 20000;
+  uint32 level_id = 20001;
+  bool is_open = 20002;
+  bool is_succ = 20003;
+  bool is_finish = 20004;
 }

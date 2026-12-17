@@ -31,46 +31,46 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HHEDHCFPEKM offset = 2;</code>
+     * <code>.HHEDHCFPEKM offset = 20000;</code>
      * @return Whether the offset field is set.
      */
     boolean hasOffset();
     /**
-     * <code>.HHEDHCFPEKM offset = 2;</code>
+     * <code>.HHEDHCFPEKM offset = 20000;</code>
      * @return The offset.
      */
     emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getOffset();
     /**
-     * <code>.HHEDHCFPEKM offset = 2;</code>
+     * <code>.HHEDHCFPEKM offset = 20000;</code>
      */
     emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getOffsetOrBuilder();
 
     /**
-     * <code>float FCHFDEKPEMN = 4;</code>
+     * <code>float FCHFDEKPEMN = 20001;</code>
      * @return The fCHFDEKPEMN.
      */
     float getFCHFDEKPEMN();
 
     /**
-     * <code>float HAIGJANNIKM = 1;</code>
+     * <code>float HAIGJANNIKM = 20002;</code>
      * @return The hAIGJANNIKM.
      */
     float getHAIGJANNIKM();
 
     /**
-     * <code>float LNCDOHGMNKE = 6;</code>
+     * <code>float LNCDOHGMNKE = 20003;</code>
      * @return The lNCDOHGMNKE.
      */
     float getLNCDOHGMNKE();
 
     /**
-     * <code>float ACAADMLKLOC = 5;</code>
+     * <code>float ACAADMLKLOC = 20004;</code>
      * @return The aCAADMLKLOC.
      */
     float getACAADMLKLOC();
 
     /**
-     * <code>float IFDOOECCCPJ = 3;</code>
+     * <code>float IFDOOECCCPJ = 20005;</code>
      * @return The iFDOOECCCPJ.
      */
     float getIFDOOECCCPJ();
@@ -118,10 +118,10 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int OFFSET_FIELD_NUMBER = 2;
+    public static final int OFFSET_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM offset_;
     /**
-     * <code>.HHEDHCFPEKM offset = 2;</code>
+     * <code>.HHEDHCFPEKM offset = 20000;</code>
      * @return Whether the offset field is set.
      */
     @java.lang.Override
@@ -129,7 +129,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HHEDHCFPEKM offset = 2;</code>
+     * <code>.HHEDHCFPEKM offset = 20000;</code>
      * @return The offset.
      */
     @java.lang.Override
@@ -137,17 +137,17 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       return offset_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : offset_;
     }
     /**
-     * <code>.HHEDHCFPEKM offset = 2;</code>
+     * <code>.HHEDHCFPEKM offset = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getOffsetOrBuilder() {
       return offset_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : offset_;
     }
 
-    public static final int FCHFDEKPEMN_FIELD_NUMBER = 4;
+    public static final int FCHFDEKPEMN_FIELD_NUMBER = 20001;
     private float fCHFDEKPEMN_ = 0F;
     /**
-     * <code>float FCHFDEKPEMN = 4;</code>
+     * <code>float FCHFDEKPEMN = 20001;</code>
      * @return The fCHFDEKPEMN.
      */
     @java.lang.Override
@@ -155,10 +155,10 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       return fCHFDEKPEMN_;
     }
 
-    public static final int HAIGJANNIKM_FIELD_NUMBER = 1;
+    public static final int HAIGJANNIKM_FIELD_NUMBER = 20002;
     private float hAIGJANNIKM_ = 0F;
     /**
-     * <code>float HAIGJANNIKM = 1;</code>
+     * <code>float HAIGJANNIKM = 20002;</code>
      * @return The hAIGJANNIKM.
      */
     @java.lang.Override
@@ -166,10 +166,10 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       return hAIGJANNIKM_;
     }
 
-    public static final int LNCDOHGMNKE_FIELD_NUMBER = 6;
+    public static final int LNCDOHGMNKE_FIELD_NUMBER = 20003;
     private float lNCDOHGMNKE_ = 0F;
     /**
-     * <code>float LNCDOHGMNKE = 6;</code>
+     * <code>float LNCDOHGMNKE = 20003;</code>
      * @return The lNCDOHGMNKE.
      */
     @java.lang.Override
@@ -177,10 +177,10 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       return lNCDOHGMNKE_;
     }
 
-    public static final int ACAADMLKLOC_FIELD_NUMBER = 5;
+    public static final int ACAADMLKLOC_FIELD_NUMBER = 20004;
     private float aCAADMLKLOC_ = 0F;
     /**
-     * <code>float ACAADMLKLOC = 5;</code>
+     * <code>float ACAADMLKLOC = 20004;</code>
      * @return The aCAADMLKLOC.
      */
     @java.lang.Override
@@ -188,10 +188,10 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       return aCAADMLKLOC_;
     }
 
-    public static final int IFDOOECCCPJ_FIELD_NUMBER = 3;
+    public static final int IFDOOECCCPJ_FIELD_NUMBER = 20005;
     private float iFDOOECCCPJ_ = 0F;
     /**
-     * <code>float IFDOOECCCPJ = 3;</code>
+     * <code>float IFDOOECCCPJ = 20005;</code>
      * @return The iFDOOECCCPJ.
      */
     @java.lang.Override
@@ -213,51 +213,51 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (java.lang.Float.floatToRawIntBits(hAIGJANNIKM_) != 0) {
-        output.writeFloat(1, hAIGJANNIKM_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getOffset());
-      }
-      if (java.lang.Float.floatToRawIntBits(iFDOOECCCPJ_) != 0) {
-        output.writeFloat(3, iFDOOECCCPJ_);
+        output.writeMessage(20000, getOffset());
       }
       if (java.lang.Float.floatToRawIntBits(fCHFDEKPEMN_) != 0) {
-        output.writeFloat(4, fCHFDEKPEMN_);
+        output.writeFloat(20001, fCHFDEKPEMN_);
       }
-      if (java.lang.Float.floatToRawIntBits(aCAADMLKLOC_) != 0) {
-        output.writeFloat(5, aCAADMLKLOC_);
+      if (java.lang.Float.floatToRawIntBits(hAIGJANNIKM_) != 0) {
+        output.writeFloat(20002, hAIGJANNIKM_);
       }
       if (java.lang.Float.floatToRawIntBits(lNCDOHGMNKE_) != 0) {
-        output.writeFloat(6, lNCDOHGMNKE_);
+        output.writeFloat(20003, lNCDOHGMNKE_);
+      }
+      if (java.lang.Float.floatToRawIntBits(aCAADMLKLOC_) != 0) {
+        output.writeFloat(20004, aCAADMLKLOC_);
+      }
+      if (java.lang.Float.floatToRawIntBits(iFDOOECCCPJ_) != 0) {
+        output.writeFloat(20005, iFDOOECCCPJ_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (java.lang.Float.floatToRawIntBits(hAIGJANNIKM_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, hAIGJANNIKM_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getOffset());
-      }
-      if (java.lang.Float.floatToRawIntBits(iFDOOECCCPJ_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, iFDOOECCCPJ_);
+          .computeMessageSize(20000, getOffset());
       }
       if (java.lang.Float.floatToRawIntBits(fCHFDEKPEMN_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(4, fCHFDEKPEMN_);
+          .computeFloatSize(20001, fCHFDEKPEMN_);
       }
-      if (java.lang.Float.floatToRawIntBits(aCAADMLKLOC_) != 0) {
+      if (java.lang.Float.floatToRawIntBits(hAIGJANNIKM_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, aCAADMLKLOC_);
+          .computeFloatSize(20002, hAIGJANNIKM_);
       }
       if (java.lang.Float.floatToRawIntBits(lNCDOHGMNKE_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(6, lNCDOHGMNKE_);
+          .computeFloatSize(20003, lNCDOHGMNKE_);
+      }
+      if (java.lang.Float.floatToRawIntBits(aCAADMLKLOC_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20004, aCAADMLKLOC_);
+      }
+      if (java.lang.Float.floatToRawIntBits(iFDOOECCCPJ_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20005, iFDOOECCCPJ_);
       }
       return size;
     }
@@ -592,38 +592,38 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 13: {
-                hAIGJANNIKM_ = input.readFloat();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 13
-              case 18: {
+              case 160002: {
                 input.readMessage(
                     internalGetOffsetFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 29: {
-                iFDOOECCCPJ_ = input.readFloat();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 29
-              case 37: {
+              } // case 160002
+              case 160013: {
                 fCHFDEKPEMN_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 37
-              case 45: {
-                aCAADMLKLOC_ = input.readFloat();
-                bitField0_ |= 0x00000010;
+              } // case 160013
+              case 160021: {
+                hAIGJANNIKM_ = input.readFloat();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 45
-              case 53: {
+              } // case 160021
+              case 160029: {
                 lNCDOHGMNKE_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 53
+              } // case 160029
+              case 160037: {
+                aCAADMLKLOC_ = input.readFloat();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160037
+              case 160045: {
+                iFDOOECCCPJ_ = input.readFloat();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160045
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -645,14 +645,14 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> offsetBuilder_;
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        * @return Whether the offset field is set.
        */
       public boolean hasOffset() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        * @return The offset.
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getOffset() {
@@ -663,7 +663,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        */
       public Builder setOffset(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
         if (offsetBuilder_ == null) {
@@ -677,7 +677,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        */
       public Builder setOffset(
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder builderForValue) {
@@ -691,7 +691,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        */
       public Builder mergeOffset(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
         if (offsetBuilder_ == null) {
@@ -712,7 +712,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        */
       public Builder clearOffset() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -725,7 +725,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder getOffsetBuilder() {
         bitField0_ |= 0x00000001;
@@ -733,7 +733,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return internalGetOffsetFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        */
       public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getOffsetOrBuilder() {
         if (offsetBuilder_ != null) {
@@ -744,7 +744,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.HHEDHCFPEKM offset = 2;</code>
+       * <code>.HHEDHCFPEKM offset = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> 
@@ -762,7 +762,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
 
       private float fCHFDEKPEMN_ ;
       /**
-       * <code>float FCHFDEKPEMN = 4;</code>
+       * <code>float FCHFDEKPEMN = 20001;</code>
        * @return The fCHFDEKPEMN.
        */
       @java.lang.Override
@@ -770,7 +770,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return fCHFDEKPEMN_;
       }
       /**
-       * <code>float FCHFDEKPEMN = 4;</code>
+       * <code>float FCHFDEKPEMN = 20001;</code>
        * @param value The fCHFDEKPEMN to set.
        * @return This builder for chaining.
        */
@@ -782,7 +782,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float FCHFDEKPEMN = 4;</code>
+       * <code>float FCHFDEKPEMN = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearFCHFDEKPEMN() {
@@ -794,7 +794,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
 
       private float hAIGJANNIKM_ ;
       /**
-       * <code>float HAIGJANNIKM = 1;</code>
+       * <code>float HAIGJANNIKM = 20002;</code>
        * @return The hAIGJANNIKM.
        */
       @java.lang.Override
@@ -802,7 +802,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return hAIGJANNIKM_;
       }
       /**
-       * <code>float HAIGJANNIKM = 1;</code>
+       * <code>float HAIGJANNIKM = 20002;</code>
        * @param value The hAIGJANNIKM to set.
        * @return This builder for chaining.
        */
@@ -814,7 +814,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float HAIGJANNIKM = 1;</code>
+       * <code>float HAIGJANNIKM = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearHAIGJANNIKM() {
@@ -826,7 +826,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
 
       private float lNCDOHGMNKE_ ;
       /**
-       * <code>float LNCDOHGMNKE = 6;</code>
+       * <code>float LNCDOHGMNKE = 20003;</code>
        * @return The lNCDOHGMNKE.
        */
       @java.lang.Override
@@ -834,7 +834,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return lNCDOHGMNKE_;
       }
       /**
-       * <code>float LNCDOHGMNKE = 6;</code>
+       * <code>float LNCDOHGMNKE = 20003;</code>
        * @param value The lNCDOHGMNKE to set.
        * @return This builder for chaining.
        */
@@ -846,7 +846,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float LNCDOHGMNKE = 6;</code>
+       * <code>float LNCDOHGMNKE = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearLNCDOHGMNKE() {
@@ -858,7 +858,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
 
       private float aCAADMLKLOC_ ;
       /**
-       * <code>float ACAADMLKLOC = 5;</code>
+       * <code>float ACAADMLKLOC = 20004;</code>
        * @return The aCAADMLKLOC.
        */
       @java.lang.Override
@@ -866,7 +866,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return aCAADMLKLOC_;
       }
       /**
-       * <code>float ACAADMLKLOC = 5;</code>
+       * <code>float ACAADMLKLOC = 20004;</code>
        * @param value The aCAADMLKLOC to set.
        * @return This builder for chaining.
        */
@@ -878,7 +878,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float ACAADMLKLOC = 5;</code>
+       * <code>float ACAADMLKLOC = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearACAADMLKLOC() {
@@ -890,7 +890,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
 
       private float iFDOOECCCPJ_ ;
       /**
-       * <code>float IFDOOECCCPJ = 3;</code>
+       * <code>float IFDOOECCCPJ = 20005;</code>
        * @return The iFDOOECCCPJ.
        */
       @java.lang.Override
@@ -898,7 +898,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return iFDOOECCCPJ_;
       }
       /**
-       * <code>float IFDOOECCCPJ = 3;</code>
+       * <code>float IFDOOECCCPJ = 20005;</code>
        * @param value The iFDOOECCCPJ to set.
        * @return This builder for chaining.
        */
@@ -910,7 +910,7 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float IFDOOECCCPJ = 3;</code>
+       * <code>float IFDOOECCCPJ = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearIFDOOECCCPJ() {
@@ -986,11 +986,12 @@ public final class AvatarEnterFocus extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\027_AvatarEnterFocus.proto\032\021HHEDHCFPEKM.p" +
-      "roto\"\232\001\n\021_AvatarEnterFocus\022\034\n\006offset\030\002 \001" +
-      "(\0132\014.HHEDHCFPEKM\022\023\n\013FCHFDEKPEMN\030\004 \001(\002\022\023\n" +
-      "\013HAIGJANNIKM\030\001 \001(\002\022\023\n\013LNCDOHGMNKE\030\006 \001(\002\022" +
-      "\023\n\013ACAADMLKLOC\030\005 \001(\002\022\023\n\013IFDOOECCCPJ\030\003 \001(" +
-      "\002B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "roto\"\246\001\n\021_AvatarEnterFocus\022\036\n\006offset\030\240\234\001" +
+      " \001(\0132\014.HHEDHCFPEKM\022\025\n\013FCHFDEKPEMN\030\241\234\001 \001(" +
+      "\002\022\025\n\013HAIGJANNIKM\030\242\234\001 \001(\002\022\025\n\013LNCDOHGMNKE\030" +
+      "\243\234\001 \001(\002\022\025\n\013ACAADMLKLOC\030\244\234\001 \001(\002\022\025\n\013IFDOOE" +
+      "CCCPJ\030\245\234\001 \001(\002B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,58 +31,58 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE> 
         getCLKEEOEPJGBList();
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE getCLKEEOEPJGB(int index);
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     int getCLKEEOEPJGBCount();
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINEOrBuilder> 
         getCLKEEOEPJGBOrBuilderList();
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINEOrBuilder getCLKEEOEPJGBOrBuilder(
         int index);
 
     /**
-     * <code>.Uint32Pair progress = 12;</code>
+     * <code>.Uint32Pair progress = 20001;</code>
      * @return Whether the progress field is set.
      */
     boolean hasProgress();
     /**
-     * <code>.Uint32Pair progress = 12;</code>
+     * <code>.Uint32Pair progress = 20001;</code>
      * @return The progress.
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getProgress();
     /**
-     * <code>.Uint32Pair progress = 12;</code>
+     * <code>.Uint32Pair progress = 20001;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getProgressOrBuilder();
 
     /**
-     * <code>uint32 max_hp = 15;</code>
+     * <code>uint32 max_hp = 20002;</code>
      * @return The maxHp.
      */
     int getMaxHp();
 
     /**
-     * <code>uint32 HOAOJBKJFLE = 6;</code>
+     * <code>uint32 HOAOJBKJFLE = 20003;</code>
      * @return The hOAOJBKJFLE.
      */
     int getHOAOJBKJFLE();
 
     /**
-     * <code>uint32 hp = 5;</code>
+     * <code>uint32 hp = 20004;</code>
      * @return The hp.
      */
     int getHp();
@@ -131,18 +131,18 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int CLKEEOEPJGB_FIELD_NUMBER = 11;
+    public static final int CLKEEOEPJGB_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE> cLKEEOEPJGB_;
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE> getCLKEEOEPJGBList() {
       return cLKEEOEPJGB_;
     }
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINEOrBuilder> 
@@ -150,21 +150,21 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       return cLKEEOEPJGB_;
     }
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     @java.lang.Override
     public int getCLKEEOEPJGBCount() {
       return cLKEEOEPJGB_.size();
     }
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE getCLKEEOEPJGB(int index) {
       return cLKEEOEPJGB_.get(index);
     }
     /**
-     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+     * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINEOrBuilder getCLKEEOEPJGBOrBuilder(
@@ -172,10 +172,10 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       return cLKEEOEPJGB_.get(index);
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 12;
+    public static final int PROGRESS_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair progress_;
     /**
-     * <code>.Uint32Pair progress = 12;</code>
+     * <code>.Uint32Pair progress = 20001;</code>
      * @return Whether the progress field is set.
      */
     @java.lang.Override
@@ -183,7 +183,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Uint32Pair progress = 12;</code>
+     * <code>.Uint32Pair progress = 20001;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -191,17 +191,17 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       return progress_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : progress_;
     }
     /**
-     * <code>.Uint32Pair progress = 12;</code>
+     * <code>.Uint32Pair progress = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getProgressOrBuilder() {
       return progress_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : progress_;
     }
 
-    public static final int MAX_HP_FIELD_NUMBER = 15;
+    public static final int MAX_HP_FIELD_NUMBER = 20002;
     private int maxHp_ = 0;
     /**
-     * <code>uint32 max_hp = 15;</code>
+     * <code>uint32 max_hp = 20002;</code>
      * @return The maxHp.
      */
     @java.lang.Override
@@ -209,10 +209,10 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       return maxHp_;
     }
 
-    public static final int HOAOJBKJFLE_FIELD_NUMBER = 6;
+    public static final int HOAOJBKJFLE_FIELD_NUMBER = 20003;
     private int hOAOJBKJFLE_ = 0;
     /**
-     * <code>uint32 HOAOJBKJFLE = 6;</code>
+     * <code>uint32 HOAOJBKJFLE = 20003;</code>
      * @return The hOAOJBKJFLE.
      */
     @java.lang.Override
@@ -220,10 +220,10 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       return hOAOJBKJFLE_;
     }
 
-    public static final int HP_FIELD_NUMBER = 5;
+    public static final int HP_FIELD_NUMBER = 20004;
     private int hp_ = 0;
     /**
-     * <code>uint32 hp = 5;</code>
+     * <code>uint32 hp = 20004;</code>
      * @return The hp.
      */
     @java.lang.Override
@@ -245,33 +245,25 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hp_ != 0) {
-        output.writeUInt32(5, hp_);
-      }
-      if (hOAOJBKJFLE_ != 0) {
-        output.writeUInt32(6, hOAOJBKJFLE_);
-      }
       for (int i = 0; i < cLKEEOEPJGB_.size(); i++) {
-        output.writeMessage(11, cLKEEOEPJGB_.get(i));
+        output.writeMessage(20000, cLKEEOEPJGB_.get(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getProgress());
+        output.writeMessage(20001, getProgress());
       }
       if (maxHp_ != 0) {
-        output.writeUInt32(15, maxHp_);
+        output.writeUInt32(20002, maxHp_);
+      }
+      if (hOAOJBKJFLE_ != 0) {
+        output.writeUInt32(20003, hOAOJBKJFLE_);
+      }
+      if (hp_ != 0) {
+        output.writeUInt32(20004, hp_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, hp_);
-      }
-      if (hOAOJBKJFLE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, hOAOJBKJFLE_);
-      }
 
           {
             final int count = cLKEEOEPJGB_.size();
@@ -279,15 +271,23 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(cLKEEOEPJGB_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getProgress());
+          .computeMessageSize(20001, getProgress());
       }
       if (maxHp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, maxHp_);
+          .computeUInt32Size(20002, maxHp_);
+      }
+      if (hOAOJBKJFLE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, hOAOJBKJFLE_);
+      }
+      if (hp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, hp_);
       }
       return size;
     }
@@ -643,17 +643,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
-                hp_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 40
-              case 48: {
-                hOAOJBKJFLE_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 90: {
+              case 160002: {
                 emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.parser(),
@@ -665,19 +655,29 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
                   cLKEEOEPJGBBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
-              case 98: {
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetProgressFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 98
-              case 120: {
+              } // case 160010
+              case 160016: {
                 maxHp_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 160016
+              case 160024: {
+                hOAOJBKJFLE_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                hp_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -708,7 +708,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINEOrBuilder> cLKEEOEPJGBBuilder_;
 
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE> getCLKEEOEPJGBList() {
         if (cLKEEOEPJGBBuilder_ == null) {
@@ -718,7 +718,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public int getCLKEEOEPJGBCount() {
         if (cLKEEOEPJGBBuilder_ == null) {
@@ -728,7 +728,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE getCLKEEOEPJGB(int index) {
         if (cLKEEOEPJGBBuilder_ == null) {
@@ -738,7 +738,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder setCLKEEOEPJGB(
           int index, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE value) {
@@ -753,7 +753,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder setCLKEEOEPJGB(
           int index, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder builderForValue) {
@@ -767,7 +767,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder addCLKEEOEPJGB(emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE value) {
         if (cLKEEOEPJGBBuilder_ == null) {
@@ -781,7 +781,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder addCLKEEOEPJGB(
           int index, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE value) {
@@ -796,7 +796,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder addCLKEEOEPJGB(
           emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder builderForValue) {
@@ -810,7 +810,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder addCLKEEOEPJGB(
           int index, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder builderForValue) {
@@ -824,7 +824,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder addAllCLKEEOEPJGB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE> values) {
@@ -839,7 +839,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder clearCLKEEOEPJGB() {
         if (cLKEEOEPJGBBuilder_ == null) {
@@ -852,7 +852,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public Builder removeCLKEEOEPJGB(int index) {
         if (cLKEEOEPJGBBuilder_ == null) {
@@ -865,14 +865,14 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder getCLKEEOEPJGBBuilder(
           int index) {
         return internalGetCLKEEOEPJGBFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINEOrBuilder getCLKEEOEPJGBOrBuilder(
           int index) {
@@ -882,7 +882,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINEOrBuilder> 
            getCLKEEOEPJGBOrBuilderList() {
@@ -893,14 +893,14 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder addCLKEEOEPJGBBuilder() {
         return internalGetCLKEEOEPJGBFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.getDefaultInstance());
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder addCLKEEOEPJGBBuilder(
           int index) {
@@ -908,7 +908,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.getDefaultInstance());
       }
       /**
-       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 11;</code>
+       * <code>repeated .EPHKKEDNINE CLKEEOEPJGB = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EPHKKEDNINEOuterClass.EPHKKEDNINE.Builder> 
            getCLKEEOEPJGBBuilderList() {
@@ -933,14 +933,14 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> progressBuilder_;
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        * @return Whether the progress field is set.
        */
       public boolean hasProgress() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        * @return The progress.
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getProgress() {
@@ -951,7 +951,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        */
       public Builder setProgress(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (progressBuilder_ == null) {
@@ -965,7 +965,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        */
       public Builder setProgress(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -979,7 +979,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        */
       public Builder mergeProgress(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (progressBuilder_ == null) {
@@ -1000,7 +1000,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        */
       public Builder clearProgress() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1013,7 +1013,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getProgressBuilder() {
         bitField0_ |= 0x00000002;
@@ -1021,7 +1021,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetProgressFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getProgressOrBuilder() {
         if (progressBuilder_ != null) {
@@ -1032,7 +1032,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Uint32Pair progress = 12;</code>
+       * <code>.Uint32Pair progress = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -1050,7 +1050,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int maxHp_ ;
       /**
-       * <code>uint32 max_hp = 15;</code>
+       * <code>uint32 max_hp = 20002;</code>
        * @return The maxHp.
        */
       @java.lang.Override
@@ -1058,7 +1058,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return maxHp_;
       }
       /**
-       * <code>uint32 max_hp = 15;</code>
+       * <code>uint32 max_hp = 20002;</code>
        * @param value The maxHp to set.
        * @return This builder for chaining.
        */
@@ -1070,7 +1070,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 max_hp = 15;</code>
+       * <code>uint32 max_hp = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxHp() {
@@ -1082,7 +1082,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hOAOJBKJFLE_ ;
       /**
-       * <code>uint32 HOAOJBKJFLE = 6;</code>
+       * <code>uint32 HOAOJBKJFLE = 20003;</code>
        * @return The hOAOJBKJFLE.
        */
       @java.lang.Override
@@ -1090,7 +1090,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return hOAOJBKJFLE_;
       }
       /**
-       * <code>uint32 HOAOJBKJFLE = 6;</code>
+       * <code>uint32 HOAOJBKJFLE = 20003;</code>
        * @param value The hOAOJBKJFLE to set.
        * @return This builder for chaining.
        */
@@ -1102,7 +1102,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HOAOJBKJFLE = 6;</code>
+       * <code>uint32 HOAOJBKJFLE = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearHOAOJBKJFLE() {
@@ -1114,7 +1114,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hp_ ;
       /**
-       * <code>uint32 hp = 5;</code>
+       * <code>uint32 hp = 20004;</code>
        * @return The hp.
        */
       @java.lang.Override
@@ -1122,7 +1122,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return hp_;
       }
       /**
-       * <code>uint32 hp = 5;</code>
+       * <code>uint32 hp = 20004;</code>
        * @param value The hp to set.
        * @return This builder for chaining.
        */
@@ -1134,7 +1134,7 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 hp = 5;</code>
+       * <code>uint32 hp = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearHp() {
@@ -1210,11 +1210,11 @@ public final class KLCNKCBIENBOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021KLCNKCBIENB.proto\032\021EPHKKEDNINE.proto\032\020" +
-      "Uint32Pair.proto\"\200\001\n\013KLCNKCBIENB\022!\n\013CLKE" +
-      "EOEPJGB\030\013 \003(\0132\014.EPHKKEDNINE\022\035\n\010progress\030" +
-      "\014 \001(\0132\013.Uint32Pair\022\016\n\006max_hp\030\017 \001(\r\022\023\n\013HO" +
-      "AOJBKJFLE\030\006 \001(\r\022\n\n\002hp\030\005 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "Uint32Pair.proto\"\212\001\n\013KLCNKCBIENB\022#\n\013CLKE" +
+      "EOEPJGB\030\240\234\001 \003(\0132\014.EPHKKEDNINE\022\037\n\010progres" +
+      "s\030\241\234\001 \001(\0132\013.Uint32Pair\022\020\n\006max_hp\030\242\234\001 \001(\r" +
+      "\022\025\n\013HOAOJBKJFLE\030\243\234\001 \001(\r\022\014\n\002hp\030\244\234\001 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

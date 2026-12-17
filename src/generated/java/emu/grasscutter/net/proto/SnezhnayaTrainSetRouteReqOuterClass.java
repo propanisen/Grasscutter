@@ -31,54 +31,54 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 source_id = 2;</code>
+     * <code>uint32 source_id = 20000;</code>
      * @return The sourceId.
      */
     int getSourceId();
 
     /**
-     * <code>repeated uint32 station_list = 4;</code>
+     * <code>repeated uint32 station_list = 20001;</code>
      * @return A list containing the stationList.
      */
     java.util.List<java.lang.Integer> getStationListList();
     /**
-     * <code>repeated uint32 station_list = 4;</code>
+     * <code>repeated uint32 station_list = 20001;</code>
      * @return The count of stationList.
      */
     int getStationListCount();
     /**
-     * <code>repeated uint32 station_list = 4;</code>
+     * <code>repeated uint32 station_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The stationList at the given index.
      */
     int getStationList(int index);
 
     /**
-     * <code>uint32 dest_station_id = 6;</code>
+     * <code>uint32 dest_station_id = 20002;</code>
      * @return The destStationId.
      */
     int getDestStationId();
 
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute> 
         getRouteListList();
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute getRouteList(int index);
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     int getRouteListCount();
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRouteOrBuilder> 
         getRouteListOrBuilderList();
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRouteOrBuilder getRouteListOrBuilder(
         int index);
@@ -127,10 +127,10 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainSetRouteReq.class, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainSetRouteReq.Builder.class);
     }
 
-    public static final int SOURCE_ID_FIELD_NUMBER = 2;
+    public static final int SOURCE_ID_FIELD_NUMBER = 20000;
     private int sourceId_ = 0;
     /**
-     * <code>uint32 source_id = 2;</code>
+     * <code>uint32 source_id = 20000;</code>
      * @return The sourceId.
      */
     @java.lang.Override
@@ -138,12 +138,12 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       return sourceId_;
     }
 
-    public static final int STATION_LIST_FIELD_NUMBER = 4;
+    public static final int STATION_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList stationList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 station_list = 4;</code>
+     * <code>repeated uint32 station_list = 20001;</code>
      * @return A list containing the stationList.
      */
     @java.lang.Override
@@ -152,14 +152,14 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       return stationList_;
     }
     /**
-     * <code>repeated uint32 station_list = 4;</code>
+     * <code>repeated uint32 station_list = 20001;</code>
      * @return The count of stationList.
      */
     public int getStationListCount() {
       return stationList_.size();
     }
     /**
-     * <code>repeated uint32 station_list = 4;</code>
+     * <code>repeated uint32 station_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The stationList at the given index.
      */
@@ -168,10 +168,10 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
     }
     private int stationListMemoizedSerializedSize = -1;
 
-    public static final int DEST_STATION_ID_FIELD_NUMBER = 6;
+    public static final int DEST_STATION_ID_FIELD_NUMBER = 20002;
     private int destStationId_ = 0;
     /**
-     * <code>uint32 dest_station_id = 6;</code>
+     * <code>uint32 dest_station_id = 20002;</code>
      * @return The destStationId.
      */
     @java.lang.Override
@@ -179,18 +179,18 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       return destStationId_;
     }
 
-    public static final int ROUTE_LIST_FIELD_NUMBER = 7;
+    public static final int ROUTE_LIST_FIELD_NUMBER = 20003;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute> routeList_;
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute> getRouteListList() {
       return routeList_;
     }
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRouteOrBuilder> 
@@ -198,21 +198,21 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       return routeList_;
     }
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     @java.lang.Override
     public int getRouteListCount() {
       return routeList_.size();
     }
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute getRouteList(int index) {
       return routeList_.get(index);
     }
     /**
-     * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+     * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRouteOrBuilder getRouteListOrBuilder(
@@ -236,20 +236,20 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
                         throws java.io.IOException {
       getSerializedSize();
       if (sourceId_ != 0) {
-        output.writeUInt32(2, sourceId_);
+        output.writeUInt32(20000, sourceId_);
       }
       if (getStationListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(stationListMemoizedSerializedSize);
       }
       for (int i = 0; i < stationList_.size(); i++) {
         output.writeUInt32NoTag(stationList_.getInt(i));
       }
       if (destStationId_ != 0) {
-        output.writeUInt32(6, destStationId_);
+        output.writeUInt32(20002, destStationId_);
       }
       for (int i = 0; i < routeList_.size(); i++) {
-        output.writeMessage(7, routeList_.get(i));
+        output.writeMessage(20003, routeList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -257,7 +257,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       int size = 0;
       if (sourceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, sourceId_);
+          .computeUInt32Size(20000, sourceId_);
       }
       {
         int dataSize = 0;
@@ -267,7 +267,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         }
         size += dataSize;
         if (!getStationListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -275,7 +275,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       }
       if (destStationId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, destStationId_);
+          .computeUInt32Size(20002, destStationId_);
       }
 
           {
@@ -284,7 +284,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(routeList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -619,18 +619,18 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 160000: {
                 sourceId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 32: {
+              } // case 160000
+              case 160008: {
                 int v = input.readUInt32();
                 ensureStationListIsMutable();
                 stationList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureStationListIsMutable();
@@ -639,13 +639,13 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 48: {
+              } // case 160010
+              case 160016: {
                 destStationId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
-              case 58: {
+              } // case 160016
+              case 160026: {
                 emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.parser(),
@@ -657,7 +657,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
                   routeListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 160026
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -677,7 +677,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
 
       private int sourceId_ ;
       /**
-       * <code>uint32 source_id = 2;</code>
+       * <code>uint32 source_id = 20000;</code>
        * @return The sourceId.
        */
       @java.lang.Override
@@ -685,7 +685,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return sourceId_;
       }
       /**
-       * <code>uint32 source_id = 2;</code>
+       * <code>uint32 source_id = 20000;</code>
        * @param value The sourceId to set.
        * @return This builder for chaining.
        */
@@ -697,7 +697,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 source_id = 2;</code>
+       * <code>uint32 source_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceId() {
@@ -715,7 +715,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 station_list = 4;</code>
+       * <code>repeated uint32 station_list = 20001;</code>
        * @return A list containing the stationList.
        */
       public java.util.List<java.lang.Integer>
@@ -724,14 +724,14 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return stationList_;
       }
       /**
-       * <code>repeated uint32 station_list = 4;</code>
+       * <code>repeated uint32 station_list = 20001;</code>
        * @return The count of stationList.
        */
       public int getStationListCount() {
         return stationList_.size();
       }
       /**
-       * <code>repeated uint32 station_list = 4;</code>
+       * <code>repeated uint32 station_list = 20001;</code>
        * @param index The index of the element to return.
        * @return The stationList at the given index.
        */
@@ -739,7 +739,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return stationList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 station_list = 4;</code>
+       * <code>repeated uint32 station_list = 20001;</code>
        * @param index The index to set the value at.
        * @param value The stationList to set.
        * @return This builder for chaining.
@@ -754,7 +754,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 station_list = 4;</code>
+       * <code>repeated uint32 station_list = 20001;</code>
        * @param value The stationList to add.
        * @return This builder for chaining.
        */
@@ -767,7 +767,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 station_list = 4;</code>
+       * <code>repeated uint32 station_list = 20001;</code>
        * @param values The stationList to add.
        * @return This builder for chaining.
        */
@@ -781,7 +781,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 station_list = 4;</code>
+       * <code>repeated uint32 station_list = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearStationList() {
@@ -793,7 +793,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
 
       private int destStationId_ ;
       /**
-       * <code>uint32 dest_station_id = 6;</code>
+       * <code>uint32 dest_station_id = 20002;</code>
        * @return The destStationId.
        */
       @java.lang.Override
@@ -801,7 +801,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return destStationId_;
       }
       /**
-       * <code>uint32 dest_station_id = 6;</code>
+       * <code>uint32 dest_station_id = 20002;</code>
        * @param value The destStationId to set.
        * @return This builder for chaining.
        */
@@ -813,7 +813,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 dest_station_id = 6;</code>
+       * <code>uint32 dest_station_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearDestStationId() {
@@ -836,7 +836,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
           emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRouteOrBuilder> routeListBuilder_;
 
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute> getRouteListList() {
         if (routeListBuilder_ == null) {
@@ -846,7 +846,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public int getRouteListCount() {
         if (routeListBuilder_ == null) {
@@ -856,7 +856,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute getRouteList(int index) {
         if (routeListBuilder_ == null) {
@@ -866,7 +866,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder setRouteList(
           int index, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute value) {
@@ -881,7 +881,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder setRouteList(
           int index, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder builderForValue) {
@@ -895,7 +895,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder addRouteList(emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute value) {
         if (routeListBuilder_ == null) {
@@ -909,7 +909,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder addRouteList(
           int index, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute value) {
@@ -924,7 +924,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder addRouteList(
           emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder builderForValue) {
@@ -938,7 +938,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder addRouteList(
           int index, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder builderForValue) {
@@ -952,7 +952,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder addAllRouteList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute> values) {
@@ -967,7 +967,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder clearRouteList() {
         if (routeListBuilder_ == null) {
@@ -980,7 +980,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public Builder removeRouteList(int index) {
         if (routeListBuilder_ == null) {
@@ -993,14 +993,14 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder getRouteListBuilder(
           int index) {
         return internalGetRouteListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRouteOrBuilder getRouteListOrBuilder(
           int index) {
@@ -1010,7 +1010,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRouteOrBuilder> 
            getRouteListOrBuilderList() {
@@ -1021,14 +1021,14 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder addRouteListBuilder() {
         return internalGetRouteListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.getDefaultInstance());
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder addRouteListBuilder(
           int index) {
@@ -1036,7 +1036,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.getDefaultInstance());
       }
       /**
-       * <code>repeated .SnezhnayaTrainRoute route_list = 7;</code>
+       * <code>repeated .SnezhnayaTrainRoute route_list = 20003;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder> 
            getRouteListBuilderList() {
@@ -1113,17 +1113,17 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 point_list = 1;</code>
+     * <code>repeated uint32 point_list = 20000;</code>
      * @return A list containing the pointList.
      */
     java.util.List<java.lang.Integer> getPointListList();
     /**
-     * <code>repeated uint32 point_list = 1;</code>
+     * <code>repeated uint32 point_list = 20000;</code>
      * @return The count of pointList.
      */
     int getPointListCount();
     /**
-     * <code>repeated uint32 point_list = 1;</code>
+     * <code>repeated uint32 point_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The pointList at the given index.
      */
@@ -1172,12 +1172,12 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.class, emu.grasscutter.net.proto.SnezhnayaTrainSetRouteReqOuterClass.SnezhnayaTrainRoute.Builder.class);
     }
 
-    public static final int POINT_LIST_FIELD_NUMBER = 1;
+    public static final int POINT_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList pointList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 point_list = 1;</code>
+     * <code>repeated uint32 point_list = 20000;</code>
      * @return A list containing the pointList.
      */
     @java.lang.Override
@@ -1186,14 +1186,14 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       return pointList_;
     }
     /**
-     * <code>repeated uint32 point_list = 1;</code>
+     * <code>repeated uint32 point_list = 20000;</code>
      * @return The count of pointList.
      */
     public int getPointListCount() {
       return pointList_.size();
     }
     /**
-     * <code>repeated uint32 point_list = 1;</code>
+     * <code>repeated uint32 point_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The pointList at the given index.
      */
@@ -1218,7 +1218,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
                         throws java.io.IOException {
       getSerializedSize();
       if (getPointListList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(pointListMemoizedSerializedSize);
       }
       for (int i = 0; i < pointList_.size(); i++) {
@@ -1236,7 +1236,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         }
         size += dataSize;
         if (!getPointListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -1501,13 +1501,13 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensurePointListIsMutable();
                 pointList_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePointListIsMutable();
@@ -1516,7 +1516,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1542,7 +1542,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 point_list = 1;</code>
+       * <code>repeated uint32 point_list = 20000;</code>
        * @return A list containing the pointList.
        */
       public java.util.List<java.lang.Integer>
@@ -1551,14 +1551,14 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return pointList_;
       }
       /**
-       * <code>repeated uint32 point_list = 1;</code>
+       * <code>repeated uint32 point_list = 20000;</code>
        * @return The count of pointList.
        */
       public int getPointListCount() {
         return pointList_.size();
       }
       /**
-       * <code>repeated uint32 point_list = 1;</code>
+       * <code>repeated uint32 point_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The pointList at the given index.
        */
@@ -1566,7 +1566,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return pointList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 point_list = 1;</code>
+       * <code>repeated uint32 point_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The pointList to set.
        * @return This builder for chaining.
@@ -1581,7 +1581,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 point_list = 1;</code>
+       * <code>repeated uint32 point_list = 20000;</code>
        * @param value The pointList to add.
        * @return This builder for chaining.
        */
@@ -1594,7 +1594,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 point_list = 1;</code>
+       * <code>repeated uint32 point_list = 20000;</code>
        * @param values The pointList to add.
        * @return This builder for chaining.
        */
@@ -1608,7 +1608,7 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 point_list = 1;</code>
+       * <code>repeated uint32 point_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointList() {
@@ -1688,13 +1688,13 @@ public final class SnezhnayaTrainSetRouteReqOuterClass extends com.google.protob
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037SnezhnayaTrainSetRouteReq.proto\"\207\001\n\031Sn" +
-      "ezhnayaTrainSetRouteReq\022\021\n\tsource_id\030\002 \001" +
-      "(\r\022\024\n\014station_list\030\004 \003(\r\022\027\n\017dest_station" +
-      "_id\030\006 \001(\r\022(\n\nroute_list\030\007 \003(\0132\024.Snezhnay" +
-      "aTrainRoute\")\n\023SnezhnayaTrainRoute\022\022\n\npo" +
-      "int_list\030\001 \003(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\037SnezhnayaTrainSetRouteReq.proto\"\217\001\n\031Sn" +
+      "ezhnayaTrainSetRouteReq\022\023\n\tsource_id\030\240\234\001" +
+      " \001(\r\022\026\n\014station_list\030\241\234\001 \003(\r\022\031\n\017dest_sta" +
+      "tion_id\030\242\234\001 \001(\r\022*\n\nroute_list\030\243\234\001 \003(\0132\024." +
+      "SnezhnayaTrainRoute\"+\n\023SnezhnayaTrainRou" +
+      "te\022\024\n\npoint_list\030\240\234\001 \003(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

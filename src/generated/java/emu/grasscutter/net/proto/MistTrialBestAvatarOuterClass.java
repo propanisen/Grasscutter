@@ -31,24 +31,24 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 costume_id = 11;</code>
+     * <code>uint32 costume_id = 6;</code>
      * @return The costumeId.
      */
     int getCostumeId();
 
     /**
-     * <code>uint32 avatar_id = 3;</code>
+     * <code>uint32 avatar_id = 10;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>.AvatarType avatar_type = 5;</code>
+     * <code>.AvatarType avatar_type = 7;</code>
      * @return The enum numeric value on the wire for avatarType.
      */
     int getAvatarTypeValue();
     /**
-     * <code>.AvatarType avatar_type = 5;</code>
+     * <code>.AvatarType avatar_type = 7;</code>
      * @return The avatarType.
      */
     emu.grasscutter.net.proto.AvatarTypeOuterClass.AvatarType getAvatarType();
@@ -96,10 +96,10 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder.class);
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 11;
+    public static final int COSTUME_ID_FIELD_NUMBER = 6;
     private int costumeId_ = 0;
     /**
-     * <code>uint32 costume_id = 11;</code>
+     * <code>uint32 costume_id = 6;</code>
      * @return The costumeId.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
       return costumeId_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 3;
+    public static final int AVATAR_ID_FIELD_NUMBER = 10;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 3;</code>
+     * <code>uint32 avatar_id = 10;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -118,17 +118,17 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
       return avatarId_;
     }
 
-    public static final int AVATAR_TYPE_FIELD_NUMBER = 5;
+    public static final int AVATAR_TYPE_FIELD_NUMBER = 7;
     private int avatarType_ = 0;
     /**
-     * <code>.AvatarType avatar_type = 5;</code>
+     * <code>.AvatarType avatar_type = 7;</code>
      * @return The enum numeric value on the wire for avatarType.
      */
     @java.lang.Override public int getAvatarTypeValue() {
       return avatarType_;
     }
     /**
-     * <code>.AvatarType avatar_type = 5;</code>
+     * <code>.AvatarType avatar_type = 7;</code>
      * @return The avatarType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.AvatarTypeOuterClass.AvatarType getAvatarType() {
@@ -150,30 +150,30 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarId_ != 0) {
-        output.writeUInt32(3, avatarId_);
+      if (costumeId_ != 0) {
+        output.writeUInt32(6, costumeId_);
       }
       if (avatarType_ != emu.grasscutter.net.proto.AvatarTypeOuterClass.AvatarType.AvatarType_NONE.getNumber()) {
-        output.writeEnum(5, avatarType_);
+        output.writeEnum(7, avatarType_);
       }
-      if (costumeId_ != 0) {
-        output.writeUInt32(11, costumeId_);
+      if (avatarId_ != 0) {
+        output.writeUInt32(10, avatarId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarId_ != 0) {
+      if (costumeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, avatarId_);
+          .computeUInt32Size(6, costumeId_);
       }
       if (avatarType_ != emu.grasscutter.net.proto.AvatarTypeOuterClass.AvatarType.AvatarType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, avatarType_);
+          .computeEnumSize(7, avatarType_);
       }
-      if (costumeId_ != 0) {
+      if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, costumeId_);
+          .computeUInt32Size(10, avatarId_);
       }
       return size;
     }
@@ -444,21 +444,21 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 24: {
-                avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 40: {
-                avatarType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 88: {
+              case 48: {
                 costumeId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 48
+              case 56: {
+                avatarType_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 80: {
+                avatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -478,7 +478,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
 
       private int costumeId_ ;
       /**
-       * <code>uint32 costume_id = 11;</code>
+       * <code>uint32 costume_id = 6;</code>
        * @return The costumeId.
        */
       @java.lang.Override
@@ -486,7 +486,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
         return costumeId_;
       }
       /**
-       * <code>uint32 costume_id = 11;</code>
+       * <code>uint32 costume_id = 6;</code>
        * @param value The costumeId to set.
        * @return This builder for chaining.
        */
@@ -498,7 +498,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 costume_id = 11;</code>
+       * <code>uint32 costume_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
@@ -510,7 +510,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 10;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -518,7 +518,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 10;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -530,7 +530,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 3;</code>
+       * <code>uint32 avatar_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -542,14 +542,14 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
 
       private int avatarType_ = 0;
       /**
-       * <code>.AvatarType avatar_type = 5;</code>
+       * <code>.AvatarType avatar_type = 7;</code>
        * @return The enum numeric value on the wire for avatarType.
        */
       @java.lang.Override public int getAvatarTypeValue() {
         return avatarType_;
       }
       /**
-       * <code>.AvatarType avatar_type = 5;</code>
+       * <code>.AvatarType avatar_type = 7;</code>
        * @param value The enum numeric value on the wire for avatarType to set.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.AvatarType avatar_type = 5;</code>
+       * <code>.AvatarType avatar_type = 7;</code>
        * @return The avatarType.
        */
       @java.lang.Override
@@ -569,7 +569,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
         return result == null ? emu.grasscutter.net.proto.AvatarTypeOuterClass.AvatarType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.AvatarType avatar_type = 5;</code>
+       * <code>.AvatarType avatar_type = 7;</code>
        * @param value The avatarType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -582,7 +582,7 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.AvatarType avatar_type = 5;</code>
+       * <code>.AvatarType avatar_type = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarType() {
@@ -659,8 +659,8 @@ public final class MistTrialBestAvatarOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031MistTrialBestAvatar.proto\032\020AvatarType." +
       "proto\"^\n\023MistTrialBestAvatar\022\022\n\ncostume_" +
-      "id\030\013 \001(\r\022\021\n\tavatar_id\030\003 \001(\r\022 \n\013avatar_ty" +
-      "pe\030\005 \001(\0162\013.AvatarTypeB\033\n\031emu.grasscutter" +
+      "id\030\006 \001(\r\022\021\n\tavatar_id\030\n \001(\r\022 \n\013avatar_ty" +
+      "pe\030\007 \001(\0162\013.AvatarTypeB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

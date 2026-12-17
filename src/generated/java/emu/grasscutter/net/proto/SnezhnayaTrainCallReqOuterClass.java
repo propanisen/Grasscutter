@@ -31,17 +31,17 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.BMJNJLKCODG curve_info = 20000;</code>
      * @return Whether the curveInfo field is set.
      */
     boolean hasCurveInfo();
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.BMJNJLKCODG curve_info = 20000;</code>
      * @return The curveInfo.
      */
     emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG getCurveInfo();
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.BMJNJLKCODG curve_info = 20000;</code>
      */
     emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder getCurveInfoOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int CURVE_INFO_FIELD_NUMBER = 14;
+    public static final int CURVE_INFO_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG curveInfo_;
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.BMJNJLKCODG curve_info = 20000;</code>
      * @return Whether the curveInfo field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.BMJNJLKCODG curve_info = 20000;</code>
      * @return The curveInfo.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       return curveInfo_ == null ? emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.getDefaultInstance() : curveInfo_;
     }
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.BMJNJLKCODG curve_info = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder getCurveInfoOrBuilder() {
@@ -129,7 +129,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getCurveInfo());
+        output.writeMessage(20000, getCurveInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getCurveInfo());
+          .computeMessageSize(20000, getCurveInfo());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 114: {
+              case 160002: {
                 input.readMessage(
                     internalGetCurveInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder> curveInfoBuilder_;
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        * @return Whether the curveInfo field is set.
        */
       public boolean hasCurveInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        * @return The curveInfo.
        */
       public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG getCurveInfo() {
@@ -453,7 +453,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        */
       public Builder setCurveInfo(emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG value) {
         if (curveInfoBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        */
       public Builder setCurveInfo(
           emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        */
       public Builder mergeCurveInfo(emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG value) {
         if (curveInfoBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        */
       public Builder clearCurveInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        */
       public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder getCurveInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         return internalGetCurveInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        */
       public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder getCurveInfoOrBuilder() {
         if (curveInfoBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.BMJNJLKCODG curve_info = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder> 
@@ -616,9 +616,9 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033SnezhnayaTrainCallReq.proto\032\021BMJNJLKCO" +
-      "DG.proto\"9\n\025SnezhnayaTrainCallReq\022 \n\ncur" +
-      "ve_info\030\016 \001(\0132\014.BMJNJLKCODGB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "DG.proto\";\n\025SnezhnayaTrainCallReq\022\"\n\ncur" +
+      "ve_info\030\240\234\001 \001(\0132\014.BMJNJLKCODGB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -4,5 +4,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message IceCreatureLikeReq {
-  fixed64 guid = 14;
+  fixed64 guid = 15;
 }

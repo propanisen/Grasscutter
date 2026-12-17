@@ -31,48 +31,48 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+     * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
      * @return A list containing the dLDAJAHOKNI.
      */
     java.util.List<java.lang.Integer> getDLDAJAHOKNIList();
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+     * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
      * @return The count of dLDAJAHOKNI.
      */
     int getDLDAJAHOKNICount();
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+     * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
      * @param index The index of the element to return.
      * @return The dLDAJAHOKNI at the given index.
      */
     int getDLDAJAHOKNI(int index);
 
     /**
-     * <code>uint32 difficulty = 3;</code>
+     * <code>uint32 difficulty = 14;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>uint32 CJNILLPKODC = 11;</code>
+     * <code>uint32 CJNILLPKODC = 9;</code>
      * @return The cJNILLPKODC.
      */
     int getCJNILLPKODC();
 
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 cost_time = 12;</code>
+     * <code>uint32 cost_time = 2;</code>
      * @return The costTime.
      */
     int getCostTime();
@@ -120,12 +120,12 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo.class, emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo.Builder.class);
     }
 
-    public static final int DLDAJAHOKNI_FIELD_NUMBER = 2;
+    public static final int DLDAJAHOKNI_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList dLDAJAHOKNI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+     * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
      * @return A list containing the dLDAJAHOKNI.
      */
     @java.lang.Override
@@ -134,14 +134,14 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       return dLDAJAHOKNI_;
     }
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+     * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
      * @return The count of dLDAJAHOKNI.
      */
     public int getDLDAJAHOKNICount() {
       return dLDAJAHOKNI_.size();
     }
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+     * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
      * @param index The index of the element to return.
      * @return The dLDAJAHOKNI at the given index.
      */
@@ -150,10 +150,10 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
     }
     private int dLDAJAHOKNIMemoizedSerializedSize = -1;
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 3;
+    public static final int DIFFICULTY_FIELD_NUMBER = 14;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 3;</code>
+     * <code>uint32 difficulty = 14;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       return difficulty_;
     }
 
-    public static final int CJNILLPKODC_FIELD_NUMBER = 11;
+    public static final int CJNILLPKODC_FIELD_NUMBER = 9;
     private int cJNILLPKODC_ = 0;
     /**
-     * <code>uint32 CJNILLPKODC = 11;</code>
+     * <code>uint32 CJNILLPKODC = 9;</code>
      * @return The cJNILLPKODC.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       return cJNILLPKODC_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    public static final int LEVEL_ID_FIELD_NUMBER = 13;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       return levelId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       return isNewRecord_;
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 12;
+    public static final int COST_TIME_FIELD_NUMBER = 2;
     private int costTime_ = 0;
     /**
-     * <code>uint32 cost_time = 12;</code>
+     * <code>uint32 cost_time = 2;</code>
      * @return The costTime.
      */
     @java.lang.Override
@@ -220,32 +220,36 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (costTime_ != 0) {
+        output.writeUInt32(2, costTime_);
+      }
       if (getDLDAJAHOKNIList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(dLDAJAHOKNIMemoizedSerializedSize);
       }
       for (int i = 0; i < dLDAJAHOKNI_.size(); i++) {
         output.writeUInt32NoTag(dLDAJAHOKNI_.getInt(i));
       }
-      if (difficulty_ != 0) {
-        output.writeUInt32(3, difficulty_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
+      if (isNewRecord_ != false) {
+        output.writeBool(7, isNewRecord_);
       }
       if (cJNILLPKODC_ != 0) {
-        output.writeUInt32(11, cJNILLPKODC_);
+        output.writeUInt32(9, cJNILLPKODC_);
       }
-      if (costTime_ != 0) {
-        output.writeUInt32(12, costTime_);
+      if (levelId_ != 0) {
+        output.writeUInt32(13, levelId_);
       }
-      if (isNewRecord_ != false) {
-        output.writeBool(13, isNewRecord_);
+      if (difficulty_ != 0) {
+        output.writeUInt32(14, difficulty_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (costTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, costTime_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < dLDAJAHOKNI_.size(); i++) {
@@ -260,25 +264,21 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         }
         dLDAJAHOKNIMemoizedSerializedSize = dataSize;
       }
-      if (difficulty_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, difficulty_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
+          .computeBoolSize(7, isNewRecord_);
       }
       if (cJNILLPKODC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, cJNILLPKODC_);
+          .computeUInt32Size(9, cJNILLPKODC_);
       }
-      if (costTime_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, costTime_);
+          .computeUInt32Size(13, levelId_);
       }
-      if (isNewRecord_ != false) {
+      if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isNewRecord_);
+          .computeUInt32Size(14, difficulty_);
       }
       return size;
     }
@@ -596,12 +596,17 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
                 done = true;
                 break;
               case 16: {
+                costTime_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 16
+              case 24: {
                 int v = input.readUInt32();
                 ensureDLDAJAHOKNIIsMutable();
                 dLDAJAHOKNI_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDLDAJAHOKNIIsMutable();
@@ -610,32 +615,27 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 24: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 64: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 88: {
-                cJNILLPKODC_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 96: {
-                costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 96
-              case 104: {
+              } // case 26
+              case 56: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
+              } // case 56
+              case 72: {
+                cJNILLPKODC_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
+              case 104: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
               } // case 104
+              case 112: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -661,7 +661,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+       * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
        * @return A list containing the dLDAJAHOKNI.
        */
       public java.util.List<java.lang.Integer>
@@ -670,14 +670,14 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return dLDAJAHOKNI_;
       }
       /**
-       * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+       * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
        * @return The count of dLDAJAHOKNI.
        */
       public int getDLDAJAHOKNICount() {
         return dLDAJAHOKNI_.size();
       }
       /**
-       * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+       * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
        * @param index The index of the element to return.
        * @return The dLDAJAHOKNI at the given index.
        */
@@ -685,7 +685,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return dLDAJAHOKNI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+       * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
        * @param index The index to set the value at.
        * @param value The dLDAJAHOKNI to set.
        * @return This builder for chaining.
@@ -700,7 +700,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+       * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
        * @param value The dLDAJAHOKNI to add.
        * @return This builder for chaining.
        */
@@ -713,7 +713,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+       * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
        * @param values The dLDAJAHOKNI to add.
        * @return This builder for chaining.
        */
@@ -727,7 +727,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 DLDAJAHOKNI = 2;</code>
+       * <code>repeated uint32 DLDAJAHOKNI = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearDLDAJAHOKNI() {
@@ -739,7 +739,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 3;</code>
+       * <code>uint32 difficulty = 14;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -747,7 +747,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 3;</code>
+       * <code>uint32 difficulty = 14;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -759,7 +759,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 difficulty = 3;</code>
+       * <code>uint32 difficulty = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -771,7 +771,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
 
       private int cJNILLPKODC_ ;
       /**
-       * <code>uint32 CJNILLPKODC = 11;</code>
+       * <code>uint32 CJNILLPKODC = 9;</code>
        * @return The cJNILLPKODC.
        */
       @java.lang.Override
@@ -779,7 +779,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return cJNILLPKODC_;
       }
       /**
-       * <code>uint32 CJNILLPKODC = 11;</code>
+       * <code>uint32 CJNILLPKODC = 9;</code>
        * @param value The cJNILLPKODC to set.
        * @return This builder for chaining.
        */
@@ -791,7 +791,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 CJNILLPKODC = 11;</code>
+       * <code>uint32 CJNILLPKODC = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCJNILLPKODC() {
@@ -803,7 +803,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -811,7 +811,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 13;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -823,7 +823,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -835,7 +835,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 7;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -867,7 +867,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
 
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 12;</code>
+       * <code>uint32 cost_time = 2;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -875,7 +875,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 12;</code>
+       * <code>uint32 cost_time = 2;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
@@ -887,7 +887,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 cost_time = 12;</code>
+       * <code>uint32 cost_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
@@ -964,9 +964,9 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\"_NatlanDrillBattleSettleInfo.proto\"\230\001\n" +
       "\034_NatlanDrillBattleSettleInfo\022\023\n\013DLDAJAH" +
-      "OKNI\030\002 \003(\r\022\022\n\ndifficulty\030\003 \001(\r\022\023\n\013CJNILL" +
-      "PKODC\030\013 \001(\r\022\020\n\010level_id\030\010 \001(\r\022\025\n\ris_new_" +
-      "record\030\r \001(\010\022\021\n\tcost_time\030\014 \001(\rB\033\n\031emu.g" +
+      "OKNI\030\003 \003(\r\022\022\n\ndifficulty\030\016 \001(\r\022\023\n\013CJNILL" +
+      "PKODC\030\t \001(\r\022\020\n\010level_id\030\r \001(\r\022\025\n\ris_new_" +
+      "record\030\007 \001(\010\022\021\n\tcost_time\030\002 \001(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -55,7 +55,7 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
     int getVoteNegativeNum();
 
     /**
-     * <code>uint32 play_num = 13;</code>
+     * <code>uint32 play_num = 10;</code>
      * @return The playNum.
      */
     int getPlayNum();
@@ -146,10 +146,10 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       return VoteNegativeNum_;
     }
 
-    public static final int PLAY_NUM_FIELD_NUMBER = 13;
+    public static final int PLAY_NUM_FIELD_NUMBER = 10;
     private int playNum_ = 0;
     /**
-     * <code>uint32 play_num = 13;</code>
+     * <code>uint32 play_num = 10;</code>
      * @return The playNum.
      */
     @java.lang.Override
@@ -171,11 +171,11 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (playNum_ != 0) {
+        output.writeUInt32(10, playNum_);
+      }
       if (likeNum_ != 0) {
         output.writeUInt32(12, likeNum_);
-      }
-      if (playNum_ != 0) {
-        output.writeUInt32(13, playNum_);
       }
       if (VoteNeutralNum_ != 0) {
         output.writeUInt32(20000, VoteNeutralNum_);
@@ -190,13 +190,13 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (playNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, playNum_);
+      }
       if (likeNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, likeNum_);
-      }
-      if (playNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, playNum_);
       }
       if (VoteNeutralNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -502,16 +502,16 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
+              case 80: {
+                playNum_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 80
               case 96: {
                 likeNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 96
-              case 104: {
-                playNum_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 104
               case 160000: {
                 VoteNeutralNum_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -674,7 +674,7 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
 
       private int playNum_ ;
       /**
-       * <code>uint32 play_num = 13;</code>
+       * <code>uint32 play_num = 10;</code>
        * @return The playNum.
        */
       @java.lang.Override
@@ -682,7 +682,7 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
         return playNum_;
       }
       /**
-       * <code>uint32 play_num = 13;</code>
+       * <code>uint32 play_num = 10;</code>
        * @param value The playNum to set.
        * @return This builder for chaining.
        */
@@ -694,7 +694,7 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 play_num = 13;</code>
+       * <code>uint32 play_num = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayNum() {
@@ -773,7 +773,7 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       "ocial\022\033\n\021_vote_neutral_num\030\240\234\001 \001(\r\022\020\n\010li" +
       "ke_num\030\014 \001(\r\022\034\n\022_vote_positive_num\030\241\234\001 \001" +
       "(\r\022\034\n\022_vote_negative_num\030\242\234\001 \001(\r\022\020\n\010play" +
-      "_num\030\r \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "_num\030\n \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

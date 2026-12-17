@@ -6,6 +6,6 @@ import "WidgetSlotData.proto";
 import "WidgetSlotOp.proto";
 
 message WidgetSlotChangeNotify {
-  WidgetSlotData slot = 8;
-  WidgetSlotOp op = 3;
+  WidgetSlotData slot = 4;
+  WidgetSlotOp op = 9;
 }

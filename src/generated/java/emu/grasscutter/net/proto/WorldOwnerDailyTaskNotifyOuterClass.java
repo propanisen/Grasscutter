@@ -31,25 +31,25 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo> 
         getTaskListList();
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo getTaskList(int index);
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     int getTaskListCount();
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder> 
         getTaskListOrBuilderList();
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder getTaskListOrBuilder(
         int index);
@@ -61,7 +61,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
     int getFinishedDailyTaskNum();
 
     /**
-     * <code>uint32 filter_city_id = 3;</code>
+     * <code>uint32 filter_city_id = 1;</code>
      * @return The filterCityId.
      */
     int getFilterCityId();
@@ -109,18 +109,18 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.WorldOwnerDailyTaskNotifyOuterClass.WorldOwnerDailyTaskNotify.class, emu.grasscutter.net.proto.WorldOwnerDailyTaskNotifyOuterClass.WorldOwnerDailyTaskNotify.Builder.class);
     }
 
-    public static final int TASK_LIST_FIELD_NUMBER = 6;
+    public static final int TASK_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo> taskList_;
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo> getTaskListList() {
       return taskList_;
     }
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder> 
@@ -128,21 +128,21 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
       return taskList_;
     }
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     @java.lang.Override
     public int getTaskListCount() {
       return taskList_.size();
     }
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo getTaskList(int index) {
       return taskList_.get(index);
     }
     /**
-     * <code>repeated .DailyTaskInfo task_list = 6;</code>
+     * <code>repeated .DailyTaskInfo task_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder getTaskListOrBuilder(
@@ -161,10 +161,10 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
       return finishedDailyTaskNum_;
     }
 
-    public static final int FILTER_CITY_ID_FIELD_NUMBER = 3;
+    public static final int FILTER_CITY_ID_FIELD_NUMBER = 1;
     private int filterCityId_ = 0;
     /**
-     * <code>uint32 filter_city_id = 3;</code>
+     * <code>uint32 filter_city_id = 1;</code>
      * @return The filterCityId.
      */
     @java.lang.Override
@@ -187,13 +187,13 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (filterCityId_ != 0) {
-        output.writeUInt32(3, filterCityId_);
-      }
-      for (int i = 0; i < taskList_.size(); i++) {
-        output.writeMessage(6, taskList_.get(i));
+        output.writeUInt32(1, filterCityId_);
       }
       if (finishedDailyTaskNum_ != 0) {
         output.writeUInt32(8, finishedDailyTaskNum_);
+      }
+      for (int i = 0; i < taskList_.size(); i++) {
+        output.writeMessage(10, taskList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -201,7 +201,11 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
       int size = 0;
       if (filterCityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, filterCityId_);
+          .computeUInt32Size(1, filterCityId_);
+      }
+      if (finishedDailyTaskNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, finishedDailyTaskNum_);
       }
 
           {
@@ -212,10 +216,6 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
             }
             size += 1 * count;
           }
-      if (finishedDailyTaskNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, finishedDailyTaskNum_);
-      }
       return size;
     }
     @java.lang.Override
@@ -527,12 +527,17 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 filterCityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
-              case 50: {
+              } // case 8
+              case 64: {
+                finishedDailyTaskNum_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              case 82: {
                 emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.parser(),
@@ -544,12 +549,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
                   taskListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 64: {
-                finishedDailyTaskNum_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
           emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder> taskListBuilder_;
 
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo> getTaskListList() {
         if (taskListBuilder_ == null) {
@@ -590,7 +590,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public int getTaskListCount() {
         if (taskListBuilder_ == null) {
@@ -600,7 +600,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo getTaskList(int index) {
         if (taskListBuilder_ == null) {
@@ -610,7 +610,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder setTaskList(
           int index, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo value) {
@@ -625,7 +625,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder setTaskList(
           int index, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder addTaskList(emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo value) {
         if (taskListBuilder_ == null) {
@@ -653,7 +653,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder addTaskList(
           int index, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo value) {
@@ -668,7 +668,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder addTaskList(
           emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder builderForValue) {
@@ -682,7 +682,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder addTaskList(
           int index, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder builderForValue) {
@@ -696,7 +696,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder addAllTaskList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo> values) {
@@ -711,7 +711,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder clearTaskList() {
         if (taskListBuilder_ == null) {
@@ -724,7 +724,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public Builder removeTaskList(int index) {
         if (taskListBuilder_ == null) {
@@ -737,14 +737,14 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder getTaskListBuilder(
           int index) {
         return internalGetTaskListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder getTaskListOrBuilder(
           int index) {
@@ -754,7 +754,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfoOrBuilder> 
            getTaskListOrBuilderList() {
@@ -765,14 +765,14 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder addTaskListBuilder() {
         return internalGetTaskListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder addTaskListBuilder(
           int index) {
@@ -780,7 +780,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .DailyTaskInfo task_list = 6;</code>
+       * <code>repeated .DailyTaskInfo task_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DailyTaskInfoOuterClass.DailyTaskInfo.Builder> 
            getTaskListBuilderList() {
@@ -835,7 +835,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
 
       private int filterCityId_ ;
       /**
-       * <code>uint32 filter_city_id = 3;</code>
+       * <code>uint32 filter_city_id = 1;</code>
        * @return The filterCityId.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return filterCityId_;
       }
       /**
-       * <code>uint32 filter_city_id = 3;</code>
+       * <code>uint32 filter_city_id = 1;</code>
        * @param value The filterCityId to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 filter_city_id = 3;</code>
+       * <code>uint32 filter_city_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearFilterCityId() {
@@ -932,9 +932,9 @@ public final class WorldOwnerDailyTaskNotifyOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037WorldOwnerDailyTaskNotify.proto\032\023Daily" +
       "TaskInfo.proto\"w\n\031WorldOwnerDailyTaskNot" +
-      "ify\022!\n\ttask_list\030\006 \003(\0132\016.DailyTaskInfo\022\037" +
+      "ify\022!\n\ttask_list\030\n \003(\0132\016.DailyTaskInfo\022\037" +
       "\n\027finished_daily_task_num\030\010 \001(\r\022\026\n\016filte" +
-      "r_city_id\030\003 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "r_city_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,13 +31,13 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 20000;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>bool is_trial_avatar = 13;</code>
+     * <code>bool is_trial_avatar = 20001;</code>
      * @return The isTrialAvatar.
      */
     boolean getIsTrialAvatar();
@@ -84,10 +84,10 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.class, emu.grasscutter.net.proto.ILMONMILAFCOuterClass.ILMONMILAFC.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 2;
+    public static final int AVATAR_ID_FIELD_NUMBER = 20000;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 20000;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
       return avatarId_;
     }
 
-    public static final int IS_TRIAL_AVATAR_FIELD_NUMBER = 13;
+    public static final int IS_TRIAL_AVATAR_FIELD_NUMBER = 20001;
     private boolean isTrialAvatar_ = false;
     /**
-     * <code>bool is_trial_avatar = 13;</code>
+     * <code>bool is_trial_avatar = 20001;</code>
      * @return The isTrialAvatar.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarId_ != 0) {
-        output.writeUInt32(2, avatarId_);
+        output.writeUInt32(20000, avatarId_);
       }
       if (isTrialAvatar_ != false) {
-        output.writeBool(13, isTrialAvatar_);
+        output.writeBool(20001, isTrialAvatar_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, avatarId_);
+          .computeUInt32Size(20000, avatarId_);
       }
       if (isTrialAvatar_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isTrialAvatar_);
+          .computeBoolSize(20001, isTrialAvatar_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 160000: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 104: {
+              } // case 160000
+              case 160008: {
                 isTrialAvatar_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -459,7 +459,7 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isTrialAvatar_ ;
       /**
-       * <code>bool is_trial_avatar = 13;</code>
+       * <code>bool is_trial_avatar = 20001;</code>
        * @return The isTrialAvatar.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
         return isTrialAvatar_;
       }
       /**
-       * <code>bool is_trial_avatar = 13;</code>
+       * <code>bool is_trial_avatar = 20001;</code>
        * @param value The isTrialAvatar to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_trial_avatar = 13;</code>
+       * <code>bool is_trial_avatar = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTrialAvatar() {
@@ -554,9 +554,9 @@ public final class ILMONMILAFCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021ILMONMILAFC.proto\"9\n\013ILMONMILAFC\022\021\n\tav" +
-      "atar_id\030\002 \001(\r\022\027\n\017is_trial_avatar\030\r \001(\010B\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021ILMONMILAFC.proto\"=\n\013ILMONMILAFC\022\023\n\tav" +
+      "atar_id\030\240\234\001 \001(\r\022\031\n\017is_trial_avatar\030\241\234\001 \001" +
+      "(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

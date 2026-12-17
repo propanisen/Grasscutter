@@ -31,24 +31,24 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 mail_id_list = 14;</code>
+     * <code>repeated uint32 mail_id_list = 13;</code>
      * @return A list containing the mailIdList.
      */
     java.util.List<java.lang.Integer> getMailIdListList();
     /**
-     * <code>repeated uint32 mail_id_list = 14;</code>
+     * <code>repeated uint32 mail_id_list = 13;</code>
      * @return The count of mailIdList.
      */
     int getMailIdListCount();
     /**
-     * <code>repeated uint32 mail_id_list = 14;</code>
+     * <code>repeated uint32 mail_id_list = 13;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
     int getMailIdList(int index);
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -96,12 +96,12 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.DelMailRspOuterClass.DelMailRsp.class, emu.grasscutter.net.proto.DelMailRspOuterClass.DelMailRsp.Builder.class);
     }
 
-    public static final int MAIL_ID_LIST_FIELD_NUMBER = 14;
+    public static final int MAIL_ID_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mailIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 mail_id_list = 14;</code>
+     * <code>repeated uint32 mail_id_list = 13;</code>
      * @return A list containing the mailIdList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
       return mailIdList_;
     }
     /**
-     * <code>repeated uint32 mail_id_list = 14;</code>
+     * <code>repeated uint32 mail_id_list = 13;</code>
      * @return The count of mailIdList.
      */
     public int getMailIdListCount() {
       return mailIdList_.size();
     }
     /**
-     * <code>repeated uint32 mail_id_list = 14;</code>
+     * <code>repeated uint32 mail_id_list = 13;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
@@ -126,10 +126,10 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
     }
     private int mailIdListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -153,10 +153,10 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
                         throws java.io.IOException {
       getSerializedSize();
       if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
+        output.writeInt32(6, retcode_);
       }
       if (getMailIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(mailIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < mailIdList_.size(); i++) {
@@ -168,7 +168,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
+          .computeInt32Size(6, retcode_);
       }
       {
         int dataSize = 0;
@@ -454,18 +454,18 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 48: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 112: {
+              } // case 48
+              case 104: {
                 int v = input.readUInt32();
                 ensureMailIdListIsMutable();
                 mailIdList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMailIdListIsMutable();
@@ -474,7 +474,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 14;</code>
+       * <code>repeated uint32 mail_id_list = 13;</code>
        * @return A list containing the mailIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         return mailIdList_;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 14;</code>
+       * <code>repeated uint32 mail_id_list = 13;</code>
        * @return The count of mailIdList.
        */
       public int getMailIdListCount() {
         return mailIdList_.size();
       }
       /**
-       * <code>repeated uint32 mail_id_list = 14;</code>
+       * <code>repeated uint32 mail_id_list = 13;</code>
        * @param index The index of the element to return.
        * @return The mailIdList at the given index.
        */
@@ -524,7 +524,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         return mailIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 mail_id_list = 14;</code>
+       * <code>repeated uint32 mail_id_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The mailIdList to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 14;</code>
+       * <code>repeated uint32 mail_id_list = 13;</code>
        * @param value The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 14;</code>
+       * <code>repeated uint32 mail_id_list = 13;</code>
        * @param values The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 14;</code>
+       * <code>repeated uint32 mail_id_list = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMailIdList() {
@@ -578,7 +578,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -674,7 +674,7 @@ public final class DelMailRspOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020DelMailRsp.proto\"3\n\nDelMailRsp\022\024\n\014mail" +
-      "_id_list\030\016 \003(\r\022\017\n\007retcode\030\002 \001(\005B\033\n\031emu.g" +
+      "_id_list\030\r \003(\r\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

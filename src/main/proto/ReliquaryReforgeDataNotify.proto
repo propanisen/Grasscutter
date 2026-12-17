@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "ReliquaryReforgeRecord.proto";
 
 message ReliquaryReforgeDataNotify {
-  uint32 cur_progress = 1;
-  repeated ReliquaryReforgeRecord reforge_record_list = 4;
+  uint32 cur_progress = 11;
+  repeated ReliquaryReforgeRecord reforge_record_list = 13;
 }

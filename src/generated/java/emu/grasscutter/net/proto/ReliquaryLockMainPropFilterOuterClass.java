@@ -31,24 +31,24 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 main_prop_type_list = 2;</code>
+     * <code>repeated uint32 main_prop_type_list = 15;</code>
      * @return A list containing the mainPropTypeList.
      */
     java.util.List<java.lang.Integer> getMainPropTypeListList();
     /**
-     * <code>repeated uint32 main_prop_type_list = 2;</code>
+     * <code>repeated uint32 main_prop_type_list = 15;</code>
      * @return The count of mainPropTypeList.
      */
     int getMainPropTypeListCount();
     /**
-     * <code>repeated uint32 main_prop_type_list = 2;</code>
+     * <code>repeated uint32 main_prop_type_list = 15;</code>
      * @param index The index of the element to return.
      * @return The mainPropTypeList at the given index.
      */
     int getMainPropTypeList(int index);
 
     /**
-     * <code>uint32 equip_type = 6;</code>
+     * <code>uint32 equip_type = 1;</code>
      * @return The equipType.
      */
     int getEquipType();
@@ -96,12 +96,12 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
               emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class, emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.Builder.class);
     }
 
-    public static final int MAIN_PROP_TYPE_LIST_FIELD_NUMBER = 2;
+    public static final int MAIN_PROP_TYPE_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mainPropTypeList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 main_prop_type_list = 2;</code>
+     * <code>repeated uint32 main_prop_type_list = 15;</code>
      * @return A list containing the mainPropTypeList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
       return mainPropTypeList_;
     }
     /**
-     * <code>repeated uint32 main_prop_type_list = 2;</code>
+     * <code>repeated uint32 main_prop_type_list = 15;</code>
      * @return The count of mainPropTypeList.
      */
     public int getMainPropTypeListCount() {
       return mainPropTypeList_.size();
     }
     /**
-     * <code>repeated uint32 main_prop_type_list = 2;</code>
+     * <code>repeated uint32 main_prop_type_list = 15;</code>
      * @param index The index of the element to return.
      * @return The mainPropTypeList at the given index.
      */
@@ -126,10 +126,10 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
     }
     private int mainPropTypeListMemoizedSerializedSize = -1;
 
-    public static final int EQUIP_TYPE_FIELD_NUMBER = 6;
+    public static final int EQUIP_TYPE_FIELD_NUMBER = 1;
     private int equipType_ = 0;
     /**
-     * <code>uint32 equip_type = 6;</code>
+     * <code>uint32 equip_type = 1;</code>
      * @return The equipType.
      */
     @java.lang.Override
@@ -152,20 +152,24 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (equipType_ != 0) {
+        output.writeUInt32(1, equipType_);
+      }
       if (getMainPropTypeListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(mainPropTypeListMemoizedSerializedSize);
       }
       for (int i = 0; i < mainPropTypeList_.size(); i++) {
         output.writeUInt32NoTag(mainPropTypeList_.getInt(i));
       }
-      if (equipType_ != 0) {
-        output.writeUInt32(6, equipType_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (equipType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, equipType_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < mainPropTypeList_.size(); i++) {
@@ -179,10 +183,6 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
               .computeInt32SizeNoTag(dataSize);
         }
         mainPropTypeListMemoizedSerializedSize = dataSize;
-      }
-      if (equipType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, equipType_);
       }
       return size;
     }
@@ -454,13 +454,18 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
+                equipType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 8
+              case 120: {
                 int v = input.readUInt32();
                 ensureMainPropTypeListIsMutable();
                 mainPropTypeList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMainPropTypeListIsMutable();
@@ -469,12 +474,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 48: {
-                equipType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 2;</code>
+       * <code>repeated uint32 main_prop_type_list = 15;</code>
        * @return A list containing the mainPropTypeList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return mainPropTypeList_;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 2;</code>
+       * <code>repeated uint32 main_prop_type_list = 15;</code>
        * @return The count of mainPropTypeList.
        */
       public int getMainPropTypeListCount() {
         return mainPropTypeList_.size();
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 2;</code>
+       * <code>repeated uint32 main_prop_type_list = 15;</code>
        * @param index The index of the element to return.
        * @return The mainPropTypeList at the given index.
        */
@@ -524,7 +524,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return mainPropTypeList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 2;</code>
+       * <code>repeated uint32 main_prop_type_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The mainPropTypeList to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 2;</code>
+       * <code>repeated uint32 main_prop_type_list = 15;</code>
        * @param value The mainPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 2;</code>
+       * <code>repeated uint32 main_prop_type_list = 15;</code>
        * @param values The mainPropTypeList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint32 main_prop_type_list = 2;</code>
+       * <code>repeated uint32 main_prop_type_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearMainPropTypeList() {
@@ -578,7 +578,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
 
       private int equipType_ ;
       /**
-       * <code>uint32 equip_type = 6;</code>
+       * <code>uint32 equip_type = 1;</code>
        * @return The equipType.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return equipType_;
       }
       /**
-       * <code>uint32 equip_type = 6;</code>
+       * <code>uint32 equip_type = 1;</code>
        * @param value The equipType to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 equip_type = 6;</code>
+       * <code>uint32 equip_type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipType() {
@@ -675,7 +675,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!ReliquaryLockMainPropFilter.proto\"N\n\033R" +
       "eliquaryLockMainPropFilter\022\033\n\023main_prop_" +
-      "type_list\030\002 \003(\r\022\022\n\nequip_type\030\006 \001(\rB\033\n\031e" +
+      "type_list\030\017 \003(\r\022\022\n\nequip_type\030\001 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

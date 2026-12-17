@@ -11,7 +11,7 @@ final class AccountPage {
             <head>
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width, initial-scale=1">
-            <title>Grasscutter 7.2.0 - Account</title>
+            <title>Grasscutter 7.3.0 - Account</title>
             <style>
               * { box-sizing: border-box; }
               /* Phones keep 16px; the wide in-game browser on PC scales the page up. */

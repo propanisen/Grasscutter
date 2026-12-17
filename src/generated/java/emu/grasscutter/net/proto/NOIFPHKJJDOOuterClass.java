@@ -31,19 +31,19 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 music_basic_id = 14;</code>
+     * <code>uint32 music_basic_id = 20000;</code>
      * @return The musicBasicId.
      */
     int getMusicBasicId();
 
     /**
-     * <code>uint32 max_score = 5;</code>
+     * <code>uint32 max_score = 20001;</code>
      * @return The maxScore.
      */
     int getMaxScore();
 
     /**
-     * <code>bool is_unlock = 1;</code>
+     * <code>bool is_unlock = 20002;</code>
      * @return The isUnlock.
      */
     boolean getIsUnlock();
@@ -90,10 +90,10 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NOIFPHKJJDOOuterClass.NOIFPHKJJDO.class, emu.grasscutter.net.proto.NOIFPHKJJDOOuterClass.NOIFPHKJJDO.Builder.class);
     }
 
-    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 14;
+    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 20000;
     private int musicBasicId_ = 0;
     /**
-     * <code>uint32 music_basic_id = 14;</code>
+     * <code>uint32 music_basic_id = 20000;</code>
      * @return The musicBasicId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
       return musicBasicId_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 5;
+    public static final int MAX_SCORE_FIELD_NUMBER = 20001;
     private int maxScore_ = 0;
     /**
-     * <code>uint32 max_score = 5;</code>
+     * <code>uint32 max_score = 20001;</code>
      * @return The maxScore.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
       return maxScore_;
     }
 
-    public static final int IS_UNLOCK_FIELD_NUMBER = 1;
+    public static final int IS_UNLOCK_FIELD_NUMBER = 20002;
     private boolean isUnlock_ = false;
     /**
-     * <code>bool is_unlock = 1;</code>
+     * <code>bool is_unlock = 20002;</code>
      * @return The isUnlock.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isUnlock_ != false) {
-        output.writeBool(1, isUnlock_);
+      if (musicBasicId_ != 0) {
+        output.writeUInt32(20000, musicBasicId_);
       }
       if (maxScore_ != 0) {
-        output.writeUInt32(5, maxScore_);
+        output.writeUInt32(20001, maxScore_);
       }
-      if (musicBasicId_ != 0) {
-        output.writeUInt32(14, musicBasicId_);
+      if (isUnlock_ != false) {
+        output.writeBool(20002, isUnlock_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isUnlock_ != false) {
+      if (musicBasicId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isUnlock_);
+          .computeUInt32Size(20000, musicBasicId_);
       }
       if (maxScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, maxScore_);
+          .computeUInt32Size(20001, maxScore_);
       }
-      if (musicBasicId_ != 0) {
+      if (isUnlock_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, musicBasicId_);
+          .computeBoolSize(20002, isUnlock_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isUnlock_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 40: {
-                maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 112: {
+              case 160000: {
                 musicBasicId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 160000
+              case 160008: {
+                maxScore_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                isUnlock_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int musicBasicId_ ;
       /**
-       * <code>uint32 music_basic_id = 14;</code>
+       * <code>uint32 music_basic_id = 20000;</code>
        * @return The musicBasicId.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
         return musicBasicId_;
       }
       /**
-       * <code>uint32 music_basic_id = 14;</code>
+       * <code>uint32 music_basic_id = 20000;</code>
        * @param value The musicBasicId to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 music_basic_id = 14;</code>
+       * <code>uint32 music_basic_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMusicBasicId() {
@@ -499,7 +499,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int maxScore_ ;
       /**
-       * <code>uint32 max_score = 5;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @return The maxScore.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
         return maxScore_;
       }
       /**
-       * <code>uint32 max_score = 5;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @param value The maxScore to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 max_score = 5;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
@@ -531,7 +531,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isUnlock_ ;
       /**
-       * <code>bool is_unlock = 1;</code>
+       * <code>bool is_unlock = 20002;</code>
        * @return The isUnlock.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
         return isUnlock_;
       }
       /**
-       * <code>bool is_unlock = 1;</code>
+       * <code>bool is_unlock = 20002;</code>
        * @param value The isUnlock to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_unlock = 1;</code>
+       * <code>bool is_unlock = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUnlock() {
@@ -626,10 +626,10 @@ public final class NOIFPHKJJDOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NOIFPHKJJDO.proto\"K\n\013NOIFPHKJJDO\022\026\n\016mu" +
-      "sic_basic_id\030\016 \001(\r\022\021\n\tmax_score\030\005 \001(\r\022\021\n" +
-      "\tis_unlock\030\001 \001(\010B\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\021NOIFPHKJJDO.proto\"Q\n\013NOIFPHKJJDO\022\030\n\016mu" +
+      "sic_basic_id\030\240\234\001 \001(\r\022\023\n\tmax_score\030\241\234\001 \001(" +
+      "\r\022\023\n\tis_unlock\030\242\234\001 \001(\010B\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

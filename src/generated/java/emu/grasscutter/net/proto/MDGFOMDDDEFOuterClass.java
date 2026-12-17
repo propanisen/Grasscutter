@@ -31,47 +31,47 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
      * @return The enum numeric value on the wire for jDPJOCLIHMI.
      */
     int getJDPJOCLIHMIValue();
     /**
-     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
      * @return The jDPJOCLIHMI.
      */
     emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getJDPJOCLIHMI();
 
     /**
-     * <code>float JMODEHNJBFB = 3;</code>
+     * <code>float JMODEHNJBFB = 20001;</code>
      * @return The jMODEHNJBFB.
      */
     float getJMODEHNJBFB();
 
     /**
-     * <code>bool OCPEDDDLBLN = 5;</code>
+     * <code>bool OCPEDDDLBLN = 20002;</code>
      * @return The oCPEDDDLBLN.
      */
     boolean getOCPEDDDLBLN();
 
     /**
-     * <code>bool FBAGAPBIFHA = 1;</code>
+     * <code>bool FBAGAPBIFHA = 20003;</code>
      * @return The fBAGAPBIFHA.
      */
     boolean getFBAGAPBIFHA();
 
     /**
-     * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+     * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
      * @return The enum numeric value on the wire for lCBNCKEGALF.
      */
     int getLCBNCKEGALFValue();
     /**
-     * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+     * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
      * @return The lCBNCKEGALF.
      */
     emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getLCBNCKEGALF();
 
     /**
-     * <code>int32 ONIFLNLBNBL = 2;</code>
+     * <code>int32 ONIFLNLBNBL = 20005;</code>
      * @return The oNIFLNLBNBL.
      */
     int getONIFLNLBNBL();
@@ -120,17 +120,17 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.class, emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.Builder.class);
     }
 
-    public static final int JDPJOCLIHMI_FIELD_NUMBER = 4;
+    public static final int JDPJOCLIHMI_FIELD_NUMBER = 20000;
     private int jDPJOCLIHMI_ = 0;
     /**
-     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
      * @return The enum numeric value on the wire for jDPJOCLIHMI.
      */
     @java.lang.Override public int getJDPJOCLIHMIValue() {
       return jDPJOCLIHMI_;
     }
     /**
-     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+     * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
      * @return The jDPJOCLIHMI.
      */
     @java.lang.Override public emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getJDPJOCLIHMI() {
@@ -138,10 +138,10 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
     }
 
-    public static final int JMODEHNJBFB_FIELD_NUMBER = 3;
+    public static final int JMODEHNJBFB_FIELD_NUMBER = 20001;
     private float jMODEHNJBFB_ = 0F;
     /**
-     * <code>float JMODEHNJBFB = 3;</code>
+     * <code>float JMODEHNJBFB = 20001;</code>
      * @return The jMODEHNJBFB.
      */
     @java.lang.Override
@@ -149,10 +149,10 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
       return jMODEHNJBFB_;
     }
 
-    public static final int OCPEDDDLBLN_FIELD_NUMBER = 5;
+    public static final int OCPEDDDLBLN_FIELD_NUMBER = 20002;
     private boolean oCPEDDDLBLN_ = false;
     /**
-     * <code>bool OCPEDDDLBLN = 5;</code>
+     * <code>bool OCPEDDDLBLN = 20002;</code>
      * @return The oCPEDDDLBLN.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
       return oCPEDDDLBLN_;
     }
 
-    public static final int FBAGAPBIFHA_FIELD_NUMBER = 1;
+    public static final int FBAGAPBIFHA_FIELD_NUMBER = 20003;
     private boolean fBAGAPBIFHA_ = false;
     /**
-     * <code>bool FBAGAPBIFHA = 1;</code>
+     * <code>bool FBAGAPBIFHA = 20003;</code>
      * @return The fBAGAPBIFHA.
      */
     @java.lang.Override
@@ -171,17 +171,17 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
       return fBAGAPBIFHA_;
     }
 
-    public static final int LCBNCKEGALF_FIELD_NUMBER = 6;
+    public static final int LCBNCKEGALF_FIELD_NUMBER = 20004;
     private int lCBNCKEGALF_ = 0;
     /**
-     * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+     * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
      * @return The enum numeric value on the wire for lCBNCKEGALF.
      */
     @java.lang.Override public int getLCBNCKEGALFValue() {
       return lCBNCKEGALF_;
     }
     /**
-     * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+     * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
      * @return The lCBNCKEGALF.
      */
     @java.lang.Override public emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getLCBNCKEGALF() {
@@ -189,10 +189,10 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
     }
 
-    public static final int ONIFLNLBNBL_FIELD_NUMBER = 2;
+    public static final int ONIFLNLBNBL_FIELD_NUMBER = 20005;
     private int oNIFLNLBNBL_ = 0;
     /**
-     * <code>int32 ONIFLNLBNBL = 2;</code>
+     * <code>int32 ONIFLNLBNBL = 20005;</code>
      * @return The oNIFLNLBNBL.
      */
     @java.lang.Override
@@ -214,51 +214,51 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fBAGAPBIFHA_ != false) {
-        output.writeBool(1, fBAGAPBIFHA_);
-      }
-      if (oNIFLNLBNBL_ != 0) {
-        output.writeInt32(2, oNIFLNLBNBL_);
+      if (jDPJOCLIHMI_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
+        output.writeEnum(20000, jDPJOCLIHMI_);
       }
       if (java.lang.Float.floatToRawIntBits(jMODEHNJBFB_) != 0) {
-        output.writeFloat(3, jMODEHNJBFB_);
-      }
-      if (jDPJOCLIHMI_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
-        output.writeEnum(4, jDPJOCLIHMI_);
+        output.writeFloat(20001, jMODEHNJBFB_);
       }
       if (oCPEDDDLBLN_ != false) {
-        output.writeBool(5, oCPEDDDLBLN_);
+        output.writeBool(20002, oCPEDDDLBLN_);
+      }
+      if (fBAGAPBIFHA_ != false) {
+        output.writeBool(20003, fBAGAPBIFHA_);
       }
       if (lCBNCKEGALF_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
-        output.writeEnum(6, lCBNCKEGALF_);
+        output.writeEnum(20004, lCBNCKEGALF_);
+      }
+      if (oNIFLNLBNBL_ != 0) {
+        output.writeInt32(20005, oNIFLNLBNBL_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fBAGAPBIFHA_ != false) {
+      if (jDPJOCLIHMI_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, fBAGAPBIFHA_);
-      }
-      if (oNIFLNLBNBL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, oNIFLNLBNBL_);
+          .computeEnumSize(20000, jDPJOCLIHMI_);
       }
       if (java.lang.Float.floatToRawIntBits(jMODEHNJBFB_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, jMODEHNJBFB_);
-      }
-      if (jDPJOCLIHMI_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(4, jDPJOCLIHMI_);
+          .computeFloatSize(20001, jMODEHNJBFB_);
       }
       if (oCPEDDDLBLN_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, oCPEDDDLBLN_);
+          .computeBoolSize(20002, oCPEDDDLBLN_);
+      }
+      if (fBAGAPBIFHA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, fBAGAPBIFHA_);
       }
       if (lCBNCKEGALF_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, lCBNCKEGALF_);
+          .computeEnumSize(20004, lCBNCKEGALF_);
+      }
+      if (oNIFLNLBNBL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20005, oNIFLNLBNBL_);
       }
       return size;
     }
@@ -565,36 +565,36 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                fBAGAPBIFHA_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 16: {
-                oNIFLNLBNBL_ = input.readInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 16
-              case 29: {
-                jMODEHNJBFB_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 29
-              case 32: {
+              case 160000: {
                 jDPJOCLIHMI_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 40: {
+              } // case 160000
+              case 160013: {
+                jMODEHNJBFB_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160013
+              case 160016: {
                 oCPEDDDLBLN_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 40
-              case 48: {
+              } // case 160016
+              case 160024: {
+                fBAGAPBIFHA_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
                 lCBNCKEGALF_ = input.readEnum();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 48
+              } // case 160032
+              case 160040: {
+                oNIFLNLBNBL_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -614,14 +614,14 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int jDPJOCLIHMI_ = 0;
       /**
-       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
        * @return The enum numeric value on the wire for jDPJOCLIHMI.
        */
       @java.lang.Override public int getJDPJOCLIHMIValue() {
         return jDPJOCLIHMI_;
       }
       /**
-       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
        * @param value The enum numeric value on the wire for jDPJOCLIHMI to set.
        * @return This builder for chaining.
        */
@@ -632,7 +632,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
        * @return The jDPJOCLIHMI.
        */
       @java.lang.Override
@@ -641,7 +641,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
       }
       /**
-       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
        * @param value The jDPJOCLIHMI to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -654,7 +654,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 4;</code>
+       * <code>.JEOKDCIGCFP JDPJOCLIHMI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearJDPJOCLIHMI() {
@@ -666,7 +666,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private float jMODEHNJBFB_ ;
       /**
-       * <code>float JMODEHNJBFB = 3;</code>
+       * <code>float JMODEHNJBFB = 20001;</code>
        * @return The jMODEHNJBFB.
        */
       @java.lang.Override
@@ -674,7 +674,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return jMODEHNJBFB_;
       }
       /**
-       * <code>float JMODEHNJBFB = 3;</code>
+       * <code>float JMODEHNJBFB = 20001;</code>
        * @param value The jMODEHNJBFB to set.
        * @return This builder for chaining.
        */
@@ -686,7 +686,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float JMODEHNJBFB = 3;</code>
+       * <code>float JMODEHNJBFB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJMODEHNJBFB() {
@@ -698,7 +698,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean oCPEDDDLBLN_ ;
       /**
-       * <code>bool OCPEDDDLBLN = 5;</code>
+       * <code>bool OCPEDDDLBLN = 20002;</code>
        * @return The oCPEDDDLBLN.
        */
       @java.lang.Override
@@ -706,7 +706,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return oCPEDDDLBLN_;
       }
       /**
-       * <code>bool OCPEDDDLBLN = 5;</code>
+       * <code>bool OCPEDDDLBLN = 20002;</code>
        * @param value The oCPEDDDLBLN to set.
        * @return This builder for chaining.
        */
@@ -718,7 +718,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool OCPEDDDLBLN = 5;</code>
+       * <code>bool OCPEDDDLBLN = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearOCPEDDDLBLN() {
@@ -730,7 +730,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean fBAGAPBIFHA_ ;
       /**
-       * <code>bool FBAGAPBIFHA = 1;</code>
+       * <code>bool FBAGAPBIFHA = 20003;</code>
        * @return The fBAGAPBIFHA.
        */
       @java.lang.Override
@@ -738,7 +738,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return fBAGAPBIFHA_;
       }
       /**
-       * <code>bool FBAGAPBIFHA = 1;</code>
+       * <code>bool FBAGAPBIFHA = 20003;</code>
        * @param value The fBAGAPBIFHA to set.
        * @return This builder for chaining.
        */
@@ -750,7 +750,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool FBAGAPBIFHA = 1;</code>
+       * <code>bool FBAGAPBIFHA = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearFBAGAPBIFHA() {
@@ -762,14 +762,14 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lCBNCKEGALF_ = 0;
       /**
-       * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+       * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
        * @return The enum numeric value on the wire for lCBNCKEGALF.
        */
       @java.lang.Override public int getLCBNCKEGALFValue() {
         return lCBNCKEGALF_;
       }
       /**
-       * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+       * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
        * @param value The enum numeric value on the wire for lCBNCKEGALF to set.
        * @return This builder for chaining.
        */
@@ -780,7 +780,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+       * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
        * @return The lCBNCKEGALF.
        */
       @java.lang.Override
@@ -789,7 +789,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
       }
       /**
-       * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+       * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
        * @param value The lCBNCKEGALF to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -802,7 +802,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP LCBNCKEGALF = 6;</code>
+       * <code>.JEOKDCIGCFP LCBNCKEGALF = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearLCBNCKEGALF() {
@@ -814,7 +814,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int oNIFLNLBNBL_ ;
       /**
-       * <code>int32 ONIFLNLBNBL = 2;</code>
+       * <code>int32 ONIFLNLBNBL = 20005;</code>
        * @return The oNIFLNLBNBL.
        */
       @java.lang.Override
@@ -822,7 +822,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return oNIFLNLBNBL_;
       }
       /**
-       * <code>int32 ONIFLNLBNBL = 2;</code>
+       * <code>int32 ONIFLNLBNBL = 20005;</code>
        * @param value The oNIFLNLBNBL to set.
        * @return This builder for chaining.
        */
@@ -834,7 +834,7 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 ONIFLNLBNBL = 2;</code>
+       * <code>int32 ONIFLNLBNBL = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearONIFLNLBNBL() {
@@ -909,13 +909,13 @@ public final class MDGFOMDDDEFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MDGFOMDDDEF.proto\032\021JEOKDCIGCFP.proto\"\247" +
-      "\001\n\013MDGFOMDDDEF\022!\n\013JDPJOCLIHMI\030\004 \001(\0162\014.JE" +
-      "OKDCIGCFP\022\023\n\013JMODEHNJBFB\030\003 \001(\002\022\023\n\013OCPEDD" +
-      "DLBLN\030\005 \001(\010\022\023\n\013FBAGAPBIFHA\030\001 \001(\010\022!\n\013LCBN" +
-      "CKEGALF\030\006 \001(\0162\014.JEOKDCIGCFP\022\023\n\013ONIFLNLBN" +
-      "BL\030\002 \001(\005B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021MDGFOMDDDEF.proto\032\021JEOKDCIGCFP.proto\"\263" +
+      "\001\n\013MDGFOMDDDEF\022#\n\013JDPJOCLIHMI\030\240\234\001 \001(\0162\014." +
+      "JEOKDCIGCFP\022\025\n\013JMODEHNJBFB\030\241\234\001 \001(\002\022\025\n\013OC" +
+      "PEDDDLBLN\030\242\234\001 \001(\010\022\025\n\013FBAGAPBIFHA\030\243\234\001 \001(\010" +
+      "\022#\n\013LCBNCKEGALF\030\244\234\001 \001(\0162\014.JEOKDCIGCFP\022\025\n" +
+      "\013ONIFLNLBNBL\030\245\234\001 \001(\005B\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

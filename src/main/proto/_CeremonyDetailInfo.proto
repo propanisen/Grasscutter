@@ -8,6 +8,6 @@ import "PDKKLGIEJCN.proto";
 
 message _CeremonyDetailInfo {
   EJIGDIIFDBI MFNFNCFKEHO = 20000;
-  MHENKMCEHHJ battle_info = 12;
+  MHENKMCEHHJ battle_info = 7;
   PDKKLGIEJCN PMPNJDABMKM = 20001;
 }

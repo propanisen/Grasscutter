@@ -4,5 +4,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 message _ClientDetectorResult {
   repeated uint32 DCGOIJMIJMG = 8;
-  bool GJFFLCIHPIN = 6;
+  bool GJFFLCIHPIN = 14;
 }

@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message IDDCIPCLJIM {
-  bool is_open = 10;
-  bool is_finish = 8;
-  uint32 OALJEAIMDID = 12;
-  uint32 level_id = 5;
+  bool is_open = 20000;
+  bool is_finish = 20001;
+  uint32 OALJEAIMDID = 20002;
+  uint32 level_id = 20003;
 }

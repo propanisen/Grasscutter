@@ -31,25 +31,25 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cur_progress = 6;</code>
+     * <code>uint32 cur_progress = 13;</code>
      * @return The curProgress.
      */
     int getCurProgress();
 
     /**
-     * <code>uint32 challenge_index = 2;</code>
+     * <code>uint32 challenge_index = 7;</code>
      * @return The challengeIndex.
      */
     int getChallengeIndex();
 
     /**
-     * <code>bool is_success = 13;</code>
+     * <code>bool is_success = 1;</code>
      * @return The isSuccess.
      */
     boolean getIsSuccess();
 
     /**
-     * <code>uint32 challenge_id = 7;</code>
+     * <code>uint32 challenge_id = 6;</code>
      * @return The challengeId.
      */
     int getChallengeId();
@@ -96,10 +96,10 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class, emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.Builder.class);
     }
 
-    public static final int CUR_PROGRESS_FIELD_NUMBER = 6;
+    public static final int CUR_PROGRESS_FIELD_NUMBER = 13;
     private int curProgress_ = 0;
     /**
-     * <code>uint32 cur_progress = 6;</code>
+     * <code>uint32 cur_progress = 13;</code>
      * @return The curProgress.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
       return curProgress_;
     }
 
-    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 2;
+    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 7;
     private int challengeIndex_ = 0;
     /**
-     * <code>uint32 challenge_index = 2;</code>
+     * <code>uint32 challenge_index = 7;</code>
      * @return The challengeIndex.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
       return challengeIndex_;
     }
 
-    public static final int IS_SUCCESS_FIELD_NUMBER = 13;
+    public static final int IS_SUCCESS_FIELD_NUMBER = 1;
     private boolean isSuccess_ = false;
     /**
-     * <code>bool is_success = 13;</code>
+     * <code>bool is_success = 1;</code>
      * @return The isSuccess.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
       return isSuccess_;
     }
 
-    public static final int CHALLENGE_ID_FIELD_NUMBER = 7;
+    public static final int CHALLENGE_ID_FIELD_NUMBER = 6;
     private int challengeId_ = 0;
     /**
-     * <code>uint32 challenge_id = 7;</code>
+     * <code>uint32 challenge_id = 6;</code>
      * @return The challengeId.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (challengeIndex_ != 0) {
-        output.writeUInt32(2, challengeIndex_);
-      }
-      if (curProgress_ != 0) {
-        output.writeUInt32(6, curProgress_);
+      if (isSuccess_ != false) {
+        output.writeBool(1, isSuccess_);
       }
       if (challengeId_ != 0) {
-        output.writeUInt32(7, challengeId_);
+        output.writeUInt32(6, challengeId_);
       }
-      if (isSuccess_ != false) {
-        output.writeBool(13, isSuccess_);
+      if (challengeIndex_ != 0) {
+        output.writeUInt32(7, challengeIndex_);
+      }
+      if (curProgress_ != 0) {
+        output.writeUInt32(13, curProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (challengeIndex_ != 0) {
+      if (isSuccess_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, challengeIndex_);
-      }
-      if (curProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, curProgress_);
+          .computeBoolSize(1, isSuccess_);
       }
       if (challengeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, challengeId_);
+          .computeUInt32Size(6, challengeId_);
       }
-      if (isSuccess_ != false) {
+      if (challengeIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isSuccess_);
+          .computeUInt32Size(7, challengeIndex_);
+      }
+      if (curProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, curProgress_);
       }
       return size;
     }
@@ -468,24 +468,24 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 16: {
-                challengeIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+              case 8: {
+                isSuccess_ = input.readBool();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 16
+              } // case 8
               case 48: {
-                curProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 48
-              case 56: {
                 challengeId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
+              } // case 48
+              case 56: {
+                challengeIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
               } // case 56
               case 104: {
-                isSuccess_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                curProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 104
               default: {
@@ -507,7 +507,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
 
       private int curProgress_ ;
       /**
-       * <code>uint32 cur_progress = 6;</code>
+       * <code>uint32 cur_progress = 13;</code>
        * @return The curProgress.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return curProgress_;
       }
       /**
-       * <code>uint32 cur_progress = 6;</code>
+       * <code>uint32 cur_progress = 13;</code>
        * @param value The curProgress to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 cur_progress = 6;</code>
+       * <code>uint32 cur_progress = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurProgress() {
@@ -539,7 +539,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
 
       private int challengeIndex_ ;
       /**
-       * <code>uint32 challenge_index = 2;</code>
+       * <code>uint32 challenge_index = 7;</code>
        * @return The challengeIndex.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return challengeIndex_;
       }
       /**
-       * <code>uint32 challenge_index = 2;</code>
+       * <code>uint32 challenge_index = 7;</code>
        * @param value The challengeIndex to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 challenge_index = 2;</code>
+       * <code>uint32 challenge_index = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearChallengeIndex() {
@@ -571,7 +571,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
 
       private boolean isSuccess_ ;
       /**
-       * <code>bool is_success = 13;</code>
+       * <code>bool is_success = 1;</code>
        * @return The isSuccess.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return isSuccess_;
       }
       /**
-       * <code>bool is_success = 13;</code>
+       * <code>bool is_success = 1;</code>
        * @param value The isSuccess to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool is_success = 13;</code>
+       * <code>bool is_success = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSuccess() {
@@ -603,7 +603,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
 
       private int challengeId_ ;
       /**
-       * <code>uint32 challenge_id = 7;</code>
+       * <code>uint32 challenge_id = 6;</code>
        * @return The challengeId.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return challengeId_;
       }
       /**
-       * <code>uint32 challenge_id = 7;</code>
+       * <code>uint32 challenge_id = 6;</code>
        * @param value The challengeId to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 challenge_id = 7;</code>
+       * <code>uint32 challenge_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearChallengeId() {
@@ -699,9 +699,9 @@ public final class ChallengeBriefOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024ChallengeBrief.proto\"i\n\016ChallengeBrief" +
-      "\022\024\n\014cur_progress\030\006 \001(\r\022\027\n\017challenge_inde" +
-      "x\030\002 \001(\r\022\022\n\nis_success\030\r \001(\010\022\024\n\014challenge" +
-      "_id\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "\022\024\n\014cur_progress\030\r \001(\r\022\027\n\017challenge_inde" +
+      "x\030\007 \001(\r\022\022\n\nis_success\030\001 \001(\010\022\024\n\014challenge" +
+      "_id\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

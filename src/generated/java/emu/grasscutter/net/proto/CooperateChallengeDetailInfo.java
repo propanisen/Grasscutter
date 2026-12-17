@@ -31,19 +31,19 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 difficulty_id = 7;</code>
+     * <code>uint32 difficulty_id = 1;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>bool LBCGNOOJDIC = 2;</code>
+     * <code>bool LBCGNOOJDIC = 7;</code>
      * @return The lBCGNOOJDIC.
      */
     boolean getLBCGNOOJDIC();
 
     /**
-     * <code>bool MNGLBAEBKDA = 11;</code>
+     * <code>bool MNGLBAEBKDA = 9;</code>
      * @return The mNGLBAEBKDA.
      */
     boolean getMNGLBAEBKDA();
@@ -90,10 +90,10 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.CooperateChallengeDetailInfo._CooperateChallengeDetailInfo.class, emu.grasscutter.net.proto.CooperateChallengeDetailInfo._CooperateChallengeDetailInfo.Builder.class);
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 7;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 1;
     private int difficultyId_ = 0;
     /**
-     * <code>uint32 difficulty_id = 7;</code>
+     * <code>uint32 difficulty_id = 1;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
       return difficultyId_;
     }
 
-    public static final int LBCGNOOJDIC_FIELD_NUMBER = 2;
+    public static final int LBCGNOOJDIC_FIELD_NUMBER = 7;
     private boolean lBCGNOOJDIC_ = false;
     /**
-     * <code>bool LBCGNOOJDIC = 2;</code>
+     * <code>bool LBCGNOOJDIC = 7;</code>
      * @return The lBCGNOOJDIC.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
       return lBCGNOOJDIC_;
     }
 
-    public static final int MNGLBAEBKDA_FIELD_NUMBER = 11;
+    public static final int MNGLBAEBKDA_FIELD_NUMBER = 9;
     private boolean mNGLBAEBKDA_ = false;
     /**
-     * <code>bool MNGLBAEBKDA = 11;</code>
+     * <code>bool MNGLBAEBKDA = 9;</code>
      * @return The mNGLBAEBKDA.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (lBCGNOOJDIC_ != false) {
-        output.writeBool(2, lBCGNOOJDIC_);
-      }
       if (difficultyId_ != 0) {
-        output.writeUInt32(7, difficultyId_);
+        output.writeUInt32(1, difficultyId_);
+      }
+      if (lBCGNOOJDIC_ != false) {
+        output.writeBool(7, lBCGNOOJDIC_);
       }
       if (mNGLBAEBKDA_ != false) {
-        output.writeBool(11, mNGLBAEBKDA_);
+        output.writeBool(9, mNGLBAEBKDA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lBCGNOOJDIC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, lBCGNOOJDIC_);
-      }
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, difficultyId_);
+          .computeUInt32Size(1, difficultyId_);
+      }
+      if (lBCGNOOJDIC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, lBCGNOOJDIC_);
       }
       if (mNGLBAEBKDA_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, mNGLBAEBKDA_);
+          .computeBoolSize(9, mNGLBAEBKDA_);
       }
       return size;
     }
@@ -434,21 +434,21 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                lBCGNOOJDIC_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 56: {
+              case 8: {
                 difficultyId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
+              } // case 8
+              case 56: {
+                lBCGNOOJDIC_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
               } // case 56
-              case 88: {
+              case 72: {
                 mNGLBAEBKDA_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -500,7 +500,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
 
       private boolean lBCGNOOJDIC_ ;
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
+       * <code>bool LBCGNOOJDIC = 7;</code>
        * @return The lBCGNOOJDIC.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return lBCGNOOJDIC_;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
+       * <code>bool LBCGNOOJDIC = 7;</code>
        * @param value The lBCGNOOJDIC to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
+       * <code>bool LBCGNOOJDIC = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLBCGNOOJDIC() {
@@ -532,7 +532,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
 
       private boolean mNGLBAEBKDA_ ;
       /**
-       * <code>bool MNGLBAEBKDA = 11;</code>
+       * <code>bool MNGLBAEBKDA = 9;</code>
        * @return The mNGLBAEBKDA.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return mNGLBAEBKDA_;
       }
       /**
-       * <code>bool MNGLBAEBKDA = 11;</code>
+       * <code>bool MNGLBAEBKDA = 9;</code>
        * @param value The mNGLBAEBKDA to set.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool MNGLBAEBKDA = 11;</code>
+       * <code>bool MNGLBAEBKDA = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMNGLBAEBKDA() {
@@ -629,8 +629,8 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n#_CooperateChallengeDetailInfo.proto\"`\n" +
       "\035_CooperateChallengeDetailInfo\022\025\n\rdiffic" +
-      "ulty_id\030\007 \001(\r\022\023\n\013LBCGNOOJDIC\030\002 \001(\010\022\023\n\013MN" +
-      "GLBAEBKDA\030\013 \001(\010B\033\n\031emu.grasscutter.net.p" +
+      "ulty_id\030\001 \001(\r\022\023\n\013LBCGNOOJDIC\030\007 \001(\010\022\023\n\013MN" +
+      "GLBAEBKDA\030\t \001(\010B\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

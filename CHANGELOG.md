@@ -1,7 +1,57 @@
 # Changelog
 
-Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
-for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
+Changes per release of Grasscutter. Release tags are `v<game version>-N`, for example
+`v7.3.0-1`, where `N` counts releases for that game version. Changes waiting for the next release
+are listed under **Unreleased**.
+
+## v7.3.0-1 (2026-12-17)
+
+The server moves to game version **7.3.0**. A 7.2.0 client can no longer connect; players need
+the 7.3.0 game, on PC with the new client patch. **Accounts and save data carry over**: a 7.2.0
+database works unchanged (tested with a copy of one). Back it up first; the steps, with going
+back, are in [Moving to a new game version](docs/setup.md#moving-to-a-new-game-version-720--730).
+The game data is the same as for 7.2.0, so the resource pack stays.
+
+Tested in the game with 7.3.0: login, mail, reviving, achievements, the map, cooking, forging,
+crafting, weapon and character level-ups, the friend list and domains. The story walk
+(server-side) finishes the same 709 main quests as with 7.2.0. Everything else is not yet
+checked with 7.3.0.
+
+### Changed
+- Network protocol moved to 7.3.0: new message numbers and field numbers. Server parts that read
+  messages by hand (investigation rewards, city reputation, monster sightings, mail ids) use the
+  7.3.0 numbers. These have tests.
+- Start scripts, release files and texts name `grasscutter-7.3.0.jar`.
+- Android: the region file for 7.3.0 (`OSRELAndroid7.3.0.json`) is included.
+- Android download mirror: `tools/android-mirror-7.2.0` is replaced by one guided script,
+  `mirror.py` in Grasscutter-Android's `server-mirror` folder. It asks for the device (phone or
+  Waydroid), copies the game data from it, downloads the rest, checks every file and writes the
+  values for the region file. See [Android download mirror](docs/setup.md#android-download-mirror).
+
+### Fixed
+- Logging in again put the player back at the same spot every time when an open quest had a
+  rewind point (for example *Rite of Descension* waiting at "Talk to Paimon" pulled the player to
+  Liyue). The rewind point now applies only when the player logged out within 200 m of it.
+  Not yet tested in the game.
+- A second login while the old connection was still open could load an older position: the old
+  session is now saved before the new one loads.
+- Battle Pass: the intro and the three-reward choice came at every visit. Not yet tested in the
+  game.
+- Crafting failed with a full-weight message and the inventory showed a capacity of 0. Tested in
+  the game.
+- Outfits in the shop showed a Mora price instead of their real currency. Not yet tested in the
+  game.
+- The handbook's domain list was empty. Not yet tested in the game.
+
+### Known problems
+- Miliastra Wonderland does not open: the game says it is not possible in multiplayer.
+- Android has not been tested with 7.3.0 yet.
+- Some parts read or send messages by hand with 7.2.0 numbers and probably do not work with
+  7.3.0 yet: offerings (such as the Frostbearing Tree), the artifact transmuter, Stygian
+  Onslaught, Miliastra Wonderland, Adventure Rank level rewards, quick-opening domains, moving
+  team members, Spiral Abyss record notices and the loading fade. Their tests still pin the 7.2.0
+  numbers; they are tagged `pending73` and left out of CI until these parts are ported.
+
 
 ## v7.2.0-31.3 (2026-12-15)
 

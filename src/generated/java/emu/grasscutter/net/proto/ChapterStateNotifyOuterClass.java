@@ -61,18 +61,18 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
     emu.grasscutter.net.proto.ChapterStateNotifyOuterClass.ChapterStateNotify.BLGJCHOIHMHOrBuilder getEHKKFCAGELKOrBuilder();
 
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The enum numeric value on the wire for chapterState.
      */
     int getChapterStateValue();
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The chapterState.
      */
     emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState getChapterState();
 
     /**
-     * <code>uint32 chapter_id = 5;</code>
+     * <code>uint32 chapter_id = 6;</code>
      * @return The chapterId.
      */
     int getChapterId();
@@ -125,13 +125,13 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>bool is_limit = 14;</code>
+       * <code>bool is_limit = 20000;</code>
        * @return The isLimit.
        */
       boolean getIsLimit();
 
       /**
-       * <code>uint32 BFCBJEKKPFC = 4;</code>
+       * <code>uint32 BFCBJEKKPFC = 20001;</code>
        * @return The bFCBJEKKPFC.
        */
       int getBFCBJEKKPFC();
@@ -178,10 +178,10 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
                 emu.grasscutter.net.proto.ChapterStateNotifyOuterClass.ChapterStateNotify.HFLGKINJOGD.class, emu.grasscutter.net.proto.ChapterStateNotifyOuterClass.ChapterStateNotify.HFLGKINJOGD.Builder.class);
       }
 
-      public static final int IS_LIMIT_FIELD_NUMBER = 14;
+      public static final int IS_LIMIT_FIELD_NUMBER = 20000;
       private boolean isLimit_ = false;
       /**
-       * <code>bool is_limit = 14;</code>
+       * <code>bool is_limit = 20000;</code>
        * @return The isLimit.
        */
       @java.lang.Override
@@ -189,10 +189,10 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         return isLimit_;
       }
 
-      public static final int BFCBJEKKPFC_FIELD_NUMBER = 4;
+      public static final int BFCBJEKKPFC_FIELD_NUMBER = 20001;
       private int bFCBJEKKPFC_ = 0;
       /**
-       * <code>uint32 BFCBJEKKPFC = 4;</code>
+       * <code>uint32 BFCBJEKKPFC = 20001;</code>
        * @return The bFCBJEKKPFC.
        */
       @java.lang.Override
@@ -214,23 +214,23 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (bFCBJEKKPFC_ != 0) {
-          output.writeUInt32(4, bFCBJEKKPFC_);
-        }
         if (isLimit_ != false) {
-          output.writeBool(14, isLimit_);
+          output.writeBool(20000, isLimit_);
+        }
+        if (bFCBJEKKPFC_ != 0) {
+          output.writeUInt32(20001, bFCBJEKKPFC_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (bFCBJEKKPFC_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(4, bFCBJEKKPFC_);
-        }
         if (isLimit_ != false) {
           size += com.google.protobuf.CodedOutputStream
-            .computeBoolSize(14, isLimit_);
+            .computeBoolSize(20000, isLimit_);
+        }
+        if (bFCBJEKKPFC_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(20001, bFCBJEKKPFC_);
         }
         return size;
       }
@@ -492,16 +492,16 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
                 case 0:
                   done = true;
                   break;
-                case 32: {
-                  bFCBJEKKPFC_ = input.readUInt32();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 32
-                case 112: {
+                case 160000: {
                   isLimit_ = input.readBool();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 112
+                } // case 160000
+                case 160008: {
+                  bFCBJEKKPFC_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 160008
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -521,7 +521,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
 
         private boolean isLimit_ ;
         /**
-         * <code>bool is_limit = 14;</code>
+         * <code>bool is_limit = 20000;</code>
          * @return The isLimit.
          */
         @java.lang.Override
@@ -529,7 +529,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return isLimit_;
         }
         /**
-         * <code>bool is_limit = 14;</code>
+         * <code>bool is_limit = 20000;</code>
          * @param value The isLimit to set.
          * @return This builder for chaining.
          */
@@ -541,7 +541,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return this;
         }
         /**
-         * <code>bool is_limit = 14;</code>
+         * <code>bool is_limit = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearIsLimit() {
@@ -553,7 +553,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
 
         private int bFCBJEKKPFC_ ;
         /**
-         * <code>uint32 BFCBJEKKPFC = 4;</code>
+         * <code>uint32 BFCBJEKKPFC = 20001;</code>
          * @return The bFCBJEKKPFC.
          */
         @java.lang.Override
@@ -561,7 +561,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return bFCBJEKKPFC_;
         }
         /**
-         * <code>uint32 BFCBJEKKPFC = 4;</code>
+         * <code>uint32 BFCBJEKKPFC = 20001;</code>
          * @param value The bFCBJEKKPFC to set.
          * @return This builder for chaining.
          */
@@ -573,7 +573,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return this;
         }
         /**
-         * <code>uint32 BFCBJEKKPFC = 4;</code>
+         * <code>uint32 BFCBJEKKPFC = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearBFCBJEKKPFC() {
@@ -639,13 +639,13 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>bool is_limit = 1;</code>
+       * <code>bool is_limit = 20000;</code>
        * @return The isLimit.
        */
       boolean getIsLimit();
 
       /**
-       * <code>uint32 KNBEAIBAMLB = 4;</code>
+       * <code>uint32 KNBEAIBAMLB = 20001;</code>
        * @return The kNBEAIBAMLB.
        */
       int getKNBEAIBAMLB();
@@ -692,10 +692,10 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
                 emu.grasscutter.net.proto.ChapterStateNotifyOuterClass.ChapterStateNotify.BLGJCHOIHMH.class, emu.grasscutter.net.proto.ChapterStateNotifyOuterClass.ChapterStateNotify.BLGJCHOIHMH.Builder.class);
       }
 
-      public static final int IS_LIMIT_FIELD_NUMBER = 1;
+      public static final int IS_LIMIT_FIELD_NUMBER = 20000;
       private boolean isLimit_ = false;
       /**
-       * <code>bool is_limit = 1;</code>
+       * <code>bool is_limit = 20000;</code>
        * @return The isLimit.
        */
       @java.lang.Override
@@ -703,10 +703,10 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         return isLimit_;
       }
 
-      public static final int KNBEAIBAMLB_FIELD_NUMBER = 4;
+      public static final int KNBEAIBAMLB_FIELD_NUMBER = 20001;
       private int kNBEAIBAMLB_ = 0;
       /**
-       * <code>uint32 KNBEAIBAMLB = 4;</code>
+       * <code>uint32 KNBEAIBAMLB = 20001;</code>
        * @return The kNBEAIBAMLB.
        */
       @java.lang.Override
@@ -729,10 +729,10 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         if (isLimit_ != false) {
-          output.writeBool(1, isLimit_);
+          output.writeBool(20000, isLimit_);
         }
         if (kNBEAIBAMLB_ != 0) {
-          output.writeUInt32(4, kNBEAIBAMLB_);
+          output.writeUInt32(20001, kNBEAIBAMLB_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -740,11 +740,11 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         int size = 0;
         if (isLimit_ != false) {
           size += com.google.protobuf.CodedOutputStream
-            .computeBoolSize(1, isLimit_);
+            .computeBoolSize(20000, isLimit_);
         }
         if (kNBEAIBAMLB_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(4, kNBEAIBAMLB_);
+            .computeUInt32Size(20001, kNBEAIBAMLB_);
         }
         return size;
       }
@@ -1006,16 +1006,16 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
                 case 0:
                   done = true;
                   break;
-                case 8: {
+                case 160000: {
                   isLimit_ = input.readBool();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 8
-                case 32: {
+                } // case 160000
+                case 160008: {
                   kNBEAIBAMLB_ = input.readUInt32();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 32
+                } // case 160008
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -1035,7 +1035,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
 
         private boolean isLimit_ ;
         /**
-         * <code>bool is_limit = 1;</code>
+         * <code>bool is_limit = 20000;</code>
          * @return The isLimit.
          */
         @java.lang.Override
@@ -1043,7 +1043,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return isLimit_;
         }
         /**
-         * <code>bool is_limit = 1;</code>
+         * <code>bool is_limit = 20000;</code>
          * @param value The isLimit to set.
          * @return This builder for chaining.
          */
@@ -1055,7 +1055,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return this;
         }
         /**
-         * <code>bool is_limit = 1;</code>
+         * <code>bool is_limit = 20000;</code>
          * @return This builder for chaining.
          */
         public Builder clearIsLimit() {
@@ -1067,7 +1067,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
 
         private int kNBEAIBAMLB_ ;
         /**
-         * <code>uint32 KNBEAIBAMLB = 4;</code>
+         * <code>uint32 KNBEAIBAMLB = 20001;</code>
          * @return The kNBEAIBAMLB.
          */
         @java.lang.Override
@@ -1075,7 +1075,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return kNBEAIBAMLB_;
         }
         /**
-         * <code>uint32 KNBEAIBAMLB = 4;</code>
+         * <code>uint32 KNBEAIBAMLB = 20001;</code>
          * @param value The kNBEAIBAMLB to set.
          * @return This builder for chaining.
          */
@@ -1087,7 +1087,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
           return this;
         }
         /**
-         * <code>uint32 KNBEAIBAMLB = 4;</code>
+         * <code>uint32 KNBEAIBAMLB = 20001;</code>
          * @return This builder for chaining.
          */
         public Builder clearKNBEAIBAMLB() {
@@ -1201,17 +1201,17 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
       return eHKKFCAGELK_ == null ? emu.grasscutter.net.proto.ChapterStateNotifyOuterClass.ChapterStateNotify.BLGJCHOIHMH.getDefaultInstance() : eHKKFCAGELK_;
     }
 
-    public static final int CHAPTER_STATE_FIELD_NUMBER = 1;
+    public static final int CHAPTER_STATE_FIELD_NUMBER = 8;
     private int chapterState_ = 0;
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The enum numeric value on the wire for chapterState.
      */
     @java.lang.Override public int getChapterStateValue() {
       return chapterState_;
     }
     /**
-     * <code>.ChapterState chapter_state = 1;</code>
+     * <code>.ChapterState chapter_state = 8;</code>
      * @return The chapterState.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState getChapterState() {
@@ -1219,10 +1219,10 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.UNRECOGNIZED : result;
     }
 
-    public static final int CHAPTER_ID_FIELD_NUMBER = 5;
+    public static final int CHAPTER_ID_FIELD_NUMBER = 6;
     private int chapterId_ = 0;
     /**
-     * <code>uint32 chapter_id = 5;</code>
+     * <code>uint32 chapter_id = 6;</code>
      * @return The chapterId.
      */
     @java.lang.Override
@@ -1244,11 +1244,11 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.ChapterState_INVALID.getNumber()) {
-        output.writeEnum(1, chapterState_);
-      }
       if (chapterId_ != 0) {
-        output.writeUInt32(5, chapterId_);
+        output.writeUInt32(6, chapterId_);
+      }
+      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.ChapterState_INVALID.getNumber()) {
+        output.writeEnum(8, chapterState_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getMLBMNAKEEOM());
@@ -1260,13 +1260,13 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.ChapterState_INVALID.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, chapterState_);
-      }
       if (chapterId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, chapterId_);
+          .computeUInt32Size(6, chapterId_);
+      }
+      if (chapterState_ != emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.ChapterState_INVALID.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(8, chapterState_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -1589,16 +1589,16 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 8: {
-                chapterState_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 40: {
+              case 48: {
                 chapterId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 40
+              } // case 48
+              case 64: {
+                chapterState_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
               case 160002: {
                 input.readMessage(
                     internalGetMLBMNAKEEOMFieldBuilder().getBuilder(),
@@ -1870,14 +1870,14 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
 
       private int chapterState_ = 0;
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @return The enum numeric value on the wire for chapterState.
        */
       @java.lang.Override public int getChapterStateValue() {
         return chapterState_;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @param value The enum numeric value on the wire for chapterState to set.
        * @return This builder for chaining.
        */
@@ -1888,7 +1888,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @return The chapterState.
        */
       @java.lang.Override
@@ -1897,7 +1897,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.ChapterStateOuterClass.ChapterState.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @param value The chapterState to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1910,7 +1910,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.ChapterState chapter_state = 1;</code>
+       * <code>.ChapterState chapter_state = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearChapterState() {
@@ -1922,7 +1922,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
 
       private int chapterId_ ;
       /**
-       * <code>uint32 chapter_id = 5;</code>
+       * <code>uint32 chapter_id = 6;</code>
        * @return The chapterId.
        */
       @java.lang.Override
@@ -1930,7 +1930,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         return chapterId_;
       }
       /**
-       * <code>uint32 chapter_id = 5;</code>
+       * <code>uint32 chapter_id = 6;</code>
        * @param value The chapterId to set.
        * @return This builder for chaining.
        */
@@ -1942,7 +1942,7 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 chapter_id = 5;</code>
+       * <code>uint32 chapter_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearChapterId() {
@@ -2028,15 +2028,15 @@ public final class ChapterStateNotifyOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030ChapterStateNotify.proto\032\022ChapterState" +
-      ".proto\"\252\002\n\022ChapterStateNotify\0226\n\013MLBMNAK" +
+      ".proto\"\262\002\n\022ChapterStateNotify\0226\n\013MLBMNAK" +
       "EEOM\030\240\234\001 \001(\0132\037.ChapterStateNotify.HFLGKI" +
       "NJOGD\0226\n\013EHKKFCAGELK\030\241\234\001 \001(\0132\037.ChapterSt" +
-      "ateNotify.BLGJCHOIHMH\022$\n\rchapter_state\030\001" +
-      " \001(\0162\r.ChapterState\022\022\n\nchapter_id\030\005 \001(\r\032" +
-      "4\n\013HFLGKINJOGD\022\020\n\010is_limit\030\016 \001(\010\022\023\n\013BFCB" +
-      "JEKKPFC\030\004 \001(\r\0324\n\013BLGJCHOIHMH\022\020\n\010is_limit" +
-      "\030\001 \001(\010\022\023\n\013KNBEAIBAMLB\030\004 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "ateNotify.BLGJCHOIHMH\022$\n\rchapter_state\030\010" +
+      " \001(\0162\r.ChapterState\022\022\n\nchapter_id\030\006 \001(\r\032" +
+      "8\n\013HFLGKINJOGD\022\022\n\010is_limit\030\240\234\001 \001(\010\022\025\n\013BF" +
+      "CBJEKKPFC\030\241\234\001 \001(\r\0328\n\013BLGJCHOIHMH\022\022\n\010is_l" +
+      "imit\030\240\234\001 \001(\010\022\025\n\013KNBEAIBAMLB\030\241\234\001 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

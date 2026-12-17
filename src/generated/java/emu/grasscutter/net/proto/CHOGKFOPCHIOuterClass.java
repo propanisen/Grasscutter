@@ -31,19 +31,19 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool FBHFAMPKPPK = 11;</code>
+     * <code>bool FBHFAMPKPPK = 9;</code>
      * @return The fBHFAMPKPPK.
      */
     boolean getFBHFAMPKPPK();
 
     /**
-     * <code>bool is_open = 7;</code>
+     * <code>bool is_open = 14;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
@@ -90,10 +90,10 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CHOGKFOPCHIOuterClass.CHOGKFOPCHI.class, emu.grasscutter.net.proto.CHOGKFOPCHIOuterClass.CHOGKFOPCHI.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 4;
+    public static final int LEVEL_ID_FIELD_NUMBER = 7;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int FBHFAMPKPPK_FIELD_NUMBER = 11;
+    public static final int FBHFAMPKPPK_FIELD_NUMBER = 9;
     private boolean fBHFAMPKPPK_ = false;
     /**
-     * <code>bool FBHFAMPKPPK = 11;</code>
+     * <code>bool FBHFAMPKPPK = 9;</code>
      * @return The fBHFAMPKPPK.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
       return fBHFAMPKPPK_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 7;
+    public static final int IS_OPEN_FIELD_NUMBER = 14;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 7;</code>
+     * <code>bool is_open = 14;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
-      }
-      if (isOpen_ != false) {
-        output.writeBool(7, isOpen_);
+        output.writeUInt32(7, levelId_);
       }
       if (fBHFAMPKPPK_ != false) {
-        output.writeBool(11, fBHFAMPKPPK_);
+        output.writeBool(9, fBHFAMPKPPK_);
+      }
+      if (isOpen_ != false) {
+        output.writeBool(14, isOpen_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
-      }
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isOpen_);
+          .computeUInt32Size(7, levelId_);
       }
       if (fBHFAMPKPPK_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, fBHFAMPKPPK_);
+          .computeBoolSize(9, fBHFAMPKPPK_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isOpen_);
       }
       return size;
     }
@@ -434,21 +434,21 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 56: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 56: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
               } // case 56
-              case 88: {
+              case 72: {
                 fBHFAMPKPPK_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 72
+              case 112: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 7;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -500,7 +500,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean fBHFAMPKPPK_ ;
       /**
-       * <code>bool FBHFAMPKPPK = 11;</code>
+       * <code>bool FBHFAMPKPPK = 9;</code>
        * @return The fBHFAMPKPPK.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
         return fBHFAMPKPPK_;
       }
       /**
-       * <code>bool FBHFAMPKPPK = 11;</code>
+       * <code>bool FBHFAMPKPPK = 9;</code>
        * @param value The fBHFAMPKPPK to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool FBHFAMPKPPK = 11;</code>
+       * <code>bool FBHFAMPKPPK = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearFBHFAMPKPPK() {
@@ -532,7 +532,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 14;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 14;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -628,8 +628,8 @@ public final class CHOGKFOPCHIOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021CHOGKFOPCHI.proto\"E\n\013CHOGKFOPCHI\022\020\n\010le" +
-      "vel_id\030\004 \001(\r\022\023\n\013FBHFAMPKPPK\030\013 \001(\010\022\017\n\007is_" +
-      "open\030\007 \001(\010B\033\n\031emu.grasscutter.net.protob" +
+      "vel_id\030\007 \001(\r\022\023\n\013FBHFAMPKPPK\030\t \001(\010\022\017\n\007is_" +
+      "open\030\016 \001(\010B\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

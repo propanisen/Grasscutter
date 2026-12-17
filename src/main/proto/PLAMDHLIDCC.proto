@@ -9,16 +9,16 @@ import "GMHCCPBEBGB.proto";
 import "KPIHCLPPNAP.proto";
 // Pinned 7.2 reference; unresolved field names retained.
 message PLAMDHLIDCC {
-  uint32 FEOKACJEDCE = 1;
-  uint32 GMGGIEDNLPF = 3;
-  repeated BMMLJLLBLFA HFEGJAEDANM = 5;
-  uint32 CEJNLFNIKDB = 8;
-  map<uint32, uint32> NFDNIEOLBOE = 9;
-  repeated BeyondOwnedCostumeInfo GGLPFPHKDLF = 10;
-  bool OBOFHKLPDHL = 11;
-  repeated BDCGCFADGKB DEJPKKGFBIB = 13;
-  repeated FMFGHJOMDCM DAJMFPCDFDO = 14;
-  repeated KPIHCLPPNAP MMBNDNKGEDD = 15;
-  repeated GMHCCPBEBGB LAINGBDDAIG = 442;
-  repeated BHPINMNMLDI AHKINKOGLJN = 1300;
+  uint32 FEOKACJEDCE = 20000;
+  uint32 GMGGIEDNLPF = 20001;
+  repeated BMMLJLLBLFA HFEGJAEDANM = 20002;
+  uint32 CEJNLFNIKDB = 20003;
+  map<uint32, uint32> NFDNIEOLBOE = 11;
+  repeated BeyondOwnedCostumeInfo GGLPFPHKDLF = 20004;
+  bool OBOFHKLPDHL = 1;
+  repeated BDCGCFADGKB DEJPKKGFBIB = 20005;
+  repeated FMFGHJOMDCM DAJMFPCDFDO = 20006;
+  repeated KPIHCLPPNAP MMBNDNKGEDD = 20007;
+  repeated GMHCCPBEBGB LAINGBDDAIG = 20008;
+  repeated BHPINMNMLDI AHKINKOGLJN = 20009;
 }

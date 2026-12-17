@@ -5,9 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "BattlePassSchedule.proto";
 
 message BattlePassCurScheduleUpdateNotify {
-  BattlePassSchedule cur_schedule = 12;
-  uint32 _battle_pass_plan = 3;
-  bool HBHFBAGFADF = 8;
-  bool have_cur_schedule = 2;
-  bool is_viewed = 15;
+  BattlePassSchedule cur_schedule = 4;
+  uint32 _battle_pass_plan = 5;
+  bool HBHFBAGFADF = 1;
+  bool have_cur_schedule = 15;
+  bool is_viewed = 2;
 }

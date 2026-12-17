@@ -31,13 +31,13 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float value = 14;</code>
+     * <code>float value = 20000;</code>
      * @return The value.
      */
     float getValue();
 
     /**
-     * <code>uint32 type = 3;</code>
+     * <code>uint32 type = 20001;</code>
      * @return The type.
      */
     int getType();
@@ -84,10 +84,10 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.class, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder.class);
     }
 
-    public static final int VALUE_FIELD_NUMBER = 14;
+    public static final int VALUE_FIELD_NUMBER = 20000;
     private float value_ = 0F;
     /**
-     * <code>float value = 14;</code>
+     * <code>float value = 20000;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
       return value_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 3;
+    public static final int TYPE_FIELD_NUMBER = 20001;
     private int type_ = 0;
     /**
-     * <code>uint32 type = 3;</code>
+     * <code>uint32 type = 20001;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (type_ != 0) {
-        output.writeUInt32(3, type_);
-      }
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
-        output.writeFloat(14, value_);
+        output.writeFloat(20000, value_);
+      }
+      if (type_ != 0) {
+        output.writeUInt32(20001, type_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (type_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, type_);
-      }
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(14, value_);
+          .computeFloatSize(20000, value_);
+      }
+      if (type_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, type_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                type_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 117: {
+              case 160005: {
                 value_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 117
+              } // case 160005
+              case 160008: {
+                type_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
 
       private float value_ ;
       /**
-       * <code>float value = 14;</code>
+       * <code>float value = 20000;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
         return value_;
       }
       /**
-       * <code>float value = 14;</code>
+       * <code>float value = 20000;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float value = 14;</code>
+       * <code>float value = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -460,7 +460,7 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
 
       private int type_ ;
       /**
-       * <code>uint32 type = 3;</code>
+       * <code>uint32 type = 20001;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
         return type_;
       }
       /**
-       * <code>uint32 type = 3;</code>
+       * <code>uint32 type = 20001;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 type = 3;</code>
+       * <code>uint32 type = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -555,9 +555,9 @@ public final class JGMPOFADACGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021JGMPOFADACG.proto\"*\n\013JGMPOFADACG\022\r\n\005va" +
-      "lue\030\016 \001(\002\022\014\n\004type\030\003 \001(\rB\033\n\031emu.grasscutt" +
-      "er.net.protob\006proto3"
+      "\n\021JGMPOFADACG.proto\".\n\013JGMPOFADACG\022\017\n\005va" +
+      "lue\030\240\234\001 \001(\002\022\016\n\004type\030\241\234\001 \001(\rB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

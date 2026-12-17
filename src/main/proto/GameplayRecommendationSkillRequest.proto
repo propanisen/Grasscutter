@@ -3,5 +3,5 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message GameplayRecommendationSkillRequest {
-  uint32 skill_depot_id = 12;
+  uint32 skill_depot_id = 14;
 }

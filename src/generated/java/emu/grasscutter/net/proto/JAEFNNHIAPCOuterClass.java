@@ -31,97 +31,97 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
      * @return Whether the kKEALIACELJ field is set.
      */
     boolean hasKKEALIACELJ();
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
      * @return The kKEALIACELJ.
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse getKKEALIACELJ();
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder getKKEALIACELJOrBuilder();
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> 
         getBHLMMIHDOIAList();
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse getBHLMMIHDOIA(int index);
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     int getBHLMMIHDOIACount();
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder> 
         getBHLMMIHDOIAOrBuilderList();
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder getBHLMMIHDOIAOrBuilder(
         int index);
 
     /**
-     * <code>uint32 element_type = 6;</code>
+     * <code>uint32 element_type = 14;</code>
      * @return The elementType.
      */
     int getElementType();
 
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
      * @return Whether the nBEEDKFFMNM field is set.
      */
     boolean hasNBEEDKFFMNM();
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
      * @return The nBEEDKFFMNM.
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse getNBEEDKFFMNM();
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder getNBEEDKFFMNMOrBuilder();
 
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 7;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> 
         getKAKPLBGLBPNList();
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse getKAKPLBGLBPN(int index);
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     int getKAKPLBGLBPNCount();
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder> 
         getKAKPLBGLBPNOrBuilderList();
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder getKAKPLBGLBPNOrBuilder(
         int index);
@@ -171,10 +171,10 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int KKEALIACELJ_FIELD_NUMBER = 2;
+    public static final int KKEALIACELJ_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse kKEALIACELJ_;
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
      * @return Whether the kKEALIACELJ field is set.
      */
     @java.lang.Override
@@ -182,7 +182,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
      * @return The kKEALIACELJ.
      */
     @java.lang.Override
@@ -190,17 +190,17 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return kKEALIACELJ_ == null ? emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance() : kKEALIACELJ_;
     }
     /**
-     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+     * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder getKKEALIACELJOrBuilder() {
       return kKEALIACELJ_ == null ? emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.getDefaultInstance() : kKEALIACELJ_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -208,18 +208,18 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return retcode_;
     }
 
-    public static final int BHLMMIHDOIA_FIELD_NUMBER = 5;
+    public static final int BHLMMIHDOIA_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> bHLMMIHDOIA_;
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> getBHLMMIHDOIAList() {
       return bHLMMIHDOIA_;
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder> 
@@ -227,21 +227,21 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return bHLMMIHDOIA_;
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     @java.lang.Override
     public int getBHLMMIHDOIACount() {
       return bHLMMIHDOIA_.size();
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse getBHLMMIHDOIA(int index) {
       return bHLMMIHDOIA_.get(index);
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+     * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder getBHLMMIHDOIAOrBuilder(
@@ -249,10 +249,10 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return bHLMMIHDOIA_.get(index);
     }
 
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 6;
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 14;
     private int elementType_ = 0;
     /**
-     * <code>uint32 element_type = 6;</code>
+     * <code>uint32 element_type = 14;</code>
      * @return The elementType.
      */
     @java.lang.Override
@@ -260,10 +260,10 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return elementType_;
     }
 
-    public static final int NBEEDKFFMNM_FIELD_NUMBER = 8;
+    public static final int NBEEDKFFMNM_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse nBEEDKFFMNM_;
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
      * @return Whether the nBEEDKFFMNM field is set.
      */
     @java.lang.Override
@@ -271,7 +271,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
      * @return The nBEEDKFFMNM.
      */
     @java.lang.Override
@@ -279,17 +279,17 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return nBEEDKFFMNM_ == null ? emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance() : nBEEDKFFMNM_;
     }
     /**
-     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+     * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder getNBEEDKFFMNMOrBuilder() {
       return nBEEDKFFMNM_ == null ? emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.getDefaultInstance() : nBEEDKFFMNM_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 9;
+    public static final int AVATAR_ID_FIELD_NUMBER = 7;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 7;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -297,18 +297,18 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return avatarId_;
     }
 
-    public static final int KAKPLBGLBPN_FIELD_NUMBER = 14;
+    public static final int KAKPLBGLBPN_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> kAKPLBGLBPN_;
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> getKAKPLBGLBPNList() {
       return kAKPLBGLBPN_;
     }
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder> 
@@ -316,21 +316,21 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       return kAKPLBGLBPN_;
     }
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     @java.lang.Override
     public int getKAKPLBGLBPNCount() {
       return kAKPLBGLBPN_.size();
     }
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse getKAKPLBGLBPN(int index) {
       return kAKPLBGLBPN_.get(index);
     }
     /**
-     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+     * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder getKAKPLBGLBPNOrBuilder(
@@ -352,39 +352,31 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getKKEALIACELJ());
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
-      }
       for (int i = 0; i < bHLMMIHDOIA_.size(); i++) {
-        output.writeMessage(5, bHLMMIHDOIA_.get(i));
-      }
-      if (elementType_ != 0) {
-        output.writeUInt32(6, elementType_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(8, getNBEEDKFFMNM());
+        output.writeMessage(1, bHLMMIHDOIA_.get(i));
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(9, avatarId_);
+        output.writeUInt32(7, avatarId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(8, getKKEALIACELJ());
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(9, retcode_);
       }
       for (int i = 0; i < kAKPLBGLBPN_.size(); i++) {
-        output.writeMessage(14, kAKPLBGLBPN_.get(i));
+        output.writeMessage(12, kAKPLBGLBPN_.get(i));
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(13, getNBEEDKFFMNM());
+      }
+      if (elementType_ != 0) {
+        output.writeUInt32(14, elementType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getKKEALIACELJ());
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
-      }
 
           {
             final int count = bHLMMIHDOIA_.size();
@@ -394,17 +386,17 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
-      if (elementType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, elementType_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getNBEEDKFFMNM());
-      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, avatarId_);
+          .computeUInt32Size(7, avatarId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getKKEALIACELJ());
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
       }
 
           {
@@ -415,6 +407,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getNBEEDKFFMNM());
+      }
+      if (elementType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, elementType_);
+      }
       return size;
     }
     @java.lang.Override
@@ -842,19 +842,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 18: {
-                input.readMessage(
-                    internalGetKKEALIACELJFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 32: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 42: {
+              case 10: {
                 emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.parser(),
@@ -866,25 +854,25 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
                   bHLMMIHDOIABuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 48: {
-                elementType_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 66: {
-                input.readMessage(
-                    internalGetNBEEDKFFMNMFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 66
-              case 72: {
+              } // case 10
+              case 56: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
+              } // case 56
+              case 66: {
+                input.readMessage(
+                    internalGetKKEALIACELJFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 66
+              case 72: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
               } // case 72
-              case 114: {
+              case 98: {
                 emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.parser(),
@@ -896,7 +884,19 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
                   kAKPLBGLBPNBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 98
+              case 106: {
+                input.readMessage(
+                    internalGetNBEEDKFFMNMFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 106
+              case 112: {
+                elementType_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -918,14 +918,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder> kKEALIACELJBuilder_;
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        * @return Whether the kKEALIACELJ field is set.
        */
       public boolean hasKKEALIACELJ() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        * @return The kKEALIACELJ.
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse getKKEALIACELJ() {
@@ -936,7 +936,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        */
       public Builder setKKEALIACELJ(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse value) {
         if (kKEALIACELJBuilder_ == null) {
@@ -950,7 +950,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        */
       public Builder setKKEALIACELJ(
           emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder builderForValue) {
@@ -964,7 +964,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        */
       public Builder mergeKKEALIACELJ(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse value) {
         if (kKEALIACELJBuilder_ == null) {
@@ -985,7 +985,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        */
       public Builder clearKKEALIACELJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -998,7 +998,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder getKKEALIACELJBuilder() {
         bitField0_ |= 0x00000001;
@@ -1006,7 +1006,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetKKEALIACELJFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder getKKEALIACELJOrBuilder() {
         if (kKEALIACELJBuilder_ != null) {
@@ -1017,7 +1017,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 2;</code>
+       * <code>._GameplayRecommendationReliquarySetResponse KKEALIACELJ = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetResponse._GameplayRecommendationReliquarySetResponseOrBuilder> 
@@ -1035,7 +1035,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 9;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1043,7 +1043,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 9;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1055,7 +1055,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1078,7 +1078,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder> bHLMMIHDOIABuilder_;
 
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> getBHLMMIHDOIAList() {
         if (bHLMMIHDOIABuilder_ == null) {
@@ -1088,7 +1088,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public int getBHLMMIHDOIACount() {
         if (bHLMMIHDOIABuilder_ == null) {
@@ -1098,7 +1098,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse getBHLMMIHDOIA(int index) {
         if (bHLMMIHDOIABuilder_ == null) {
@@ -1108,7 +1108,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder setBHLMMIHDOIA(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse value) {
@@ -1123,7 +1123,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder setBHLMMIHDOIA(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder builderForValue) {
@@ -1137,7 +1137,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder addBHLMMIHDOIA(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse value) {
         if (bHLMMIHDOIABuilder_ == null) {
@@ -1151,7 +1151,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder addBHLMMIHDOIA(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse value) {
@@ -1166,7 +1166,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder addBHLMMIHDOIA(
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder builderForValue) {
@@ -1180,7 +1180,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder addBHLMMIHDOIA(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder builderForValue) {
@@ -1194,7 +1194,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder addAllBHLMMIHDOIA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> values) {
@@ -1209,7 +1209,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder clearBHLMMIHDOIA() {
         if (bHLMMIHDOIABuilder_ == null) {
@@ -1222,7 +1222,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public Builder removeBHLMMIHDOIA(int index) {
         if (bHLMMIHDOIABuilder_ == null) {
@@ -1235,14 +1235,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder getBHLMMIHDOIABuilder(
           int index) {
         return internalGetBHLMMIHDOIAFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder getBHLMMIHDOIAOrBuilder(
           int index) {
@@ -1252,7 +1252,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponseOrBuilder> 
            getBHLMMIHDOIAOrBuilderList() {
@@ -1263,14 +1263,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder addBHLMMIHDOIABuilder() {
         return internalGetBHLMMIHDOIAFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder addBHLMMIHDOIABuilder(
           int index) {
@@ -1278,7 +1278,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 5;</code>
+       * <code>repeated .GameplayRecommendationReliquaryResponse BHLMMIHDOIA = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder> 
            getBHLMMIHDOIABuilderList() {
@@ -1301,7 +1301,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int elementType_ ;
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 14;</code>
        * @return The elementType.
        */
       @java.lang.Override
@@ -1309,7 +1309,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return elementType_;
       }
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 14;</code>
        * @param value The elementType to set.
        * @return This builder for chaining.
        */
@@ -1321,7 +1321,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearElementType() {
@@ -1335,14 +1335,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder> nBEEDKFFMNMBuilder_;
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        * @return Whether the nBEEDKFFMNM field is set.
        */
       public boolean hasNBEEDKFFMNM() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        * @return The nBEEDKFFMNM.
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse getNBEEDKFFMNM() {
@@ -1353,7 +1353,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        */
       public Builder setNBEEDKFFMNM(emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse value) {
         if (nBEEDKFFMNMBuilder_ == null) {
@@ -1367,7 +1367,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        */
       public Builder setNBEEDKFFMNM(
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder builderForValue) {
@@ -1381,7 +1381,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        */
       public Builder mergeNBEEDKFFMNM(emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse value) {
         if (nBEEDKFFMNMBuilder_ == null) {
@@ -1402,7 +1402,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        */
       public Builder clearNBEEDKFFMNM() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -1415,7 +1415,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder getNBEEDKFFMNMBuilder() {
         bitField0_ |= 0x00000010;
@@ -1423,7 +1423,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetNBEEDKFFMNMFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder getNBEEDKFFMNMOrBuilder() {
         if (nBEEDKFFMNMBuilder_ != null) {
@@ -1434,7 +1434,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 8;</code>
+       * <code>._GameplayRecommendationElementReliquarySetResponse NBEEDKFFMNM = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetResponse._GameplayRecommendationElementReliquarySetResponseOrBuilder> 
@@ -1452,7 +1452,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -1460,7 +1460,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -1472,7 +1472,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -1495,7 +1495,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder> kAKPLBGLBPNBuilder_;
 
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> getKAKPLBGLBPNList() {
         if (kAKPLBGLBPNBuilder_ == null) {
@@ -1505,7 +1505,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public int getKAKPLBGLBPNCount() {
         if (kAKPLBGLBPNBuilder_ == null) {
@@ -1515,7 +1515,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse getKAKPLBGLBPN(int index) {
         if (kAKPLBGLBPNBuilder_ == null) {
@@ -1525,7 +1525,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder setKAKPLBGLBPN(
           int index, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse value) {
@@ -1540,7 +1540,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder setKAKPLBGLBPN(
           int index, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder builderForValue) {
@@ -1554,7 +1554,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder addKAKPLBGLBPN(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse value) {
         if (kAKPLBGLBPNBuilder_ == null) {
@@ -1568,7 +1568,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder addKAKPLBGLBPN(
           int index, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse value) {
@@ -1583,7 +1583,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder addKAKPLBGLBPN(
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder builderForValue) {
@@ -1597,7 +1597,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder addKAKPLBGLBPN(
           int index, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder builderForValue) {
@@ -1611,7 +1611,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder addAllKAKPLBGLBPN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> values) {
@@ -1626,7 +1626,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder clearKAKPLBGLBPN() {
         if (kAKPLBGLBPNBuilder_ == null) {
@@ -1639,7 +1639,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public Builder removeKAKPLBGLBPN(int index) {
         if (kAKPLBGLBPNBuilder_ == null) {
@@ -1652,14 +1652,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder getKAKPLBGLBPNBuilder(
           int index) {
         return internalGetKAKPLBGLBPNFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder getKAKPLBGLBPNOrBuilder(
           int index) {
@@ -1669,7 +1669,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponseOrBuilder> 
            getKAKPLBGLBPNOrBuilderList() {
@@ -1680,14 +1680,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder addKAKPLBGLBPNBuilder() {
         return internalGetKAKPLBGLBPNFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder addKAKPLBGLBPNBuilder(
           int index) {
@@ -1695,7 +1695,7 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.getDefaultInstance());
       }
       /**
-       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 14;</code>
+       * <code>repeated .GameplayRecommendationElementReliquaryResponse KAKPLBGLBPN = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.Builder> 
            getKAKPLBGLBPNBuilderList() {
@@ -1787,14 +1787,14 @@ public final class JAEFNNHIAPCOuterClass extends com.google.protobuf.GeneratedFi
       "\0328_GameplayRecommendationElementReliquar" +
       "ySetResponse.proto\0321_GameplayRecommendat" +
       "ionReliquarySetResponse.proto\"\331\002\n\013JAEFNN" +
-      "HIAPC\022A\n\013KKEALIACELJ\030\002 \001(\0132,._GameplayRe" +
+      "HIAPC\022A\n\013KKEALIACELJ\030\010 \001(\0132,._GameplayRe" +
       "commendationReliquarySetResponse\022\017\n\007retc" +
-      "ode\030\004 \001(\005\022=\n\013BHLMMIHDOIA\030\005 \003(\0132(.Gamepla" +
+      "ode\030\t \001(\005\022=\n\013BHLMMIHDOIA\030\001 \003(\0132(.Gamepla" +
       "yRecommendationReliquaryResponse\022\024\n\014elem" +
-      "ent_type\030\006 \001(\r\022H\n\013NBEEDKFFMNM\030\010 \001(\01323._G" +
+      "ent_type\030\016 \001(\r\022H\n\013NBEEDKFFMNM\030\r \001(\01323._G" +
       "ameplayRecommendationElementReliquarySet" +
-      "Response\022\021\n\tavatar_id\030\t \001(\r\022D\n\013KAKPLBGLB" +
-      "PN\030\016 \003(\0132/.GameplayRecommendationElement" +
+      "Response\022\021\n\tavatar_id\030\007 \001(\r\022D\n\013KAKPLBGLB" +
+      "PN\030\014 \003(\0132/.GameplayRecommendationElement" +
       "ReliquaryResponseB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };

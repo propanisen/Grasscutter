@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Retcode.proto";
 
 message WorldPlayerReviveRsp {
-  int32 retcode = 6;
+  int32 retcode = 14;
 }

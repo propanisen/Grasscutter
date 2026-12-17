@@ -31,7 +31,7 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 uid = 13;</code>
+     * <code>uint32 uid = 20000;</code>
      * @return The uid.
      */
     int getUid();
@@ -78,10 +78,10 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
               emu.grasscutter.net.proto.GetFriendShowNameCardInfoReqOuterClass.GetFriendShowNameCardInfoReq.class, emu.grasscutter.net.proto.GetFriendShowNameCardInfoReqOuterClass.GetFriendShowNameCardInfoReq.Builder.class);
     }
 
-    public static final int UID_FIELD_NUMBER = 13;
+    public static final int UID_FIELD_NUMBER = 20000;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 13;</code>
+     * <code>uint32 uid = 20000;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (uid_ != 0) {
-        output.writeUInt32(13, uid_);
+        output.writeUInt32(20000, uid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
       int size = 0;
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, uid_);
+          .computeUInt32Size(20000, uid_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 160000: {
                 uid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 13;</code>
+       * <code>uint32 uid = 20000;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
         return uid_;
       }
       /**
-       * <code>uint32 uid = 13;</code>
+       * <code>uint32 uid = 20000;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint32 uid = 13;</code>
+       * <code>uint32 uid = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -481,9 +481,9 @@ public final class GetFriendShowNameCardInfoReqOuterClass extends com.google.pro
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\"GetFriendShowNameCardInfoReq.proto\"+\n\034" +
-      "GetFriendShowNameCardInfoReq\022\013\n\003uid\030\r \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\"GetFriendShowNameCardInfoReq.proto\"-\n\034" +
+      "GetFriendShowNameCardInfoReq\022\r\n\003uid\030\240\234\001 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

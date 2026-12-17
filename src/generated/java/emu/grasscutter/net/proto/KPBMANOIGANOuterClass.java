@@ -31,17 +31,17 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
      * @return Whether the dMPKBFGCNAJ field is set.
      */
     boolean hasDMPKBFGCNAJ();
     /**
-     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
      * @return The dMPKBFGCNAJ.
      */
     emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI getDMPKBFGCNAJ();
     /**
-     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
      */
     emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNIOrBuilder getDMPKBFGCNAJOrBuilder();
   }
@@ -92,10 +92,10 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int DMPKBFGCNAJ_FIELD_NUMBER = 6;
+    public static final int DMPKBFGCNAJ_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI dMPKBFGCNAJ_;
     /**
-     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
      * @return Whether the dMPKBFGCNAJ field is set.
      */
     @java.lang.Override
@@ -103,7 +103,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
      * @return The dMPKBFGCNAJ.
      */
     @java.lang.Override
@@ -111,7 +111,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
       return dMPKBFGCNAJ_ == null ? emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI.getDefaultInstance() : dMPKBFGCNAJ_;
     }
     /**
-     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+     * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNIOrBuilder getDMPKBFGCNAJOrBuilder() {
@@ -133,7 +133,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getDMPKBFGCNAJ());
+        output.writeMessage(14, getDMPKBFGCNAJ());
       }
       getUnknownFields().writeTo(output);
     }
@@ -141,7 +141,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getDMPKBFGCNAJ());
+          .computeMessageSize(14, getDMPKBFGCNAJ());
       }
       return size;
     }
@@ -415,13 +415,13 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 114: {
                 input.readMessage(
                     internalGetDMPKBFGCNAJFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -443,14 +443,14 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI, emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI.Builder, emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNIOrBuilder> dMPKBFGCNAJBuilder_;
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        * @return Whether the dMPKBFGCNAJ field is set.
        */
       public boolean hasDMPKBFGCNAJ() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        * @return The dMPKBFGCNAJ.
        */
       public emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI getDMPKBFGCNAJ() {
@@ -461,7 +461,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        */
       public Builder setDMPKBFGCNAJ(emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI value) {
         if (dMPKBFGCNAJBuilder_ == null) {
@@ -475,7 +475,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        */
       public Builder setDMPKBFGCNAJ(
           emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI.Builder builderForValue) {
@@ -489,7 +489,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        */
       public Builder mergeDMPKBFGCNAJ(emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI value) {
         if (dMPKBFGCNAJBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        */
       public Builder clearDMPKBFGCNAJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -523,7 +523,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        */
       public emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI.Builder getDMPKBFGCNAJBuilder() {
         bitField0_ |= 0x00000001;
@@ -531,7 +531,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetDMPKBFGCNAJFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        */
       public emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNIOrBuilder getDMPKBFGCNAJOrBuilder() {
         if (dMPKBFGCNAJBuilder_ != null) {
@@ -542,7 +542,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 6;</code>
+       * <code>.MKOMLABLNNI DMPKBFGCNAJ = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI, emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNI.Builder, emu.grasscutter.net.proto.MKOMLABLNNIOuterClass.MKOMLABLNNIOrBuilder> 
@@ -624,7 +624,7 @@ public final class KPBMANOIGANOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021KPBMANOIGAN.proto\032\021MKOMLABLNNI.proto\"0" +
-      "\n\013KPBMANOIGAN\022!\n\013DMPKBFGCNAJ\030\006 \001(\0132\014.MKO" +
+      "\n\013KPBMANOIGAN\022!\n\013DMPKBFGCNAJ\030\016 \001(\0132\014.MKO" +
       "MLABLNNIB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };

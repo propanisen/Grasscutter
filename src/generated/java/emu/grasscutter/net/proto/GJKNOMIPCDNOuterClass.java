@@ -31,49 +31,49 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP> 
         getPICPMGKEJDCList();
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP getPICPMGKEJDC(int index);
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     int getPICPMGKEJDCCount();
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGPOrBuilder> 
         getPICPMGKEJDCOrBuilderList();
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGPOrBuilder getPICPMGKEJDCOrBuilder(
         int index);
 
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     java.util.List<emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC> 
         getBHDHMMDGPDKList();
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC getBHDHMMDGPDK(int index);
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     int getBHDHMMDGPDKCount();
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNECOrBuilder> 
         getBHDHMMDGPDKOrBuilderList();
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNECOrBuilder getBHDHMMDGPDKOrBuilder(
         int index);
@@ -126,18 +126,18 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GJKNOMIPCDNOuterClass.GJKNOMIPCDN.class, emu.grasscutter.net.proto.GJKNOMIPCDNOuterClass.GJKNOMIPCDN.Builder.class);
     }
 
-    public static final int PICPMGKEJDC_FIELD_NUMBER = 9;
+    public static final int PICPMGKEJDC_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP> pICPMGKEJDC_;
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP> getPICPMGKEJDCList() {
       return pICPMGKEJDC_;
     }
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGPOrBuilder> 
@@ -145,21 +145,21 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
       return pICPMGKEJDC_;
     }
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     @java.lang.Override
     public int getPICPMGKEJDCCount() {
       return pICPMGKEJDC_.size();
     }
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP getPICPMGKEJDC(int index) {
       return pICPMGKEJDC_.get(index);
     }
     /**
-     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+     * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGPOrBuilder getPICPMGKEJDCOrBuilder(
@@ -167,18 +167,18 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
       return pICPMGKEJDC_.get(index);
     }
 
-    public static final int BHDHMMDGPDK_FIELD_NUMBER = 12;
+    public static final int BHDHMMDGPDK_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC> bHDHMMDGPDK_;
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC> getBHDHMMDGPDKList() {
       return bHDHMMDGPDK_;
     }
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNECOrBuilder> 
@@ -186,21 +186,21 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
       return bHDHMMDGPDK_;
     }
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     @java.lang.Override
     public int getBHDHMMDGPDKCount() {
       return bHDHMMDGPDK_.size();
     }
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC getBHDHMMDGPDK(int index) {
       return bHDHMMDGPDK_.get(index);
     }
     /**
-     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+     * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNECOrBuilder getBHDHMMDGPDKOrBuilder(
@@ -223,10 +223,10 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < pICPMGKEJDC_.size(); i++) {
-        output.writeMessage(9, pICPMGKEJDC_.get(i));
+        output.writeMessage(20000, pICPMGKEJDC_.get(i));
       }
       for (int i = 0; i < bHDHMMDGPDK_.size(); i++) {
-        output.writeMessage(12, bHDHMMDGPDK_.get(i));
+        output.writeMessage(20001, bHDHMMDGPDK_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -239,7 +239,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(pICPMGKEJDC_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
 
           {
@@ -248,7 +248,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(bHDHMMDGPDK_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -591,7 +591,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 160002: {
                 emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.parser(),
@@ -603,8 +603,8 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
                   pICPMGKEJDCBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
-              case 98: {
+              } // case 160002
+              case 160010: {
                 emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC m =
                     input.readMessage(
                         emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.parser(),
@@ -616,7 +616,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
                   bHDHMMDGPDKBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -647,7 +647,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGPOrBuilder> pICPMGKEJDCBuilder_;
 
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP> getPICPMGKEJDCList() {
         if (pICPMGKEJDCBuilder_ == null) {
@@ -657,7 +657,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public int getPICPMGKEJDCCount() {
         if (pICPMGKEJDCBuilder_ == null) {
@@ -667,7 +667,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP getPICPMGKEJDC(int index) {
         if (pICPMGKEJDCBuilder_ == null) {
@@ -677,7 +677,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder setPICPMGKEJDC(
           int index, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP value) {
@@ -692,7 +692,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder setPICPMGKEJDC(
           int index, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder builderForValue) {
@@ -706,7 +706,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder addPICPMGKEJDC(emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP value) {
         if (pICPMGKEJDCBuilder_ == null) {
@@ -720,7 +720,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder addPICPMGKEJDC(
           int index, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP value) {
@@ -735,7 +735,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder addPICPMGKEJDC(
           emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder builderForValue) {
@@ -749,7 +749,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder addPICPMGKEJDC(
           int index, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder builderForValue) {
@@ -763,7 +763,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder addAllPICPMGKEJDC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP> values) {
@@ -778,7 +778,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder clearPICPMGKEJDC() {
         if (pICPMGKEJDCBuilder_ == null) {
@@ -791,7 +791,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public Builder removePICPMGKEJDC(int index) {
         if (pICPMGKEJDCBuilder_ == null) {
@@ -804,14 +804,14 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder getPICPMGKEJDCBuilder(
           int index) {
         return internalGetPICPMGKEJDCFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGPOrBuilder getPICPMGKEJDCOrBuilder(
           int index) {
@@ -821,7 +821,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGPOrBuilder> 
            getPICPMGKEJDCOrBuilderList() {
@@ -832,14 +832,14 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder addPICPMGKEJDCBuilder() {
         return internalGetPICPMGKEJDCFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.getDefaultInstance());
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder addPICPMGKEJDCBuilder(
           int index) {
@@ -847,7 +847,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.getDefaultInstance());
       }
       /**
-       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 9;</code>
+       * <code>repeated .AGIDOALKBGP PICPMGKEJDC = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AGIDOALKBGPOuterClass.AGIDOALKBGP.Builder> 
            getPICPMGKEJDCBuilderList() {
@@ -881,7 +881,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC, emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder, emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNECOrBuilder> bHDHMMDGPDKBuilder_;
 
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC> getBHDHMMDGPDKList() {
         if (bHDHMMDGPDKBuilder_ == null) {
@@ -891,7 +891,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public int getBHDHMMDGPDKCount() {
         if (bHDHMMDGPDKBuilder_ == null) {
@@ -901,7 +901,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC getBHDHMMDGPDK(int index) {
         if (bHDHMMDGPDKBuilder_ == null) {
@@ -911,7 +911,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder setBHDHMMDGPDK(
           int index, emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC value) {
@@ -926,7 +926,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder setBHDHMMDGPDK(
           int index, emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder builderForValue) {
@@ -940,7 +940,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder addBHDHMMDGPDK(emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC value) {
         if (bHDHMMDGPDKBuilder_ == null) {
@@ -954,7 +954,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder addBHDHMMDGPDK(
           int index, emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC value) {
@@ -969,7 +969,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder addBHDHMMDGPDK(
           emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder builderForValue) {
@@ -983,7 +983,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder addBHDHMMDGPDK(
           int index, emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder builderForValue) {
@@ -997,7 +997,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder addAllBHDHMMDGPDK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC> values) {
@@ -1012,7 +1012,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder clearBHDHMMDGPDK() {
         if (bHDHMMDGPDKBuilder_ == null) {
@@ -1025,7 +1025,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public Builder removeBHDHMMDGPDK(int index) {
         if (bHDHMMDGPDKBuilder_ == null) {
@@ -1038,14 +1038,14 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder getBHDHMMDGPDKBuilder(
           int index) {
         return internalGetBHDHMMDGPDKFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNECOrBuilder getBHDHMMDGPDKOrBuilder(
           int index) {
@@ -1055,7 +1055,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNECOrBuilder> 
            getBHDHMMDGPDKOrBuilderList() {
@@ -1066,14 +1066,14 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder addBHDHMMDGPDKBuilder() {
         return internalGetBHDHMMDGPDKFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.getDefaultInstance());
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder addBHDHMMDGPDKBuilder(
           int index) {
@@ -1081,7 +1081,7 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.getDefaultInstance());
       }
       /**
-       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 12;</code>
+       * <code>repeated .KLPOPOFKNEC BHDHMMDGPDK = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KLPOPOFKNECOuterClass.KLPOPOFKNEC.Builder> 
            getBHDHMMDGPDKBuilderList() {
@@ -1168,10 +1168,10 @@ public final class GJKNOMIPCDNOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021GJKNOMIPCDN.proto\032\021AGIDOALKBGP.proto\032\021" +
-      "KLPOPOFKNEC.proto\"S\n\013GJKNOMIPCDN\022!\n\013PICP" +
-      "MGKEJDC\030\t \003(\0132\014.AGIDOALKBGP\022!\n\013BHDHMMDGP" +
-      "DK\030\014 \003(\0132\014.KLPOPOFKNECB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "KLPOPOFKNEC.proto\"W\n\013GJKNOMIPCDN\022#\n\013PICP" +
+      "MGKEJDC\030\240\234\001 \003(\0132\014.AGIDOALKBGP\022#\n\013BHDHMMD" +
+      "GPDK\030\241\234\001 \003(\0132\014.KLPOPOFKNECB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

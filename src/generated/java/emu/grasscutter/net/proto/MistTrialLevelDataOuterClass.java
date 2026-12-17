@@ -31,64 +31,64 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+     * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
      * @return Whether the bestHitAvatar field is set.
      */
     boolean hasBestHitAvatar();
     /**
-     * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+     * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
      * @return The bestHitAvatar.
      */
     emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar getBestHitAvatar();
     /**
-     * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+     * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
      */
     emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder getBestHitAvatarOrBuilder();
 
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> 
         getBestAvatarListList();
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar getBestAvatarList(int index);
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     int getBestAvatarListCount();
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder> 
         getBestAvatarListOrBuilderList();
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder getBestAvatarListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 first_pass_time = 3;</code>
+     * <code>uint32 first_pass_time = 1;</code>
      * @return The firstPassTime.
      */
     int getFirstPassTime();
 
     /**
-     * <code>bool is_open = 2;</code>
+     * <code>bool is_open = 13;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 open_time = 4;</code>
+     * <code>uint32 open_time = 2;</code>
      * @return The openTime.
      */
     int getOpenTime();
 
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -137,10 +137,10 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int BEST_HIT_AVATAR_FIELD_NUMBER = 15;
+    public static final int BEST_HIT_AVATAR_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar bestHitAvatar_;
     /**
-     * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+     * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
      * @return Whether the bestHitAvatar field is set.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+     * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
      * @return The bestHitAvatar.
      */
     @java.lang.Override
@@ -156,25 +156,25 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       return bestHitAvatar_ == null ? emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.getDefaultInstance() : bestHitAvatar_;
     }
     /**
-     * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+     * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder getBestHitAvatarOrBuilder() {
       return bestHitAvatar_ == null ? emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.getDefaultInstance() : bestHitAvatar_;
     }
 
-    public static final int BEST_AVATAR_LIST_FIELD_NUMBER = 9;
+    public static final int BEST_AVATAR_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> bestAvatarList_;
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> getBestAvatarListList() {
       return bestAvatarList_;
     }
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder> 
@@ -182,21 +182,21 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       return bestAvatarList_;
     }
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     @java.lang.Override
     public int getBestAvatarListCount() {
       return bestAvatarList_.size();
     }
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar getBestAvatarList(int index) {
       return bestAvatarList_.get(index);
     }
     /**
-     * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+     * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder getBestAvatarListOrBuilder(
@@ -204,10 +204,10 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       return bestAvatarList_.get(index);
     }
 
-    public static final int FIRST_PASS_TIME_FIELD_NUMBER = 3;
+    public static final int FIRST_PASS_TIME_FIELD_NUMBER = 1;
     private int firstPassTime_ = 0;
     /**
-     * <code>uint32 first_pass_time = 3;</code>
+     * <code>uint32 first_pass_time = 1;</code>
      * @return The firstPassTime.
      */
     @java.lang.Override
@@ -215,10 +215,10 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       return firstPassTime_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    public static final int IS_OPEN_FIELD_NUMBER = 13;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 2;</code>
+     * <code>bool is_open = 13;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -226,10 +226,10 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       return isOpen_;
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 4;
+    public static final int OPEN_TIME_FIELD_NUMBER = 2;
     private int openTime_ = 0;
     /**
-     * <code>uint32 open_time = 4;</code>
+     * <code>uint32 open_time = 2;</code>
      * @return The openTime.
      */
     @java.lang.Override
@@ -237,10 +237,10 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       return openTime_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
+    public static final int LEVEL_ID_FIELD_NUMBER = 15;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -262,43 +262,39 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isOpen_ != false) {
-        output.writeBool(2, isOpen_);
-      }
       if (firstPassTime_ != 0) {
-        output.writeUInt32(3, firstPassTime_);
+        output.writeUInt32(1, firstPassTime_);
       }
       if (openTime_ != 0) {
-        output.writeUInt32(4, openTime_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
-      }
-      for (int i = 0; i < bestAvatarList_.size(); i++) {
-        output.writeMessage(9, bestAvatarList_.get(i));
+        output.writeUInt32(2, openTime_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getBestHitAvatar());
+        output.writeMessage(5, getBestHitAvatar());
+      }
+      for (int i = 0; i < bestAvatarList_.size(); i++) {
+        output.writeMessage(6, bestAvatarList_.get(i));
+      }
+      if (isOpen_ != false) {
+        output.writeBool(13, isOpen_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(15, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isOpen_);
-      }
       if (firstPassTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, firstPassTime_);
+          .computeUInt32Size(1, firstPassTime_);
       }
       if (openTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, openTime_);
+          .computeUInt32Size(2, openTime_);
       }
-      if (levelId_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
+          .computeMessageSize(5, getBestHitAvatar());
       }
 
           {
@@ -309,9 +305,13 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getBestHitAvatar());
+          .computeBoolSize(13, isOpen_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, levelId_);
       }
       return size;
     }
@@ -679,27 +679,24 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 24: {
+              case 8: {
                 firstPassTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
-              case 32: {
+              } // case 8
+              case 16: {
                 openTime_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 32
-              case 48: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+              } // case 16
+              case 42: {
+                input.readMessage(
+                    internalGetBestHitAvatarFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 74: {
+              } // case 42
+              case 50: {
                 emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.parser(),
@@ -711,14 +708,17 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
                   bestAvatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
-              case 122: {
-                input.readMessage(
-                    internalGetBestHitAvatarFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
+              } // case 50
+              case 104: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 122
+              } // case 104
+              case 120: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -740,14 +740,14 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder> bestHitAvatarBuilder_;
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        * @return Whether the bestHitAvatar field is set.
        */
       public boolean hasBestHitAvatar() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        * @return The bestHitAvatar.
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar getBestHitAvatar() {
@@ -758,7 +758,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        */
       public Builder setBestHitAvatar(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar value) {
         if (bestHitAvatarBuilder_ == null) {
@@ -772,7 +772,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        */
       public Builder setBestHitAvatar(
           emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder builderForValue) {
@@ -786,7 +786,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        */
       public Builder mergeBestHitAvatar(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar value) {
         if (bestHitAvatarBuilder_ == null) {
@@ -807,7 +807,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        */
       public Builder clearBestHitAvatar() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -820,7 +820,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder getBestHitAvatarBuilder() {
         bitField0_ |= 0x00000001;
@@ -828,7 +828,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return internalGetBestHitAvatarFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder getBestHitAvatarOrBuilder() {
         if (bestHitAvatarBuilder_ != null) {
@@ -839,7 +839,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.MistTrialBestAvatar best_hit_avatar = 15;</code>
+       * <code>.MistTrialBestAvatar best_hit_avatar = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder> 
@@ -868,7 +868,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder> bestAvatarListBuilder_;
 
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> getBestAvatarListList() {
         if (bestAvatarListBuilder_ == null) {
@@ -878,7 +878,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public int getBestAvatarListCount() {
         if (bestAvatarListBuilder_ == null) {
@@ -888,7 +888,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar getBestAvatarList(int index) {
         if (bestAvatarListBuilder_ == null) {
@@ -898,7 +898,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder setBestAvatarList(
           int index, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar value) {
@@ -913,7 +913,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder setBestAvatarList(
           int index, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder builderForValue) {
@@ -927,7 +927,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder addBestAvatarList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar value) {
         if (bestAvatarListBuilder_ == null) {
@@ -941,7 +941,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder addBestAvatarList(
           int index, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar value) {
@@ -956,7 +956,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder addBestAvatarList(
           emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder builderForValue) {
@@ -970,7 +970,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder addBestAvatarList(
           int index, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder builderForValue) {
@@ -984,7 +984,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder addAllBestAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> values) {
@@ -999,7 +999,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder clearBestAvatarList() {
         if (bestAvatarListBuilder_ == null) {
@@ -1012,7 +1012,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public Builder removeBestAvatarList(int index) {
         if (bestAvatarListBuilder_ == null) {
@@ -1025,14 +1025,14 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder getBestAvatarListBuilder(
           int index) {
         return internalGetBestAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder getBestAvatarListOrBuilder(
           int index) {
@@ -1042,7 +1042,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatarOrBuilder> 
            getBestAvatarListOrBuilderList() {
@@ -1053,14 +1053,14 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder addBestAvatarListBuilder() {
         return internalGetBestAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.getDefaultInstance());
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder addBestAvatarListBuilder(
           int index) {
@@ -1068,7 +1068,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.getDefaultInstance());
       }
       /**
-       * <code>repeated .MistTrialBestAvatar best_avatar_list = 9;</code>
+       * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.Builder> 
            getBestAvatarListBuilderList() {
@@ -1091,7 +1091,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
 
       private int firstPassTime_ ;
       /**
-       * <code>uint32 first_pass_time = 3;</code>
+       * <code>uint32 first_pass_time = 1;</code>
        * @return The firstPassTime.
        */
       @java.lang.Override
@@ -1099,7 +1099,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return firstPassTime_;
       }
       /**
-       * <code>uint32 first_pass_time = 3;</code>
+       * <code>uint32 first_pass_time = 1;</code>
        * @param value The firstPassTime to set.
        * @return This builder for chaining.
        */
@@ -1111,7 +1111,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 first_pass_time = 3;</code>
+       * <code>uint32 first_pass_time = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearFirstPassTime() {
@@ -1123,7 +1123,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 2;</code>
+       * <code>bool is_open = 13;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -1131,7 +1131,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 2;</code>
+       * <code>bool is_open = 13;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -1143,7 +1143,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_open = 2;</code>
+       * <code>bool is_open = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -1155,7 +1155,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
 
       private int openTime_ ;
       /**
-       * <code>uint32 open_time = 4;</code>
+       * <code>uint32 open_time = 2;</code>
        * @return The openTime.
        */
       @java.lang.Override
@@ -1163,7 +1163,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return openTime_;
       }
       /**
-       * <code>uint32 open_time = 4;</code>
+       * <code>uint32 open_time = 2;</code>
        * @param value The openTime to set.
        * @return This builder for chaining.
        */
@@ -1175,7 +1175,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 open_time = 4;</code>
+       * <code>uint32 open_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
@@ -1187,7 +1187,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1195,7 +1195,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1207,7 +1207,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1284,11 +1284,11 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030MistTrialLevelData.proto\032\031MistTrialBes" +
       "tAvatar.proto\"\302\001\n\022MistTrialLevelData\022-\n\017" +
-      "best_hit_avatar\030\017 \001(\0132\024.MistTrialBestAva" +
-      "tar\022.\n\020best_avatar_list\030\t \003(\0132\024.MistTria" +
-      "lBestAvatar\022\027\n\017first_pass_time\030\003 \001(\r\022\017\n\007" +
-      "is_open\030\002 \001(\010\022\021\n\topen_time\030\004 \001(\r\022\020\n\010leve" +
-      "l_id\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "best_hit_avatar\030\005 \001(\0132\024.MistTrialBestAva" +
+      "tar\022.\n\020best_avatar_list\030\006 \003(\0132\024.MistTria" +
+      "lBestAvatar\022\027\n\017first_pass_time\030\001 \001(\r\022\017\n\007" +
+      "is_open\030\r \001(\010\022\021\n\topen_time\030\002 \001(\r\022\020\n\010leve" +
+      "l_id\030\017 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,40 +31,40 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 HCBNHHLKOPF = 9;</code>
+     * <code>uint32 HCBNHHLKOPF = 20000;</code>
      * @return The hCBNHHLKOPF.
      */
     int getHCBNHHLKOPF();
 
     /**
-     * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+     * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
      * @return A list containing the fBIMLNLBFHP.
      */
     java.util.List<java.lang.Integer> getFBIMLNLBFHPList();
     /**
-     * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+     * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
      * @return The count of fBIMLNLBFHP.
      */
     int getFBIMLNLBFHPCount();
     /**
-     * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+     * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
      * @param index The index of the element to return.
      * @return The fBIMLNLBFHP at the given index.
      */
     int getFBIMLNLBFHP(int index);
 
     /**
-     * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+     * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
      * @return A list containing the jJDAOPNPKGK.
      */
     java.util.List<java.lang.Integer> getJJDAOPNPKGKList();
     /**
-     * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+     * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
      * @return The count of jJDAOPNPKGK.
      */
     int getJJDAOPNPKGKCount();
     /**
-     * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+     * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
      * @param index The index of the element to return.
      * @return The jJDAOPNPKGK at the given index.
      */
@@ -118,10 +118,10 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FMFGHJOMDCMOuterClass.FMFGHJOMDCM.class, emu.grasscutter.net.proto.FMFGHJOMDCMOuterClass.FMFGHJOMDCM.Builder.class);
     }
 
-    public static final int HCBNHHLKOPF_FIELD_NUMBER = 9;
+    public static final int HCBNHHLKOPF_FIELD_NUMBER = 20000;
     private int hCBNHHLKOPF_ = 0;
     /**
-     * <code>uint32 HCBNHHLKOPF = 9;</code>
+     * <code>uint32 HCBNHHLKOPF = 20000;</code>
      * @return The hCBNHHLKOPF.
      */
     @java.lang.Override
@@ -129,12 +129,12 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
       return hCBNHHLKOPF_;
     }
 
-    public static final int FBIMLNLBFHP_FIELD_NUMBER = 10;
+    public static final int FBIMLNLBFHP_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList fBIMLNLBFHP_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+     * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
      * @return A list containing the fBIMLNLBFHP.
      */
     @java.lang.Override
@@ -143,14 +143,14 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
       return fBIMLNLBFHP_;
     }
     /**
-     * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+     * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
      * @return The count of fBIMLNLBFHP.
      */
     public int getFBIMLNLBFHPCount() {
       return fBIMLNLBFHP_.size();
     }
     /**
-     * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+     * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
      * @param index The index of the element to return.
      * @return The fBIMLNLBFHP at the given index.
      */
@@ -159,12 +159,12 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int fBIMLNLBFHPMemoizedSerializedSize = -1;
 
-    public static final int JJDAOPNPKGK_FIELD_NUMBER = 15;
+    public static final int JJDAOPNPKGK_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jJDAOPNPKGK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+     * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
      * @return A list containing the jJDAOPNPKGK.
      */
     @java.lang.Override
@@ -173,14 +173,14 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
       return jJDAOPNPKGK_;
     }
     /**
-     * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+     * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
      * @return The count of jJDAOPNPKGK.
      */
     public int getJJDAOPNPKGKCount() {
       return jJDAOPNPKGK_.size();
     }
     /**
-     * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+     * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
      * @param index The index of the element to return.
      * @return The jJDAOPNPKGK at the given index.
      */
@@ -205,17 +205,17 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       if (hCBNHHLKOPF_ != 0) {
-        output.writeUInt32(9, hCBNHHLKOPF_);
+        output.writeUInt32(20000, hCBNHHLKOPF_);
       }
       if (getFBIMLNLBFHPList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(fBIMLNLBFHPMemoizedSerializedSize);
       }
       for (int i = 0; i < fBIMLNLBFHP_.size(); i++) {
         output.writeUInt32NoTag(fBIMLNLBFHP_.getInt(i));
       }
       if (getJJDAOPNPKGKList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(160018);
         output.writeUInt32NoTag(jJDAOPNPKGKMemoizedSerializedSize);
       }
       for (int i = 0; i < jJDAOPNPKGK_.size(); i++) {
@@ -227,7 +227,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (hCBNHHLKOPF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, hCBNHHLKOPF_);
+          .computeUInt32Size(20000, hCBNHHLKOPF_);
       }
       {
         int dataSize = 0;
@@ -237,7 +237,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getFBIMLNLBFHPList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -251,7 +251,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getJJDAOPNPKGKList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -553,18 +553,18 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 160000: {
                 hCBNHHLKOPF_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 80: {
+              } // case 160000
+              case 160008: {
                 int v = input.readUInt32();
                 ensureFBIMLNLBFHPIsMutable();
                 fBIMLNLBFHP_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureFBIMLNLBFHPIsMutable();
@@ -573,14 +573,14 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 120: {
+              } // case 160010
+              case 160016: {
                 int v = input.readUInt32();
                 ensureJJDAOPNPKGKIsMutable();
                 jJDAOPNPKGK_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 160016
+              case 160018: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureJJDAOPNPKGKIsMutable();
@@ -589,7 +589,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -609,7 +609,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hCBNHHLKOPF_ ;
       /**
-       * <code>uint32 HCBNHHLKOPF = 9;</code>
+       * <code>uint32 HCBNHHLKOPF = 20000;</code>
        * @return The hCBNHHLKOPF.
        */
       @java.lang.Override
@@ -617,7 +617,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return hCBNHHLKOPF_;
       }
       /**
-       * <code>uint32 HCBNHHLKOPF = 9;</code>
+       * <code>uint32 HCBNHHLKOPF = 20000;</code>
        * @param value The hCBNHHLKOPF to set.
        * @return This builder for chaining.
        */
@@ -629,7 +629,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HCBNHHLKOPF = 9;</code>
+       * <code>uint32 HCBNHHLKOPF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearHCBNHHLKOPF() {
@@ -647,7 +647,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+       * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
        * @return A list containing the fBIMLNLBFHP.
        */
       public java.util.List<java.lang.Integer>
@@ -656,14 +656,14 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return fBIMLNLBFHP_;
       }
       /**
-       * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+       * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
        * @return The count of fBIMLNLBFHP.
        */
       public int getFBIMLNLBFHPCount() {
         return fBIMLNLBFHP_.size();
       }
       /**
-       * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+       * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
        * @param index The index of the element to return.
        * @return The fBIMLNLBFHP at the given index.
        */
@@ -671,7 +671,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return fBIMLNLBFHP_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+       * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
        * @param index The index to set the value at.
        * @param value The fBIMLNLBFHP to set.
        * @return This builder for chaining.
@@ -686,7 +686,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+       * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
        * @param value The fBIMLNLBFHP to add.
        * @return This builder for chaining.
        */
@@ -699,7 +699,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+       * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
        * @param values The fBIMLNLBFHP to add.
        * @return This builder for chaining.
        */
@@ -713,7 +713,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FBIMLNLBFHP = 10;</code>
+       * <code>repeated uint32 FBIMLNLBFHP = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearFBIMLNLBFHP() {
@@ -731,7 +731,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+       * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
        * @return A list containing the jJDAOPNPKGK.
        */
       public java.util.List<java.lang.Integer>
@@ -740,14 +740,14 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return jJDAOPNPKGK_;
       }
       /**
-       * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+       * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
        * @return The count of jJDAOPNPKGK.
        */
       public int getJJDAOPNPKGKCount() {
         return jJDAOPNPKGK_.size();
       }
       /**
-       * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+       * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
        * @param index The index of the element to return.
        * @return The jJDAOPNPKGK at the given index.
        */
@@ -755,7 +755,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return jJDAOPNPKGK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+       * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
        * @param index The index to set the value at.
        * @param value The jJDAOPNPKGK to set.
        * @return This builder for chaining.
@@ -770,7 +770,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+       * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
        * @param value The jJDAOPNPKGK to add.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+       * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
        * @param values The jJDAOPNPKGK to add.
        * @return This builder for chaining.
        */
@@ -797,7 +797,7 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JJDAOPNPKGK = 15;</code>
+       * <code>repeated uint32 JJDAOPNPKGK = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearJJDAOPNPKGK() {
@@ -872,10 +872,10 @@ public final class FMFGHJOMDCMOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FMFGHJOMDCM.proto\"L\n\013FMFGHJOMDCM\022\023\n\013HC" +
-      "BNHHLKOPF\030\t \001(\r\022\023\n\013FBIMLNLBFHP\030\n \003(\r\022\023\n\013" +
-      "JJDAOPNPKGK\030\017 \003(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\021FMFGHJOMDCM.proto\"R\n\013FMFGHJOMDCM\022\025\n\013HC" +
+      "BNHHLKOPF\030\240\234\001 \001(\r\022\025\n\013FBIMLNLBFHP\030\241\234\001 \003(\r" +
+      "\022\025\n\013JJDAOPNPKGK\030\242\234\001 \003(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

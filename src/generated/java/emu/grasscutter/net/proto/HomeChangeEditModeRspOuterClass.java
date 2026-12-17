@@ -31,13 +31,13 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>bool is_enter_edit_mode = 10;</code>
+     * <code>bool is_enter_edit_mode = 6;</code>
      * @return The isEnterEditMode.
      */
     boolean getIsEnterEditMode();
@@ -84,10 +84,10 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.HomeChangeEditModeRspOuterClass.HomeChangeEditModeRsp.class, emu.grasscutter.net.proto.HomeChangeEditModeRspOuterClass.HomeChangeEditModeRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
       return retcode_;
     }
 
-    public static final int IS_ENTER_EDIT_MODE_FIELD_NUMBER = 10;
+    public static final int IS_ENTER_EDIT_MODE_FIELD_NUMBER = 6;
     private boolean isEnterEditMode_ = false;
     /**
-     * <code>bool is_enter_edit_mode = 10;</code>
+     * <code>bool is_enter_edit_mode = 6;</code>
      * @return The isEnterEditMode.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       if (isEnterEditMode_ != false) {
-        output.writeBool(10, isEnterEditMode_);
+        output.writeBool(6, isEnterEditMode_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
       if (isEnterEditMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isEnterEditMode_);
+          .computeBoolSize(6, isEnterEditMode_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 80: {
+              case 48: {
                 isEnterEditMode_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 48
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -459,7 +459,7 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
 
       private boolean isEnterEditMode_ ;
       /**
-       * <code>bool is_enter_edit_mode = 10;</code>
+       * <code>bool is_enter_edit_mode = 6;</code>
        * @return The isEnterEditMode.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
         return isEnterEditMode_;
       }
       /**
-       * <code>bool is_enter_edit_mode = 10;</code>
+       * <code>bool is_enter_edit_mode = 6;</code>
        * @param value The isEnterEditMode to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool is_enter_edit_mode = 10;</code>
+       * <code>bool is_enter_edit_mode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnterEditMode() {
@@ -555,8 +555,8 @@ public final class HomeChangeEditModeRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033HomeChangeEditModeRsp.proto\"D\n\025HomeCha" +
-      "ngeEditModeRsp\022\017\n\007retcode\030\001 \001(\005\022\032\n\022is_en" +
-      "ter_edit_mode\030\n \001(\010B\033\n\031emu.grasscutter.n" +
+      "ngeEditModeRsp\022\017\n\007retcode\030\014 \001(\005\022\032\n\022is_en" +
+      "ter_edit_mode\030\006 \001(\010B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

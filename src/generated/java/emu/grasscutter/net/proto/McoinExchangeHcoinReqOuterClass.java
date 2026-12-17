@@ -31,13 +31,13 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 mcoin_cost = 15;</code>
+     * <code>uint32 mcoin_cost = 7;</code>
      * @return The mcoinCost.
      */
     int getMcoinCost();
 
     /**
-     * <code>uint32 hcoin = 11;</code>
+     * <code>uint32 hcoin = 3;</code>
      * @return The hcoin.
      */
     int getHcoin();
@@ -84,10 +84,10 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.McoinExchangeHcoinReqOuterClass.McoinExchangeHcoinReq.class, emu.grasscutter.net.proto.McoinExchangeHcoinReqOuterClass.McoinExchangeHcoinReq.Builder.class);
     }
 
-    public static final int MCOIN_COST_FIELD_NUMBER = 15;
+    public static final int MCOIN_COST_FIELD_NUMBER = 7;
     private int mcoinCost_ = 0;
     /**
-     * <code>uint32 mcoin_cost = 15;</code>
+     * <code>uint32 mcoin_cost = 7;</code>
      * @return The mcoinCost.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
       return mcoinCost_;
     }
 
-    public static final int HCOIN_FIELD_NUMBER = 11;
+    public static final int HCOIN_FIELD_NUMBER = 3;
     private int hcoin_ = 0;
     /**
-     * <code>uint32 hcoin = 11;</code>
+     * <code>uint32 hcoin = 3;</code>
      * @return The hcoin.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (hcoin_ != 0) {
-        output.writeUInt32(11, hcoin_);
+        output.writeUInt32(3, hcoin_);
       }
       if (mcoinCost_ != 0) {
-        output.writeUInt32(15, mcoinCost_);
+        output.writeUInt32(7, mcoinCost_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (hcoin_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, hcoin_);
+          .computeUInt32Size(3, hcoin_);
       }
       if (mcoinCost_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, mcoinCost_);
+          .computeUInt32Size(7, mcoinCost_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 24: {
                 hcoin_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 120: {
+              } // case 24
+              case 56: {
                 mcoinCost_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
 
       private int mcoinCost_ ;
       /**
-       * <code>uint32 mcoin_cost = 15;</code>
+       * <code>uint32 mcoin_cost = 7;</code>
        * @return The mcoinCost.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
         return mcoinCost_;
       }
       /**
-       * <code>uint32 mcoin_cost = 15;</code>
+       * <code>uint32 mcoin_cost = 7;</code>
        * @param value The mcoinCost to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 mcoin_cost = 15;</code>
+       * <code>uint32 mcoin_cost = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearMcoinCost() {
@@ -458,7 +458,7 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
 
       private int hcoin_ ;
       /**
-       * <code>uint32 hcoin = 11;</code>
+       * <code>uint32 hcoin = 3;</code>
        * @return The hcoin.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
         return hcoin_;
       }
       /**
-       * <code>uint32 hcoin = 11;</code>
+       * <code>uint32 hcoin = 3;</code>
        * @param value The hcoin to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 hcoin = 11;</code>
+       * <code>uint32 hcoin = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearHcoin() {
@@ -554,8 +554,8 @@ public final class McoinExchangeHcoinReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033McoinExchangeHcoinReq.proto\":\n\025McoinEx" +
-      "changeHcoinReq\022\022\n\nmcoin_cost\030\017 \001(\r\022\r\n\005hc" +
-      "oin\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "changeHcoinReq\022\022\n\nmcoin_cost\030\007 \001(\r\022\r\n\005hc" +
+      "oin\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

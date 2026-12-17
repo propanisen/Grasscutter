@@ -31,73 +31,73 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>fixed64 timestamp = 6;</code>
+     * <code>fixed64 timestamp = 9;</code>
      * @return The timestamp.
      */
     long getTimestamp();
 
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE> 
         getPlayerInfoListList();
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE getPlayerInfoList(int index);
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     int getPlayerInfoListCount();
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANEOrBuilder> 
         getPlayerInfoListOrBuilderList();
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANEOrBuilder getPlayerInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF> 
         getLevelRecordListList();
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF getLevelRecordList(int index);
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     int getLevelRecordListCount();
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMFOrBuilder> 
         getLevelRecordListOrBuilderList();
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMFOrBuilder getLevelRecordListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 schedule_id = 11;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>bool OIFKDFIFIOP = 14;</code>
+     * <code>bool OIFKDFIFIOP = 12;</code>
      * @return The oIFKDFIFIOP.
      */
     boolean getOIFKDFIFIOP();
 
     /**
-     * <code>uint32 difficulty = 15;</code>
+     * <code>uint32 difficulty = 10;</code>
      * @return The difficulty.
      */
     int getDifficulty();
@@ -146,10 +146,10 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.class, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder.class);
     }
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 6;
+    public static final int TIMESTAMP_FIELD_NUMBER = 9;
     private long timestamp_ = 0L;
     /**
-     * <code>fixed64 timestamp = 6;</code>
+     * <code>fixed64 timestamp = 9;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -157,18 +157,18 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       return timestamp_;
     }
 
-    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 7;
+    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE> playerInfoList_;
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE> getPlayerInfoListList() {
       return playerInfoList_;
     }
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANEOrBuilder> 
@@ -176,21 +176,21 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       return playerInfoList_;
     }
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     @java.lang.Override
     public int getPlayerInfoListCount() {
       return playerInfoList_.size();
     }
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE getPlayerInfoList(int index) {
       return playerInfoList_.get(index);
     }
     /**
-     * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+     * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANEOrBuilder getPlayerInfoListOrBuilder(
@@ -198,18 +198,18 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       return playerInfoList_.get(index);
     }
 
-    public static final int _LEVEL_RECORD_LIST_FIELD_NUMBER = 10;
+    public static final int _LEVEL_RECORD_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF> LevelRecordList_;
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF> getLevelRecordListList() {
       return LevelRecordList_;
     }
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMFOrBuilder> 
@@ -217,21 +217,21 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       return LevelRecordList_;
     }
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     @java.lang.Override
     public int getLevelRecordListCount() {
       return LevelRecordList_.size();
     }
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF getLevelRecordList(int index) {
       return LevelRecordList_.get(index);
     }
     /**
-     * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+     * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMFOrBuilder getLevelRecordListOrBuilder(
@@ -239,10 +239,10 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       return LevelRecordList_.get(index);
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 11;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 14;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 11;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -250,10 +250,10 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       return scheduleId_;
     }
 
-    public static final int OIFKDFIFIOP_FIELD_NUMBER = 14;
+    public static final int OIFKDFIFIOP_FIELD_NUMBER = 12;
     private boolean oIFKDFIFIOP_ = false;
     /**
-     * <code>bool OIFKDFIFIOP = 14;</code>
+     * <code>bool OIFKDFIFIOP = 12;</code>
      * @return The oIFKDFIFIOP.
      */
     @java.lang.Override
@@ -261,10 +261,10 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
       return oIFKDFIFIOP_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 15;
+    public static final int DIFFICULTY_FIELD_NUMBER = 10;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 15;</code>
+     * <code>uint32 difficulty = 10;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -286,32 +286,28 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (timestamp_ != 0L) {
-        output.writeFixed64(6, timestamp_);
-      }
       for (int i = 0; i < playerInfoList_.size(); i++) {
-        output.writeMessage(7, playerInfoList_.get(i));
+        output.writeMessage(5, playerInfoList_.get(i));
       }
-      for (int i = 0; i < LevelRecordList_.size(); i++) {
-        output.writeMessage(10, LevelRecordList_.get(i));
-      }
-      if (scheduleId_ != 0) {
-        output.writeUInt32(11, scheduleId_);
-      }
-      if (oIFKDFIFIOP_ != false) {
-        output.writeBool(14, oIFKDFIFIOP_);
+      if (timestamp_ != 0L) {
+        output.writeFixed64(9, timestamp_);
       }
       if (difficulty_ != 0) {
-        output.writeUInt32(15, difficulty_);
+        output.writeUInt32(10, difficulty_);
+      }
+      for (int i = 0; i < LevelRecordList_.size(); i++) {
+        output.writeMessage(11, LevelRecordList_.get(i));
+      }
+      if (oIFKDFIFIOP_ != false) {
+        output.writeBool(12, oIFKDFIFIOP_);
+      }
+      if (scheduleId_ != 0) {
+        output.writeUInt32(14, scheduleId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (timestamp_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFixed64Size(6, timestamp_);
-      }
 
           {
             final int count = playerInfoList_.size();
@@ -321,6 +317,14 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (timestamp_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFixed64Size(9, timestamp_);
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, difficulty_);
+      }
 
           {
             final int count = LevelRecordList_.size();
@@ -330,17 +334,13 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
-      if (scheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, scheduleId_);
-      }
       if (oIFKDFIFIOP_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, oIFKDFIFIOP_);
+          .computeBoolSize(12, oIFKDFIFIOP_);
       }
-      if (difficulty_ != 0) {
+      if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, difficulty_);
+          .computeUInt32Size(14, scheduleId_);
       }
       return size;
     }
@@ -725,12 +725,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 49: {
-                timestamp_ = input.readFixed64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 49
-              case 58: {
+              case 42: {
                 emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.parser(),
@@ -742,8 +737,18 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
                   playerInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 82: {
+              } // case 42
+              case 73: {
+                timestamp_ = input.readFixed64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 73
+              case 80: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 80
+              case 90: {
                 emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.parser(),
@@ -755,22 +760,17 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
                   LevelRecordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 88: {
-                scheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 112: {
+              } // case 90
+              case 96: {
                 oIFKDFIFIOP_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 112
-              case 120: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+              } // case 96
+              case 112: {
+                scheduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 120
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -790,7 +790,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
 
       private long timestamp_ ;
       /**
-       * <code>fixed64 timestamp = 6;</code>
+       * <code>fixed64 timestamp = 9;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -798,7 +798,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return timestamp_;
       }
       /**
-       * <code>fixed64 timestamp = 6;</code>
+       * <code>fixed64 timestamp = 9;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -810,7 +810,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>fixed64 timestamp = 6;</code>
+       * <code>fixed64 timestamp = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -833,7 +833,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE, emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder, emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANEOrBuilder> playerInfoListBuilder_;
 
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE> getPlayerInfoListList() {
         if (playerInfoListBuilder_ == null) {
@@ -843,7 +843,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public int getPlayerInfoListCount() {
         if (playerInfoListBuilder_ == null) {
@@ -853,7 +853,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE getPlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -863,7 +863,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE value) {
@@ -878,7 +878,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder builderForValue) {
@@ -892,7 +892,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder addPlayerInfoList(emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE value) {
         if (playerInfoListBuilder_ == null) {
@@ -906,7 +906,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE value) {
@@ -921,7 +921,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder addPlayerInfoList(
           emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder builderForValue) {
@@ -935,7 +935,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder builderForValue) {
@@ -949,7 +949,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE> values) {
@@ -964,7 +964,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
@@ -977,7 +977,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public Builder removePlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -990,14 +990,14 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder getPlayerInfoListBuilder(
           int index) {
         return internalGetPlayerInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANEOrBuilder getPlayerInfoListOrBuilder(
           int index) {
@@ -1007,7 +1007,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANEOrBuilder> 
            getPlayerInfoListOrBuilderList() {
@@ -1018,14 +1018,14 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder addPlayerInfoListBuilder() {
         return internalGetPlayerInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.getDefaultInstance());
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder addPlayerInfoListBuilder(
           int index) {
@@ -1033,7 +1033,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.getDefaultInstance());
       }
       /**
-       * <code>repeated .PFFMGFPKANE player_info_list = 7;</code>
+       * <code>repeated .PFFMGFPKANE player_info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PFFMGFPKANEOuterClass.PFFMGFPKANE.Builder> 
            getPlayerInfoListBuilderList() {
@@ -1067,7 +1067,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF, emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder, emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMFOrBuilder> LevelRecordListBuilder_;
 
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF> getLevelRecordListList() {
         if (LevelRecordListBuilder_ == null) {
@@ -1077,7 +1077,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public int getLevelRecordListCount() {
         if (LevelRecordListBuilder_ == null) {
@@ -1087,7 +1087,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF getLevelRecordList(int index) {
         if (LevelRecordListBuilder_ == null) {
@@ -1097,7 +1097,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder setLevelRecordList(
           int index, emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF value) {
@@ -1112,7 +1112,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder setLevelRecordList(
           int index, emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder builderForValue) {
@@ -1126,7 +1126,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder addLevelRecordList(emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF value) {
         if (LevelRecordListBuilder_ == null) {
@@ -1140,7 +1140,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder addLevelRecordList(
           int index, emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF value) {
@@ -1155,7 +1155,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder addLevelRecordList(
           emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder builderForValue) {
@@ -1169,7 +1169,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder addLevelRecordList(
           int index, emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder builderForValue) {
@@ -1183,7 +1183,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder addAllLevelRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF> values) {
@@ -1198,7 +1198,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder clearLevelRecordList() {
         if (LevelRecordListBuilder_ == null) {
@@ -1211,7 +1211,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public Builder removeLevelRecordList(int index) {
         if (LevelRecordListBuilder_ == null) {
@@ -1224,14 +1224,14 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder getLevelRecordListBuilder(
           int index) {
         return internalGetLevelRecordListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMFOrBuilder getLevelRecordListOrBuilder(
           int index) {
@@ -1241,7 +1241,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMFOrBuilder> 
            getLevelRecordListOrBuilderList() {
@@ -1252,14 +1252,14 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder addLevelRecordListBuilder() {
         return internalGetLevelRecordListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.getDefaultInstance());
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder addLevelRecordListBuilder(
           int index) {
@@ -1267,7 +1267,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.getDefaultInstance());
       }
       /**
-       * <code>repeated .DDBNDHNGEMF _level_record_list = 10;</code>
+       * <code>repeated .DDBNDHNGEMF _level_record_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DDBNDHNGEMFOuterClass.DDBNDHNGEMF.Builder> 
            getLevelRecordListBuilderList() {
@@ -1290,7 +1290,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 11;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -1298,7 +1298,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 11;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -1310,7 +1310,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 11;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -1322,7 +1322,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean oIFKDFIFIOP_ ;
       /**
-       * <code>bool OIFKDFIFIOP = 14;</code>
+       * <code>bool OIFKDFIFIOP = 12;</code>
        * @return The oIFKDFIFIOP.
        */
       @java.lang.Override
@@ -1330,7 +1330,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return oIFKDFIFIOP_;
       }
       /**
-       * <code>bool OIFKDFIFIOP = 14;</code>
+       * <code>bool OIFKDFIFIOP = 12;</code>
        * @param value The oIFKDFIFIOP to set.
        * @return This builder for chaining.
        */
@@ -1342,7 +1342,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool OIFKDFIFIOP = 14;</code>
+       * <code>bool OIFKDFIFIOP = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearOIFKDFIFIOP() {
@@ -1354,7 +1354,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 15;</code>
+       * <code>uint32 difficulty = 10;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -1362,7 +1362,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 15;</code>
+       * <code>uint32 difficulty = 10;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -1374,7 +1374,7 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 difficulty = 15;</code>
+       * <code>uint32 difficulty = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -1451,10 +1451,10 @@ public final class HDHLLCCCLJMOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021HDHLLCCCLJM.proto\032\021DDBNDHNGEMF.proto\032\021" +
       "PFFMGFPKANE.proto\"\260\001\n\013HDHLLCCCLJM\022\021\n\ttim" +
-      "estamp\030\006 \001(\006\022&\n\020player_info_list\030\007 \003(\0132\014" +
-      ".PFFMGFPKANE\022(\n\022_level_record_list\030\n \003(\013" +
-      "2\014.DDBNDHNGEMF\022\023\n\013schedule_id\030\013 \001(\r\022\023\n\013O" +
-      "IFKDFIFIOP\030\016 \001(\010\022\022\n\ndifficulty\030\017 \001(\rB\033\n\031" +
+      "estamp\030\t \001(\006\022&\n\020player_info_list\030\005 \003(\0132\014" +
+      ".PFFMGFPKANE\022(\n\022_level_record_list\030\013 \003(\013" +
+      "2\014.DDBNDHNGEMF\022\023\n\013schedule_id\030\016 \001(\r\022\023\n\013O" +
+      "IFKDFIFIOP\030\014 \001(\010\022\022\n\ndifficulty\030\n \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

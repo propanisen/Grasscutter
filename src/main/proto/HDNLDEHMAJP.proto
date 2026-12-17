@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "LOAAPGCPMIO.proto";
 
 message HDNLDEHMAJP {
-  repeated LOAAPGCPMIO EPDBOGFDEHJ = 3;
+  repeated LOAAPGCPMIO EPDBOGFDEHJ = 20000;
 }

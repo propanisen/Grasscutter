@@ -31,46 +31,46 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string PJBGKFGIKBA = 12;</code>
+     * <code>string PJBGKFGIKBA = 20000;</code>
      * @return The pJBGKFGIKBA.
      */
     java.lang.String getPJBGKFGIKBA();
     /**
-     * <code>string PJBGKFGIKBA = 12;</code>
+     * <code>string PJBGKFGIKBA = 20000;</code>
      * @return The bytes for pJBGKFGIKBA.
      */
     com.google.protobuf.ByteString
         getPJBGKFGIKBABytes();
 
     /**
-     * <code>string EFAEIFOKMDL = 1;</code>
+     * <code>string EFAEIFOKMDL = 20001;</code>
      * @return The eFAEIFOKMDL.
      */
     java.lang.String getEFAEIFOKMDL();
     /**
-     * <code>string EFAEIFOKMDL = 1;</code>
+     * <code>string EFAEIFOKMDL = 20001;</code>
      * @return The bytes for eFAEIFOKMDL.
      */
     com.google.protobuf.ByteString
         getEFAEIFOKMDLBytes();
 
     /**
-     * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+     * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
      * @return Whether the dungeonInfo field is set.
      */
     boolean hasDungeonInfo();
     /**
-     * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+     * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
      * @return The dungeonInfo.
      */
     emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK getDungeonInfo();
     /**
-     * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+     * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
      */
     emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJKOrBuilder getDungeonInfoOrBuilder();
 
     /**
-     * <code>bool is_trial = 11;</code>
+     * <code>bool is_trial = 20003;</code>
      * @return The isTrial.
      */
     boolean getIsTrial();
@@ -120,11 +120,11 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int PJBGKFGIKBA_FIELD_NUMBER = 12;
+    public static final int PJBGKFGIKBA_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object pJBGKFGIKBA_ = "";
     /**
-     * <code>string PJBGKFGIKBA = 12;</code>
+     * <code>string PJBGKFGIKBA = 20000;</code>
      * @return The pJBGKFGIKBA.
      */
     @java.lang.Override
@@ -141,7 +141,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string PJBGKFGIKBA = 12;</code>
+     * <code>string PJBGKFGIKBA = 20000;</code>
      * @return The bytes for pJBGKFGIKBA.
      */
     @java.lang.Override
@@ -159,11 +159,11 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int EFAEIFOKMDL_FIELD_NUMBER = 1;
+    public static final int EFAEIFOKMDL_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private volatile java.lang.Object eFAEIFOKMDL_ = "";
     /**
-     * <code>string EFAEIFOKMDL = 1;</code>
+     * <code>string EFAEIFOKMDL = 20001;</code>
      * @return The eFAEIFOKMDL.
      */
     @java.lang.Override
@@ -180,7 +180,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string EFAEIFOKMDL = 1;</code>
+     * <code>string EFAEIFOKMDL = 20001;</code>
      * @return The bytes for eFAEIFOKMDL.
      */
     @java.lang.Override
@@ -198,10 +198,10 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int DUNGEON_INFO_FIELD_NUMBER = 13;
+    public static final int DUNGEON_INFO_FIELD_NUMBER = 20002;
     private emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK dungeonInfo_;
     /**
-     * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+     * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
      * @return Whether the dungeonInfo field is set.
      */
     @java.lang.Override
@@ -209,7 +209,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+     * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
      * @return The dungeonInfo.
      */
     @java.lang.Override
@@ -217,17 +217,17 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       return dungeonInfo_ == null ? emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.getDefaultInstance() : dungeonInfo_;
     }
     /**
-     * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+     * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJKOrBuilder getDungeonInfoOrBuilder() {
       return dungeonInfo_ == null ? emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.getDefaultInstance() : dungeonInfo_;
     }
 
-    public static final int IS_TRIAL_FIELD_NUMBER = 11;
+    public static final int IS_TRIAL_FIELD_NUMBER = 20003;
     private boolean isTrial_ = false;
     /**
-     * <code>bool is_trial = 11;</code>
+     * <code>bool is_trial = 20003;</code>
      * @return The isTrial.
      */
     @java.lang.Override
@@ -249,35 +249,35 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eFAEIFOKMDL_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1, eFAEIFOKMDL_);
-      }
-      if (isTrial_ != false) {
-        output.writeBool(11, isTrial_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pJBGKFGIKBA_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 12, pJBGKFGIKBA_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, pJBGKFGIKBA_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eFAEIFOKMDL_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20001, eFAEIFOKMDL_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getDungeonInfo());
+        output.writeMessage(20002, getDungeonInfo());
+      }
+      if (isTrial_ != false) {
+        output.writeBool(20003, isTrial_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eFAEIFOKMDL_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, eFAEIFOKMDL_);
-      }
-      if (isTrial_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isTrial_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pJBGKFGIKBA_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, pJBGKFGIKBA_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, pJBGKFGIKBA_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eFAEIFOKMDL_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20001, eFAEIFOKMDL_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getDungeonInfo());
+          .computeMessageSize(20002, getDungeonInfo());
+      }
+      if (isTrial_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, isTrial_);
       }
       return size;
     }
@@ -585,28 +585,28 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
-                eFAEIFOKMDL_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 88: {
-                isTrial_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 98: {
+              case 160002: {
                 pJBGKFGIKBA_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
-              case 106: {
+              } // case 160002
+              case 160010: {
+                eFAEIFOKMDL_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
+              case 160018: {
                 input.readMessage(
                     internalGetDungeonInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 106
+              } // case 160018
+              case 160024: {
+                isTrial_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -626,7 +626,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object pJBGKFGIKBA_ = "";
       /**
-       * <code>string PJBGKFGIKBA = 12;</code>
+       * <code>string PJBGKFGIKBA = 20000;</code>
        * @return The pJBGKFGIKBA.
        */
       public java.lang.String getPJBGKFGIKBA() {
@@ -642,7 +642,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PJBGKFGIKBA = 12;</code>
+       * <code>string PJBGKFGIKBA = 20000;</code>
        * @return The bytes for pJBGKFGIKBA.
        */
       public com.google.protobuf.ByteString
@@ -659,7 +659,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PJBGKFGIKBA = 12;</code>
+       * <code>string PJBGKFGIKBA = 20000;</code>
        * @param value The pJBGKFGIKBA to set.
        * @return This builder for chaining.
        */
@@ -672,7 +672,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PJBGKFGIKBA = 12;</code>
+       * <code>string PJBGKFGIKBA = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPJBGKFGIKBA() {
@@ -682,7 +682,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PJBGKFGIKBA = 12;</code>
+       * <code>string PJBGKFGIKBA = 20000;</code>
        * @param value The bytes for pJBGKFGIKBA to set.
        * @return This builder for chaining.
        */
@@ -698,7 +698,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object eFAEIFOKMDL_ = "";
       /**
-       * <code>string EFAEIFOKMDL = 1;</code>
+       * <code>string EFAEIFOKMDL = 20001;</code>
        * @return The eFAEIFOKMDL.
        */
       public java.lang.String getEFAEIFOKMDL() {
@@ -714,7 +714,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string EFAEIFOKMDL = 1;</code>
+       * <code>string EFAEIFOKMDL = 20001;</code>
        * @return The bytes for eFAEIFOKMDL.
        */
       public com.google.protobuf.ByteString
@@ -731,7 +731,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string EFAEIFOKMDL = 1;</code>
+       * <code>string EFAEIFOKMDL = 20001;</code>
        * @param value The eFAEIFOKMDL to set.
        * @return This builder for chaining.
        */
@@ -744,7 +744,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string EFAEIFOKMDL = 1;</code>
+       * <code>string EFAEIFOKMDL = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEFAEIFOKMDL() {
@@ -754,7 +754,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string EFAEIFOKMDL = 1;</code>
+       * <code>string EFAEIFOKMDL = 20001;</code>
        * @param value The bytes for eFAEIFOKMDL to set.
        * @return This builder for chaining.
        */
@@ -772,14 +772,14 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK, emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.Builder, emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJKOrBuilder> dungeonInfoBuilder_;
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        * @return Whether the dungeonInfo field is set.
        */
       public boolean hasDungeonInfo() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        * @return The dungeonInfo.
        */
       public emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK getDungeonInfo() {
@@ -790,7 +790,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        */
       public Builder setDungeonInfo(emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK value) {
         if (dungeonInfoBuilder_ == null) {
@@ -804,7 +804,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        */
       public Builder setDungeonInfo(
           emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.Builder builderForValue) {
@@ -818,7 +818,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        */
       public Builder mergeDungeonInfo(emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK value) {
         if (dungeonInfoBuilder_ == null) {
@@ -839,7 +839,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        */
       public Builder clearDungeonInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -852,7 +852,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        */
       public emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.Builder getDungeonInfoBuilder() {
         bitField0_ |= 0x00000004;
@@ -860,7 +860,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetDungeonInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        */
       public emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJKOrBuilder getDungeonInfoOrBuilder() {
         if (dungeonInfoBuilder_ != null) {
@@ -871,7 +871,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BCFNIJFCBJK dungeon_info = 13;</code>
+       * <code>.BCFNIJFCBJK dungeon_info = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK, emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJK.Builder, emu.grasscutter.net.proto.BCFNIJFCBJKOuterClass.BCFNIJFCBJKOrBuilder> 
@@ -889,7 +889,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isTrial_ ;
       /**
-       * <code>bool is_trial = 11;</code>
+       * <code>bool is_trial = 20003;</code>
        * @return The isTrial.
        */
       @java.lang.Override
@@ -897,7 +897,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return isTrial_;
       }
       /**
-       * <code>bool is_trial = 11;</code>
+       * <code>bool is_trial = 20003;</code>
        * @param value The isTrial to set.
        * @return This builder for chaining.
        */
@@ -909,7 +909,7 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_trial = 11;</code>
+       * <code>bool is_trial = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTrial() {
@@ -984,11 +984,11 @@ public final class MKCENPDADHAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MKCENPDADHA.proto\032\021BCFNIJFCBJK.proto\"m" +
-      "\n\013MKCENPDADHA\022\023\n\013PJBGKFGIKBA\030\014 \001(\t\022\023\n\013EF" +
-      "AEIFOKMDL\030\001 \001(\t\022\"\n\014dungeon_info\030\r \001(\0132\014." +
-      "BCFNIJFCBJK\022\020\n\010is_trial\030\013 \001(\010B\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\021MKCENPDADHA.proto\032\021BCFNIJFCBJK.proto\"u" +
+      "\n\013MKCENPDADHA\022\025\n\013PJBGKFGIKBA\030\240\234\001 \001(\t\022\025\n\013" +
+      "EFAEIFOKMDL\030\241\234\001 \001(\t\022$\n\014dungeon_info\030\242\234\001 " +
+      "\001(\0132\014.BCFNIJFCBJK\022\022\n\010is_trial\030\243\234\001 \001(\010B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

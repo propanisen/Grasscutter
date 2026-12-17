@@ -37,7 +37,7 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
     int getCAKBDOLKCJL();
 
     /**
-     * <code>bool is_taken_finish_reward = 2;</code>
+     * <code>bool is_taken_finish_reward = 6;</code>
      * @return The isTakenFinishReward.
      */
     boolean getIsTakenFinishReward();
@@ -95,10 +95,10 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
       return cAKBDOLKCJL_;
     }
 
-    public static final int IS_TAKEN_FINISH_REWARD_FIELD_NUMBER = 2;
+    public static final int IS_TAKEN_FINISH_REWARD_FIELD_NUMBER = 6;
     private boolean isTakenFinishReward_ = false;
     /**
-     * <code>bool is_taken_finish_reward = 2;</code>
+     * <code>bool is_taken_finish_reward = 6;</code>
      * @return The isTakenFinishReward.
      */
     @java.lang.Override
@@ -121,7 +121,7 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isTakenFinishReward_ != false) {
-        output.writeBool(2, isTakenFinishReward_);
+        output.writeBool(6, isTakenFinishReward_);
       }
       if (cAKBDOLKCJL_ != 0) {
         output.writeUInt32(13, cAKBDOLKCJL_);
@@ -132,7 +132,7 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
       int size = 0;
       if (isTakenFinishReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isTakenFinishReward_);
+          .computeBoolSize(6, isTakenFinishReward_);
       }
       if (cAKBDOLKCJL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -398,11 +398,11 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 48: {
                 isTakenFinishReward_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 48
               case 104: {
                 cAKBDOLKCJL_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -459,7 +459,7 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
 
       private boolean isTakenFinishReward_ ;
       /**
-       * <code>bool is_taken_finish_reward = 2;</code>
+       * <code>bool is_taken_finish_reward = 6;</code>
        * @return The isTakenFinishReward.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
         return isTakenFinishReward_;
       }
       /**
-       * <code>bool is_taken_finish_reward = 2;</code>
+       * <code>bool is_taken_finish_reward = 6;</code>
        * @param value The isTakenFinishReward to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_taken_finish_reward = 2;</code>
+       * <code>bool is_taken_finish_reward = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTakenFinishReward() {
@@ -556,7 +556,7 @@ public final class OfferingPariDetailData extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_OfferingPariDetailData.proto\"N\n\027_Offe" +
       "ringPariDetailData\022\023\n\013CAKBDOLKCJL\030\r \001(\r\022" +
-      "\036\n\026is_taken_finish_reward\030\002 \001(\010B\033\n\031emu.g" +
+      "\036\n\026is_taken_finish_reward\030\006 \001(\010B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

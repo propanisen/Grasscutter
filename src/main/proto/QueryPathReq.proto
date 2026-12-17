@@ -15,12 +15,12 @@ message QueryPathReq {
     OptionType_OPTION_FIRST_CAN_GO_SUCCESS_ONLY = 3;
   }
   Vector3Int GEAKGEBKLGB = 20000;
-  repeated Vector destination_pos = 8;
-  Vector source_pos = 3;
-  QueryFilter filter = 4;
-  DICLKEBODEC FLFPHIAAGME = 5;
+  repeated Vector destination_pos = 9;
+  Vector source_pos = 8;
+  QueryFilter filter = 10;
+  DICLKEBODEC FLFPHIAAGME = 20001;
   Vector3Int CPMFACKILJN = 20002;
-  QueryPathReq.OptionType query_type = 9;
-  uint32 scene_id = 1;
-  int32 query_id = 2;
+  QueryPathReq.OptionType query_type = 15;
+  uint32 scene_id = 4;
+  int32 query_id = 14;
 }

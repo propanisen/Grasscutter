@@ -6,7 +6,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "PlatformInfo.proto";
 
 message PlatformStartRouteNotify {
-  PlatformInfo platform = 3;
-  uint32 entity_id = 1;
+  PlatformInfo platform = 4;
+  uint32 entity_id = 7;
   uint32 scene_time = 14;
 }

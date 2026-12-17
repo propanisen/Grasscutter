@@ -4,9 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "GOHGOEGPIAC.proto";
 
 message GHOKJJIDEFH {
-  uint32 permillage = 2;
-  map<uint32, uint32> NNFOOLCKFEF = 4;
-  map<uint32, GOHGOEGPIAC> CKFFNJNLIJM = 5;
-  repeated uint32 BDKPHGAIMOL = 6;
-  repeated uint32 KLNMIAOLHJI = 14;
+  uint32 permillage = 13;
+  map<uint32, uint32> NNFOOLCKFEF = 8;
+  map<uint32, GOHGOEGPIAC> CKFFNJNLIJM = 7;
+  repeated uint32 BDKPHGAIMOL = 20000;
+  repeated uint32 KLNMIAOLHJI = 20001;
 }

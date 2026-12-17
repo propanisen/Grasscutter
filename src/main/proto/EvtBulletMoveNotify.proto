@@ -6,8 +6,8 @@ import "ForwardType.proto";
 import "Vector.proto";
 
 message EvtBulletMoveNotify {
-  Vector cur_pos = 3;
-  uint32 entity_id = 2;
-  ForwardType forward_type = 15;
-  bool EOCBPPKDLBH = 14;
+  Vector cur_pos = 15;
+  uint32 entity_id = 10;
+  ForwardType forward_type = 14;
+  bool EOCBPPKDLBH = 5;
 }

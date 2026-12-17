@@ -31,13 +31,13 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 name_card_id = 12;</code>
+     * <code>uint32 name_card_id = 1;</code>
      * @return The nameCardId.
      */
     int getNameCardId();
@@ -84,10 +84,10 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.SetNameCardRspOuterClass.SetNameCardRsp.class, emu.grasscutter.net.proto.SetNameCardRspOuterClass.SetNameCardRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
       return retcode_;
     }
 
-    public static final int NAME_CARD_ID_FIELD_NUMBER = 12;
+    public static final int NAME_CARD_ID_FIELD_NUMBER = 1;
     private int nameCardId_ = 0;
     /**
-     * <code>uint32 name_card_id = 12;</code>
+     * <code>uint32 name_card_id = 1;</code>
      * @return The nameCardId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
       if (nameCardId_ != 0) {
-        output.writeUInt32(12, nameCardId_);
+        output.writeUInt32(1, nameCardId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
       if (nameCardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, nameCardId_);
+          .computeUInt32Size(1, nameCardId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       return size;
     }
@@ -397,14 +397,14 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 96: {
+              case 8: {
                 nameCardId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 8
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 96
               default: {
@@ -426,7 +426,7 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -458,7 +458,7 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
 
       private int nameCardId_ ;
       /**
-       * <code>uint32 name_card_id = 12;</code>
+       * <code>uint32 name_card_id = 1;</code>
        * @return The nameCardId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
         return nameCardId_;
       }
       /**
-       * <code>uint32 name_card_id = 12;</code>
+       * <code>uint32 name_card_id = 1;</code>
        * @param value The nameCardId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 name_card_id = 12;</code>
+       * <code>uint32 name_card_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearNameCardId() {
@@ -554,7 +554,7 @@ public final class SetNameCardRspOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024SetNameCardRsp.proto\"7\n\016SetNameCardRsp" +
-      "\022\017\n\007retcode\030\003 \001(\005\022\024\n\014name_card_id\030\014 \001(\rB" +
+      "\022\017\n\007retcode\030\014 \001(\005\022\024\n\014name_card_id\030\001 \001(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -7,12 +7,12 @@ import "NBKIIACAEDE.proto";
 import "Uint32Pair.proto";
 
 message _AdShootingSettleInfo {
-  repeated Uint32Pair BGKNOBGMOIP = 15;
-  FriendBrief _friend_brief = 1;
+  repeated Uint32Pair BGKNOBGMOIP = 3;
+  FriendBrief _friend_brief = 11;
   bool AAPHBOOLCJJ = 20001;
   bool AIMJHJLEPEM = 20002;
   bool JDOMINLKBJH = 20003;
-  uint32 score = 5;
-  uint32 level_id = 14;
-  NBKIIACAEDE type = 8;
+  uint32 score = 6;
+  uint32 level_id = 12;
+  NBKIIACAEDE type = 13;
 }

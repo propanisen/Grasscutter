@@ -9,7 +9,7 @@ message BACMNHCJNEM {
   repeated uint32 full_cd_time_list = 5;
   uint32 DNJADJFIJKO = 7;
   uint32 pass_cd_time = 4;
-  int32 KGOALNNNBDB = 1;
+  int32 KGOALNNNBDB = 20000;
   int32 slot_id = 3;
-  int32 ILHKIHFDJLB = 6;
+  int32 ILHKIHFDJLB = 20001;
 }

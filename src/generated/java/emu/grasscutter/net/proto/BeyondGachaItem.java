@@ -31,46 +31,46 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_beyond_gacha_item_new = 7;</code>
+     * <code>bool _is_beyond_gacha_item_new = 11;</code>
      * @return The isBeyondGachaItemNew.
      */
     boolean getIsBeyondGachaItemNew();
 
     /**
-     * <code>.ItemParam item_param = 9;</code>
+     * <code>.ItemParam item_param = 5;</code>
      * @return Whether the itemParam field is set.
      */
     boolean hasItemParam();
     /**
-     * <code>.ItemParam item_param = 9;</code>
+     * <code>.ItemParam item_param = 5;</code>
      * @return The itemParam.
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParam();
     /**
-     * <code>.ItemParam item_param = 9;</code>
+     * <code>.ItemParam item_param = 5;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder();
 
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem> 
         getTransferItemListList();
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem getTransferItemList(int index);
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     int getTransferItemListCount();
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItemOrBuilder> 
         getTransferItemListOrBuilderList();
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItemOrBuilder getTransferItemListOrBuilder(
         int index);
@@ -123,10 +123,10 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int _IS_BEYOND_GACHA_ITEM_NEW_FIELD_NUMBER = 7;
+    public static final int _IS_BEYOND_GACHA_ITEM_NEW_FIELD_NUMBER = 11;
     private boolean IsBeyondGachaItemNew_ = false;
     /**
-     * <code>bool _is_beyond_gacha_item_new = 7;</code>
+     * <code>bool _is_beyond_gacha_item_new = 11;</code>
      * @return The isBeyondGachaItemNew.
      */
     @java.lang.Override
@@ -134,10 +134,10 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
       return IsBeyondGachaItemNew_;
     }
 
-    public static final int ITEM_PARAM_FIELD_NUMBER = 9;
+    public static final int ITEM_PARAM_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam itemParam_;
     /**
-     * <code>.ItemParam item_param = 9;</code>
+     * <code>.ItemParam item_param = 5;</code>
      * @return Whether the itemParam field is set.
      */
     @java.lang.Override
@@ -145,7 +145,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ItemParam item_param = 9;</code>
+     * <code>.ItemParam item_param = 5;</code>
      * @return The itemParam.
      */
     @java.lang.Override
@@ -153,25 +153,25 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
       return itemParam_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
     }
     /**
-     * <code>.ItemParam item_param = 9;</code>
+     * <code>.ItemParam item_param = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder() {
       return itemParam_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
     }
 
-    public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 10;
+    public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem> transferItemList_;
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem> getTransferItemListList() {
       return transferItemList_;
     }
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItemOrBuilder> 
@@ -179,21 +179,21 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
       return transferItemList_;
     }
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     @java.lang.Override
     public int getTransferItemListCount() {
       return transferItemList_.size();
     }
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem getTransferItemList(int index) {
       return transferItemList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+     * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItemOrBuilder getTransferItemListOrBuilder(
@@ -215,26 +215,26 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (IsBeyondGachaItemNew_ != false) {
-        output.writeBool(7, IsBeyondGachaItemNew_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getItemParam());
+        output.writeMessage(5, getItemParam());
+      }
+      if (IsBeyondGachaItemNew_ != false) {
+        output.writeBool(11, IsBeyondGachaItemNew_);
       }
       for (int i = 0; i < transferItemList_.size(); i++) {
-        output.writeMessage(10, transferItemList_.get(i));
+        output.writeMessage(13, transferItemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (IsBeyondGachaItemNew_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, IsBeyondGachaItemNew_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getItemParam());
+          .computeMessageSize(5, getItemParam());
+      }
+      if (IsBeyondGachaItemNew_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, IsBeyondGachaItemNew_);
       }
 
           {
@@ -582,19 +582,19 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 56: {
-                IsBeyondGachaItemNew_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 56
-              case 74: {
+              case 42: {
                 input.readMessage(
                     internalGetItemParamFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 74
-              case 82: {
+              } // case 42
+              case 88: {
+                IsBeyondGachaItemNew_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
+              case 106: {
                 emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.parser(),
@@ -606,7 +606,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
                   transferItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -626,7 +626,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
 
       private boolean IsBeyondGachaItemNew_ ;
       /**
-       * <code>bool _is_beyond_gacha_item_new = 7;</code>
+       * <code>bool _is_beyond_gacha_item_new = 11;</code>
        * @return The isBeyondGachaItemNew.
        */
       @java.lang.Override
@@ -634,7 +634,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return IsBeyondGachaItemNew_;
       }
       /**
-       * <code>bool _is_beyond_gacha_item_new = 7;</code>
+       * <code>bool _is_beyond_gacha_item_new = 11;</code>
        * @param value The isBeyondGachaItemNew to set.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool _is_beyond_gacha_item_new = 7;</code>
+       * <code>bool _is_beyond_gacha_item_new = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsBeyondGachaItemNew() {
@@ -660,14 +660,14 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamBuilder_;
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        * @return Whether the itemParam field is set.
        */
       public boolean hasItemParam() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        * @return The itemParam.
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParam() {
@@ -678,7 +678,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        */
       public Builder setItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamBuilder_ == null) {
@@ -692,7 +692,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        */
       public Builder setItemParam(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -706,7 +706,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        */
       public Builder mergeItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamBuilder_ == null) {
@@ -727,7 +727,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        */
       public Builder clearItemParam() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -740,7 +740,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamBuilder() {
         bitField0_ |= 0x00000002;
@@ -748,7 +748,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return internalGetItemParamFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder() {
         if (itemParamBuilder_ != null) {
@@ -759,7 +759,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.ItemParam item_param = 9;</code>
+       * <code>.ItemParam item_param = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -788,7 +788,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem, emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder, emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItemOrBuilder> transferItemListBuilder_;
 
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem> getTransferItemListList() {
         if (transferItemListBuilder_ == null) {
@@ -798,7 +798,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public int getTransferItemListCount() {
         if (transferItemListBuilder_ == null) {
@@ -808,7 +808,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem getTransferItemList(int index) {
         if (transferItemListBuilder_ == null) {
@@ -818,7 +818,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder setTransferItemList(
           int index, emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem value) {
@@ -833,7 +833,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder setTransferItemList(
           int index, emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder builderForValue) {
@@ -847,7 +847,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder addTransferItemList(emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem value) {
         if (transferItemListBuilder_ == null) {
@@ -861,7 +861,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder addTransferItemList(
           int index, emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem value) {
@@ -876,7 +876,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder addTransferItemList(
           emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder builderForValue) {
@@ -890,7 +890,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder addTransferItemList(
           int index, emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder builderForValue) {
@@ -904,7 +904,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder addAllTransferItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem> values) {
@@ -919,7 +919,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder clearTransferItemList() {
         if (transferItemListBuilder_ == null) {
@@ -932,7 +932,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public Builder removeTransferItemList(int index) {
         if (transferItemListBuilder_ == null) {
@@ -945,14 +945,14 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder getTransferItemListBuilder(
           int index) {
         return internalGetTransferItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItemOrBuilder getTransferItemListOrBuilder(
           int index) {
@@ -962,7 +962,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItemOrBuilder> 
            getTransferItemListOrBuilderList() {
@@ -973,14 +973,14 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder addTransferItemListBuilder() {
         return internalGetTransferItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder addTransferItemListBuilder(
           int index) {
@@ -988,7 +988,7 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 10;</code>
+       * <code>repeated ._BeyondGachaTransferItem transfer_item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.Builder> 
            getTransferItemListBuilderList() {
@@ -1077,8 +1077,8 @@ public final class BeyondGachaItem extends com.google.protobuf.GeneratedFile {
       "\n\026_BeyondGachaItem.proto\032\017ItemParam.prot" +
       "o\032\036_BeyondGachaTransferItem.proto\"\214\001\n\020_B" +
       "eyondGachaItem\022!\n\031_is_beyond_gacha_item_" +
-      "new\030\007 \001(\010\022\036\n\nitem_param\030\t \001(\0132\n.ItemPara" +
-      "m\0225\n\022transfer_item_list\030\n \003(\0132\031._BeyondG" +
+      "new\030\013 \001(\010\022\036\n\nitem_param\030\005 \001(\0132\n.ItemPara" +
+      "m\0225\n\022transfer_item_list\030\r \003(\0132\031._BeyondG" +
       "achaTransferItemB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };

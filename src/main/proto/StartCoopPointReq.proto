@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message StartCoopPointReq {
-  uint32 coop_point = 1;
+  uint32 coop_point = 3;
 }

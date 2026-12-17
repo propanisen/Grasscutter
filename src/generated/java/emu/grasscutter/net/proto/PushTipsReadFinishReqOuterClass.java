@@ -31,7 +31,7 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 push_tips_id = 3;</code>
+     * <code>uint32 push_tips_id = 5;</code>
      * @return The pushTipsId.
      */
     int getPushTipsId();
@@ -78,10 +78,10 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.PushTipsReadFinishReqOuterClass.PushTipsReadFinishReq.class, emu.grasscutter.net.proto.PushTipsReadFinishReqOuterClass.PushTipsReadFinishReq.Builder.class);
     }
 
-    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 3;
+    public static final int PUSH_TIPS_ID_FIELD_NUMBER = 5;
     private int pushTipsId_ = 0;
     /**
-     * <code>uint32 push_tips_id = 3;</code>
+     * <code>uint32 push_tips_id = 5;</code>
      * @return The pushTipsId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pushTipsId_ != 0) {
-        output.writeUInt32(3, pushTipsId_);
+        output.writeUInt32(5, pushTipsId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (pushTipsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, pushTipsId_);
+          .computeUInt32Size(5, pushTipsId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 40: {
                 pushTipsId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
 
       private int pushTipsId_ ;
       /**
-       * <code>uint32 push_tips_id = 3;</code>
+       * <code>uint32 push_tips_id = 5;</code>
        * @return The pushTipsId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
         return pushTipsId_;
       }
       /**
-       * <code>uint32 push_tips_id = 3;</code>
+       * <code>uint32 push_tips_id = 5;</code>
        * @param value The pushTipsId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 push_tips_id = 3;</code>
+       * <code>uint32 push_tips_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPushTipsId() {
@@ -482,7 +482,7 @@ public final class PushTipsReadFinishReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033PushTipsReadFinishReq.proto\"-\n\025PushTip" +
-      "sReadFinishReq\022\024\n\014push_tips_id\030\003 \001(\rB\033\n\031" +
+      "sReadFinishReq\022\024\n\014push_tips_id\030\005 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

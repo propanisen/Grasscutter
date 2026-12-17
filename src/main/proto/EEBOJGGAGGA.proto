@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message EEBOJGGAGGA {
-  uint32 LIGGJOPGIHJ = 9;
-  bool CPBOLCNDBBF = 10;
+  uint32 LIGGJOPGIHJ = 20000;
+  bool CPBOLCNDBBF = 20001;
 }

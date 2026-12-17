@@ -31,18 +31,18 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.SandwormLevelStateType level_state = 5;</code>
+     * <code>.SandwormLevelStateType level_state = 20000;</code>
      * @return The enum numeric value on the wire for levelState.
      */
     int getLevelStateValue();
     /**
-     * <code>.SandwormLevelStateType level_state = 5;</code>
+     * <code>.SandwormLevelStateType level_state = 20000;</code>
      * @return The levelState.
      */
     emu.grasscutter.net.proto.SandwormLevelStateTypeOuterClass.SandwormLevelStateType getLevelState();
 
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 3;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -90,17 +90,17 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.class, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder.class);
     }
 
-    public static final int LEVEL_STATE_FIELD_NUMBER = 5;
+    public static final int LEVEL_STATE_FIELD_NUMBER = 20000;
     private int levelState_ = 0;
     /**
-     * <code>.SandwormLevelStateType level_state = 5;</code>
+     * <code>.SandwormLevelStateType level_state = 20000;</code>
      * @return The enum numeric value on the wire for levelState.
      */
     @java.lang.Override public int getLevelStateValue() {
       return levelState_;
     }
     /**
-     * <code>.SandwormLevelStateType level_state = 5;</code>
+     * <code>.SandwormLevelStateType level_state = 20000;</code>
      * @return The levelState.
      */
     @java.lang.Override public emu.grasscutter.net.proto.SandwormLevelStateTypeOuterClass.SandwormLevelStateType getLevelState() {
@@ -108,10 +108,10 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
       return result == null ? emu.grasscutter.net.proto.SandwormLevelStateTypeOuterClass.SandwormLevelStateType.UNRECOGNIZED : result;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    public static final int LEVEL_ID_FIELD_NUMBER = 3;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 3;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -134,10 +134,10 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (levelId_ != 0) {
-        output.writeUInt32(2, levelId_);
+        output.writeUInt32(3, levelId_);
       }
       if (levelState_ != emu.grasscutter.net.proto.SandwormLevelStateTypeOuterClass.SandwormLevelStateType.SandwormLevelStateType_SANDWORM_LEVEL_NOT_OPEN.getNumber()) {
-        output.writeEnum(5, levelState_);
+        output.writeEnum(20000, levelState_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -145,11 +145,11 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
       int size = 0;
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, levelId_);
+          .computeUInt32Size(3, levelId_);
       }
       if (levelState_ != emu.grasscutter.net.proto.SandwormLevelStateTypeOuterClass.SandwormLevelStateType.SandwormLevelStateType_SANDWORM_LEVEL_NOT_OPEN.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, levelState_);
+          .computeEnumSize(20000, levelState_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 40: {
+              } // case 24
+              case 160000: {
                 levelState_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -438,14 +438,14 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
 
       private int levelState_ = 0;
       /**
-       * <code>.SandwormLevelStateType level_state = 5;</code>
+       * <code>.SandwormLevelStateType level_state = 20000;</code>
        * @return The enum numeric value on the wire for levelState.
        */
       @java.lang.Override public int getLevelStateValue() {
         return levelState_;
       }
       /**
-       * <code>.SandwormLevelStateType level_state = 5;</code>
+       * <code>.SandwormLevelStateType level_state = 20000;</code>
        * @param value The enum numeric value on the wire for levelState to set.
        * @return This builder for chaining.
        */
@@ -456,7 +456,7 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SandwormLevelStateType level_state = 5;</code>
+       * <code>.SandwormLevelStateType level_state = 20000;</code>
        * @return The levelState.
        */
       @java.lang.Override
@@ -465,7 +465,7 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
         return result == null ? emu.grasscutter.net.proto.SandwormLevelStateTypeOuterClass.SandwormLevelStateType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.SandwormLevelStateType level_state = 5;</code>
+       * <code>.SandwormLevelStateType level_state = 20000;</code>
        * @param value The levelState to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -478,7 +478,7 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.SandwormLevelStateType level_state = 5;</code>
+       * <code>.SandwormLevelStateType level_state = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelState() {
@@ -490,7 +490,7 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 3;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -498,7 +498,7 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 3;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -586,10 +586,10 @@ public final class SandwormCannonLevelDataOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035SandwormCannonLevelData.proto\032\034Sandwor" +
-      "mLevelStateType.proto\"Y\n\027SandwormCannonL" +
-      "evelData\022,\n\013level_state\030\005 \001(\0162\027.Sandworm" +
-      "LevelStateType\022\020\n\010level_id\030\002 \001(\rB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "mLevelStateType.proto\"[\n\027SandwormCannonL" +
+      "evelData\022.\n\013level_state\030\240\234\001 \001(\0162\027.Sandwo" +
+      "rmLevelStateType\022\020\n\010level_id\030\003 \001(\rB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

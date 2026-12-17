@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message PacmanStageData {
-  uint32 stage_id = 14;
+  uint32 stage_id = 20000;
   bool is_open = 3;
-  bool is_finish = 4;
+  bool is_finish = 20001;
   uint32 best_score = 1;
 }

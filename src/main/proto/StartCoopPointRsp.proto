@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "MainCoop.proto";
 
 message StartCoopPointRsp {
-  MainCoop start_main_coop = 3;
-  int32 retcode = 4;
-  bool is_start = 9;
-  uint32 coop_point = 6;
+  MainCoop start_main_coop = 8;
+  int32 retcode = 15;
+  bool is_start = 1;
+  uint32 coop_point = 14;
 }

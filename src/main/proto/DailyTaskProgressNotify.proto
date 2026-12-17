@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "DailyTaskInfo.proto";
 
 message DailyTaskProgressNotify {
-  DailyTaskInfo info = 2;
+  DailyTaskInfo info = 4;
 }

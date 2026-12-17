@@ -31,19 +31,19 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 game_time = 9;</code>
+     * <code>uint32 game_time = 10;</code>
      * @return The gameTime.
      */
     int getGameTime();
 
     /**
-     * <code>uint32 client_game_time = 4;</code>
+     * <code>uint32 client_game_time = 1;</code>
      * @return The clientGameTime.
      */
     int getClientGameTime();
 
     /**
-     * <code>bool is_force_set = 1;</code>
+     * <code>bool is_force_set = 9;</code>
      * @return The isForceSet.
      */
     boolean getIsForceSet();
@@ -90,10 +90,10 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.ClientSetGameTimeReqOuterClass.ClientSetGameTimeReq.class, emu.grasscutter.net.proto.ClientSetGameTimeReqOuterClass.ClientSetGameTimeReq.Builder.class);
     }
 
-    public static final int GAME_TIME_FIELD_NUMBER = 9;
+    public static final int GAME_TIME_FIELD_NUMBER = 10;
     private int gameTime_ = 0;
     /**
-     * <code>uint32 game_time = 9;</code>
+     * <code>uint32 game_time = 10;</code>
      * @return The gameTime.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
       return gameTime_;
     }
 
-    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 4;
+    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 1;
     private int clientGameTime_ = 0;
     /**
-     * <code>uint32 client_game_time = 4;</code>
+     * <code>uint32 client_game_time = 1;</code>
      * @return The clientGameTime.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
       return clientGameTime_;
     }
 
-    public static final int IS_FORCE_SET_FIELD_NUMBER = 1;
+    public static final int IS_FORCE_SET_FIELD_NUMBER = 9;
     private boolean isForceSet_ = false;
     /**
-     * <code>bool is_force_set = 1;</code>
+     * <code>bool is_force_set = 9;</code>
      * @return The isForceSet.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isForceSet_ != false) {
-        output.writeBool(1, isForceSet_);
-      }
       if (clientGameTime_ != 0) {
-        output.writeUInt32(4, clientGameTime_);
+        output.writeUInt32(1, clientGameTime_);
+      }
+      if (isForceSet_ != false) {
+        output.writeBool(9, isForceSet_);
       }
       if (gameTime_ != 0) {
-        output.writeUInt32(9, gameTime_);
+        output.writeUInt32(10, gameTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isForceSet_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isForceSet_);
-      }
       if (clientGameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, clientGameTime_);
+          .computeUInt32Size(1, clientGameTime_);
+      }
+      if (isForceSet_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isForceSet_);
       }
       if (gameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, gameTime_);
+          .computeUInt32Size(10, gameTime_);
       }
       return size;
     }
@@ -434,20 +434,20 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
                 done = true;
                 break;
               case 8: {
-                isForceSet_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 32: {
                 clientGameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
+              } // case 8
               case 72: {
+                isForceSet_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
+              case 80: {
                 gameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
 
       private int gameTime_ ;
       /**
-       * <code>uint32 game_time = 9;</code>
+       * <code>uint32 game_time = 10;</code>
        * @return The gameTime.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
         return gameTime_;
       }
       /**
-       * <code>uint32 game_time = 9;</code>
+       * <code>uint32 game_time = 10;</code>
        * @param value The gameTime to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 game_time = 9;</code>
+       * <code>uint32 game_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameTime() {
@@ -499,7 +499,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
 
       private int clientGameTime_ ;
       /**
-       * <code>uint32 client_game_time = 4;</code>
+       * <code>uint32 client_game_time = 1;</code>
        * @return The clientGameTime.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
         return clientGameTime_;
       }
       /**
-       * <code>uint32 client_game_time = 4;</code>
+       * <code>uint32 client_game_time = 1;</code>
        * @param value The clientGameTime to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 client_game_time = 4;</code>
+       * <code>uint32 client_game_time = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientGameTime() {
@@ -531,7 +531,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
 
       private boolean isForceSet_ ;
       /**
-       * <code>bool is_force_set = 1;</code>
+       * <code>bool is_force_set = 9;</code>
        * @return The isForceSet.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
         return isForceSet_;
       }
       /**
-       * <code>bool is_force_set = 1;</code>
+       * <code>bool is_force_set = 9;</code>
        * @param value The isForceSet to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_force_set = 1;</code>
+       * <code>bool is_force_set = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsForceSet() {
@@ -627,8 +627,8 @@ public final class ClientSetGameTimeReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032ClientSetGameTimeReq.proto\"Y\n\024ClientSe" +
-      "tGameTimeReq\022\021\n\tgame_time\030\t \001(\r\022\030\n\020clien" +
-      "t_game_time\030\004 \001(\r\022\024\n\014is_force_set\030\001 \001(\010B" +
+      "tGameTimeReq\022\021\n\tgame_time\030\n \001(\r\022\030\n\020clien" +
+      "t_game_time\030\001 \001(\r\022\024\n\014is_force_set\030\t \001(\010B" +
       ";\n\031emu.grasscutter.net.protoB\036ClientSetG" +
       "ameTimeReqOuterClassb\006proto3"
     };

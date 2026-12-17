@@ -31,11 +31,11 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     int getOCLELJGDKOLCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     boolean containsOCLELJGDKOL(
         int key);
@@ -46,18 +46,18 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getOCLELJGDKOL();
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getOCLELJGDKOLMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     int getOCLELJGDKOLOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     int getOCLELJGDKOLOrThrow(
         int key);
@@ -101,7 +101,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 3:
+        case 10:
           return internalGetOCLELJGDKOL();
         default:
           throw new RuntimeException(
@@ -116,7 +116,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC.class, emu.grasscutter.net.proto.GOHGOEGPIACOuterClass.GOHGOEGPIAC.Builder.class);
     }
 
-    public static final int OCLELJGDKOL_FIELD_NUMBER = 3;
+    public static final int OCLELJGDKOL_FIELD_NUMBER = 10;
     private static final class OCLELJGDKOLDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -143,7 +143,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
       return internalGetOCLELJGDKOL().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     @java.lang.Override
     public boolean containsOCLELJGDKOL(
@@ -160,14 +160,14 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
       return getOCLELJGDKOLMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getOCLELJGDKOLMap() {
       return internalGetOCLELJGDKOL().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     @java.lang.Override
     public int getOCLELJGDKOLOrDefault(
@@ -179,7 +179,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+     * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
      */
     @java.lang.Override
     public int getOCLELJGDKOLOrThrow(
@@ -212,7 +212,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
           output,
           internalGetOCLELJGDKOL(),
           OCLELJGDKOLDefaultEntryHolder.defaultEntry,
-          3);
+          10);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -225,7 +225,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, oCLELJGDKOL__);
+            .computeMessageSize(10, oCLELJGDKOL__);
       }
       return size;
     }
@@ -381,7 +381,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 10:
             return internalGetOCLELJGDKOL();
           default:
             throw new RuntimeException(
@@ -392,7 +392,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 10:
             return internalGetMutableOCLELJGDKOL();
           default:
             throw new RuntimeException(
@@ -500,7 +500,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 82: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 oCLELJGDKOL__ = input.readMessage(
                     OCLELJGDKOLDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -508,7 +508,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
                     oCLELJGDKOL__.getKey(), oCLELJGDKOL__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -553,7 +553,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetOCLELJGDKOL().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
        */
       @java.lang.Override
       public boolean containsOCLELJGDKOL(
@@ -570,14 +570,14 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
         return getOCLELJGDKOLMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getOCLELJGDKOLMap() {
         return internalGetOCLELJGDKOL().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
        */
       @java.lang.Override
       public int getOCLELJGDKOLOrDefault(
@@ -589,7 +589,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
        */
       @java.lang.Override
       public int getOCLELJGDKOLOrThrow(
@@ -609,7 +609,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
        */
       public Builder removeOCLELJGDKOL(
           int key) {
@@ -628,7 +628,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMutableOCLELJGDKOL().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
        */
       public Builder putOCLELJGDKOL(
           int key,
@@ -641,7 +641,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 3;</code>
+       * <code>map&lt;uint32, uint32&gt; OCLELJGDKOL = 10;</code>
        */
       public Builder putAllOCLELJGDKOL(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -722,7 +722,7 @@ public final class GOHGOEGPIACOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021GOHGOEGPIAC.proto\"u\n\013GOHGOEGPIAC\0222\n\013OC" +
-      "LELJGDKOL\030\003 \003(\0132\035.GOHGOEGPIAC.OCLELJGDKO" +
+      "LELJGDKOL\030\n \003(\0132\035.GOHGOEGPIAC.OCLELJGDKO" +
       "LEntry\0322\n\020OCLELJGDKOLEntry\022\013\n\003key\030\001 \001(\r\022" +
       "\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"

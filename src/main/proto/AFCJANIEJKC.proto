@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AFCJANIEJKC {
-  uint32 param = 8;
-  uint32 avatar_type = 4;
-  uint32 LHBDPFNAFJO = 14;
+  uint32 param = 20000;
+  uint32 avatar_type = 20001;
+  uint32 LHBDPFNAFJO = 20002;
 }

@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message MPAFKGBDMGD {
-  uint32 level_id = 7;
-  bool is_open = 12;
-  bool is_finish = 13;
-  uint32 score = 2;
+  uint32 level_id = 20000;
+  bool is_open = 20001;
+  bool is_finish = 20002;
+  uint32 score = 20003;
 }

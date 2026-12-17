@@ -8,10 +8,10 @@ import "FKPFJHCNOLD.proto";
 message OMIHJKKBJGO {
   FJFKBKCECBC PMHDJBEJGKN = 8;
   string key = 1;
-  float AGJIJMBOBAN = 7;
+  float AGJIJMBOBAN = 20000;
   FKPFJHCNOLD status = 6;
-  uint64 KCMJPMNPCBA = 3;
+  uint64 KCMJPMNPCBA = 20001;
   bool NKDMPKJGMFF = 5;
-  float GOHMGHDBJMC = 2;
-  uint64 LGGICGBDDFO = 4;
+  float GOHMGHDBJMC = 20002;
+  uint64 LGGICGBDDFO = 20003;
 }

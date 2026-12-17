@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "UnionCmd.proto";
 
 message UnionCmdNotify {
-  repeated UnionCmd cmd_list = 12;
+  repeated UnionCmd cmd_list = 10;
 }

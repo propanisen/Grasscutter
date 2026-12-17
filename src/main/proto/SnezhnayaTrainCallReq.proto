@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "BMJNJLKCODG.proto";
 
 message SnezhnayaTrainCallReq {
-  BMJNJLKCODG curve_info = 14;
+  BMJNJLKCODG curve_info = 20000;
 }

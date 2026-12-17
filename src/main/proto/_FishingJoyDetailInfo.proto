@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _FishingJoyDetailInfo {
-  bool FPKBKGBKGEG = 5;
-  bool LBCGNOOJDIC = 2;
-  uint32 PLEDFNKONLB = 7;
+  bool FPKBKGBKGEG = 2;
+  bool LBCGNOOJDIC = 7;
+  uint32 PLEDFNKONLB = 8;
 }

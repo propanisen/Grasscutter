@@ -31,17 +31,17 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
      * @return Whether the iLAEGBBLGJI field is set.
      */
     boolean hasILAEGBBLGJI();
     /**
-     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
      * @return The iLAEGBBLGJI.
      */
     emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM getILAEGBBLGJI();
     /**
-     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
      */
     emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEMOrBuilder getILAEGBBLGJIOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int ILAEGBBLGJI_FIELD_NUMBER = 1;
+    public static final int ILAEGBBLGJI_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM iLAEGBBLGJI_;
     /**
-     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
      * @return Whether the iLAEGBBLGJI field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
      * @return The iLAEGBBLGJI.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
       return iLAEGBBLGJI_ == null ? emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM.getDefaultInstance() : iLAEGBBLGJI_;
     }
     /**
-     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+     * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEMOrBuilder getILAEGBBLGJIOrBuilder() {
@@ -129,7 +129,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getILAEGBBLGJI());
+        output.writeMessage(20000, getILAEGBBLGJI());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getILAEGBBLGJI());
+          .computeMessageSize(20000, getILAEGBBLGJI());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 input.readMessage(
                     internalGetILAEGBBLGJIFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM, emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM.Builder, emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEMOrBuilder> iLAEGBBLGJIBuilder_;
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        * @return Whether the iLAEGBBLGJI field is set.
        */
       public boolean hasILAEGBBLGJI() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        * @return The iLAEGBBLGJI.
        */
       public emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM getILAEGBBLGJI() {
@@ -453,7 +453,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        */
       public Builder setILAEGBBLGJI(emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM value) {
         if (iLAEGBBLGJIBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        */
       public Builder setILAEGBBLGJI(
           emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        */
       public Builder mergeILAEGBBLGJI(emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM value) {
         if (iLAEGBBLGJIBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        */
       public Builder clearILAEGBBLGJI() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM.Builder getILAEGBBLGJIBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetILAEGBBLGJIFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        */
       public emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEMOrBuilder getILAEGBBLGJIOrBuilder() {
         if (iLAEGBBLGJIBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 1;</code>
+       * <code>.EPNIGNAFAEM ILAEGBBLGJI = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM, emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEM.Builder, emu.grasscutter.net.proto.EPNIGNAFAEMOuterClass.EPNIGNAFAEMOrBuilder> 
@@ -615,10 +615,10 @@ public final class MCMHHFNNGOCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MCMHHFNNGOC.proto\032\021EPNIGNAFAEM.proto\"0" +
-      "\n\013MCMHHFNNGOC\022!\n\013ILAEGBBLGJI\030\001 \001(\0132\014.EPN" +
-      "IGNAFAEMB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021MCMHHFNNGOC.proto\032\021EPNIGNAFAEM.proto\"2" +
+      "\n\013MCMHHFNNGOC\022#\n\013ILAEGBBLGJI\030\240\234\001 \001(\0132\014.E" +
+      "PNIGNAFAEMB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

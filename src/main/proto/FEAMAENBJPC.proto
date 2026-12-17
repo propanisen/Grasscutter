@@ -9,15 +9,15 @@ import "_CurrentPhase.proto";
 message FEAMAENBJPC {
   Vector rot = 7;
   repeated int32 POGPHDLNFFL = 10;
-  _CurrentPhase NECKOCPCNAB = 9;
-  FJFKBKCECBC PNFMAMOFHHN = 11;
-  _CurrentPhase HGDAMCKDNDN = 12;
+  _CurrentPhase NECKOCPCNAB = 20000;
+  FJFKBKCECBC PNFMAMOFHHN = 20001;
+  _CurrentPhase HGDAMCKDNDN = 20002;
   string MIKFCHLALBN = 3;
-  Vector MPCANOANMNM = 6;
+  Vector MPCANOANMNM = 20003;
   float OLIPGCONBJC = 8;
-  int32 GOKMKDKPBEK = 2;
-  bool BAFDBADGIKI = 5;
-  bool DKKGNMHFHOI = 4;
-  bool MCGOLBFHCJI = 13;
-  int32 KPEOPGPENGN = 1;
+  int32 GOKMKDKPBEK = 20004;
+  bool BAFDBADGIKI = 20005;
+  bool DKKGNMHFHOI = 20006;
+  bool MCGOLBFHCJI = 20007;
+  int32 KPEOPGPENGN = 20008;
 }

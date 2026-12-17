@@ -31,13 +31,13 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes IFAKNOBICLA = 2;</code>
+     * <code>bytes IFAKNOBICLA = 20000;</code>
      * @return The iFAKNOBICLA.
      */
     com.google.protobuf.ByteString getIFAKNOBICLA();
 
     /**
-     * <code>bytes AOJHPEKFBEE = 3;</code>
+     * <code>bytes AOJHPEKFBEE = 20001;</code>
      * @return The aOJHPEKFBEE.
      */
     com.google.protobuf.ByteString getAOJHPEKFBEE();
@@ -55,7 +55,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
     long getICIOGPBPCJM();
 
     /**
-     * <code>bool JLGJPDGAIGG = 21;</code>
+     * <code>bool JLGJPDGAIGG = 20002;</code>
      * @return The jLGJPDGAIGG.
      */
     boolean getJLGJPDGAIGG();
@@ -67,7 +67,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
     boolean getIsDirty();
 
     /**
-     * <code>bool DEJLAEJOEEP = 6;</code>
+     * <code>bool DEJLAEJOEEP = 20003;</code>
      * @return The dEJLAEJOEEP.
      */
     boolean getDEJLAEJOEEP();
@@ -122,10 +122,10 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG.class, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG.Builder.class);
     }
 
-    public static final int IFAKNOBICLA_FIELD_NUMBER = 2;
+    public static final int IFAKNOBICLA_FIELD_NUMBER = 20000;
     private com.google.protobuf.ByteString iFAKNOBICLA_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes IFAKNOBICLA = 2;</code>
+     * <code>bytes IFAKNOBICLA = 20000;</code>
      * @return The iFAKNOBICLA.
      */
     @java.lang.Override
@@ -133,10 +133,10 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
       return iFAKNOBICLA_;
     }
 
-    public static final int AOJHPEKFBEE_FIELD_NUMBER = 3;
+    public static final int AOJHPEKFBEE_FIELD_NUMBER = 20001;
     private com.google.protobuf.ByteString aOJHPEKFBEE_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes AOJHPEKFBEE = 3;</code>
+     * <code>bytes AOJHPEKFBEE = 20001;</code>
      * @return The aOJHPEKFBEE.
      */
     @java.lang.Override
@@ -166,10 +166,10 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
       return iCIOGPBPCJM_;
     }
 
-    public static final int JLGJPDGAIGG_FIELD_NUMBER = 21;
+    public static final int JLGJPDGAIGG_FIELD_NUMBER = 20002;
     private boolean jLGJPDGAIGG_ = false;
     /**
-     * <code>bool JLGJPDGAIGG = 21;</code>
+     * <code>bool JLGJPDGAIGG = 20002;</code>
      * @return The jLGJPDGAIGG.
      */
     @java.lang.Override
@@ -188,10 +188,10 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
       return isDirty_;
     }
 
-    public static final int DEJLAEJOEEP_FIELD_NUMBER = 6;
+    public static final int DEJLAEJOEEP_FIELD_NUMBER = 20003;
     private boolean dEJLAEJOEEP_ = false;
     /**
-     * <code>bool DEJLAEJOEEP = 6;</code>
+     * <code>bool DEJLAEJOEEP = 20003;</code>
      * @return The dEJLAEJOEEP.
      */
     @java.lang.Override
@@ -227,26 +227,26 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
       if (iCIOGPBPCJM_ != 0L) {
         output.writeUInt64(1, iCIOGPBPCJM_);
       }
-      if (!iFAKNOBICLA_.isEmpty()) {
-        output.writeBytes(2, iFAKNOBICLA_);
-      }
-      if (!aOJHPEKFBEE_.isEmpty()) {
-        output.writeBytes(3, aOJHPEKFBEE_);
-      }
       if (iPKFMNCHANM_ != 0) {
         output.writeUInt32(4, iPKFMNCHANM_);
       }
       if (dataVersion_ != 0) {
         output.writeUInt32(5, dataVersion_);
       }
-      if (dEJLAEJOEEP_ != false) {
-        output.writeBool(6, dEJLAEJOEEP_);
-      }
-      if (jLGJPDGAIGG_ != false) {
-        output.writeBool(21, jLGJPDGAIGG_);
-      }
       if (isDirty_ != false) {
         output.writeBool(22, isDirty_);
+      }
+      if (!iFAKNOBICLA_.isEmpty()) {
+        output.writeBytes(20000, iFAKNOBICLA_);
+      }
+      if (!aOJHPEKFBEE_.isEmpty()) {
+        output.writeBytes(20001, aOJHPEKFBEE_);
+      }
+      if (jLGJPDGAIGG_ != false) {
+        output.writeBool(20002, jLGJPDGAIGG_);
+      }
+      if (dEJLAEJOEEP_ != false) {
+        output.writeBool(20003, dEJLAEJOEEP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -256,14 +256,6 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(1, iCIOGPBPCJM_);
       }
-      if (!iFAKNOBICLA_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(2, iFAKNOBICLA_);
-      }
-      if (!aOJHPEKFBEE_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(3, aOJHPEKFBEE_);
-      }
       if (iPKFMNCHANM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, iPKFMNCHANM_);
@@ -272,17 +264,25 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, dataVersion_);
       }
-      if (dEJLAEJOEEP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, dEJLAEJOEEP_);
-      }
-      if (jLGJPDGAIGG_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(21, jLGJPDGAIGG_);
-      }
       if (isDirty_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(22, isDirty_);
+      }
+      if (!iFAKNOBICLA_.isEmpty()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(20000, iFAKNOBICLA_);
+      }
+      if (!aOJHPEKFBEE_.isEmpty()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(20001, aOJHPEKFBEE_);
+      }
+      if (jLGJPDGAIGG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, jLGJPDGAIGG_);
+      }
+      if (dEJLAEJOEEP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, dEJLAEJOEEP_);
       }
       return size;
     }
@@ -618,16 +618,6 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000008;
                 break;
               } // case 8
-              case 18: {
-                iFAKNOBICLA_ = input.readBytes();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 26: {
-                aOJHPEKFBEE_ = input.readBytes();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
               case 32: {
                 iPKFMNCHANM_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -638,21 +628,31 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000080;
                 break;
               } // case 40
-              case 48: {
-                dEJLAEJOEEP_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 48
-              case 168: {
-                jLGJPDGAIGG_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 168
               case 176: {
                 isDirty_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 176
+              case 160002: {
+                iFAKNOBICLA_ = input.readBytes();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160002
+              case 160010: {
+                aOJHPEKFBEE_ = input.readBytes();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
+              case 160016: {
+                jLGJPDGAIGG_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160016
+              case 160024: {
+                dEJLAEJOEEP_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -672,7 +672,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
 
       private com.google.protobuf.ByteString iFAKNOBICLA_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes IFAKNOBICLA = 2;</code>
+       * <code>bytes IFAKNOBICLA = 20000;</code>
        * @return The iFAKNOBICLA.
        */
       @java.lang.Override
@@ -680,7 +680,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return iFAKNOBICLA_;
       }
       /**
-       * <code>bytes IFAKNOBICLA = 2;</code>
+       * <code>bytes IFAKNOBICLA = 20000;</code>
        * @param value The iFAKNOBICLA to set.
        * @return This builder for chaining.
        */
@@ -692,7 +692,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bytes IFAKNOBICLA = 2;</code>
+       * <code>bytes IFAKNOBICLA = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIFAKNOBICLA() {
@@ -704,7 +704,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
 
       private com.google.protobuf.ByteString aOJHPEKFBEE_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes AOJHPEKFBEE = 3;</code>
+       * <code>bytes AOJHPEKFBEE = 20001;</code>
        * @return The aOJHPEKFBEE.
        */
       @java.lang.Override
@@ -712,7 +712,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return aOJHPEKFBEE_;
       }
       /**
-       * <code>bytes AOJHPEKFBEE = 3;</code>
+       * <code>bytes AOJHPEKFBEE = 20001;</code>
        * @param value The aOJHPEKFBEE to set.
        * @return This builder for chaining.
        */
@@ -724,7 +724,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bytes AOJHPEKFBEE = 3;</code>
+       * <code>bytes AOJHPEKFBEE = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearAOJHPEKFBEE() {
@@ -800,7 +800,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean jLGJPDGAIGG_ ;
       /**
-       * <code>bool JLGJPDGAIGG = 21;</code>
+       * <code>bool JLGJPDGAIGG = 20002;</code>
        * @return The jLGJPDGAIGG.
        */
       @java.lang.Override
@@ -808,7 +808,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return jLGJPDGAIGG_;
       }
       /**
-       * <code>bool JLGJPDGAIGG = 21;</code>
+       * <code>bool JLGJPDGAIGG = 20002;</code>
        * @param value The jLGJPDGAIGG to set.
        * @return This builder for chaining.
        */
@@ -820,7 +820,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool JLGJPDGAIGG = 21;</code>
+       * <code>bool JLGJPDGAIGG = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearJLGJPDGAIGG() {
@@ -864,7 +864,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean dEJLAEJOEEP_ ;
       /**
-       * <code>bool DEJLAEJOEEP = 6;</code>
+       * <code>bool DEJLAEJOEEP = 20003;</code>
        * @return The dEJLAEJOEEP.
        */
       @java.lang.Override
@@ -872,7 +872,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return dEJLAEJOEEP_;
       }
       /**
-       * <code>bool DEJLAEJOEEP = 6;</code>
+       * <code>bool DEJLAEJOEEP = 20003;</code>
        * @param value The dEJLAEJOEEP to set.
        * @return This builder for chaining.
        */
@@ -884,7 +884,7 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool DEJLAEJOEEP = 6;</code>
+       * <code>bool DEJLAEJOEEP = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearDEJLAEJOEEP() {
@@ -991,12 +991,13 @@ public final class MPGPEKAFHJGOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MPGPEKAFHJG.proto\"\263\001\n\013MPGPEKAFHJG\022\023\n\013I" +
-      "FAKNOBICLA\030\002 \001(\014\022\023\n\013AOJHPEKFBEE\030\003 \001(\014\022\023\n" +
-      "\013IPKFMNCHANM\030\004 \001(\r\022\023\n\013ICIOGPBPCJM\030\001 \001(\004\022" +
-      "\023\n\013JLGJPDGAIGG\030\025 \001(\010\022\020\n\010is_dirty\030\026 \001(\010\022\023" +
-      "\n\013DEJLAEJOEEP\030\006 \001(\010\022\024\n\014data_version\030\005 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021MPGPEKAFHJG.proto\"\273\001\n\013MPGPEKAFHJG\022\025\n\013I" +
+      "FAKNOBICLA\030\240\234\001 \001(\014\022\025\n\013AOJHPEKFBEE\030\241\234\001 \001(" +
+      "\014\022\023\n\013IPKFMNCHANM\030\004 \001(\r\022\023\n\013ICIOGPBPCJM\030\001 " +
+      "\001(\004\022\025\n\013JLGJPDGAIGG\030\242\234\001 \001(\010\022\020\n\010is_dirty\030\026" +
+      " \001(\010\022\025\n\013DEJLAEJOEEP\030\243\234\001 \001(\010\022\024\n\014data_vers" +
+      "ion\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

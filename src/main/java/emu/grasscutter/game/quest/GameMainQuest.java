@@ -475,6 +475,9 @@ public class GameMainQuest {
     }
 
     /** Resume reviewed parallel stages without replaying completed talks or resetting counters. */
+    /** How near (in meters) a login must be to a quest's rewind point to be moved there. */
+    static final double LOGIN_REWIND_RADIUS = 200;
+
     public List<Position> resumeOnLogin() {
         if (this.questManager == null) this.questManager = getOwner().getQuestManager();
         if (QuestManager.isQuestingActive()) {
@@ -511,7 +514,18 @@ public class GameMainQuest {
         }
         var recovery =
                 QuestManager.isQuestingActive() ? LiyueParallelQuestResume.selectPhase(this) : null;
-        if (recovery == null) return rewind();
+        if (recovery == null) {
+            // Logging in rewinds the quest, but moves the player to its rewind point only near it:
+            // an open quest elsewhere (e.g. Rite of Descension waiting at "Talk to Paimon") must
+            // not pull the player back there on every login.
+            var loggedOutAt = new Position(getOwner().getPosition());
+            var rewindPos = rewind();
+            if (rewindPos != null
+                    && loggedOutAt.computeDistance(rewindPos.get(0)) > LOGIN_REWIND_RADIUS) {
+                return null;
+            }
+            return rewindPos;
+        }
 
         for (var quest : recovery.quests()) {
             if (quest.getState() == QuestState.QUEST_STATE_UNSTARTED) quest.start();

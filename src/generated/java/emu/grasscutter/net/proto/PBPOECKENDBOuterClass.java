@@ -37,7 +37,7 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
     int getAvatarId();
 
     /**
-     * <code>uint32 element_type = 7;</code>
+     * <code>uint32 element_type = 3;</code>
      * @return The elementType.
      */
     int getElementType();
@@ -95,10 +95,10 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
       return avatarId_;
     }
 
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 7;
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 3;
     private int elementType_ = 0;
     /**
-     * <code>uint32 element_type = 7;</code>
+     * <code>uint32 element_type = 3;</code>
      * @return The elementType.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
         output.writeUInt32(1, avatarId_);
       }
       if (elementType_ != 0) {
-        output.writeUInt32(7, elementType_);
+        output.writeUInt32(3, elementType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,7 +136,7 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (elementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, elementType_);
+          .computeUInt32Size(3, elementType_);
       }
       return size;
     }
@@ -402,11 +402,11 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 56: {
+              case 24: {
                 elementType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -458,7 +458,7 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int elementType_ ;
       /**
-       * <code>uint32 element_type = 7;</code>
+       * <code>uint32 element_type = 3;</code>
        * @return The elementType.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
         return elementType_;
       }
       /**
-       * <code>uint32 element_type = 7;</code>
+       * <code>uint32 element_type = 3;</code>
        * @param value The elementType to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 element_type = 7;</code>
+       * <code>uint32 element_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearElementType() {
@@ -554,7 +554,7 @@ public final class PBPOECKENDBOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021PBPOECKENDB.proto\"6\n\013PBPOECKENDB\022\021\n\tav" +
-      "atar_id\030\001 \001(\r\022\024\n\014element_type\030\007 \001(\rB\033\n\031e" +
+      "atar_id\030\001 \001(\r\022\024\n\014element_type\030\003 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

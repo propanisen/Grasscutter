@@ -31,7 +31,7 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 station_id = 8;</code>
+     * <code>uint32 station_id = 20000;</code>
      * @return The stationId.
      */
     int getStationId();
@@ -78,10 +78,10 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.SnezhnayaTrainCallNotifyOuterClass.SnezhnayaTrainCallNotify.class, emu.grasscutter.net.proto.SnezhnayaTrainCallNotifyOuterClass.SnezhnayaTrainCallNotify.Builder.class);
     }
 
-    public static final int STATION_ID_FIELD_NUMBER = 8;
+    public static final int STATION_ID_FIELD_NUMBER = 20000;
     private int stationId_ = 0;
     /**
-     * <code>uint32 station_id = 8;</code>
+     * <code>uint32 station_id = 20000;</code>
      * @return The stationId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (stationId_ != 0) {
-        output.writeUInt32(8, stationId_);
+        output.writeUInt32(20000, stationId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
       int size = 0;
       if (stationId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, stationId_);
+          .computeUInt32Size(20000, stationId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 160000: {
                 stationId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
 
       private int stationId_ ;
       /**
-       * <code>uint32 station_id = 8;</code>
+       * <code>uint32 station_id = 20000;</code>
        * @return The stationId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
         return stationId_;
       }
       /**
-       * <code>uint32 station_id = 8;</code>
+       * <code>uint32 station_id = 20000;</code>
        * @param value The stationId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 station_id = 8;</code>
+       * <code>uint32 station_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearStationId() {
@@ -481,9 +481,9 @@ public final class SnezhnayaTrainCallNotifyOuterClass extends com.google.protobu
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036SnezhnayaTrainCallNotify.proto\".\n\030Snez" +
-      "hnayaTrainCallNotify\022\022\n\nstation_id\030\010 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\036SnezhnayaTrainCallNotify.proto\"0\n\030Snez" +
+      "hnayaTrainCallNotify\022\024\n\nstation_id\030\240\234\001 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

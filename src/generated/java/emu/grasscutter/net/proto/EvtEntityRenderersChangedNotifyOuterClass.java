@@ -31,17 +31,17 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+     * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
      * @return Whether the rendererChangedInfo field is set.
      */
     boolean hasRendererChangedInfo();
     /**
-     * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+     * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
      * @return The rendererChangedInfo.
      */
     emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo getRendererChangedInfo();
     /**
-     * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+     * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
      */
     emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder getRendererChangedInfoOrBuilder();
 
@@ -52,18 +52,18 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
     boolean getIsServerCache();
 
     /**
-     * <code>.ForwardType forward_type = 11;</code>
+     * <code>.ForwardType forward_type = 6;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 11;</code>
+     * <code>.ForwardType forward_type = 6;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
 
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 4;</code>
      * @return The entityId.
      */
     int getEntityId();
@@ -112,10 +112,10 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
     }
 
     private int bitField0_;
-    public static final int RENDERER_CHANGED_INFO_FIELD_NUMBER = 4;
+    public static final int RENDERER_CHANGED_INFO_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo rendererChangedInfo_;
     /**
-     * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+     * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
      * @return Whether the rendererChangedInfo field is set.
      */
     @java.lang.Override
@@ -123,7 +123,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+     * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
      * @return The rendererChangedInfo.
      */
     @java.lang.Override
@@ -131,7 +131,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       return rendererChangedInfo_ == null ? emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.getDefaultInstance() : rendererChangedInfo_;
     }
     /**
-     * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+     * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder getRendererChangedInfoOrBuilder() {
@@ -149,17 +149,17 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       return isServerCache_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 11;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 6;
     private int forwardType_ = 0;
     /**
-     * <code>.ForwardType forward_type = 11;</code>
+     * <code>.ForwardType forward_type = 6;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     @java.lang.Override public int getForwardTypeValue() {
       return forwardType_;
     }
     /**
-     * <code>.ForwardType forward_type = 11;</code>
+     * <code>.ForwardType forward_type = 6;</code>
      * @return The forwardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
@@ -167,10 +167,10 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int ENTITY_ID_FIELD_NUMBER = 4;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 4;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -193,13 +193,13 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(3, entityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getRendererChangedInfo());
+        output.writeUInt32(4, entityId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(11, forwardType_);
+        output.writeEnum(6, forwardType_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(13, getRendererChangedInfo());
       }
       if (isServerCache_ != false) {
         output.writeBool(15, isServerCache_);
@@ -210,15 +210,15 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       int size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, entityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getRendererChangedInfo());
+          .computeUInt32Size(4, entityId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, forwardType_);
+          .computeEnumSize(6, forwardType_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getRendererChangedInfo());
       }
       if (isServerCache_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -525,23 +525,23 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 32: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 24
-              case 34: {
+              } // case 32
+              case 48: {
+                forwardType_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 106: {
                 input.readMessage(
                     internalGetRendererChangedInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 34
-              case 88: {
-                forwardType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
+              } // case 106
               case 120: {
                 isServerCache_ = input.readBool();
                 bitField0_ |= 0x00000002;
@@ -568,14 +568,14 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo, emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.Builder, emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder> rendererChangedInfoBuilder_;
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        * @return Whether the rendererChangedInfo field is set.
        */
       public boolean hasRendererChangedInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        * @return The rendererChangedInfo.
        */
       public emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo getRendererChangedInfo() {
@@ -586,7 +586,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        */
       public Builder setRendererChangedInfo(emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo value) {
         if (rendererChangedInfoBuilder_ == null) {
@@ -600,7 +600,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        */
       public Builder setRendererChangedInfo(
           emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.Builder builderForValue) {
@@ -614,7 +614,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        */
       public Builder mergeRendererChangedInfo(emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo value) {
         if (rendererChangedInfoBuilder_ == null) {
@@ -635,7 +635,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        */
       public Builder clearRendererChangedInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -648,7 +648,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        */
       public emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.Builder getRendererChangedInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -656,7 +656,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return internalGetRendererChangedInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        */
       public emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder getRendererChangedInfoOrBuilder() {
         if (rendererChangedInfoBuilder_ != null) {
@@ -667,7 +667,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>.EntityRendererChangedInfo renderer_changed_info = 4;</code>
+       * <code>.EntityRendererChangedInfo renderer_changed_info = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo, emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.Builder, emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder> 
@@ -717,14 +717,14 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
 
       private int forwardType_ = 0;
       /**
-       * <code>.ForwardType forward_type = 11;</code>
+       * <code>.ForwardType forward_type = 6;</code>
        * @return The enum numeric value on the wire for forwardType.
        */
       @java.lang.Override public int getForwardTypeValue() {
         return forwardType_;
       }
       /**
-       * <code>.ForwardType forward_type = 11;</code>
+       * <code>.ForwardType forward_type = 6;</code>
        * @param value The enum numeric value on the wire for forwardType to set.
        * @return This builder for chaining.
        */
@@ -735,7 +735,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 11;</code>
+       * <code>.ForwardType forward_type = 6;</code>
        * @return The forwardType.
        */
       @java.lang.Override
@@ -744,7 +744,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForwardType forward_type = 11;</code>
+       * <code>.ForwardType forward_type = 6;</code>
        * @param value The forwardType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -757,7 +757,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 11;</code>
+       * <code>.ForwardType forward_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearForwardType() {
@@ -769,7 +769,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 4;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 4;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>uint32 entity_id = 3;</code>
+       * <code>uint32 entity_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -867,10 +867,10 @@ public final class EvtEntityRenderersChangedNotifyOuterClass extends com.google.
       "\n%EvtEntityRenderersChangedNotify.proto\032" +
       "\037EntityRendererChangedInfo.proto\032\021Forwar" +
       "dType.proto\"\254\001\n\037EvtEntityRenderersChange" +
-      "dNotify\0229\n\025renderer_changed_info\030\004 \001(\0132\032" +
+      "dNotify\0229\n\025renderer_changed_info\030\r \001(\0132\032" +
       ".EntityRendererChangedInfo\022\027\n\017is_server_" +
-      "cache\030\017 \001(\010\022\"\n\014forward_type\030\013 \001(\0162\014.Forw" +
-      "ardType\022\021\n\tentity_id\030\003 \001(\rB\033\n\031emu.grassc" +
+      "cache\030\017 \001(\010\022\"\n\014forward_type\030\006 \001(\0162\014.Forw" +
+      "ardType\022\021\n\tentity_id\030\004 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

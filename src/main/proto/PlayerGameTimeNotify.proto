@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 
 message PlayerGameTimeNotify {
   uint32 uid = 4;
-  bool is_home = 3;
-  uint32 game_time = 9;
+  bool is_home = 2;
+  uint32 game_time = 3;
 }

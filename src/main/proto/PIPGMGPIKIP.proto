@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message PIPGMGPIKIP {
-  uint32 stage = 5;
-  uint32 MOALINDDJKJ = 2;
+  uint32 stage = 20000;
+  uint32 MOALINDDJKJ = 20001;
 }

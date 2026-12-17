@@ -31,40 +31,40 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+     * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
      * @return A list containing the ePOIJJBNCAI.
      */
     java.util.List<java.lang.Integer> getEPOIJJBNCAIList();
     /**
-     * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+     * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
      * @return The count of ePOIJJBNCAI.
      */
     int getEPOIJJBNCAICount();
     /**
-     * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+     * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
      * @param index The index of the element to return.
      * @return The ePOIJJBNCAI at the given index.
      */
     int getEPOIJJBNCAI(int index);
 
     /**
-     * <code>uint32 difficulty = 6;</code>
+     * <code>uint32 difficulty = 10;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+     * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
      * @return A list containing the cKPHABNPOOH.
      */
     java.util.List<java.lang.Integer> getCKPHABNPOOHList();
     /**
-     * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+     * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
      * @return The count of cKPHABNPOOH.
      */
     int getCKPHABNPOOHCount();
     /**
-     * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+     * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
      * @param index The index of the element to return.
      * @return The cKPHABNPOOH at the given index.
      */
@@ -114,12 +114,12 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.class, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder.class);
     }
 
-    public static final int EPOIJJBNCAI_FIELD_NUMBER = 4;
+    public static final int EPOIJJBNCAI_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList ePOIJJBNCAI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+     * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
      * @return A list containing the ePOIJJBNCAI.
      */
     @java.lang.Override
@@ -128,14 +128,14 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
       return ePOIJJBNCAI_;
     }
     /**
-     * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+     * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
      * @return The count of ePOIJJBNCAI.
      */
     public int getEPOIJJBNCAICount() {
       return ePOIJJBNCAI_.size();
     }
     /**
-     * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+     * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
      * @param index The index of the element to return.
      * @return The ePOIJJBNCAI at the given index.
      */
@@ -144,10 +144,10 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int ePOIJJBNCAIMemoizedSerializedSize = -1;
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 6;
+    public static final int DIFFICULTY_FIELD_NUMBER = 10;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 6;</code>
+     * <code>uint32 difficulty = 10;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -155,12 +155,12 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
       return difficulty_;
     }
 
-    public static final int CKPHABNPOOH_FIELD_NUMBER = 10;
+    public static final int CKPHABNPOOH_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList cKPHABNPOOH_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+     * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
      * @return A list containing the cKPHABNPOOH.
      */
     @java.lang.Override
@@ -169,14 +169,14 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
       return cKPHABNPOOH_;
     }
     /**
-     * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+     * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
      * @return The count of cKPHABNPOOH.
      */
     public int getCKPHABNPOOHCount() {
       return cKPHABNPOOH_.size();
     }
     /**
-     * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+     * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
      * @param index The index of the element to return.
      * @return The cKPHABNPOOH at the given index.
      */
@@ -200,18 +200,18 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (difficulty_ != 0) {
+        output.writeUInt32(10, difficulty_);
+      }
       if (getEPOIJJBNCAIList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(ePOIJJBNCAIMemoizedSerializedSize);
       }
       for (int i = 0; i < ePOIJJBNCAI_.size(); i++) {
         output.writeUInt32NoTag(ePOIJJBNCAI_.getInt(i));
       }
-      if (difficulty_ != 0) {
-        output.writeUInt32(6, difficulty_);
-      }
       if (getCKPHABNPOOHList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(cKPHABNPOOHMemoizedSerializedSize);
       }
       for (int i = 0; i < cKPHABNPOOH_.size(); i++) {
@@ -221,6 +221,10 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, difficulty_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < ePOIJJBNCAI_.size(); i++) {
@@ -229,15 +233,11 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getEPOIJJBNCAIList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         ePOIJJBNCAIMemoizedSerializedSize = dataSize;
-      }
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, difficulty_);
       }
       {
         int dataSize = 0;
@@ -247,7 +247,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getCKPHABNPOOHList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -545,13 +545,18 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 80: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 160000: {
                 int v = input.readUInt32();
                 ensureEPOIJJBNCAIIsMutable();
                 ePOIJJBNCAI_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEPOIJJBNCAIIsMutable();
@@ -560,19 +565,14 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 48: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 80: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
                 ensureCKPHABNPOOHIsMutable();
                 cKPHABNPOOH_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureCKPHABNPOOHIsMutable();
@@ -581,7 +581,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -607,7 +607,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+       * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
        * @return A list containing the ePOIJJBNCAI.
        */
       public java.util.List<java.lang.Integer>
@@ -616,14 +616,14 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return ePOIJJBNCAI_;
       }
       /**
-       * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+       * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
        * @return The count of ePOIJJBNCAI.
        */
       public int getEPOIJJBNCAICount() {
         return ePOIJJBNCAI_.size();
       }
       /**
-       * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+       * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
        * @param index The index of the element to return.
        * @return The ePOIJJBNCAI at the given index.
        */
@@ -631,7 +631,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return ePOIJJBNCAI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+       * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
        * @param index The index to set the value at.
        * @param value The ePOIJJBNCAI to set.
        * @return This builder for chaining.
@@ -646,7 +646,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+       * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
        * @param value The ePOIJJBNCAI to add.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+       * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
        * @param values The ePOIJJBNCAI to add.
        * @return This builder for chaining.
        */
@@ -673,7 +673,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EPOIJJBNCAI = 4;</code>
+       * <code>repeated uint32 EPOIJJBNCAI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearEPOIJJBNCAI() {
@@ -685,7 +685,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 6;</code>
+       * <code>uint32 difficulty = 10;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -693,7 +693,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 6;</code>
+       * <code>uint32 difficulty = 10;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -705,7 +705,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 difficulty = 6;</code>
+       * <code>uint32 difficulty = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -723,7 +723,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+       * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
        * @return A list containing the cKPHABNPOOH.
        */
       public java.util.List<java.lang.Integer>
@@ -732,14 +732,14 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return cKPHABNPOOH_;
       }
       /**
-       * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+       * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
        * @return The count of cKPHABNPOOH.
        */
       public int getCKPHABNPOOHCount() {
         return cKPHABNPOOH_.size();
       }
       /**
-       * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+       * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
        * @param index The index of the element to return.
        * @return The cKPHABNPOOH at the given index.
        */
@@ -747,7 +747,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return cKPHABNPOOH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+       * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
        * @param index The index to set the value at.
        * @param value The cKPHABNPOOH to set.
        * @return This builder for chaining.
@@ -762,7 +762,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+       * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
        * @param value The cKPHABNPOOH to add.
        * @return This builder for chaining.
        */
@@ -775,7 +775,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+       * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
        * @param values The cKPHABNPOOH to add.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 CKPHABNPOOH = 10;</code>
+       * <code>repeated uint32 CKPHABNPOOH = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKPHABNPOOH() {
@@ -864,10 +864,10 @@ public final class MKADIBABGKHOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MKADIBABGKH.proto\"K\n\013MKADIBABGKH\022\023\n\013EP" +
-      "OIJJBNCAI\030\004 \003(\r\022\022\n\ndifficulty\030\006 \001(\r\022\023\n\013C" +
-      "KPHABNPOOH\030\n \003(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\021MKADIBABGKH.proto\"O\n\013MKADIBABGKH\022\025\n\013EP" +
+      "OIJJBNCAI\030\240\234\001 \003(\r\022\022\n\ndifficulty\030\n \001(\r\022\025\n" +
+      "\013CKPHABNPOOH\030\241\234\001 \003(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

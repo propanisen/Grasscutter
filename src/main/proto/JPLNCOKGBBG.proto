@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "IHNALHEKDID.proto";
 
 message JPLNCOKGBBG {
-  repeated IHNALHEKDID HAOABGIPDMO = 1;
-  uint32 schedule_id = 13;
+  repeated IHNALHEKDID HAOABGIPDMO = 10;
+  uint32 schedule_id = 12;
 }

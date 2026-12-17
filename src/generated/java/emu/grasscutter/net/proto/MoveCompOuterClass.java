@@ -31,86 +31,86 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+     * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
      * @return Whether the bOGKEFMDADE field is set.
      */
     boolean hasBOGKEFMDADE();
     /**
-     * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+     * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
      * @return The bOGKEFMDADE.
      */
     emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getBOGKEFMDADE();
     /**
-     * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+     * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
      */
     emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getBOGKEFMDADEOrBuilder();
 
     /**
-     * <code>.Vector MOFGCKLDPPJ = 6;</code>
+     * <code>.Vector MOFGCKLDPPJ = 20001;</code>
      * @return Whether the mOFGCKLDPPJ field is set.
      */
     boolean hasMOFGCKLDPPJ();
     /**
-     * <code>.Vector MOFGCKLDPPJ = 6;</code>
+     * <code>.Vector MOFGCKLDPPJ = 20001;</code>
      * @return The mOFGCKLDPPJ.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getMOFGCKLDPPJ();
     /**
-     * <code>.Vector MOFGCKLDPPJ = 6;</code>
+     * <code>.Vector MOFGCKLDPPJ = 20001;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMOFGCKLDPPJOrBuilder();
 
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML> 
         getACOLLKOJOBPList();
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML getACOLLKOJOBP(int index);
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     int getACOLLKOJOBPCount();
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBMLOrBuilder> 
         getACOLLKOJOBPOrBuilderList();
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBMLOrBuilder getACOLLKOJOBPOrBuilder(
         int index);
 
     /**
-     * <code>.Vector FHFMKBHBEEI = 3;</code>
+     * <code>.Vector FHFMKBHBEEI = 20002;</code>
      * @return Whether the fHFMKBHBEEI field is set.
      */
     boolean hasFHFMKBHBEEI();
     /**
-     * <code>.Vector FHFMKBHBEEI = 3;</code>
+     * <code>.Vector FHFMKBHBEEI = 20002;</code>
      * @return The fHFMKBHBEEI.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getFHFMKBHBEEI();
     /**
-     * <code>.Vector FHFMKBHBEEI = 3;</code>
+     * <code>.Vector FHFMKBHBEEI = 20002;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFHFMKBHBEEIOrBuilder();
 
     /**
-     * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+     * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
      * @return Whether the kNFKNLCHLMB field is set.
      */
     boolean hasKNFKNLCHLMB();
     /**
-     * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+     * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
      * @return The kNFKNLCHLMB.
      */
     emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getKNFKNLCHLMB();
     /**
-     * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+     * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
      */
     emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getKNFKNLCHLMBOrBuilder();
 
@@ -130,22 +130,22 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder();
 
     /**
-     * <code>.Vector FOLGPJCEEML = 4;</code>
+     * <code>.Vector FOLGPJCEEML = 20005;</code>
      * @return Whether the fOLGPJCEEML field is set.
      */
     boolean hasFOLGPJCEEML();
     /**
-     * <code>.Vector FOLGPJCEEML = 4;</code>
+     * <code>.Vector FOLGPJCEEML = 20005;</code>
      * @return The fOLGPJCEEML.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getFOLGPJCEEML();
     /**
-     * <code>.Vector FOLGPJCEEML = 4;</code>
+     * <code>.Vector FOLGPJCEEML = 20005;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFOLGPJCEEMLOrBuilder();
 
     /**
-     * <code>uint64 DLPEJGHPIIO = 2;</code>
+     * <code>uint64 DLPEJGHPIIO = 20006;</code>
      * @return The dLPEJGHPIIO.
      */
     long getDLPEJGHPIIO();
@@ -194,10 +194,10 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int BOGKEFMDADE_FIELD_NUMBER = 7;
+    public static final int BOGKEFMDADE_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion bOGKEFMDADE_;
     /**
-     * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+     * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
      * @return Whether the bOGKEFMDADE field is set.
      */
     @java.lang.Override
@@ -205,7 +205,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+     * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
      * @return The bOGKEFMDADE.
      */
     @java.lang.Override
@@ -213,17 +213,17 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return bOGKEFMDADE_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : bOGKEFMDADE_;
     }
     /**
-     * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+     * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getBOGKEFMDADEOrBuilder() {
       return bOGKEFMDADE_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : bOGKEFMDADE_;
     }
 
-    public static final int MOFGCKLDPPJ_FIELD_NUMBER = 6;
+    public static final int MOFGCKLDPPJ_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector mOFGCKLDPPJ_;
     /**
-     * <code>.Vector MOFGCKLDPPJ = 6;</code>
+     * <code>.Vector MOFGCKLDPPJ = 20001;</code>
      * @return Whether the mOFGCKLDPPJ field is set.
      */
     @java.lang.Override
@@ -231,7 +231,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector MOFGCKLDPPJ = 6;</code>
+     * <code>.Vector MOFGCKLDPPJ = 20001;</code>
      * @return The mOFGCKLDPPJ.
      */
     @java.lang.Override
@@ -239,25 +239,25 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return mOFGCKLDPPJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : mOFGCKLDPPJ_;
     }
     /**
-     * <code>.Vector MOFGCKLDPPJ = 6;</code>
+     * <code>.Vector MOFGCKLDPPJ = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMOFGCKLDPPJOrBuilder() {
       return mOFGCKLDPPJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : mOFGCKLDPPJ_;
     }
 
-    public static final int ACOLLKOJOBP_FIELD_NUMBER = 1;
+    public static final int ACOLLKOJOBP_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML> aCOLLKOJOBP_;
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML> getACOLLKOJOBPList() {
       return aCOLLKOJOBP_;
     }
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBMLOrBuilder> 
@@ -265,21 +265,21 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return aCOLLKOJOBP_;
     }
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     @java.lang.Override
     public int getACOLLKOJOBPCount() {
       return aCOLLKOJOBP_.size();
     }
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML getACOLLKOJOBP(int index) {
       return aCOLLKOJOBP_.get(index);
     }
     /**
-     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+     * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBMLOrBuilder getACOLLKOJOBPOrBuilder(
@@ -287,10 +287,10 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return aCOLLKOJOBP_.get(index);
     }
 
-    public static final int FHFMKBHBEEI_FIELD_NUMBER = 3;
+    public static final int FHFMKBHBEEI_FIELD_NUMBER = 20002;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector fHFMKBHBEEI_;
     /**
-     * <code>.Vector FHFMKBHBEEI = 3;</code>
+     * <code>.Vector FHFMKBHBEEI = 20002;</code>
      * @return Whether the fHFMKBHBEEI field is set.
      */
     @java.lang.Override
@@ -298,7 +298,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.Vector FHFMKBHBEEI = 3;</code>
+     * <code>.Vector FHFMKBHBEEI = 20002;</code>
      * @return The fHFMKBHBEEI.
      */
     @java.lang.Override
@@ -306,17 +306,17 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return fHFMKBHBEEI_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : fHFMKBHBEEI_;
     }
     /**
-     * <code>.Vector FHFMKBHBEEI = 3;</code>
+     * <code>.Vector FHFMKBHBEEI = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFHFMKBHBEEIOrBuilder() {
       return fHFMKBHBEEI_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : fHFMKBHBEEI_;
     }
 
-    public static final int KNFKNLCHLMB_FIELD_NUMBER = 8;
+    public static final int KNFKNLCHLMB_FIELD_NUMBER = 20003;
     private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion kNFKNLCHLMB_;
     /**
-     * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+     * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
      * @return Whether the kNFKNLCHLMB field is set.
      */
     @java.lang.Override
@@ -324,7 +324,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+     * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
      * @return The kNFKNLCHLMB.
      */
     @java.lang.Override
@@ -332,7 +332,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return kNFKNLCHLMB_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : kNFKNLCHLMB_;
     }
     /**
-     * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+     * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getKNFKNLCHLMBOrBuilder() {
@@ -365,10 +365,10 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
     }
 
-    public static final int FOLGPJCEEML_FIELD_NUMBER = 4;
+    public static final int FOLGPJCEEML_FIELD_NUMBER = 20005;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector fOLGPJCEEML_;
     /**
-     * <code>.Vector FOLGPJCEEML = 4;</code>
+     * <code>.Vector FOLGPJCEEML = 20005;</code>
      * @return Whether the fOLGPJCEEML field is set.
      */
     @java.lang.Override
@@ -376,7 +376,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000020) != 0);
     }
     /**
-     * <code>.Vector FOLGPJCEEML = 4;</code>
+     * <code>.Vector FOLGPJCEEML = 20005;</code>
      * @return The fOLGPJCEEML.
      */
     @java.lang.Override
@@ -384,17 +384,17 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       return fOLGPJCEEML_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : fOLGPJCEEML_;
     }
     /**
-     * <code>.Vector FOLGPJCEEML = 4;</code>
+     * <code>.Vector FOLGPJCEEML = 20005;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFOLGPJCEEMLOrBuilder() {
       return fOLGPJCEEML_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : fOLGPJCEEML_;
     }
 
-    public static final int DLPEJGHPIIO_FIELD_NUMBER = 2;
+    public static final int DLPEJGHPIIO_FIELD_NUMBER = 20006;
     private long dLPEJGHPIIO_ = 0L;
     /**
-     * <code>uint64 DLPEJGHPIIO = 2;</code>
+     * <code>uint64 DLPEJGHPIIO = 20006;</code>
      * @return The dLPEJGHPIIO.
      */
     @java.lang.Override
@@ -417,28 +417,28 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < aCOLLKOJOBP_.size(); i++) {
-        output.writeMessage(1, aCOLLKOJOBP_.get(i));
-      }
-      if (dLPEJGHPIIO_ != 0L) {
-        output.writeUInt64(2, dLPEJGHPIIO_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(3, getFHFMKBHBEEI());
-      }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(4, getFOLGPJCEEML());
+        output.writeMessage(3, aCOLLKOJOBP_.get(i));
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         output.writeMessage(5, getInitPos());
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(6, getMOFGCKLDPPJ());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(7, getBOGKEFMDADE());
+        output.writeMessage(20000, getBOGKEFMDADE());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(20001, getMOFGCKLDPPJ());
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(20002, getFHFMKBHBEEI());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(8, getKNFKNLCHLMB());
+        output.writeMessage(20003, getKNFKNLCHLMB());
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(20005, getFOLGPJCEEML());
+      }
+      if (dLPEJGHPIIO_ != 0L) {
+        output.writeUInt64(20006, dLPEJGHPIIO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -453,33 +453,33 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
             }
             size += 1 * count;
           }
-      if (dLPEJGHPIIO_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, dLPEJGHPIIO_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getFHFMKBHBEEI());
-      }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getFOLGPJCEEML());
-      }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, getInitPos());
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getMOFGCKLDPPJ());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getBOGKEFMDADE());
+          .computeMessageSize(20000, getBOGKEFMDADE());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getMOFGCKLDPPJ());
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20002, getFHFMKBHBEEI());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getKNFKNLCHLMB());
+          .computeMessageSize(20003, getKNFKNLCHLMB());
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20005, getFOLGPJCEEML());
+      }
+      if (dLPEJGHPIIO_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20006, dLPEJGHPIIO_);
       }
       return size;
     }
@@ -934,7 +934,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 26: {
                 emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML m =
                     input.readMessage(
                         emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.parser(),
@@ -946,26 +946,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
                   aCOLLKOJOBPBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 16: {
-                dLPEJGHPIIO_ = input.readUInt64();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 16
-              case 26: {
-                input.readMessage(
-                    internalGetFHFMKBHBEEIFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
               } // case 26
-              case 34: {
-                input.readMessage(
-                    internalGetFOLGPJCEEMLFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 34
               case 42: {
                 input.readMessage(
                     internalGetInitPosFieldBuilder().getBuilder(),
@@ -973,27 +954,46 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
                 bitField0_ |= 0x00000020;
                 break;
               } // case 42
-              case 50: {
-                input.readMessage(
-                    internalGetMOFGCKLDPPJFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 50
-              case 58: {
+              case 160002: {
                 input.readMessage(
                     internalGetBOGKEFMDADEFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 58
-              case 66: {
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetMOFGCKLDPPJFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160010
+              case 160018: {
+                input.readMessage(
+                    internalGetFHFMKBHBEEIFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160018
+              case 160026: {
                 input.readMessage(
                     internalGetKNFKNLCHLMBFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 66
+              } // case 160026
+              case 160042: {
+                input.readMessage(
+                    internalGetFOLGPJCEEMLFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160042
+              case 160048: {
+                dLPEJGHPIIO_ = input.readUInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160048
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1015,14 +1015,14 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> bOGKEFMDADEBuilder_;
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        * @return Whether the bOGKEFMDADE field is set.
        */
       public boolean hasBOGKEFMDADE() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        * @return The bOGKEFMDADE.
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getBOGKEFMDADE() {
@@ -1033,7 +1033,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        */
       public Builder setBOGKEFMDADE(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
         if (bOGKEFMDADEBuilder_ == null) {
@@ -1047,7 +1047,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        */
       public Builder setBOGKEFMDADE(
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
@@ -1061,7 +1061,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        */
       public Builder mergeBOGKEFMDADE(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
         if (bOGKEFMDADEBuilder_ == null) {
@@ -1082,7 +1082,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        */
       public Builder clearBOGKEFMDADE() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1095,7 +1095,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getBOGKEFMDADEBuilder() {
         bitField0_ |= 0x00000001;
@@ -1103,7 +1103,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return internalGetBOGKEFMDADEFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getBOGKEFMDADEOrBuilder() {
         if (bOGKEFMDADEBuilder_ != null) {
@@ -1114,7 +1114,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.MathQuaternion BOGKEFMDADE = 7;</code>
+       * <code>.MathQuaternion BOGKEFMDADE = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
@@ -1134,14 +1134,14 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> mOFGCKLDPPJBuilder_;
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        * @return Whether the mOFGCKLDPPJ field is set.
        */
       public boolean hasMOFGCKLDPPJ() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        * @return The mOFGCKLDPPJ.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getMOFGCKLDPPJ() {
@@ -1152,7 +1152,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        */
       public Builder setMOFGCKLDPPJ(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (mOFGCKLDPPJBuilder_ == null) {
@@ -1166,7 +1166,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        */
       public Builder setMOFGCKLDPPJ(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1180,7 +1180,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        */
       public Builder mergeMOFGCKLDPPJ(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (mOFGCKLDPPJBuilder_ == null) {
@@ -1201,7 +1201,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        */
       public Builder clearMOFGCKLDPPJ() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1214,7 +1214,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getMOFGCKLDPPJBuilder() {
         bitField0_ |= 0x00000002;
@@ -1222,7 +1222,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return internalGetMOFGCKLDPPJFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMOFGCKLDPPJOrBuilder() {
         if (mOFGCKLDPPJBuilder_ != null) {
@@ -1233,7 +1233,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Vector MOFGCKLDPPJ = 6;</code>
+       * <code>.Vector MOFGCKLDPPJ = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1262,7 +1262,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
           emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML, emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder, emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBMLOrBuilder> aCOLLKOJOBPBuilder_;
 
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML> getACOLLKOJOBPList() {
         if (aCOLLKOJOBPBuilder_ == null) {
@@ -1272,7 +1272,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public int getACOLLKOJOBPCount() {
         if (aCOLLKOJOBPBuilder_ == null) {
@@ -1282,7 +1282,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML getACOLLKOJOBP(int index) {
         if (aCOLLKOJOBPBuilder_ == null) {
@@ -1292,7 +1292,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder setACOLLKOJOBP(
           int index, emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML value) {
@@ -1307,7 +1307,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder setACOLLKOJOBP(
           int index, emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder builderForValue) {
@@ -1321,7 +1321,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder addACOLLKOJOBP(emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML value) {
         if (aCOLLKOJOBPBuilder_ == null) {
@@ -1335,7 +1335,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder addACOLLKOJOBP(
           int index, emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML value) {
@@ -1350,7 +1350,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder addACOLLKOJOBP(
           emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder builderForValue) {
@@ -1364,7 +1364,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder addACOLLKOJOBP(
           int index, emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder builderForValue) {
@@ -1378,7 +1378,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder addAllACOLLKOJOBP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML> values) {
@@ -1393,7 +1393,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder clearACOLLKOJOBP() {
         if (aCOLLKOJOBPBuilder_ == null) {
@@ -1406,7 +1406,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public Builder removeACOLLKOJOBP(int index) {
         if (aCOLLKOJOBPBuilder_ == null) {
@@ -1419,14 +1419,14 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder getACOLLKOJOBPBuilder(
           int index) {
         return internalGetACOLLKOJOBPFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBMLOrBuilder getACOLLKOJOBPOrBuilder(
           int index) {
@@ -1436,7 +1436,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBMLOrBuilder> 
            getACOLLKOJOBPOrBuilderList() {
@@ -1447,14 +1447,14 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder addACOLLKOJOBPBuilder() {
         return internalGetACOLLKOJOBPFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.getDefaultInstance());
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder addACOLLKOJOBPBuilder(
           int index) {
@@ -1462,7 +1462,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
             index, emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.getDefaultInstance());
       }
       /**
-       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 1;</code>
+       * <code>repeated .OLDIEOFBBML ACOLLKOJOBP = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OLDIEOFBBMLOuterClass.OLDIEOFBBML.Builder> 
            getACOLLKOJOBPBuilderList() {
@@ -1487,14 +1487,14 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> fHFMKBHBEEIBuilder_;
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        * @return Whether the fHFMKBHBEEI field is set.
        */
       public boolean hasFHFMKBHBEEI() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        * @return The fHFMKBHBEEI.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getFHFMKBHBEEI() {
@@ -1505,7 +1505,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        */
       public Builder setFHFMKBHBEEI(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (fHFMKBHBEEIBuilder_ == null) {
@@ -1519,7 +1519,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        */
       public Builder setFHFMKBHBEEI(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1533,7 +1533,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        */
       public Builder mergeFHFMKBHBEEI(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (fHFMKBHBEEIBuilder_ == null) {
@@ -1554,7 +1554,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        */
       public Builder clearFHFMKBHBEEI() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1567,7 +1567,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getFHFMKBHBEEIBuilder() {
         bitField0_ |= 0x00000008;
@@ -1575,7 +1575,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return internalGetFHFMKBHBEEIFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFHFMKBHBEEIOrBuilder() {
         if (fHFMKBHBEEIBuilder_ != null) {
@@ -1586,7 +1586,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Vector FHFMKBHBEEI = 3;</code>
+       * <code>.Vector FHFMKBHBEEI = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1606,14 +1606,14 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> kNFKNLCHLMBBuilder_;
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        * @return Whether the kNFKNLCHLMB field is set.
        */
       public boolean hasKNFKNLCHLMB() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        * @return The kNFKNLCHLMB.
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getKNFKNLCHLMB() {
@@ -1624,7 +1624,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        */
       public Builder setKNFKNLCHLMB(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
         if (kNFKNLCHLMBBuilder_ == null) {
@@ -1638,7 +1638,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        */
       public Builder setKNFKNLCHLMB(
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
@@ -1652,7 +1652,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        */
       public Builder mergeKNFKNLCHLMB(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
         if (kNFKNLCHLMBBuilder_ == null) {
@@ -1673,7 +1673,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        */
       public Builder clearKNFKNLCHLMB() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -1686,7 +1686,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getKNFKNLCHLMBBuilder() {
         bitField0_ |= 0x00000010;
@@ -1694,7 +1694,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return internalGetKNFKNLCHLMBFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getKNFKNLCHLMBOrBuilder() {
         if (kNFKNLCHLMBBuilder_ != null) {
@@ -1705,7 +1705,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.MathQuaternion KNFKNLCHLMB = 8;</code>
+       * <code>.MathQuaternion KNFKNLCHLMB = 20003;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
@@ -1844,14 +1844,14 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> fOLGPJCEEMLBuilder_;
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        * @return Whether the fOLGPJCEEML field is set.
        */
       public boolean hasFOLGPJCEEML() {
         return ((bitField0_ & 0x00000040) != 0);
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        * @return The fOLGPJCEEML.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getFOLGPJCEEML() {
@@ -1862,7 +1862,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        */
       public Builder setFOLGPJCEEML(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (fOLGPJCEEMLBuilder_ == null) {
@@ -1876,7 +1876,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        */
       public Builder setFOLGPJCEEML(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1890,7 +1890,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        */
       public Builder mergeFOLGPJCEEML(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (fOLGPJCEEMLBuilder_ == null) {
@@ -1911,7 +1911,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        */
       public Builder clearFOLGPJCEEML() {
         bitField0_ = (bitField0_ & ~0x00000040);
@@ -1924,7 +1924,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getFOLGPJCEEMLBuilder() {
         bitField0_ |= 0x00000040;
@@ -1932,7 +1932,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return internalGetFOLGPJCEEMLFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFOLGPJCEEMLOrBuilder() {
         if (fOLGPJCEEMLBuilder_ != null) {
@@ -1943,7 +1943,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Vector FOLGPJCEEML = 4;</code>
+       * <code>.Vector FOLGPJCEEML = 20005;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1961,7 +1961,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
 
       private long dLPEJGHPIIO_ ;
       /**
-       * <code>uint64 DLPEJGHPIIO = 2;</code>
+       * <code>uint64 DLPEJGHPIIO = 20006;</code>
        * @return The dLPEJGHPIIO.
        */
       @java.lang.Override
@@ -1969,7 +1969,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return dLPEJGHPIIO_;
       }
       /**
-       * <code>uint64 DLPEJGHPIIO = 2;</code>
+       * <code>uint64 DLPEJGHPIIO = 20006;</code>
        * @param value The dLPEJGHPIIO to set.
        * @return This builder for chaining.
        */
@@ -1981,7 +1981,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint64 DLPEJGHPIIO = 2;</code>
+       * <code>uint64 DLPEJGHPIIO = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearDLPEJGHPIIO() {
@@ -2057,15 +2057,15 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\016MoveComp.proto\032\024MathQuaternion.proto\032\021" +
-      "OLDIEOFBBML.proto\032\014Vector.proto\"\203\002\n\010Move" +
-      "Comp\022$\n\013BOGKEFMDADE\030\007 \001(\0132\017.MathQuaterni" +
-      "on\022\034\n\013MOFGCKLDPPJ\030\006 \001(\0132\007.Vector\022!\n\013ACOL" +
-      "LKOJOBP\030\001 \003(\0132\014.OLDIEOFBBML\022\034\n\013FHFMKBHBE" +
-      "EI\030\003 \001(\0132\007.Vector\022$\n\013KNFKNLCHLMB\030\010 \001(\0132\017" +
-      ".MathQuaternion\022\031\n\010init_pos\030\005 \001(\0132\007.Vect" +
-      "or\022\034\n\013FOLGPJCEEML\030\004 \001(\0132\007.Vector\022\023\n\013DLPE" +
-      "JGHPIIO\030\002 \001(\004B\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "OLDIEOFBBML.proto\032\014Vector.proto\"\217\002\n\010Move" +
+      "Comp\022&\n\013BOGKEFMDADE\030\240\234\001 \001(\0132\017.MathQuater" +
+      "nion\022\036\n\013MOFGCKLDPPJ\030\241\234\001 \001(\0132\007.Vector\022!\n\013" +
+      "ACOLLKOJOBP\030\003 \003(\0132\014.OLDIEOFBBML\022\036\n\013FHFMK" +
+      "BHBEEI\030\242\234\001 \001(\0132\007.Vector\022&\n\013KNFKNLCHLMB\030\243" +
+      "\234\001 \001(\0132\017.MathQuaternion\022\031\n\010init_pos\030\005 \001(" +
+      "\0132\007.Vector\022\036\n\013FOLGPJCEEML\030\245\234\001 \001(\0132\007.Vect" +
+      "or\022\025\n\013DLPEJGHPIIO\030\246\234\001 \001(\004B\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "AbilityControlBlock.proto";
 
 message AbilityChangeNotify {
-  AbilityControlBlock ability_control_block = 11;
-  uint32 entity_id = 3;
+  AbilityControlBlock ability_control_block = 14;
+  uint32 entity_id = 10;
 }

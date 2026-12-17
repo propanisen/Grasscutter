@@ -31,13 +31,13 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_locked = 12;</code>
+     * <code>bool is_locked = 13;</code>
      * @return The isLocked.
      */
     boolean getIsLocked();
 
     /**
-     * <code>uint64 target_equip_guid = 7;</code>
+     * <code>uint64 target_equip_guid = 6;</code>
      * @return The targetEquipGuid.
      */
     long getTargetEquipGuid();
@@ -84,10 +84,10 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.SetEquipLockStateReqOuterClass.SetEquipLockStateReq.class, emu.grasscutter.net.proto.SetEquipLockStateReqOuterClass.SetEquipLockStateReq.Builder.class);
     }
 
-    public static final int IS_LOCKED_FIELD_NUMBER = 12;
+    public static final int IS_LOCKED_FIELD_NUMBER = 13;
     private boolean isLocked_ = false;
     /**
-     * <code>bool is_locked = 12;</code>
+     * <code>bool is_locked = 13;</code>
      * @return The isLocked.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
       return isLocked_;
     }
 
-    public static final int TARGET_EQUIP_GUID_FIELD_NUMBER = 7;
+    public static final int TARGET_EQUIP_GUID_FIELD_NUMBER = 6;
     private long targetEquipGuid_ = 0L;
     /**
-     * <code>uint64 target_equip_guid = 7;</code>
+     * <code>uint64 target_equip_guid = 6;</code>
      * @return The targetEquipGuid.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (targetEquipGuid_ != 0L) {
-        output.writeUInt64(7, targetEquipGuid_);
+        output.writeUInt64(6, targetEquipGuid_);
       }
       if (isLocked_ != false) {
-        output.writeBool(12, isLocked_);
+        output.writeBool(13, isLocked_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (targetEquipGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, targetEquipGuid_);
+          .computeUInt64Size(6, targetEquipGuid_);
       }
       if (isLocked_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isLocked_);
+          .computeBoolSize(13, isLocked_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 48: {
                 targetEquipGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 96: {
+              } // case 48
+              case 104: {
                 isLocked_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
 
       private boolean isLocked_ ;
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 13;</code>
        * @return The isLocked.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
         return isLocked_;
       }
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 13;</code>
        * @param value The isLocked to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLocked() {
@@ -460,7 +460,7 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
 
       private long targetEquipGuid_ ;
       /**
-       * <code>uint64 target_equip_guid = 7;</code>
+       * <code>uint64 target_equip_guid = 6;</code>
        * @return The targetEquipGuid.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
         return targetEquipGuid_;
       }
       /**
-       * <code>uint64 target_equip_guid = 7;</code>
+       * <code>uint64 target_equip_guid = 6;</code>
        * @param value The targetEquipGuid to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint64 target_equip_guid = 7;</code>
+       * <code>uint64 target_equip_guid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetEquipGuid() {
@@ -556,8 +556,8 @@ public final class SetEquipLockStateReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032SetEquipLockStateReq.proto\"D\n\024SetEquip" +
-      "LockStateReq\022\021\n\tis_locked\030\014 \001(\010\022\031\n\021targe" +
-      "t_equip_guid\030\007 \001(\004B\033\n\031emu.grasscutter.ne" +
+      "LockStateReq\022\021\n\tis_locked\030\r \001(\010\022\031\n\021targe" +
+      "t_equip_guid\030\006 \001(\004B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

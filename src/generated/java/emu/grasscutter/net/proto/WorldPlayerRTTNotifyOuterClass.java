@@ -31,25 +31,25 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo> 
         getPlayerRttListList();
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo getPlayerRttList(int index);
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     int getPlayerRttListCount();
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfoOrBuilder> 
         getPlayerRttListOrBuilderList();
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfoOrBuilder getPlayerRttListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.WorldPlayerRTTNotifyOuterClass.WorldPlayerRTTNotify.class, emu.grasscutter.net.proto.WorldPlayerRTTNotifyOuterClass.WorldPlayerRTTNotify.Builder.class);
     }
 
-    public static final int PLAYER_RTT_LIST_FIELD_NUMBER = 5;
+    public static final int PLAYER_RTT_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo> playerRttList_;
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo> getPlayerRttListList() {
       return playerRttList_;
     }
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
       return playerRttList_;
     }
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     @java.lang.Override
     public int getPlayerRttListCount() {
       return playerRttList_.size();
     }
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo getPlayerRttList(int index) {
       return playerRttList_.get(index);
     }
     /**
-     * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+     * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfoOrBuilder getPlayerRttListOrBuilder(
@@ -153,7 +153,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < playerRttList_.size(); i++) {
-        output.writeMessage(5, playerRttList_.get(i));
+        output.writeMessage(7, playerRttList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 58: {
                 emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.parser(),
@@ -469,7 +469,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
                   playerRttListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfoOrBuilder> playerRttListBuilder_;
 
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo> getPlayerRttListList() {
         if (playerRttListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public int getPlayerRttListCount() {
         if (playerRttListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo getPlayerRttList(int index) {
         if (playerRttListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder setPlayerRttList(
           int index, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo value) {
@@ -545,7 +545,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder setPlayerRttList(
           int index, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder addPlayerRttList(emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo value) {
         if (playerRttListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder addPlayerRttList(
           int index, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo value) {
@@ -588,7 +588,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder addPlayerRttList(
           emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder addPlayerRttList(
           int index, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder addAllPlayerRttList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo> values) {
@@ -631,7 +631,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder clearPlayerRttList() {
         if (playerRttListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public Builder removePlayerRttList(int index) {
         if (playerRttListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder getPlayerRttListBuilder(
           int index) {
         return internalGetPlayerRttListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfoOrBuilder getPlayerRttListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfoOrBuilder> 
            getPlayerRttListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder addPlayerRttListBuilder() {
         return internalGetPlayerRttListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder addPlayerRttListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerRTTInfo player_rtt_list = 5;</code>
+       * <code>repeated .PlayerRTTInfo player_rtt_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder> 
            getPlayerRttListBuilderList() {
@@ -788,7 +788,7 @@ public final class WorldPlayerRTTNotifyOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032WorldPlayerRTTNotify.proto\032\023PlayerRTTI" +
       "nfo.proto\"?\n\024WorldPlayerRTTNotify\022\'\n\017pla" +
-      "yer_rtt_list\030\005 \003(\0132\016.PlayerRTTInfoB\033\n\031em" +
+      "yer_rtt_list\030\007 \003(\0132\016.PlayerRTTInfoB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

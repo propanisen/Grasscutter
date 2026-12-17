@@ -3,9 +3,9 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message NEHIBHKFNEG {
-  uint32 PAGGBIOEHOO = 13;
-  uint32 level_id = 2;
-  float CJFPPKKJLMK = 15;
-  bool is_finish = 12;
-  bool is_open = 14;
+  uint32 PAGGBIOEHOO = 20000;
+  uint32 level_id = 20001;
+  float CJFPPKKJLMK = 20002;
+  bool is_finish = 20003;
+  bool is_open = 20004;
 }

@@ -6,9 +6,9 @@ import "MotionInfo.proto";
 import "_InterpolateMoveInfo.proto";
 
 message SceneEntityMoveNotify {
-  MotionInfo motion_info = 11;
-  _InterpolateMoveInfo _interpolate_move_info = 8;
-  uint32 scene_time = 1;
-  uint32 reliable_seq = 2;
-  uint32 entity_id = 15;
+  MotionInfo motion_info = 14;
+  _InterpolateMoveInfo _interpolate_move_info = 15;
+  uint32 scene_time = 8;
+  uint32 reliable_seq = 7;
+  uint32 entity_id = 12;
 }

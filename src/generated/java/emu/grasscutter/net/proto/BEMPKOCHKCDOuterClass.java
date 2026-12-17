@@ -31,13 +31,13 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CKOMAKMKPCH = 5;</code>
+     * <code>uint32 CKOMAKMKPCH = 20000;</code>
      * @return The cKOMAKMKPCH.
      */
     int getCKOMAKMKPCH();
 
     /**
-     * <code>uint32 HPCIHIGCEBE = 14;</code>
+     * <code>uint32 HPCIHIGCEBE = 20001;</code>
      * @return The hPCIHIGCEBE.
      */
     int getHPCIHIGCEBE();
@@ -88,10 +88,10 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BEMPKOCHKCDOuterClass.BEMPKOCHKCD.class, emu.grasscutter.net.proto.BEMPKOCHKCDOuterClass.BEMPKOCHKCD.Builder.class);
     }
 
-    public static final int CKOMAKMKPCH_FIELD_NUMBER = 5;
+    public static final int CKOMAKMKPCH_FIELD_NUMBER = 20000;
     private int cKOMAKMKPCH_ = 0;
     /**
-     * <code>uint32 CKOMAKMKPCH = 5;</code>
+     * <code>uint32 CKOMAKMKPCH = 20000;</code>
      * @return The cKOMAKMKPCH.
      */
     @java.lang.Override
@@ -99,10 +99,10 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
       return cKOMAKMKPCH_;
     }
 
-    public static final int HPCIHIGCEBE_FIELD_NUMBER = 14;
+    public static final int HPCIHIGCEBE_FIELD_NUMBER = 20001;
     private int hPCIHIGCEBE_ = 0;
     /**
-     * <code>uint32 HPCIHIGCEBE = 14;</code>
+     * <code>uint32 HPCIHIGCEBE = 20001;</code>
      * @return The hPCIHIGCEBE.
      */
     @java.lang.Override
@@ -125,10 +125,10 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (cKOMAKMKPCH_ != 0) {
-        output.writeUInt32(5, cKOMAKMKPCH_);
+        output.writeUInt32(20000, cKOMAKMKPCH_);
       }
       if (hPCIHIGCEBE_ != 0) {
-        output.writeUInt32(14, hPCIHIGCEBE_);
+        output.writeUInt32(20001, hPCIHIGCEBE_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,11 +136,11 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (cKOMAKMKPCH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, cKOMAKMKPCH_);
+          .computeUInt32Size(20000, cKOMAKMKPCH_);
       }
       if (hPCIHIGCEBE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, hPCIHIGCEBE_);
+          .computeUInt32Size(20001, hPCIHIGCEBE_);
       }
       return size;
     }
@@ -405,16 +405,16 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 160000: {
                 cKOMAKMKPCH_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 112: {
+              } // case 160000
+              case 160008: {
                 hPCIHIGCEBE_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -434,7 +434,7 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cKOMAKMKPCH_ ;
       /**
-       * <code>uint32 CKOMAKMKPCH = 5;</code>
+       * <code>uint32 CKOMAKMKPCH = 20000;</code>
        * @return The cKOMAKMKPCH.
        */
       @java.lang.Override
@@ -442,7 +442,7 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
         return cKOMAKMKPCH_;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 5;</code>
+       * <code>uint32 CKOMAKMKPCH = 20000;</code>
        * @param value The cKOMAKMKPCH to set.
        * @return This builder for chaining.
        */
@@ -454,7 +454,7 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 5;</code>
+       * <code>uint32 CKOMAKMKPCH = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKOMAKMKPCH() {
@@ -466,7 +466,7 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hPCIHIGCEBE_ ;
       /**
-       * <code>uint32 HPCIHIGCEBE = 14;</code>
+       * <code>uint32 HPCIHIGCEBE = 20001;</code>
        * @return The hPCIHIGCEBE.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
         return hPCIHIGCEBE_;
       }
       /**
-       * <code>uint32 HPCIHIGCEBE = 14;</code>
+       * <code>uint32 HPCIHIGCEBE = 20001;</code>
        * @param value The hPCIHIGCEBE to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HPCIHIGCEBE = 14;</code>
+       * <code>uint32 HPCIHIGCEBE = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearHPCIHIGCEBE() {
@@ -561,9 +561,9 @@ public final class BEMPKOCHKCDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BEMPKOCHKCD.proto\"7\n\013BEMPKOCHKCD\022\023\n\013CK" +
-      "OMAKMKPCH\030\005 \001(\r\022\023\n\013HPCIHIGCEBE\030\016 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021BEMPKOCHKCD.proto\";\n\013BEMPKOCHKCD\022\025\n\013CK" +
+      "OMAKMKPCH\030\240\234\001 \001(\r\022\025\n\013HPCIHIGCEBE\030\241\234\001 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,7 +31,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 IDHJILJEKIN = 15;</code>
+     * <code>uint32 IDHJILJEKIN = 13;</code>
      * @return The iDHJILJEKIN.
      */
     int getIDHJILJEKIN();
@@ -78,10 +78,10 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.class, emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.Builder.class);
     }
 
-    public static final int IDHJILJEKIN_FIELD_NUMBER = 15;
+    public static final int IDHJILJEKIN_FIELD_NUMBER = 13;
     private int iDHJILJEKIN_ = 0;
     /**
-     * <code>uint32 IDHJILJEKIN = 15;</code>
+     * <code>uint32 IDHJILJEKIN = 13;</code>
      * @return The iDHJILJEKIN.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (iDHJILJEKIN_ != 0) {
-        output.writeUInt32(15, iDHJILJEKIN_);
+        output.writeUInt32(13, iDHJILJEKIN_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (iDHJILJEKIN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, iDHJILJEKIN_);
+          .computeUInt32Size(13, iDHJILJEKIN_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 120: {
+              case 104: {
                 iDHJILJEKIN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
 
       private int iDHJILJEKIN_ ;
       /**
-       * <code>uint32 IDHJILJEKIN = 15;</code>
+       * <code>uint32 IDHJILJEKIN = 13;</code>
        * @return The iDHJILJEKIN.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
         return iDHJILJEKIN_;
       }
       /**
-       * <code>uint32 IDHJILJEKIN = 15;</code>
+       * <code>uint32 IDHJILJEKIN = 13;</code>
        * @param value The iDHJILJEKIN to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 IDHJILJEKIN = 15;</code>
+       * <code>uint32 IDHJILJEKIN = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIDHJILJEKIN() {
@@ -482,7 +482,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\025_PartyLevelInfo.proto\"&\n\017_PartyLevelIn" +
-      "fo\022\023\n\013IDHJILJEKIN\030\017 \001(\rB\033\n\031emu.grasscutt" +
+      "fo\022\023\n\013IDHJILJEKIN\030\r \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -6,7 +6,7 @@ import "ItemParam.proto";
 import "PlayerOfferingData.proto";
 
 message PlayerOfferingRsp {
-  repeated ItemParam item_list = 10;
-  PlayerOfferingData offering_data = 14;
+  repeated ItemParam item_list = 15;
+  PlayerOfferingData offering_data = 1;
   int32 retcode = 2;
 }

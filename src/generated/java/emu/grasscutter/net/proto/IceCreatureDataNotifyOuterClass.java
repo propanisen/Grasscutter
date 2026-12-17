@@ -161,7 +161,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
      * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
      * </pre>
      *
-     * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+     * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
      * @return A list containing the unlockedGadgetIdList.
      */
     java.util.List<java.lang.Integer> getUnlockedGadgetIdListList();
@@ -170,7 +170,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
      * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
      * </pre>
      *
-     * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+     * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
      * @return The count of unlockedGadgetIdList.
      */
     int getUnlockedGadgetIdListCount();
@@ -179,32 +179,32 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
      * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
      * </pre>
      *
-     * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+     * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The unlockedGadgetIdList at the given index.
      */
     int getUnlockedGadgetIdList(int index);
 
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget> 
         getTypeGadgetListList();
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget getTypeGadgetList(int index);
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     int getTypeGadgetListCount();
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadgetOrBuilder> 
         getTypeGadgetListOrBuilderList();
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadgetOrBuilder getTypeGadgetListOrBuilder(
         int index);
@@ -253,7 +253,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureDataNotify.class, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureDataNotify.Builder.class);
     }
 
-    public static final int UNLOCKED_GADGET_ID_LIST_FIELD_NUMBER = 8;
+    public static final int UNLOCKED_GADGET_ID_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList unlockedGadgetIdList_ =
         emptyIntList();
@@ -262,7 +262,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
      * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
      * </pre>
      *
-     * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+     * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
      * @return A list containing the unlockedGadgetIdList.
      */
     @java.lang.Override
@@ -275,7 +275,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
      * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
      * </pre>
      *
-     * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+     * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
      * @return The count of unlockedGadgetIdList.
      */
     public int getUnlockedGadgetIdListCount() {
@@ -286,7 +286,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
      * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
      * </pre>
      *
-     * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+     * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The unlockedGadgetIdList at the given index.
      */
@@ -295,18 +295,18 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
     }
     private int unlockedGadgetIdListMemoizedSerializedSize = -1;
 
-    public static final int TYPE_GADGET_LIST_FIELD_NUMBER = 9;
+    public static final int TYPE_GADGET_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget> typeGadgetList_;
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget> getTypeGadgetListList() {
       return typeGadgetList_;
     }
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadgetOrBuilder> 
@@ -314,21 +314,21 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
       return typeGadgetList_;
     }
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     @java.lang.Override
     public int getTypeGadgetListCount() {
       return typeGadgetList_.size();
     }
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget getTypeGadgetList(int index) {
       return typeGadgetList_.get(index);
     }
     /**
-     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+     * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadgetOrBuilder getTypeGadgetListOrBuilder(
@@ -351,20 +351,29 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < typeGadgetList_.size(); i++) {
+        output.writeMessage(4, typeGadgetList_.get(i));
+      }
       if (getUnlockedGadgetIdListList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(unlockedGadgetIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < unlockedGadgetIdList_.size(); i++) {
         output.writeUInt32NoTag(unlockedGadgetIdList_.getInt(i));
       }
-      for (int i = 0; i < typeGadgetList_.size(); i++) {
-        output.writeMessage(9, typeGadgetList_.get(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = typeGadgetList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(typeGadgetList_.get(i));
+            }
+            size += 1 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < unlockedGadgetIdList_.size(); i++) {
@@ -379,15 +388,6 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         }
         unlockedGadgetIdListMemoizedSerializedSize = dataSize;
       }
-
-          {
-            final int count = typeGadgetList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(typeGadgetList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -699,23 +699,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 64: {
-                int v = input.readUInt32();
-                ensureUnlockedGadgetIdListIsMutable();
-                unlockedGadgetIdList_.addInt(v);
-                break;
-              } // case 64
-              case 66: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureUnlockedGadgetIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  unlockedGadgetIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 66
-              case 74: {
+              case 34: {
                 emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget m =
                     input.readMessage(
                         emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.parser(),
@@ -727,7 +711,23 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
                   typeGadgetListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 34
+              case 40: {
+                int v = input.readUInt32();
+                ensureUnlockedGadgetIdListIsMutable();
+                unlockedGadgetIdList_.addInt(v);
+                break;
+              } // case 40
+              case 42: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUnlockedGadgetIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  unlockedGadgetIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -757,7 +757,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
        * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
        * </pre>
        *
-       * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+       * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
        * @return A list containing the unlockedGadgetIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -770,7 +770,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
        * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
        * </pre>
        *
-       * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+       * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
        * @return The count of unlockedGadgetIdList.
        */
       public int getUnlockedGadgetIdListCount() {
@@ -781,7 +781,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
        * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
        * </pre>
        *
-       * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+       * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
        * @param index The index of the element to return.
        * @return The unlockedGadgetIdList at the given index.
        */
@@ -793,7 +793,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
        * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
        * </pre>
        *
-       * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+       * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
        * @param index The index to set the value at.
        * @param value The unlockedGadgetIdList to set.
        * @return This builder for chaining.
@@ -812,7 +812,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
        * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
        * </pre>
        *
-       * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+       * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
        * @param value The unlockedGadgetIdList to add.
        * @return This builder for chaining.
        */
@@ -829,7 +829,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
        * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
        * </pre>
        *
-       * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+       * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
        * @param values The unlockedGadgetIdList to add.
        * @return This builder for chaining.
        */
@@ -847,7 +847,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
        * 7.2 PIOFANAELFP: the wheel consumes LNGEPLAGDIG into its gadget unlock set.
        * </pre>
        *
-       * <code>repeated uint32 unlocked_gadget_id_list = 8;</code>
+       * <code>repeated uint32 unlocked_gadget_id_list = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockedGadgetIdList() {
@@ -870,7 +870,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadgetOrBuilder> typeGadgetListBuilder_;
 
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget> getTypeGadgetListList() {
         if (typeGadgetListBuilder_ == null) {
@@ -880,7 +880,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public int getTypeGadgetListCount() {
         if (typeGadgetListBuilder_ == null) {
@@ -890,7 +890,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget getTypeGadgetList(int index) {
         if (typeGadgetListBuilder_ == null) {
@@ -900,7 +900,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder setTypeGadgetList(
           int index, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget value) {
@@ -915,7 +915,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder setTypeGadgetList(
           int index, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder builderForValue) {
@@ -929,7 +929,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder addTypeGadgetList(emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget value) {
         if (typeGadgetListBuilder_ == null) {
@@ -943,7 +943,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder addTypeGadgetList(
           int index, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget value) {
@@ -958,7 +958,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder addTypeGadgetList(
           emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder builderForValue) {
@@ -972,7 +972,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder addTypeGadgetList(
           int index, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder builderForValue) {
@@ -986,7 +986,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder addAllTypeGadgetList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget> values) {
@@ -1001,7 +1001,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder clearTypeGadgetList() {
         if (typeGadgetListBuilder_ == null) {
@@ -1014,7 +1014,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public Builder removeTypeGadgetList(int index) {
         if (typeGadgetListBuilder_ == null) {
@@ -1027,14 +1027,14 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder getTypeGadgetListBuilder(
           int index) {
         return internalGetTypeGadgetListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadgetOrBuilder getTypeGadgetListOrBuilder(
           int index) {
@@ -1044,7 +1044,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadgetOrBuilder> 
            getTypeGadgetListOrBuilderList() {
@@ -1055,14 +1055,14 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder addTypeGadgetListBuilder() {
         return internalGetTypeGadgetListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.getDefaultInstance());
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder addTypeGadgetListBuilder(
           int index) {
@@ -1070,7 +1070,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.getDefaultInstance());
       }
       /**
-       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 9;</code>
+       * <code>repeated .IceCreatureTypeGadget type_gadget_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder> 
            getTypeGadgetListBuilderList() {
@@ -1147,24 +1147,24 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gadget_id = 10;</code>
+     * <code>uint32 gadget_id = 3;</code>
      * @return The gadgetId.
      */
     int getGadgetId();
 
     /**
-     * <code>uint32 type = 12;</code>
+     * <code>uint32 type = 15;</code>
      * @return The type.
      */
     int getType();
 
     /**
-     * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
      * @return The enum numeric value on the wire for autoReplace.
      */
     int getAutoReplaceValue();
     /**
-     * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
      * @return The autoReplace.
      */
     emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace getAutoReplace();
@@ -1212,10 +1212,10 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.class, emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget.Builder.class);
     }
 
-    public static final int GADGET_ID_FIELD_NUMBER = 10;
+    public static final int GADGET_ID_FIELD_NUMBER = 3;
     private int gadgetId_ = 0;
     /**
-     * <code>uint32 gadget_id = 10;</code>
+     * <code>uint32 gadget_id = 3;</code>
      * @return The gadgetId.
      */
     @java.lang.Override
@@ -1223,10 +1223,10 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
       return gadgetId_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 12;
+    public static final int TYPE_FIELD_NUMBER = 15;
     private int type_ = 0;
     /**
-     * <code>uint32 type = 12;</code>
+     * <code>uint32 type = 15;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -1234,17 +1234,17 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
       return type_;
     }
 
-    public static final int AUTO_REPLACE_FIELD_NUMBER = 7;
+    public static final int AUTO_REPLACE_FIELD_NUMBER = 14;
     private int autoReplace_ = 0;
     /**
-     * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
      * @return The enum numeric value on the wire for autoReplace.
      */
     @java.lang.Override public int getAutoReplaceValue() {
       return autoReplace_;
     }
     /**
-     * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
      * @return The autoReplace.
      */
     @java.lang.Override public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace getAutoReplace() {
@@ -1266,30 +1266,30 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
-        output.writeEnum(7, autoReplace_);
-      }
       if (gadgetId_ != 0) {
-        output.writeUInt32(10, gadgetId_);
+        output.writeUInt32(3, gadgetId_);
+      }
+      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
+        output.writeEnum(14, autoReplace_);
       }
       if (type_ != 0) {
-        output.writeUInt32(12, type_);
+        output.writeUInt32(15, type_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, autoReplace_);
-      }
       if (gadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, gadgetId_);
+          .computeUInt32Size(3, gadgetId_);
+      }
+      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(14, autoReplace_);
       }
       if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, type_);
+          .computeUInt32Size(15, type_);
       }
       return size;
     }
@@ -1560,21 +1560,21 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 56: {
-                autoReplace_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 80: {
+              case 24: {
                 gadgetId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 96: {
+              } // case 24
+              case 112: {
+                autoReplace_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
+              case 120: {
                 type_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1594,7 +1594,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
 
       private int gadgetId_ ;
       /**
-       * <code>uint32 gadget_id = 10;</code>
+       * <code>uint32 gadget_id = 3;</code>
        * @return The gadgetId.
        */
       @java.lang.Override
@@ -1602,7 +1602,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return gadgetId_;
       }
       /**
-       * <code>uint32 gadget_id = 10;</code>
+       * <code>uint32 gadget_id = 3;</code>
        * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
@@ -1614,7 +1614,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 10;</code>
+       * <code>uint32 gadget_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
@@ -1626,7 +1626,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
 
       private int type_ ;
       /**
-       * <code>uint32 type = 12;</code>
+       * <code>uint32 type = 15;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -1634,7 +1634,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return type_;
       }
       /**
-       * <code>uint32 type = 12;</code>
+       * <code>uint32 type = 15;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -1646,7 +1646,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 type = 12;</code>
+       * <code>uint32 type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -1658,14 +1658,14 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
 
       private int autoReplace_ = 0;
       /**
-       * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+       * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
        * @return The enum numeric value on the wire for autoReplace.
        */
       @java.lang.Override public int getAutoReplaceValue() {
         return autoReplace_;
       }
       /**
-       * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+       * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
        * @param value The enum numeric value on the wire for autoReplace to set.
        * @return This builder for chaining.
        */
@@ -1676,7 +1676,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+       * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
        * @return The autoReplace.
        */
       @java.lang.Override
@@ -1685,7 +1685,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return result == null ? emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.UNRECOGNIZED : result;
       }
       /**
-       * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+       * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
        * @param value The autoReplace to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1698,7 +1698,7 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.IceCreatureAutoReplace auto_replace = 7;</code>
+       * <code>.IceCreatureAutoReplace auto_replace = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAutoReplace() {
@@ -1780,10 +1780,10 @@ public final class IceCreatureDataNotifyOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033IceCreatureDataNotify.proto\"j\n\025IceCrea" +
       "tureDataNotify\022\037\n\027unlocked_gadget_id_lis" +
-      "t\030\010 \003(\r\0220\n\020type_gadget_list\030\t \003(\0132\026.IceC" +
+      "t\030\005 \003(\r\0220\n\020type_gadget_list\030\004 \003(\0132\026.IceC" +
       "reatureTypeGadget\"g\n\025IceCreatureTypeGadg" +
-      "et\022\021\n\tgadget_id\030\n \001(\r\022\014\n\004type\030\014 \001(\r\022-\n\014a" +
-      "uto_replace\030\007 \001(\0162\027.IceCreatureAutoRepla" +
+      "et\022\021\n\tgadget_id\030\003 \001(\r\022\014\n\004type\030\017 \001(\r\022-\n\014a" +
+      "uto_replace\030\016 \001(\0162\027.IceCreatureAutoRepla" +
       "ce*\230\001\n\026IceCreatureAutoReplace\022\"\n\036ICE_CRE" +
       "ATURE_AUTO_REPLACE_NONE\020\000\022*\n&ICE_CREATUR" +
       "E_AUTO_REPLACE_AUTO_REPLACE\020\001\022.\n*ICE_CRE" +

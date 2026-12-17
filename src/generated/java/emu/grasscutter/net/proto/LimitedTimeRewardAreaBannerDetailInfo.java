@@ -31,25 +31,25 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getJPMAHMHMAHNList();
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getJPMAHMHMAHN(int index);
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     int getJPMAHMHMAHNCount();
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getJPMAHMHMAHNOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getJPMAHMHMAHNOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
               emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo.class, emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo.Builder.class);
     }
 
-    public static final int JPMAHMHMAHN_FIELD_NUMBER = 5;
+    public static final int JPMAHMHMAHN_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> jPMAHMHMAHN_;
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getJPMAHMHMAHNList() {
       return jPMAHMHMAHN_;
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -116,21 +116,21 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       return jPMAHMHMAHN_;
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     @java.lang.Override
     public int getJPMAHMHMAHNCount() {
       return jPMAHMHMAHN_.size();
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getJPMAHMHMAHN(int index) {
       return jPMAHMHMAHN_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+     * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getJPMAHMHMAHNOrBuilder(
@@ -153,7 +153,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < jPMAHMHMAHN_.size(); i++) {
-        output.writeMessage(5, jPMAHMHMAHN_.get(i));
+        output.writeMessage(12, jPMAHMHMAHN_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 98: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -469,7 +469,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
                   jPMAHMHMAHNBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> jPMAHMHMAHNBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getJPMAHMHMAHNList() {
         if (jPMAHMHMAHNBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public int getJPMAHMHMAHNCount() {
         if (jPMAHMHMAHNBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getJPMAHMHMAHN(int index) {
         if (jPMAHMHMAHNBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder setJPMAHMHMAHN(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -545,7 +545,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder setJPMAHMHMAHN(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder addJPMAHMHMAHN(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (jPMAHMHMAHNBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder addJPMAHMHMAHN(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -588,7 +588,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder addJPMAHMHMAHN(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder addJPMAHMHMAHN(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder addAllJPMAHMHMAHN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -631,7 +631,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder clearJPMAHMHMAHN() {
         if (jPMAHMHMAHNBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public Builder removeJPMAHMHMAHN(int index) {
         if (jPMAHMHMAHNBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getJPMAHMHMAHNBuilder(
           int index) {
         return internalGetJPMAHMHMAHNFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getJPMAHMHMAHNOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getJPMAHMHMAHNOrBuilderList() {
@@ -685,14 +685,14 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addJPMAHMHMAHNBuilder() {
         return internalGetJPMAHMHMAHNFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addJPMAHMHMAHNBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 5;</code>
+       * <code>repeated .Uint32Pair JPMAHMHMAHN = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getJPMAHMHMAHNBuilderList() {
@@ -789,7 +789,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       "\n,_LimitedTimeRewardAreaBannerDetailInfo" +
       ".proto\032\020Uint32Pair.proto\"J\n&_LimitedTime" +
       "RewardAreaBannerDetailInfo\022 \n\013JPMAHMHMAH" +
-      "N\030\005 \003(\0132\013.Uint32PairB\033\n\031emu.grasscutter." +
+      "N\030\014 \003(\0132\013.Uint32PairB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

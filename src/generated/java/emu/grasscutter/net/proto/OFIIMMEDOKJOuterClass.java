@@ -31,12 +31,12 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string PANIBIBDGAI = 8;</code>
+     * <code>string PANIBIBDGAI = 20000;</code>
      * @return The pANIBIBDGAI.
      */
     java.lang.String getPANIBIBDGAI();
     /**
-     * <code>string PANIBIBDGAI = 8;</code>
+     * <code>string PANIBIBDGAI = 20000;</code>
      * @return The bytes for pANIBIBDGAI.
      */
     com.google.protobuf.ByteString
@@ -89,11 +89,11 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.OFIIMMEDOKJOuterClass.OFIIMMEDOKJ.class, emu.grasscutter.net.proto.OFIIMMEDOKJOuterClass.OFIIMMEDOKJ.Builder.class);
     }
 
-    public static final int PANIBIBDGAI_FIELD_NUMBER = 8;
+    public static final int PANIBIBDGAI_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object pANIBIBDGAI_ = "";
     /**
-     * <code>string PANIBIBDGAI = 8;</code>
+     * <code>string PANIBIBDGAI = 20000;</code>
      * @return The pANIBIBDGAI.
      */
     @java.lang.Override
@@ -110,7 +110,7 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string PANIBIBDGAI = 8;</code>
+     * <code>string PANIBIBDGAI = 20000;</code>
      * @return The bytes for pANIBIBDGAI.
      */
     @java.lang.Override
@@ -143,14 +143,14 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pANIBIBDGAI_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, pANIBIBDGAI_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, pANIBIBDGAI_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pANIBIBDGAI_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, pANIBIBDGAI_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, pANIBIBDGAI_);
       }
       return size;
     }
@@ -406,11 +406,11 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 160002: {
                 pANIBIBDGAI_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -430,7 +430,7 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object pANIBIBDGAI_ = "";
       /**
-       * <code>string PANIBIBDGAI = 8;</code>
+       * <code>string PANIBIBDGAI = 20000;</code>
        * @return The pANIBIBDGAI.
        */
       public java.lang.String getPANIBIBDGAI() {
@@ -446,7 +446,7 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PANIBIBDGAI = 8;</code>
+       * <code>string PANIBIBDGAI = 20000;</code>
        * @return The bytes for pANIBIBDGAI.
        */
       public com.google.protobuf.ByteString
@@ -463,7 +463,7 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PANIBIBDGAI = 8;</code>
+       * <code>string PANIBIBDGAI = 20000;</code>
        * @param value The pANIBIBDGAI to set.
        * @return This builder for chaining.
        */
@@ -476,7 +476,7 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PANIBIBDGAI = 8;</code>
+       * <code>string PANIBIBDGAI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPANIBIBDGAI() {
@@ -486,7 +486,7 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PANIBIBDGAI = 8;</code>
+       * <code>string PANIBIBDGAI = 20000;</code>
        * @param value The bytes for pANIBIBDGAI to set.
        * @return This builder for chaining.
        */
@@ -565,9 +565,9 @@ public final class OFIIMMEDOKJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021OFIIMMEDOKJ.proto\"\"\n\013OFIIMMEDOKJ\022\023\n\013PA" +
-      "NIBIBDGAI\030\010 \001(\tB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021OFIIMMEDOKJ.proto\"$\n\013OFIIMMEDOKJ\022\025\n\013PA" +
+      "NIBIBDGAI\030\240\234\001 \001(\tB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

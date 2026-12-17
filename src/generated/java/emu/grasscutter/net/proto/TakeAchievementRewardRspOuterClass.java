@@ -31,48 +31,48 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated uint32 id_list = 6;</code>
+     * <code>repeated uint32 id_list = 2;</code>
      * @return A list containing the idList.
      */
     java.util.List<java.lang.Integer> getIdListList();
     /**
-     * <code>repeated uint32 id_list = 6;</code>
+     * <code>repeated uint32 id_list = 2;</code>
      * @return The count of idList.
      */
     int getIdListCount();
     /**
-     * <code>repeated uint32 id_list = 6;</code>
+     * <code>repeated uint32 id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
     int getIdList(int index);
 
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
@@ -121,10 +121,10 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.TakeAchievementRewardRspOuterClass.TakeAchievementRewardRsp.class, emu.grasscutter.net.proto.TakeAchievementRewardRspOuterClass.TakeAchievementRewardRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -132,12 +132,12 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
       return retcode_;
     }
 
-    public static final int ID_LIST_FIELD_NUMBER = 6;
+    public static final int ID_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList idList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 id_list = 6;</code>
+     * <code>repeated uint32 id_list = 2;</code>
      * @return A list containing the idList.
      */
     @java.lang.Override
@@ -146,14 +146,14 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
       return idList_;
     }
     /**
-     * <code>repeated uint32 id_list = 6;</code>
+     * <code>repeated uint32 id_list = 2;</code>
      * @return The count of idList.
      */
     public int getIdListCount() {
       return idList_.size();
     }
     /**
-     * <code>repeated uint32 id_list = 6;</code>
+     * <code>repeated uint32 id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
@@ -162,18 +162,18 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
     }
     private int idListMemoizedSerializedSize = -1;
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 12;
+    public static final int ITEM_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -181,21 +181,21 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 12;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -218,27 +218,23 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       if (getIdListList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(idListMemoizedSerializedSize);
       }
       for (int i = 0; i < idList_.size(); i++) {
         output.writeUInt32NoTag(idList_.getInt(i));
       }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(12, itemList_.get(i));
+        output.writeMessage(4, itemList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < idList_.size(); i++) {
@@ -262,6 +258,10 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
+      }
       return size;
     }
     @java.lang.Override
@@ -585,17 +585,12 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
                 done = true;
                 break;
               case 16: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 48: {
                 int v = input.readUInt32();
                 ensureIdListIsMutable();
                 idList_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureIdListIsMutable();
@@ -604,8 +599,8 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
-              case 98: {
+              } // case 18
+              case 34: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -617,7 +612,12 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 34
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -637,7 +637,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -645,7 +645,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -657,7 +657,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -675,7 +675,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 id_list = 6;</code>
+       * <code>repeated uint32 id_list = 2;</code>
        * @return A list containing the idList.
        */
       public java.util.List<java.lang.Integer>
@@ -684,14 +684,14 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return idList_;
       }
       /**
-       * <code>repeated uint32 id_list = 6;</code>
+       * <code>repeated uint32 id_list = 2;</code>
        * @return The count of idList.
        */
       public int getIdListCount() {
         return idList_.size();
       }
       /**
-       * <code>repeated uint32 id_list = 6;</code>
+       * <code>repeated uint32 id_list = 2;</code>
        * @param index The index of the element to return.
        * @return The idList at the given index.
        */
@@ -699,7 +699,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return idList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 id_list = 6;</code>
+       * <code>repeated uint32 id_list = 2;</code>
        * @param index The index to set the value at.
        * @param value The idList to set.
        * @return This builder for chaining.
@@ -714,7 +714,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 6;</code>
+       * <code>repeated uint32 id_list = 2;</code>
        * @param value The idList to add.
        * @return This builder for chaining.
        */
@@ -727,7 +727,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 6;</code>
+       * <code>repeated uint32 id_list = 2;</code>
        * @param values The idList to add.
        * @return This builder for chaining.
        */
@@ -741,7 +741,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 6;</code>
+       * <code>repeated uint32 id_list = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIdList() {
@@ -764,7 +764,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -774,7 +774,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -784,7 +784,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -794,7 +794,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -809,7 +809,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -823,7 +823,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -837,7 +837,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -852,7 +852,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -866,7 +866,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -880,7 +880,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -895,7 +895,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -908,7 +908,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -921,14 +921,14 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -938,7 +938,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -949,14 +949,14 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -964,7 +964,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -1052,8 +1052,8 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036TakeAchievementRewardRsp.proto\032\017ItemPa" +
       "ram.proto\"[\n\030TakeAchievementRewardRsp\022\017\n" +
-      "\007retcode\030\002 \001(\005\022\017\n\007id_list\030\006 \003(\r\022\035\n\titem_" +
-      "list\030\014 \003(\0132\n.ItemParamB\033\n\031emu.grasscutte" +
+      "\007retcode\030\014 \001(\005\022\017\n\007id_list\030\002 \003(\r\022\035\n\titem_" +
+      "list\030\004 \003(\0132\n.ItemParamB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ClientLockGameTimeNotify {
-  bool is_lock = 12;
+  bool is_lock = 5;
 }

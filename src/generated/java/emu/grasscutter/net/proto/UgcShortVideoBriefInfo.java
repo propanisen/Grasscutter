@@ -65,83 +65,83 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     int getLKCCHMHJNEF(int index);
 
     /**
-     * <code>string _level_name = 14;</code>
+     * <code>string _level_name = 2;</code>
      * @return The levelName.
      */
     java.lang.String getLevelName();
     /**
-     * <code>string _level_name = 14;</code>
+     * <code>string _level_name = 2;</code>
      * @return The bytes for levelName.
      */
     com.google.protobuf.ByteString
         getLevelNameBytes();
 
     /**
-     * <code>string IONHLOONKFG = 5;</code>
+     * <code>string IONHLOONKFG = 20004;</code>
      * @return The iONHLOONKFG.
      */
     java.lang.String getIONHLOONKFG();
     /**
-     * <code>string IONHLOONKFG = 5;</code>
+     * <code>string IONHLOONKFG = 20004;</code>
      * @return The bytes for iONHLOONKFG.
      */
     com.google.protobuf.ByteString
         getIONHLOONKFGBytes();
 
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @return A list containing the tagList.
      */
     java.util.List<java.lang.Integer> getTagListList();
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @return The count of tagList.
      */
     int getTagListCount();
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @param index The index of the element to return.
      * @return The tagList at the given index.
      */
     int getTagList(int index);
 
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @return A list containing the avatarIdList.
      */
     java.util.List<java.lang.Integer> getAvatarIdListList();
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @return The count of avatarIdList.
      */
     int getAvatarIdListCount();
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The avatarIdList at the given index.
      */
     int getAvatarIdList(int index);
 
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> 
         getAvatarInfoListList();
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo getAvatarInfoList(int index);
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     int getAvatarInfoListCount();
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> 
         getAvatarInfoListOrBuilderList();
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
         int index);
@@ -153,13 +153,13 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     int getVoteNeutralNum();
 
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 9;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool FAAOOIKCIJO = 2;</code>
+     * <code>bool FAAOOIKCIJO = 7;</code>
      * @return The fAAOOIKCIJO.
      */
     boolean getFAAOOIKCIJO();
@@ -285,11 +285,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     }
     private int lKCCHMHJNEFMemoizedSerializedSize = -1;
 
-    public static final int _LEVEL_NAME_FIELD_NUMBER = 14;
+    public static final int _LEVEL_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object LevelName_ = "";
     /**
-     * <code>string _level_name = 14;</code>
+     * <code>string _level_name = 2;</code>
      * @return The levelName.
      */
     @java.lang.Override
@@ -306,7 +306,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string _level_name = 14;</code>
+     * <code>string _level_name = 2;</code>
      * @return The bytes for levelName.
      */
     @java.lang.Override
@@ -324,11 +324,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int IONHLOONKFG_FIELD_NUMBER = 5;
+    public static final int IONHLOONKFG_FIELD_NUMBER = 20004;
     @SuppressWarnings("serial")
     private volatile java.lang.Object iONHLOONKFG_ = "";
     /**
-     * <code>string IONHLOONKFG = 5;</code>
+     * <code>string IONHLOONKFG = 20004;</code>
      * @return The iONHLOONKFG.
      */
     @java.lang.Override
@@ -345,7 +345,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string IONHLOONKFG = 5;</code>
+     * <code>string IONHLOONKFG = 20004;</code>
      * @return The bytes for iONHLOONKFG.
      */
     @java.lang.Override
@@ -363,12 +363,12 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int TAG_LIST_FIELD_NUMBER = 1;
+    public static final int TAG_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList tagList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @return A list containing the tagList.
      */
     @java.lang.Override
@@ -377,14 +377,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return tagList_;
     }
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @return The count of tagList.
      */
     public int getTagListCount() {
       return tagList_.size();
     }
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @param index The index of the element to return.
      * @return The tagList at the given index.
      */
@@ -393,12 +393,12 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     }
     private int tagListMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 3;
+    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList avatarIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @return A list containing the avatarIdList.
      */
     @java.lang.Override
@@ -407,14 +407,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return avatarIdList_;
     }
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @return The count of avatarIdList.
      */
     public int getAvatarIdListCount() {
       return avatarIdList_.size();
     }
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The avatarIdList at the given index.
      */
@@ -423,18 +423,18 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     }
     private int avatarIdListMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 6;
+    public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> avatarInfoList_;
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> getAvatarInfoListList() {
       return avatarInfoList_;
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> 
@@ -442,21 +442,21 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return avatarInfoList_;
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public int getAvatarInfoListCount() {
       return avatarInfoList_.size();
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo getAvatarInfoList(int index) {
       return avatarInfoList_.get(index);
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
@@ -475,10 +475,10 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return VoteNeutralNum_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 4;
+    public static final int LEVEL_ID_FIELD_NUMBER = 9;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 9;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -486,10 +486,10 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return levelId_;
     }
 
-    public static final int FAAOOIKCIJO_FIELD_NUMBER = 2;
+    public static final int FAAOOIKCIJO_FIELD_NUMBER = 7;
     private boolean fAAOOIKCIJO_ = false;
     /**
-     * <code>bool FAAOOIKCIJO = 2;</code>
+     * <code>bool FAAOOIKCIJO = 7;</code>
      * @return The fAAOOIKCIJO.
      */
     @java.lang.Override
@@ -534,34 +534,31 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getTagListList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(tagListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < tagList_.size(); i++) {
-        output.writeUInt32NoTag(tagList_.getInt(i));
-      }
-      if (fAAOOIKCIJO_ != false) {
-        output.writeBool(2, fAAOOIKCIJO_);
-      }
       if (getAvatarIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(avatarIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarIdList_.size(); i++) {
         output.writeUInt32NoTag(avatarIdList_.getInt(i));
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, LevelName_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 5, iONHLOONKFG_);
+      if (fAAOOIKCIJO_ != false) {
+        output.writeBool(7, fAAOOIKCIJO_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(9, levelId_);
+      }
+      if (getTagListList().size() > 0) {
+        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(tagListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < tagList_.size(); i++) {
+        output.writeUInt32NoTag(tagList_.getInt(i));
       }
       for (int i = 0; i < avatarInfoList_.size(); i++) {
-        output.writeMessage(6, avatarInfoList_.get(i));
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 14, LevelName_);
+        output.writeMessage(11, avatarInfoList_.get(i));
       }
       if (getKOKGKGKFDEIList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -580,6 +577,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       if (VoteNeutralNum_ != 0) {
         output.writeUInt32(20003, VoteNeutralNum_);
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20004, iONHLOONKFG_);
+      }
       if (VotePositiveNum_ != 0) {
         output.writeUInt32(20005, VotePositiveNum_);
       }
@@ -590,24 +590,6 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < tagList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(tagList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getTagListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        tagListMemoizedSerializedSize = dataSize;
-      }
-      if (fAAOOIKCIJO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, fAAOOIKCIJO_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < avatarIdList_.size(); i++) {
@@ -622,12 +604,30 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
         avatarIdListMemoizedSerializedSize = dataSize;
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, LevelName_);
+      }
+      if (fAAOOIKCIJO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, fAAOOIKCIJO_);
+      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
+          .computeUInt32Size(9, levelId_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, iONHLOONKFG_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < tagList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(tagList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getTagListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        tagListMemoizedSerializedSize = dataSize;
       }
 
           {
@@ -638,9 +638,6 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
             }
             size += 1 * count;
           }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, LevelName_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < kOKGKGKFDEI_.size(); i++) {
@@ -672,6 +669,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       if (VoteNeutralNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20003, VoteNeutralNum_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20004, iONHLOONKFG_);
       }
       if (VotePositiveNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1142,32 +1142,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 int v = input.readUInt32();
-                ensureTagListIsMutable();
-                tagList_.addInt(v);
-                break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureTagListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  tagList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 16: {
-                fAAOOIKCIJO_ = input.readBool();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 16
-              case 24: {
-                int v = input.readUInt32();
                 ensureAvatarIdListIsMutable();
                 avatarIdList_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarIdListIsMutable();
@@ -1176,18 +1155,39 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
-              case 32: {
+              } // case 10
+              case 18: {
+                LevelName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 18
+              case 56: {
+                fAAOOIKCIJO_ = input.readBool();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 56
+              case 72: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 32
-              case 42: {
-                iONHLOONKFG_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+              } // case 72
+              case 80: {
+                int v = input.readUInt32();
+                ensureTagListIsMutable();
+                tagList_.addInt(v);
                 break;
-              } // case 42
-              case 50: {
+              } // case 80
+              case 82: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureTagListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  tagList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 82
+              case 90: {
                 emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.parser(),
@@ -1199,12 +1199,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                   avatarInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 114: {
-                LevelName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 114
+              } // case 90
               case 160000: {
                 int v = input.readUInt32();
                 ensureKOKGKGKFDEIIsMutable();
@@ -1242,6 +1237,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000080;
                 break;
               } // case 160024
+              case 160034: {
+                iONHLOONKFG_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160034
               case 160040: {
                 VotePositiveNum_ = input.readUInt32();
                 bitField0_ |= 0x00000400;
@@ -1439,7 +1439,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       private java.lang.Object LevelName_ = "";
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @return The levelName.
        */
       public java.lang.String getLevelName() {
@@ -1455,7 +1455,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @return The bytes for levelName.
        */
       public com.google.protobuf.ByteString
@@ -1472,7 +1472,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @param value The levelName to set.
        * @return This builder for chaining.
        */
@@ -1485,7 +1485,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelName() {
@@ -1495,7 +1495,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @param value The bytes for levelName to set.
        * @return This builder for chaining.
        */
@@ -1511,7 +1511,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       private java.lang.Object iONHLOONKFG_ = "";
       /**
-       * <code>string IONHLOONKFG = 5;</code>
+       * <code>string IONHLOONKFG = 20004;</code>
        * @return The iONHLOONKFG.
        */
       public java.lang.String getIONHLOONKFG() {
@@ -1527,7 +1527,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string IONHLOONKFG = 5;</code>
+       * <code>string IONHLOONKFG = 20004;</code>
        * @return The bytes for iONHLOONKFG.
        */
       public com.google.protobuf.ByteString
@@ -1544,7 +1544,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string IONHLOONKFG = 5;</code>
+       * <code>string IONHLOONKFG = 20004;</code>
        * @param value The iONHLOONKFG to set.
        * @return This builder for chaining.
        */
@@ -1557,7 +1557,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string IONHLOONKFG = 5;</code>
+       * <code>string IONHLOONKFG = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIONHLOONKFG() {
@@ -1567,7 +1567,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string IONHLOONKFG = 5;</code>
+       * <code>string IONHLOONKFG = 20004;</code>
        * @param value The bytes for iONHLOONKFG to set.
        * @return This builder for chaining.
        */
@@ -1589,7 +1589,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000010;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @return A list containing the tagList.
        */
       public java.util.List<java.lang.Integer>
@@ -1598,14 +1598,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return tagList_;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @return The count of tagList.
        */
       public int getTagListCount() {
         return tagList_.size();
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param index The index of the element to return.
        * @return The tagList at the given index.
        */
@@ -1613,7 +1613,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return tagList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The tagList to set.
        * @return This builder for chaining.
@@ -1628,7 +1628,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param value The tagList to add.
        * @return This builder for chaining.
        */
@@ -1641,7 +1641,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param values The tagList to add.
        * @return This builder for chaining.
        */
@@ -1655,7 +1655,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
@@ -1673,7 +1673,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000020;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @return A list containing the avatarIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1682,14 +1682,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return avatarIdList_;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @return The count of avatarIdList.
        */
       public int getAvatarIdListCount() {
         return avatarIdList_.size();
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The avatarIdList at the given index.
        */
@@ -1697,7 +1697,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return avatarIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The avatarIdList to set.
        * @return This builder for chaining.
@@ -1712,7 +1712,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @param value The avatarIdList to add.
        * @return This builder for chaining.
        */
@@ -1725,7 +1725,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @param values The avatarIdList to add.
        * @return This builder for chaining.
        */
@@ -1739,7 +1739,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarIdList() {
@@ -1762,7 +1762,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> avatarInfoListBuilder_;
 
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> getAvatarInfoListList() {
         if (avatarInfoListBuilder_ == null) {
@@ -1772,7 +1772,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public int getAvatarInfoListCount() {
         if (avatarInfoListBuilder_ == null) {
@@ -1782,7 +1782,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo getAvatarInfoList(int index) {
         if (avatarInfoListBuilder_ == null) {
@@ -1792,7 +1792,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder setAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo value) {
@@ -1807,7 +1807,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder setAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder builderForValue) {
@@ -1821,7 +1821,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo value) {
         if (avatarInfoListBuilder_ == null) {
@@ -1835,7 +1835,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo value) {
@@ -1850,7 +1850,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(
           emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder builderForValue) {
@@ -1864,7 +1864,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder builderForValue) {
@@ -1878,7 +1878,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> values) {
@@ -1893,7 +1893,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
@@ -1906,7 +1906,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder removeAvatarInfoList(int index) {
         if (avatarInfoListBuilder_ == null) {
@@ -1919,14 +1919,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder getAvatarInfoListBuilder(
           int index) {
         return internalGetAvatarInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
           int index) {
@@ -1936,7 +1936,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> 
            getAvatarInfoListOrBuilderList() {
@@ -1947,14 +1947,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder addAvatarInfoListBuilder() {
         return internalGetAvatarInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder addAvatarInfoListBuilder(
           int index) {
@@ -1962,7 +1962,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder> 
            getAvatarInfoListBuilderList() {
@@ -2017,7 +2017,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 9;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -2025,7 +2025,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 9;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -2037,7 +2037,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -2049,7 +2049,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       private boolean fAAOOIKCIJO_ ;
       /**
-       * <code>bool FAAOOIKCIJO = 2;</code>
+       * <code>bool FAAOOIKCIJO = 7;</code>
        * @return The fAAOOIKCIJO.
        */
       @java.lang.Override
@@ -2057,7 +2057,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return fAAOOIKCIJO_;
       }
       /**
-       * <code>bool FAAOOIKCIJO = 2;</code>
+       * <code>bool FAAOOIKCIJO = 7;</code>
        * @param value The fAAOOIKCIJO to set.
        * @return This builder for chaining.
        */
@@ -2069,7 +2069,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool FAAOOIKCIJO = 2;</code>
+       * <code>bool FAAOOIKCIJO = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearFAAOOIKCIJO() {
@@ -2209,16 +2209,17 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_UgcShortVideoBriefInfo.proto\032\036_UgcSho" +
-      "rtVideoAvatarInfo.proto\"\320\002\n\027_UgcShortVid" +
+      "rtVideoAvatarInfo.proto\"\322\002\n\027_UgcShortVid" +
       "eoBriefInfo\022\025\n\013KOKGKGKFDEI\030\240\234\001 \003(\r\022\025\n\013LK" +
-      "CCHMHJNEF\030\241\234\001 \003(\r\022\023\n\013_level_name\030\016 \001(\t\022\023" +
-      "\n\013IONHLOONKFG\030\005 \001(\t\022\020\n\010tag_list\030\001 \003(\r\022\026\n" +
-      "\016avatar_id_list\030\003 \003(\r\0223\n\020avatar_info_lis" +
-      "t\030\006 \003(\0132\031._UgcShortVideoAvatarInfo\022\033\n\021_v" +
-      "ote_neutral_num\030\243\234\001 \001(\r\022\020\n\010level_id\030\004 \001(" +
-      "\r\022\023\n\013FAAOOIKCIJO\030\002 \001(\010\022\034\n\022_vote_positive" +
-      "_num\030\245\234\001 \001(\r\022\034\n\022_vote_negative_num\030\246\234\001 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "CCHMHJNEF\030\241\234\001 \003(\r\022\023\n\013_level_name\030\002 \001(\t\022\025" +
+      "\n\013IONHLOONKFG\030\244\234\001 \001(\t\022\020\n\010tag_list\030\n \003(\r\022" +
+      "\026\n\016avatar_id_list\030\001 \003(\r\0223\n\020avatar_info_l" +
+      "ist\030\013 \003(\0132\031._UgcShortVideoAvatarInfo\022\033\n\021" +
+      "_vote_neutral_num\030\243\234\001 \001(\r\022\020\n\010level_id\030\t " +
+      "\001(\r\022\023\n\013FAAOOIKCIJO\030\007 \001(\010\022\034\n\022_vote_positi" +
+      "ve_num\030\245\234\001 \001(\r\022\034\n\022_vote_negative_num\030\246\234\001" +
+      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

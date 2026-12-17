@@ -31,18 +31,18 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
      * @return The enum numeric value on the wire for kKFBGJGDAJI.
      */
     int getKKFBGJGDAJIValue();
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
      * @return The kKFBGJGDAJI.
      */
     emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK getKKFBGJGDAJI();
 
     /**
-     * <code>uint32 COHNFJIALLJ = 2;</code>
+     * <code>uint32 COHNFJIALLJ = 20001;</code>
      * @return The cOHNFJIALLJ.
      */
     int getCOHNFJIALLJ();
@@ -90,17 +90,17 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.class, emu.grasscutter.net.proto.JMBPOAGEPCLOuterClass.JMBPOAGEPCL.Builder.class);
     }
 
-    public static final int KKFBGJGDAJI_FIELD_NUMBER = 1;
+    public static final int KKFBGJGDAJI_FIELD_NUMBER = 20000;
     private int kKFBGJGDAJI_ = 0;
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
      * @return The enum numeric value on the wire for kKFBGJGDAJI.
      */
     @java.lang.Override public int getKKFBGJGDAJIValue() {
       return kKFBGJGDAJI_;
     }
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
      * @return The kKFBGJGDAJI.
      */
     @java.lang.Override public emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK getKKFBGJGDAJI() {
@@ -108,10 +108,10 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.UNRECOGNIZED : result;
     }
 
-    public static final int COHNFJIALLJ_FIELD_NUMBER = 2;
+    public static final int COHNFJIALLJ_FIELD_NUMBER = 20001;
     private int cOHNFJIALLJ_ = 0;
     /**
-     * <code>uint32 COHNFJIALLJ = 2;</code>
+     * <code>uint32 COHNFJIALLJ = 20001;</code>
      * @return The cOHNFJIALLJ.
      */
     @java.lang.Override
@@ -134,10 +134,10 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
-        output.writeEnum(1, kKFBGJGDAJI_);
+        output.writeEnum(20000, kKFBGJGDAJI_);
       }
       if (cOHNFJIALLJ_ != 0) {
-        output.writeUInt32(2, cOHNFJIALLJ_);
+        output.writeUInt32(20001, cOHNFJIALLJ_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -145,11 +145,11 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, kKFBGJGDAJI_);
+          .computeEnumSize(20000, kKFBGJGDAJI_);
       }
       if (cOHNFJIALLJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, cOHNFJIALLJ_);
+          .computeUInt32Size(20001, cOHNFJIALLJ_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 kKFBGJGDAJI_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
+              } // case 160000
+              case 160008: {
                 cOHNFJIALLJ_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -438,14 +438,14 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kKFBGJGDAJI_ = 0;
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
        * @return The enum numeric value on the wire for kKFBGJGDAJI.
        */
       @java.lang.Override public int getKKFBGJGDAJIValue() {
         return kKFBGJGDAJI_;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
        * @param value The enum numeric value on the wire for kKFBGJGDAJI to set.
        * @return This builder for chaining.
        */
@@ -456,7 +456,7 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
        * @return The kKFBGJGDAJI.
        */
       @java.lang.Override
@@ -465,7 +465,7 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.UNRECOGNIZED : result;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
        * @param value The kKFBGJGDAJI to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -478,7 +478,7 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKKFBGJGDAJI() {
@@ -490,7 +490,7 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cOHNFJIALLJ_ ;
       /**
-       * <code>uint32 COHNFJIALLJ = 2;</code>
+       * <code>uint32 COHNFJIALLJ = 20001;</code>
        * @return The cOHNFJIALLJ.
        */
       @java.lang.Override
@@ -498,7 +498,7 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
         return cOHNFJIALLJ_;
       }
       /**
-       * <code>uint32 COHNFJIALLJ = 2;</code>
+       * <code>uint32 COHNFJIALLJ = 20001;</code>
        * @param value The cOHNFJIALLJ to set.
        * @return This builder for chaining.
        */
@@ -510,7 +510,7 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 COHNFJIALLJ = 2;</code>
+       * <code>uint32 COHNFJIALLJ = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCOHNFJIALLJ() {
@@ -585,10 +585,10 @@ public final class JMBPOAGEPCLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021JMBPOAGEPCL.proto\032\021DEGDFAOEICK.proto\"E" +
-      "\n\013JMBPOAGEPCL\022!\n\013KKFBGJGDAJI\030\001 \001(\0162\014.DEG" +
-      "DFAOEICK\022\023\n\013COHNFJIALLJ\030\002 \001(\rB\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\021JMBPOAGEPCL.proto\032\021DEGDFAOEICK.proto\"I" +
+      "\n\013JMBPOAGEPCL\022#\n\013KKFBGJGDAJI\030\240\234\001 \001(\0162\014.D" +
+      "EGDFAOEICK\022\025\n\013COHNFJIALLJ\030\241\234\001 \001(\rB\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

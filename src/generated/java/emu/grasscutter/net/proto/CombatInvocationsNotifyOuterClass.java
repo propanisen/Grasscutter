@@ -31,31 +31,31 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> 
         getInvokeListList();
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry getInvokeList(int index);
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     int getInvokeListCount();
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntryOrBuilder> 
         getInvokeListOrBuilderList();
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntryOrBuilder getInvokeListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 client_sequence_id = 4;</code>
+     * <code>uint32 client_sequence_id = 10;</code>
      * @return The clientSequenceId.
      */
     int getClientSequenceId();
@@ -103,18 +103,18 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.CombatInvocationsNotifyOuterClass.CombatInvocationsNotify.class, emu.grasscutter.net.proto.CombatInvocationsNotifyOuterClass.CombatInvocationsNotify.Builder.class);
     }
 
-    public static final int INVOKE_LIST_FIELD_NUMBER = 14;
+    public static final int INVOKE_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> invokeList_;
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> getInvokeListList() {
       return invokeList_;
     }
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntryOrBuilder> 
@@ -122,21 +122,21 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
       return invokeList_;
     }
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     @java.lang.Override
     public int getInvokeListCount() {
       return invokeList_.size();
     }
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry getInvokeList(int index) {
       return invokeList_.get(index);
     }
     /**
-     * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+     * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntryOrBuilder getInvokeListOrBuilder(
@@ -144,10 +144,10 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
       return invokeList_.get(index);
     }
 
-    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 4;
+    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 10;
     private int clientSequenceId_ = 0;
     /**
-     * <code>uint32 client_sequence_id = 4;</code>
+     * <code>uint32 client_sequence_id = 10;</code>
      * @return The clientSequenceId.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (clientSequenceId_ != 0) {
-        output.writeUInt32(4, clientSequenceId_);
+        output.writeUInt32(10, clientSequenceId_);
       }
       for (int i = 0; i < invokeList_.size(); i++) {
-        output.writeMessage(14, invokeList_.get(i));
+        output.writeMessage(11, invokeList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +181,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
       int size = 0;
       if (clientSequenceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, clientSequenceId_);
+          .computeUInt32Size(10, clientSequenceId_);
       }
 
           {
@@ -492,12 +492,12 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 80: {
                 clientSequenceId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 114: {
+              } // case 80
+              case 90: {
                 emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry m =
                     input.readMessage(
                         emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.parser(),
@@ -509,7 +509,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
                   invokeListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntryOrBuilder> invokeListBuilder_;
 
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> getInvokeListList() {
         if (invokeListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public int getInvokeListCount() {
         if (invokeListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry getInvokeList(int index) {
         if (invokeListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder setInvokeList(
           int index, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry value) {
@@ -585,7 +585,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder setInvokeList(
           int index, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder addInvokeList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry value) {
         if (invokeListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder addInvokeList(
           int index, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry value) {
@@ -628,7 +628,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder addInvokeList(
           emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder addInvokeList(
           int index, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder addAllInvokeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> values) {
@@ -671,7 +671,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder clearInvokeList() {
         if (invokeListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public Builder removeInvokeList(int index) {
         if (invokeListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder getInvokeListBuilder(
           int index) {
         return internalGetInvokeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntryOrBuilder getInvokeListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntryOrBuilder> 
            getInvokeListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder addInvokeListBuilder() {
         return internalGetInvokeListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder addInvokeListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .CombatInvokeEntry invoke_list = 14;</code>
+       * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.Builder> 
            getInvokeListBuilderList() {
@@ -763,7 +763,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
 
       private int clientSequenceId_ ;
       /**
-       * <code>uint32 client_sequence_id = 4;</code>
+       * <code>uint32 client_sequence_id = 10;</code>
        * @return The clientSequenceId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return clientSequenceId_;
       }
       /**
-       * <code>uint32 client_sequence_id = 4;</code>
+       * <code>uint32 client_sequence_id = 10;</code>
        * @param value The clientSequenceId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 client_sequence_id = 4;</code>
+       * <code>uint32 client_sequence_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientSequenceId() {
@@ -860,8 +860,8 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035CombatInvocationsNotify.proto\032\027CombatI" +
       "nvokeEntry.proto\"^\n\027CombatInvocationsNot" +
-      "ify\022\'\n\013invoke_list\030\016 \003(\0132\022.CombatInvokeE" +
-      "ntry\022\032\n\022client_sequence_id\030\004 \001(\rB\033\n\031emu." +
+      "ify\022\'\n\013invoke_list\030\013 \003(\0132\022.CombatInvokeE" +
+      "ntry\022\032\n\022client_sequence_id\030\n \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

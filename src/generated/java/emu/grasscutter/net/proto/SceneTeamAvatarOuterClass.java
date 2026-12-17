@@ -31,193 +31,193 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
      * @return Whether the avatarAbilityInfo field is set.
      */
     boolean hasAvatarAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
      * @return The avatarAbilityInfo.
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAvatarAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAvatarAbilityInfoOrBuilder();
 
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> 
         getTpsWeaponListList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index);
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     int getTpsWeaponListCount();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
         getTpsWeaponListOrBuilderList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
         int index);
 
     /**
-     * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+     * <code>.SceneEntityInfo scene_entity_info = 5;</code>
      * @return Whether the sceneEntityInfo field is set.
      */
     boolean hasSceneEntityInfo();
     /**
-     * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+     * <code>.SceneEntityInfo scene_entity_info = 5;</code>
      * @return The sceneEntityInfo.
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getSceneEntityInfo();
     /**
-     * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+     * <code>.SceneEntityInfo scene_entity_info = 5;</code>
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getSceneEntityInfoOrBuilder();
 
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
      * @return Whether the weaponAbilityInfo field is set.
      */
     boolean hasWeaponAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
      * @return The weaponAbilityInfo.
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getWeaponAbilityInfo();
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getWeaponAbilityInfoOrBuilder();
 
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> 
         getServerBuffListList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index);
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     int getServerBuffListCount();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
         getServerBuffListOrBuilderList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
         int index);
 
     /**
-     * <code>.AbilityControlBlock ability_control_block = 4;</code>
+     * <code>.AbilityControlBlock ability_control_block = 3;</code>
      * @return Whether the abilityControlBlock field is set.
      */
     boolean hasAbilityControlBlock();
     /**
-     * <code>.AbilityControlBlock ability_control_block = 4;</code>
+     * <code>.AbilityControlBlock ability_control_block = 3;</code>
      * @return The abilityControlBlock.
      */
     emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock getAbilityControlBlock();
     /**
-     * <code>.AbilityControlBlock ability_control_block = 4;</code>
+     * <code>.AbilityControlBlock ability_control_block = 3;</code>
      */
     emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder();
 
     /**
-     * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+     * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
      * @return Whether the sceneAvatarInfo field is set.
      */
     boolean hasSceneAvatarInfo();
     /**
-     * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+     * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
      * @return The sceneAvatarInfo.
      */
     emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo getSceneAvatarInfo();
     /**
-     * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+     * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
      */
     emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfoOrBuilder getSceneAvatarInfoOrBuilder();
 
     /**
-     * <code>.AvatarInfo avatar_info = 14;</code>
+     * <code>.AvatarInfo avatar_info = 4;</code>
      * @return Whether the avatarInfo field is set.
      */
     boolean hasAvatarInfo();
     /**
-     * <code>.AvatarInfo avatar_info = 14;</code>
+     * <code>.AvatarInfo avatar_info = 4;</code>
      * @return The avatarInfo.
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getAvatarInfo();
     /**
-     * <code>.AvatarInfo avatar_info = 14;</code>
+     * <code>.AvatarInfo avatar_info = 4;</code>
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarInfoOrBuilder();
 
     /**
-     * <code>uint32 player_uid = 3;</code>
+     * <code>uint32 player_uid = 8;</code>
      * @return The playerUid.
      */
     int getPlayerUid();
 
     /**
-     * <code>bool is_on_scene = 549;</code>
+     * <code>bool is_on_scene = 1022;</code>
      * @return The isOnScene.
      */
     boolean getIsOnScene();
 
     /**
-     * <code>bool is_reconnect = 2;</code>
+     * <code>bool is_reconnect = 14;</code>
      * @return The isReconnect.
      */
     boolean getIsReconnect();
 
     /**
-     * <code>bool is_player_cur_avatar = 15;</code>
+     * <code>bool is_player_cur_avatar = 2;</code>
      * @return The isPlayerCurAvatar.
      */
     boolean getIsPlayerCurAvatar();
 
     /**
-     * <code>uint32 weapon_entity_id = 5;</code>
+     * <code>uint32 weapon_entity_id = 9;</code>
      * @return The weaponEntityId.
      */
     int getWeaponEntityId();
 
     /**
-     * <code>uint32 entity_id = 9;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint64 avatar_guid = 11;</code>
+     * <code>uint64 avatar_guid = 13;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint64 weapon_guid = 7;</code>
+     * <code>uint64 weapon_guid = 10;</code>
      * @return The weaponGuid.
      */
     long getWeaponGuid();
@@ -267,10 +267,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
     }
 
     private int bitField0_;
-    public static final int AVATAR_ABILITY_INFO_FIELD_NUMBER = 6;
+    public static final int AVATAR_ABILITY_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo avatarAbilityInfo_;
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
      * @return Whether the avatarAbilityInfo field is set.
      */
     @java.lang.Override
@@ -278,7 +278,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
      * @return The avatarAbilityInfo.
      */
     @java.lang.Override
@@ -286,25 +286,25 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return avatarAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : avatarAbilityInfo_;
     }
     /**
-     * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+     * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAvatarAbilityInfoOrBuilder() {
       return avatarAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : avatarAbilityInfo_;
     }
 
-    public static final int TPS_WEAPON_LIST_FIELD_NUMBER = 645;
+    public static final int TPS_WEAPON_LIST_FIELD_NUMBER = 1758;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> tpsWeaponList_;
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
       return tpsWeaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
@@ -312,21 +312,21 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return tpsWeaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     @java.lang.Override
     public int getTpsWeaponListCount() {
       return tpsWeaponList_.size();
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
       return tpsWeaponList_.get(index);
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
@@ -334,10 +334,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return tpsWeaponList_.get(index);
     }
 
-    public static final int SCENE_ENTITY_INFO_FIELD_NUMBER = 12;
+    public static final int SCENE_ENTITY_INFO_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo sceneEntityInfo_;
     /**
-     * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+     * <code>.SceneEntityInfo scene_entity_info = 5;</code>
      * @return Whether the sceneEntityInfo field is set.
      */
     @java.lang.Override
@@ -345,7 +345,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+     * <code>.SceneEntityInfo scene_entity_info = 5;</code>
      * @return The sceneEntityInfo.
      */
     @java.lang.Override
@@ -353,17 +353,17 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return sceneEntityInfo_ == null ? emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.getDefaultInstance() : sceneEntityInfo_;
     }
     /**
-     * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+     * <code>.SceneEntityInfo scene_entity_info = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getSceneEntityInfoOrBuilder() {
       return sceneEntityInfo_ == null ? emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.getDefaultInstance() : sceneEntityInfo_;
     }
 
-    public static final int WEAPON_ABILITY_INFO_FIELD_NUMBER = 8;
+    public static final int WEAPON_ABILITY_INFO_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo weaponAbilityInfo_;
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
      * @return Whether the weaponAbilityInfo field is set.
      */
     @java.lang.Override
@@ -371,7 +371,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
      * @return The weaponAbilityInfo.
      */
     @java.lang.Override
@@ -379,25 +379,25 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return weaponAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : weaponAbilityInfo_;
     }
     /**
-     * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+     * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getWeaponAbilityInfoOrBuilder() {
       return weaponAbilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : weaponAbilityInfo_;
     }
 
-    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 13;
+    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_;
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
@@ -405,21 +405,21 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     @java.lang.Override
     public int getServerBuffListCount() {
       return serverBuffList_.size();
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
       return serverBuffList_.get(index);
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 13;</code>
+     * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
@@ -427,10 +427,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return serverBuffList_.get(index);
     }
 
-    public static final int ABILITY_CONTROL_BLOCK_FIELD_NUMBER = 4;
+    public static final int ABILITY_CONTROL_BLOCK_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock abilityControlBlock_;
     /**
-     * <code>.AbilityControlBlock ability_control_block = 4;</code>
+     * <code>.AbilityControlBlock ability_control_block = 3;</code>
      * @return Whether the abilityControlBlock field is set.
      */
     @java.lang.Override
@@ -438,7 +438,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.AbilityControlBlock ability_control_block = 4;</code>
+     * <code>.AbilityControlBlock ability_control_block = 3;</code>
      * @return The abilityControlBlock.
      */
     @java.lang.Override
@@ -446,17 +446,17 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return abilityControlBlock_ == null ? emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.getDefaultInstance() : abilityControlBlock_;
     }
     /**
-     * <code>.AbilityControlBlock ability_control_block = 4;</code>
+     * <code>.AbilityControlBlock ability_control_block = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder() {
       return abilityControlBlock_ == null ? emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.getDefaultInstance() : abilityControlBlock_;
     }
 
-    public static final int SCENE_AVATAR_INFO_FIELD_NUMBER = 1;
+    public static final int SCENE_AVATAR_INFO_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo sceneAvatarInfo_;
     /**
-     * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+     * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
      * @return Whether the sceneAvatarInfo field is set.
      */
     @java.lang.Override
@@ -464,7 +464,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000010) != 0);
     }
     /**
-     * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+     * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
      * @return The sceneAvatarInfo.
      */
     @java.lang.Override
@@ -472,17 +472,17 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return sceneAvatarInfo_ == null ? emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo.getDefaultInstance() : sceneAvatarInfo_;
     }
     /**
-     * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+     * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfoOrBuilder getSceneAvatarInfoOrBuilder() {
       return sceneAvatarInfo_ == null ? emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo.getDefaultInstance() : sceneAvatarInfo_;
     }
 
-    public static final int AVATAR_INFO_FIELD_NUMBER = 14;
+    public static final int AVATAR_INFO_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo avatarInfo_;
     /**
-     * <code>.AvatarInfo avatar_info = 14;</code>
+     * <code>.AvatarInfo avatar_info = 4;</code>
      * @return Whether the avatarInfo field is set.
      */
     @java.lang.Override
@@ -490,7 +490,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000020) != 0);
     }
     /**
-     * <code>.AvatarInfo avatar_info = 14;</code>
+     * <code>.AvatarInfo avatar_info = 4;</code>
      * @return The avatarInfo.
      */
     @java.lang.Override
@@ -498,17 +498,17 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return avatarInfo_ == null ? emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance() : avatarInfo_;
     }
     /**
-     * <code>.AvatarInfo avatar_info = 14;</code>
+     * <code>.AvatarInfo avatar_info = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarInfoOrBuilder() {
       return avatarInfo_ == null ? emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance() : avatarInfo_;
     }
 
-    public static final int PLAYER_UID_FIELD_NUMBER = 3;
+    public static final int PLAYER_UID_FIELD_NUMBER = 8;
     private int playerUid_ = 0;
     /**
-     * <code>uint32 player_uid = 3;</code>
+     * <code>uint32 player_uid = 8;</code>
      * @return The playerUid.
      */
     @java.lang.Override
@@ -516,10 +516,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return playerUid_;
     }
 
-    public static final int IS_ON_SCENE_FIELD_NUMBER = 549;
+    public static final int IS_ON_SCENE_FIELD_NUMBER = 1022;
     private boolean isOnScene_ = false;
     /**
-     * <code>bool is_on_scene = 549;</code>
+     * <code>bool is_on_scene = 1022;</code>
      * @return The isOnScene.
      */
     @java.lang.Override
@@ -527,10 +527,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return isOnScene_;
     }
 
-    public static final int IS_RECONNECT_FIELD_NUMBER = 2;
+    public static final int IS_RECONNECT_FIELD_NUMBER = 14;
     private boolean isReconnect_ = false;
     /**
-     * <code>bool is_reconnect = 2;</code>
+     * <code>bool is_reconnect = 14;</code>
      * @return The isReconnect.
      */
     @java.lang.Override
@@ -538,10 +538,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return isReconnect_;
     }
 
-    public static final int IS_PLAYER_CUR_AVATAR_FIELD_NUMBER = 15;
+    public static final int IS_PLAYER_CUR_AVATAR_FIELD_NUMBER = 2;
     private boolean isPlayerCurAvatar_ = false;
     /**
-     * <code>bool is_player_cur_avatar = 15;</code>
+     * <code>bool is_player_cur_avatar = 2;</code>
      * @return The isPlayerCurAvatar.
      */
     @java.lang.Override
@@ -549,10 +549,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return isPlayerCurAvatar_;
     }
 
-    public static final int WEAPON_ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int WEAPON_ENTITY_ID_FIELD_NUMBER = 9;
     private int weaponEntityId_ = 0;
     /**
-     * <code>uint32 weapon_entity_id = 5;</code>
+     * <code>uint32 weapon_entity_id = 9;</code>
      * @return The weaponEntityId.
      */
     @java.lang.Override
@@ -560,10 +560,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return weaponEntityId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 9;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 9;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -571,10 +571,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return entityId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 10;
+    public static final int SCENE_ID_FIELD_NUMBER = 6;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -582,10 +582,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return sceneId_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 11;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 11;</code>
+     * <code>uint64 avatar_guid = 13;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -593,10 +593,10 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       return avatarGuid_;
     }
 
-    public static final int WEAPON_GUID_FIELD_NUMBER = 7;
+    public static final int WEAPON_GUID_FIELD_NUMBER = 10;
     private long weaponGuid_ = 0L;
     /**
-     * <code>uint64 weapon_guid = 7;</code>
+     * <code>uint64 weapon_guid = 10;</code>
      * @return The weaponGuid.
      */
     @java.lang.Override
@@ -618,108 +618,116 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000010) != 0)) {
-        output.writeMessage(1, getSceneAvatarInfo());
-      }
-      if (isReconnect_ != false) {
-        output.writeBool(2, isReconnect_);
-      }
-      if (playerUid_ != 0) {
-        output.writeUInt32(3, playerUid_);
-      }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(4, getAbilityControlBlock());
-      }
-      if (weaponEntityId_ != 0) {
-        output.writeUInt32(5, weaponEntityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getAvatarAbilityInfo());
-      }
-      if (weaponGuid_ != 0L) {
-        output.writeUInt64(7, weaponGuid_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(8, getWeaponAbilityInfo());
-      }
       if (entityId_ != 0) {
-        output.writeUInt32(9, entityId_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(10, sceneId_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(11, avatarGuid_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(12, getSceneEntityInfo());
-      }
-      for (int i = 0; i < serverBuffList_.size(); i++) {
-        output.writeMessage(13, serverBuffList_.get(i));
-      }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(14, getAvatarInfo());
+        output.writeUInt32(1, entityId_);
       }
       if (isPlayerCurAvatar_ != false) {
-        output.writeBool(15, isPlayerCurAvatar_);
+        output.writeBool(2, isPlayerCurAvatar_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(3, getAbilityControlBlock());
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(4, getAvatarInfo());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(5, getSceneEntityInfo());
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(6, sceneId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(7, getAvatarAbilityInfo());
+      }
+      if (playerUid_ != 0) {
+        output.writeUInt32(8, playerUid_);
+      }
+      if (weaponEntityId_ != 0) {
+        output.writeUInt32(9, weaponEntityId_);
+      }
+      if (weaponGuid_ != 0L) {
+        output.writeUInt64(10, weaponGuid_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeMessage(11, getSceneAvatarInfo());
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(12, getWeaponAbilityInfo());
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(13, avatarGuid_);
+      }
+      if (isReconnect_ != false) {
+        output.writeBool(14, isReconnect_);
+      }
+      for (int i = 0; i < serverBuffList_.size(); i++) {
+        output.writeMessage(15, serverBuffList_.get(i));
       }
       if (isOnScene_ != false) {
-        output.writeBool(549, isOnScene_);
+        output.writeBool(1022, isOnScene_);
       }
       for (int i = 0; i < tpsWeaponList_.size(); i++) {
-        output.writeMessage(645, tpsWeaponList_.get(i));
+        output.writeMessage(1758, tpsWeaponList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getSceneAvatarInfo());
+          .computeUInt32Size(1, entityId_);
       }
-      if (isReconnect_ != false) {
+      if (isPlayerCurAvatar_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isReconnect_);
-      }
-      if (playerUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, playerUid_);
+          .computeBoolSize(2, isPlayerCurAvatar_);
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getAbilityControlBlock());
+          .computeMessageSize(3, getAbilityControlBlock());
       }
-      if (weaponEntityId_ != 0) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, weaponEntityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getAvatarAbilityInfo());
-      }
-      if (weaponGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, weaponGuid_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getWeaponAbilityInfo());
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, entityId_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, sceneId_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(11, avatarGuid_);
+          .computeMessageSize(4, getAvatarInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getSceneEntityInfo());
+          .computeMessageSize(5, getSceneEntityInfo());
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, sceneId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, getAvatarAbilityInfo());
+      }
+      if (playerUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, playerUid_);
+      }
+      if (weaponEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, weaponEntityId_);
+      }
+      if (weaponGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(10, weaponGuid_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getSceneAvatarInfo());
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(12, getWeaponAbilityInfo());
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, avatarGuid_);
+      }
+      if (isReconnect_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isReconnect_);
       }
 
           {
@@ -730,17 +738,9 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getAvatarInfo());
-      }
-      if (isPlayerCurAvatar_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isPlayerCurAvatar_);
-      }
       if (isOnScene_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(549, isOnScene_);
+          .computeBoolSize(1022, isOnScene_);
       }
 
           {
@@ -1345,77 +1345,89 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetSceneAvatarInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000040;
+              case 8: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
                 break;
-              } // case 10
+              } // case 8
               case 16: {
-                isReconnect_ = input.readBool();
-                bitField0_ |= 0x00000400;
+                isPlayerCurAvatar_ = input.readBool();
+                bitField0_ |= 0x00000800;
                 break;
               } // case 16
-              case 24: {
-                playerUid_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 24
-              case 34: {
+              case 26: {
                 input.readMessage(
                     internalGetAbilityControlBlockFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000020;
                 break;
+              } // case 26
+              case 34: {
+                input.readMessage(
+                    internalGetAvatarInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
               } // case 34
-              case 40: {
-                weaponEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 40
-              case 50: {
-                input.readMessage(
-                    internalGetAvatarAbilityInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 50
-              case 56: {
-                weaponGuid_ = input.readUInt64();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 56
-              case 66: {
-                input.readMessage(
-                    internalGetWeaponAbilityInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 66
-              case 72: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 72
-              case 80: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
-                break;
-              } // case 80
-              case 88: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00008000;
-                break;
-              } // case 88
-              case 98: {
+              case 42: {
                 input.readMessage(
                     internalGetSceneEntityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
+              } // case 42
+              case 48: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 48
+              case 58: {
+                input.readMessage(
+                    internalGetAvatarAbilityInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 58
+              case 64: {
+                playerUid_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 64
+              case 72: {
+                weaponEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 72
+              case 80: {
+                weaponGuid_ = input.readUInt64();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 80
+              case 90: {
+                input.readMessage(
+                    internalGetSceneAvatarInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 90
+              case 98: {
+                input.readMessage(
+                    internalGetWeaponAbilityInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
               } // case 98
-              case 106: {
+              case 104: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 104
+              case 112: {
+                isReconnect_ = input.readBool();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 112
+              case 122: {
                 emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.parser(),
@@ -1427,25 +1439,13 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
                   serverBuffListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 114: {
-                input.readMessage(
-                    internalGetAvatarInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 114
-              case 120: {
-                isPlayerCurAvatar_ = input.readBool();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 120
-              case 4392: {
+              } // case 122
+              case 8176: {
                 isOnScene_ = input.readBool();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 4392
-              case 5162: {
+              } // case 8176
+              case 14066: {
                 emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.parser(),
@@ -1457,7 +1457,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
                   tpsWeaponListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 5162
+              } // case 14066
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1479,14 +1479,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> avatarAbilityInfoBuilder_;
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        * @return Whether the avatarAbilityInfo field is set.
        */
       public boolean hasAvatarAbilityInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        * @return The avatarAbilityInfo.
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAvatarAbilityInfo() {
@@ -1497,7 +1497,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        */
       public Builder setAvatarAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (avatarAbilityInfoBuilder_ == null) {
@@ -1511,7 +1511,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        */
       public Builder setAvatarAbilityInfo(
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
@@ -1525,7 +1525,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        */
       public Builder mergeAvatarAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (avatarAbilityInfoBuilder_ == null) {
@@ -1546,7 +1546,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        */
       public Builder clearAvatarAbilityInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1559,7 +1559,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getAvatarAbilityInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -1567,7 +1567,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return internalGetAvatarAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAvatarAbilityInfoOrBuilder() {
         if (avatarAbilityInfoBuilder_ != null) {
@@ -1578,7 +1578,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo avatar_ability_info = 6;</code>
+       * <code>.AbilitySyncStateInfo avatar_ability_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
@@ -1607,7 +1607,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> tpsWeaponListBuilder_;
 
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
         if (tpsWeaponListBuilder_ == null) {
@@ -1617,7 +1617,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public int getTpsWeaponListCount() {
         if (tpsWeaponListBuilder_ == null) {
@@ -1627,7 +1627,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
         if (tpsWeaponListBuilder_ == null) {
@@ -1637,7 +1637,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder setTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
@@ -1652,7 +1652,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder setTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -1666,7 +1666,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder addTpsWeaponList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
         if (tpsWeaponListBuilder_ == null) {
@@ -1680,7 +1680,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder addTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
@@ -1695,7 +1695,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder addTpsWeaponList(
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -1709,7 +1709,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder addTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -1723,7 +1723,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder addAllTpsWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> values) {
@@ -1738,7 +1738,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder clearTpsWeaponList() {
         if (tpsWeaponListBuilder_ == null) {
@@ -1751,7 +1751,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public Builder removeTpsWeaponList(int index) {
         if (tpsWeaponListBuilder_ == null) {
@@ -1764,14 +1764,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder getTpsWeaponListBuilder(
           int index) {
         return internalGetTpsWeaponListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
           int index) {
@@ -1781,7 +1781,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
            getTpsWeaponListOrBuilderList() {
@@ -1792,14 +1792,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder() {
         return internalGetTpsWeaponListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder(
           int index) {
@@ -1807,7 +1807,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
             index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 645;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 1758;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder> 
            getTpsWeaponListBuilderList() {
@@ -1832,14 +1832,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> sceneEntityInfoBuilder_;
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        * @return Whether the sceneEntityInfo field is set.
        */
       public boolean hasSceneEntityInfo() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        * @return The sceneEntityInfo.
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getSceneEntityInfo() {
@@ -1850,7 +1850,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        */
       public Builder setSceneEntityInfo(emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
         if (sceneEntityInfoBuilder_ == null) {
@@ -1864,7 +1864,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        */
       public Builder setSceneEntityInfo(
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder builderForValue) {
@@ -1878,7 +1878,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        */
       public Builder mergeSceneEntityInfo(emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
         if (sceneEntityInfoBuilder_ == null) {
@@ -1899,7 +1899,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        */
       public Builder clearSceneEntityInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1912,7 +1912,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder getSceneEntityInfoBuilder() {
         bitField0_ |= 0x00000004;
@@ -1920,7 +1920,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return internalGetSceneEntityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getSceneEntityInfoOrBuilder() {
         if (sceneEntityInfoBuilder_ != null) {
@@ -1931,7 +1931,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.SceneEntityInfo scene_entity_info = 12;</code>
+       * <code>.SceneEntityInfo scene_entity_info = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> 
@@ -1951,14 +1951,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> weaponAbilityInfoBuilder_;
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        * @return Whether the weaponAbilityInfo field is set.
        */
       public boolean hasWeaponAbilityInfo() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        * @return The weaponAbilityInfo.
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getWeaponAbilityInfo() {
@@ -1969,7 +1969,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        */
       public Builder setWeaponAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (weaponAbilityInfoBuilder_ == null) {
@@ -1983,7 +1983,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        */
       public Builder setWeaponAbilityInfo(
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
@@ -1997,7 +1997,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        */
       public Builder mergeWeaponAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (weaponAbilityInfoBuilder_ == null) {
@@ -2018,7 +2018,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        */
       public Builder clearWeaponAbilityInfo() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -2031,7 +2031,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getWeaponAbilityInfoBuilder() {
         bitField0_ |= 0x00000008;
@@ -2039,7 +2039,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return internalGetWeaponAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getWeaponAbilityInfoOrBuilder() {
         if (weaponAbilityInfoBuilder_ != null) {
@@ -2050,7 +2050,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo weapon_ability_info = 8;</code>
+       * <code>.AbilitySyncStateInfo weapon_ability_info = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
@@ -2079,7 +2079,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> serverBuffListBuilder_;
 
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
         if (serverBuffListBuilder_ == null) {
@@ -2089,7 +2089,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public int getServerBuffListCount() {
         if (serverBuffListBuilder_ == null) {
@@ -2099,7 +2099,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -2109,7 +2109,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -2124,7 +2124,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -2138,7 +2138,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder addServerBuffList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
         if (serverBuffListBuilder_ == null) {
@@ -2152,7 +2152,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -2167,7 +2167,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder addServerBuffList(
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -2181,7 +2181,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -2195,7 +2195,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
@@ -2210,7 +2210,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
@@ -2223,7 +2223,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public Builder removeServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -2236,14 +2236,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder getServerBuffListBuilder(
           int index) {
         return internalGetServerBuffListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
           int index) {
@@ -2253,7 +2253,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
            getServerBuffListOrBuilderList() {
@@ -2264,14 +2264,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder() {
         return internalGetServerBuffListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder(
           int index) {
@@ -2279,7 +2279,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
             index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 13;</code>
+       * <code>repeated .ServerBuff server_buff_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder> 
            getServerBuffListBuilderList() {
@@ -2304,14 +2304,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder> abilityControlBlockBuilder_;
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        * @return Whether the abilityControlBlock field is set.
        */
       public boolean hasAbilityControlBlock() {
         return ((bitField0_ & 0x00000020) != 0);
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        * @return The abilityControlBlock.
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock getAbilityControlBlock() {
@@ -2322,7 +2322,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        */
       public Builder setAbilityControlBlock(emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock value) {
         if (abilityControlBlockBuilder_ == null) {
@@ -2336,7 +2336,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        */
       public Builder setAbilityControlBlock(
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder builderForValue) {
@@ -2350,7 +2350,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        */
       public Builder mergeAbilityControlBlock(emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock value) {
         if (abilityControlBlockBuilder_ == null) {
@@ -2371,7 +2371,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        */
       public Builder clearAbilityControlBlock() {
         bitField0_ = (bitField0_ & ~0x00000020);
@@ -2384,7 +2384,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder getAbilityControlBlockBuilder() {
         bitField0_ |= 0x00000020;
@@ -2392,7 +2392,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return internalGetAbilityControlBlockFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        */
       public emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder getAbilityControlBlockOrBuilder() {
         if (abilityControlBlockBuilder_ != null) {
@@ -2403,7 +2403,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AbilityControlBlock ability_control_block = 4;</code>
+       * <code>.AbilityControlBlock ability_control_block = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock.Builder, emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlockOrBuilder> 
@@ -2423,14 +2423,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo, emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo.Builder, emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfoOrBuilder> sceneAvatarInfoBuilder_;
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        * @return Whether the sceneAvatarInfo field is set.
        */
       public boolean hasSceneAvatarInfo() {
         return ((bitField0_ & 0x00000040) != 0);
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        * @return The sceneAvatarInfo.
        */
       public emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo getSceneAvatarInfo() {
@@ -2441,7 +2441,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        */
       public Builder setSceneAvatarInfo(emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo value) {
         if (sceneAvatarInfoBuilder_ == null) {
@@ -2455,7 +2455,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        */
       public Builder setSceneAvatarInfo(
           emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo.Builder builderForValue) {
@@ -2469,7 +2469,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        */
       public Builder mergeSceneAvatarInfo(emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo value) {
         if (sceneAvatarInfoBuilder_ == null) {
@@ -2490,7 +2490,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        */
       public Builder clearSceneAvatarInfo() {
         bitField0_ = (bitField0_ & ~0x00000040);
@@ -2503,7 +2503,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        */
       public emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo.Builder getSceneAvatarInfoBuilder() {
         bitField0_ |= 0x00000040;
@@ -2511,7 +2511,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return internalGetSceneAvatarInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        */
       public emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfoOrBuilder getSceneAvatarInfoOrBuilder() {
         if (sceneAvatarInfoBuilder_ != null) {
@@ -2522,7 +2522,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.SceneAvatarInfo scene_avatar_info = 1;</code>
+       * <code>.SceneAvatarInfo scene_avatar_info = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo, emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo.Builder, emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfoOrBuilder> 
@@ -2542,14 +2542,14 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> avatarInfoBuilder_;
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        * @return Whether the avatarInfo field is set.
        */
       public boolean hasAvatarInfo() {
         return ((bitField0_ & 0x00000080) != 0);
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        * @return The avatarInfo.
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getAvatarInfo() {
@@ -2560,7 +2560,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        */
       public Builder setAvatarInfo(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (avatarInfoBuilder_ == null) {
@@ -2574,7 +2574,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        */
       public Builder setAvatarInfo(
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder builderForValue) {
@@ -2588,7 +2588,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        */
       public Builder mergeAvatarInfo(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (avatarInfoBuilder_ == null) {
@@ -2609,7 +2609,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        */
       public Builder clearAvatarInfo() {
         bitField0_ = (bitField0_ & ~0x00000080);
@@ -2622,7 +2622,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder getAvatarInfoBuilder() {
         bitField0_ |= 0x00000080;
@@ -2630,7 +2630,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return internalGetAvatarInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarInfoOrBuilder() {
         if (avatarInfoBuilder_ != null) {
@@ -2641,7 +2641,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AvatarInfo avatar_info = 14;</code>
+       * <code>.AvatarInfo avatar_info = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> 
@@ -2659,7 +2659,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private int playerUid_ ;
       /**
-       * <code>uint32 player_uid = 3;</code>
+       * <code>uint32 player_uid = 8;</code>
        * @return The playerUid.
        */
       @java.lang.Override
@@ -2667,7 +2667,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return playerUid_;
       }
       /**
-       * <code>uint32 player_uid = 3;</code>
+       * <code>uint32 player_uid = 8;</code>
        * @param value The playerUid to set.
        * @return This builder for chaining.
        */
@@ -2679,7 +2679,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 player_uid = 3;</code>
+       * <code>uint32 player_uid = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerUid() {
@@ -2691,7 +2691,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private boolean isOnScene_ ;
       /**
-       * <code>bool is_on_scene = 549;</code>
+       * <code>bool is_on_scene = 1022;</code>
        * @return The isOnScene.
        */
       @java.lang.Override
@@ -2699,7 +2699,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return isOnScene_;
       }
       /**
-       * <code>bool is_on_scene = 549;</code>
+       * <code>bool is_on_scene = 1022;</code>
        * @param value The isOnScene to set.
        * @return This builder for chaining.
        */
@@ -2711,7 +2711,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool is_on_scene = 549;</code>
+       * <code>bool is_on_scene = 1022;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOnScene() {
@@ -2723,7 +2723,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private boolean isReconnect_ ;
       /**
-       * <code>bool is_reconnect = 2;</code>
+       * <code>bool is_reconnect = 14;</code>
        * @return The isReconnect.
        */
       @java.lang.Override
@@ -2731,7 +2731,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return isReconnect_;
       }
       /**
-       * <code>bool is_reconnect = 2;</code>
+       * <code>bool is_reconnect = 14;</code>
        * @param value The isReconnect to set.
        * @return This builder for chaining.
        */
@@ -2743,7 +2743,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool is_reconnect = 2;</code>
+       * <code>bool is_reconnect = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsReconnect() {
@@ -2755,7 +2755,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private boolean isPlayerCurAvatar_ ;
       /**
-       * <code>bool is_player_cur_avatar = 15;</code>
+       * <code>bool is_player_cur_avatar = 2;</code>
        * @return The isPlayerCurAvatar.
        */
       @java.lang.Override
@@ -2763,7 +2763,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return isPlayerCurAvatar_;
       }
       /**
-       * <code>bool is_player_cur_avatar = 15;</code>
+       * <code>bool is_player_cur_avatar = 2;</code>
        * @param value The isPlayerCurAvatar to set.
        * @return This builder for chaining.
        */
@@ -2775,7 +2775,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool is_player_cur_avatar = 15;</code>
+       * <code>bool is_player_cur_avatar = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPlayerCurAvatar() {
@@ -2787,7 +2787,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private int weaponEntityId_ ;
       /**
-       * <code>uint32 weapon_entity_id = 5;</code>
+       * <code>uint32 weapon_entity_id = 9;</code>
        * @return The weaponEntityId.
        */
       @java.lang.Override
@@ -2795,7 +2795,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return weaponEntityId_;
       }
       /**
-       * <code>uint32 weapon_entity_id = 5;</code>
+       * <code>uint32 weapon_entity_id = 9;</code>
        * @param value The weaponEntityId to set.
        * @return This builder for chaining.
        */
@@ -2807,7 +2807,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 weapon_entity_id = 5;</code>
+       * <code>uint32 weapon_entity_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeaponEntityId() {
@@ -2819,7 +2819,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -2827,7 +2827,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -2839,7 +2839,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -2851,7 +2851,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -2859,7 +2859,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -2871,7 +2871,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -2883,7 +2883,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -2891,7 +2891,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -2903,7 +2903,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 11;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -2915,7 +2915,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
 
       private long weaponGuid_ ;
       /**
-       * <code>uint64 weapon_guid = 7;</code>
+       * <code>uint64 weapon_guid = 10;</code>
        * @return The weaponGuid.
        */
       @java.lang.Override
@@ -2923,7 +2923,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return weaponGuid_;
       }
       /**
-       * <code>uint64 weapon_guid = 7;</code>
+       * <code>uint64 weapon_guid = 10;</code>
        * @param value The weaponGuid to set.
        * @return This builder for chaining.
        */
@@ -2935,7 +2935,7 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 weapon_guid = 7;</code>
+       * <code>uint64 weapon_guid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeaponGuid() {
@@ -3015,21 +3015,21 @@ public final class SceneTeamAvatarOuterClass extends com.google.protobuf.Generat
       "AvatarInfo.proto\032\025SceneAvatarInfo.proto\032" +
       "\025SceneEntityInfo.proto\032\025SceneWeaponInfo." +
       "proto\032\020ServerBuff.proto\"\304\004\n\017SceneTeamAva" +
-      "tar\0222\n\023avatar_ability_info\030\006 \001(\0132\025.Abili" +
-      "tySyncStateInfo\022*\n\017tps_weapon_list\030\205\005 \003(" +
+      "tar\0222\n\023avatar_ability_info\030\007 \001(\0132\025.Abili" +
+      "tySyncStateInfo\022*\n\017tps_weapon_list\030\336\r \003(" +
       "\0132\020.SceneWeaponInfo\022+\n\021scene_entity_info" +
-      "\030\014 \001(\0132\020.SceneEntityInfo\0222\n\023weapon_abili" +
-      "ty_info\030\010 \001(\0132\025.AbilitySyncStateInfo\022%\n\020" +
-      "server_buff_list\030\r \003(\0132\013.ServerBuff\0223\n\025a" +
-      "bility_control_block\030\004 \001(\0132\024.AbilityCont" +
-      "rolBlock\022+\n\021scene_avatar_info\030\001 \001(\0132\020.Sc" +
-      "eneAvatarInfo\022 \n\013avatar_info\030\016 \001(\0132\013.Ava" +
-      "tarInfo\022\022\n\nplayer_uid\030\003 \001(\r\022\024\n\013is_on_sce" +
-      "ne\030\245\004 \001(\010\022\024\n\014is_reconnect\030\002 \001(\010\022\034\n\024is_pl" +
-      "ayer_cur_avatar\030\017 \001(\010\022\030\n\020weapon_entity_i" +
-      "d\030\005 \001(\r\022\021\n\tentity_id\030\t \001(\r\022\020\n\010scene_id\030\n" +
-      " \001(\r\022\023\n\013avatar_guid\030\013 \001(\004\022\023\n\013weapon_guid" +
-      "\030\007 \001(\004B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "\030\005 \001(\0132\020.SceneEntityInfo\0222\n\023weapon_abili" +
+      "ty_info\030\014 \001(\0132\025.AbilitySyncStateInfo\022%\n\020" +
+      "server_buff_list\030\017 \003(\0132\013.ServerBuff\0223\n\025a" +
+      "bility_control_block\030\003 \001(\0132\024.AbilityCont" +
+      "rolBlock\022+\n\021scene_avatar_info\030\013 \001(\0132\020.Sc" +
+      "eneAvatarInfo\022 \n\013avatar_info\030\004 \001(\0132\013.Ava" +
+      "tarInfo\022\022\n\nplayer_uid\030\010 \001(\r\022\024\n\013is_on_sce" +
+      "ne\030\376\007 \001(\010\022\024\n\014is_reconnect\030\016 \001(\010\022\034\n\024is_pl" +
+      "ayer_cur_avatar\030\002 \001(\010\022\030\n\020weapon_entity_i" +
+      "d\030\t \001(\r\022\021\n\tentity_id\030\001 \001(\r\022\020\n\010scene_id\030\006" +
+      " \001(\r\022\023\n\013avatar_guid\030\r \001(\004\022\023\n\013weapon_guid" +
+      "\030\n \001(\004B\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

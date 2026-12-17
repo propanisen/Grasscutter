@@ -31,7 +31,7 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _last_refresh_time = 6;</code>
+     * <code>uint32 _last_refresh_time = 10;</code>
      * @return The lastRefreshTime.
      */
     int getLastRefreshTime();
@@ -84,10 +84,10 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
               emu.grasscutter.net.proto.AvatarEscoffierSkillCookDataNotify._AvatarEscoffierSkillCookDataNotify.class, emu.grasscutter.net.proto.AvatarEscoffierSkillCookDataNotify._AvatarEscoffierSkillCookDataNotify.Builder.class);
     }
 
-    public static final int _LAST_REFRESH_TIME_FIELD_NUMBER = 6;
+    public static final int _LAST_REFRESH_TIME_FIELD_NUMBER = 10;
     private int LastRefreshTime_ = 0;
     /**
-     * <code>uint32 _last_refresh_time = 6;</code>
+     * <code>uint32 _last_refresh_time = 10;</code>
      * @return The lastRefreshTime.
      */
     @java.lang.Override
@@ -121,7 +121,7 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (LastRefreshTime_ != 0) {
-        output.writeUInt32(6, LastRefreshTime_);
+        output.writeUInt32(10, LastRefreshTime_);
       }
       if (FinishedWeeklyCookNum_ != 0) {
         output.writeUInt32(13, FinishedWeeklyCookNum_);
@@ -132,7 +132,7 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
       int size = 0;
       if (LastRefreshTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, LastRefreshTime_);
+          .computeUInt32Size(10, LastRefreshTime_);
       }
       if (FinishedWeeklyCookNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -397,11 +397,11 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 80: {
                 LastRefreshTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 80
               case 104: {
                 FinishedWeeklyCookNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
@@ -426,7 +426,7 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
 
       private int LastRefreshTime_ ;
       /**
-       * <code>uint32 _last_refresh_time = 6;</code>
+       * <code>uint32 _last_refresh_time = 10;</code>
        * @return The lastRefreshTime.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
         return LastRefreshTime_;
       }
       /**
-       * <code>uint32 _last_refresh_time = 6;</code>
+       * <code>uint32 _last_refresh_time = 10;</code>
        * @param value The lastRefreshTime to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 _last_refresh_time = 6;</code>
+       * <code>uint32 _last_refresh_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearLastRefreshTime() {
@@ -555,7 +555,7 @@ public final class AvatarEscoffierSkillCookDataNotify extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n)_AvatarEscoffierSkillCookDataNotify.pr" +
       "oto\"d\n#_AvatarEscoffierSkillCookDataNoti" +
-      "fy\022\032\n\022_last_refresh_time\030\006 \001(\r\022!\n\031_finis" +
+      "fy\022\032\n\022_last_refresh_time\030\n \001(\r\022!\n\031_finis" +
       "hed_weekly_cook_num\030\r \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };

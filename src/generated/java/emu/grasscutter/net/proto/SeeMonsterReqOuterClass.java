@@ -31,7 +31,7 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 monster_id = 1;</code>
+     * <code>uint32 monster_id = 14;</code>
      * @return The monsterId.
      */
     int getMonsterId();
@@ -78,10 +78,10 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.SeeMonsterReqOuterClass.SeeMonsterReq.class, emu.grasscutter.net.proto.SeeMonsterReqOuterClass.SeeMonsterReq.Builder.class);
     }
 
-    public static final int MONSTER_ID_FIELD_NUMBER = 1;
+    public static final int MONSTER_ID_FIELD_NUMBER = 14;
     private int monsterId_ = 0;
     /**
-     * <code>uint32 monster_id = 1;</code>
+     * <code>uint32 monster_id = 14;</code>
      * @return The monsterId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (monsterId_ != 0) {
-        output.writeUInt32(1, monsterId_);
+        output.writeUInt32(14, monsterId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
       int size = 0;
       if (monsterId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, monsterId_);
+          .computeUInt32Size(14, monsterId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 112: {
                 monsterId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
 
       private int monsterId_ ;
       /**
-       * <code>uint32 monster_id = 1;</code>
+       * <code>uint32 monster_id = 14;</code>
        * @return The monsterId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
         return monsterId_;
       }
       /**
-       * <code>uint32 monster_id = 1;</code>
+       * <code>uint32 monster_id = 14;</code>
        * @param value The monsterId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 monster_id = 1;</code>
+       * <code>uint32 monster_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterId() {
@@ -482,7 +482,7 @@ public final class SeeMonsterReqOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023SeeMonsterReq.proto\"#\n\rSeeMonsterReq\022\022" +
-      "\n\nmonster_id\030\001 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "\n\nmonster_id\030\016 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

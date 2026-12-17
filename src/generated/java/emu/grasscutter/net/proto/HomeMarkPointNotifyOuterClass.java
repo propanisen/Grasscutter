@@ -31,25 +31,25 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> 
         getMarkPointDataListList();
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData getMarkPointDataList(int index);
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     int getMarkPointDataListCount();
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneDataOrBuilder> 
         getMarkPointDataListOrBuilderList();
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneDataOrBuilder getMarkPointDataListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.HomeMarkPointNotifyOuterClass.HomeMarkPointNotify.class, emu.grasscutter.net.proto.HomeMarkPointNotifyOuterClass.HomeMarkPointNotify.Builder.class);
     }
 
-    public static final int MARK_POINT_DATA_LIST_FIELD_NUMBER = 5;
+    public static final int MARK_POINT_DATA_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> markPointDataList_;
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> getMarkPointDataListList() {
       return markPointDataList_;
     }
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneDataOrBuilder> 
@@ -116,21 +116,21 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
       return markPointDataList_;
     }
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     @java.lang.Override
     public int getMarkPointDataListCount() {
       return markPointDataList_.size();
     }
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData getMarkPointDataList(int index) {
       return markPointDataList_.get(index);
     }
     /**
-     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+     * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneDataOrBuilder getMarkPointDataListOrBuilder(
@@ -153,7 +153,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < markPointDataList_.size(); i++) {
-        output.writeMessage(5, markPointDataList_.get(i));
+        output.writeMessage(12, markPointDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 98: {
                 emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.parser(),
@@ -469,7 +469,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
                   markPointDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData, emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder, emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneDataOrBuilder> markPointDataListBuilder_;
 
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> getMarkPointDataListList() {
         if (markPointDataListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public int getMarkPointDataListCount() {
         if (markPointDataListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData getMarkPointDataList(int index) {
         if (markPointDataListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder setMarkPointDataList(
           int index, emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData value) {
@@ -545,7 +545,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder setMarkPointDataList(
           int index, emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder addMarkPointDataList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData value) {
         if (markPointDataListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder addMarkPointDataList(
           int index, emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData value) {
@@ -588,7 +588,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder addMarkPointDataList(
           emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder addMarkPointDataList(
           int index, emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder addAllMarkPointDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> values) {
@@ -631,7 +631,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder clearMarkPointDataList() {
         if (markPointDataListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public Builder removeMarkPointDataList(int index) {
         if (markPointDataListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder getMarkPointDataListBuilder(
           int index) {
         return internalGetMarkPointDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneDataOrBuilder getMarkPointDataListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneDataOrBuilder> 
            getMarkPointDataListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder addMarkPointDataListBuilder() {
         return internalGetMarkPointDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder addMarkPointDataListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 5;</code>
+       * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.Builder> 
            getMarkPointDataListBuilderList() {
@@ -788,7 +788,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031HomeMarkPointNotify.proto\032\034HomeMarkPoi" +
       "ntSceneData.proto\"L\n\023HomeMarkPointNotify" +
-      "\0225\n\024mark_point_data_list\030\005 \003(\0132\027.HomeMar" +
+      "\0225\n\024mark_point_data_list\030\014 \003(\0132\027.HomeMar" +
       "kPointSceneDataB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };

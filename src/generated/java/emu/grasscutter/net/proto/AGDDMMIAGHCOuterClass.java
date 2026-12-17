@@ -31,95 +31,95 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+     * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
      * @return Whether the aMEILFAPLBD field is set.
      */
     boolean hasAMEILFAPLBD();
     /**
-     * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+     * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
      * @return The aMEILFAPLBD.
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getAMEILFAPLBD();
     /**
-     * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+     * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getAMEILFAPLBDOrBuilder();
 
     /**
-     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
      * @return Whether the hNIIHEABBNM field is set.
      */
     boolean hasHNIIHEABBNM();
     /**
-     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
      * @return The hNIIHEABBNM.
      */
     emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo getHNIIHEABBNM();
     /**
-     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
      */
     emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfoOrBuilder getHNIIHEABBNMOrBuilder();
 
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> 
         getPKHBKFNODPIList();
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo getPKHBKFNODPI(int index);
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     int getPKHBKFNODPICount();
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> 
         getPKHBKFNODPIOrBuilderList();
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder getPKHBKFNODPIOrBuilder(
         int index);
 
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> 
         getGJMIADFNGDFList();
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo getGJMIADFNGDF(int index);
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     int getGJMIADFNGDFCount();
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> 
         getGJMIADFNGDFOrBuilderList();
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder getGJMIADFNGDFOrBuilder(
         int index);
 
     /**
-     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
      * @return Whether the jDFIPNGEHHG field is set.
      */
     boolean hasJDFIPNGEHHG();
     /**
-     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
      * @return The jDFIPNGEHHG.
      */
     emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM getJDFIPNGEHHG();
     /**
-     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
      */
     emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEMOrBuilder getJDFIPNGEHHGOrBuilder();
 
@@ -174,10 +174,10 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int AMEILFAPLBD_FIELD_NUMBER = 1;
+    public static final int AMEILFAPLBD_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.CurrentPhase._CurrentPhase aMEILFAPLBD_;
     /**
-     * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+     * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
      * @return Whether the aMEILFAPLBD field is set.
      */
     @java.lang.Override
@@ -185,7 +185,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+     * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
      * @return The aMEILFAPLBD.
      */
     @java.lang.Override
@@ -193,17 +193,17 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return aMEILFAPLBD_ == null ? emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance() : aMEILFAPLBD_;
     }
     /**
-     * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+     * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getAMEILFAPLBDOrBuilder() {
       return aMEILFAPLBD_ == null ? emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance() : aMEILFAPLBD_;
     }
 
-    public static final int HNIIHEABBNM_FIELD_NUMBER = 3;
+    public static final int HNIIHEABBNM_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo hNIIHEABBNM_;
     /**
-     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
      * @return Whether the hNIIHEABBNM field is set.
      */
     @java.lang.Override
@@ -211,7 +211,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
      * @return The hNIIHEABBNM.
      */
     @java.lang.Override
@@ -219,25 +219,25 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return hNIIHEABBNM_ == null ? emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.getDefaultInstance() : hNIIHEABBNM_;
     }
     /**
-     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+     * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfoOrBuilder getHNIIHEABBNMOrBuilder() {
       return hNIIHEABBNM_ == null ? emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.getDefaultInstance() : hNIIHEABBNM_;
     }
 
-    public static final int PKHBKFNODPI_FIELD_NUMBER = 4;
+    public static final int PKHBKFNODPI_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> pKHBKFNODPI_;
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> getPKHBKFNODPIList() {
       return pKHBKFNODPI_;
     }
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> 
@@ -245,21 +245,21 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return pKHBKFNODPI_;
     }
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     @java.lang.Override
     public int getPKHBKFNODPICount() {
       return pKHBKFNODPI_.size();
     }
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo getPKHBKFNODPI(int index) {
       return pKHBKFNODPI_.get(index);
     }
     /**
-     * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+     * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder getPKHBKFNODPIOrBuilder(
@@ -267,18 +267,18 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return pKHBKFNODPI_.get(index);
     }
 
-    public static final int GJMIADFNGDF_FIELD_NUMBER = 5;
+    public static final int GJMIADFNGDF_FIELD_NUMBER = 20003;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> gJMIADFNGDF_;
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> getGJMIADFNGDFList() {
       return gJMIADFNGDF_;
     }
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> 
@@ -286,21 +286,21 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return gJMIADFNGDF_;
     }
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     @java.lang.Override
     public int getGJMIADFNGDFCount() {
       return gJMIADFNGDF_.size();
     }
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo getGJMIADFNGDF(int index) {
       return gJMIADFNGDF_.get(index);
     }
     /**
-     * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+     * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder getGJMIADFNGDFOrBuilder(
@@ -308,10 +308,10 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return gJMIADFNGDF_.get(index);
     }
 
-    public static final int JDFIPNGEHHG_FIELD_NUMBER = 6;
+    public static final int JDFIPNGEHHG_FIELD_NUMBER = 20004;
     private emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM jDFIPNGEHHG_;
     /**
-     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
      * @return Whether the jDFIPNGEHHG field is set.
      */
     @java.lang.Override
@@ -319,7 +319,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
      * @return The jDFIPNGEHHG.
      */
     @java.lang.Override
@@ -327,7 +327,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       return jDFIPNGEHHG_ == null ? emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM.getDefaultInstance() : jDFIPNGEHHG_;
     }
     /**
-     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+     * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEMOrBuilder getJDFIPNGEHHGOrBuilder() {
@@ -359,39 +359,39 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getAMEILFAPLBD());
-      }
       if (aIFNFGFAJOC_ != 0) {
         output.writeUInt32(2, aIFNFGFAJOC_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getAMEILFAPLBD());
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(3, getHNIIHEABBNM());
+        output.writeMessage(20001, getHNIIHEABBNM());
       }
       for (int i = 0; i < pKHBKFNODPI_.size(); i++) {
-        output.writeMessage(4, pKHBKFNODPI_.get(i));
+        output.writeMessage(20002, pKHBKFNODPI_.get(i));
       }
       for (int i = 0; i < gJMIADFNGDF_.size(); i++) {
-        output.writeMessage(5, gJMIADFNGDF_.get(i));
+        output.writeMessage(20003, gJMIADFNGDF_.get(i));
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(6, getJDFIPNGEHHG());
+        output.writeMessage(20004, getJDFIPNGEHHG());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getAMEILFAPLBD());
-      }
       if (aIFNFGFAJOC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, aIFNFGFAJOC_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20000, getAMEILFAPLBD());
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getHNIIHEABBNM());
+          .computeMessageSize(20001, getHNIIHEABBNM());
       }
 
           {
@@ -400,7 +400,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(pKHBKFNODPI_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
 
           {
@@ -409,11 +409,11 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(gJMIADFNGDF_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getJDFIPNGEHHG());
+          .computeMessageSize(20004, getJDFIPNGEHHG());
       }
       return size;
     }
@@ -844,26 +844,26 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetAMEILFAPLBDFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
               case 16: {
                 aIFNFGFAJOC_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 16
-              case 26: {
+              case 160002: {
+                input.readMessage(
+                    internalGetAMEILFAPLBDFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetHNIIHEABBNMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 26
-              case 34: {
+              } // case 160010
+              case 160018: {
                 emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.parser(),
@@ -875,8 +875,8 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
                   pKHBKFNODPIBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 42: {
+              } // case 160018
+              case 160026: {
                 emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.parser(),
@@ -888,14 +888,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
                   gJMIADFNGDFBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 50: {
+              } // case 160026
+              case 160034: {
                 input.readMessage(
                     internalGetJDFIPNGEHHGFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 50
+              } // case 160034
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -917,14 +917,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder, emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> aMEILFAPLBDBuilder_;
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        * @return Whether the aMEILFAPLBD field is set.
        */
       public boolean hasAMEILFAPLBD() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        * @return The aMEILFAPLBD.
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getAMEILFAPLBD() {
@@ -935,7 +935,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        */
       public Builder setAMEILFAPLBD(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
         if (aMEILFAPLBDBuilder_ == null) {
@@ -949,7 +949,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        */
       public Builder setAMEILFAPLBD(
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder builderForValue) {
@@ -963,7 +963,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        */
       public Builder mergeAMEILFAPLBD(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
         if (aMEILFAPLBDBuilder_ == null) {
@@ -984,7 +984,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        */
       public Builder clearAMEILFAPLBD() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -997,7 +997,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder getAMEILFAPLBDBuilder() {
         bitField0_ |= 0x00000001;
@@ -1005,7 +1005,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetAMEILFAPLBDFieldBuilder().getBuilder();
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getAMEILFAPLBDOrBuilder() {
         if (aMEILFAPLBDBuilder_ != null) {
@@ -1016,7 +1016,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._CurrentPhase AMEILFAPLBD = 1;</code>
+       * <code>._CurrentPhase AMEILFAPLBD = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder, emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> 
@@ -1036,14 +1036,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo, emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.Builder, emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfoOrBuilder> hNIIHEABBNMBuilder_;
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        * @return Whether the hNIIHEABBNM field is set.
        */
       public boolean hasHNIIHEABBNM() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        * @return The hNIIHEABBNM.
        */
       public emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo getHNIIHEABBNM() {
@@ -1054,7 +1054,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        */
       public Builder setHNIIHEABBNM(emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo value) {
         if (hNIIHEABBNMBuilder_ == null) {
@@ -1068,7 +1068,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        */
       public Builder setHNIIHEABBNM(
           emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.Builder builderForValue) {
@@ -1082,7 +1082,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        */
       public Builder mergeHNIIHEABBNM(emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo value) {
         if (hNIIHEABBNMBuilder_ == null) {
@@ -1103,7 +1103,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        */
       public Builder clearHNIIHEABBNM() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1116,7 +1116,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        */
       public emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.Builder getHNIIHEABBNMBuilder() {
         bitField0_ |= 0x00000002;
@@ -1124,7 +1124,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetHNIIHEABBNMFieldBuilder().getBuilder();
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        */
       public emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfoOrBuilder getHNIIHEABBNMOrBuilder() {
         if (hNIIHEABBNMBuilder_ != null) {
@@ -1135,7 +1135,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 3;</code>
+       * <code>._TacticReturnToBornPosInfo HNIIHEABBNM = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo, emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.Builder, emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfoOrBuilder> 
@@ -1164,7 +1164,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> pKHBKFNODPIBuilder_;
 
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> getPKHBKFNODPIList() {
         if (pKHBKFNODPIBuilder_ == null) {
@@ -1174,7 +1174,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public int getPKHBKFNODPICount() {
         if (pKHBKFNODPIBuilder_ == null) {
@@ -1184,7 +1184,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo getPKHBKFNODPI(int index) {
         if (pKHBKFNODPIBuilder_ == null) {
@@ -1194,7 +1194,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder setPKHBKFNODPI(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo value) {
@@ -1209,7 +1209,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder setPKHBKFNODPI(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder builderForValue) {
@@ -1223,7 +1223,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder addPKHBKFNODPI(emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo value) {
         if (pKHBKFNODPIBuilder_ == null) {
@@ -1237,7 +1237,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder addPKHBKFNODPI(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo value) {
@@ -1252,7 +1252,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder addPKHBKFNODPI(
           emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder builderForValue) {
@@ -1266,7 +1266,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder addPKHBKFNODPI(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder builderForValue) {
@@ -1280,7 +1280,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder addAllPKHBKFNODPI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> values) {
@@ -1295,7 +1295,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder clearPKHBKFNODPI() {
         if (pKHBKFNODPIBuilder_ == null) {
@@ -1308,7 +1308,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public Builder removePKHBKFNODPI(int index) {
         if (pKHBKFNODPIBuilder_ == null) {
@@ -1321,14 +1321,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder getPKHBKFNODPIBuilder(
           int index) {
         return internalGetPKHBKFNODPIFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder getPKHBKFNODPIOrBuilder(
           int index) {
@@ -1338,7 +1338,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> 
            getPKHBKFNODPIOrBuilderList() {
@@ -1349,14 +1349,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder addPKHBKFNODPIBuilder() {
         return internalGetPKHBKFNODPIFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder addPKHBKFNODPIBuilder(
           int index) {
@@ -1364,7 +1364,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SkillCdInfo PKHBKFNODPI = 4;</code>
+       * <code>repeated .SkillCdInfo PKHBKFNODPI = 20002;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder> 
            getPKHBKFNODPIBuilderList() {
@@ -1398,7 +1398,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> gJMIADFNGDFBuilder_;
 
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> getGJMIADFNGDFList() {
         if (gJMIADFNGDFBuilder_ == null) {
@@ -1408,7 +1408,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public int getGJMIADFNGDFCount() {
         if (gJMIADFNGDFBuilder_ == null) {
@@ -1418,7 +1418,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo getGJMIADFNGDF(int index) {
         if (gJMIADFNGDFBuilder_ == null) {
@@ -1428,7 +1428,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder setGJMIADFNGDF(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo value) {
@@ -1443,7 +1443,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder setGJMIADFNGDF(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder builderForValue) {
@@ -1457,7 +1457,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder addGJMIADFNGDF(emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo value) {
         if (gJMIADFNGDFBuilder_ == null) {
@@ -1471,7 +1471,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder addGJMIADFNGDF(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo value) {
@@ -1486,7 +1486,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder addGJMIADFNGDF(
           emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder builderForValue) {
@@ -1500,7 +1500,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder addGJMIADFNGDF(
           int index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder builderForValue) {
@@ -1514,7 +1514,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder addAllGJMIADFNGDF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo> values) {
@@ -1529,7 +1529,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder clearGJMIADFNGDF() {
         if (gJMIADFNGDFBuilder_ == null) {
@@ -1542,7 +1542,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public Builder removeGJMIADFNGDF(int index) {
         if (gJMIADFNGDFBuilder_ == null) {
@@ -1555,14 +1555,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder getGJMIADFNGDFBuilder(
           int index) {
         return internalGetGJMIADFNGDFFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder getGJMIADFNGDFOrBuilder(
           int index) {
@@ -1572,7 +1572,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfoOrBuilder> 
            getGJMIADFNGDFOrBuilderList() {
@@ -1583,14 +1583,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder addGJMIADFNGDFBuilder() {
         return internalGetGJMIADFNGDFFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder addGJMIADFNGDFBuilder(
           int index) {
@@ -1598,7 +1598,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SkillCdInfo GJMIADFNGDF = 5;</code>
+       * <code>repeated .SkillCdInfo GJMIADFNGDF = 20003;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SkillCdInfoOuterClass.SkillCdInfo.Builder> 
            getGJMIADFNGDFBuilderList() {
@@ -1623,14 +1623,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM, emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM.Builder, emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEMOrBuilder> jDFIPNGEHHGBuilder_;
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        * @return Whether the jDFIPNGEHHG field is set.
        */
       public boolean hasJDFIPNGEHHG() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        * @return The jDFIPNGEHHG.
        */
       public emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM getJDFIPNGEHHG() {
@@ -1641,7 +1641,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        */
       public Builder setJDFIPNGEHHG(emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM value) {
         if (jDFIPNGEHHGBuilder_ == null) {
@@ -1655,7 +1655,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        */
       public Builder setJDFIPNGEHHG(
           emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM.Builder builderForValue) {
@@ -1669,7 +1669,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        */
       public Builder mergeJDFIPNGEHHG(emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM value) {
         if (jDFIPNGEHHGBuilder_ == null) {
@@ -1690,7 +1690,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        */
       public Builder clearJDFIPNGEHHG() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -1703,7 +1703,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        */
       public emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM.Builder getJDFIPNGEHHGBuilder() {
         bitField0_ |= 0x00000010;
@@ -1711,7 +1711,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetJDFIPNGEHHGFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        */
       public emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEMOrBuilder getJDFIPNGEHHGOrBuilder() {
         if (jDFIPNGEHHGBuilder_ != null) {
@@ -1722,7 +1722,7 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 6;</code>
+       * <code>.BGNBJMCFEEM JDFIPNGEHHG = 20004;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM, emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEM.Builder, emu.grasscutter.net.proto.BGNBJMCFEEMOuterClass.BGNBJMCFEEMOrBuilder> 
@@ -1837,14 +1837,14 @@ public final class AGDDMMIAGHCOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021AGDDMMIAGHC.proto\032\021BGNBJMCFEEM.proto\032\021" +
       "SkillCdInfo.proto\032\023_CurrentPhase.proto\032 " +
-      "_TacticReturnToBornPosInfo.proto\"\342\001\n\013AGD" +
-      "DMMIAGHC\022#\n\013AMEILFAPLBD\030\001 \001(\0132\016._Current" +
-      "Phase\0220\n\013HNIIHEABBNM\030\003 \001(\0132\033._TacticRetu" +
-      "rnToBornPosInfo\022!\n\013PKHBKFNODPI\030\004 \003(\0132\014.S" +
-      "killCdInfo\022!\n\013GJMIADFNGDF\030\005 \003(\0132\014.SkillC" +
-      "dInfo\022!\n\013JDFIPNGEHHG\030\006 \001(\0132\014.BGNBJMCFEEM" +
-      "\022\023\n\013AIFNFGFAJOC\030\002 \001(\rB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "_TacticReturnToBornPosInfo.proto\"\354\001\n\013AGD" +
+      "DMMIAGHC\022%\n\013AMEILFAPLBD\030\240\234\001 \001(\0132\016._Curre" +
+      "ntPhase\0222\n\013HNIIHEABBNM\030\241\234\001 \001(\0132\033._Tactic" +
+      "ReturnToBornPosInfo\022#\n\013PKHBKFNODPI\030\242\234\001 \003" +
+      "(\0132\014.SkillCdInfo\022#\n\013GJMIADFNGDF\030\243\234\001 \003(\0132" +
+      "\014.SkillCdInfo\022#\n\013JDFIPNGEHHG\030\244\234\001 \001(\0132\014.B" +
+      "GNBJMCFEEM\022\023\n\013AIFNFGFAJOC\030\002 \001(\rB\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

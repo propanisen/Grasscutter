@@ -31,23 +31,23 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool APBIKEACDGL = 3;</code>
+     * <code>bool APBIKEACDGL = 20000;</code>
      * @return The aPBIKEACDGL.
      */
     boolean getAPBIKEACDGL();
 
     /**
-     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
      * @return Whether the effigyChallengeV5SocialInfo field is set.
      */
     boolean hasEffigyChallengeV5SocialInfo();
     /**
-     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
      * @return The effigyChallengeV5SocialInfo.
      */
     emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo getEffigyChallengeV5SocialInfo();
     /**
-     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
      */
     emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfoOrBuilder getEffigyChallengeV5SocialInfoOrBuilder();
 
@@ -101,7 +101,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
     public enum ValueCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      EFFIGY_CHALLENGE_V_5_SOCIAL_INFO(915),
+      EFFIGY_CHALLENGE_V_5_SOCIAL_INFO(20001),
       VALUE_NOT_SET(0);
       private final int value;
       private ValueCase(int value) {
@@ -119,7 +119,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
 
       public static ValueCase forNumber(int value) {
         switch (value) {
-          case 915: return EFFIGY_CHALLENGE_V_5_SOCIAL_INFO;
+          case 20001: return EFFIGY_CHALLENGE_V_5_SOCIAL_INFO;
           case 0: return VALUE_NOT_SET;
           default: return null;
         }
@@ -135,10 +135,10 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
           valueCase_);
     }
 
-    public static final int APBIKEACDGL_FIELD_NUMBER = 3;
+    public static final int APBIKEACDGL_FIELD_NUMBER = 20000;
     private boolean aPBIKEACDGL_ = false;
     /**
-     * <code>bool APBIKEACDGL = 3;</code>
+     * <code>bool APBIKEACDGL = 20000;</code>
      * @return The aPBIKEACDGL.
      */
     @java.lang.Override
@@ -146,32 +146,32 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
       return aPBIKEACDGL_;
     }
 
-    public static final int EFFIGY_CHALLENGE_V_5_SOCIAL_INFO_FIELD_NUMBER = 915;
+    public static final int EFFIGY_CHALLENGE_V_5_SOCIAL_INFO_FIELD_NUMBER = 20001;
     /**
-     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
      * @return Whether the effigyChallengeV5SocialInfo field is set.
      */
     @java.lang.Override
     public boolean hasEffigyChallengeV5SocialInfo() {
-      return valueCase_ == 915;
+      return valueCase_ == 20001;
     }
     /**
-     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
      * @return The effigyChallengeV5SocialInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo getEffigyChallengeV5SocialInfo() {
-      if (valueCase_ == 915) {
+      if (valueCase_ == 20001) {
          return (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_;
       }
       return emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.getDefaultInstance();
     }
     /**
-     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+     * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfoOrBuilder getEffigyChallengeV5SocialInfoOrBuilder() {
-      if (valueCase_ == 915) {
+      if (valueCase_ == 20001) {
          return (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_;
       }
       return emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.getDefaultInstance();
@@ -192,10 +192,10 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (aPBIKEACDGL_ != false) {
-        output.writeBool(3, aPBIKEACDGL_);
+        output.writeBool(20000, aPBIKEACDGL_);
       }
-      if (valueCase_ == 915) {
-        output.writeMessage(915, (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_);
+      if (valueCase_ == 20001) {
+        output.writeMessage(20001, (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -203,11 +203,11 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (aPBIKEACDGL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, aPBIKEACDGL_);
+          .computeBoolSize(20000, aPBIKEACDGL_);
       }
-      if (valueCase_ == 915) {
+      if (valueCase_ == 20001) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(915, (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_);
+          .computeMessageSize(20001, (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_);
       }
       return size;
     }
@@ -237,7 +237,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
           != other.getAPBIKEACDGL()) return false;
       if (!getValueCase().equals(other.getValueCase())) return false;
       switch (valueCase_) {
-        case 915:
+        case 20001:
           if (!getEffigyChallengeV5SocialInfo()
               .equals(other.getEffigyChallengeV5SocialInfo())) return false;
           break;
@@ -259,7 +259,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getAPBIKEACDGL());
       switch (valueCase_) {
-        case 915:
+        case 20001:
           hash = (37 * hash) + EFFIGY_CHALLENGE_V_5_SOCIAL_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getEffigyChallengeV5SocialInfo().hashCode();
           break;
@@ -445,7 +445,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.POODJGCIHIEOuterClass.POODJGCIHIE result) {
         result.valueCase_ = valueCase_;
         result.value_ = this.value_;
-        if (valueCase_ == 915 &&
+        if (valueCase_ == 20001 &&
             effigyChallengeV5SocialInfoBuilder_ != null) {
           result.value_ = effigyChallengeV5SocialInfoBuilder_.build();
         }
@@ -499,18 +499,18 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 160000: {
                 aPBIKEACDGL_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 7322: {
+              } // case 160000
+              case 160010: {
                 input.readMessage(
                     internalGetEffigyChallengeV5SocialInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                valueCase_ = 915;
+                valueCase_ = 20001;
                 break;
-              } // case 7322
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -545,7 +545,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean aPBIKEACDGL_ ;
       /**
-       * <code>bool APBIKEACDGL = 3;</code>
+       * <code>bool APBIKEACDGL = 20000;</code>
        * @return The aPBIKEACDGL.
        */
       @java.lang.Override
@@ -553,7 +553,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
         return aPBIKEACDGL_;
       }
       /**
-       * <code>bool APBIKEACDGL = 3;</code>
+       * <code>bool APBIKEACDGL = 20000;</code>
        * @param value The aPBIKEACDGL to set.
        * @return This builder for chaining.
        */
@@ -565,7 +565,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool APBIKEACDGL = 3;</code>
+       * <code>bool APBIKEACDGL = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAPBIKEACDGL() {
@@ -578,33 +578,33 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo, emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfoOrBuilder> effigyChallengeV5SocialInfoBuilder_;
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        * @return Whether the effigyChallengeV5SocialInfo field is set.
        */
       @java.lang.Override
       public boolean hasEffigyChallengeV5SocialInfo() {
-        return valueCase_ == 915;
+        return valueCase_ == 20001;
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        * @return The effigyChallengeV5SocialInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo getEffigyChallengeV5SocialInfo() {
         if (effigyChallengeV5SocialInfoBuilder_ == null) {
-          if (valueCase_ == 915) {
+          if (valueCase_ == 20001) {
             return (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_;
           }
           return emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.getDefaultInstance();
         } else {
-          if (valueCase_ == 915) {
+          if (valueCase_ == 20001) {
             return effigyChallengeV5SocialInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        */
       public Builder setEffigyChallengeV5SocialInfo(emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo value) {
         if (effigyChallengeV5SocialInfoBuilder_ == null) {
@@ -614,11 +614,11 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           effigyChallengeV5SocialInfoBuilder_.setMessage(value);
         }
-        valueCase_ = 915;
+        valueCase_ = 20001;
         return this;
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        */
       public Builder setEffigyChallengeV5SocialInfo(
           emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.Builder builderForValue) {
@@ -628,15 +628,15 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           effigyChallengeV5SocialInfoBuilder_.setMessage(builderForValue.build());
         }
-        valueCase_ = 915;
+        valueCase_ = 20001;
         return this;
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        */
       public Builder mergeEffigyChallengeV5SocialInfo(emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo value) {
         if (effigyChallengeV5SocialInfoBuilder_ == null) {
-          if (valueCase_ == 915 &&
+          if (valueCase_ == 20001 &&
               value_ != emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.getDefaultInstance()) {
             value_ = emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.newBuilder((emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_)
                 .mergeFrom(value).buildPartial();
@@ -645,27 +645,27 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (valueCase_ == 915) {
+          if (valueCase_ == 20001) {
             effigyChallengeV5SocialInfoBuilder_.mergeFrom(value);
           } else {
             effigyChallengeV5SocialInfoBuilder_.setMessage(value);
           }
         }
-        valueCase_ = 915;
+        valueCase_ = 20001;
         return this;
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        */
       public Builder clearEffigyChallengeV5SocialInfo() {
         if (effigyChallengeV5SocialInfoBuilder_ == null) {
-          if (valueCase_ == 915) {
+          if (valueCase_ == 20001) {
             valueCase_ = 0;
             value_ = null;
             onChanged();
           }
         } else {
-          if (valueCase_ == 915) {
+          if (valueCase_ == 20001) {
             valueCase_ = 0;
             value_ = null;
           }
@@ -674,33 +674,33 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        */
       public emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.Builder getEffigyChallengeV5SocialInfoBuilder() {
         return internalGetEffigyChallengeV5SocialInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfoOrBuilder getEffigyChallengeV5SocialInfoOrBuilder() {
-        if ((valueCase_ == 915) && (effigyChallengeV5SocialInfoBuilder_ != null)) {
+        if ((valueCase_ == 20001) && (effigyChallengeV5SocialInfoBuilder_ != null)) {
           return effigyChallengeV5SocialInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (valueCase_ == 915) {
+          if (valueCase_ == 20001) {
             return (emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo) value_;
           }
           return emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 915;</code>
+       * <code>._EffigyChallengeV5SocialInfo effigy_challenge_v_5_social_info = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo, emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfoOrBuilder> 
           internalGetEffigyChallengeV5SocialInfoFieldBuilder() {
         if (effigyChallengeV5SocialInfoBuilder_ == null) {
-          if (!(valueCase_ == 915)) {
+          if (!(valueCase_ == 20001)) {
             value_ = emu.grasscutter.net.proto.EffigyChallengeV5SocialInfo._EffigyChallengeV5SocialInfo.getDefaultInstance();
           }
           effigyChallengeV5SocialInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -710,7 +710,7 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           value_ = null;
         }
-        valueCase_ = 915;
+        valueCase_ = 20001;
         onChanged();
         return effigyChallengeV5SocialInfoBuilder_;
       }
@@ -781,11 +781,11 @@ public final class POODJGCIHIEOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021POODJGCIHIE.proto\032\"_EffigyChallengeV5S" +
-      "ocialInfo.proto\"w\n\013POODJGCIHIE\022\023\n\013APBIKE" +
-      "ACDGL\030\003 \001(\010\022J\n effigy_challenge_v_5_soci" +
-      "al_info\030\223\007 \001(\0132\035._EffigyChallengeV5Socia" +
-      "lInfoH\000B\007\n\005valueB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "ocialInfo.proto\"z\n\013POODJGCIHIE\022\025\n\013APBIKE" +
+      "ACDGL\030\240\234\001 \001(\010\022K\n effigy_challenge_v_5_so" +
+      "cial_info\030\241\234\001 \001(\0132\035._EffigyChallengeV5So" +
+      "cialInfoH\000B\007\n\005valueB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

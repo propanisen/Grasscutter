@@ -76,32 +76,32 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
     emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINIOrBuilder getFBHDPNAJDJOOrBuilder();
 
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
      * @return Whether the flightGearInfo field is set.
      */
     boolean hasFlightGearInfo();
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
      * @return The flightGearInfo.
      */
     emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo getFlightGearInfo();
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
      */
     emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder();
 
     /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
      * @return Whether the targetShootingInfo field is set.
      */
     boolean hasTargetShootingInfo();
     /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
      * @return The targetShootingInfo.
      */
     emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo getTargetShootingInfo();
     /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
      */
     emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder getTargetShootingInfoOrBuilder();
   }
@@ -226,10 +226,10 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       return fBHDPNAJDJO_ == null ? emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.getDefaultInstance() : fBHDPNAJDJO_;
     }
 
-    public static final int _FLIGHT_GEAR_INFO_FIELD_NUMBER = 5;
+    public static final int _FLIGHT_GEAR_INFO_FIELD_NUMBER = 20003;
     private emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo FlightGearInfo_;
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
      * @return Whether the flightGearInfo field is set.
      */
     @java.lang.Override
@@ -237,7 +237,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
      * @return The flightGearInfo.
      */
     @java.lang.Override
@@ -245,17 +245,17 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
     }
     /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
       return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
     }
 
-    public static final int _TARGET_SHOOTING_INFO_FIELD_NUMBER = 1;
+    public static final int _TARGET_SHOOTING_INFO_FIELD_NUMBER = 20004;
     private emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo TargetShootingInfo_;
     /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
      * @return Whether the targetShootingInfo field is set.
      */
     @java.lang.Override
@@ -263,7 +263,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       return ((bitField0_ & 0x00000010) != 0);
     }
     /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
      * @return The targetShootingInfo.
      */
     @java.lang.Override
@@ -271,7 +271,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       return TargetShootingInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.getDefaultInstance() : TargetShootingInfo_;
     }
     /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder getTargetShootingInfoOrBuilder() {
@@ -292,12 +292,6 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000010) != 0)) {
-        output.writeMessage(1, getTargetShootingInfo());
-      }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(5, getFlightGearInfo());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getCLJOHONMNEH());
       }
@@ -307,18 +301,16 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(20002, getFBHDPNAJDJO());
       }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(20003, getFlightGearInfo());
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeMessage(20004, getTargetShootingInfo());
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000010) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getTargetShootingInfo());
-      }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getFlightGearInfo());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, getCLJOHONMNEH());
@@ -330,6 +322,14 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20002, getFBHDPNAJDJO());
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20003, getFlightGearInfo());
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20004, getTargetShootingInfo());
       }
       return size;
     }
@@ -695,20 +695,6 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetTargetShootingInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 10
-              case 42: {
-                input.readMessage(
-                    internalGetFlightGearInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 42
               case 160002: {
                 input.readMessage(
                     internalGetCLJOHONMNEHFieldBuilder().getBuilder(),
@@ -730,6 +716,20 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
                 bitField0_ |= 0x00000004;
                 break;
               } // case 160018
+              case 160026: {
+                input.readMessage(
+                    internalGetFlightGearInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160026
+              case 160034: {
+                input.readMessage(
+                    internalGetTargetShootingInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160034
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1108,14 +1108,14 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder> FlightGearInfoBuilder_;
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        * @return Whether the flightGearInfo field is set.
        */
       public boolean hasFlightGearInfo() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        * @return The flightGearInfo.
        */
       public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo getFlightGearInfo() {
@@ -1126,7 +1126,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        */
       public Builder setFlightGearInfo(emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo value) {
         if (FlightGearInfoBuilder_ == null) {
@@ -1140,7 +1140,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        */
       public Builder setFlightGearInfo(
           emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder builderForValue) {
@@ -1154,7 +1154,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        */
       public Builder mergeFlightGearInfo(emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo value) {
         if (FlightGearInfoBuilder_ == null) {
@@ -1175,7 +1175,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        */
       public Builder clearFlightGearInfo() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1188,7 +1188,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        */
       public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder getFlightGearInfoBuilder() {
         bitField0_ |= 0x00000008;
@@ -1196,7 +1196,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return internalGetFlightGearInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        */
       public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
         if (FlightGearInfoBuilder_ != null) {
@@ -1207,7 +1207,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 20003;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder> 
@@ -1227,14 +1227,14 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo, emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder> TargetShootingInfoBuilder_;
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        * @return Whether the targetShootingInfo field is set.
        */
       public boolean hasTargetShootingInfo() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        * @return The targetShootingInfo.
        */
       public emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo getTargetShootingInfo() {
@@ -1245,7 +1245,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        */
       public Builder setTargetShootingInfo(emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo value) {
         if (TargetShootingInfoBuilder_ == null) {
@@ -1259,7 +1259,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        */
       public Builder setTargetShootingInfo(
           emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.Builder builderForValue) {
@@ -1273,7 +1273,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        */
       public Builder mergeTargetShootingInfo(emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo value) {
         if (TargetShootingInfoBuilder_ == null) {
@@ -1294,7 +1294,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        */
       public Builder clearTargetShootingInfo() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -1307,7 +1307,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        */
       public emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.Builder getTargetShootingInfoBuilder() {
         bitField0_ |= 0x00000010;
@@ -1315,7 +1315,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         return internalGetTargetShootingInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        */
       public emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder getTargetShootingInfoOrBuilder() {
         if (TargetShootingInfoBuilder_ != null) {
@@ -1326,7 +1326,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+       * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 20004;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo, emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder> 
@@ -1411,15 +1411,15 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       "GNMMCFCPD.proto\032\021GBAOLFCECGM.proto\032\021PKLE" +
       "FDLHINI.proto\032&_PenumbraAdventureFlightG" +
       "earInfo.proto\032*_PenumbraAdventureTargetS" +
-      "hootingInfo.proto\"\221\002\n\034_PenumbraAdventure" +
+      "hootingInfo.proto\"\225\002\n\034_PenumbraAdventure" +
       "DetailInfo\022#\n\013CLJOHONMNEH\030\240\234\001 \001(\0132\014.APGN" +
       "MMCFCPD\022#\n\013LLHAEBMBODJ\030\241\234\001 \001(\0132\014.GBAOLFC" +
       "ECGM\022#\n\013FBHDPNAJDJO\030\242\234\001 \001(\0132\014.PKLEFDLHIN" +
-      "I\022<\n\021_flight_gear_info\030\005 \001(\0132!._Penumbra" +
-      "AdventureFlightGearInfo\022D\n\025_target_shoot" +
-      "ing_info\030\001 \001(\0132%._PenumbraAdventureTarge" +
-      "tShootingInfoB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "I\022>\n\021_flight_gear_info\030\243\234\001 \001(\0132!._Penumb" +
+      "raAdventureFlightGearInfo\022F\n\025_target_sho" +
+      "oting_info\030\244\234\001 \001(\0132%._PenumbraAdventureT" +
+      "argetShootingInfoB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

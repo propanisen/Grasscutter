@@ -82,13 +82,13 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     int getJOHCCPGDECJ(int index);
 
     /**
-     * <code>uint32 ILEHAFHFMJN = 14;</code>
+     * <code>uint32 ILEHAFHFMJN = 5;</code>
      * @return The iLEHAFHFMJN.
      */
     int getILEHAFHFMJN();
 
     /**
-     * <code>uint32 progress = 15;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     int getProgress();
@@ -100,7 +100,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     boolean getIsWeekActiveViewed();
 
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 6;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -240,10 +240,10 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     }
     private int jOHCCPGDECJMemoizedSerializedSize = -1;
 
-    public static final int ILEHAFHFMJN_FIELD_NUMBER = 14;
+    public static final int ILEHAFHFMJN_FIELD_NUMBER = 5;
     private int iLEHAFHFMJN_ = 0;
     /**
-     * <code>uint32 ILEHAFHFMJN = 14;</code>
+     * <code>uint32 ILEHAFHFMJN = 5;</code>
      * @return The iLEHAFHFMJN.
      */
     @java.lang.Override
@@ -251,10 +251,10 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       return iLEHAFHFMJN_;
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 15;
+    public static final int PROGRESS_FIELD_NUMBER = 8;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 15;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     @java.lang.Override
@@ -273,10 +273,10 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       return IsWeekActiveViewed_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 2;
+    public static final int AVATAR_ID_FIELD_NUMBER = 6;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 6;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -299,17 +299,17 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (iLEHAFHFMJN_ != 0) {
+        output.writeUInt32(5, iLEHAFHFMJN_);
+      }
       if (avatarId_ != 0) {
-        output.writeUInt32(2, avatarId_);
+        output.writeUInt32(6, avatarId_);
+      }
+      if (progress_ != 0) {
+        output.writeUInt32(8, progress_);
       }
       if (IsWeekActiveViewed_ != false) {
         output.writeBool(12, IsWeekActiveViewed_);
-      }
-      if (iLEHAFHFMJN_ != 0) {
-        output.writeUInt32(14, iLEHAFHFMJN_);
-      }
-      if (progress_ != 0) {
-        output.writeUInt32(15, progress_);
       }
       if (getRewardWeekListList().size() > 0) {
         output.writeUInt32NoTag(160002);
@@ -336,21 +336,21 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (iLEHAFHFMJN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, iLEHAFHFMJN_);
+      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, avatarId_);
+          .computeUInt32Size(6, avatarId_);
+      }
+      if (progress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, progress_);
       }
       if (IsWeekActiveViewed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, IsWeekActiveViewed_);
-      }
-      if (iLEHAFHFMJN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, iLEHAFHFMJN_);
-      }
-      if (progress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, progress_);
       }
       {
         int dataSize = 0;
@@ -742,26 +742,26 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 40: {
+                iLEHAFHFMJN_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 48: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 16
+              } // case 48
+              case 64: {
+                progress_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 64
               case 96: {
                 IsWeekActiveViewed_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 96
-              case 112: {
-                iLEHAFHFMJN_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
-              case 120: {
-                progress_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 120
               case 160000: {
                 int v = input.readUInt32();
                 ensureRewardWeekListIsMutable();
@@ -1081,7 +1081,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
 
       private int iLEHAFHFMJN_ ;
       /**
-       * <code>uint32 ILEHAFHFMJN = 14;</code>
+       * <code>uint32 ILEHAFHFMJN = 5;</code>
        * @return The iLEHAFHFMJN.
        */
       @java.lang.Override
@@ -1089,7 +1089,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return iLEHAFHFMJN_;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 14;</code>
+       * <code>uint32 ILEHAFHFMJN = 5;</code>
        * @param value The iLEHAFHFMJN to set.
        * @return This builder for chaining.
        */
@@ -1101,7 +1101,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 14;</code>
+       * <code>uint32 ILEHAFHFMJN = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearILEHAFHFMJN() {
@@ -1113,7 +1113,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -1121,7 +1121,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return progress_;
       }
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
@@ -1133,7 +1133,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
@@ -1177,7 +1177,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -1185,7 +1185,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -1197,7 +1197,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -1275,9 +1275,9 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       "\n\033_WeekActiveDetailInfo.proto\"\310\001\n\025_WeekA" +
       "ctiveDetailInfo\022\033\n\021_reward_week_list\030\240\234\001" +
       " \003(\r\022!\n\027_claimed_avatar_id_list\030\241\234\001 \003(\r\022" +
-      "\025\n\013JOHCCPGDECJ\030\242\234\001 \003(\r\022\023\n\013ILEHAFHFMJN\030\016 " +
-      "\001(\r\022\020\n\010progress\030\017 \001(\r\022\036\n\026_is_week_active" +
-      "_viewed\030\014 \001(\010\022\021\n\tavatar_id\030\002 \001(\rB\033\n\031emu." +
+      "\025\n\013JOHCCPGDECJ\030\242\234\001 \003(\r\022\023\n\013ILEHAFHFMJN\030\005 " +
+      "\001(\r\022\020\n\010progress\030\010 \001(\r\022\036\n\026_is_week_active" +
+      "_viewed\030\014 \001(\010\022\021\n\tavatar_id\030\006 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

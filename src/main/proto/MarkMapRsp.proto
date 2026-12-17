@@ -6,6 +6,6 @@ import "MapMarkPoint.proto";
 import "Retcode.proto";
 
 message MarkMapRsp {
-  repeated MapMarkPoint mark_list = 10;
-  int32 retcode = 5;
+  repeated MapMarkPoint mark_list = 11;
+  int32 retcode = 7;
 }

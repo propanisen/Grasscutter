@@ -31,25 +31,25 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> 
         getMapAreaInfoListList();
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo getMapAreaInfoList(int index);
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     int getMapAreaInfoListCount();
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfoOrBuilder> 
         getMapAreaInfoListOrBuilderList();
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfoOrBuilder getMapAreaInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.MapAreaChangeNotifyOuterClass.MapAreaChangeNotify.class, emu.grasscutter.net.proto.MapAreaChangeNotifyOuterClass.MapAreaChangeNotify.Builder.class);
     }
 
-    public static final int MAP_AREA_INFO_LIST_FIELD_NUMBER = 14;
+    public static final int MAP_AREA_INFO_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> mapAreaInfoList_;
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> getMapAreaInfoListList() {
       return mapAreaInfoList_;
     }
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
       return mapAreaInfoList_;
     }
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     @java.lang.Override
     public int getMapAreaInfoListCount() {
       return mapAreaInfoList_.size();
     }
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo getMapAreaInfoList(int index) {
       return mapAreaInfoList_.get(index);
     }
     /**
-     * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+     * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfoOrBuilder getMapAreaInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < mapAreaInfoList_.size(); i++) {
-        output.writeMessage(14, mapAreaInfoList_.get(i));
+        output.writeMessage(6, mapAreaInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 114: {
+              case 50: {
                 emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.parser(),
@@ -469,7 +469,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
                   mapAreaInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfoOrBuilder> mapAreaInfoListBuilder_;
 
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> getMapAreaInfoListList() {
         if (mapAreaInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public int getMapAreaInfoListCount() {
         if (mapAreaInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo getMapAreaInfoList(int index) {
         if (mapAreaInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder setMapAreaInfoList(
           int index, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo value) {
@@ -545,7 +545,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder setMapAreaInfoList(
           int index, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder addMapAreaInfoList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo value) {
         if (mapAreaInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder addMapAreaInfoList(
           int index, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo value) {
@@ -588,7 +588,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder addMapAreaInfoList(
           emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder addMapAreaInfoList(
           int index, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder addAllMapAreaInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> values) {
@@ -631,7 +631,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder clearMapAreaInfoList() {
         if (mapAreaInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public Builder removeMapAreaInfoList(int index) {
         if (mapAreaInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder getMapAreaInfoListBuilder(
           int index) {
         return internalGetMapAreaInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfoOrBuilder getMapAreaInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfoOrBuilder> 
            getMapAreaInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder addMapAreaInfoListBuilder() {
         return internalGetMapAreaInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder addMapAreaInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .MapAreaInfo map_area_info_list = 14;</code>
+       * <code>repeated .MapAreaInfo map_area_info_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder> 
            getMapAreaInfoListBuilderList() {
@@ -788,7 +788,7 @@ public final class MapAreaChangeNotifyOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031MapAreaChangeNotify.proto\032\021MapAreaInfo" +
       ".proto\"?\n\023MapAreaChangeNotify\022(\n\022map_are" +
-      "a_info_list\030\016 \003(\0132\014.MapAreaInfoB\033\n\031emu.g" +
+      "a_info_list\030\006 \003(\0132\014.MapAreaInfoB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

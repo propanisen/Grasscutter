@@ -31,181 +31,181 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 JJLDHHACPLN = 1;</code>
+     * <code>uint32 JJLDHHACPLN = 20000;</code>
      * @return The jJLDHHACPLN.
      */
     int getJJLDHHACPLN();
 
     /**
-     * <code>uint32 PCENEBENCAG = 2;</code>
+     * <code>uint32 PCENEBENCAG = 20001;</code>
      * @return The pCENEBENCAG.
      */
     int getPCENEBENCAG();
 
     /**
-     * <code>uint32 LHJOFHCIKPG = 4;</code>
+     * <code>uint32 LHJOFHCIKPG = 20002;</code>
      * @return The lHJOFHCIKPG.
      */
     int getLHJOFHCIKPG();
 
     /**
-     * <code>uint32 end_time = 5;</code>
+     * <code>uint32 end_time = 14;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>uint32 schedule_id = 6;</code>
+     * <code>uint32 schedule_id = 9;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>uint32 MPAKKMCJCFM = 7;</code>
+     * <code>uint32 MPAKKMCJCFM = 20003;</code>
      * @return The mPAKKMCJCFM.
      */
     int getMPAKKMCJCFM();
 
     /**
-     * <code>uint32 _beyond_gacha_type = 9;</code>
+     * <code>uint32 _beyond_gacha_type = 20004;</code>
      * @return The beyondGachaType.
      */
     int getBeyondGachaType();
 
     /**
-     * <code>uint32 KBFFDHECBMD = 10;</code>
+     * <code>uint32 KBFFDHECBMD = 20005;</code>
      * @return The kBFFDHECBMD.
      */
     int getKBFFDHECBMD();
 
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> 
         getBeyondGachaUpInfoListList();
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getBeyondGachaUpInfoList(int index);
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     int getBeyondGachaUpInfoListCount();
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
         getBeyondGachaUpInfoListOrBuilderList();
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getBeyondGachaUpInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 begin_time = 13;</code>
+     * <code>uint32 begin_time = 15;</code>
      * @return The beginTime.
      */
     int getBeginTime();
 
     /**
-     * <code>uint32 daily_gacha_times = 14;</code>
+     * <code>uint32 daily_gacha_times = 3;</code>
      * @return The dailyGachaTimes.
      */
     int getDailyGachaTimes();
 
     /**
-     * <code>uint32 cost_item_id = 15;</code>
+     * <code>uint32 cost_item_id = 20006;</code>
      * @return The costItemId.
      */
     int getCostItemId();
 
     /**
-     * <code>string BPJGHNKKGOB = 285;</code>
+     * <code>string BPJGHNKKGOB = 20007;</code>
      * @return The bPJGHNKKGOB.
      */
     java.lang.String getBPJGHNKKGOB();
     /**
-     * <code>string BPJGHNKKGOB = 285;</code>
+     * <code>string BPJGHNKKGOB = 20007;</code>
      * @return The bytes for bPJGHNKKGOB.
      */
     com.google.protobuf.ByteString
         getBPJGHNKKGOBBytes();
 
     /**
-     * <code>string NBNBHGFGEJH = 541;</code>
+     * <code>string NBNBHGFGEJH = 20008;</code>
      * @return The nBNBHGFGEJH.
      */
     java.lang.String getNBNBHGFGEJH();
     /**
-     * <code>string NBNBHGFGEJH = 541;</code>
+     * <code>string NBNBHGFGEJH = 20008;</code>
      * @return The bytes for nBNBHGFGEJH.
      */
     com.google.protobuf.ByteString
         getNBNBHGFGEJHBytes();
 
     /**
-     * <code>uint32 GIMDINGLDOD = 576;</code>
+     * <code>uint32 GIMDINGLDOD = 20009;</code>
      * @return The gIMDINGLDOD.
      */
     int getGIMDINGLDOD();
 
     /**
-     * <code>string GGCAADCMPLG = 596;</code>
+     * <code>string GGCAADCMPLG = 20010;</code>
      * @return The gGCAADCMPLG.
      */
     java.lang.String getGGCAADCMPLG();
     /**
-     * <code>string GGCAADCMPLG = 596;</code>
+     * <code>string GGCAADCMPLG = 20010;</code>
      * @return The bytes for gGCAADCMPLG.
      */
     com.google.protobuf.ByteString
         getGGCAADCMPLGBytes();
 
     /**
-     * <code>string CEJAADICMCI = 688;</code>
+     * <code>string CEJAADICMCI = 20011;</code>
      * @return The cEJAADICMCI.
      */
     java.lang.String getCEJAADICMCI();
     /**
-     * <code>string CEJAADICMCI = 688;</code>
+     * <code>string CEJAADICMCI = 20011;</code>
      * @return The bytes for cEJAADICMCI.
      */
     com.google.protobuf.ByteString
         getCEJAADICMCIBytes();
 
     /**
-     * <code>string BLAPADGNLGE = 1258;</code>
+     * <code>string BLAPADGNLGE = 20012;</code>
      * @return The bLAPADGNLGE.
      */
     java.lang.String getBLAPADGNLGE();
     /**
-     * <code>string BLAPADGNLGE = 1258;</code>
+     * <code>string BLAPADGNLGE = 20012;</code>
      * @return The bytes for bLAPADGNLGE.
      */
     com.google.protobuf.ByteString
         getBLAPADGNLGEBytes();
 
     /**
-     * <code>string HNHPPGAGPOJ = 1546;</code>
+     * <code>string HNHPPGAGPOJ = 20013;</code>
      * @return The hNHPPGAGPOJ.
      */
     java.lang.String getHNHPPGAGPOJ();
     /**
-     * <code>string HNHPPGAGPOJ = 1546;</code>
+     * <code>string HNHPPGAGPOJ = 20013;</code>
      * @return The bytes for hNHPPGAGPOJ.
      */
     com.google.protobuf.ByteString
         getHNHPPGAGPOJBytes();
 
     /**
-     * <code>uint32 ONBHPCGJGHD = 1589;</code>
+     * <code>uint32 ONBHPCGJGHD = 20014;</code>
      * @return The oNBHPCGJGHD.
      */
     int getONBHPCGJGHD();
 
     /**
-     * <code>uint32 NPGMIFEJBGC = 1691;</code>
+     * <code>uint32 NPGMIFEJBGC = 20015;</code>
      * @return The nPGMIFEJBGC.
      */
     int getNPGMIFEJBGC();
@@ -263,10 +263,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.class, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder.class);
     }
 
-    public static final int JJLDHHACPLN_FIELD_NUMBER = 1;
+    public static final int JJLDHHACPLN_FIELD_NUMBER = 20000;
     private int jJLDHHACPLN_ = 0;
     /**
-     * <code>uint32 JJLDHHACPLN = 1;</code>
+     * <code>uint32 JJLDHHACPLN = 20000;</code>
      * @return The jJLDHHACPLN.
      */
     @java.lang.Override
@@ -274,10 +274,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return jJLDHHACPLN_;
     }
 
-    public static final int PCENEBENCAG_FIELD_NUMBER = 2;
+    public static final int PCENEBENCAG_FIELD_NUMBER = 20001;
     private int pCENEBENCAG_ = 0;
     /**
-     * <code>uint32 PCENEBENCAG = 2;</code>
+     * <code>uint32 PCENEBENCAG = 20001;</code>
      * @return The pCENEBENCAG.
      */
     @java.lang.Override
@@ -285,10 +285,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return pCENEBENCAG_;
     }
 
-    public static final int LHJOFHCIKPG_FIELD_NUMBER = 4;
+    public static final int LHJOFHCIKPG_FIELD_NUMBER = 20002;
     private int lHJOFHCIKPG_ = 0;
     /**
-     * <code>uint32 LHJOFHCIKPG = 4;</code>
+     * <code>uint32 LHJOFHCIKPG = 20002;</code>
      * @return The lHJOFHCIKPG.
      */
     @java.lang.Override
@@ -296,10 +296,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return lHJOFHCIKPG_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 5;
+    public static final int END_TIME_FIELD_NUMBER = 14;
     private int endTime_ = 0;
     /**
-     * <code>uint32 end_time = 5;</code>
+     * <code>uint32 end_time = 14;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -307,10 +307,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return endTime_;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 6;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 9;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 6;</code>
+     * <code>uint32 schedule_id = 9;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -318,10 +318,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return scheduleId_;
     }
 
-    public static final int MPAKKMCJCFM_FIELD_NUMBER = 7;
+    public static final int MPAKKMCJCFM_FIELD_NUMBER = 20003;
     private int mPAKKMCJCFM_ = 0;
     /**
-     * <code>uint32 MPAKKMCJCFM = 7;</code>
+     * <code>uint32 MPAKKMCJCFM = 20003;</code>
      * @return The mPAKKMCJCFM.
      */
     @java.lang.Override
@@ -329,10 +329,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return mPAKKMCJCFM_;
     }
 
-    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 9;
+    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 20004;
     private int BeyondGachaType_ = 0;
     /**
-     * <code>uint32 _beyond_gacha_type = 9;</code>
+     * <code>uint32 _beyond_gacha_type = 20004;</code>
      * @return The beyondGachaType.
      */
     @java.lang.Override
@@ -340,10 +340,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return BeyondGachaType_;
     }
 
-    public static final int KBFFDHECBMD_FIELD_NUMBER = 10;
+    public static final int KBFFDHECBMD_FIELD_NUMBER = 20005;
     private int kBFFDHECBMD_ = 0;
     /**
-     * <code>uint32 KBFFDHECBMD = 10;</code>
+     * <code>uint32 KBFFDHECBMD = 20005;</code>
      * @return The kBFFDHECBMD.
      */
     @java.lang.Override
@@ -351,18 +351,18 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return kBFFDHECBMD_;
     }
 
-    public static final int _BEYOND_GACHA_UP_INFO_LIST_FIELD_NUMBER = 12;
+    public static final int _BEYOND_GACHA_UP_INFO_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> BeyondGachaUpInfoList_;
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> getBeyondGachaUpInfoListList() {
       return BeyondGachaUpInfoList_;
     }
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
@@ -370,21 +370,21 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return BeyondGachaUpInfoList_;
     }
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     @java.lang.Override
     public int getBeyondGachaUpInfoListCount() {
       return BeyondGachaUpInfoList_.size();
     }
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getBeyondGachaUpInfoList(int index) {
       return BeyondGachaUpInfoList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+     * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getBeyondGachaUpInfoListOrBuilder(
@@ -392,10 +392,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return BeyondGachaUpInfoList_.get(index);
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 13;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 15;
     private int beginTime_ = 0;
     /**
-     * <code>uint32 begin_time = 13;</code>
+     * <code>uint32 begin_time = 15;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -403,10 +403,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return beginTime_;
     }
 
-    public static final int DAILY_GACHA_TIMES_FIELD_NUMBER = 14;
+    public static final int DAILY_GACHA_TIMES_FIELD_NUMBER = 3;
     private int dailyGachaTimes_ = 0;
     /**
-     * <code>uint32 daily_gacha_times = 14;</code>
+     * <code>uint32 daily_gacha_times = 3;</code>
      * @return The dailyGachaTimes.
      */
     @java.lang.Override
@@ -414,10 +414,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return dailyGachaTimes_;
     }
 
-    public static final int COST_ITEM_ID_FIELD_NUMBER = 15;
+    public static final int COST_ITEM_ID_FIELD_NUMBER = 20006;
     private int costItemId_ = 0;
     /**
-     * <code>uint32 cost_item_id = 15;</code>
+     * <code>uint32 cost_item_id = 20006;</code>
      * @return The costItemId.
      */
     @java.lang.Override
@@ -425,11 +425,11 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return costItemId_;
     }
 
-    public static final int BPJGHNKKGOB_FIELD_NUMBER = 285;
+    public static final int BPJGHNKKGOB_FIELD_NUMBER = 20007;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bPJGHNKKGOB_ = "";
     /**
-     * <code>string BPJGHNKKGOB = 285;</code>
+     * <code>string BPJGHNKKGOB = 20007;</code>
      * @return The bPJGHNKKGOB.
      */
     @java.lang.Override
@@ -446,7 +446,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string BPJGHNKKGOB = 285;</code>
+     * <code>string BPJGHNKKGOB = 20007;</code>
      * @return The bytes for bPJGHNKKGOB.
      */
     @java.lang.Override
@@ -464,11 +464,11 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int NBNBHGFGEJH_FIELD_NUMBER = 541;
+    public static final int NBNBHGFGEJH_FIELD_NUMBER = 20008;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nBNBHGFGEJH_ = "";
     /**
-     * <code>string NBNBHGFGEJH = 541;</code>
+     * <code>string NBNBHGFGEJH = 20008;</code>
      * @return The nBNBHGFGEJH.
      */
     @java.lang.Override
@@ -485,7 +485,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string NBNBHGFGEJH = 541;</code>
+     * <code>string NBNBHGFGEJH = 20008;</code>
      * @return The bytes for nBNBHGFGEJH.
      */
     @java.lang.Override
@@ -503,10 +503,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int GIMDINGLDOD_FIELD_NUMBER = 576;
+    public static final int GIMDINGLDOD_FIELD_NUMBER = 20009;
     private int gIMDINGLDOD_ = 0;
     /**
-     * <code>uint32 GIMDINGLDOD = 576;</code>
+     * <code>uint32 GIMDINGLDOD = 20009;</code>
      * @return The gIMDINGLDOD.
      */
     @java.lang.Override
@@ -514,11 +514,11 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return gIMDINGLDOD_;
     }
 
-    public static final int GGCAADCMPLG_FIELD_NUMBER = 596;
+    public static final int GGCAADCMPLG_FIELD_NUMBER = 20010;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gGCAADCMPLG_ = "";
     /**
-     * <code>string GGCAADCMPLG = 596;</code>
+     * <code>string GGCAADCMPLG = 20010;</code>
      * @return The gGCAADCMPLG.
      */
     @java.lang.Override
@@ -535,7 +535,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string GGCAADCMPLG = 596;</code>
+     * <code>string GGCAADCMPLG = 20010;</code>
      * @return The bytes for gGCAADCMPLG.
      */
     @java.lang.Override
@@ -553,11 +553,11 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int CEJAADICMCI_FIELD_NUMBER = 688;
+    public static final int CEJAADICMCI_FIELD_NUMBER = 20011;
     @SuppressWarnings("serial")
     private volatile java.lang.Object cEJAADICMCI_ = "";
     /**
-     * <code>string CEJAADICMCI = 688;</code>
+     * <code>string CEJAADICMCI = 20011;</code>
      * @return The cEJAADICMCI.
      */
     @java.lang.Override
@@ -574,7 +574,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string CEJAADICMCI = 688;</code>
+     * <code>string CEJAADICMCI = 20011;</code>
      * @return The bytes for cEJAADICMCI.
      */
     @java.lang.Override
@@ -592,11 +592,11 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int BLAPADGNLGE_FIELD_NUMBER = 1258;
+    public static final int BLAPADGNLGE_FIELD_NUMBER = 20012;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bLAPADGNLGE_ = "";
     /**
-     * <code>string BLAPADGNLGE = 1258;</code>
+     * <code>string BLAPADGNLGE = 20012;</code>
      * @return The bLAPADGNLGE.
      */
     @java.lang.Override
@@ -613,7 +613,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string BLAPADGNLGE = 1258;</code>
+     * <code>string BLAPADGNLGE = 20012;</code>
      * @return The bytes for bLAPADGNLGE.
      */
     @java.lang.Override
@@ -631,11 +631,11 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int HNHPPGAGPOJ_FIELD_NUMBER = 1546;
+    public static final int HNHPPGAGPOJ_FIELD_NUMBER = 20013;
     @SuppressWarnings("serial")
     private volatile java.lang.Object hNHPPGAGPOJ_ = "";
     /**
-     * <code>string HNHPPGAGPOJ = 1546;</code>
+     * <code>string HNHPPGAGPOJ = 20013;</code>
      * @return The hNHPPGAGPOJ.
      */
     @java.lang.Override
@@ -652,7 +652,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
     /**
-     * <code>string HNHPPGAGPOJ = 1546;</code>
+     * <code>string HNHPPGAGPOJ = 20013;</code>
      * @return The bytes for hNHPPGAGPOJ.
      */
     @java.lang.Override
@@ -670,10 +670,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int ONBHPCGJGHD_FIELD_NUMBER = 1589;
+    public static final int ONBHPCGJGHD_FIELD_NUMBER = 20014;
     private int oNBHPCGJGHD_ = 0;
     /**
-     * <code>uint32 ONBHPCGJGHD = 1589;</code>
+     * <code>uint32 ONBHPCGJGHD = 20014;</code>
      * @return The oNBHPCGJGHD.
      */
     @java.lang.Override
@@ -681,10 +681,10 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
       return oNBHPCGJGHD_;
     }
 
-    public static final int NPGMIFEJBGC_FIELD_NUMBER = 1691;
+    public static final int NPGMIFEJBGC_FIELD_NUMBER = 20015;
     private int nPGMIFEJBGC_ = 0;
     /**
-     * <code>uint32 NPGMIFEJBGC = 1691;</code>
+     * <code>uint32 NPGMIFEJBGC = 20015;</code>
      * @return The nPGMIFEJBGC.
      */
     @java.lang.Override
@@ -706,104 +706,76 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jJLDHHACPLN_ != 0) {
-        output.writeUInt32(1, jJLDHHACPLN_);
-      }
-      if (pCENEBENCAG_ != 0) {
-        output.writeUInt32(2, pCENEBENCAG_);
-      }
-      if (lHJOFHCIKPG_ != 0) {
-        output.writeUInt32(4, lHJOFHCIKPG_);
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(5, endTime_);
-      }
-      if (scheduleId_ != 0) {
-        output.writeUInt32(6, scheduleId_);
-      }
-      if (mPAKKMCJCFM_ != 0) {
-        output.writeUInt32(7, mPAKKMCJCFM_);
-      }
-      if (BeyondGachaType_ != 0) {
-        output.writeUInt32(9, BeyondGachaType_);
-      }
-      if (kBFFDHECBMD_ != 0) {
-        output.writeUInt32(10, kBFFDHECBMD_);
+      if (dailyGachaTimes_ != 0) {
+        output.writeUInt32(3, dailyGachaTimes_);
       }
       for (int i = 0; i < BeyondGachaUpInfoList_.size(); i++) {
-        output.writeMessage(12, BeyondGachaUpInfoList_.get(i));
+        output.writeMessage(8, BeyondGachaUpInfoList_.get(i));
+      }
+      if (scheduleId_ != 0) {
+        output.writeUInt32(9, scheduleId_);
+      }
+      if (endTime_ != 0) {
+        output.writeUInt32(14, endTime_);
       }
       if (beginTime_ != 0) {
-        output.writeUInt32(13, beginTime_);
+        output.writeUInt32(15, beginTime_);
       }
-      if (dailyGachaTimes_ != 0) {
-        output.writeUInt32(14, dailyGachaTimes_);
+      if (jJLDHHACPLN_ != 0) {
+        output.writeUInt32(20000, jJLDHHACPLN_);
+      }
+      if (pCENEBENCAG_ != 0) {
+        output.writeUInt32(20001, pCENEBENCAG_);
+      }
+      if (lHJOFHCIKPG_ != 0) {
+        output.writeUInt32(20002, lHJOFHCIKPG_);
+      }
+      if (mPAKKMCJCFM_ != 0) {
+        output.writeUInt32(20003, mPAKKMCJCFM_);
+      }
+      if (BeyondGachaType_ != 0) {
+        output.writeUInt32(20004, BeyondGachaType_);
+      }
+      if (kBFFDHECBMD_ != 0) {
+        output.writeUInt32(20005, kBFFDHECBMD_);
       }
       if (costItemId_ != 0) {
-        output.writeUInt32(15, costItemId_);
+        output.writeUInt32(20006, costItemId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bPJGHNKKGOB_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 285, bPJGHNKKGOB_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20007, bPJGHNKKGOB_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nBNBHGFGEJH_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 541, nBNBHGFGEJH_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20008, nBNBHGFGEJH_);
       }
       if (gIMDINGLDOD_ != 0) {
-        output.writeUInt32(576, gIMDINGLDOD_);
+        output.writeUInt32(20009, gIMDINGLDOD_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gGCAADCMPLG_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 596, gGCAADCMPLG_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20010, gGCAADCMPLG_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(cEJAADICMCI_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 688, cEJAADICMCI_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20011, cEJAADICMCI_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bLAPADGNLGE_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1258, bLAPADGNLGE_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20012, bLAPADGNLGE_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(hNHPPGAGPOJ_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1546, hNHPPGAGPOJ_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20013, hNHPPGAGPOJ_);
       }
       if (oNBHPCGJGHD_ != 0) {
-        output.writeUInt32(1589, oNBHPCGJGHD_);
+        output.writeUInt32(20014, oNBHPCGJGHD_);
       }
       if (nPGMIFEJBGC_ != 0) {
-        output.writeUInt32(1691, nPGMIFEJBGC_);
+        output.writeUInt32(20015, nPGMIFEJBGC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jJLDHHACPLN_ != 0) {
+      if (dailyGachaTimes_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, jJLDHHACPLN_);
-      }
-      if (pCENEBENCAG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, pCENEBENCAG_);
-      }
-      if (lHJOFHCIKPG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, lHJOFHCIKPG_);
-      }
-      if (endTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, endTime_);
-      }
-      if (scheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, scheduleId_);
-      }
-      if (mPAKKMCJCFM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, mPAKKMCJCFM_);
-      }
-      if (BeyondGachaType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, BeyondGachaType_);
-      }
-      if (kBFFDHECBMD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, kBFFDHECBMD_);
+          .computeUInt32Size(3, dailyGachaTimes_);
       }
 
           {
@@ -814,47 +786,75 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
             }
             size += 1 * count;
           }
+      if (scheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, scheduleId_);
+      }
+      if (endTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, endTime_);
+      }
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, beginTime_);
+          .computeUInt32Size(15, beginTime_);
       }
-      if (dailyGachaTimes_ != 0) {
+      if (jJLDHHACPLN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, dailyGachaTimes_);
+          .computeUInt32Size(20000, jJLDHHACPLN_);
+      }
+      if (pCENEBENCAG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, pCENEBENCAG_);
+      }
+      if (lHJOFHCIKPG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, lHJOFHCIKPG_);
+      }
+      if (mPAKKMCJCFM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, mPAKKMCJCFM_);
+      }
+      if (BeyondGachaType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, BeyondGachaType_);
+      }
+      if (kBFFDHECBMD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, kBFFDHECBMD_);
       }
       if (costItemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, costItemId_);
+          .computeUInt32Size(20006, costItemId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bPJGHNKKGOB_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(285, bPJGHNKKGOB_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20007, bPJGHNKKGOB_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nBNBHGFGEJH_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(541, nBNBHGFGEJH_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20008, nBNBHGFGEJH_);
       }
       if (gIMDINGLDOD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(576, gIMDINGLDOD_);
+          .computeUInt32Size(20009, gIMDINGLDOD_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gGCAADCMPLG_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(596, gGCAADCMPLG_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20010, gGCAADCMPLG_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(cEJAADICMCI_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(688, cEJAADICMCI_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20011, cEJAADICMCI_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bLAPADGNLGE_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1258, bLAPADGNLGE_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20012, bLAPADGNLGE_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(hNHPPGAGPOJ_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1546, hNHPPGAGPOJ_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20013, hNHPPGAGPOJ_);
       }
       if (oNBHPCGJGHD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1589, oNBHPCGJGHD_);
+          .computeUInt32Size(20014, oNBHPCGJGHD_);
       }
       if (nPGMIFEJBGC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1691, nPGMIFEJBGC_);
+          .computeUInt32Size(20015, nPGMIFEJBGC_);
       }
       return size;
     }
@@ -1381,47 +1381,12 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                jJLDHHACPLN_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+              case 24: {
+                dailyGachaTimes_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
                 break;
-              } // case 8
-              case 16: {
-                pCENEBENCAG_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 32: {
-                lHJOFHCIKPG_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 40: {
-                endTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 48: {
-                scheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 48
-              case 56: {
-                mPAKKMCJCFM_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 56
-              case 72: {
-                BeyondGachaType_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 72
-              case 80: {
-                kBFFDHECBMD_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 80
-              case 98: {
+              } // case 24
+              case 66: {
                 emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.parser(),
@@ -1433,67 +1398,102 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
                   BeyondGachaUpInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
-              case 104: {
-                beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+              } // case 66
+              case 72: {
+                scheduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 104
+              } // case 72
               case 112: {
-                dailyGachaTimes_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                endTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 112
               case 120: {
+                beginTime_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 120
+              case 160000: {
+                jJLDHHACPLN_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160000
+              case 160008: {
+                pCENEBENCAG_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                lHJOFHCIKPG_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                mPAKKMCJCFM_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160024
+              case 160032: {
+                BeyondGachaType_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160032
+              case 160040: {
+                kBFFDHECBMD_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160040
+              case 160048: {
                 costItemId_ = input.readUInt32();
                 bitField0_ |= 0x00000800;
                 break;
-              } // case 120
-              case 2282: {
+              } // case 160048
+              case 160058: {
                 bPJGHNKKGOB_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 2282
-              case 4330: {
+              } // case 160058
+              case 160066: {
                 nBNBHGFGEJH_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 4330
-              case 4608: {
+              } // case 160066
+              case 160072: {
                 gIMDINGLDOD_ = input.readUInt32();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 4608
-              case 4770: {
+              } // case 160072
+              case 160082: {
                 gGCAADCMPLG_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 4770
-              case 5506: {
+              } // case 160082
+              case 160090: {
                 cEJAADICMCI_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00010000;
                 break;
-              } // case 5506
-              case 10066: {
+              } // case 160090
+              case 160098: {
                 bLAPADGNLGE_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00020000;
                 break;
-              } // case 10066
-              case 12370: {
+              } // case 160098
+              case 160106: {
                 hNHPPGAGPOJ_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00040000;
                 break;
-              } // case 12370
-              case 12712: {
+              } // case 160106
+              case 160112: {
                 oNBHPCGJGHD_ = input.readUInt32();
                 bitField0_ |= 0x00080000;
                 break;
-              } // case 12712
-              case 13528: {
+              } // case 160112
+              case 160120: {
                 nPGMIFEJBGC_ = input.readUInt32();
                 bitField0_ |= 0x00100000;
                 break;
-              } // case 13528
+              } // case 160120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1513,7 +1513,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int jJLDHHACPLN_ ;
       /**
-       * <code>uint32 JJLDHHACPLN = 1;</code>
+       * <code>uint32 JJLDHHACPLN = 20000;</code>
        * @return The jJLDHHACPLN.
        */
       @java.lang.Override
@@ -1521,7 +1521,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return jJLDHHACPLN_;
       }
       /**
-       * <code>uint32 JJLDHHACPLN = 1;</code>
+       * <code>uint32 JJLDHHACPLN = 20000;</code>
        * @param value The jJLDHHACPLN to set.
        * @return This builder for chaining.
        */
@@ -1533,7 +1533,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 JJLDHHACPLN = 1;</code>
+       * <code>uint32 JJLDHHACPLN = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearJJLDHHACPLN() {
@@ -1545,7 +1545,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int pCENEBENCAG_ ;
       /**
-       * <code>uint32 PCENEBENCAG = 2;</code>
+       * <code>uint32 PCENEBENCAG = 20001;</code>
        * @return The pCENEBENCAG.
        */
       @java.lang.Override
@@ -1553,7 +1553,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return pCENEBENCAG_;
       }
       /**
-       * <code>uint32 PCENEBENCAG = 2;</code>
+       * <code>uint32 PCENEBENCAG = 20001;</code>
        * @param value The pCENEBENCAG to set.
        * @return This builder for chaining.
        */
@@ -1565,7 +1565,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 PCENEBENCAG = 2;</code>
+       * <code>uint32 PCENEBENCAG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPCENEBENCAG() {
@@ -1577,7 +1577,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int lHJOFHCIKPG_ ;
       /**
-       * <code>uint32 LHJOFHCIKPG = 4;</code>
+       * <code>uint32 LHJOFHCIKPG = 20002;</code>
        * @return The lHJOFHCIKPG.
        */
       @java.lang.Override
@@ -1585,7 +1585,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return lHJOFHCIKPG_;
       }
       /**
-       * <code>uint32 LHJOFHCIKPG = 4;</code>
+       * <code>uint32 LHJOFHCIKPG = 20002;</code>
        * @param value The lHJOFHCIKPG to set.
        * @return This builder for chaining.
        */
@@ -1597,7 +1597,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 LHJOFHCIKPG = 4;</code>
+       * <code>uint32 LHJOFHCIKPG = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLHJOFHCIKPG() {
@@ -1609,7 +1609,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 5;</code>
+       * <code>uint32 end_time = 14;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -1617,7 +1617,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 5;</code>
+       * <code>uint32 end_time = 14;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -1629,7 +1629,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 end_time = 5;</code>
+       * <code>uint32 end_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -1641,7 +1641,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 6;</code>
+       * <code>uint32 schedule_id = 9;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -1649,7 +1649,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 6;</code>
+       * <code>uint32 schedule_id = 9;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -1661,7 +1661,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 6;</code>
+       * <code>uint32 schedule_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -1673,7 +1673,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int mPAKKMCJCFM_ ;
       /**
-       * <code>uint32 MPAKKMCJCFM = 7;</code>
+       * <code>uint32 MPAKKMCJCFM = 20003;</code>
        * @return The mPAKKMCJCFM.
        */
       @java.lang.Override
@@ -1681,7 +1681,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return mPAKKMCJCFM_;
       }
       /**
-       * <code>uint32 MPAKKMCJCFM = 7;</code>
+       * <code>uint32 MPAKKMCJCFM = 20003;</code>
        * @param value The mPAKKMCJCFM to set.
        * @return This builder for chaining.
        */
@@ -1693,7 +1693,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 MPAKKMCJCFM = 7;</code>
+       * <code>uint32 MPAKKMCJCFM = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearMPAKKMCJCFM() {
@@ -1705,7 +1705,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int BeyondGachaType_ ;
       /**
-       * <code>uint32 _beyond_gacha_type = 9;</code>
+       * <code>uint32 _beyond_gacha_type = 20004;</code>
        * @return The beyondGachaType.
        */
       @java.lang.Override
@@ -1713,7 +1713,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return BeyondGachaType_;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 9;</code>
+       * <code>uint32 _beyond_gacha_type = 20004;</code>
        * @param value The beyondGachaType to set.
        * @return This builder for chaining.
        */
@@ -1725,7 +1725,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 9;</code>
+       * <code>uint32 _beyond_gacha_type = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeyondGachaType() {
@@ -1737,7 +1737,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int kBFFDHECBMD_ ;
       /**
-       * <code>uint32 KBFFDHECBMD = 10;</code>
+       * <code>uint32 KBFFDHECBMD = 20005;</code>
        * @return The kBFFDHECBMD.
        */
       @java.lang.Override
@@ -1745,7 +1745,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return kBFFDHECBMD_;
       }
       /**
-       * <code>uint32 KBFFDHECBMD = 10;</code>
+       * <code>uint32 KBFFDHECBMD = 20005;</code>
        * @param value The kBFFDHECBMD to set.
        * @return This builder for chaining.
        */
@@ -1757,7 +1757,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 KBFFDHECBMD = 10;</code>
+       * <code>uint32 KBFFDHECBMD = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearKBFFDHECBMD() {
@@ -1780,7 +1780,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> BeyondGachaUpInfoListBuilder_;
 
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> getBeyondGachaUpInfoListList() {
         if (BeyondGachaUpInfoListBuilder_ == null) {
@@ -1790,7 +1790,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public int getBeyondGachaUpInfoListCount() {
         if (BeyondGachaUpInfoListBuilder_ == null) {
@@ -1800,7 +1800,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getBeyondGachaUpInfoList(int index) {
         if (BeyondGachaUpInfoListBuilder_ == null) {
@@ -1810,7 +1810,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder setBeyondGachaUpInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
@@ -1825,7 +1825,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder setBeyondGachaUpInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
@@ -1839,7 +1839,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder addBeyondGachaUpInfoList(emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
         if (BeyondGachaUpInfoListBuilder_ == null) {
@@ -1853,7 +1853,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder addBeyondGachaUpInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
@@ -1868,7 +1868,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder addBeyondGachaUpInfoList(
           emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
@@ -1882,7 +1882,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder addBeyondGachaUpInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
@@ -1896,7 +1896,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder addAllBeyondGachaUpInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> values) {
@@ -1911,7 +1911,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder clearBeyondGachaUpInfoList() {
         if (BeyondGachaUpInfoListBuilder_ == null) {
@@ -1924,7 +1924,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public Builder removeBeyondGachaUpInfoList(int index) {
         if (BeyondGachaUpInfoListBuilder_ == null) {
@@ -1937,14 +1937,14 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder getBeyondGachaUpInfoListBuilder(
           int index) {
         return internalGetBeyondGachaUpInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getBeyondGachaUpInfoListOrBuilder(
           int index) {
@@ -1954,7 +1954,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
            getBeyondGachaUpInfoListOrBuilderList() {
@@ -1965,14 +1965,14 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder addBeyondGachaUpInfoListBuilder() {
         return internalGetBeyondGachaUpInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder addBeyondGachaUpInfoListBuilder(
           int index) {
@@ -1980,7 +1980,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 12;</code>
+       * <code>repeated ._BeyondGachaUpInfo _beyond_gacha_up_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder> 
            getBeyondGachaUpInfoListBuilderList() {
@@ -2003,7 +2003,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int beginTime_ ;
       /**
-       * <code>uint32 begin_time = 13;</code>
+       * <code>uint32 begin_time = 15;</code>
        * @return The beginTime.
        */
       @java.lang.Override
@@ -2011,7 +2011,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return beginTime_;
       }
       /**
-       * <code>uint32 begin_time = 13;</code>
+       * <code>uint32 begin_time = 15;</code>
        * @param value The beginTime to set.
        * @return This builder for chaining.
        */
@@ -2023,7 +2023,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 begin_time = 13;</code>
+       * <code>uint32 begin_time = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeginTime() {
@@ -2035,7 +2035,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int dailyGachaTimes_ ;
       /**
-       * <code>uint32 daily_gacha_times = 14;</code>
+       * <code>uint32 daily_gacha_times = 3;</code>
        * @return The dailyGachaTimes.
        */
       @java.lang.Override
@@ -2043,7 +2043,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return dailyGachaTimes_;
       }
       /**
-       * <code>uint32 daily_gacha_times = 14;</code>
+       * <code>uint32 daily_gacha_times = 3;</code>
        * @param value The dailyGachaTimes to set.
        * @return This builder for chaining.
        */
@@ -2055,7 +2055,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 daily_gacha_times = 14;</code>
+       * <code>uint32 daily_gacha_times = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearDailyGachaTimes() {
@@ -2067,7 +2067,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int costItemId_ ;
       /**
-       * <code>uint32 cost_item_id = 15;</code>
+       * <code>uint32 cost_item_id = 20006;</code>
        * @return The costItemId.
        */
       @java.lang.Override
@@ -2075,7 +2075,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return costItemId_;
       }
       /**
-       * <code>uint32 cost_item_id = 15;</code>
+       * <code>uint32 cost_item_id = 20006;</code>
        * @param value The costItemId to set.
        * @return This builder for chaining.
        */
@@ -2087,7 +2087,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 cost_item_id = 15;</code>
+       * <code>uint32 cost_item_id = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostItemId() {
@@ -2099,7 +2099,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private java.lang.Object bPJGHNKKGOB_ = "";
       /**
-       * <code>string BPJGHNKKGOB = 285;</code>
+       * <code>string BPJGHNKKGOB = 20007;</code>
        * @return The bPJGHNKKGOB.
        */
       public java.lang.String getBPJGHNKKGOB() {
@@ -2115,7 +2115,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string BPJGHNKKGOB = 285;</code>
+       * <code>string BPJGHNKKGOB = 20007;</code>
        * @return The bytes for bPJGHNKKGOB.
        */
       public com.google.protobuf.ByteString
@@ -2132,7 +2132,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string BPJGHNKKGOB = 285;</code>
+       * <code>string BPJGHNKKGOB = 20007;</code>
        * @param value The bPJGHNKKGOB to set.
        * @return This builder for chaining.
        */
@@ -2145,7 +2145,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string BPJGHNKKGOB = 285;</code>
+       * <code>string BPJGHNKKGOB = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearBPJGHNKKGOB() {
@@ -2155,7 +2155,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string BPJGHNKKGOB = 285;</code>
+       * <code>string BPJGHNKKGOB = 20007;</code>
        * @param value The bytes for bPJGHNKKGOB to set.
        * @return This builder for chaining.
        */
@@ -2171,7 +2171,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private java.lang.Object nBNBHGFGEJH_ = "";
       /**
-       * <code>string NBNBHGFGEJH = 541;</code>
+       * <code>string NBNBHGFGEJH = 20008;</code>
        * @return The nBNBHGFGEJH.
        */
       public java.lang.String getNBNBHGFGEJH() {
@@ -2187,7 +2187,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string NBNBHGFGEJH = 541;</code>
+       * <code>string NBNBHGFGEJH = 20008;</code>
        * @return The bytes for nBNBHGFGEJH.
        */
       public com.google.protobuf.ByteString
@@ -2204,7 +2204,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string NBNBHGFGEJH = 541;</code>
+       * <code>string NBNBHGFGEJH = 20008;</code>
        * @param value The nBNBHGFGEJH to set.
        * @return This builder for chaining.
        */
@@ -2217,7 +2217,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string NBNBHGFGEJH = 541;</code>
+       * <code>string NBNBHGFGEJH = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearNBNBHGFGEJH() {
@@ -2227,7 +2227,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string NBNBHGFGEJH = 541;</code>
+       * <code>string NBNBHGFGEJH = 20008;</code>
        * @param value The bytes for nBNBHGFGEJH to set.
        * @return This builder for chaining.
        */
@@ -2243,7 +2243,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int gIMDINGLDOD_ ;
       /**
-       * <code>uint32 GIMDINGLDOD = 576;</code>
+       * <code>uint32 GIMDINGLDOD = 20009;</code>
        * @return The gIMDINGLDOD.
        */
       @java.lang.Override
@@ -2251,7 +2251,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return gIMDINGLDOD_;
       }
       /**
-       * <code>uint32 GIMDINGLDOD = 576;</code>
+       * <code>uint32 GIMDINGLDOD = 20009;</code>
        * @param value The gIMDINGLDOD to set.
        * @return This builder for chaining.
        */
@@ -2263,7 +2263,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 GIMDINGLDOD = 576;</code>
+       * <code>uint32 GIMDINGLDOD = 20009;</code>
        * @return This builder for chaining.
        */
       public Builder clearGIMDINGLDOD() {
@@ -2275,7 +2275,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private java.lang.Object gGCAADCMPLG_ = "";
       /**
-       * <code>string GGCAADCMPLG = 596;</code>
+       * <code>string GGCAADCMPLG = 20010;</code>
        * @return The gGCAADCMPLG.
        */
       public java.lang.String getGGCAADCMPLG() {
@@ -2291,7 +2291,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string GGCAADCMPLG = 596;</code>
+       * <code>string GGCAADCMPLG = 20010;</code>
        * @return The bytes for gGCAADCMPLG.
        */
       public com.google.protobuf.ByteString
@@ -2308,7 +2308,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string GGCAADCMPLG = 596;</code>
+       * <code>string GGCAADCMPLG = 20010;</code>
        * @param value The gGCAADCMPLG to set.
        * @return This builder for chaining.
        */
@@ -2321,7 +2321,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string GGCAADCMPLG = 596;</code>
+       * <code>string GGCAADCMPLG = 20010;</code>
        * @return This builder for chaining.
        */
       public Builder clearGGCAADCMPLG() {
@@ -2331,7 +2331,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string GGCAADCMPLG = 596;</code>
+       * <code>string GGCAADCMPLG = 20010;</code>
        * @param value The bytes for gGCAADCMPLG to set.
        * @return This builder for chaining.
        */
@@ -2347,7 +2347,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private java.lang.Object cEJAADICMCI_ = "";
       /**
-       * <code>string CEJAADICMCI = 688;</code>
+       * <code>string CEJAADICMCI = 20011;</code>
        * @return The cEJAADICMCI.
        */
       public java.lang.String getCEJAADICMCI() {
@@ -2363,7 +2363,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string CEJAADICMCI = 688;</code>
+       * <code>string CEJAADICMCI = 20011;</code>
        * @return The bytes for cEJAADICMCI.
        */
       public com.google.protobuf.ByteString
@@ -2380,7 +2380,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string CEJAADICMCI = 688;</code>
+       * <code>string CEJAADICMCI = 20011;</code>
        * @param value The cEJAADICMCI to set.
        * @return This builder for chaining.
        */
@@ -2393,7 +2393,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string CEJAADICMCI = 688;</code>
+       * <code>string CEJAADICMCI = 20011;</code>
        * @return This builder for chaining.
        */
       public Builder clearCEJAADICMCI() {
@@ -2403,7 +2403,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string CEJAADICMCI = 688;</code>
+       * <code>string CEJAADICMCI = 20011;</code>
        * @param value The bytes for cEJAADICMCI to set.
        * @return This builder for chaining.
        */
@@ -2419,7 +2419,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private java.lang.Object bLAPADGNLGE_ = "";
       /**
-       * <code>string BLAPADGNLGE = 1258;</code>
+       * <code>string BLAPADGNLGE = 20012;</code>
        * @return The bLAPADGNLGE.
        */
       public java.lang.String getBLAPADGNLGE() {
@@ -2435,7 +2435,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string BLAPADGNLGE = 1258;</code>
+       * <code>string BLAPADGNLGE = 20012;</code>
        * @return The bytes for bLAPADGNLGE.
        */
       public com.google.protobuf.ByteString
@@ -2452,7 +2452,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string BLAPADGNLGE = 1258;</code>
+       * <code>string BLAPADGNLGE = 20012;</code>
        * @param value The bLAPADGNLGE to set.
        * @return This builder for chaining.
        */
@@ -2465,7 +2465,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string BLAPADGNLGE = 1258;</code>
+       * <code>string BLAPADGNLGE = 20012;</code>
        * @return This builder for chaining.
        */
       public Builder clearBLAPADGNLGE() {
@@ -2475,7 +2475,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string BLAPADGNLGE = 1258;</code>
+       * <code>string BLAPADGNLGE = 20012;</code>
        * @param value The bytes for bLAPADGNLGE to set.
        * @return This builder for chaining.
        */
@@ -2491,7 +2491,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private java.lang.Object hNHPPGAGPOJ_ = "";
       /**
-       * <code>string HNHPPGAGPOJ = 1546;</code>
+       * <code>string HNHPPGAGPOJ = 20013;</code>
        * @return The hNHPPGAGPOJ.
        */
       public java.lang.String getHNHPPGAGPOJ() {
@@ -2507,7 +2507,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string HNHPPGAGPOJ = 1546;</code>
+       * <code>string HNHPPGAGPOJ = 20013;</code>
        * @return The bytes for hNHPPGAGPOJ.
        */
       public com.google.protobuf.ByteString
@@ -2524,7 +2524,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>string HNHPPGAGPOJ = 1546;</code>
+       * <code>string HNHPPGAGPOJ = 20013;</code>
        * @param value The hNHPPGAGPOJ to set.
        * @return This builder for chaining.
        */
@@ -2537,7 +2537,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string HNHPPGAGPOJ = 1546;</code>
+       * <code>string HNHPPGAGPOJ = 20013;</code>
        * @return This builder for chaining.
        */
       public Builder clearHNHPPGAGPOJ() {
@@ -2547,7 +2547,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>string HNHPPGAGPOJ = 1546;</code>
+       * <code>string HNHPPGAGPOJ = 20013;</code>
        * @param value The bytes for hNHPPGAGPOJ to set.
        * @return This builder for chaining.
        */
@@ -2563,7 +2563,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int oNBHPCGJGHD_ ;
       /**
-       * <code>uint32 ONBHPCGJGHD = 1589;</code>
+       * <code>uint32 ONBHPCGJGHD = 20014;</code>
        * @return The oNBHPCGJGHD.
        */
       @java.lang.Override
@@ -2571,7 +2571,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return oNBHPCGJGHD_;
       }
       /**
-       * <code>uint32 ONBHPCGJGHD = 1589;</code>
+       * <code>uint32 ONBHPCGJGHD = 20014;</code>
        * @param value The oNBHPCGJGHD to set.
        * @return This builder for chaining.
        */
@@ -2583,7 +2583,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 ONBHPCGJGHD = 1589;</code>
+       * <code>uint32 ONBHPCGJGHD = 20014;</code>
        * @return This builder for chaining.
        */
       public Builder clearONBHPCGJGHD() {
@@ -2595,7 +2595,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
 
       private int nPGMIFEJBGC_ ;
       /**
-       * <code>uint32 NPGMIFEJBGC = 1691;</code>
+       * <code>uint32 NPGMIFEJBGC = 20015;</code>
        * @return The nPGMIFEJBGC.
        */
       @java.lang.Override
@@ -2603,7 +2603,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return nPGMIFEJBGC_;
       }
       /**
-       * <code>uint32 NPGMIFEJBGC = 1691;</code>
+       * <code>uint32 NPGMIFEJBGC = 20015;</code>
        * @param value The nPGMIFEJBGC to set.
        * @return This builder for chaining.
        */
@@ -2615,7 +2615,7 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 NPGMIFEJBGC = 1691;</code>
+       * <code>uint32 NPGMIFEJBGC = 20015;</code>
        * @return This builder for chaining.
        */
       public Builder clearNPGMIFEJBGC() {
@@ -2691,21 +2691,21 @@ public final class BeyondGachaInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_BeyondGachaInfo.proto\032\030_BeyondGachaUp" +
-      "Info.proto\"\202\004\n\020_BeyondGachaInfo\022\023\n\013JJLDH" +
-      "HACPLN\030\001 \001(\r\022\023\n\013PCENEBENCAG\030\002 \001(\r\022\023\n\013LHJ" +
-      "OFHCIKPG\030\004 \001(\r\022\020\n\010end_time\030\005 \001(\r\022\023\n\013sche" +
-      "dule_id\030\006 \001(\r\022\023\n\013MPAKKMCJCFM\030\007 \001(\r\022\032\n\022_b" +
-      "eyond_gacha_type\030\t \001(\r\022\023\n\013KBFFDHECBMD\030\n " +
-      "\001(\r\0227\n\032_beyond_gacha_up_info_list\030\014 \003(\0132" +
-      "\023._BeyondGachaUpInfo\022\022\n\nbegin_time\030\r \001(\r" +
-      "\022\031\n\021daily_gacha_times\030\016 \001(\r\022\024\n\014cost_item" +
-      "_id\030\017 \001(\r\022\024\n\013BPJGHNKKGOB\030\235\002 \001(\t\022\024\n\013NBNBH" +
-      "GFGEJH\030\235\004 \001(\t\022\024\n\013GIMDINGLDOD\030\300\004 \001(\r\022\024\n\013G" +
-      "GCAADCMPLG\030\324\004 \001(\t\022\024\n\013CEJAADICMCI\030\260\005 \001(\t\022" +
-      "\024\n\013BLAPADGNLGE\030\352\t \001(\t\022\024\n\013HNHPPGAGPOJ\030\212\014 " +
-      "\001(\t\022\024\n\013ONBHPCGJGHD\030\265\014 \001(\r\022\024\n\013NPGMIFEJBGC" +
-      "\030\233\r \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "Info.proto\"\231\004\n\020_BeyondGachaInfo\022\025\n\013JJLDH" +
+      "HACPLN\030\240\234\001 \001(\r\022\025\n\013PCENEBENCAG\030\241\234\001 \001(\r\022\025\n" +
+      "\013LHJOFHCIKPG\030\242\234\001 \001(\r\022\020\n\010end_time\030\016 \001(\r\022\023" +
+      "\n\013schedule_id\030\t \001(\r\022\025\n\013MPAKKMCJCFM\030\243\234\001 \001" +
+      "(\r\022\034\n\022_beyond_gacha_type\030\244\234\001 \001(\r\022\025\n\013KBFF" +
+      "DHECBMD\030\245\234\001 \001(\r\0227\n\032_beyond_gacha_up_info" +
+      "_list\030\010 \003(\0132\023._BeyondGachaUpInfo\022\022\n\nbegi" +
+      "n_time\030\017 \001(\r\022\031\n\021daily_gacha_times\030\003 \001(\r\022" +
+      "\026\n\014cost_item_id\030\246\234\001 \001(\r\022\025\n\013BPJGHNKKGOB\030\247" +
+      "\234\001 \001(\t\022\025\n\013NBNBHGFGEJH\030\250\234\001 \001(\t\022\025\n\013GIMDING" +
+      "LDOD\030\251\234\001 \001(\r\022\025\n\013GGCAADCMPLG\030\252\234\001 \001(\t\022\025\n\013C" +
+      "EJAADICMCI\030\253\234\001 \001(\t\022\025\n\013BLAPADGNLGE\030\254\234\001 \001(" +
+      "\t\022\025\n\013HNHPPGAGPOJ\030\255\234\001 \001(\t\022\025\n\013ONBHPCGJGHD\030" +
+      "\256\234\001 \001(\r\022\025\n\013NPGMIFEJBGC\030\257\234\001 \001(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

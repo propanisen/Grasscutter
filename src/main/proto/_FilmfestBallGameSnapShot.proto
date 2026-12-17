@@ -14,16 +14,16 @@ message _FilmfestBallGameSnapShot {
   repeated uint32 id_index_list = 6;
   _FilmfestBallGameSyncCreateConnect JKKCIDJMDFG = 10;
   uint64 client_game_time = 1;
-  int32 GIFKGKALNLN = 12;
+  int32 GIFKGKALNLN = 20000;
   uint32 stage_index = 17;
-  uint32 FPDAOCDFDBD = 16;
+  uint32 FPDAOCDFDBD = 20001;
   int32 raw_client_game_time = 7;
-  uint32 BPELMIOKONI = 13;
-  int32 ODBIBEOODJI = 11;
+  uint32 BPELMIOKONI = 20002;
+  int32 ODBIBEOODJI = 20003;
   int32 wave_index = 9;
-  uint32 KPBOJGIHHKJ = 14;
+  uint32 KPBOJGIHHKJ = 20004;
   uint64 server_game_time = 2;
-  int32 CHNDKFKCHDL = 18;
-  uint32 FDEKNDHGJDC = 15;
+  int32 CHNDKFKCHDL = 20005;
+  uint32 FDEKNDHGJDC = 20006;
   bool is_finish = 5;
 }

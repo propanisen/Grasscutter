@@ -31,7 +31,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 guid = 15;</code>
+     * <code>uint32 guid = 2;</code>
      * @return The guid.
      */
     int getGuid();
@@ -43,7 +43,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
     boolean getFIIALJOBLHL();
 
     /**
-     * <code>uint32 _auto_chess_chess_id = 14;</code>
+     * <code>uint32 _auto_chess_chess_id = 5;</code>
      * @return The autoChessChessId.
      */
     int getAutoChessChessId();
@@ -90,10 +90,10 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.class, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder.class);
     }
 
-    public static final int GUID_FIELD_NUMBER = 15;
+    public static final int GUID_FIELD_NUMBER = 2;
     private int guid_ = 0;
     /**
-     * <code>uint32 guid = 15;</code>
+     * <code>uint32 guid = 2;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
       return fIIALJOBLHL_;
     }
 
-    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 14;
+    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 5;
     private int AutoChessChessId_ = 0;
     /**
-     * <code>uint32 _auto_chess_chess_id = 14;</code>
+     * <code>uint32 _auto_chess_chess_id = 5;</code>
      * @return The autoChessChessId.
      */
     @java.lang.Override
@@ -137,11 +137,11 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (AutoChessChessId_ != 0) {
-        output.writeUInt32(14, AutoChessChessId_);
-      }
       if (guid_ != 0) {
-        output.writeUInt32(15, guid_);
+        output.writeUInt32(2, guid_);
+      }
+      if (AutoChessChessId_ != 0) {
+        output.writeUInt32(5, AutoChessChessId_);
       }
       if (fIIALJOBLHL_ != false) {
         output.writeBool(20000, fIIALJOBLHL_);
@@ -150,13 +150,13 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (AutoChessChessId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, AutoChessChessId_);
-      }
       if (guid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, guid_);
+          .computeUInt32Size(2, guid_);
+      }
+      if (AutoChessChessId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, AutoChessChessId_);
       }
       if (fIIALJOBLHL_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -433,16 +433,16 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 112: {
-                AutoChessChessId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
-              case 120: {
+              case 16: {
                 guid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 16
+              case 40: {
+                AutoChessChessId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
               case 160000: {
                 fIIALJOBLHL_ = input.readBool();
                 bitField0_ |= 0x00000002;
@@ -467,7 +467,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
 
       private int guid_ ;
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 2;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return guid_;
       }
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 2;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -531,7 +531,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
 
       private int AutoChessChessId_ ;
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 5;</code>
        * @return The autoChessChessId.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return AutoChessChessId_;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 5;</code>
        * @param value The autoChessChessId to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAutoChessChessId() {
@@ -627,8 +627,8 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_AutoChessShopItem.proto\"W\n\022_AutoChess" +
-      "ShopItem\022\014\n\004guid\030\017 \001(\r\022\025\n\013FIIALJOBLHL\030\240\234" +
-      "\001 \001(\010\022\034\n\024_auto_chess_chess_id\030\016 \001(\rB\033\n\031e" +
+      "ShopItem\022\014\n\004guid\030\002 \001(\r\022\025\n\013FIIALJOBLHL\030\240\234" +
+      "\001 \001(\010\022\034\n\024_auto_chess_chess_id\030\005 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

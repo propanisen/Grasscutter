@@ -31,24 +31,24 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated float ENLJFAGNPDG = 2;</code>
+     * <code>repeated float ENLJFAGNPDG = 20000;</code>
      * @return A list containing the eNLJFAGNPDG.
      */
     java.util.List<java.lang.Float> getENLJFAGNPDGList();
     /**
-     * <code>repeated float ENLJFAGNPDG = 2;</code>
+     * <code>repeated float ENLJFAGNPDG = 20000;</code>
      * @return The count of eNLJFAGNPDG.
      */
     int getENLJFAGNPDGCount();
     /**
-     * <code>repeated float ENLJFAGNPDG = 2;</code>
+     * <code>repeated float ENLJFAGNPDG = 20000;</code>
      * @param index The index of the element to return.
      * @return The eNLJFAGNPDG at the given index.
      */
     float getENLJFAGNPDG(int index);
 
     /**
-     * <code>int32 key_hash = 1;</code>
+     * <code>int32 key_hash = 20001;</code>
      * @return The keyHash.
      */
     int getKeyHash();
@@ -96,12 +96,12 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.APNLICDADPCOuterClass.APNLICDADPC.class, emu.grasscutter.net.proto.APNLICDADPCOuterClass.APNLICDADPC.Builder.class);
     }
 
-    public static final int ENLJFAGNPDG_FIELD_NUMBER = 2;
+    public static final int ENLJFAGNPDG_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.FloatList eNLJFAGNPDG_ =
         emptyFloatList();
     /**
-     * <code>repeated float ENLJFAGNPDG = 2;</code>
+     * <code>repeated float ENLJFAGNPDG = 20000;</code>
      * @return A list containing the eNLJFAGNPDG.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
       return eNLJFAGNPDG_;
     }
     /**
-     * <code>repeated float ENLJFAGNPDG = 2;</code>
+     * <code>repeated float ENLJFAGNPDG = 20000;</code>
      * @return The count of eNLJFAGNPDG.
      */
     public int getENLJFAGNPDGCount() {
       return eNLJFAGNPDG_.size();
     }
     /**
-     * <code>repeated float ENLJFAGNPDG = 2;</code>
+     * <code>repeated float ENLJFAGNPDG = 20000;</code>
      * @param index The index of the element to return.
      * @return The eNLJFAGNPDG at the given index.
      */
@@ -126,10 +126,10 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int eNLJFAGNPDGMemoizedSerializedSize = -1;
 
-    public static final int KEY_HASH_FIELD_NUMBER = 1;
+    public static final int KEY_HASH_FIELD_NUMBER = 20001;
     private int keyHash_ = 0;
     /**
-     * <code>int32 key_hash = 1;</code>
+     * <code>int32 key_hash = 20001;</code>
      * @return The keyHash.
      */
     @java.lang.Override
@@ -152,34 +152,34 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (keyHash_ != 0) {
-        output.writeInt32(1, keyHash_);
-      }
       if (getENLJFAGNPDGList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(eNLJFAGNPDGMemoizedSerializedSize);
       }
       for (int i = 0; i < eNLJFAGNPDG_.size(); i++) {
         output.writeFloatNoTag(eNLJFAGNPDG_.getFloat(i));
       }
+      if (keyHash_ != 0) {
+        output.writeInt32(20001, keyHash_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (keyHash_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, keyHash_);
-      }
       {
         int dataSize = 0;
         dataSize = 4 * getENLJFAGNPDGList().size();
         size += dataSize;
         if (!getENLJFAGNPDGList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         eNLJFAGNPDGMemoizedSerializedSize = dataSize;
+      }
+      if (keyHash_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20001, keyHash_);
       }
       return size;
     }
@@ -451,18 +451,13 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                keyHash_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 21: {
+              case 160005: {
                 float v = input.readFloat();
                 ensureENLJFAGNPDGIsMutable();
                 eNLJFAGNPDG_.addFloat(v);
                 break;
-              } // case 21
-              case 18: {
+              } // case 160005
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 int alloc = length > 4096 ? 4096 : length;
@@ -472,7 +467,12 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
+              } // case 160002
+              case 160008: {
+                keyHash_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -504,7 +504,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated float ENLJFAGNPDG = 2;</code>
+       * <code>repeated float ENLJFAGNPDG = 20000;</code>
        * @return A list containing the eNLJFAGNPDG.
        */
       public java.util.List<java.lang.Float>
@@ -513,14 +513,14 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         return eNLJFAGNPDG_;
       }
       /**
-       * <code>repeated float ENLJFAGNPDG = 2;</code>
+       * <code>repeated float ENLJFAGNPDG = 20000;</code>
        * @return The count of eNLJFAGNPDG.
        */
       public int getENLJFAGNPDGCount() {
         return eNLJFAGNPDG_.size();
       }
       /**
-       * <code>repeated float ENLJFAGNPDG = 2;</code>
+       * <code>repeated float ENLJFAGNPDG = 20000;</code>
        * @param index The index of the element to return.
        * @return The eNLJFAGNPDG at the given index.
        */
@@ -528,7 +528,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         return eNLJFAGNPDG_.getFloat(index);
       }
       /**
-       * <code>repeated float ENLJFAGNPDG = 2;</code>
+       * <code>repeated float ENLJFAGNPDG = 20000;</code>
        * @param index The index to set the value at.
        * @param value The eNLJFAGNPDG to set.
        * @return This builder for chaining.
@@ -543,7 +543,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated float ENLJFAGNPDG = 2;</code>
+       * <code>repeated float ENLJFAGNPDG = 20000;</code>
        * @param value The eNLJFAGNPDG to add.
        * @return This builder for chaining.
        */
@@ -556,7 +556,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated float ENLJFAGNPDG = 2;</code>
+       * <code>repeated float ENLJFAGNPDG = 20000;</code>
        * @param values The eNLJFAGNPDG to add.
        * @return This builder for chaining.
        */
@@ -570,7 +570,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated float ENLJFAGNPDG = 2;</code>
+       * <code>repeated float ENLJFAGNPDG = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearENLJFAGNPDG() {
@@ -582,7 +582,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int keyHash_ ;
       /**
-       * <code>int32 key_hash = 1;</code>
+       * <code>int32 key_hash = 20001;</code>
        * @return The keyHash.
        */
       @java.lang.Override
@@ -590,7 +590,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         return keyHash_;
       }
       /**
-       * <code>int32 key_hash = 1;</code>
+       * <code>int32 key_hash = 20001;</code>
        * @param value The keyHash to set.
        * @return This builder for chaining.
        */
@@ -602,7 +602,7 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 key_hash = 1;</code>
+       * <code>int32 key_hash = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearKeyHash() {
@@ -677,9 +677,9 @@ public final class APNLICDADPCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021APNLICDADPC.proto\"4\n\013APNLICDADPC\022\023\n\013EN" +
-      "LJFAGNPDG\030\002 \003(\002\022\020\n\010key_hash\030\001 \001(\005B\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n\021APNLICDADPC.proto\"8\n\013APNLICDADPC\022\025\n\013EN" +
+      "LJFAGNPDG\030\240\234\001 \003(\002\022\022\n\010key_hash\030\241\234\001 \001(\005B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

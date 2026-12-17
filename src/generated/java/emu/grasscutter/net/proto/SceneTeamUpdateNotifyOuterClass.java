@@ -31,25 +31,25 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar> 
         getSceneTeamAvatarListList();
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar getSceneTeamAvatarList(int index);
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     int getSceneTeamAvatarListCount();
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatarOrBuilder> 
         getSceneTeamAvatarListOrBuilderList();
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatarOrBuilder getSceneTeamAvatarListOrBuilder(
         int index);
@@ -103,18 +103,18 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.SceneTeamUpdateNotifyOuterClass.SceneTeamUpdateNotify.class, emu.grasscutter.net.proto.SceneTeamUpdateNotifyOuterClass.SceneTeamUpdateNotify.Builder.class);
     }
 
-    public static final int SCENE_TEAM_AVATAR_LIST_FIELD_NUMBER = 5;
+    public static final int SCENE_TEAM_AVATAR_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar> sceneTeamAvatarList_;
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar> getSceneTeamAvatarListList() {
       return sceneTeamAvatarList_;
     }
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatarOrBuilder> 
@@ -122,21 +122,21 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
       return sceneTeamAvatarList_;
     }
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     @java.lang.Override
     public int getSceneTeamAvatarListCount() {
       return sceneTeamAvatarList_.size();
     }
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar getSceneTeamAvatarList(int index) {
       return sceneTeamAvatarList_.get(index);
     }
     /**
-     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+     * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatarOrBuilder getSceneTeamAvatarListOrBuilder(
@@ -170,7 +170,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < sceneTeamAvatarList_.size(); i++) {
-        output.writeMessage(5, sceneTeamAvatarList_.get(i));
+        output.writeMessage(10, sceneTeamAvatarList_.get(i));
       }
       if (isInMp_ != false) {
         output.writeBool(13, isInMp_);
@@ -493,7 +493,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 82: {
                 emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.parser(),
@@ -505,7 +505,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
                   sceneTeamAvatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 82
               case 104: {
                 isInMp_ = input.readBool();
                 bitField0_ |= 0x00000002;
@@ -541,7 +541,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar, emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder, emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatarOrBuilder> sceneTeamAvatarListBuilder_;
 
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar> getSceneTeamAvatarListList() {
         if (sceneTeamAvatarListBuilder_ == null) {
@@ -551,7 +551,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public int getSceneTeamAvatarListCount() {
         if (sceneTeamAvatarListBuilder_ == null) {
@@ -561,7 +561,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar getSceneTeamAvatarList(int index) {
         if (sceneTeamAvatarListBuilder_ == null) {
@@ -571,7 +571,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder setSceneTeamAvatarList(
           int index, emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar value) {
@@ -586,7 +586,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder setSceneTeamAvatarList(
           int index, emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder builderForValue) {
@@ -600,7 +600,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder addSceneTeamAvatarList(emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar value) {
         if (sceneTeamAvatarListBuilder_ == null) {
@@ -614,7 +614,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder addSceneTeamAvatarList(
           int index, emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar value) {
@@ -629,7 +629,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder addSceneTeamAvatarList(
           emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder builderForValue) {
@@ -643,7 +643,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder addSceneTeamAvatarList(
           int index, emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder builderForValue) {
@@ -657,7 +657,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder addAllSceneTeamAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar> values) {
@@ -672,7 +672,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder clearSceneTeamAvatarList() {
         if (sceneTeamAvatarListBuilder_ == null) {
@@ -685,7 +685,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public Builder removeSceneTeamAvatarList(int index) {
         if (sceneTeamAvatarListBuilder_ == null) {
@@ -698,14 +698,14 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder getSceneTeamAvatarListBuilder(
           int index) {
         return internalGetSceneTeamAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatarOrBuilder getSceneTeamAvatarListOrBuilder(
           int index) {
@@ -715,7 +715,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatarOrBuilder> 
            getSceneTeamAvatarListOrBuilderList() {
@@ -726,14 +726,14 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder addSceneTeamAvatarListBuilder() {
         return internalGetSceneTeamAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder addSceneTeamAvatarListBuilder(
           int index) {
@@ -741,7 +741,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 5;</code>
+       * <code>repeated .SceneTeamAvatar scene_team_avatar_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneTeamAvatarOuterClass.SceneTeamAvatar.Builder> 
            getSceneTeamAvatarListBuilderList() {
@@ -861,7 +861,7 @@ public final class SceneTeamUpdateNotifyOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033SceneTeamUpdateNotify.proto\032\025SceneTeam" +
       "Avatar.proto\"[\n\025SceneTeamUpdateNotify\0220\n" +
-      "\026scene_team_avatar_list\030\005 \003(\0132\020.SceneTea" +
+      "\026scene_team_avatar_list\030\n \003(\0132\020.SceneTea" +
       "mAvatar\022\020\n\010is_in_mp\030\r \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };

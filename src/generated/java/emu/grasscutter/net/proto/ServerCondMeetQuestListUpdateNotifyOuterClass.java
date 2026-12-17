@@ -31,34 +31,34 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 add_quest_id_list = 14;</code>
+     * <code>repeated uint32 add_quest_id_list = 5;</code>
      * @return A list containing the addQuestIdList.
      */
     java.util.List<java.lang.Integer> getAddQuestIdListList();
     /**
-     * <code>repeated uint32 add_quest_id_list = 14;</code>
+     * <code>repeated uint32 add_quest_id_list = 5;</code>
      * @return The count of addQuestIdList.
      */
     int getAddQuestIdListCount();
     /**
-     * <code>repeated uint32 add_quest_id_list = 14;</code>
+     * <code>repeated uint32 add_quest_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The addQuestIdList at the given index.
      */
     int getAddQuestIdList(int index);
 
     /**
-     * <code>repeated uint32 del_quest_id_list = 15;</code>
+     * <code>repeated uint32 del_quest_id_list = 1;</code>
      * @return A list containing the delQuestIdList.
      */
     java.util.List<java.lang.Integer> getDelQuestIdListList();
     /**
-     * <code>repeated uint32 del_quest_id_list = 15;</code>
+     * <code>repeated uint32 del_quest_id_list = 1;</code>
      * @return The count of delQuestIdList.
      */
     int getDelQuestIdListCount();
     /**
-     * <code>repeated uint32 del_quest_id_list = 15;</code>
+     * <code>repeated uint32 del_quest_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The delQuestIdList at the given index.
      */
@@ -108,12 +108,12 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
               emu.grasscutter.net.proto.ServerCondMeetQuestListUpdateNotifyOuterClass.ServerCondMeetQuestListUpdateNotify.class, emu.grasscutter.net.proto.ServerCondMeetQuestListUpdateNotifyOuterClass.ServerCondMeetQuestListUpdateNotify.Builder.class);
     }
 
-    public static final int ADD_QUEST_ID_LIST_FIELD_NUMBER = 14;
+    public static final int ADD_QUEST_ID_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList addQuestIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 add_quest_id_list = 14;</code>
+     * <code>repeated uint32 add_quest_id_list = 5;</code>
      * @return A list containing the addQuestIdList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
       return addQuestIdList_;
     }
     /**
-     * <code>repeated uint32 add_quest_id_list = 14;</code>
+     * <code>repeated uint32 add_quest_id_list = 5;</code>
      * @return The count of addQuestIdList.
      */
     public int getAddQuestIdListCount() {
       return addQuestIdList_.size();
     }
     /**
-     * <code>repeated uint32 add_quest_id_list = 14;</code>
+     * <code>repeated uint32 add_quest_id_list = 5;</code>
      * @param index The index of the element to return.
      * @return The addQuestIdList at the given index.
      */
@@ -138,12 +138,12 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
     }
     private int addQuestIdListMemoizedSerializedSize = -1;
 
-    public static final int DEL_QUEST_ID_LIST_FIELD_NUMBER = 15;
+    public static final int DEL_QUEST_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList delQuestIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 del_quest_id_list = 15;</code>
+     * <code>repeated uint32 del_quest_id_list = 1;</code>
      * @return A list containing the delQuestIdList.
      */
     @java.lang.Override
@@ -152,14 +152,14 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
       return delQuestIdList_;
     }
     /**
-     * <code>repeated uint32 del_quest_id_list = 15;</code>
+     * <code>repeated uint32 del_quest_id_list = 1;</code>
      * @return The count of delQuestIdList.
      */
     public int getDelQuestIdListCount() {
       return delQuestIdList_.size();
     }
     /**
-     * <code>repeated uint32 del_quest_id_list = 15;</code>
+     * <code>repeated uint32 del_quest_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The delQuestIdList at the given index.
      */
@@ -183,38 +183,24 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getAddQuestIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
-        output.writeUInt32NoTag(addQuestIdListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < addQuestIdList_.size(); i++) {
-        output.writeUInt32NoTag(addQuestIdList_.getInt(i));
-      }
       if (getDelQuestIdListList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(delQuestIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < delQuestIdList_.size(); i++) {
         output.writeUInt32NoTag(delQuestIdList_.getInt(i));
       }
+      if (getAddQuestIdListList().size() > 0) {
+        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(addQuestIdListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < addQuestIdList_.size(); i++) {
+        output.writeUInt32NoTag(addQuestIdList_.getInt(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < addQuestIdList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(addQuestIdList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getAddQuestIdListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        addQuestIdListMemoizedSerializedSize = dataSize;
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < delQuestIdList_.size(); i++) {
@@ -228,6 +214,20 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
               .computeInt32SizeNoTag(dataSize);
         }
         delQuestIdListMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < addQuestIdList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(addQuestIdList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getAddQuestIdListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        addQuestIdListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -510,29 +510,13 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
               case 0:
                 done = true;
                 break;
-              case 112: {
-                int v = input.readUInt32();
-                ensureAddQuestIdListIsMutable();
-                addQuestIdList_.addInt(v);
-                break;
-              } // case 112
-              case 114: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureAddQuestIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  addQuestIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 114
-              case 120: {
+              case 8: {
                 int v = input.readUInt32();
                 ensureDelQuestIdListIsMutable();
                 delQuestIdList_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDelQuestIdListIsMutable();
@@ -541,7 +525,23 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 10
+              case 40: {
+                int v = input.readUInt32();
+                ensureAddQuestIdListIsMutable();
+                addQuestIdList_.addInt(v);
+                break;
+              } // case 40
+              case 42: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureAddQuestIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  addQuestIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -567,7 +567,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 add_quest_id_list = 14;</code>
+       * <code>repeated uint32 add_quest_id_list = 5;</code>
        * @return A list containing the addQuestIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -576,14 +576,14 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return addQuestIdList_;
       }
       /**
-       * <code>repeated uint32 add_quest_id_list = 14;</code>
+       * <code>repeated uint32 add_quest_id_list = 5;</code>
        * @return The count of addQuestIdList.
        */
       public int getAddQuestIdListCount() {
         return addQuestIdList_.size();
       }
       /**
-       * <code>repeated uint32 add_quest_id_list = 14;</code>
+       * <code>repeated uint32 add_quest_id_list = 5;</code>
        * @param index The index of the element to return.
        * @return The addQuestIdList at the given index.
        */
@@ -591,7 +591,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return addQuestIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 add_quest_id_list = 14;</code>
+       * <code>repeated uint32 add_quest_id_list = 5;</code>
        * @param index The index to set the value at.
        * @param value The addQuestIdList to set.
        * @return This builder for chaining.
@@ -606,7 +606,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated uint32 add_quest_id_list = 14;</code>
+       * <code>repeated uint32 add_quest_id_list = 5;</code>
        * @param value The addQuestIdList to add.
        * @return This builder for chaining.
        */
@@ -619,7 +619,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated uint32 add_quest_id_list = 14;</code>
+       * <code>repeated uint32 add_quest_id_list = 5;</code>
        * @param values The addQuestIdList to add.
        * @return This builder for chaining.
        */
@@ -633,7 +633,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated uint32 add_quest_id_list = 14;</code>
+       * <code>repeated uint32 add_quest_id_list = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAddQuestIdList() {
@@ -651,7 +651,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 del_quest_id_list = 15;</code>
+       * <code>repeated uint32 del_quest_id_list = 1;</code>
        * @return A list containing the delQuestIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -660,14 +660,14 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return delQuestIdList_;
       }
       /**
-       * <code>repeated uint32 del_quest_id_list = 15;</code>
+       * <code>repeated uint32 del_quest_id_list = 1;</code>
        * @return The count of delQuestIdList.
        */
       public int getDelQuestIdListCount() {
         return delQuestIdList_.size();
       }
       /**
-       * <code>repeated uint32 del_quest_id_list = 15;</code>
+       * <code>repeated uint32 del_quest_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The delQuestIdList at the given index.
        */
@@ -675,7 +675,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return delQuestIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 del_quest_id_list = 15;</code>
+       * <code>repeated uint32 del_quest_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The delQuestIdList to set.
        * @return This builder for chaining.
@@ -690,7 +690,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated uint32 del_quest_id_list = 15;</code>
+       * <code>repeated uint32 del_quest_id_list = 1;</code>
        * @param value The delQuestIdList to add.
        * @return This builder for chaining.
        */
@@ -703,7 +703,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated uint32 del_quest_id_list = 15;</code>
+       * <code>repeated uint32 del_quest_id_list = 1;</code>
        * @param values The delQuestIdList to add.
        * @return This builder for chaining.
        */
@@ -717,7 +717,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated uint32 del_quest_id_list = 15;</code>
+       * <code>repeated uint32 del_quest_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDelQuestIdList() {
@@ -794,8 +794,8 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
     java.lang.String[] descriptorData = {
       "\n)ServerCondMeetQuestListUpdateNotify.pr" +
       "oto\"[\n#ServerCondMeetQuestListUpdateNoti" +
-      "fy\022\031\n\021add_quest_id_list\030\016 \003(\r\022\031\n\021del_que" +
-      "st_id_list\030\017 \003(\rB\033\n\031emu.grasscutter.net." +
+      "fy\022\031\n\021add_quest_id_list\030\005 \003(\r\022\031\n\021del_que" +
+      "st_id_list\030\001 \003(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

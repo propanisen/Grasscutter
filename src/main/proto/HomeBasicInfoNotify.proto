@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "HomeBasicInfo.proto";
 
 message HomeBasicInfoNotify {
-  HomeBasicInfo basic_info = 10;
+  HomeBasicInfo basic_info = 7;
 }

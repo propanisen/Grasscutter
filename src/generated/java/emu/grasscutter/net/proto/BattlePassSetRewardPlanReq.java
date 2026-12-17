@@ -31,13 +31,13 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_no_remind = 10;</code>
+     * <code>bool _is_no_remind = 15;</code>
      * @return The isNoRemind.
      */
     boolean getIsNoRemind();
 
     /**
-     * <code>uint32 _battle_pass_plan = 7;</code>
+     * <code>uint32 _battle_pass_plan = 4;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
@@ -84,10 +84,10 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq.class, emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq.Builder.class);
     }
 
-    public static final int _IS_NO_REMIND_FIELD_NUMBER = 10;
+    public static final int _IS_NO_REMIND_FIELD_NUMBER = 15;
     private boolean IsNoRemind_ = false;
     /**
-     * <code>bool _is_no_remind = 10;</code>
+     * <code>bool _is_no_remind = 15;</code>
      * @return The isNoRemind.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       return IsNoRemind_;
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 7;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 4;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 7;</code>
+     * <code>uint32 _battle_pass_plan = 4;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (BattlePassPlan_ != 0) {
-        output.writeUInt32(7, BattlePassPlan_);
+        output.writeUInt32(4, BattlePassPlan_);
       }
       if (IsNoRemind_ != false) {
-        output.writeBool(10, IsNoRemind_);
+        output.writeBool(15, IsNoRemind_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       int size = 0;
       if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, BattlePassPlan_);
+          .computeUInt32Size(4, BattlePassPlan_);
       }
       if (IsNoRemind_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, IsNoRemind_);
+          .computeBoolSize(15, IsNoRemind_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 32: {
                 BattlePassPlan_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 80: {
+              } // case 32
+              case 120: {
                 IsNoRemind_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
 
       private boolean IsNoRemind_ ;
       /**
-       * <code>bool _is_no_remind = 10;</code>
+       * <code>bool _is_no_remind = 15;</code>
        * @return The isNoRemind.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
         return IsNoRemind_;
       }
       /**
-       * <code>bool _is_no_remind = 10;</code>
+       * <code>bool _is_no_remind = 15;</code>
        * @param value The isNoRemind to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool _is_no_remind = 10;</code>
+       * <code>bool _is_no_remind = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNoRemind() {
@@ -459,7 +459,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 7;</code>
+       * <code>uint32 _battle_pass_plan = 4;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 7;</code>
+       * <code>uint32 _battle_pass_plan = 4;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 7;</code>
+       * <code>uint32 _battle_pass_plan = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassPlan() {
@@ -556,7 +556,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_BattlePassSetRewardPlanReq.proto\"O\n\033_" +
       "BattlePassSetRewardPlanReq\022\025\n\r_is_no_rem" +
-      "ind\030\n \001(\010\022\031\n\021_battle_pass_plan\030\007 \001(\rB\033\n\031" +
+      "ind\030\017 \001(\010\022\031\n\021_battle_pass_plan\030\004 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

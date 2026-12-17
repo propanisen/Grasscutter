@@ -46,31 +46,31 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
     emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder getBeyondProfilePictureOrBuilder();
 
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo> 
         getSlotInfoListList();
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo getSlotInfoList(int index);
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     int getSlotInfoListCount();
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfoOrBuilder> 
         getSlotInfoListOrBuilderList();
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfoOrBuilder getSlotInfoListOrBuilder(
         int index);
 
     /**
-     * <code>bool HEMLOGOEFCH = 8;</code>
+     * <code>bool HEMLOGOEFCH = 7;</code>
      * @return The hEMLOGOEFCH.
      */
     boolean getHEMLOGOEFCH();
@@ -155,18 +155,18 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
       return beyondProfilePicture_ == null ? emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : beyondProfilePicture_;
     }
 
-    public static final int SLOT_INFO_LIST_FIELD_NUMBER = 5;
+    public static final int SLOT_INFO_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo> slotInfoList_;
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo> getSlotInfoListList() {
       return slotInfoList_;
     }
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfoOrBuilder> 
@@ -174,21 +174,21 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
       return slotInfoList_;
     }
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     @java.lang.Override
     public int getSlotInfoListCount() {
       return slotInfoList_.size();
     }
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo getSlotInfoList(int index) {
       return slotInfoList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+     * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfoOrBuilder getSlotInfoListOrBuilder(
@@ -196,10 +196,10 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
       return slotInfoList_.get(index);
     }
 
-    public static final int HEMLOGOEFCH_FIELD_NUMBER = 8;
+    public static final int HEMLOGOEFCH_FIELD_NUMBER = 7;
     private boolean hEMLOGOEFCH_ = false;
     /**
-     * <code>bool HEMLOGOEFCH = 8;</code>
+     * <code>bool HEMLOGOEFCH = 7;</code>
      * @return The hEMLOGOEFCH.
      */
     @java.lang.Override
@@ -235,11 +235,11 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getBeyondProfilePicture());
       }
-      for (int i = 0; i < slotInfoList_.size(); i++) {
-        output.writeMessage(5, slotInfoList_.get(i));
-      }
       if (hEMLOGOEFCH_ != false) {
-        output.writeBool(8, hEMLOGOEFCH_);
+        output.writeBool(7, hEMLOGOEFCH_);
+      }
+      for (int i = 0; i < slotInfoList_.size(); i++) {
+        output.writeMessage(14, slotInfoList_.get(i));
       }
       if (kAIAMCHIIOE_ != 0) {
         output.writeUInt32(15, kAIAMCHIIOE_);
@@ -252,6 +252,10 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getBeyondProfilePicture());
       }
+      if (hEMLOGOEFCH_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, hEMLOGOEFCH_);
+      }
 
           {
             final int count = slotInfoList_.size();
@@ -261,10 +265,6 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
             }
             size += 1 * count;
           }
-      if (hEMLOGOEFCH_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, hEMLOGOEFCH_);
-      }
       if (kAIAMCHIIOE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, kAIAMCHIIOE_);
@@ -624,7 +624,12 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 42: {
+              case 56: {
+                hEMLOGOEFCH_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 114: {
                 emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.parser(),
@@ -636,12 +641,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
                   slotInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 64: {
-                hEMLOGOEFCH_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
+              } // case 114
               case 120: {
                 kAIAMCHIIOE_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
@@ -796,7 +796,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo, emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder, emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfoOrBuilder> slotInfoListBuilder_;
 
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo> getSlotInfoListList() {
         if (slotInfoListBuilder_ == null) {
@@ -806,7 +806,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public int getSlotInfoListCount() {
         if (slotInfoListBuilder_ == null) {
@@ -816,7 +816,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo getSlotInfoList(int index) {
         if (slotInfoListBuilder_ == null) {
@@ -826,7 +826,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder setSlotInfoList(
           int index, emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo value) {
@@ -841,7 +841,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder setSlotInfoList(
           int index, emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder builderForValue) {
@@ -855,7 +855,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder addSlotInfoList(emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo value) {
         if (slotInfoListBuilder_ == null) {
@@ -869,7 +869,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder addSlotInfoList(
           int index, emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo value) {
@@ -884,7 +884,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder addSlotInfoList(
           emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder builderForValue) {
@@ -898,7 +898,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder addSlotInfoList(
           int index, emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder builderForValue) {
@@ -912,7 +912,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder addAllSlotInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo> values) {
@@ -927,7 +927,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder clearSlotInfoList() {
         if (slotInfoListBuilder_ == null) {
@@ -940,7 +940,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public Builder removeSlotInfoList(int index) {
         if (slotInfoListBuilder_ == null) {
@@ -953,14 +953,14 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder getSlotInfoListBuilder(
           int index) {
         return internalGetSlotInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfoOrBuilder getSlotInfoListOrBuilder(
           int index) {
@@ -970,7 +970,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfoOrBuilder> 
            getSlotInfoListOrBuilderList() {
@@ -981,14 +981,14 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder addSlotInfoListBuilder() {
         return internalGetSlotInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder addSlotInfoListBuilder(
           int index) {
@@ -996,7 +996,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 5;</code>
+       * <code>repeated ._BeyondProfilePictureSlotInfo slot_info_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondProfilePictureSlotInfo._BeyondProfilePictureSlotInfo.Builder> 
            getSlotInfoListBuilderList() {
@@ -1019,7 +1019,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
 
       private boolean hEMLOGOEFCH_ ;
       /**
-       * <code>bool HEMLOGOEFCH = 8;</code>
+       * <code>bool HEMLOGOEFCH = 7;</code>
        * @return The hEMLOGOEFCH.
        */
       @java.lang.Override
@@ -1027,7 +1027,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return hEMLOGOEFCH_;
       }
       /**
-       * <code>bool HEMLOGOEFCH = 8;</code>
+       * <code>bool HEMLOGOEFCH = 7;</code>
        * @param value The hEMLOGOEFCH to set.
        * @return This builder for chaining.
        */
@@ -1039,7 +1039,7 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool HEMLOGOEFCH = 8;</code>
+       * <code>bool HEMLOGOEFCH = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearHEMLOGOEFCH() {
@@ -1151,8 +1151,8 @@ public final class BeyondProfilePictureDataNotify extends com.google.protobuf.Ge
       "filePictureSlotInfo.proto\"\273\001\n\037_BeyondPro" +
       "filePictureDataNotify\0226\n\026beyond_profile_" +
       "picture\030\001 \001(\0132\026._BeyondProfilePicture\0226\n" +
-      "\016slot_info_list\030\005 \003(\0132\036._BeyondProfilePi" +
-      "ctureSlotInfo\022\023\n\013HEMLOGOEFCH\030\010 \001(\010\022\023\n\013KA" +
+      "\016slot_info_list\030\016 \003(\0132\036._BeyondProfilePi" +
+      "ctureSlotInfo\022\023\n\013HEMLOGOEFCH\030\007 \001(\010\022\023\n\013KA" +
       "IAMCHIIOE\030\017 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };

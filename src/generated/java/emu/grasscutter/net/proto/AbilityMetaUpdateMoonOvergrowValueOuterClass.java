@@ -31,12 +31,12 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
      * @return The enum numeric value on the wire for updateType.
      */
     int getUpdateTypeValue();
     /**
-     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
      * @return The updateType.
      */
     emu.grasscutter.net.proto.AbilityMetaUpdateMoonOvergrowValueOuterClass.AbilityMetaUpdateMoonOvergrowValue._UpdateType getUpdateType();
@@ -207,17 +207,17 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
       // @@protoc_insertion_point(enum_scope:AbilityMetaUpdateMoonOvergrowValue._UpdateType)
     }
 
-    public static final int UPDATE_TYPE_FIELD_NUMBER = 10;
+    public static final int UPDATE_TYPE_FIELD_NUMBER = 9;
     private int updateType_ = 0;
     /**
-     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
      * @return The enum numeric value on the wire for updateType.
      */
     @java.lang.Override public int getUpdateTypeValue() {
       return updateType_;
     }
     /**
-     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+     * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
      * @return The updateType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.AbilityMetaUpdateMoonOvergrowValueOuterClass.AbilityMetaUpdateMoonOvergrowValue._UpdateType getUpdateType() {
@@ -251,7 +251,7 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (updateType_ != emu.grasscutter.net.proto.AbilityMetaUpdateMoonOvergrowValueOuterClass.AbilityMetaUpdateMoonOvergrowValue._UpdateType._UpdateType_INVALUE.getNumber()) {
-        output.writeEnum(10, updateType_);
+        output.writeEnum(9, updateType_);
       }
       if (java.lang.Float.floatToRawIntBits(fOMPMBNENPH_) != 0) {
         output.writeFloat(20000, fOMPMBNENPH_);
@@ -262,7 +262,7 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
       int size = 0;
       if (updateType_ != emu.grasscutter.net.proto.AbilityMetaUpdateMoonOvergrowValueOuterClass.AbilityMetaUpdateMoonOvergrowValue._UpdateType._UpdateType_INVALUE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(10, updateType_);
+          .computeEnumSize(9, updateType_);
       }
       if (java.lang.Float.floatToRawIntBits(fOMPMBNENPH_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -528,11 +528,11 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 72: {
                 updateType_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 72
               case 160005: {
                 fOMPMBNENPH_ = input.readFloat();
                 bitField0_ |= 0x00000002;
@@ -557,14 +557,14 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
 
       private int updateType_ = 0;
       /**
-       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
        * @return The enum numeric value on the wire for updateType.
        */
       @java.lang.Override public int getUpdateTypeValue() {
         return updateType_;
       }
       /**
-       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
        * @param value The enum numeric value on the wire for updateType to set.
        * @return This builder for chaining.
        */
@@ -575,7 +575,7 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
        * @return The updateType.
        */
       @java.lang.Override
@@ -584,7 +584,7 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
         return result == null ? emu.grasscutter.net.proto.AbilityMetaUpdateMoonOvergrowValueOuterClass.AbilityMetaUpdateMoonOvergrowValue._UpdateType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
        * @param value The updateType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -597,7 +597,7 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 10;</code>
+       * <code>.AbilityMetaUpdateMoonOvergrowValue._UpdateType update_type = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateType() {
@@ -706,7 +706,7 @@ public final class AbilityMetaUpdateMoonOvergrowValueOuterClass extends com.goog
     java.lang.String[] descriptorData = {
       "\n(AbilityMetaUpdateMoonOvergrowValue.pro" +
       "to\"\276\001\n\"AbilityMetaUpdateMoonOvergrowValu" +
-      "e\022D\n\013update_type\030\n \001(\0162/.AbilityMetaUpda" +
+      "e\022D\n\013update_type\030\t \001(\0162/.AbilityMetaUpda" +
       "teMoonOvergrowValue._UpdateType\022\025\n\013FOMPM" +
       "BNENPH\030\240\234\001 \001(\002\";\n\013_UpdateType\022\027\n\023_Update" +
       "Type_INVALUE\020\000\022\023\n\017_UpdateType_SET\020\001B\033\n\031e" +

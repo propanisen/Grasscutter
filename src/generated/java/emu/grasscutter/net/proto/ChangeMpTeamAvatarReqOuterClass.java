@@ -31,24 +31,24 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 12;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 12;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
     long getAvatarGuidList(int index);
 
     /**
-     * <code>uint64 cur_avatar_guid = 15;</code>
+     * <code>uint64 cur_avatar_guid = 4;</code>
      * @return The curAvatarGuid.
      */
     long getCurAvatarGuid();
@@ -96,12 +96,12 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.ChangeMpTeamAvatarReqOuterClass.ChangeMpTeamAvatarReq.class, emu.grasscutter.net.proto.ChangeMpTeamAvatarReqOuterClass.ChangeMpTeamAvatarReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 14;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 12;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 12;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 12;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -126,10 +126,10 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
     }
     private int avatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int CUR_AVATAR_GUID_FIELD_NUMBER = 15;
+    public static final int CUR_AVATAR_GUID_FIELD_NUMBER = 4;
     private long curAvatarGuid_ = 0L;
     /**
-     * <code>uint64 cur_avatar_guid = 15;</code>
+     * <code>uint64 cur_avatar_guid = 4;</code>
      * @return The curAvatarGuid.
      */
     @java.lang.Override
@@ -152,20 +152,24 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (curAvatarGuid_ != 0L) {
+        output.writeUInt64(4, curAvatarGuid_);
+      }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
         output.writeUInt64NoTag(avatarGuidList_.getLong(i));
       }
-      if (curAvatarGuid_ != 0L) {
-        output.writeUInt64(15, curAvatarGuid_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (curAvatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(4, curAvatarGuid_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -179,10 +183,6 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
               .computeInt32SizeNoTag(dataSize);
         }
         avatarGuidListMemoizedSerializedSize = dataSize;
-      }
-      if (curAvatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, curAvatarGuid_);
       }
       return size;
     }
@@ -455,13 +455,18 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 112: {
+              case 32: {
+                curAvatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 96: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
                 avatarGuidList_.addLong(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 96
+              case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarGuidListIsMutable();
@@ -470,12 +475,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
-              case 120: {
-                curAvatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 120
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -501,7 +501,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 12;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -510,14 +510,14 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 12;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 12;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -525,7 +525,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -540,7 +540,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 12;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -553,7 +553,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 12;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -567,7 +567,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -579,7 +579,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
 
       private long curAvatarGuid_ ;
       /**
-       * <code>uint64 cur_avatar_guid = 15;</code>
+       * <code>uint64 cur_avatar_guid = 4;</code>
        * @return The curAvatarGuid.
        */
       @java.lang.Override
@@ -587,7 +587,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         return curAvatarGuid_;
       }
       /**
-       * <code>uint64 cur_avatar_guid = 15;</code>
+       * <code>uint64 cur_avatar_guid = 4;</code>
        * @param value The curAvatarGuid to set.
        * @return This builder for chaining.
        */
@@ -599,7 +599,7 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint64 cur_avatar_guid = 15;</code>
+       * <code>uint64 cur_avatar_guid = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurAvatarGuid() {
@@ -675,8 +675,8 @@ public final class ChangeMpTeamAvatarReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033ChangeMpTeamAvatarReq.proto\"J\n\025ChangeM" +
-      "pTeamAvatarReq\022\030\n\020avatar_guid_list\030\016 \003(\004" +
-      "\022\027\n\017cur_avatar_guid\030\017 \001(\004B\033\n\031emu.grasscu" +
+      "pTeamAvatarReq\022\030\n\020avatar_guid_list\030\014 \003(\004" +
+      "\022\027\n\017cur_avatar_guid\030\004 \001(\004B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,13 +31,13 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 npc_id = 3;</code>
+     * <code>uint32 npc_id = 15;</code>
      * @return The npcId.
      */
     int getNpcId();
 
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 8;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
@@ -84,10 +84,10 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.QuestDestroyNpcReqOuterClass.QuestDestroyNpcReq.class, emu.grasscutter.net.proto.QuestDestroyNpcReqOuterClass.QuestDestroyNpcReq.Builder.class);
     }
 
-    public static final int NPC_ID_FIELD_NUMBER = 3;
+    public static final int NPC_ID_FIELD_NUMBER = 15;
     private int npcId_ = 0;
     /**
-     * <code>uint32 npc_id = 3;</code>
+     * <code>uint32 npc_id = 15;</code>
      * @return The npcId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
       return npcId_;
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 9;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 8;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 8;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (npcId_ != 0) {
-        output.writeUInt32(3, npcId_);
-      }
       if (parentQuestId_ != 0) {
-        output.writeUInt32(9, parentQuestId_);
+        output.writeUInt32(8, parentQuestId_);
+      }
+      if (npcId_ != 0) {
+        output.writeUInt32(15, npcId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (npcId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, npcId_);
-      }
       if (parentQuestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, parentQuestId_);
+          .computeUInt32Size(8, parentQuestId_);
+      }
+      if (npcId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, npcId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 24: {
-                npcId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 72: {
+              case 64: {
                 parentQuestId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 64
+              case 120: {
+                npcId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
 
       private int npcId_ ;
       /**
-       * <code>uint32 npc_id = 3;</code>
+       * <code>uint32 npc_id = 15;</code>
        * @return The npcId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
         return npcId_;
       }
       /**
-       * <code>uint32 npc_id = 3;</code>
+       * <code>uint32 npc_id = 15;</code>
        * @param value The npcId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 npc_id = 3;</code>
+       * <code>uint32 npc_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearNpcId() {
@@ -458,7 +458,7 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 8;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 8;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 9;</code>
+       * <code>uint32 parent_quest_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -554,8 +554,8 @@ public final class QuestDestroyNpcReqOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030QuestDestroyNpcReq.proto\"=\n\022QuestDestr" +
-      "oyNpcReq\022\016\n\006npc_id\030\003 \001(\r\022\027\n\017parent_quest" +
-      "_id\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "oyNpcReq\022\016\n\006npc_id\030\017 \001(\r\022\027\n\017parent_quest" +
+      "_id\030\010 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

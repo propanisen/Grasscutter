@@ -31,25 +31,25 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo> 
         getStageInfoListList();
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo getStageInfoList(int index);
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     int getStageInfoListCount();
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfoOrBuilder> 
         getStageInfoListOrBuilderList();
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfoOrBuilder getStageInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.class, emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.Builder.class);
     }
 
-    public static final int STAGE_INFO_LIST_FIELD_NUMBER = 15;
+    public static final int STAGE_INFO_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo> stageInfoList_;
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo> getStageInfoListList() {
       return stageInfoList_;
     }
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
       return stageInfoList_;
     }
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     @java.lang.Override
     public int getStageInfoListCount() {
       return stageInfoList_.size();
     }
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo getStageInfoList(int index) {
       return stageInfoList_.get(index);
     }
     /**
-     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+     * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfoOrBuilder getStageInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < stageInfoList_.size(); i++) {
-        output.writeMessage(15, stageInfoList_.get(i));
+        output.writeMessage(20000, stageInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(stageInfoList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 122: {
+              case 160002: {
                 emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.parser(),
@@ -469,7 +469,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
                   stageInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfoOrBuilder> stageInfoListBuilder_;
 
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo> getStageInfoListList() {
         if (stageInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public int getStageInfoListCount() {
         if (stageInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo getStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder setStageInfoList(
           int index, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo value) {
@@ -545,7 +545,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder setStageInfoList(
           int index, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder addStageInfoList(emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo value) {
         if (stageInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder addStageInfoList(
           int index, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo value) {
@@ -588,7 +588,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder addStageInfoList(
           emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder addStageInfoList(
           int index, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo> values) {
@@ -631,7 +631,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public Builder removeStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder getStageInfoListBuilder(
           int index) {
         return internalGetStageInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfoOrBuilder getStageInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfoOrBuilder> 
            getStageInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder addStageInfoListBuilder() {
         return internalGetStageInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder addStageInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 15;</code>
+       * <code>repeated .AkaFesArchaeologyStageInfo stage_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AkaFesArchaeologyStageInfoOuterClass.AkaFesArchaeologyStageInfo.Builder> 
            getStageInfoListBuilderList() {
@@ -787,10 +787,10 @@ public final class AkaFesArchaeologyInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033AkaFesArchaeologyInfo.proto\032 AkaFesArc" +
-      "haeologyStageInfo.proto\"M\n\025AkaFesArchaeo" +
-      "logyInfo\0224\n\017stage_info_list\030\017 \003(\0132\033.AkaF" +
-      "esArchaeologyStageInfoB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "haeologyStageInfo.proto\"O\n\025AkaFesArchaeo" +
+      "logyInfo\0226\n\017stage_info_list\030\240\234\001 \003(\0132\033.Ak" +
+      "aFesArchaeologyStageInfoB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

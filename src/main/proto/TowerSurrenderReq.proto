@@ -4,5 +4,5 @@ option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "TowerSurrenderReqOuterClass";
 
 message TowerSurrenderReq {
-  bool is_reconfigure_party = 11;
+  bool is_reconfigure_party = 14;
 }

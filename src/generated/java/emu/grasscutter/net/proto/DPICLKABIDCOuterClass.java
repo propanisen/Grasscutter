@@ -31,17 +31,17 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+     * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
      * @return Whether the detailAbilityInfo field is set.
      */
     boolean hasDetailAbilityInfo();
     /**
-     * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+     * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
      * @return The detailAbilityInfo.
      */
     emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo getDetailAbilityInfo();
     /**
-     * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+     * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
      */
     emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfoOrBuilder getDetailAbilityInfoOrBuilder();
 
@@ -95,7 +95,7 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailInfoCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      DETAIL_ABILITY_INFO(13),
+      DETAIL_ABILITY_INFO(14),
       DETAILINFO_NOT_SET(0);
       private final int value;
       private DetailInfoCase(int value) {
@@ -113,7 +113,7 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailInfoCase forNumber(int value) {
         switch (value) {
-          case 13: return DETAIL_ABILITY_INFO;
+          case 14: return DETAIL_ABILITY_INFO;
           case 0: return DETAILINFO_NOT_SET;
           default: return null;
         }
@@ -129,32 +129,32 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
           detailInfoCase_);
     }
 
-    public static final int DETAIL_ABILITY_INFO_FIELD_NUMBER = 13;
+    public static final int DETAIL_ABILITY_INFO_FIELD_NUMBER = 14;
     /**
-     * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+     * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
      * @return Whether the detailAbilityInfo field is set.
      */
     @java.lang.Override
     public boolean hasDetailAbilityInfo() {
-      return detailInfoCase_ == 13;
+      return detailInfoCase_ == 14;
     }
     /**
-     * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+     * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
      * @return The detailAbilityInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo getDetailAbilityInfo() {
-      if (detailInfoCase_ == 13) {
+      if (detailInfoCase_ == 14) {
          return (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_;
       }
       return emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance();
     }
     /**
-     * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+     * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfoOrBuilder getDetailAbilityInfoOrBuilder() {
-      if (detailInfoCase_ == 13) {
+      if (detailInfoCase_ == 14) {
          return (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_;
       }
       return emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance();
@@ -174,16 +174,16 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (detailInfoCase_ == 13) {
-        output.writeMessage(13, (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_);
+      if (detailInfoCase_ == 14) {
+        output.writeMessage(14, (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (detailInfoCase_ == 13) {
+      if (detailInfoCase_ == 14) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_);
+          .computeMessageSize(14, (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_);
       }
       return size;
     }
@@ -211,7 +211,7 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
 
       if (!getDetailInfoCase().equals(other.getDetailInfoCase())) return false;
       switch (detailInfoCase_) {
-        case 13:
+        case 14:
           if (!getDetailAbilityInfo()
               .equals(other.getDetailAbilityInfo())) return false;
           break;
@@ -230,7 +230,7 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       switch (detailInfoCase_) {
-        case 13:
+        case 14:
           hash = (37 * hash) + DETAIL_ABILITY_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getDetailAbilityInfo().hashCode();
           break;
@@ -412,7 +412,7 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.DPICLKABIDCOuterClass.DPICLKABIDC result) {
         result.detailInfoCase_ = detailInfoCase_;
         result.detailInfo_ = this.detailInfo_;
-        if (detailInfoCase_ == 13 &&
+        if (detailInfoCase_ == 14 &&
             detailAbilityInfoBuilder_ != null) {
           result.detailInfo_ = detailAbilityInfoBuilder_.build();
         }
@@ -463,13 +463,13 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 114: {
                 input.readMessage(
                     internalGetDetailAbilityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailInfoCase_ = 13;
+                detailInfoCase_ = 14;
                 break;
-              } // case 106
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,33 +505,33 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo, emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.Builder, emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfoOrBuilder> detailAbilityInfoBuilder_;
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        * @return Whether the detailAbilityInfo field is set.
        */
       @java.lang.Override
       public boolean hasDetailAbilityInfo() {
-        return detailInfoCase_ == 13;
+        return detailInfoCase_ == 14;
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        * @return The detailAbilityInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo getDetailAbilityInfo() {
         if (detailAbilityInfoBuilder_ == null) {
-          if (detailInfoCase_ == 13) {
+          if (detailInfoCase_ == 14) {
             return (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_;
           }
           return emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance();
         } else {
-          if (detailInfoCase_ == 13) {
+          if (detailInfoCase_ == 14) {
             return detailAbilityInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        */
       public Builder setDetailAbilityInfo(emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo value) {
         if (detailAbilityInfoBuilder_ == null) {
@@ -541,11 +541,11 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           detailAbilityInfoBuilder_.setMessage(value);
         }
-        detailInfoCase_ = 13;
+        detailInfoCase_ = 14;
         return this;
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        */
       public Builder setDetailAbilityInfo(
           emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.Builder builderForValue) {
@@ -555,15 +555,15 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           detailAbilityInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailInfoCase_ = 13;
+        detailInfoCase_ = 14;
         return this;
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        */
       public Builder mergeDetailAbilityInfo(emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo value) {
         if (detailAbilityInfoBuilder_ == null) {
-          if (detailInfoCase_ == 13 &&
+          if (detailInfoCase_ == 14 &&
               detailInfo_ != emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance()) {
             detailInfo_ = emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.newBuilder((emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_)
                 .mergeFrom(value).buildPartial();
@@ -572,27 +572,27 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailInfoCase_ == 13) {
+          if (detailInfoCase_ == 14) {
             detailAbilityInfoBuilder_.mergeFrom(value);
           } else {
             detailAbilityInfoBuilder_.setMessage(value);
           }
         }
-        detailInfoCase_ = 13;
+        detailInfoCase_ = 14;
         return this;
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        */
       public Builder clearDetailAbilityInfo() {
         if (detailAbilityInfoBuilder_ == null) {
-          if (detailInfoCase_ == 13) {
+          if (detailInfoCase_ == 14) {
             detailInfoCase_ = 0;
             detailInfo_ = null;
             onChanged();
           }
         } else {
-          if (detailInfoCase_ == 13) {
+          if (detailInfoCase_ == 14) {
             detailInfoCase_ = 0;
             detailInfo_ = null;
           }
@@ -601,33 +601,33 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        */
       public emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.Builder getDetailAbilityInfoBuilder() {
         return internalGetDetailAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfoOrBuilder getDetailAbilityInfoOrBuilder() {
-        if ((detailInfoCase_ == 13) && (detailAbilityInfoBuilder_ != null)) {
+        if ((detailInfoCase_ == 14) && (detailAbilityInfoBuilder_ != null)) {
           return detailAbilityInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailInfoCase_ == 13) {
+          if (detailInfoCase_ == 14) {
             return (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) detailInfo_;
           }
           return emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._DetailAbilityInfo detail_ability_info = 13;</code>
+       * <code>._DetailAbilityInfo detail_ability_info = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo, emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.Builder, emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfoOrBuilder> 
           internalGetDetailAbilityInfoFieldBuilder() {
         if (detailAbilityInfoBuilder_ == null) {
-          if (!(detailInfoCase_ == 13)) {
+          if (!(detailInfoCase_ == 14)) {
             detailInfo_ = emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance();
           }
           detailAbilityInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -637,7 +637,7 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detailInfo_ = null;
         }
-        detailInfoCase_ = 13;
+        detailInfoCase_ = 14;
         onChanged();
         return detailAbilityInfoBuilder_;
       }
@@ -709,7 +709,7 @@ public final class DPICLKABIDCOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021DPICLKABIDC.proto\032\030_DetailAbilityInfo." +
       "proto\"P\n\013DPICLKABIDC\0222\n\023detail_ability_i" +
-      "nfo\030\r \001(\0132\023._DetailAbilityInfoH\000B\r\n\013deta" +
+      "nfo\030\016 \001(\0132\023._DetailAbilityInfoH\000B\r\n\013deta" +
       "il_infoB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };

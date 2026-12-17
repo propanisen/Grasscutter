@@ -31,22 +31,22 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+     * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
      * @return Whether the dINIIALNFFH field is set.
      */
     boolean hasDINIIALNFFH();
     /**
-     * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+     * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
      * @return The dINIIALNFFH.
      */
     emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH getDINIIALNFFH();
     /**
-     * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+     * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
      */
     emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCHOrBuilder getDINIIALNFFHOrBuilder();
 
     /**
-     * <code>uint32 FFKKKBEDKEC = 1;</code>
+     * <code>uint32 FFKKKBEDKEC = 20001;</code>
      * @return The fFKKKBEDKEC.
      */
     int getFFKKKBEDKEC();
@@ -94,10 +94,10 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int DINIIALNFFH_FIELD_NUMBER = 2;
+    public static final int DINIIALNFFH_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH dINIIALNFFH_;
     /**
-     * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+     * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
      * @return Whether the dINIIALNFFH field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+     * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
      * @return The dINIIALNFFH.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
       return dINIIALNFFH_ == null ? emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH.getDefaultInstance() : dINIIALNFFH_;
     }
     /**
-     * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+     * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCHOrBuilder getDINIIALNFFHOrBuilder() {
       return dINIIALNFFH_ == null ? emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH.getDefaultInstance() : dINIIALNFFH_;
     }
 
-    public static final int FFKKKBEDKEC_FIELD_NUMBER = 1;
+    public static final int FFKKKBEDKEC_FIELD_NUMBER = 20001;
     private int fFKKKBEDKEC_ = 0;
     /**
-     * <code>uint32 FFKKKBEDKEC = 1;</code>
+     * <code>uint32 FFKKKBEDKEC = 20001;</code>
      * @return The fFKKKBEDKEC.
      */
     @java.lang.Override
@@ -145,23 +145,23 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fFKKKBEDKEC_ != 0) {
-        output.writeUInt32(1, fFKKKBEDKEC_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getDINIIALNFFH());
+        output.writeMessage(20000, getDINIIALNFFH());
+      }
+      if (fFKKKBEDKEC_ != 0) {
+        output.writeUInt32(20001, fFKKKBEDKEC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fFKKKBEDKEC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, fFKKKBEDKEC_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getDINIIALNFFH());
+          .computeMessageSize(20000, getDINIIALNFFH());
+      }
+      if (fFKKKBEDKEC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, fFKKKBEDKEC_);
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                fFKKKBEDKEC_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 18: {
+              case 160002: {
                 input.readMessage(
                     internalGetDINIIALNFFHFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 160002
+              case 160008: {
+                fFKKKBEDKEC_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH, emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH.Builder, emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCHOrBuilder> dINIIALNFFHBuilder_;
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        * @return Whether the dINIIALNFFH field is set.
        */
       public boolean hasDINIIALNFFH() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        * @return The dINIIALNFFH.
        */
       public emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH getDINIIALNFFH() {
@@ -493,7 +493,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        */
       public Builder setDINIIALNFFH(emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH value) {
         if (dINIIALNFFHBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        */
       public Builder setDINIIALNFFH(
           emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        */
       public Builder mergeDINIIALNFFH(emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH value) {
         if (dINIIALNFFHBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        */
       public Builder clearDINIIALNFFH() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        */
       public emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH.Builder getDINIIALNFFHBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetDINIIALNFFHFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        */
       public emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCHOrBuilder getDINIIALNFFHOrBuilder() {
         if (dINIIALNFFHBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.CMPMKGIAPCH DINIIALNFFH = 2;</code>
+       * <code>.CMPMKGIAPCH DINIIALNFFH = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH, emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCH.Builder, emu.grasscutter.net.proto.CMPMKGIAPCHOuterClass.CMPMKGIAPCHOrBuilder> 
@@ -592,7 +592,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fFKKKBEDKEC_ ;
       /**
-       * <code>uint32 FFKKKBEDKEC = 1;</code>
+       * <code>uint32 FFKKKBEDKEC = 20001;</code>
        * @return The fFKKKBEDKEC.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         return fFKKKBEDKEC_;
       }
       /**
-       * <code>uint32 FFKKKBEDKEC = 1;</code>
+       * <code>uint32 FFKKKBEDKEC = 20001;</code>
        * @param value The fFKKKBEDKEC to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FFKKKBEDKEC = 1;</code>
+       * <code>uint32 FFKKKBEDKEC = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearFFKKKBEDKEC() {
@@ -687,10 +687,10 @@ public final class BJNDIAIEGJJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BJNDIAIEGJJ.proto\032\021CMPMKGIAPCH.proto\"E" +
-      "\n\013BJNDIAIEGJJ\022!\n\013DINIIALNFFH\030\002 \001(\0132\014.CMP" +
-      "MKGIAPCH\022\023\n\013FFKKKBEDKEC\030\001 \001(\rB\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\021BJNDIAIEGJJ.proto\032\021CMPMKGIAPCH.proto\"I" +
+      "\n\013BJNDIAIEGJJ\022#\n\013DINIIALNFFH\030\240\234\001 \001(\0132\014.C" +
+      "MPMKGIAPCH\022\025\n\013FFKKKBEDKEC\030\241\234\001 \001(\rB\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,52 +31,52 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return Whether the fHPGHEEEFOK field is set.
      */
     boolean hasFHPGHEEEFOK();
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return The fHPGHEEEFOK.
      */
     emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA getFHPGHEEEFOK();
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      */
     emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder getFHPGHEEEFOKOrBuilder();
 
     /**
-     * <code>uint32 IPFBNDPBJMB = 3;</code>
+     * <code>uint32 IPFBNDPBJMB = 20001;</code>
      * @return The iPFBNDPBJMB.
      */
     int getIPFBNDPBJMB();
 
     /**
-     * <code>float COEIPELBOKA = 6;</code>
+     * <code>float COEIPELBOKA = 20002;</code>
      * @return The cOEIPELBOKA.
      */
     float getCOEIPELBOKA();
 
     /**
-     * <code>uint32 config_id = 2;</code>
+     * <code>uint32 config_id = 20003;</code>
      * @return The configId.
      */
     int getConfigId();
 
     /**
-     * <code>uint32 AENPIDPILAB = 1;</code>
+     * <code>uint32 AENPIDPILAB = 20004;</code>
      * @return The aENPIDPILAB.
      */
     int getAENPIDPILAB();
 
     /**
-     * <code>uint32 DKFKKAPOECB = 4;</code>
+     * <code>uint32 DKFKKAPOECB = 20005;</code>
      * @return The dKFKKAPOECB.
      */
     int getDKFKKAPOECB();
 
     /**
-     * <code>float HLDJPJPPEBD = 5;</code>
+     * <code>float HLDJPJPPEBD = 20006;</code>
      * @return The hLDJPJPPEBD.
      */
     float getHLDJPJPPEBD();
@@ -124,10 +124,10 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int FHPGHEEEFOK_FIELD_NUMBER = 21;
+    public static final int FHPGHEEEFOK_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA fHPGHEEEFOK_;
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return Whether the fHPGHEEEFOK field is set.
      */
     @java.lang.Override
@@ -135,7 +135,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      * @return The fHPGHEEEFOK.
      */
     @java.lang.Override
@@ -143,17 +143,17 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       return fHPGHEEEFOK_ == null ? emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.getDefaultInstance() : fHPGHEEEFOK_;
     }
     /**
-     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+     * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder getFHPGHEEEFOKOrBuilder() {
       return fHPGHEEEFOK_ == null ? emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.getDefaultInstance() : fHPGHEEEFOK_;
     }
 
-    public static final int IPFBNDPBJMB_FIELD_NUMBER = 3;
+    public static final int IPFBNDPBJMB_FIELD_NUMBER = 20001;
     private int iPFBNDPBJMB_ = 0;
     /**
-     * <code>uint32 IPFBNDPBJMB = 3;</code>
+     * <code>uint32 IPFBNDPBJMB = 20001;</code>
      * @return The iPFBNDPBJMB.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       return iPFBNDPBJMB_;
     }
 
-    public static final int COEIPELBOKA_FIELD_NUMBER = 6;
+    public static final int COEIPELBOKA_FIELD_NUMBER = 20002;
     private float cOEIPELBOKA_ = 0F;
     /**
-     * <code>float COEIPELBOKA = 6;</code>
+     * <code>float COEIPELBOKA = 20002;</code>
      * @return The cOEIPELBOKA.
      */
     @java.lang.Override
@@ -172,10 +172,10 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       return cOEIPELBOKA_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 2;
+    public static final int CONFIG_ID_FIELD_NUMBER = 20003;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 2;</code>
+     * <code>uint32 config_id = 20003;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -183,10 +183,10 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       return configId_;
     }
 
-    public static final int AENPIDPILAB_FIELD_NUMBER = 1;
+    public static final int AENPIDPILAB_FIELD_NUMBER = 20004;
     private int aENPIDPILAB_ = 0;
     /**
-     * <code>uint32 AENPIDPILAB = 1;</code>
+     * <code>uint32 AENPIDPILAB = 20004;</code>
      * @return The aENPIDPILAB.
      */
     @java.lang.Override
@@ -194,10 +194,10 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       return aENPIDPILAB_;
     }
 
-    public static final int DKFKKAPOECB_FIELD_NUMBER = 4;
+    public static final int DKFKKAPOECB_FIELD_NUMBER = 20005;
     private int dKFKKAPOECB_ = 0;
     /**
-     * <code>uint32 DKFKKAPOECB = 4;</code>
+     * <code>uint32 DKFKKAPOECB = 20005;</code>
      * @return The dKFKKAPOECB.
      */
     @java.lang.Override
@@ -205,10 +205,10 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       return dKFKKAPOECB_;
     }
 
-    public static final int HLDJPJPPEBD_FIELD_NUMBER = 5;
+    public static final int HLDJPJPPEBD_FIELD_NUMBER = 20006;
     private float hLDJPJPPEBD_ = 0F;
     /**
-     * <code>float HLDJPJPPEBD = 5;</code>
+     * <code>float HLDJPJPPEBD = 20006;</code>
      * @return The hLDJPJPPEBD.
      */
     @java.lang.Override
@@ -230,58 +230,58 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (aENPIDPILAB_ != 0) {
-        output.writeUInt32(1, aENPIDPILAB_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(2, configId_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getFHPGHEEEFOK());
       }
       if (iPFBNDPBJMB_ != 0) {
-        output.writeUInt32(3, iPFBNDPBJMB_);
-      }
-      if (dKFKKAPOECB_ != 0) {
-        output.writeUInt32(4, dKFKKAPOECB_);
-      }
-      if (java.lang.Float.floatToRawIntBits(hLDJPJPPEBD_) != 0) {
-        output.writeFloat(5, hLDJPJPPEBD_);
+        output.writeUInt32(20001, iPFBNDPBJMB_);
       }
       if (java.lang.Float.floatToRawIntBits(cOEIPELBOKA_) != 0) {
-        output.writeFloat(6, cOEIPELBOKA_);
+        output.writeFloat(20002, cOEIPELBOKA_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(21, getFHPGHEEEFOK());
+      if (configId_ != 0) {
+        output.writeUInt32(20003, configId_);
+      }
+      if (aENPIDPILAB_ != 0) {
+        output.writeUInt32(20004, aENPIDPILAB_);
+      }
+      if (dKFKKAPOECB_ != 0) {
+        output.writeUInt32(20005, dKFKKAPOECB_);
+      }
+      if (java.lang.Float.floatToRawIntBits(hLDJPJPPEBD_) != 0) {
+        output.writeFloat(20006, hLDJPJPPEBD_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (aENPIDPILAB_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, aENPIDPILAB_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, configId_);
+          .computeMessageSize(20000, getFHPGHEEEFOK());
       }
       if (iPFBNDPBJMB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, iPFBNDPBJMB_);
-      }
-      if (dKFKKAPOECB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, dKFKKAPOECB_);
-      }
-      if (java.lang.Float.floatToRawIntBits(hLDJPJPPEBD_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, hLDJPJPPEBD_);
+          .computeUInt32Size(20001, iPFBNDPBJMB_);
       }
       if (java.lang.Float.floatToRawIntBits(cOEIPELBOKA_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(6, cOEIPELBOKA_);
+          .computeFloatSize(20002, cOEIPELBOKA_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(21, getFHPGHEEEFOK());
+          .computeUInt32Size(20003, configId_);
+      }
+      if (aENPIDPILAB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, aENPIDPILAB_);
+      }
+      if (dKFKKAPOECB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, dKFKKAPOECB_);
+      }
+      if (java.lang.Float.floatToRawIntBits(hLDJPJPPEBD_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(20006, hLDJPJPPEBD_);
       }
       return size;
     }
@@ -621,43 +621,43 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                aENPIDPILAB_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 16: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 24: {
-                iPFBNDPBJMB_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 32: {
-                dKFKKAPOECB_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 32
-              case 45: {
-                hLDJPJPPEBD_ = input.readFloat();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 45
-              case 53: {
-                cOEIPELBOKA_ = input.readFloat();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 53
-              case 170: {
+              case 160002: {
                 input.readMessage(
                     internalGetFHPGHEEEFOKFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 170
+              } // case 160002
+              case 160008: {
+                iPFBNDPBJMB_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160021: {
+                cOEIPELBOKA_ = input.readFloat();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160021
+              case 160024: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                aENPIDPILAB_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                dKFKKAPOECB_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
+              case 160053: {
+                hLDJPJPPEBD_ = input.readFloat();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160053
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -679,14 +679,14 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder> fHPGHEEEFOKBuilder_;
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        * @return Whether the fHPGHEEEFOK field is set.
        */
       public boolean hasFHPGHEEEFOK() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        * @return The fHPGHEEEFOK.
        */
       public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA getFHPGHEEEFOK() {
@@ -697,7 +697,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder setFHPGHEEEFOK(emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA value) {
         if (fHPGHEEEFOKBuilder_ == null) {
@@ -711,7 +711,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder setFHPGHEEEFOK(
           emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder builderForValue) {
@@ -725,7 +725,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder mergeFHPGHEEEFOK(emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA value) {
         if (fHPGHEEEFOKBuilder_ == null) {
@@ -746,7 +746,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public Builder clearFHPGHEEEFOK() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -759,7 +759,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder getFHPGHEEEFOKBuilder() {
         bitField0_ |= 0x00000001;
@@ -767,7 +767,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetFHPGHEEEFOKFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       public emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder getFHPGHEEEFOKOrBuilder() {
         if (fHPGHEEEFOKBuilder_ != null) {
@@ -778,7 +778,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 21;</code>
+       * <code>.IBBBCHHJLOA FHPGHEEEFOK = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOA.Builder, emu.grasscutter.net.proto.IBBBCHHJLOAOuterClass.IBBBCHHJLOAOrBuilder> 
@@ -796,7 +796,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iPFBNDPBJMB_ ;
       /**
-       * <code>uint32 IPFBNDPBJMB = 3;</code>
+       * <code>uint32 IPFBNDPBJMB = 20001;</code>
        * @return The iPFBNDPBJMB.
        */
       @java.lang.Override
@@ -804,7 +804,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return iPFBNDPBJMB_;
       }
       /**
-       * <code>uint32 IPFBNDPBJMB = 3;</code>
+       * <code>uint32 IPFBNDPBJMB = 20001;</code>
        * @param value The iPFBNDPBJMB to set.
        * @return This builder for chaining.
        */
@@ -816,7 +816,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IPFBNDPBJMB = 3;</code>
+       * <code>uint32 IPFBNDPBJMB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIPFBNDPBJMB() {
@@ -828,7 +828,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
 
       private float cOEIPELBOKA_ ;
       /**
-       * <code>float COEIPELBOKA = 6;</code>
+       * <code>float COEIPELBOKA = 20002;</code>
        * @return The cOEIPELBOKA.
        */
       @java.lang.Override
@@ -836,7 +836,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return cOEIPELBOKA_;
       }
       /**
-       * <code>float COEIPELBOKA = 6;</code>
+       * <code>float COEIPELBOKA = 20002;</code>
        * @param value The cOEIPELBOKA to set.
        * @return This builder for chaining.
        */
@@ -848,7 +848,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float COEIPELBOKA = 6;</code>
+       * <code>float COEIPELBOKA = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearCOEIPELBOKA() {
@@ -860,7 +860,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 20003;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -868,7 +868,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 20003;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -880,7 +880,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 config_id = 2;</code>
+       * <code>uint32 config_id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -892,7 +892,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aENPIDPILAB_ ;
       /**
-       * <code>uint32 AENPIDPILAB = 1;</code>
+       * <code>uint32 AENPIDPILAB = 20004;</code>
        * @return The aENPIDPILAB.
        */
       @java.lang.Override
@@ -900,7 +900,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return aENPIDPILAB_;
       }
       /**
-       * <code>uint32 AENPIDPILAB = 1;</code>
+       * <code>uint32 AENPIDPILAB = 20004;</code>
        * @param value The aENPIDPILAB to set.
        * @return This builder for chaining.
        */
@@ -912,7 +912,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 AENPIDPILAB = 1;</code>
+       * <code>uint32 AENPIDPILAB = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearAENPIDPILAB() {
@@ -924,7 +924,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dKFKKAPOECB_ ;
       /**
-       * <code>uint32 DKFKKAPOECB = 4;</code>
+       * <code>uint32 DKFKKAPOECB = 20005;</code>
        * @return The dKFKKAPOECB.
        */
       @java.lang.Override
@@ -932,7 +932,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return dKFKKAPOECB_;
       }
       /**
-       * <code>uint32 DKFKKAPOECB = 4;</code>
+       * <code>uint32 DKFKKAPOECB = 20005;</code>
        * @param value The dKFKKAPOECB to set.
        * @return This builder for chaining.
        */
@@ -944,7 +944,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DKFKKAPOECB = 4;</code>
+       * <code>uint32 DKFKKAPOECB = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearDKFKKAPOECB() {
@@ -956,7 +956,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
 
       private float hLDJPJPPEBD_ ;
       /**
-       * <code>float HLDJPJPPEBD = 5;</code>
+       * <code>float HLDJPJPPEBD = 20006;</code>
        * @return The hLDJPJPPEBD.
        */
       @java.lang.Override
@@ -964,7 +964,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return hLDJPJPPEBD_;
       }
       /**
-       * <code>float HLDJPJPPEBD = 5;</code>
+       * <code>float HLDJPJPPEBD = 20006;</code>
        * @param value The hLDJPJPPEBD to set.
        * @return This builder for chaining.
        */
@@ -976,7 +976,7 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float HLDJPJPPEBD = 5;</code>
+       * <code>float HLDJPJPPEBD = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearHLDJPJPPEBD() {
@@ -1051,13 +1051,13 @@ public final class EDNEIIIEBJDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021EDNEIIIEBJD.proto\032\021IBBBCHHJLOA.proto\"\254" +
-      "\001\n\013EDNEIIIEBJD\022!\n\013FHPGHEEEFOK\030\025 \001(\0132\014.IB" +
-      "BBCHHJLOA\022\023\n\013IPFBNDPBJMB\030\003 \001(\r\022\023\n\013COEIPE" +
-      "LBOKA\030\006 \001(\002\022\021\n\tconfig_id\030\002 \001(\r\022\023\n\013AENPID" +
-      "PILAB\030\001 \001(\r\022\023\n\013DKFKKAPOECB\030\004 \001(\r\022\023\n\013HLDJ" +
-      "PJPPEBD\030\005 \001(\002B\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\021EDNEIIIEBJD.proto\032\021IBBBCHHJLOA.proto\"\272" +
+      "\001\n\013EDNEIIIEBJD\022#\n\013FHPGHEEEFOK\030\240\234\001 \001(\0132\014." +
+      "IBBBCHHJLOA\022\025\n\013IPFBNDPBJMB\030\241\234\001 \001(\r\022\025\n\013CO" +
+      "EIPELBOKA\030\242\234\001 \001(\002\022\023\n\tconfig_id\030\243\234\001 \001(\r\022\025" +
+      "\n\013AENPIDPILAB\030\244\234\001 \001(\r\022\025\n\013DKFKKAPOECB\030\245\234\001" +
+      " \001(\r\022\025\n\013HLDJPJPPEBD\030\246\234\001 \001(\002B\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

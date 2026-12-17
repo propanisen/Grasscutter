@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "AvatarFetterInfo.proto";
 
 message AvatarFetterDataNotify {
-  map<uint64, AvatarFetterInfo> fetter_info_map = 15;
+  map<uint64, AvatarFetterInfo> fetter_info_map = 12;
 }

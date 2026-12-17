@@ -3,15 +3,15 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _LackingResourceInfo {
-  map<uint32, uint32> PMIOEBCNJFM = 6;
-  repeated uint32 BECCPHJPFIG = 7;
+  map<uint32, uint32> PMIOEBCNJFM = 20000;
+  repeated uint32 BECCPHJPFIG = 20001;
   repeated uint32 lacked_place_list = 3;
-  repeated uint32 CDJKFNKOLPB = 5;
+  repeated uint32 CDJKFNKOLPB = 20002;
   map<uint32, uint32> lacked_place_map = 4;
   map<uint32, uint32> lacked_npc_map = 2;
   repeated uint32 _focused_parent_quest_id_list = 9;
-  map<uint32, uint32> LAMMLKHEHII = 11;
-  repeated uint32 BKGDGIMBLJM = 8;
+  map<uint32, uint32> LAMMLKHEHII = 20003;
+  repeated uint32 BKGDGIMBLJM = 20004;
   repeated uint32 lacked_npc_list = 1;
   uint32 POMNBEBGIEM = 10;
 }

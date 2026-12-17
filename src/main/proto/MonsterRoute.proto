@@ -9,12 +9,12 @@ message MonsterRoute {
   repeated RoutePoint route_points = 1;
   COEBLNIFMOB BPKJKEENKKI = 11;
   uint32 speed_level = 2;
-  bool DKOAOHGJOLE = 6;
-  bool OEBCFCLIDMA = 10;
-  bool DHBMEFLJCMJ = 9;
-  bool OODNNGPEAGN = 7;
+  bool DKOAOHGJOLE = 20000;
+  bool OEBCFCLIDMA = 20001;
+  bool DHBMEFLJCMJ = 20002;
+  bool OODNNGPEAGN = 20003;
   int32 route_id = 8;
   uint32 route_type = 3;
   float arrive_range = 4;
-  bool FCNJEIJEJCD = 5;
+  bool FCNJEIJEJCD = 20004;
 }

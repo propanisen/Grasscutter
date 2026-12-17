@@ -37,7 +37,7 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
     int getRetcode();
 
     /**
-     * <code>uint32 chapter_id = 7;</code>
+     * <code>uint32 chapter_id = 1;</code>
      * @return The chapterId.
      */
     int getChapterId();
@@ -95,10 +95,10 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       return retcode_;
     }
 
-    public static final int CHAPTER_ID_FIELD_NUMBER = 7;
+    public static final int CHAPTER_ID_FIELD_NUMBER = 1;
     private int chapterId_ = 0;
     /**
-     * <code>uint32 chapter_id = 7;</code>
+     * <code>uint32 chapter_id = 1;</code>
      * @return The chapterId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (chapterId_ != 0) {
+        output.writeUInt32(1, chapterId_);
+      }
       if (retcode_ != 0) {
         output.writeInt32(6, retcode_);
-      }
-      if (chapterId_ != 0) {
-        output.writeUInt32(7, chapterId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (chapterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, chapterId_);
+      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(6, retcode_);
-      }
-      if (chapterId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, chapterId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
+              case 8: {
+                chapterId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 8
               case 48: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 48
-              case 56: {
-                chapterId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -458,7 +458,7 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
 
       private int chapterId_ ;
       /**
-       * <code>uint32 chapter_id = 7;</code>
+       * <code>uint32 chapter_id = 1;</code>
        * @return The chapterId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
         return chapterId_;
       }
       /**
-       * <code>uint32 chapter_id = 7;</code>
+       * <code>uint32 chapter_id = 1;</code>
        * @param value The chapterId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 chapter_id = 7;</code>
+       * <code>uint32 chapter_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearChapterId() {
@@ -554,7 +554,7 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027CancelCoopTaskRsp.proto\"8\n\021CancelCoopT" +
-      "askRsp\022\017\n\007retcode\030\006 \001(\005\022\022\n\nchapter_id\030\007 " +
+      "askRsp\022\017\n\007retcode\030\006 \001(\005\022\022\n\nchapter_id\030\001 " +
       "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

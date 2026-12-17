@@ -31,25 +31,25 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI> 
         getTargetListList();
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI getTargetList(int index);
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     int getTargetListCount();
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDIOrBuilder> 
         getTargetListOrBuilderList();
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDIOrBuilder getTargetListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.class, emu.grasscutter.net.proto.BubbleDramaPhotoLevelInfo._BubbleDramaPhotoLevelInfo.Builder.class);
     }
 
-    public static final int TARGET_LIST_FIELD_NUMBER = 9;
+    public static final int TARGET_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI> targetList_;
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI> getTargetListList() {
       return targetList_;
     }
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDIOrBuilder> 
@@ -116,21 +116,21 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
       return targetList_;
     }
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     @java.lang.Override
     public int getTargetListCount() {
       return targetList_.size();
     }
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI getTargetList(int index) {
       return targetList_.get(index);
     }
     /**
-     * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+     * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDIOrBuilder getTargetListOrBuilder(
@@ -153,7 +153,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < targetList_.size(); i++) {
-        output.writeMessage(9, targetList_.get(i));
+        output.writeMessage(3, targetList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 26: {
                 emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.parser(),
@@ -469,7 +469,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
                   targetListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
           emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDIOrBuilder> targetListBuilder_;
 
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI> getTargetListList() {
         if (targetListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public int getTargetListCount() {
         if (targetListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI getTargetList(int index) {
         if (targetListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder setTargetList(
           int index, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI value) {
@@ -545,7 +545,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder setTargetList(
           int index, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder addTargetList(emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI value) {
         if (targetListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder addTargetList(
           int index, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI value) {
@@ -588,7 +588,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder addTargetList(
           emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder addTargetList(
           int index, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder addAllTargetList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI> values) {
@@ -631,7 +631,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder clearTargetList() {
         if (targetListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public Builder removeTargetList(int index) {
         if (targetListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder getTargetListBuilder(
           int index) {
         return internalGetTargetListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDIOrBuilder getTargetListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDIOrBuilder> 
            getTargetListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder addTargetListBuilder() {
         return internalGetTargetListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.getDefaultInstance());
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder addTargetListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
             index, emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.getDefaultInstance());
       }
       /**
-       * <code>repeated .LDFIMPJCMDI target_list = 9;</code>
+       * <code>repeated .LDFIMPJCMDI target_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LDFIMPJCMDIOuterClass.LDFIMPJCMDI.Builder> 
            getTargetListBuilderList() {
@@ -788,7 +788,7 @@ public final class BubbleDramaPhotoLevelInfo extends com.google.protobuf.Generat
     java.lang.String[] descriptorData = {
       "\n _BubbleDramaPhotoLevelInfo.proto\032\021LDFI" +
       "MPJCMDI.proto\"?\n\032_BubbleDramaPhotoLevelI" +
-      "nfo\022!\n\013target_list\030\t \003(\0132\014.LDFIMPJCMDIB\033" +
+      "nfo\022!\n\013target_list\030\003 \003(\0132\014.LDFIMPJCMDIB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

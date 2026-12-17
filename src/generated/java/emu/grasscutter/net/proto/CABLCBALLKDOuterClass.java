@@ -31,17 +31,17 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+     * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
      * @return A list containing the bBBMGBABKKI.
      */
     java.util.List<java.lang.Integer> getBBBMGBABKKIList();
     /**
-     * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+     * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
      * @return The count of bBBMGBABKKI.
      */
     int getBBBMGBABKKICount();
     /**
-     * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+     * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
      * @param index The index of the element to return.
      * @return The bBBMGBABKKI at the given index.
      */
@@ -94,12 +94,12 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CABLCBALLKDOuterClass.CABLCBALLKD.class, emu.grasscutter.net.proto.CABLCBALLKDOuterClass.CABLCBALLKD.Builder.class);
     }
 
-    public static final int BBBMGBABKKI_FIELD_NUMBER = 2;
+    public static final int BBBMGBABKKI_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList bBBMGBABKKI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+     * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
      * @return A list containing the bBBMGBABKKI.
      */
     @java.lang.Override
@@ -108,14 +108,14 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
       return bBBMGBABKKI_;
     }
     /**
-     * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+     * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
      * @return The count of bBBMGBABKKI.
      */
     public int getBBBMGBABKKICount() {
       return bBBMGBABKKI_.size();
     }
     /**
-     * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+     * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
      * @param index The index of the element to return.
      * @return The bBBMGBABKKI at the given index.
      */
@@ -140,7 +140,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       if (getBBBMGBABKKIList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(bBBMGBABKKIMemoizedSerializedSize);
       }
       for (int i = 0; i < bBBMGBABKKI_.size(); i++) {
@@ -158,7 +158,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getBBBMGBABKKIList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -427,13 +427,13 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureBBBMGBABKKIIsMutable();
                 bBBMGBABKKI_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBBBMGBABKKIIsMutable();
@@ -442,7 +442,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+       * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
        * @return A list containing the bBBMGBABKKI.
        */
       public java.util.List<java.lang.Integer>
@@ -477,14 +477,14 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
         return bBBMGBABKKI_;
       }
       /**
-       * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+       * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
        * @return The count of bBBMGBABKKI.
        */
       public int getBBBMGBABKKICount() {
         return bBBMGBABKKI_.size();
       }
       /**
-       * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+       * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
        * @param index The index of the element to return.
        * @return The bBBMGBABKKI at the given index.
        */
@@ -492,7 +492,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
         return bBBMGBABKKI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+       * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
        * @param index The index to set the value at.
        * @param value The bBBMGBABKKI to set.
        * @return This builder for chaining.
@@ -507,7 +507,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+       * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
        * @param value The bBBMGBABKKI to add.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+       * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
        * @param values The bBBMGBABKKI to add.
        * @return This builder for chaining.
        */
@@ -534,7 +534,7 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BBBMGBABKKI = 2;</code>
+       * <code>repeated uint32 BBBMGBABKKI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBBBMGBABKKI() {
@@ -609,9 +609,9 @@ public final class CABLCBALLKDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CABLCBALLKD.proto\"\"\n\013CABLCBALLKD\022\023\n\013BB" +
-      "BMGBABKKI\030\002 \003(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021CABLCBALLKD.proto\"$\n\013CABLCBALLKD\022\025\n\013BB" +
+      "BMGBABKKI\030\240\234\001 \003(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

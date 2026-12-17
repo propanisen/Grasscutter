@@ -31,7 +31,7 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 KHNEGCBPFMP = 1;</code>
+     * <code>uint64 KHNEGCBPFMP = 20000;</code>
      * @return The kHNEGCBPFMP.
      */
     long getKHNEGCBPFMP();
@@ -78,10 +78,10 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GACDJPLIOAMOuterClass.GACDJPLIOAM.class, emu.grasscutter.net.proto.GACDJPLIOAMOuterClass.GACDJPLIOAM.Builder.class);
     }
 
-    public static final int KHNEGCBPFMP_FIELD_NUMBER = 1;
+    public static final int KHNEGCBPFMP_FIELD_NUMBER = 20000;
     private long kHNEGCBPFMP_ = 0L;
     /**
-     * <code>uint64 KHNEGCBPFMP = 1;</code>
+     * <code>uint64 KHNEGCBPFMP = 20000;</code>
      * @return The kHNEGCBPFMP.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (kHNEGCBPFMP_ != 0L) {
-        output.writeUInt64(1, kHNEGCBPFMP_);
+        output.writeUInt64(20000, kHNEGCBPFMP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (kHNEGCBPFMP_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, kHNEGCBPFMP_);
+          .computeUInt64Size(20000, kHNEGCBPFMP_);
       }
       return size;
     }
@@ -363,11 +363,11 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 kHNEGCBPFMP_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +387,7 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
 
       private long kHNEGCBPFMP_ ;
       /**
-       * <code>uint64 KHNEGCBPFMP = 1;</code>
+       * <code>uint64 KHNEGCBPFMP = 20000;</code>
        * @return The kHNEGCBPFMP.
        */
       @java.lang.Override
@@ -395,7 +395,7 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
         return kHNEGCBPFMP_;
       }
       /**
-       * <code>uint64 KHNEGCBPFMP = 1;</code>
+       * <code>uint64 KHNEGCBPFMP = 20000;</code>
        * @param value The kHNEGCBPFMP to set.
        * @return This builder for chaining.
        */
@@ -407,7 +407,7 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 KHNEGCBPFMP = 1;</code>
+       * <code>uint64 KHNEGCBPFMP = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKHNEGCBPFMP() {
@@ -482,9 +482,9 @@ public final class GACDJPLIOAMOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021GACDJPLIOAM.proto\"\"\n\013GACDJPLIOAM\022\023\n\013KH" +
-      "NEGCBPFMP\030\001 \001(\004B\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\021GACDJPLIOAM.proto\"$\n\013GACDJPLIOAM\022\025\n\013KH" +
+      "NEGCBPFMP\030\240\234\001 \001(\004B\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

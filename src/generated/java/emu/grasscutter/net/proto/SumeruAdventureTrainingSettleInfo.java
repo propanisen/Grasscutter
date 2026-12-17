@@ -31,25 +31,25 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 6;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 play_type = 4;</code>
+     * <code>uint32 play_type = 7;</code>
      * @return The playType.
      */
     int getPlayType();
 
     /**
-     * <code>uint32 use_time = 2;</code>
+     * <code>uint32 use_time = 14;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>uint32 score = 5;</code>
+     * <code>uint32 score = 1;</code>
      * @return The score.
      */
     int getScore();
@@ -61,13 +61,13 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 collect_num = 6;</code>
+     * <code>uint32 collect_num = 3;</code>
      * @return The collectNum.
      */
     int getCollectNum();
 
     /**
-     * <code>uint32 difficulty = 10;</code>
+     * <code>uint32 difficulty = 4;</code>
      * @return The difficulty.
      */
     int getDifficulty();
@@ -114,10 +114,10 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
               emu.grasscutter.net.proto.SumeruAdventureTrainingSettleInfo._SumeruAdventureTrainingSettleInfo.class, emu.grasscutter.net.proto.SumeruAdventureTrainingSettleInfo._SumeruAdventureTrainingSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 3;
+    public static final int LEVEL_ID_FIELD_NUMBER = 6;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 3;</code>
+     * <code>uint32 level_id = 6;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -125,10 +125,10 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
       return levelId_;
     }
 
-    public static final int PLAY_TYPE_FIELD_NUMBER = 4;
+    public static final int PLAY_TYPE_FIELD_NUMBER = 7;
     private int playType_ = 0;
     /**
-     * <code>uint32 play_type = 4;</code>
+     * <code>uint32 play_type = 7;</code>
      * @return The playType.
      */
     @java.lang.Override
@@ -136,10 +136,10 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
       return playType_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 2;
+    public static final int USE_TIME_FIELD_NUMBER = 14;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 2;</code>
+     * <code>uint32 use_time = 14;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -147,10 +147,10 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
       return useTime_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 5;
+    public static final int SCORE_FIELD_NUMBER = 1;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 5;</code>
+     * <code>uint32 score = 1;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -169,10 +169,10 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
       return isNewRecord_;
     }
 
-    public static final int COLLECT_NUM_FIELD_NUMBER = 6;
+    public static final int COLLECT_NUM_FIELD_NUMBER = 3;
     private int collectNum_ = 0;
     /**
-     * <code>uint32 collect_num = 6;</code>
+     * <code>uint32 collect_num = 3;</code>
      * @return The collectNum.
      */
     @java.lang.Override
@@ -180,10 +180,10 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
       return collectNum_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 10;
+    public static final int DIFFICULTY_FIELD_NUMBER = 4;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 10;</code>
+     * <code>uint32 difficulty = 4;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -205,58 +205,58 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (useTime_ != 0) {
-        output.writeUInt32(2, useTime_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(3, levelId_);
-      }
-      if (playType_ != 0) {
-        output.writeUInt32(4, playType_);
-      }
       if (score_ != 0) {
-        output.writeUInt32(5, score_);
+        output.writeUInt32(1, score_);
       }
       if (collectNum_ != 0) {
-        output.writeUInt32(6, collectNum_);
+        output.writeUInt32(3, collectNum_);
       }
       if (difficulty_ != 0) {
-        output.writeUInt32(10, difficulty_);
+        output.writeUInt32(4, difficulty_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(6, levelId_);
+      }
+      if (playType_ != 0) {
+        output.writeUInt32(7, playType_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(11, isNewRecord_);
+      }
+      if (useTime_ != 0) {
+        output.writeUInt32(14, useTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (useTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, useTime_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, levelId_);
-      }
-      if (playType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, playType_);
-      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, score_);
+          .computeUInt32Size(1, score_);
       }
       if (collectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, collectNum_);
+          .computeUInt32Size(3, collectNum_);
       }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, difficulty_);
+          .computeUInt32Size(4, difficulty_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, levelId_);
+      }
+      if (playType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, playType_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(11, isNewRecord_);
+      }
+      if (useTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, useTime_);
       }
       return size;
     }
@@ -573,41 +573,41 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 16: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 24: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 32: {
-                playType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 40: {
+              case 8: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 40
-              case 48: {
+              } // case 8
+              case 24: {
                 collectNum_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 48
-              case 80: {
+              } // case 24
+              case 32: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 80
+              } // case 32
+              case 48: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
+              case 56: {
+                playType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
               case 88: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 88
+              case 112: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -627,7 +627,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 6;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -635,7 +635,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 6;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -647,7 +647,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 level_id = 3;</code>
+       * <code>uint32 level_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -659,7 +659,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
 
       private int playType_ ;
       /**
-       * <code>uint32 play_type = 4;</code>
+       * <code>uint32 play_type = 7;</code>
        * @return The playType.
        */
       @java.lang.Override
@@ -667,7 +667,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return playType_;
       }
       /**
-       * <code>uint32 play_type = 4;</code>
+       * <code>uint32 play_type = 7;</code>
        * @param value The playType to set.
        * @return This builder for chaining.
        */
@@ -679,7 +679,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 play_type = 4;</code>
+       * <code>uint32 play_type = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayType() {
@@ -691,7 +691,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 2;</code>
+       * <code>uint32 use_time = 14;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -699,7 +699,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 2;</code>
+       * <code>uint32 use_time = 14;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -711,7 +711,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 use_time = 2;</code>
+       * <code>uint32 use_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -723,7 +723,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
 
       private int score_ ;
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 1;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -731,7 +731,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return score_;
       }
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 1;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -787,7 +787,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
 
       private int collectNum_ ;
       /**
-       * <code>uint32 collect_num = 6;</code>
+       * <code>uint32 collect_num = 3;</code>
        * @return The collectNum.
        */
       @java.lang.Override
@@ -795,7 +795,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return collectNum_;
       }
       /**
-       * <code>uint32 collect_num = 6;</code>
+       * <code>uint32 collect_num = 3;</code>
        * @param value The collectNum to set.
        * @return This builder for chaining.
        */
@@ -807,7 +807,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 collect_num = 6;</code>
+       * <code>uint32 collect_num = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCollectNum() {
@@ -819,7 +819,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 4;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -827,7 +827,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 4;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -839,7 +839,7 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -916,10 +916,10 @@ public final class SumeruAdventureTrainingSettleInfo extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n(_SumeruAdventureTrainingSettleInfo.pro" +
       "to\"\252\001\n\"_SumeruAdventureTrainingSettleInf" +
-      "o\022\020\n\010level_id\030\003 \001(\r\022\021\n\tplay_type\030\004 \001(\r\022\020" +
-      "\n\010use_time\030\002 \001(\r\022\r\n\005score\030\005 \001(\r\022\025\n\ris_ne" +
-      "w_record\030\013 \001(\010\022\023\n\013collect_num\030\006 \001(\r\022\022\n\nd" +
-      "ifficulty\030\n \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "o\022\020\n\010level_id\030\006 \001(\r\022\021\n\tplay_type\030\007 \001(\r\022\020" +
+      "\n\010use_time\030\016 \001(\r\022\r\n\005score\030\001 \001(\r\022\025\n\ris_ne" +
+      "w_record\030\013 \001(\010\022\023\n\013collect_num\030\003 \001(\r\022\022\n\nd" +
+      "ifficulty\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HomePreChangeEditModeNotify {
-  bool is_enter_edit_mode = 3;
+  bool is_enter_edit_mode = 1;
 }

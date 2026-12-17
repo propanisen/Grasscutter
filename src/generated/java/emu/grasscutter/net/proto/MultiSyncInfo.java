@@ -31,25 +31,25 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF> 
         getKBMGLOPGOHFList();
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getKBMGLOPGOHF(int index);
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     int getKBMGLOPGOHFCount();
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> 
         getKBMGLOPGOHFOrBuilderList();
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getKBMGLOPGOHFOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.class, emu.grasscutter.net.proto.MultiSyncInfo._MultiSyncInfo.Builder.class);
     }
 
-    public static final int KBMGLOPGOHF_FIELD_NUMBER = 2;
+    public static final int KBMGLOPGOHF_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF> kBMGLOPGOHF_;
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF> getKBMGLOPGOHFList() {
       return kBMGLOPGOHF_;
     }
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> 
@@ -116,21 +116,21 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
       return kBMGLOPGOHF_;
     }
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     @java.lang.Override
     public int getKBMGLOPGOHFCount() {
       return kBMGLOPGOHF_.size();
     }
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getKBMGLOPGOHF(int index) {
       return kBMGLOPGOHF_.get(index);
     }
     /**
-     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+     * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getKBMGLOPGOHFOrBuilder(
@@ -153,7 +153,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < kBMGLOPGOHF_.size(); i++) {
-        output.writeMessage(2, kBMGLOPGOHF_.get(i));
+        output.writeMessage(20000, kBMGLOPGOHF_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(kBMGLOPGOHF_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 160002: {
                 emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF m =
                     input.readMessage(
                         emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.parser(),
@@ -469,7 +469,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
                   kBMGLOPGOHFBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> kBMGLOPGOHFBuilder_;
 
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF> getKBMGLOPGOHFList() {
         if (kBMGLOPGOHFBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public int getKBMGLOPGOHFCount() {
         if (kBMGLOPGOHFBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getKBMGLOPGOHF(int index) {
         if (kBMGLOPGOHFBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder setKBMGLOPGOHF(
           int index, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF value) {
@@ -545,7 +545,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder setKBMGLOPGOHF(
           int index, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder addKBMGLOPGOHF(emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF value) {
         if (kBMGLOPGOHFBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder addKBMGLOPGOHF(
           int index, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF value) {
@@ -588,7 +588,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder addKBMGLOPGOHF(
           emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder addKBMGLOPGOHF(
           int index, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder addAllKBMGLOPGOHF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF> values) {
@@ -631,7 +631,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder clearKBMGLOPGOHF() {
         if (kBMGLOPGOHFBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public Builder removeKBMGLOPGOHF(int index) {
         if (kBMGLOPGOHFBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder getKBMGLOPGOHFBuilder(
           int index) {
         return internalGetKBMGLOPGOHFFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getKBMGLOPGOHFOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> 
            getKBMGLOPGOHFOrBuilderList() {
@@ -685,14 +685,14 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder addKBMGLOPGOHFBuilder() {
         return internalGetKBMGLOPGOHFFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance());
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder addKBMGLOPGOHFBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance());
       }
       /**
-       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 2;</code>
+       * <code>repeated .IHPAJHCDDIF KBMGLOPGOHF = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder> 
            getKBMGLOPGOHFBuilderList() {
@@ -787,9 +787,9 @@ public final class MultiSyncInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\024_MultiSyncInfo.proto\032\021IHPAJHCDDIF.prot" +
-      "o\"3\n\016_MultiSyncInfo\022!\n\013KBMGLOPGOHF\030\002 \003(\013" +
-      "2\014.IHPAJHCDDIFB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "o\"5\n\016_MultiSyncInfo\022#\n\013KBMGLOPGOHF\030\240\234\001 \003" +
+      "(\0132\014.IHPAJHCDDIFB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,25 +31,25 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 difficulty = 4;</code>
+     * <code>uint32 difficulty = 6;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 11;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 score = 9;</code>
+     * <code>uint32 score = 15;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -96,10 +96,10 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FeverBattleSettleInfo._FeverBattleSettleInfo.class, emu.grasscutter.net.proto.FeverBattleSettleInfo._FeverBattleSettleInfo.Builder.class);
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 4;
+    public static final int DIFFICULTY_FIELD_NUMBER = 6;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 4;</code>
+     * <code>uint32 difficulty = 6;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
       return difficulty_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 11;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 11;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
       return isNewRecord_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 9;
+    public static final int SCORE_FIELD_NUMBER = 15;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 9;</code>
+     * <code>uint32 score = 15;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
       return score_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 13;
+    public static final int LEVEL_ID_FIELD_NUMBER = 7;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -155,16 +155,16 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (difficulty_ != 0) {
-        output.writeUInt32(4, difficulty_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(8, isNewRecord_);
-      }
-      if (score_ != 0) {
-        output.writeUInt32(9, score_);
+        output.writeUInt32(6, difficulty_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(13, levelId_);
+        output.writeUInt32(7, levelId_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(11, isNewRecord_);
+      }
+      if (score_ != 0) {
+        output.writeUInt32(15, score_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -172,19 +172,19 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, difficulty_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isNewRecord_);
-      }
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, score_);
+          .computeUInt32Size(6, difficulty_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, levelId_);
+          .computeUInt32Size(7, levelId_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isNewRecord_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, score_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 48: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 64: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 72: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 104: {
+              } // case 48
+              case 56: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
+              } // case 56
+              case 88: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
+              case 120: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 4;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 4;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 difficulty = 4;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -539,7 +539,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 11;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 11;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -571,7 +571,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
 
       private int score_ ;
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return score_;
       }
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 score = 9;</code>
+       * <code>uint32 score = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -603,7 +603,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 7;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -699,9 +699,9 @@ public final class FeverBattleSettleInfo extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\034_FeverBattleSettleInfo.proto\"d\n\026_Fever" +
-      "BattleSettleInfo\022\022\n\ndifficulty\030\004 \001(\r\022\025\n\r" +
-      "is_new_record\030\010 \001(\010\022\r\n\005score\030\t \001(\r\022\020\n\010le" +
-      "vel_id\030\r \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "BattleSettleInfo\022\022\n\ndifficulty\030\006 \001(\r\022\025\n\r" +
+      "is_new_record\030\013 \001(\010\022\r\n\005score\030\017 \001(\r\022\020\n\010le" +
+      "vel_id\030\007 \001(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

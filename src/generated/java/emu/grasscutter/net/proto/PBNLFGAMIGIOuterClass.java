@@ -31,40 +31,40 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.OnlinePlayerInfo player_info = 14;</code>
+     * <code>.OnlinePlayerInfo player_info = 20000;</code>
      * @return Whether the playerInfo field is set.
      */
     boolean hasPlayerInfo();
     /**
-     * <code>.OnlinePlayerInfo player_info = 14;</code>
+     * <code>.OnlinePlayerInfo player_info = 20000;</code>
      * @return The playerInfo.
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfo();
     /**
-     * <code>.OnlinePlayerInfo player_info = 14;</code>
+     * <code>.OnlinePlayerInfo player_info = 20000;</code>
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoOrBuilder();
 
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> 
         getInfoListList();
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getInfoList(int index);
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     int getInfoListCount();
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
         getInfoListOrBuilderList();
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getInfoListOrBuilder(
         int index);
@@ -113,10 +113,10 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int PLAYER_INFO_FIELD_NUMBER = 14;
+    public static final int PLAYER_INFO_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo playerInfo_;
     /**
-     * <code>.OnlinePlayerInfo player_info = 14;</code>
+     * <code>.OnlinePlayerInfo player_info = 20000;</code>
      * @return Whether the playerInfo field is set.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.OnlinePlayerInfo player_info = 14;</code>
+     * <code>.OnlinePlayerInfo player_info = 20000;</code>
      * @return The playerInfo.
      */
     @java.lang.Override
@@ -132,25 +132,25 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
       return playerInfo_ == null ? emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance() : playerInfo_;
     }
     /**
-     * <code>.OnlinePlayerInfo player_info = 14;</code>
+     * <code>.OnlinePlayerInfo player_info = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoOrBuilder() {
       return playerInfo_ == null ? emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance() : playerInfo_;
     }
 
-    public static final int INFO_LIST_FIELD_NUMBER = 4;
+    public static final int INFO_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> infoList_;
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getInfoListList() {
       return infoList_;
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
@@ -158,21 +158,21 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
       return infoList_;
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     @java.lang.Override
     public int getInfoListCount() {
       return infoList_.size();
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getInfoList(int index) {
       return infoList_.get(index);
     }
     /**
-     * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+     * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getInfoListOrBuilder(
@@ -194,16 +194,20 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < infoList_.size(); i++) {
-        output.writeMessage(4, infoList_.get(i));
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getPlayerInfo());
+        output.writeMessage(20000, getPlayerInfo());
+      }
+      for (int i = 0; i < infoList_.size(); i++) {
+        output.writeMessage(20001, infoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20000, getPlayerInfo());
+      }
 
           {
             final int count = infoList_.size();
@@ -211,12 +215,8 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(infoList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPlayerInfo());
-      }
       return size;
     }
     @java.lang.Override
@@ -538,7 +538,14 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 160002: {
+                input.readMessage(
+                    internalGetPlayerInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160002
+              case 160010: {
                 emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.parser(),
@@ -550,14 +557,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
                   infoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 114: {
-                input.readMessage(
-                    internalGetPlayerInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 114
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -579,14 +579,14 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> playerInfoBuilder_;
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        * @return Whether the playerInfo field is set.
        */
       public boolean hasPlayerInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        * @return The playerInfo.
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfo() {
@@ -597,7 +597,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        */
       public Builder setPlayerInfo(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (playerInfoBuilder_ == null) {
@@ -611,7 +611,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        */
       public Builder setPlayerInfo(
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -625,7 +625,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        */
       public Builder mergePlayerInfo(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (playerInfoBuilder_ == null) {
@@ -646,7 +646,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        */
       public Builder clearPlayerInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -659,7 +659,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder getPlayerInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -667,7 +667,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetPlayerInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoOrBuilder() {
         if (playerInfoBuilder_ != null) {
@@ -678,7 +678,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.OnlinePlayerInfo player_info = 14;</code>
+       * <code>.OnlinePlayerInfo player_info = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
@@ -707,7 +707,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> infoListBuilder_;
 
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getInfoListList() {
         if (infoListBuilder_ == null) {
@@ -717,7 +717,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public int getInfoListCount() {
         if (infoListBuilder_ == null) {
@@ -727,7 +727,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -737,7 +737,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
@@ -752,7 +752,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -766,7 +766,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder addInfoList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
         if (infoListBuilder_ == null) {
@@ -780,7 +780,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
@@ -795,7 +795,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder addInfoList(
           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -809,7 +809,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
@@ -823,7 +823,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
@@ -838,7 +838,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
@@ -851,7 +851,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public Builder removeInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -864,14 +864,14 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder getInfoListBuilder(
           int index) {
         return internalGetInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getInfoListOrBuilder(
           int index) {
@@ -881,7 +881,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
            getInfoListOrBuilderList() {
@@ -892,14 +892,14 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addInfoListBuilder() {
         return internalGetInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addInfoListBuilder(
           int index) {
@@ -907,7 +907,7 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ExhibitionDisplayInfo info_list = 4;</code>
+       * <code>repeated .ExhibitionDisplayInfo info_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder> 
            getInfoListBuilderList() {
@@ -994,11 +994,11 @@ public final class PBNLFGAMIGIOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021PBNLFGAMIGI.proto\032\033ExhibitionDisplayIn" +
-      "fo.proto\032\026OnlinePlayerInfo.proto\"`\n\013PBNL" +
-      "FGAMIGI\022&\n\013player_info\030\016 \001(\0132\021.OnlinePla" +
-      "yerInfo\022)\n\tinfo_list\030\004 \003(\0132\026.ExhibitionD" +
-      "isplayInfoB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "fo.proto\032\026OnlinePlayerInfo.proto\"d\n\013PBNL" +
+      "FGAMIGI\022(\n\013player_info\030\240\234\001 \001(\0132\021.OnlineP" +
+      "layerInfo\022+\n\tinfo_list\030\241\234\001 \003(\0132\026.Exhibit" +
+      "ionDisplayInfoB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ChangeMailStarNotify {
-  repeated uint32 mail_id_list = 2;
-  bool is_star = 7;
+  repeated uint32 mail_id_list = 7;
+  bool is_star = 4;
 }

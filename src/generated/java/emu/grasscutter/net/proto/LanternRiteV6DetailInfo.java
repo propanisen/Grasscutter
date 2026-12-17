@@ -31,49 +31,49 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
      * @return Whether the danmakuInfo field is set.
      */
     boolean hasDanmakuInfo();
     /**
-     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
      * @return The danmakuInfo.
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo getDanmakuInfo();
     /**
-     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfoOrBuilder getDanmakuInfoOrBuilder();
 
     /**
-     * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+     * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
      * @return Whether the cardInfo field is set.
      */
     boolean hasCardInfo();
     /**
-     * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+     * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
      * @return The cardInfo.
      */
     emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo getCardInfo();
     /**
-     * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+     * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
      */
     emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfoOrBuilder getCardInfoOrBuilder();
 
     /**
-     * <code>uint32 like_num = 7;</code>
+     * <code>uint32 like_num = 11;</code>
      * @return The likeNum.
      */
     int getLikeNum();
 
     /**
-     * <code>bool is_taken_costume_reward = 10;</code>
+     * <code>bool is_taken_costume_reward = 3;</code>
      * @return The isTakenCostumeReward.
      */
     boolean getIsTakenCostumeReward();
 
     /**
-     * <code>uint32 JFKNEPBHALE = 2;</code>
+     * <code>uint32 JFKNEPBHALE = 12;</code>
      * @return The jFKNEPBHALE.
      */
     int getJFKNEPBHALE();
@@ -121,10 +121,10 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
     }
 
     private int bitField0_;
-    public static final int _DANMAKU_INFO_FIELD_NUMBER = 4;
+    public static final int _DANMAKU_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo DanmakuInfo_;
     /**
-     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
      * @return Whether the danmakuInfo field is set.
      */
     @java.lang.Override
@@ -132,7 +132,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
      * @return The danmakuInfo.
      */
     @java.lang.Override
@@ -140,17 +140,17 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       return DanmakuInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo.getDefaultInstance() : DanmakuInfo_;
     }
     /**
-     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+     * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfoOrBuilder getDanmakuInfoOrBuilder() {
       return DanmakuInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo.getDefaultInstance() : DanmakuInfo_;
     }
 
-    public static final int _CARD_INFO_FIELD_NUMBER = 14;
+    public static final int _CARD_INFO_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo CardInfo_;
     /**
-     * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+     * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
      * @return Whether the cardInfo field is set.
      */
     @java.lang.Override
@@ -158,7 +158,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+     * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
      * @return The cardInfo.
      */
     @java.lang.Override
@@ -166,17 +166,17 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       return CardInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.getDefaultInstance() : CardInfo_;
     }
     /**
-     * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+     * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfoOrBuilder getCardInfoOrBuilder() {
       return CardInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.getDefaultInstance() : CardInfo_;
     }
 
-    public static final int LIKE_NUM_FIELD_NUMBER = 7;
+    public static final int LIKE_NUM_FIELD_NUMBER = 11;
     private int likeNum_ = 0;
     /**
-     * <code>uint32 like_num = 7;</code>
+     * <code>uint32 like_num = 11;</code>
      * @return The likeNum.
      */
     @java.lang.Override
@@ -184,10 +184,10 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       return likeNum_;
     }
 
-    public static final int IS_TAKEN_COSTUME_REWARD_FIELD_NUMBER = 10;
+    public static final int IS_TAKEN_COSTUME_REWARD_FIELD_NUMBER = 3;
     private boolean isTakenCostumeReward_ = false;
     /**
-     * <code>bool is_taken_costume_reward = 10;</code>
+     * <code>bool is_taken_costume_reward = 3;</code>
      * @return The isTakenCostumeReward.
      */
     @java.lang.Override
@@ -195,10 +195,10 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       return isTakenCostumeReward_;
     }
 
-    public static final int JFKNEPBHALE_FIELD_NUMBER = 2;
+    public static final int JFKNEPBHALE_FIELD_NUMBER = 12;
     private int jFKNEPBHALE_ = 0;
     /**
-     * <code>uint32 JFKNEPBHALE = 2;</code>
+     * <code>uint32 JFKNEPBHALE = 12;</code>
      * @return The jFKNEPBHALE.
      */
     @java.lang.Override
@@ -220,44 +220,44 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jFKNEPBHALE_ != 0) {
-        output.writeUInt32(2, jFKNEPBHALE_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getDanmakuInfo());
-      }
-      if (likeNum_ != 0) {
-        output.writeUInt32(7, likeNum_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(1, getCardInfo());
       }
       if (isTakenCostumeReward_ != false) {
-        output.writeBool(10, isTakenCostumeReward_);
+        output.writeBool(3, isTakenCostumeReward_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(14, getCardInfo());
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(7, getDanmakuInfo());
+      }
+      if (likeNum_ != 0) {
+        output.writeUInt32(11, likeNum_);
+      }
+      if (jFKNEPBHALE_ != 0) {
+        output.writeUInt32(12, jFKNEPBHALE_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jFKNEPBHALE_ != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, jFKNEPBHALE_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getDanmakuInfo());
-      }
-      if (likeNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, likeNum_);
+          .computeMessageSize(1, getCardInfo());
       }
       if (isTakenCostumeReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isTakenCostumeReward_);
+          .computeBoolSize(3, isTakenCostumeReward_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getCardInfo());
+          .computeMessageSize(7, getDanmakuInfo());
+      }
+      if (likeNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, likeNum_);
+      }
+      if (jFKNEPBHALE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, jFKNEPBHALE_);
       }
       return size;
     }
@@ -585,35 +585,35 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 16: {
-                jFKNEPBHALE_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 34: {
-                input.readMessage(
-                    internalGetDanmakuInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 34
-              case 56: {
-                likeNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 80: {
-                isTakenCostumeReward_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 114: {
+              case 10: {
                 input.readMessage(
                     internalGetCardInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 114
+              } // case 10
+              case 24: {
+                isTakenCostumeReward_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 24
+              case 58: {
+                input.readMessage(
+                    internalGetDanmakuInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 58
+              case 88: {
+                likeNum_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 96: {
+                jFKNEPBHALE_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -635,14 +635,14 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo, emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfoOrBuilder> DanmakuInfoBuilder_;
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        * @return Whether the danmakuInfo field is set.
        */
       public boolean hasDanmakuInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        * @return The danmakuInfo.
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo getDanmakuInfo() {
@@ -653,7 +653,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        */
       public Builder setDanmakuInfo(emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo value) {
         if (DanmakuInfoBuilder_ == null) {
@@ -667,7 +667,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        */
       public Builder setDanmakuInfo(
           emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo.Builder builderForValue) {
@@ -681,7 +681,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        */
       public Builder mergeDanmakuInfo(emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo value) {
         if (DanmakuInfoBuilder_ == null) {
@@ -702,7 +702,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        */
       public Builder clearDanmakuInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -715,7 +715,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo.Builder getDanmakuInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -723,7 +723,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return internalGetDanmakuInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfoOrBuilder getDanmakuInfoOrBuilder() {
         if (DanmakuInfoBuilder_ != null) {
@@ -734,7 +734,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 4;</code>
+       * <code>._LanternRiteV6DanmakuInfo _danmaku_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo, emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuInfo._LanternRiteV6DanmakuInfoOrBuilder> 
@@ -754,14 +754,14 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo, emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfoOrBuilder> CardInfoBuilder_;
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        * @return Whether the cardInfo field is set.
        */
       public boolean hasCardInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        * @return The cardInfo.
        */
       public emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo getCardInfo() {
@@ -772,7 +772,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        */
       public Builder setCardInfo(emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo value) {
         if (CardInfoBuilder_ == null) {
@@ -786,7 +786,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        */
       public Builder setCardInfo(
           emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.Builder builderForValue) {
@@ -800,7 +800,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        */
       public Builder mergeCardInfo(emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo value) {
         if (CardInfoBuilder_ == null) {
@@ -821,7 +821,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        */
       public Builder clearCardInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -834,7 +834,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.Builder getCardInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -842,7 +842,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return internalGetCardInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfoOrBuilder getCardInfoOrBuilder() {
         if (CardInfoBuilder_ != null) {
@@ -853,7 +853,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>._LanternRiteV6CardInfo _card_info = 14;</code>
+       * <code>._LanternRiteV6CardInfo _card_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo, emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6CardInfo._LanternRiteV6CardInfoOrBuilder> 
@@ -871,7 +871,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
 
       private int likeNum_ ;
       /**
-       * <code>uint32 like_num = 7;</code>
+       * <code>uint32 like_num = 11;</code>
        * @return The likeNum.
        */
       @java.lang.Override
@@ -879,7 +879,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return likeNum_;
       }
       /**
-       * <code>uint32 like_num = 7;</code>
+       * <code>uint32 like_num = 11;</code>
        * @param value The likeNum to set.
        * @return This builder for chaining.
        */
@@ -891,7 +891,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 like_num = 7;</code>
+       * <code>uint32 like_num = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearLikeNum() {
@@ -903,7 +903,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
 
       private boolean isTakenCostumeReward_ ;
       /**
-       * <code>bool is_taken_costume_reward = 10;</code>
+       * <code>bool is_taken_costume_reward = 3;</code>
        * @return The isTakenCostumeReward.
        */
       @java.lang.Override
@@ -911,7 +911,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return isTakenCostumeReward_;
       }
       /**
-       * <code>bool is_taken_costume_reward = 10;</code>
+       * <code>bool is_taken_costume_reward = 3;</code>
        * @param value The isTakenCostumeReward to set.
        * @return This builder for chaining.
        */
@@ -923,7 +923,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>bool is_taken_costume_reward = 10;</code>
+       * <code>bool is_taken_costume_reward = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsTakenCostumeReward() {
@@ -935,7 +935,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
 
       private int jFKNEPBHALE_ ;
       /**
-       * <code>uint32 JFKNEPBHALE = 2;</code>
+       * <code>uint32 JFKNEPBHALE = 12;</code>
        * @return The jFKNEPBHALE.
        */
       @java.lang.Override
@@ -943,7 +943,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return jFKNEPBHALE_;
       }
       /**
-       * <code>uint32 JFKNEPBHALE = 2;</code>
+       * <code>uint32 JFKNEPBHALE = 12;</code>
        * @param value The jFKNEPBHALE to set.
        * @return This builder for chaining.
        */
@@ -955,7 +955,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 JFKNEPBHALE = 2;</code>
+       * <code>uint32 JFKNEPBHALE = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearJFKNEPBHALE() {
@@ -1033,11 +1033,11 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       "\n\036_LanternRiteV6DetailInfo.proto\032\034_Lante" +
       "rnRiteV6CardInfo.proto\032\037_LanternRiteV6Da" +
       "nmakuInfo.proto\"\302\001\n\030_LanternRiteV6Detail" +
-      "Info\0221\n\r_danmaku_info\030\004 \001(\0132\032._LanternRi" +
-      "teV6DanmakuInfo\022+\n\n_card_info\030\016 \001(\0132\027._L" +
-      "anternRiteV6CardInfo\022\020\n\010like_num\030\007 \001(\r\022\037" +
-      "\n\027is_taken_costume_reward\030\n \001(\010\022\023\n\013JFKNE" +
-      "PBHALE\030\002 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "Info\0221\n\r_danmaku_info\030\007 \001(\0132\032._LanternRi" +
+      "teV6DanmakuInfo\022+\n\n_card_info\030\001 \001(\0132\027._L" +
+      "anternRiteV6CardInfo\022\020\n\010like_num\030\013 \001(\r\022\037" +
+      "\n\027is_taken_costume_reward\030\003 \001(\010\022\023\n\013JFKNE" +
+      "PBHALE\030\014 \001(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

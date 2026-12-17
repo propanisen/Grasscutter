@@ -31,42 +31,42 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MapMarkPoint mark = 3;</code>
+     * <code>.MapMarkPoint mark = 6;</code>
      * @return Whether the mark field is set.
      */
     boolean hasMark();
     /**
-     * <code>.MapMarkPoint mark = 3;</code>
+     * <code>.MapMarkPoint mark = 6;</code>
      * @return The mark.
      */
     emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint getMark();
     /**
-     * <code>.MapMarkPoint mark = 3;</code>
+     * <code>.MapMarkPoint mark = 6;</code>
      */
     emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getMarkOrBuilder();
 
     /**
-     * <code>.MapMarkPoint old = 6;</code>
+     * <code>.MapMarkPoint old = 10;</code>
      * @return Whether the old field is set.
      */
     boolean hasOld();
     /**
-     * <code>.MapMarkPoint old = 6;</code>
+     * <code>.MapMarkPoint old = 10;</code>
      * @return The old.
      */
     emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint getOld();
     /**
-     * <code>.MapMarkPoint old = 6;</code>
+     * <code>.MapMarkPoint old = 10;</code>
      */
     emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getOldOrBuilder();
 
     /**
-     * <code>.MarkMapReq.Operation op = 2;</code>
+     * <code>.MarkMapReq.Operation op = 1;</code>
      * @return The enum numeric value on the wire for op.
      */
     int getOpValue();
     /**
-     * <code>.MarkMapReq.Operation op = 2;</code>
+     * <code>.MarkMapReq.Operation op = 1;</code>
      * @return The op.
      */
     emu.grasscutter.net.proto.MarkMapReqOuterClass.MarkMapReq.Operation getOp();
@@ -250,10 +250,10 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int MARK_FIELD_NUMBER = 3;
+    public static final int MARK_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint mark_;
     /**
-     * <code>.MapMarkPoint mark = 3;</code>
+     * <code>.MapMarkPoint mark = 6;</code>
      * @return Whether the mark field is set.
      */
     @java.lang.Override
@@ -261,7 +261,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.MapMarkPoint mark = 3;</code>
+     * <code>.MapMarkPoint mark = 6;</code>
      * @return The mark.
      */
     @java.lang.Override
@@ -269,17 +269,17 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       return mark_ == null ? emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.getDefaultInstance() : mark_;
     }
     /**
-     * <code>.MapMarkPoint mark = 3;</code>
+     * <code>.MapMarkPoint mark = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getMarkOrBuilder() {
       return mark_ == null ? emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.getDefaultInstance() : mark_;
     }
 
-    public static final int OLD_FIELD_NUMBER = 6;
+    public static final int OLD_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint old_;
     /**
-     * <code>.MapMarkPoint old = 6;</code>
+     * <code>.MapMarkPoint old = 10;</code>
      * @return Whether the old field is set.
      */
     @java.lang.Override
@@ -287,7 +287,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.MapMarkPoint old = 6;</code>
+     * <code>.MapMarkPoint old = 10;</code>
      * @return The old.
      */
     @java.lang.Override
@@ -295,24 +295,24 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       return old_ == null ? emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.getDefaultInstance() : old_;
     }
     /**
-     * <code>.MapMarkPoint old = 6;</code>
+     * <code>.MapMarkPoint old = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getOldOrBuilder() {
       return old_ == null ? emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.getDefaultInstance() : old_;
     }
 
-    public static final int OP_FIELD_NUMBER = 2;
+    public static final int OP_FIELD_NUMBER = 1;
     private int op_ = 0;
     /**
-     * <code>.MarkMapReq.Operation op = 2;</code>
+     * <code>.MarkMapReq.Operation op = 1;</code>
      * @return The enum numeric value on the wire for op.
      */
     @java.lang.Override public int getOpValue() {
       return op_;
     }
     /**
-     * <code>.MarkMapReq.Operation op = 2;</code>
+     * <code>.MarkMapReq.Operation op = 1;</code>
      * @return The op.
      */
     @java.lang.Override public emu.grasscutter.net.proto.MarkMapReqOuterClass.MarkMapReq.Operation getOp() {
@@ -335,13 +335,13 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (op_ != emu.grasscutter.net.proto.MarkMapReqOuterClass.MarkMapReq.Operation.Operation_ADD.getNumber()) {
-        output.writeEnum(2, op_);
+        output.writeEnum(1, op_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getMark());
+        output.writeMessage(6, getMark());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(6, getOld());
+        output.writeMessage(10, getOld());
       }
       getUnknownFields().writeTo(output);
     }
@@ -349,15 +349,15 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (op_ != emu.grasscutter.net.proto.MarkMapReqOuterClass.MarkMapReq.Operation.Operation_ADD.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, op_);
+          .computeEnumSize(1, op_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getMark());
+          .computeMessageSize(6, getMark());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getOld());
+          .computeMessageSize(10, getOld());
       }
       return size;
     }
@@ -661,25 +661,25 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 op_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 16
-              case 26: {
+              } // case 8
+              case 50: {
                 input.readMessage(
                     internalGetMarkFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
-              case 50: {
+              } // case 50
+              case 82: {
                 input.readMessage(
                     internalGetOldFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 50
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -701,14 +701,14 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> markBuilder_;
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        * @return Whether the mark field is set.
        */
       public boolean hasMark() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        * @return The mark.
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint getMark() {
@@ -719,7 +719,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        */
       public Builder setMark(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint value) {
         if (markBuilder_ == null) {
@@ -733,7 +733,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        */
       public Builder setMark(
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder builderForValue) {
@@ -747,7 +747,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        */
       public Builder mergeMark(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint value) {
         if (markBuilder_ == null) {
@@ -768,7 +768,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        */
       public Builder clearMark() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -781,7 +781,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder getMarkBuilder() {
         bitField0_ |= 0x00000001;
@@ -789,7 +789,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return internalGetMarkFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getMarkOrBuilder() {
         if (markBuilder_ != null) {
@@ -800,7 +800,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.MapMarkPoint mark = 3;</code>
+       * <code>.MapMarkPoint mark = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> 
@@ -820,14 +820,14 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> oldBuilder_;
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        * @return Whether the old field is set.
        */
       public boolean hasOld() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        * @return The old.
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint getOld() {
@@ -838,7 +838,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        */
       public Builder setOld(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint value) {
         if (oldBuilder_ == null) {
@@ -852,7 +852,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        */
       public Builder setOld(
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder builderForValue) {
@@ -866,7 +866,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        */
       public Builder mergeOld(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint value) {
         if (oldBuilder_ == null) {
@@ -887,7 +887,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        */
       public Builder clearOld() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -900,7 +900,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder getOldBuilder() {
         bitField0_ |= 0x00000002;
@@ -908,7 +908,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return internalGetOldFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        */
       public emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder getOldOrBuilder() {
         if (oldBuilder_ != null) {
@@ -919,7 +919,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.MapMarkPoint old = 6;</code>
+       * <code>.MapMarkPoint old = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.Builder, emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPointOrBuilder> 
@@ -937,14 +937,14 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
 
       private int op_ = 0;
       /**
-       * <code>.MarkMapReq.Operation op = 2;</code>
+       * <code>.MarkMapReq.Operation op = 1;</code>
        * @return The enum numeric value on the wire for op.
        */
       @java.lang.Override public int getOpValue() {
         return op_;
       }
       /**
-       * <code>.MarkMapReq.Operation op = 2;</code>
+       * <code>.MarkMapReq.Operation op = 1;</code>
        * @param value The enum numeric value on the wire for op to set.
        * @return This builder for chaining.
        */
@@ -955,7 +955,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MarkMapReq.Operation op = 2;</code>
+       * <code>.MarkMapReq.Operation op = 1;</code>
        * @return The op.
        */
       @java.lang.Override
@@ -964,7 +964,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return result == null ? emu.grasscutter.net.proto.MarkMapReqOuterClass.MarkMapReq.Operation.UNRECOGNIZED : result;
       }
       /**
-       * <code>.MarkMapReq.Operation op = 2;</code>
+       * <code>.MarkMapReq.Operation op = 1;</code>
        * @param value The op to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -977,7 +977,7 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.MarkMapReq.Operation op = 2;</code>
+       * <code>.MarkMapReq.Operation op = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearOp() {
@@ -1053,8 +1053,8 @@ public final class MarkMapReqOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020MarkMapReq.proto\032\022MapMarkPoint.proto\"\301" +
-      "\001\n\nMarkMapReq\022\033\n\004mark\030\003 \001(\0132\r.MapMarkPoi" +
-      "nt\022\032\n\003old\030\006 \001(\0132\r.MapMarkPoint\022!\n\002op\030\002 \001" +
+      "\001\n\nMarkMapReq\022\033\n\004mark\030\006 \001(\0132\r.MapMarkPoi" +
+      "nt\022\032\n\003old\030\n \001(\0132\r.MapMarkPoint\022!\n\002op\030\001 \001" +
       "(\0162\025.MarkMapReq.Operation\"W\n\tOperation\022\021" +
       "\n\rOperation_ADD\020\000\022\021\n\rOperation_MOD\020\001\022\021\n\r" +
       "Operation_DEL\020\002\022\021\n\rOperation_GET\020\003B\033\n\031em" +

@@ -31,35 +31,35 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+     * <code>repeated uint64 update_ugc_guid_list = 7;</code>
      * @return A list containing the updateUgcGuidList.
      */
     java.util.List<java.lang.Long> getUpdateUgcGuidListList();
     /**
-     * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+     * <code>repeated uint64 update_ugc_guid_list = 7;</code>
      * @return The count of updateUgcGuidList.
      */
     int getUpdateUgcGuidListCount();
     /**
-     * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+     * <code>repeated uint64 update_ugc_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The updateUgcGuidList at the given index.
      */
     long getUpdateUgcGuidList(int index);
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>.UgcType ugc_type = 7;</code>
+     * <code>.UgcType ugc_type = 12;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     int getUgcTypeValue();
     /**
-     * <code>.UgcType ugc_type = 7;</code>
+     * <code>.UgcType ugc_type = 12;</code>
      * @return The ugcType.
      */
     emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType();
@@ -108,12 +108,12 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.CheckUgcUpdateRspOuterClass.CheckUgcUpdateRsp.class, emu.grasscutter.net.proto.CheckUgcUpdateRspOuterClass.CheckUgcUpdateRsp.Builder.class);
     }
 
-    public static final int UPDATE_UGC_GUID_LIST_FIELD_NUMBER = 13;
+    public static final int UPDATE_UGC_GUID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList updateUgcGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+     * <code>repeated uint64 update_ugc_guid_list = 7;</code>
      * @return A list containing the updateUgcGuidList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
       return updateUgcGuidList_;
     }
     /**
-     * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+     * <code>repeated uint64 update_ugc_guid_list = 7;</code>
      * @return The count of updateUgcGuidList.
      */
     public int getUpdateUgcGuidListCount() {
       return updateUgcGuidList_.size();
     }
     /**
-     * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+     * <code>repeated uint64 update_ugc_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The updateUgcGuidList at the given index.
      */
@@ -138,10 +138,10 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
     }
     private int updateUgcGuidListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -149,17 +149,17 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
       return retcode_;
     }
 
-    public static final int UGC_TYPE_FIELD_NUMBER = 7;
+    public static final int UGC_TYPE_FIELD_NUMBER = 12;
     private int ugcType_ = 0;
     /**
-     * <code>.UgcType ugc_type = 7;</code>
+     * <code>.UgcType ugc_type = 12;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     @java.lang.Override public int getUgcTypeValue() {
       return ugcType_;
     }
     /**
-     * <code>.UgcType ugc_type = 7;</code>
+     * <code>.UgcType ugc_type = 12;</code>
      * @return The ugcType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType() {
@@ -182,30 +182,26 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
-        output.writeEnum(7, ugcType_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeInt32(4, retcode_);
       }
       if (getUpdateUgcGuidListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(updateUgcGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < updateUgcGuidList_.size(); i++) {
         output.writeUInt64NoTag(updateUgcGuidList_.getLong(i));
       }
+      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
+        output.writeEnum(12, ugcType_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, ugcType_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(4, retcode_);
       }
       {
         int dataSize = 0;
@@ -220,6 +216,10 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
               .computeInt32SizeNoTag(dataSize);
         }
         updateUgcGuidListMemoizedSerializedSize = dataSize;
+      }
+      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(12, ugcType_);
       }
       return size;
     }
@@ -501,23 +501,18 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 56: {
-                ugcType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 96: {
+              case 32: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
-              case 104: {
+              } // case 32
+              case 56: {
                 long v = input.readUInt64();
                 ensureUpdateUgcGuidListIsMutable();
                 updateUgcGuidList_.addLong(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureUpdateUgcGuidListIsMutable();
@@ -526,7 +521,12 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 58
+              case 96: {
+                ugcType_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -552,7 +552,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+       * <code>repeated uint64 update_ugc_guid_list = 7;</code>
        * @return A list containing the updateUgcGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -561,14 +561,14 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return updateUgcGuidList_;
       }
       /**
-       * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+       * <code>repeated uint64 update_ugc_guid_list = 7;</code>
        * @return The count of updateUgcGuidList.
        */
       public int getUpdateUgcGuidListCount() {
         return updateUgcGuidList_.size();
       }
       /**
-       * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+       * <code>repeated uint64 update_ugc_guid_list = 7;</code>
        * @param index The index of the element to return.
        * @return The updateUgcGuidList at the given index.
        */
@@ -576,7 +576,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return updateUgcGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+       * <code>repeated uint64 update_ugc_guid_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The updateUgcGuidList to set.
        * @return This builder for chaining.
@@ -591,7 +591,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+       * <code>repeated uint64 update_ugc_guid_list = 7;</code>
        * @param value The updateUgcGuidList to add.
        * @return This builder for chaining.
        */
@@ -604,7 +604,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+       * <code>repeated uint64 update_ugc_guid_list = 7;</code>
        * @param values The updateUgcGuidList to add.
        * @return This builder for chaining.
        */
@@ -618,7 +618,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint64 update_ugc_guid_list = 13;</code>
+       * <code>repeated uint64 update_ugc_guid_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateUgcGuidList() {
@@ -630,7 +630,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -638,7 +638,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -650,7 +650,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -662,14 +662,14 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
 
       private int ugcType_ = 0;
       /**
-       * <code>.UgcType ugc_type = 7;</code>
+       * <code>.UgcType ugc_type = 12;</code>
        * @return The enum numeric value on the wire for ugcType.
        */
       @java.lang.Override public int getUgcTypeValue() {
         return ugcType_;
       }
       /**
-       * <code>.UgcType ugc_type = 7;</code>
+       * <code>.UgcType ugc_type = 12;</code>
        * @param value The enum numeric value on the wire for ugcType to set.
        * @return This builder for chaining.
        */
@@ -680,7 +680,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 7;</code>
+       * <code>.UgcType ugc_type = 12;</code>
        * @return The ugcType.
        */
       @java.lang.Override
@@ -689,7 +689,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.UgcType ugc_type = 7;</code>
+       * <code>.UgcType ugc_type = 12;</code>
        * @param value The ugcType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -702,7 +702,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 7;</code>
+       * <code>.UgcType ugc_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcType() {
@@ -779,8 +779,8 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\027CheckUgcUpdateRsp.proto\032\rUgcType.proto" +
       "\"^\n\021CheckUgcUpdateRsp\022\034\n\024update_ugc_guid" +
-      "_list\030\r \003(\004\022\017\n\007retcode\030\014 \001(\005\022\032\n\010ugc_type" +
-      "\030\007 \001(\0162\010.UgcTypeB\033\n\031emu.grasscutter.net." +
+      "_list\030\007 \003(\004\022\017\n\007retcode\030\004 \001(\005\022\032\n\010ugc_type" +
+      "\030\014 \001(\0162\010.UgcTypeB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

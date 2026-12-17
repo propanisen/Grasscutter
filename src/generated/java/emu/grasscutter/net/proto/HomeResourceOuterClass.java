@@ -37,13 +37,13 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
     int getStoreLimit();
 
     /**
-     * <code>fixed32 next_refresh_time = 15;</code>
+     * <code>fixed32 next_refresh_time = 2;</code>
      * @return The nextRefreshTime.
      */
     int getNextRefreshTime();
 
     /**
-     * <code>uint32 store_value = 1;</code>
+     * <code>uint32 store_value = 11;</code>
      * @return The storeValue.
      */
     int getStoreValue();
@@ -101,10 +101,10 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
       return storeLimit_;
     }
 
-    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 15;
+    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 2;
     private int nextRefreshTime_ = 0;
     /**
-     * <code>fixed32 next_refresh_time = 15;</code>
+     * <code>fixed32 next_refresh_time = 2;</code>
      * @return The nextRefreshTime.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
       return nextRefreshTime_;
     }
 
-    public static final int STORE_VALUE_FIELD_NUMBER = 1;
+    public static final int STORE_VALUE_FIELD_NUMBER = 11;
     private int storeValue_ = 0;
     /**
-     * <code>uint32 store_value = 1;</code>
+     * <code>uint32 store_value = 11;</code>
      * @return The storeValue.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (storeValue_ != 0) {
-        output.writeUInt32(1, storeValue_);
+      if (nextRefreshTime_ != 0) {
+        output.writeFixed32(2, nextRefreshTime_);
       }
       if (storeLimit_ != 0) {
         output.writeUInt32(7, storeLimit_);
       }
-      if (nextRefreshTime_ != 0) {
-        output.writeFixed32(15, nextRefreshTime_);
+      if (storeValue_ != 0) {
+        output.writeUInt32(11, storeValue_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (storeValue_ != 0) {
+      if (nextRefreshTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, storeValue_);
+          .computeFixed32Size(2, nextRefreshTime_);
       }
       if (storeLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, storeLimit_);
       }
-      if (nextRefreshTime_ != 0) {
+      if (storeValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(15, nextRefreshTime_);
+          .computeUInt32Size(11, storeValue_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 8: {
-                storeValue_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 21: {
+                nextRefreshTime_ = input.readFixed32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 8
+              } // case 21
               case 56: {
                 storeLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 56
-              case 125: {
-                nextRefreshTime_ = input.readFixed32();
-                bitField0_ |= 0x00000002;
+              case 88: {
+                storeValue_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 125
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -498,7 +498,7 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
 
       private int nextRefreshTime_ ;
       /**
-       * <code>fixed32 next_refresh_time = 15;</code>
+       * <code>fixed32 next_refresh_time = 2;</code>
        * @return The nextRefreshTime.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
         return nextRefreshTime_;
       }
       /**
-       * <code>fixed32 next_refresh_time = 15;</code>
+       * <code>fixed32 next_refresh_time = 2;</code>
        * @param value The nextRefreshTime to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>fixed32 next_refresh_time = 15;</code>
+       * <code>fixed32 next_refresh_time = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
@@ -530,7 +530,7 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
 
       private int storeValue_ ;
       /**
-       * <code>uint32 store_value = 1;</code>
+       * <code>uint32 store_value = 11;</code>
        * @return The storeValue.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
         return storeValue_;
       }
       /**
-       * <code>uint32 store_value = 1;</code>
+       * <code>uint32 store_value = 11;</code>
        * @param value The storeValue to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 store_value = 1;</code>
+       * <code>uint32 store_value = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearStoreValue() {
@@ -626,8 +626,8 @@ public final class HomeResourceOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022HomeResource.proto\"S\n\014HomeResource\022\023\n\013" +
-      "store_limit\030\007 \001(\r\022\031\n\021next_refresh_time\030\017" +
-      " \001(\007\022\023\n\013store_value\030\001 \001(\rB\033\n\031emu.grasscu" +
+      "store_limit\030\007 \001(\r\022\031\n\021next_refresh_time\030\002" +
+      " \001(\007\022\023\n\013store_value\030\013 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

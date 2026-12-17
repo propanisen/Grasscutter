@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "LunchBoxData.proto";
 
 message SetUpLunchBoxWidgetReq {
-  LunchBoxData lunch_box_data = 7;
+  LunchBoxData lunch_box_data = 1;
 }

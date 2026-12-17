@@ -7,5 +7,5 @@ message _MusicGameSocial {
   uint32 like_num = 12;
   uint32 _vote_positive_num = 20001;
   uint32 _vote_negative_num = 20002;
-  uint32 play_num = 13;
+  uint32 play_num = 10;
 }

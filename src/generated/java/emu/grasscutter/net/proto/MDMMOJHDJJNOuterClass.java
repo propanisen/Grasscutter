@@ -31,30 +31,30 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 equip_id_list = 4;</code>
+     * <code>repeated uint32 equip_id_list = 20000;</code>
      * @return A list containing the equipIdList.
      */
     java.util.List<java.lang.Integer> getEquipIdListList();
     /**
-     * <code>repeated uint32 equip_id_list = 4;</code>
+     * <code>repeated uint32 equip_id_list = 20000;</code>
      * @return The count of equipIdList.
      */
     int getEquipIdListCount();
     /**
-     * <code>repeated uint32 equip_id_list = 4;</code>
+     * <code>repeated uint32 equip_id_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The equipIdList at the given index.
      */
     int getEquipIdList(int index);
 
     /**
-     * <code>uint32 _chess_level_up_id = 3;</code>
+     * <code>uint32 _chess_level_up_id = 20001;</code>
      * @return The chessLevelUpId.
      */
     int getChessLevelUpId();
 
     /**
-     * <code>uint32 _auto_chess_chess_id = 14;</code>
+     * <code>uint32 _auto_chess_chess_id = 20002;</code>
      * @return The autoChessChessId.
      */
     int getAutoChessChessId();
@@ -102,12 +102,12 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MDMMOJHDJJNOuterClass.MDMMOJHDJJN.class, emu.grasscutter.net.proto.MDMMOJHDJJNOuterClass.MDMMOJHDJJN.Builder.class);
     }
 
-    public static final int EQUIP_ID_LIST_FIELD_NUMBER = 4;
+    public static final int EQUIP_ID_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList equipIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 equip_id_list = 4;</code>
+     * <code>repeated uint32 equip_id_list = 20000;</code>
      * @return A list containing the equipIdList.
      */
     @java.lang.Override
@@ -116,14 +116,14 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
       return equipIdList_;
     }
     /**
-     * <code>repeated uint32 equip_id_list = 4;</code>
+     * <code>repeated uint32 equip_id_list = 20000;</code>
      * @return The count of equipIdList.
      */
     public int getEquipIdListCount() {
       return equipIdList_.size();
     }
     /**
-     * <code>repeated uint32 equip_id_list = 4;</code>
+     * <code>repeated uint32 equip_id_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The equipIdList at the given index.
      */
@@ -132,10 +132,10 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int equipIdListMemoizedSerializedSize = -1;
 
-    public static final int _CHESS_LEVEL_UP_ID_FIELD_NUMBER = 3;
+    public static final int _CHESS_LEVEL_UP_ID_FIELD_NUMBER = 20001;
     private int ChessLevelUpId_ = 0;
     /**
-     * <code>uint32 _chess_level_up_id = 3;</code>
+     * <code>uint32 _chess_level_up_id = 20001;</code>
      * @return The chessLevelUpId.
      */
     @java.lang.Override
@@ -143,10 +143,10 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
       return ChessLevelUpId_;
     }
 
-    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 14;
+    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 20002;
     private int AutoChessChessId_ = 0;
     /**
-     * <code>uint32 _auto_chess_chess_id = 14;</code>
+     * <code>uint32 _auto_chess_chess_id = 20002;</code>
      * @return The autoChessChessId.
      */
     @java.lang.Override
@@ -169,27 +169,23 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (ChessLevelUpId_ != 0) {
-        output.writeUInt32(3, ChessLevelUpId_);
-      }
       if (getEquipIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(equipIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < equipIdList_.size(); i++) {
         output.writeUInt32NoTag(equipIdList_.getInt(i));
       }
+      if (ChessLevelUpId_ != 0) {
+        output.writeUInt32(20001, ChessLevelUpId_);
+      }
       if (AutoChessChessId_ != 0) {
-        output.writeUInt32(14, AutoChessChessId_);
+        output.writeUInt32(20002, AutoChessChessId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ChessLevelUpId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, ChessLevelUpId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < equipIdList_.size(); i++) {
@@ -198,15 +194,19 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getEquipIdListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         equipIdListMemoizedSerializedSize = dataSize;
       }
+      if (ChessLevelUpId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, ChessLevelUpId_);
+      }
       if (AutoChessChessId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, AutoChessChessId_);
+          .computeUInt32Size(20002, AutoChessChessId_);
       }
       return size;
     }
@@ -489,18 +489,13 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                ChessLevelUpId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 32: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureEquipIdListIsMutable();
                 equipIdList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEquipIdListIsMutable();
@@ -509,12 +504,17 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 112: {
+              } // case 160002
+              case 160008: {
+                ChessLevelUpId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 AutoChessChessId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 equip_id_list = 4;</code>
+       * <code>repeated uint32 equip_id_list = 20000;</code>
        * @return A list containing the equipIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +549,14 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return equipIdList_;
       }
       /**
-       * <code>repeated uint32 equip_id_list = 4;</code>
+       * <code>repeated uint32 equip_id_list = 20000;</code>
        * @return The count of equipIdList.
        */
       public int getEquipIdListCount() {
         return equipIdList_.size();
       }
       /**
-       * <code>repeated uint32 equip_id_list = 4;</code>
+       * <code>repeated uint32 equip_id_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The equipIdList at the given index.
        */
@@ -564,7 +564,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return equipIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 equip_id_list = 4;</code>
+       * <code>repeated uint32 equip_id_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The equipIdList to set.
        * @return This builder for chaining.
@@ -579,7 +579,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 equip_id_list = 4;</code>
+       * <code>repeated uint32 equip_id_list = 20000;</code>
        * @param value The equipIdList to add.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 equip_id_list = 4;</code>
+       * <code>repeated uint32 equip_id_list = 20000;</code>
        * @param values The equipIdList to add.
        * @return This builder for chaining.
        */
@@ -606,7 +606,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 equip_id_list = 4;</code>
+       * <code>repeated uint32 equip_id_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipIdList() {
@@ -618,7 +618,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ChessLevelUpId_ ;
       /**
-       * <code>uint32 _chess_level_up_id = 3;</code>
+       * <code>uint32 _chess_level_up_id = 20001;</code>
        * @return The chessLevelUpId.
        */
       @java.lang.Override
@@ -626,7 +626,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return ChessLevelUpId_;
       }
       /**
-       * <code>uint32 _chess_level_up_id = 3;</code>
+       * <code>uint32 _chess_level_up_id = 20001;</code>
        * @param value The chessLevelUpId to set.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _chess_level_up_id = 3;</code>
+       * <code>uint32 _chess_level_up_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearChessLevelUpId() {
@@ -650,7 +650,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int AutoChessChessId_ ;
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 20002;</code>
        * @return The autoChessChessId.
        */
       @java.lang.Override
@@ -658,7 +658,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return AutoChessChessId_;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 20002;</code>
        * @param value The autoChessChessId to set.
        * @return This builder for chaining.
        */
@@ -670,7 +670,7 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearAutoChessChessId() {
@@ -745,10 +745,10 @@ public final class MDMMOJHDJJNOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MDMMOJHDJJN.proto\"^\n\013MDMMOJHDJJN\022\025\n\req" +
-      "uip_id_list\030\004 \003(\r\022\032\n\022_chess_level_up_id\030" +
-      "\003 \001(\r\022\034\n\024_auto_chess_chess_id\030\016 \001(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\021MDMMOJHDJJN.proto\"d\n\013MDMMOJHDJJN\022\027\n\req" +
+      "uip_id_list\030\240\234\001 \003(\r\022\034\n\022_chess_level_up_i" +
+      "d\030\241\234\001 \001(\r\022\036\n\024_auto_chess_chess_id\030\242\234\001 \001(" +
+      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

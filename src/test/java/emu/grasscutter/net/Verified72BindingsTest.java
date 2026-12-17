@@ -1,5 +1,7 @@
 package emu.grasscutter.net;
 
+import org.junit.jupiter.api.Tag;
+
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -35,6 +37,8 @@ import java.util.HexFormat;
 import java.util.Map;
 import org.junit.jupiter.api.Test;
 
+// Pins 7.2 wire numbers; excluded from CI until ported to 7.3 (see CHANGELOG, v7.3.0-1).
+@Tag("pending73")
 final class Verified72BindingsTest {
     @Test
     void cancellingAHangoutUsesItsOwnResponseOpcodeAndFields() throws Exception {

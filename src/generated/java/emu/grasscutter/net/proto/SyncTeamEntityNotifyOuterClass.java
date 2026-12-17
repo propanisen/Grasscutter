@@ -31,31 +31,31 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> 
         getTeamEntityInfoListList();
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo getTeamEntityInfoList(int index);
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     int getTeamEntityInfoListCount();
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfoOrBuilder> 
         getTeamEntityInfoListOrBuilderList();
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfoOrBuilder getTeamEntityInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -103,18 +103,18 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.SyncTeamEntityNotifyOuterClass.SyncTeamEntityNotify.class, emu.grasscutter.net.proto.SyncTeamEntityNotifyOuterClass.SyncTeamEntityNotify.Builder.class);
     }
 
-    public static final int TEAM_ENTITY_INFO_LIST_FIELD_NUMBER = 4;
+    public static final int TEAM_ENTITY_INFO_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> teamEntityInfoList_;
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> getTeamEntityInfoListList() {
       return teamEntityInfoList_;
     }
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfoOrBuilder> 
@@ -122,21 +122,21 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
       return teamEntityInfoList_;
     }
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     @java.lang.Override
     public int getTeamEntityInfoListCount() {
       return teamEntityInfoList_.size();
     }
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo getTeamEntityInfoList(int index) {
       return teamEntityInfoList_.get(index);
     }
     /**
-     * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+     * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfoOrBuilder getTeamEntityInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
       return teamEntityInfoList_.get(index);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 13;
+    public static final int SCENE_ID_FIELD_NUMBER = 6;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -169,16 +169,20 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < teamEntityInfoList_.size(); i++) {
-        output.writeMessage(4, teamEntityInfoList_.get(i));
-      }
       if (sceneId_ != 0) {
-        output.writeUInt32(13, sceneId_);
+        output.writeUInt32(6, sceneId_);
+      }
+      for (int i = 0; i < teamEntityInfoList_.size(); i++) {
+        output.writeMessage(10, teamEntityInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, sceneId_);
+      }
 
           {
             final int count = teamEntityInfoList_.size();
@@ -188,10 +192,6 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
             }
             size += 1 * count;
           }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, sceneId_);
-      }
       return size;
     }
     @java.lang.Override
@@ -492,7 +492,12 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 48: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 82: {
                 emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.parser(),
@@ -504,12 +509,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
                   teamEntityInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 104: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo, emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder, emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfoOrBuilder> teamEntityInfoListBuilder_;
 
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> getTeamEntityInfoListList() {
         if (teamEntityInfoListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public int getTeamEntityInfoListCount() {
         if (teamEntityInfoListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo getTeamEntityInfoList(int index) {
         if (teamEntityInfoListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder setTeamEntityInfoList(
           int index, emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo value) {
@@ -585,7 +585,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder setTeamEntityInfoList(
           int index, emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder addTeamEntityInfoList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo value) {
         if (teamEntityInfoListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder addTeamEntityInfoList(
           int index, emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo value) {
@@ -628,7 +628,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder addTeamEntityInfoList(
           emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder addTeamEntityInfoList(
           int index, emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder addAllTeamEntityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> values) {
@@ -671,7 +671,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder clearTeamEntityInfoList() {
         if (teamEntityInfoListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public Builder removeTeamEntityInfoList(int index) {
         if (teamEntityInfoListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder getTeamEntityInfoListBuilder(
           int index) {
         return internalGetTeamEntityInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfoOrBuilder getTeamEntityInfoListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfoOrBuilder> 
            getTeamEntityInfoListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder addTeamEntityInfoListBuilder() {
         return internalGetTeamEntityInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder addTeamEntityInfoListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .TeamEntityInfo team_entity_info_list = 4;</code>
+       * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.Builder> 
            getTeamEntityInfoListBuilderList() {
@@ -763,7 +763,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -860,8 +860,8 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032SyncTeamEntityNotify.proto\032\024TeamEntity" +
       "Info.proto\"X\n\024SyncTeamEntityNotify\022.\n\025te" +
-      "am_entity_info_list\030\004 \003(\0132\017.TeamEntityIn" +
-      "fo\022\020\n\010scene_id\030\r \001(\rB\033\n\031emu.grasscutter." +
+      "am_entity_info_list\030\n \003(\0132\017.TeamEntityIn" +
+      "fo\022\020\n\010scene_id\030\006 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

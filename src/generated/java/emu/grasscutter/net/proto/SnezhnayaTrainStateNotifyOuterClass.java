@@ -157,85 +157,85 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 20000;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 dest_station_id = 2;</code>
+     * <code>uint32 dest_station_id = 20001;</code>
      * @return The destStationId.
      */
     int getDestStationId();
 
     /**
-     * <code>repeated uint32 reached_station_list = 7;</code>
+     * <code>repeated uint32 reached_station_list = 20002;</code>
      * @return A list containing the reachedStationList.
      */
     java.util.List<java.lang.Integer> getReachedStationListList();
     /**
-     * <code>repeated uint32 reached_station_list = 7;</code>
+     * <code>repeated uint32 reached_station_list = 20002;</code>
      * @return The count of reachedStationList.
      */
     int getReachedStationListCount();
     /**
-     * <code>repeated uint32 reached_station_list = 7;</code>
+     * <code>repeated uint32 reached_station_list = 20002;</code>
      * @param index The index of the element to return.
      * @return The reachedStationList at the given index.
      */
     int getReachedStationList(int index);
 
     /**
-     * <code>uint32 curve_id = 11;</code>
+     * <code>uint32 curve_id = 7;</code>
      * @return The curveId.
      */
     int getCurveId();
 
     /**
-     * <code>uint32 segment = 12;</code>
+     * <code>uint32 segment = 20003;</code>
      * @return The segment.
      */
     int getSegment();
 
     /**
-     * <code>uint32 source_id = 13;</code>
+     * <code>uint32 source_id = 20004;</code>
      * @return The sourceId.
      */
     int getSourceId();
 
     /**
-     * <code>repeated uint32 station_list = 14;</code>
+     * <code>repeated uint32 station_list = 20005;</code>
      * @return A list containing the stationList.
      */
     java.util.List<java.lang.Integer> getStationListList();
     /**
-     * <code>repeated uint32 station_list = 14;</code>
+     * <code>repeated uint32 station_list = 20005;</code>
      * @return The count of stationList.
      */
     int getStationListCount();
     /**
-     * <code>repeated uint32 station_list = 14;</code>
+     * <code>repeated uint32 station_list = 20005;</code>
      * @param index The index of the element to return.
      * @return The stationList at the given index.
      */
     int getStationList(int index);
 
     /**
-     * <code>.SnezhnayaTrainState state = 15;</code>
+     * <code>.SnezhnayaTrainState state = 20006;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.SnezhnayaTrainState state = 15;</code>
+     * <code>.SnezhnayaTrainState state = 20006;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.SnezhnayaTrainStateNotifyOuterClass.SnezhnayaTrainState getState();
@@ -286,10 +286,10 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 1;
+    public static final int POS_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -297,7 +297,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 20000;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -305,17 +305,17 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int DEST_STATION_ID_FIELD_NUMBER = 2;
+    public static final int DEST_STATION_ID_FIELD_NUMBER = 20001;
     private int destStationId_ = 0;
     /**
-     * <code>uint32 dest_station_id = 2;</code>
+     * <code>uint32 dest_station_id = 20001;</code>
      * @return The destStationId.
      */
     @java.lang.Override
@@ -323,12 +323,12 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return destStationId_;
     }
 
-    public static final int REACHED_STATION_LIST_FIELD_NUMBER = 7;
+    public static final int REACHED_STATION_LIST_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList reachedStationList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 reached_station_list = 7;</code>
+     * <code>repeated uint32 reached_station_list = 20002;</code>
      * @return A list containing the reachedStationList.
      */
     @java.lang.Override
@@ -337,14 +337,14 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return reachedStationList_;
     }
     /**
-     * <code>repeated uint32 reached_station_list = 7;</code>
+     * <code>repeated uint32 reached_station_list = 20002;</code>
      * @return The count of reachedStationList.
      */
     public int getReachedStationListCount() {
       return reachedStationList_.size();
     }
     /**
-     * <code>repeated uint32 reached_station_list = 7;</code>
+     * <code>repeated uint32 reached_station_list = 20002;</code>
      * @param index The index of the element to return.
      * @return The reachedStationList at the given index.
      */
@@ -353,10 +353,10 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
     }
     private int reachedStationListMemoizedSerializedSize = -1;
 
-    public static final int CURVE_ID_FIELD_NUMBER = 11;
+    public static final int CURVE_ID_FIELD_NUMBER = 7;
     private int curveId_ = 0;
     /**
-     * <code>uint32 curve_id = 11;</code>
+     * <code>uint32 curve_id = 7;</code>
      * @return The curveId.
      */
     @java.lang.Override
@@ -364,10 +364,10 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return curveId_;
     }
 
-    public static final int SEGMENT_FIELD_NUMBER = 12;
+    public static final int SEGMENT_FIELD_NUMBER = 20003;
     private int segment_ = 0;
     /**
-     * <code>uint32 segment = 12;</code>
+     * <code>uint32 segment = 20003;</code>
      * @return The segment.
      */
     @java.lang.Override
@@ -375,10 +375,10 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return segment_;
     }
 
-    public static final int SOURCE_ID_FIELD_NUMBER = 13;
+    public static final int SOURCE_ID_FIELD_NUMBER = 20004;
     private int sourceId_ = 0;
     /**
-     * <code>uint32 source_id = 13;</code>
+     * <code>uint32 source_id = 20004;</code>
      * @return The sourceId.
      */
     @java.lang.Override
@@ -386,12 +386,12 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return sourceId_;
     }
 
-    public static final int STATION_LIST_FIELD_NUMBER = 14;
+    public static final int STATION_LIST_FIELD_NUMBER = 20005;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList stationList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 station_list = 14;</code>
+     * <code>repeated uint32 station_list = 20005;</code>
      * @return A list containing the stationList.
      */
     @java.lang.Override
@@ -400,14 +400,14 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       return stationList_;
     }
     /**
-     * <code>repeated uint32 station_list = 14;</code>
+     * <code>repeated uint32 station_list = 20005;</code>
      * @return The count of stationList.
      */
     public int getStationListCount() {
       return stationList_.size();
     }
     /**
-     * <code>repeated uint32 station_list = 14;</code>
+     * <code>repeated uint32 station_list = 20005;</code>
      * @param index The index of the element to return.
      * @return The stationList at the given index.
      */
@@ -416,17 +416,17 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
     }
     private int stationListMemoizedSerializedSize = -1;
 
-    public static final int STATE_FIELD_NUMBER = 15;
+    public static final int STATE_FIELD_NUMBER = 20006;
     private int state_ = 0;
     /**
-     * <code>.SnezhnayaTrainState state = 15;</code>
+     * <code>.SnezhnayaTrainState state = 20006;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.SnezhnayaTrainState state = 15;</code>
+     * <code>.SnezhnayaTrainState state = 20006;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.SnezhnayaTrainStateNotifyOuterClass.SnezhnayaTrainState getState() {
@@ -449,49 +449,53 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (curveId_ != 0) {
+        output.writeUInt32(7, curveId_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getPos());
+        output.writeMessage(20000, getPos());
       }
       if (destStationId_ != 0) {
-        output.writeUInt32(2, destStationId_);
+        output.writeUInt32(20001, destStationId_);
       }
       if (getReachedStationListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(160018);
         output.writeUInt32NoTag(reachedStationListMemoizedSerializedSize);
       }
       for (int i = 0; i < reachedStationList_.size(); i++) {
         output.writeUInt32NoTag(reachedStationList_.getInt(i));
       }
-      if (curveId_ != 0) {
-        output.writeUInt32(11, curveId_);
-      }
       if (segment_ != 0) {
-        output.writeUInt32(12, segment_);
+        output.writeUInt32(20003, segment_);
       }
       if (sourceId_ != 0) {
-        output.writeUInt32(13, sourceId_);
+        output.writeUInt32(20004, sourceId_);
       }
       if (getStationListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(160042);
         output.writeUInt32NoTag(stationListMemoizedSerializedSize);
       }
       for (int i = 0; i < stationList_.size(); i++) {
         output.writeUInt32NoTag(stationList_.getInt(i));
       }
       if (state_ != emu.grasscutter.net.proto.SnezhnayaTrainStateNotifyOuterClass.SnezhnayaTrainState.SNEZHNAYA_TRAIN_STATE_NONE.getNumber()) {
-        output.writeEnum(15, state_);
+        output.writeEnum(20006, state_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (curveId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, curveId_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getPos());
+          .computeMessageSize(20000, getPos());
       }
       if (destStationId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, destStationId_);
+          .computeUInt32Size(20001, destStationId_);
       }
       {
         int dataSize = 0;
@@ -501,23 +505,19 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         }
         size += dataSize;
         if (!getReachedStationListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         reachedStationListMemoizedSerializedSize = dataSize;
       }
-      if (curveId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, curveId_);
-      }
       if (segment_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, segment_);
+          .computeUInt32Size(20003, segment_);
       }
       if (sourceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, sourceId_);
+          .computeUInt32Size(20004, sourceId_);
       }
       {
         int dataSize = 0;
@@ -527,7 +527,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         }
         size += dataSize;
         if (!getStationListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -535,7 +535,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       }
       if (state_ != emu.grasscutter.net.proto.SnezhnayaTrainStateNotifyOuterClass.SnezhnayaTrainState.SNEZHNAYA_TRAIN_STATE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, state_);
+          .computeEnumSize(20006, state_);
       }
       return size;
     }
@@ -903,25 +903,30 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 56: {
+                curveId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 56
+              case 160002: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 16: {
+              } // case 160002
+              case 160008: {
                 destStationId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 56: {
+              } // case 160008
+              case 160016: {
                 int v = input.readUInt32();
                 ensureReachedStationListIsMutable();
                 reachedStationList_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 160016
+              case 160018: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureReachedStationListIsMutable();
@@ -930,29 +935,24 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 88: {
-                curveId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 96: {
+              } // case 160018
+              case 160024: {
                 segment_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 96
-              case 104: {
+              } // case 160024
+              case 160032: {
                 sourceId_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 104
-              case 112: {
+              } // case 160032
+              case 160040: {
                 int v = input.readUInt32();
                 ensureStationListIsMutable();
                 stationList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 160040
+              case 160042: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureStationListIsMutable();
@@ -961,12 +961,12 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
-              case 120: {
+              } // case 160042
+              case 160048: {
                 state_ = input.readEnum();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 120
+              } // case 160048
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -988,14 +988,14 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -1006,7 +1006,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1020,7 +1020,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1034,7 +1034,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -1055,7 +1055,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -1068,7 +1068,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -1076,7 +1076,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -1087,7 +1087,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1105,7 +1105,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
 
       private int destStationId_ ;
       /**
-       * <code>uint32 dest_station_id = 2;</code>
+       * <code>uint32 dest_station_id = 20001;</code>
        * @return The destStationId.
        */
       @java.lang.Override
@@ -1113,7 +1113,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return destStationId_;
       }
       /**
-       * <code>uint32 dest_station_id = 2;</code>
+       * <code>uint32 dest_station_id = 20001;</code>
        * @param value The destStationId to set.
        * @return This builder for chaining.
        */
@@ -1125,7 +1125,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 dest_station_id = 2;</code>
+       * <code>uint32 dest_station_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDestStationId() {
@@ -1143,7 +1143,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 reached_station_list = 7;</code>
+       * <code>repeated uint32 reached_station_list = 20002;</code>
        * @return A list containing the reachedStationList.
        */
       public java.util.List<java.lang.Integer>
@@ -1152,14 +1152,14 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return reachedStationList_;
       }
       /**
-       * <code>repeated uint32 reached_station_list = 7;</code>
+       * <code>repeated uint32 reached_station_list = 20002;</code>
        * @return The count of reachedStationList.
        */
       public int getReachedStationListCount() {
         return reachedStationList_.size();
       }
       /**
-       * <code>repeated uint32 reached_station_list = 7;</code>
+       * <code>repeated uint32 reached_station_list = 20002;</code>
        * @param index The index of the element to return.
        * @return The reachedStationList at the given index.
        */
@@ -1167,7 +1167,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return reachedStationList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 reached_station_list = 7;</code>
+       * <code>repeated uint32 reached_station_list = 20002;</code>
        * @param index The index to set the value at.
        * @param value The reachedStationList to set.
        * @return This builder for chaining.
@@ -1182,7 +1182,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 reached_station_list = 7;</code>
+       * <code>repeated uint32 reached_station_list = 20002;</code>
        * @param value The reachedStationList to add.
        * @return This builder for chaining.
        */
@@ -1195,7 +1195,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 reached_station_list = 7;</code>
+       * <code>repeated uint32 reached_station_list = 20002;</code>
        * @param values The reachedStationList to add.
        * @return This builder for chaining.
        */
@@ -1209,7 +1209,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 reached_station_list = 7;</code>
+       * <code>repeated uint32 reached_station_list = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearReachedStationList() {
@@ -1221,7 +1221,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
 
       private int curveId_ ;
       /**
-       * <code>uint32 curve_id = 11;</code>
+       * <code>uint32 curve_id = 7;</code>
        * @return The curveId.
        */
       @java.lang.Override
@@ -1229,7 +1229,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return curveId_;
       }
       /**
-       * <code>uint32 curve_id = 11;</code>
+       * <code>uint32 curve_id = 7;</code>
        * @param value The curveId to set.
        * @return This builder for chaining.
        */
@@ -1241,7 +1241,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 curve_id = 11;</code>
+       * <code>uint32 curve_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurveId() {
@@ -1253,7 +1253,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
 
       private int segment_ ;
       /**
-       * <code>uint32 segment = 12;</code>
+       * <code>uint32 segment = 20003;</code>
        * @return The segment.
        */
       @java.lang.Override
@@ -1261,7 +1261,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return segment_;
       }
       /**
-       * <code>uint32 segment = 12;</code>
+       * <code>uint32 segment = 20003;</code>
        * @param value The segment to set.
        * @return This builder for chaining.
        */
@@ -1273,7 +1273,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 segment = 12;</code>
+       * <code>uint32 segment = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearSegment() {
@@ -1285,7 +1285,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
 
       private int sourceId_ ;
       /**
-       * <code>uint32 source_id = 13;</code>
+       * <code>uint32 source_id = 20004;</code>
        * @return The sourceId.
        */
       @java.lang.Override
@@ -1293,7 +1293,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return sourceId_;
       }
       /**
-       * <code>uint32 source_id = 13;</code>
+       * <code>uint32 source_id = 20004;</code>
        * @param value The sourceId to set.
        * @return This builder for chaining.
        */
@@ -1305,7 +1305,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 source_id = 13;</code>
+       * <code>uint32 source_id = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceId() {
@@ -1323,7 +1323,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         bitField0_ |= 0x00000040;
       }
       /**
-       * <code>repeated uint32 station_list = 14;</code>
+       * <code>repeated uint32 station_list = 20005;</code>
        * @return A list containing the stationList.
        */
       public java.util.List<java.lang.Integer>
@@ -1332,14 +1332,14 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return stationList_;
       }
       /**
-       * <code>repeated uint32 station_list = 14;</code>
+       * <code>repeated uint32 station_list = 20005;</code>
        * @return The count of stationList.
        */
       public int getStationListCount() {
         return stationList_.size();
       }
       /**
-       * <code>repeated uint32 station_list = 14;</code>
+       * <code>repeated uint32 station_list = 20005;</code>
        * @param index The index of the element to return.
        * @return The stationList at the given index.
        */
@@ -1347,7 +1347,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return stationList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 station_list = 14;</code>
+       * <code>repeated uint32 station_list = 20005;</code>
        * @param index The index to set the value at.
        * @param value The stationList to set.
        * @return This builder for chaining.
@@ -1362,7 +1362,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 station_list = 14;</code>
+       * <code>repeated uint32 station_list = 20005;</code>
        * @param value The stationList to add.
        * @return This builder for chaining.
        */
@@ -1375,7 +1375,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 station_list = 14;</code>
+       * <code>repeated uint32 station_list = 20005;</code>
        * @param values The stationList to add.
        * @return This builder for chaining.
        */
@@ -1389,7 +1389,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint32 station_list = 14;</code>
+       * <code>repeated uint32 station_list = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearStationList() {
@@ -1401,14 +1401,14 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
 
       private int state_ = 0;
       /**
-       * <code>.SnezhnayaTrainState state = 15;</code>
+       * <code>.SnezhnayaTrainState state = 20006;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.SnezhnayaTrainState state = 15;</code>
+       * <code>.SnezhnayaTrainState state = 20006;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -1419,7 +1419,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.SnezhnayaTrainState state = 15;</code>
+       * <code>.SnezhnayaTrainState state = 20006;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -1428,7 +1428,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return result == null ? emu.grasscutter.net.proto.SnezhnayaTrainStateNotifyOuterClass.SnezhnayaTrainState.UNRECOGNIZED : result;
       }
       /**
-       * <code>.SnezhnayaTrainState state = 15;</code>
+       * <code>.SnezhnayaTrainState state = 20006;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1441,7 +1441,7 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.SnezhnayaTrainState state = 15;</code>
+       * <code>.SnezhnayaTrainState state = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -1517,16 +1517,17 @@ public final class SnezhnayaTrainStateNotifyOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037SnezhnayaTrainStateNotify.proto\032\014Vecto" +
-      "r.proto\"\331\001\n\031SnezhnayaTrainStateNotify\022\024\n" +
-      "\003pos\030\001 \001(\0132\007.Vector\022\027\n\017dest_station_id\030\002" +
-      " \001(\r\022\034\n\024reached_station_list\030\007 \003(\r\022\020\n\010cu" +
-      "rve_id\030\013 \001(\r\022\017\n\007segment\030\014 \001(\r\022\021\n\tsource_" +
-      "id\030\r \001(\r\022\024\n\014station_list\030\016 \003(\r\022#\n\005state\030" +
-      "\017 \001(\0162\024.SnezhnayaTrainState*{\n\023Snezhnaya" +
-      "TrainState\022\036\n\032SNEZHNAYA_TRAIN_STATE_NONE" +
-      "\020\000\022!\n\035SNEZHNAYA_TRAIN_STATE_RUNNING\020\001\022!\n" +
-      "\035SNEZHNAYA_TRAIN_STATE_STOPPED\020\002B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "r.proto\"\347\001\n\031SnezhnayaTrainStateNotify\022\026\n" +
+      "\003pos\030\240\234\001 \001(\0132\007.Vector\022\031\n\017dest_station_id" +
+      "\030\241\234\001 \001(\r\022\036\n\024reached_station_list\030\242\234\001 \003(\r" +
+      "\022\020\n\010curve_id\030\007 \001(\r\022\021\n\007segment\030\243\234\001 \001(\r\022\023\n" +
+      "\tsource_id\030\244\234\001 \001(\r\022\026\n\014station_list\030\245\234\001 \003" +
+      "(\r\022%\n\005state\030\246\234\001 \001(\0162\024.SnezhnayaTrainStat" +
+      "e*{\n\023SnezhnayaTrainState\022\036\n\032SNEZHNAYA_TR" +
+      "AIN_STATE_NONE\020\000\022!\n\035SNEZHNAYA_TRAIN_STAT" +
+      "E_RUNNING\020\001\022!\n\035SNEZHNAYA_TRAIN_STATE_STO" +
+      "PPED\020\002B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

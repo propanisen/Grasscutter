@@ -783,7 +783,7 @@ public class ConfigContainer {
     public static class JoinOptions {
         public int[] welcomeEmotes = {2007, 1002, 4010};
         public String welcomeMessage =
-                "Welcome to Grasscutter 7.2.0! Type /gm help here to see what you can do.";
+                "Welcome to Grasscutter 7.3.0! Type /gm help here to see what you can do.";
         public JoinOptions.Mail welcomeMail = new JoinOptions.Mail();
 
         /** More mails a new player gets after the welcome mail, each on its own. */
@@ -810,12 +810,12 @@ public class ConfigContainer {
         }
 
         public static class Mail {
-            public String title = "Welcome to Grasscutter 7.2.0";
+            public String title = "Welcome to Grasscutter 7.3.0";
             public String content =
                     """
                     Hi Traveler!
 
-                    Welcome to Grasscutter 7.2.0, a free and open-source server for the anime game \
+                    Welcome to Grasscutter 7.3.0, a free and open-source server for the anime game \
                     with the emergency food, made by propani. It is built for playing the story: Archon and Story Quests \
                     get fixed one at a time.
 
@@ -846,7 +846,7 @@ public class ConfigContainer {
         public int worldLevel = 0;
 
         public String nickName = "Grasscutter";
-        public String signature = "Welcome to Grasscutter 7.2.0";
+        public String signature = "Welcome to Grasscutter 7.3.0";
     }
 
     private static ConsoleAccount defaultDpsAccount() {

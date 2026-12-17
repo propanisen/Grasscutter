@@ -31,25 +31,25 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> 
         getLevelInfoListList();
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH getLevelInfoList(int index);
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.class, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 3;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> levelInfoList_;
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> 
@@ -116,21 +116,21 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
       return levelInfoList_;
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder getLevelInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(3, levelInfoList_.get(i));
+        output.writeMessage(2, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 18: {
                 emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH m =
                     input.readMessage(
                         emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.parser(),
@@ -469,7 +469,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH value) {
@@ -545,7 +545,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH value) {
         if (levelInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH value) {
@@ -588,7 +588,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> values) {
@@ -631,7 +631,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.getDefaultInstance());
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder addLevelInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.getDefaultInstance());
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated .JDOHCNIHDEH level_info_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder> 
            getLevelInfoListBuilderList() {
@@ -788,7 +788,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_AdShootingDetailInfo.proto\032\021JDOHCNIHD" +
       "EH.proto\">\n\025_AdShootingDetailInfo\022%\n\017lev" +
-      "el_info_list\030\003 \003(\0132\014.JDOHCNIHDEHB\033\n\031emu." +
+      "el_info_list\030\002 \003(\0132\014.JDOHCNIHDEHB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

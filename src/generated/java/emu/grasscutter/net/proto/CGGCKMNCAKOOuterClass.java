@@ -31,45 +31,45 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+     * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
      * @return Whether the kOCIGEHDEPP field is set.
      */
     boolean hasKOCIGEHDEPP();
     /**
-     * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+     * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
      * @return The kOCIGEHDEPP.
      */
     emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH getKOCIGEHDEPP();
     /**
-     * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+     * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
      */
     emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder getKOCIGEHDEPPOrBuilder();
 
     /**
-     * <code>uint32 max_level = 3;</code>
+     * <code>uint32 max_level = 20001;</code>
      * @return The maxLevel.
      */
     int getMaxLevel();
 
     /**
-     * <code>.PHMCFKLKEDO state = 7;</code>
+     * <code>.PHMCFKLKEDO state = 20002;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.PHMCFKLKEDO state = 7;</code>
+     * <code>.PHMCFKLKEDO state = 20002;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.PHMCFKLKEDOOuterClass.PHMCFKLKEDO getState();
 
     /**
-     * <code>uint32 level = 12;</code>
+     * <code>uint32 level = 20003;</code>
      * @return The level.
      */
     int getLevel();
 
     /**
-     * <code>uint32 LIGGJOPGIHJ = 10;</code>
+     * <code>uint32 LIGGJOPGIHJ = 20004;</code>
      * @return The lIGGJOPGIHJ.
      */
     int getLIGGJOPGIHJ();
@@ -118,10 +118,10 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int KOCIGEHDEPP_FIELD_NUMBER = 9;
+    public static final int KOCIGEHDEPP_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH kOCIGEHDEPP_;
     /**
-     * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+     * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
      * @return Whether the kOCIGEHDEPP field is set.
      */
     @java.lang.Override
@@ -129,7 +129,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+     * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
      * @return The kOCIGEHDEPP.
      */
     @java.lang.Override
@@ -137,17 +137,17 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
       return kOCIGEHDEPP_ == null ? emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.getDefaultInstance() : kOCIGEHDEPP_;
     }
     /**
-     * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+     * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder getKOCIGEHDEPPOrBuilder() {
       return kOCIGEHDEPP_ == null ? emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.getDefaultInstance() : kOCIGEHDEPP_;
     }
 
-    public static final int MAX_LEVEL_FIELD_NUMBER = 3;
+    public static final int MAX_LEVEL_FIELD_NUMBER = 20001;
     private int maxLevel_ = 0;
     /**
-     * <code>uint32 max_level = 3;</code>
+     * <code>uint32 max_level = 20001;</code>
      * @return The maxLevel.
      */
     @java.lang.Override
@@ -155,17 +155,17 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
       return maxLevel_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 7;
+    public static final int STATE_FIELD_NUMBER = 20002;
     private int state_ = 0;
     /**
-     * <code>.PHMCFKLKEDO state = 7;</code>
+     * <code>.PHMCFKLKEDO state = 20002;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.PHMCFKLKEDO state = 7;</code>
+     * <code>.PHMCFKLKEDO state = 20002;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PHMCFKLKEDOOuterClass.PHMCFKLKEDO getState() {
@@ -173,10 +173,10 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.PHMCFKLKEDOOuterClass.PHMCFKLKEDO.UNRECOGNIZED : result;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 12;
+    public static final int LEVEL_FIELD_NUMBER = 20003;
     private int level_ = 0;
     /**
-     * <code>uint32 level = 12;</code>
+     * <code>uint32 level = 20003;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -184,10 +184,10 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
       return level_;
     }
 
-    public static final int LIGGJOPGIHJ_FIELD_NUMBER = 10;
+    public static final int LIGGJOPGIHJ_FIELD_NUMBER = 20004;
     private int lIGGJOPGIHJ_ = 0;
     /**
-     * <code>uint32 LIGGJOPGIHJ = 10;</code>
+     * <code>uint32 LIGGJOPGIHJ = 20004;</code>
      * @return The lIGGJOPGIHJ.
      */
     @java.lang.Override
@@ -209,44 +209,44 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getKOCIGEHDEPP());
+      }
       if (maxLevel_ != 0) {
-        output.writeUInt32(3, maxLevel_);
+        output.writeUInt32(20001, maxLevel_);
       }
       if (state_ != emu.grasscutter.net.proto.PHMCFKLKEDOOuterClass.PHMCFKLKEDO.PHMCFKLKEDO_THEME_PARK_SIM_EMPLOYEE_STATE_NONE.getNumber()) {
-        output.writeEnum(7, state_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getKOCIGEHDEPP());
-      }
-      if (lIGGJOPGIHJ_ != 0) {
-        output.writeUInt32(10, lIGGJOPGIHJ_);
+        output.writeEnum(20002, state_);
       }
       if (level_ != 0) {
-        output.writeUInt32(12, level_);
+        output.writeUInt32(20003, level_);
+      }
+      if (lIGGJOPGIHJ_ != 0) {
+        output.writeUInt32(20004, lIGGJOPGIHJ_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20000, getKOCIGEHDEPP());
+      }
       if (maxLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, maxLevel_);
+          .computeUInt32Size(20001, maxLevel_);
       }
       if (state_ != emu.grasscutter.net.proto.PHMCFKLKEDOOuterClass.PHMCFKLKEDO.PHMCFKLKEDO_THEME_PARK_SIM_EMPLOYEE_STATE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, state_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getKOCIGEHDEPP());
-      }
-      if (lIGGJOPGIHJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, lIGGJOPGIHJ_);
+          .computeEnumSize(20002, state_);
       }
       if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, level_);
+          .computeUInt32Size(20003, level_);
+      }
+      if (lIGGJOPGIHJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, lIGGJOPGIHJ_);
       }
       return size;
     }
@@ -559,33 +559,33 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                maxLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 56: {
-                state_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 74: {
+              case 160002: {
                 input.readMessage(
                     internalGetKOCIGEHDEPPFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 74
-              case 80: {
-                lIGGJOPGIHJ_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 160002
+              case 160008: {
+                maxLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 80
-              case 96: {
+              } // case 160008
+              case 160016: {
+                state_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
                 level_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 96
+              } // case 160024
+              case 160032: {
+                lIGGJOPGIHJ_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -607,14 +607,14 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder> kOCIGEHDEPPBuilder_;
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        * @return Whether the kOCIGEHDEPP field is set.
        */
       public boolean hasKOCIGEHDEPP() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        * @return The kOCIGEHDEPP.
        */
       public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH getKOCIGEHDEPP() {
@@ -625,7 +625,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        */
       public Builder setKOCIGEHDEPP(emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH value) {
         if (kOCIGEHDEPPBuilder_ == null) {
@@ -639,7 +639,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        */
       public Builder setKOCIGEHDEPP(
           emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder builderForValue) {
@@ -653,7 +653,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        */
       public Builder mergeKOCIGEHDEPP(emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH value) {
         if (kOCIGEHDEPPBuilder_ == null) {
@@ -674,7 +674,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        */
       public Builder clearKOCIGEHDEPP() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -687,7 +687,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        */
       public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder getKOCIGEHDEPPBuilder() {
         bitField0_ |= 0x00000001;
@@ -695,7 +695,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetKOCIGEHDEPPFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        */
       public emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder getKOCIGEHDEPPOrBuilder() {
         if (kOCIGEHDEPPBuilder_ != null) {
@@ -706,7 +706,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.DACMDDCLPNH KOCIGEHDEPP = 9;</code>
+       * <code>.DACMDDCLPNH KOCIGEHDEPP = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNH.Builder, emu.grasscutter.net.proto.DACMDDCLPNHOuterClass.DACMDDCLPNHOrBuilder> 
@@ -724,7 +724,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int maxLevel_ ;
       /**
-       * <code>uint32 max_level = 3;</code>
+       * <code>uint32 max_level = 20001;</code>
        * @return The maxLevel.
        */
       @java.lang.Override
@@ -732,7 +732,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return maxLevel_;
       }
       /**
-       * <code>uint32 max_level = 3;</code>
+       * <code>uint32 max_level = 20001;</code>
        * @param value The maxLevel to set.
        * @return This builder for chaining.
        */
@@ -744,7 +744,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 max_level = 3;</code>
+       * <code>uint32 max_level = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxLevel() {
@@ -756,14 +756,14 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int state_ = 0;
       /**
-       * <code>.PHMCFKLKEDO state = 7;</code>
+       * <code>.PHMCFKLKEDO state = 20002;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.PHMCFKLKEDO state = 7;</code>
+       * <code>.PHMCFKLKEDO state = 20002;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -774,7 +774,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PHMCFKLKEDO state = 7;</code>
+       * <code>.PHMCFKLKEDO state = 20002;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -783,7 +783,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.PHMCFKLKEDOOuterClass.PHMCFKLKEDO.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PHMCFKLKEDO state = 7;</code>
+       * <code>.PHMCFKLKEDO state = 20002;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -796,7 +796,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.PHMCFKLKEDO state = 7;</code>
+       * <code>.PHMCFKLKEDO state = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -808,7 +808,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int level_ ;
       /**
-       * <code>uint32 level = 12;</code>
+       * <code>uint32 level = 20003;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -816,7 +816,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return level_;
       }
       /**
-       * <code>uint32 level = 12;</code>
+       * <code>uint32 level = 20003;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -828,7 +828,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level = 12;</code>
+       * <code>uint32 level = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -840,7 +840,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lIGGJOPGIHJ_ ;
       /**
-       * <code>uint32 LIGGJOPGIHJ = 10;</code>
+       * <code>uint32 LIGGJOPGIHJ = 20004;</code>
        * @return The lIGGJOPGIHJ.
        */
       @java.lang.Override
@@ -848,7 +848,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return lIGGJOPGIHJ_;
       }
       /**
-       * <code>uint32 LIGGJOPGIHJ = 10;</code>
+       * <code>uint32 LIGGJOPGIHJ = 20004;</code>
        * @param value The lIGGJOPGIHJ to set.
        * @return This builder for chaining.
        */
@@ -860,7 +860,7 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LIGGJOPGIHJ = 10;</code>
+       * <code>uint32 LIGGJOPGIHJ = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearLIGGJOPGIHJ() {
@@ -936,11 +936,11 @@ public final class CGGCKMNCAKOOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021CGGCKMNCAKO.proto\032\021DACMDDCLPNH.proto\032\021" +
-      "PHMCFKLKEDO.proto\"\204\001\n\013CGGCKMNCAKO\022!\n\013KOC" +
-      "IGEHDEPP\030\t \001(\0132\014.DACMDDCLPNH\022\021\n\tmax_leve" +
-      "l\030\003 \001(\r\022\033\n\005state\030\007 \001(\0162\014.PHMCFKLKEDO\022\r\n\005" +
-      "level\030\014 \001(\r\022\023\n\013LIGGJOPGIHJ\030\n \001(\rB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "PHMCFKLKEDO.proto\"\216\001\n\013CGGCKMNCAKO\022#\n\013KOC" +
+      "IGEHDEPP\030\240\234\001 \001(\0132\014.DACMDDCLPNH\022\023\n\tmax_le" +
+      "vel\030\241\234\001 \001(\r\022\035\n\005state\030\242\234\001 \001(\0162\014.PHMCFKLKE" +
+      "DO\022\017\n\005level\030\243\234\001 \001(\r\022\025\n\013LIGGJOPGIHJ\030\244\234\001 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

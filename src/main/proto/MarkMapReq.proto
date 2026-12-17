@@ -11,7 +11,7 @@ message MarkMapReq {
     Operation_DEL = 2;
     Operation_GET = 3;
   }
-  MapMarkPoint mark = 3;
-  MapMarkPoint old = 6;
-  MarkMapReq.Operation op = 2;
+  MapMarkPoint mark = 6;
+  MapMarkPoint old = 10;
+  MarkMapReq.Operation op = 1;
 }

@@ -31,25 +31,25 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_open = 7;</code>
+     * <code>bool is_open = 20000;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool is_finish = 10;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>uint32 best_score = 14;</code>
+     * <code>uint32 best_score = 20002;</code>
      * @return The bestScore.
      */
     int getBestScore();
 
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 20003;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -96,10 +96,10 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MKLDDPJAEOLOuterClass.MKLDDPJAEOL.class, emu.grasscutter.net.proto.MKLDDPJAEOLOuterClass.MKLDDPJAEOL.Builder.class);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 7;
+    public static final int IS_OPEN_FIELD_NUMBER = 20000;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 7;</code>
+     * <code>bool is_open = 20000;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 10;
+    public static final int IS_FINISH_FIELD_NUMBER = 20001;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 10;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 14;
+    public static final int BEST_SCORE_FIELD_NUMBER = 20002;
     private int bestScore_ = 0;
     /**
-     * <code>uint32 best_score = 14;</code>
+     * <code>uint32 best_score = 20002;</code>
      * @return The bestScore.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
       return bestScore_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 9;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20003;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 20003;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -155,16 +155,16 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isOpen_ != false) {
-        output.writeBool(7, isOpen_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(9, levelId_);
+        output.writeBool(20000, isOpen_);
       }
       if (isFinish_ != false) {
-        output.writeBool(10, isFinish_);
+        output.writeBool(20001, isFinish_);
       }
       if (bestScore_ != 0) {
-        output.writeUInt32(14, bestScore_);
+        output.writeUInt32(20002, bestScore_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(20003, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -172,19 +172,19 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isOpen_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, levelId_);
+          .computeBoolSize(20000, isOpen_);
       }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isFinish_);
+          .computeBoolSize(20001, isFinish_);
       }
       if (bestScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, bestScore_);
+          .computeUInt32Size(20002, bestScore_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, levelId_);
       }
       return size;
     }
@@ -469,26 +469,26 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 160000: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 72: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
-              case 80: {
+              } // case 160000
+              case 160008: {
                 isFinish_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
-              case 112: {
+              } // case 160008
+              case 160016: {
                 bestScore_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 160016
+              case 160024: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -508,7 +508,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 20000;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -516,7 +516,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 20000;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -528,7 +528,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 7;</code>
+       * <code>bool is_open = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -540,7 +540,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 10;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -548,7 +548,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 10;</code>
+       * <code>bool is_finish = 20001;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 10;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -572,7 +572,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bestScore_ ;
       /**
-       * <code>uint32 best_score = 14;</code>
+       * <code>uint32 best_score = 20002;</code>
        * @return The bestScore.
        */
       @java.lang.Override
@@ -580,7 +580,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return bestScore_;
       }
       /**
-       * <code>uint32 best_score = 14;</code>
+       * <code>uint32 best_score = 20002;</code>
        * @param value The bestScore to set.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 best_score = 14;</code>
+       * <code>uint32 best_score = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearBestScore() {
@@ -604,7 +604,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20003;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -612,7 +612,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20003;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -699,10 +699,10 @@ public final class MKLDDPJAEOLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MKLDDPJAEOL.proto\"W\n\013MKLDDPJAEOL\022\017\n\007is" +
-      "_open\030\007 \001(\010\022\021\n\tis_finish\030\n \001(\010\022\022\n\nbest_s" +
-      "core\030\016 \001(\r\022\020\n\010level_id\030\t \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "\n\021MKLDDPJAEOL.proto\"_\n\013MKLDDPJAEOL\022\021\n\007is" +
+      "_open\030\240\234\001 \001(\010\022\023\n\tis_finish\030\241\234\001 \001(\010\022\024\n\nbe" +
+      "st_score\030\242\234\001 \001(\r\022\022\n\010level_id\030\243\234\001 \001(\rB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

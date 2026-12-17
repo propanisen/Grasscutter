@@ -31,13 +31,13 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 12;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 from_level = 7;</code>
+     * <code>uint32 from_level = 14;</code>
      * @return The fromLevel.
      */
     int getFromLevel();
@@ -88,10 +88,10 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarExtraLevelUpgradeReq._AvatarExtraLevelUpgradeReq.class, emu.grasscutter.net.proto.AvatarExtraLevelUpgradeReq._AvatarExtraLevelUpgradeReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 12;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 12;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -99,10 +99,10 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
       return avatarGuid_;
     }
 
-    public static final int FROM_LEVEL_FIELD_NUMBER = 7;
+    public static final int FROM_LEVEL_FIELD_NUMBER = 14;
     private int fromLevel_ = 0;
     /**
-     * <code>uint32 from_level = 7;</code>
+     * <code>uint32 from_level = 14;</code>
      * @return The fromLevel.
      */
     @java.lang.Override
@@ -124,23 +124,23 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fromLevel_ != 0) {
-        output.writeUInt32(7, fromLevel_);
-      }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(12, avatarGuid_);
+        output.writeUInt64(10, avatarGuid_);
+      }
+      if (fromLevel_ != 0) {
+        output.writeUInt32(14, fromLevel_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fromLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, fromLevel_);
-      }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(12, avatarGuid_);
+          .computeUInt64Size(10, avatarGuid_);
+      }
+      if (fromLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, fromLevel_);
       }
       return size;
     }
@@ -406,16 +406,16 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 56: {
-                fromLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 96: {
+              case 80: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 80
+              case 112: {
+                fromLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,7 +435,7 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -443,7 +443,7 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -455,7 +455,7 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 12;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -467,7 +467,7 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
 
       private int fromLevel_ ;
       /**
-       * <code>uint32 from_level = 7;</code>
+       * <code>uint32 from_level = 14;</code>
        * @return The fromLevel.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
         return fromLevel_;
       }
       /**
-       * <code>uint32 from_level = 7;</code>
+       * <code>uint32 from_level = 14;</code>
        * @param value The fromLevel to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 from_level = 7;</code>
+       * <code>uint32 from_level = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearFromLevel() {
@@ -564,7 +564,7 @@ public final class AvatarExtraLevelUpgradeReq extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_AvatarExtraLevelUpgradeReq.proto\"F\n\033_" +
       "AvatarExtraLevelUpgradeReq\022\023\n\013avatar_gui" +
-      "d\030\014 \001(\004\022\022\n\nfrom_level\030\007 \001(\rB\033\n\031emu.grass" +
+      "d\030\n \001(\004\022\022\n\nfrom_level\030\016 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

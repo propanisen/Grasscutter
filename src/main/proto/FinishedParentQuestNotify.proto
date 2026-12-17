@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "ParentQuest.proto";
 
 message FinishedParentQuestNotify {
-  repeated ParentQuest parent_quest_list = 9;
+  repeated ParentQuest parent_quest_list = 13;
 }

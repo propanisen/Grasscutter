@@ -2269,17 +2269,17 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
      * @return Whether the kGEKOKKHFMG field is set.
      */
     boolean hasKGEKOKKHFMG();
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
      * @return The kGEKOKKHFMG.
      */
     emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK getKGEKOKKHFMG();
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
      */
     emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder getKGEKOKKHFMGOrBuilder();
 
@@ -2871,10 +2871,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
           detailCase_);
     }
 
-    public static final int KGEKOKKHFMG_FIELD_NUMBER = 2;
+    public static final int KGEKOKKHFMG_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK kGEKOKKHFMG_;
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
      * @return Whether the kGEKOKKHFMG field is set.
      */
     @java.lang.Override
@@ -2882,7 +2882,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
      * @return The kGEKOKKHFMG.
      */
     @java.lang.Override
@@ -2890,7 +2890,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       return kGEKOKKHFMG_ == null ? emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.getDefaultInstance() : kGEKOKKHFMG_;
     }
     /**
-     * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+     * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder getKGEKOKKHFMGOrBuilder() {
@@ -3831,9 +3831,6 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
         output.writeEnum(1, iMBIHDBGJHK_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getKGEKOKKHFMG());
-      }
       if (detailCase_ == 11) {
         output.writeMessage(11, (emu.grasscutter.net.proto.BeyondParamValueEntity._BeyondParamValueEntity) detail_);
       }
@@ -3921,6 +3918,9 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       if (detailCase_ == 39) {
         output.writeMessage(39, (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20000, getKGEKOKKHFMG());
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -3928,10 +3928,6 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       if (iMBIHDBGJHK_ != emu.grasscutter.net.proto.APIBGNMPLHDOuterClass.APIBGNMPLHD.APIBGNMPLHD_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(1, iMBIHDBGJHK_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getKGEKOKKHFMG());
       }
       if (detailCase_ == 11) {
         size += com.google.protobuf.CodedOutputStream
@@ -4048,6 +4044,10 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       if (detailCase_ == 39) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(39, (emu.grasscutter.net.proto.HJCCKJNLDECOuterClass.HJCCKJNLDEC) detail_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20000, getKGEKOKKHFMG());
       }
       return size;
     }
@@ -4905,13 +4905,6 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
                 bitField0_ |= 0x00000002;
                 break;
               } // case 8
-              case 18: {
-                input.readMessage(
-                    internalGetKGEKOKKHFMGFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
               case 90: {
                 input.readMessage(
                     internalGetBeyondParamValueEntityFieldBuilder().getBuilder(),
@@ -5115,6 +5108,13 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
                 detailCase_ = 39;
                 break;
               } // case 314
+              case 160002: {
+                input.readMessage(
+                    internalGetKGEKOKKHFMGFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5151,14 +5151,14 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder> kGEKOKKHFMGBuilder_;
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        * @return Whether the kGEKOKKHFMG field is set.
        */
       public boolean hasKGEKOKKHFMG() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        * @return The kGEKOKKHFMG.
        */
       public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK getKGEKOKKHFMG() {
@@ -5169,7 +5169,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        */
       public Builder setKGEKOKKHFMG(emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK value) {
         if (kGEKOKKHFMGBuilder_ == null) {
@@ -5183,7 +5183,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        */
       public Builder setKGEKOKKHFMG(
           emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder builderForValue) {
@@ -5197,7 +5197,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        */
       public Builder mergeKGEKOKKHFMG(emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK value) {
         if (kGEKOKKHFMGBuilder_ == null) {
@@ -5218,7 +5218,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        */
       public Builder clearKGEKOKKHFMG() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -5231,7 +5231,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        */
       public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder getKGEKOKKHFMGBuilder() {
         bitField0_ |= 0x00000001;
@@ -5239,7 +5239,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         return internalGetKGEKOKKHFMGFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        */
       public emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder getKGEKOKKHFMGOrBuilder() {
         if (kGEKOKKHFMGBuilder_ != null) {
@@ -5250,7 +5250,7 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.AABLEDJBAKK KGEKOKKHFMG = 2;</code>
+       * <code>.AABLEDJBAKK KGEKOKKHFMG = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK.Builder, emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKKOrBuilder> 
@@ -9486,61 +9486,61 @@ public final class BeyondParamValueDictConstOuterClass extends com.google.protob
       "K\"D\n\037BeyondParamValueStructListConst\022!\n\013" +
       "PGOCCPDHGNH\030\001 \003(\0132\014.ABFMGNFBCOK\"@\n\033Beyon" +
       "dParamValueStructConst\022!\n\013member_list\030\001 " +
-      "\003(\0132\014.ABFMGNFBCOK\"\305\020\n\013ABFMGNFBCOK\022!\n\013KGE" +
-      "KOKKHFMG\030\002 \001(\0132\014.AABLEDJBAKK\022!\n\013IMBIHDBG" +
-      "JHK\030\001 \001(\0162\014.APIBGNMPLHD\022=\n\031beyond_param_" +
-      "value_entity\030\013 \001(\0132\030._BeyondParamValueEn" +
-      "tityH\000\0229\n\027beyond_param_value_guid\030\014 \001(\0132" +
-      "\026._BeyondParamValueGuidH\000\0227\n\026beyond_para" +
-      "m_value_int\030\r \001(\0132\025._BeyondParamValueInt" +
-      "H\000\0229\n\027beyond_param_value_bool\030\016 \001(\0132\026._B" +
-      "eyondParamValueBoolH\000\022;\n\030beyond_param_va" +
-      "lue_float\030\017 \001(\0132\027._BeyondParamValueFloat" +
-      "H\000\022=\n\031beyond_param_value_string\030\020 \001(\0132\030." +
-      "_BeyondParamValueStringH\000\022B\n\034beyond_para" +
-      "m_value_guid_list\030\021 \001(\0132\032._BeyondParamVa" +
-      "lueGuidListH\000\022@\n\033beyond_param_value_int_" +
-      "list\030\022 \001(\0132\031._BeyondParamValueIntListH\000\022" +
-      "B\n\034beyond_param_value_bool_list\030\023 \001(\0132\032." +
-      "_BeyondParamValueBoolListH\000\022D\n\035beyond_pa" +
-      "ram_value_float_list\030\024 \001(\0132\033._BeyondPara" +
-      "mValueFloatListH\000\022F\n\036beyond_param_value_" +
-      "string_list\030\025 \001(\0132\034._BeyondParamValueStr" +
-      "ingListH\000\022@\n\033beyond_param_value_vector_3" +
-      "\030\026 \001(\0132\031._BeyondParamValueVector3H\000\022F\n\036b" +
-      "eyond_param_value_entity_list\030\027 \001(\0132\034._B" +
-      "eyondParamValueEntityListH\000\0229\n\027beyond_pa" +
-      "ram_value_enum\030\030 \001(\0132\026._BeyondParamValue" +
-      "EnumH\000\022I\n beyond_param_value_vector_3_li" +
-      "st\030\031 \001(\0132\035._BeyondParamValueVector3ListH" +
-      "\000\022A\n\033beyond_param_value_variable\030\032 \001(\0132\032" +
-      "._BeyondParamValueVariableH\000\0229\n\027beyond_p" +
-      "aram_value_army\030\033 \001(\0132\026._BeyondParamValu" +
-      "eArmyH\000\022B\n\034beyond_param_value_comp_type\030" +
-      "\034 \001(\0132\032._BeyondParamValueCompTypeH\000\022I\n b" +
-      "eyond_param_value_category_type\030\035 \001(\0132\035." +
-      "BeyondParamValueCategoryTypeH\000\022O\n#beyond" +
-      "_param_value_config_reference\030\036 \001(\0132 .Be" +
-      "yondParamValueConfigReferenceH\000\022O\n#beyon" +
-      "d_param_value_entity_reference\030\037 \001(\0132 .B" +
-      "eyondParamValueEntityReferenceH\000\022X\n(beyo" +
-      "nd_param_value_config_reference_list\030  \001" +
-      "(\0132$.BeyondParamValueConfigReferenceList" +
-      "H\000\022X\n(beyond_param_value_entity_referenc" +
-      "e_list\030! \001(\0132$.BeyondParamValueEntityRef" +
-      "erenceListH\000\022A\n\034beyond_param_value_army_" +
-      "list\030\" \001(\0132\031.BeyondParamValueArmyListH\000\022" +
-      "G\n\037beyond_param_value_struct_const\030# \001(\013" +
-      "2\034.BeyondParamValueStructConstH\000\022P\n$beyo" +
-      "nd_param_value_struct_list_const\030$ \001(\0132 " +
-      ".BeyondParamValueStructListConstH\000\022C\n\035be" +
-      "yond_param_value_dict_const\030% \001(\0132\032.Beyo" +
-      "ndParamValueDictConstH\000\022X\n(beyond_param_" +
-      "value_custom_value_snapshot\030& \001(\0132$.Beyo" +
-      "ndParamValueCustomValueSnapshotH\000\0224\n\034bey" +
-      "ond_param_value_enum_list\030\' \001(\0132\014.HJCCKJ" +
-      "NLDECH\000B\010\n\006detailB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\003(\0132\014.ABFMGNFBCOK\"\307\020\n\013ABFMGNFBCOK\022#\n\013KGE" +
+      "KOKKHFMG\030\240\234\001 \001(\0132\014.AABLEDJBAKK\022!\n\013IMBIHD" +
+      "BGJHK\030\001 \001(\0162\014.APIBGNMPLHD\022=\n\031beyond_para" +
+      "m_value_entity\030\013 \001(\0132\030._BeyondParamValue" +
+      "EntityH\000\0229\n\027beyond_param_value_guid\030\014 \001(" +
+      "\0132\026._BeyondParamValueGuidH\000\0227\n\026beyond_pa" +
+      "ram_value_int\030\r \001(\0132\025._BeyondParamValueI" +
+      "ntH\000\0229\n\027beyond_param_value_bool\030\016 \001(\0132\026." +
+      "_BeyondParamValueBoolH\000\022;\n\030beyond_param_" +
+      "value_float\030\017 \001(\0132\027._BeyondParamValueFlo" +
+      "atH\000\022=\n\031beyond_param_value_string\030\020 \001(\0132" +
+      "\030._BeyondParamValueStringH\000\022B\n\034beyond_pa" +
+      "ram_value_guid_list\030\021 \001(\0132\032._BeyondParam" +
+      "ValueGuidListH\000\022@\n\033beyond_param_value_in" +
+      "t_list\030\022 \001(\0132\031._BeyondParamValueIntListH" +
+      "\000\022B\n\034beyond_param_value_bool_list\030\023 \001(\0132" +
+      "\032._BeyondParamValueBoolListH\000\022D\n\035beyond_" +
+      "param_value_float_list\030\024 \001(\0132\033._BeyondPa" +
+      "ramValueFloatListH\000\022F\n\036beyond_param_valu" +
+      "e_string_list\030\025 \001(\0132\034._BeyondParamValueS" +
+      "tringListH\000\022@\n\033beyond_param_value_vector" +
+      "_3\030\026 \001(\0132\031._BeyondParamValueVector3H\000\022F\n" +
+      "\036beyond_param_value_entity_list\030\027 \001(\0132\034." +
+      "_BeyondParamValueEntityListH\000\0229\n\027beyond_" +
+      "param_value_enum\030\030 \001(\0132\026._BeyondParamVal" +
+      "ueEnumH\000\022I\n beyond_param_value_vector_3_" +
+      "list\030\031 \001(\0132\035._BeyondParamValueVector3Lis" +
+      "tH\000\022A\n\033beyond_param_value_variable\030\032 \001(\013" +
+      "2\032._BeyondParamValueVariableH\000\0229\n\027beyond" +
+      "_param_value_army\030\033 \001(\0132\026._BeyondParamVa" +
+      "lueArmyH\000\022B\n\034beyond_param_value_comp_typ" +
+      "e\030\034 \001(\0132\032._BeyondParamValueCompTypeH\000\022I\n" +
+      " beyond_param_value_category_type\030\035 \001(\0132" +
+      "\035.BeyondParamValueCategoryTypeH\000\022O\n#beyo" +
+      "nd_param_value_config_reference\030\036 \001(\0132 ." +
+      "BeyondParamValueConfigReferenceH\000\022O\n#bey" +
+      "ond_param_value_entity_reference\030\037 \001(\0132 " +
+      ".BeyondParamValueEntityReferenceH\000\022X\n(be" +
+      "yond_param_value_config_reference_list\030 " +
+      " \001(\0132$.BeyondParamValueConfigReferenceLi" +
+      "stH\000\022X\n(beyond_param_value_entity_refere" +
+      "nce_list\030! \001(\0132$.BeyondParamValueEntityR" +
+      "eferenceListH\000\022A\n\034beyond_param_value_arm" +
+      "y_list\030\" \001(\0132\031.BeyondParamValueArmyListH" +
+      "\000\022G\n\037beyond_param_value_struct_const\030# \001" +
+      "(\0132\034.BeyondParamValueStructConstH\000\022P\n$be" +
+      "yond_param_value_struct_list_const\030$ \001(\013" +
+      "2 .BeyondParamValueStructListConstH\000\022C\n\035" +
+      "beyond_param_value_dict_const\030% \001(\0132\032.Be" +
+      "yondParamValueDictConstH\000\022X\n(beyond_para" +
+      "m_value_custom_value_snapshot\030& \001(\0132$.Be" +
+      "yondParamValueCustomValueSnapshotH\000\0224\n\034b" +
+      "eyond_param_value_enum_list\030\' \001(\0132\014.HJCC" +
+      "KJNLDECH\000B\010\n\006detailB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

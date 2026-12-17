@@ -1,13 +1,29 @@
-# Grasscutter 7.2.0
+# Grasscutter 7.3.0
 
-A private server for the anime game with the emergency food (**7.2.0**), made for playing the story.
+A private server for the anime game with the emergency food (**7.3.0**), made for playing the story.
 
 The focus is **the story**: quests, cutscenes and the world should work from the prologue on, and
 progress is kept across sessions. Bugs found while playing are fixed here, with a test for each
 fix where possible.
 
 > [!WARNING]
-> 7.2 support is still in progress and many things are missing or broken. See what works below.
+> 7.3 support is still in progress and many things are missing or broken. See what works below.
+
+## Game versions
+
+This server follows game version **7.3.0** for now. It does not move to each new game version
+right after its release: porting a version is a lot of work, so only every second or third
+version is followed and the ones between are skipped. 7.4.0, for example, will not come straight
+after its release. The time goes into the story and into making the game's features work, so
+please be patient.
+
+Found a problem? Please [open an issue](https://github.com/propanisen/Grasscutter/issues). Want
+to help? Pull requests and help with testing are very welcome. Thank you!
+
+> [!IMPORTANT]
+> **Back up your game client.** The official launcher updates the game to the newest version,
+> and a newer client cannot connect to this server. Keep a copy of your 7.3.0 game folder, and if
+> you play on Android, a copy of the 7.3.0 app (APK) and its game data too.
 
 ## What works
 
@@ -17,11 +33,11 @@ fix where possible.
 | ✅ | Exploring: waypoints, chests, viewpoints, gliding challenges | |
 | ✅ | Wishes, shops | |
 | ✅ | Adventure Rank, World Level, reward multiplier | |
-| ✅ | Android 7.2 | Including the game download from the server. |
+| ❔ | Android 7.3 | Worked with 7.2, including the game download from the server; not yet tested with 7.3. |
 | 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game up to *An Impromptu Change of Plan* (Liyue). [Story](docs/story.md) |
 | 🟡 | Achievements | Only some kinds are granted. |
 | 🟡 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. Dvalin works. |
-| 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels. |
+| ❌ | Miliastra Wonderland | Worked in 7.2 (lobby, costumes and items; no levels). With 7.3 it does not open yet: the game says it is not possible in multiplayer. |
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 played; the rest not yet tested. |
 | 🟡 | Battle Pass | Rewards and the daily login mission work; many missions do not count yet. |
 | ❌ | Announcements board | |
@@ -31,6 +47,11 @@ fix where possible.
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Why, since when and what exactly: [docs/status.md](docs/status.md).
+
+The table comes from playing with 7.2.0. With 7.3.0 so far tested in the game: login, mail,
+reviving, achievements, the map, cooking, forging, crafting, weapon and character level-ups, the
+friend list and domains. The story walk (server-side) finishes the same 709 main quests as with
+7.2.0. The rest is still to be checked with 7.3.0.
 
 ## Different from the official game
 
@@ -62,13 +83,14 @@ On Windows there are two ways:
   of your own, or asks for admin rights at every game start.
 - **The client patch alone:** put
   [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal) into the game
-  yourself, as its README describes.
+  yourself, as its README describes. Take the release made for your game version: v0.3.0 is
+  for 7.2.0 only and does not work with 7.3.0. GCLauncher picks the right one by itself.
 
 ## Playing on Android
 
 [**Grasscutter-Android**](https://github.com/propanisen/Grasscutter-Android) is a guide and build
-script for an Android 7.2 app that asks for the server's address at every start and sends all
-game traffic there. The game's 78 GB download can come from the server too, see
+script for an Android 7.3 app that asks for the server's address at every start and sends all
+game traffic there. The game's download of about 80 GB can come from the server too, see
 [Android download mirror](docs/setup.md#android-download-mirror).
 
 ## Accounts without the server console
@@ -79,9 +101,9 @@ it on Android and with GCLauncher 0.5.1 or newer. Details: [docs/setup.md](docs/
 
 ## Quick start
 
-You need Java 21, MongoDB, the 7.2.0 resource pack and a patched 7.2.0 game client.
+You need Java 21, MongoDB, the resource pack and a patched 7.3.0 game client.
 
-1. Download `grasscutter-7.2.0-<n>.zip` from the
+1. Download `grasscutter-7.3.0-<n>.zip` from the
    [latest release](https://github.com/propanisen/Grasscutter/releases/latest) and unpack it.
 2. Put the resource pack into `resources/`:
    `git clone --depth 1 https://github.com/propanisen/Grasscutter-Resource.git resources`
@@ -92,6 +114,10 @@ You need Java 21, MongoDB, the 7.2.0 resource pack and a patched 7.2.0 game clie
    in the server console. Log in with that name and password. The first login on a new server
    takes longer (the server prepares the world once and caches it in `cache/`); later ones are
    quicker.
+
+**Coming from 7.2.0?** Accounts and save data carry over: back up the database, replace the jar
+and the start scripts, keep the rest. Step by step, with going back:
+[Moving to a new game version](docs/setup.md#moving-to-a-new-game-version-720--730).
 
 The full guide, all settings (reward multiplier, Battle Pass, hiding menu icons), running it as a
 service and updating are in [docs/setup.md](docs/setup.md).
@@ -118,7 +144,7 @@ cd Grasscutter
 ./gradlew jar -PskipHandbook=1
 ```
 
-`grasscutter-7.2.0.jar` is written to the project root. Without `-PskipHandbook=1` the build also
+`grasscutter-7.3.0.jar` is written to the project root. Without `-PskipHandbook=1` the build also
 creates the in-game handbook, which needs Node.js.
 
 Run the tests that need neither MongoDB nor the resource pack:
@@ -138,7 +164,7 @@ What changed in each release is in [CHANGELOG.md](CHANGELOG.md) and in the
 [release notes](https://github.com/propanisen/Grasscutter/releases).
 
 Every push and pull request is built and tested by GitHub Actions. Pushing a tag such as
-`v7.2.0-2` publishes a release with the zip, the jar and `SHA256SUMS`; its notes are the matching
+`v7.3.0-2` publishes a release with the zip, the jar and `SHA256SUMS`; its notes are the matching
 section of the changelog. The number after the dash counts releases for the same game version.
 
 ## Licence
@@ -146,7 +172,7 @@ section of the changelog. The number after the dash counts releases for the same
 Released under the **GNU General Public License v3.0**. See [`LICENSE`](LICENSE).
 
 `LICENSE-ClassGraph.txt` is not this project's licence. ClassGraph is an MIT-licensed dependency
-whose compiled classes ship inside `grasscutter-7.2.0.jar`, and MIT asks only that its notice
+whose compiled classes ship inside `grasscutter-7.3.0.jar`, and MIT asks only that its notice
 remain with the distribution.
 
 ## Credits

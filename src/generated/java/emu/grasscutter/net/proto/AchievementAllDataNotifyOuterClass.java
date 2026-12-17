@@ -31,41 +31,41 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> 
         getAchievementListList();
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     emu.grasscutter.net.proto.AchievementOuterClass.Achievement getAchievementList(int index);
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     int getAchievementListCount();
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> 
         getAchievementListOrBuilderList();
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder getAchievementListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+     * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
      * @return A list containing the rewardTakenGoalIdList.
      */
     java.util.List<java.lang.Integer> getRewardTakenGoalIdListList();
     /**
-     * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+     * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
      * @return The count of rewardTakenGoalIdList.
      */
     int getRewardTakenGoalIdListCount();
     /**
-     * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+     * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The rewardTakenGoalIdList at the given index.
      */
@@ -115,18 +115,18 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.AchievementAllDataNotifyOuterClass.AchievementAllDataNotify.class, emu.grasscutter.net.proto.AchievementAllDataNotifyOuterClass.AchievementAllDataNotify.Builder.class);
     }
 
-    public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 9;
+    public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_;
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> getAchievementListList() {
       return achievementList_;
     }
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> 
@@ -134,21 +134,21 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       return achievementList_;
     }
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     @java.lang.Override
     public int getAchievementListCount() {
       return achievementList_.size();
     }
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AchievementOuterClass.Achievement getAchievementList(int index) {
       return achievementList_.get(index);
     }
     /**
-     * <code>repeated .Achievement achievement_list = 9;</code>
+     * <code>repeated .Achievement achievement_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder getAchievementListOrBuilder(
@@ -156,12 +156,12 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       return achievementList_.get(index);
     }
 
-    public static final int REWARD_TAKEN_GOAL_ID_LIST_FIELD_NUMBER = 14;
+    public static final int REWARD_TAKEN_GOAL_ID_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList rewardTakenGoalIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+     * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
      * @return A list containing the rewardTakenGoalIdList.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       return rewardTakenGoalIdList_;
     }
     /**
-     * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+     * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
      * @return The count of rewardTakenGoalIdList.
      */
     public int getRewardTakenGoalIdListCount() {
       return rewardTakenGoalIdList_.size();
     }
     /**
-     * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+     * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The rewardTakenGoalIdList at the given index.
      */
@@ -201,29 +201,20 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < achievementList_.size(); i++) {
-        output.writeMessage(9, achievementList_.get(i));
-      }
       if (getRewardTakenGoalIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(rewardTakenGoalIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < rewardTakenGoalIdList_.size(); i++) {
         output.writeUInt32NoTag(rewardTakenGoalIdList_.getInt(i));
       }
+      for (int i = 0; i < achievementList_.size(); i++) {
+        output.writeMessage(10, achievementList_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = achievementList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(achievementList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < rewardTakenGoalIdList_.size(); i++) {
@@ -238,6 +229,15 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         }
         rewardTakenGoalIdListMemoizedSerializedSize = dataSize;
       }
+
+          {
+            final int count = achievementList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(achievementList_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -549,7 +549,23 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 24: {
+                int v = input.readUInt32();
+                ensureRewardTakenGoalIdListIsMutable();
+                rewardTakenGoalIdList_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureRewardTakenGoalIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  rewardTakenGoalIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 82: {
                 emu.grasscutter.net.proto.AchievementOuterClass.Achievement m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AchievementOuterClass.Achievement.parser(),
@@ -561,23 +577,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
                   achievementListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
-              case 112: {
-                int v = input.readUInt32();
-                ensureRewardTakenGoalIdListIsMutable();
-                rewardTakenGoalIdList_.addInt(v);
-                break;
-              } // case 112
-              case 114: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureRewardTakenGoalIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  rewardTakenGoalIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 114
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -608,7 +608,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.AchievementOuterClass.Achievement, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder, emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> achievementListBuilder_;
 
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> getAchievementListList() {
         if (achievementListBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public int getAchievementListCount() {
         if (achievementListBuilder_ == null) {
@@ -628,7 +628,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement getAchievementList(int index) {
         if (achievementListBuilder_ == null) {
@@ -638,7 +638,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder setAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement value) {
@@ -653,7 +653,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder setAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder builderForValue) {
@@ -667,7 +667,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder addAchievementList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement value) {
         if (achievementListBuilder_ == null) {
@@ -681,7 +681,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder addAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement value) {
@@ -696,7 +696,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder addAchievementList(
           emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder builderForValue) {
@@ -710,7 +710,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder addAchievementList(
           int index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder builderForValue) {
@@ -724,7 +724,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder addAllAchievementList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AchievementOuterClass.Achievement> values) {
@@ -739,7 +739,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder clearAchievementList() {
         if (achievementListBuilder_ == null) {
@@ -752,7 +752,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public Builder removeAchievementList(int index) {
         if (achievementListBuilder_ == null) {
@@ -765,14 +765,14 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder getAchievementListBuilder(
           int index) {
         return internalGetAchievementListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder getAchievementListOrBuilder(
           int index) {
@@ -782,7 +782,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AchievementOuterClass.AchievementOrBuilder> 
            getAchievementListOrBuilderList() {
@@ -793,14 +793,14 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder addAchievementListBuilder() {
         return internalGetAchievementListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AchievementOuterClass.Achievement.getDefaultInstance());
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder addAchievementListBuilder(
           int index) {
@@ -808,7 +808,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.AchievementOuterClass.Achievement.getDefaultInstance());
       }
       /**
-       * <code>repeated .Achievement achievement_list = 9;</code>
+       * <code>repeated .Achievement achievement_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Builder> 
            getAchievementListBuilderList() {
@@ -837,7 +837,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+       * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
        * @return A list containing the rewardTakenGoalIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -846,14 +846,14 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return rewardTakenGoalIdList_;
       }
       /**
-       * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+       * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
        * @return The count of rewardTakenGoalIdList.
        */
       public int getRewardTakenGoalIdListCount() {
         return rewardTakenGoalIdList_.size();
       }
       /**
-       * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+       * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
        * @param index The index of the element to return.
        * @return The rewardTakenGoalIdList at the given index.
        */
@@ -861,7 +861,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return rewardTakenGoalIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+       * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The rewardTakenGoalIdList to set.
        * @return This builder for chaining.
@@ -876,7 +876,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+       * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
        * @param value The rewardTakenGoalIdList to add.
        * @return This builder for chaining.
        */
@@ -889,7 +889,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+       * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
        * @param values The rewardTakenGoalIdList to add.
        * @return This builder for chaining.
        */
@@ -903,7 +903,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated uint32 reward_taken_goal_id_list = 14;</code>
+       * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardTakenGoalIdList() {
@@ -980,8 +980,8 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036AchievementAllDataNotify.proto\032\021Achiev" +
       "ement.proto\"e\n\030AchievementAllDataNotify\022" +
-      "&\n\020achievement_list\030\t \003(\0132\014.Achievement\022" +
-      "!\n\031reward_taken_goal_id_list\030\016 \003(\rB\033\n\031em" +
+      "&\n\020achievement_list\030\n \003(\0132\014.Achievement\022" +
+      "!\n\031reward_taken_goal_id_list\030\003 \003(\rB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

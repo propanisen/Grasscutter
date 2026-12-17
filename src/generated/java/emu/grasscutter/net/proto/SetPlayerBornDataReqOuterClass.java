@@ -31,19 +31,19 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string nick_name = 4;</code>
+     * <code>string nick_name = 12;</code>
      * @return The nickName.
      */
     java.lang.String getNickName();
     /**
-     * <code>string nick_name = 4;</code>
+     * <code>string nick_name = 12;</code>
      * @return The bytes for nickName.
      */
     com.google.protobuf.ByteString
         getNickNameBytes();
 
     /**
-     * <code>uint32 avatar_id = 11;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -91,11 +91,11 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.SetPlayerBornDataReqOuterClass.SetPlayerBornDataReq.class, emu.grasscutter.net.proto.SetPlayerBornDataReqOuterClass.SetPlayerBornDataReq.Builder.class);
     }
 
-    public static final int NICK_NAME_FIELD_NUMBER = 4;
+    public static final int NICK_NAME_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickName_ = "";
     /**
-     * <code>string nick_name = 4;</code>
+     * <code>string nick_name = 12;</code>
      * @return The nickName.
      */
     @java.lang.Override
@@ -112,7 +112,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
       }
     }
     /**
-     * <code>string nick_name = 4;</code>
+     * <code>string nick_name = 12;</code>
      * @return The bytes for nickName.
      */
     @java.lang.Override
@@ -130,10 +130,10 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
       }
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 11;
+    public static final int AVATAR_ID_FIELD_NUMBER = 1;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 11;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -155,22 +155,22 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 4, nickName_);
-      }
       if (avatarId_ != 0) {
-        output.writeUInt32(11, avatarId_);
+        output.writeUInt32(1, avatarId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 12, nickName_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, nickName_);
-      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, avatarId_);
+          .computeUInt32Size(1, avatarId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, nickName_);
       }
       return size;
     }
@@ -433,16 +433,16 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 34: {
-                nickName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 34
-              case 88: {
+              case 8: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 8
+              case 98: {
+                nickName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -462,7 +462,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
 
       private java.lang.Object nickName_ = "";
       /**
-       * <code>string nick_name = 4;</code>
+       * <code>string nick_name = 12;</code>
        * @return The nickName.
        */
       public java.lang.String getNickName() {
@@ -478,7 +478,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>string nick_name = 4;</code>
+       * <code>string nick_name = 12;</code>
        * @return The bytes for nickName.
        */
       public com.google.protobuf.ByteString
@@ -495,7 +495,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>string nick_name = 4;</code>
+       * <code>string nick_name = 12;</code>
        * @param value The nickName to set.
        * @return This builder for chaining.
        */
@@ -508,7 +508,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>string nick_name = 4;</code>
+       * <code>string nick_name = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickName() {
@@ -518,7 +518,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>string nick_name = 4;</code>
+       * <code>string nick_name = 12;</code>
        * @param value The bytes for nickName to set.
        * @return This builder for chaining.
        */
@@ -534,7 +534,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 11;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -542,7 +542,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 11;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -554,7 +554,7 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 11;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -630,8 +630,8 @@ public final class SetPlayerBornDataReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032SetPlayerBornDataReq.proto\"<\n\024SetPlaye" +
-      "rBornDataReq\022\021\n\tnick_name\030\004 \001(\t\022\021\n\tavata" +
-      "r_id\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "rBornDataReq\022\021\n\tnick_name\030\014 \001(\t\022\021\n\tavata" +
+      "r_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

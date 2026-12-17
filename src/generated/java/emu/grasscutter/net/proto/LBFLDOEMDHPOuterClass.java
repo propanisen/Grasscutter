@@ -31,19 +31,19 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 cost_time = 6;</code>
+     * <code>uint32 cost_time = 11;</code>
      * @return The costTime.
      */
     int getCostTime();
 
     /**
-     * <code>bool is_finished = 13;</code>
+     * <code>bool is_finished = 15;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
@@ -90,10 +90,10 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.class, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 9;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 6;
+    public static final int COST_TIME_FIELD_NUMBER = 11;
     private int costTime_ = 0;
     /**
-     * <code>uint32 cost_time = 6;</code>
+     * <code>uint32 cost_time = 11;</code>
      * @return The costTime.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
       return costTime_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 13;
+    public static final int IS_FINISHED_FIELD_NUMBER = 15;
     private boolean isFinished_ = false;
     /**
-     * <code>bool is_finished = 13;</code>
+     * <code>bool is_finished = 15;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (costTime_ != 0) {
-        output.writeUInt32(6, costTime_);
+        output.writeUInt32(11, costTime_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(9, levelId_);
+        output.writeUInt32(12, levelId_);
       }
       if (isFinished_ != false) {
-        output.writeBool(13, isFinished_);
+        output.writeBool(15, isFinished_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (costTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, costTime_);
+          .computeUInt32Size(11, costTime_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, levelId_);
+          .computeUInt32Size(12, levelId_);
       }
       if (isFinished_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isFinished_);
+          .computeBoolSize(15, isFinished_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 88: {
                 costTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 72: {
+              } // case 88
+              case 96: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 104: {
+              } // case 96
+              case 120: {
                 isFinished_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 12;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -499,7 +499,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 6;</code>
+       * <code>uint32 cost_time = 11;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 6;</code>
+       * <code>uint32 cost_time = 11;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 cost_time = 6;</code>
+       * <code>uint32 cost_time = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
@@ -531,7 +531,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 13;</code>
+       * <code>bool is_finished = 15;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 13;</code>
+       * <code>bool is_finished = 15;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finished = 13;</code>
+       * <code>bool is_finished = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -627,8 +627,8 @@ public final class LBFLDOEMDHPOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021LBFLDOEMDHP.proto\"G\n\013LBFLDOEMDHP\022\020\n\010le" +
-      "vel_id\030\t \001(\r\022\021\n\tcost_time\030\006 \001(\r\022\023\n\013is_fi" +
-      "nished\030\r \001(\010B\033\n\031emu.grasscutter.net.prot" +
+      "vel_id\030\014 \001(\r\022\021\n\tcost_time\030\013 \001(\r\022\023\n\013is_fi" +
+      "nished\030\017 \001(\010B\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

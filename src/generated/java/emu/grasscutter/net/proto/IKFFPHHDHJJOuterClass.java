@@ -31,48 +31,48 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ> 
         getLevelInfoListList();
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ getLevelInfoList(int index);
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 PAFKENILOMD = 1;</code>
+     * <code>repeated uint32 PAFKENILOMD = 20001;</code>
      * @return A list containing the pAFKENILOMD.
      */
     java.util.List<java.lang.Integer> getPAFKENILOMDList();
     /**
-     * <code>repeated uint32 PAFKENILOMD = 1;</code>
+     * <code>repeated uint32 PAFKENILOMD = 20001;</code>
      * @return The count of pAFKENILOMD.
      */
     int getPAFKENILOMDCount();
     /**
-     * <code>repeated uint32 PAFKENILOMD = 1;</code>
+     * <code>repeated uint32 PAFKENILOMD = 20001;</code>
      * @param index The index of the element to return.
      * @return The pAFKENILOMD at the given index.
      */
     int getPAFKENILOMD(int index);
 
     /**
-     * <code>uint32 difficulty = 13;</code>
+     * <code>uint32 difficulty = 20002;</code>
      * @return The difficulty.
      */
     int getDifficulty();
@@ -121,18 +121,18 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IKFFPHHDHJJOuterClass.IKFFPHHDHJJ.class, emu.grasscutter.net.proto.IKFFPHHDHJJOuterClass.IKFFPHHDHJJ.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 14;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ> levelInfoList_;
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJOrBuilder> 
@@ -140,21 +140,21 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_;
     }
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+     * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJOrBuilder getLevelInfoListOrBuilder(
@@ -162,12 +162,12 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_.get(index);
     }
 
-    public static final int PAFKENILOMD_FIELD_NUMBER = 1;
+    public static final int PAFKENILOMD_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList pAFKENILOMD_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 PAFKENILOMD = 1;</code>
+     * <code>repeated uint32 PAFKENILOMD = 20001;</code>
      * @return A list containing the pAFKENILOMD.
      */
     @java.lang.Override
@@ -176,14 +176,14 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
       return pAFKENILOMD_;
     }
     /**
-     * <code>repeated uint32 PAFKENILOMD = 1;</code>
+     * <code>repeated uint32 PAFKENILOMD = 20001;</code>
      * @return The count of pAFKENILOMD.
      */
     public int getPAFKENILOMDCount() {
       return pAFKENILOMD_.size();
     }
     /**
-     * <code>repeated uint32 PAFKENILOMD = 1;</code>
+     * <code>repeated uint32 PAFKENILOMD = 20001;</code>
      * @param index The index of the element to return.
      * @return The pAFKENILOMD at the given index.
      */
@@ -192,10 +192,10 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int pAFKENILOMDMemoizedSerializedSize = -1;
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 13;
+    public static final int DIFFICULTY_FIELD_NUMBER = 20002;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 13;</code>
+     * <code>uint32 difficulty = 20002;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -218,23 +218,32 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < levelInfoList_.size(); i++) {
+        output.writeMessage(20000, levelInfoList_.get(i));
+      }
       if (getPAFKENILOMDList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(pAFKENILOMDMemoizedSerializedSize);
       }
       for (int i = 0; i < pAFKENILOMD_.size(); i++) {
         output.writeUInt32NoTag(pAFKENILOMD_.getInt(i));
       }
       if (difficulty_ != 0) {
-        output.writeUInt32(13, difficulty_);
-      }
-      for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(14, levelInfoList_.get(i));
+        output.writeUInt32(20002, difficulty_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = levelInfoList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(levelInfoList_.get(i));
+            }
+            size += 3 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < pAFKENILOMD_.size(); i++) {
@@ -243,7 +252,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getPAFKENILOMDList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -251,17 +260,8 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, difficulty_);
+          .computeUInt32Size(20002, difficulty_);
       }
-
-          {
-            final int count = levelInfoList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(levelInfoList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -584,28 +584,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                int v = input.readUInt32();
-                ensurePAFKENILOMDIsMutable();
-                pAFKENILOMD_.addInt(v);
-                break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensurePAFKENILOMDIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  pAFKENILOMD_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 104: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 104
-              case 114: {
+              case 160002: {
                 emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ m =
                     input.readMessage(
                         emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.parser(),
@@ -617,7 +596,28 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensurePAFKENILOMDIsMutable();
+                pAFKENILOMD_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensurePAFKENILOMDIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  pAFKENILOMD_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -648,7 +648,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -658,7 +658,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -668,7 +668,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -678,7 +678,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ value) {
@@ -693,7 +693,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder builderForValue) {
@@ -707,7 +707,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ value) {
         if (levelInfoListBuilder_ == null) {
@@ -721,7 +721,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ value) {
@@ -736,7 +736,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder builderForValue) {
@@ -750,7 +750,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder builderForValue) {
@@ -764,7 +764,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ> values) {
@@ -779,7 +779,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -792,7 +792,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -805,14 +805,14 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -822,7 +822,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -833,14 +833,14 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder addLevelInfoListBuilder(
           int index) {
@@ -848,7 +848,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .IEDPGJDEMAJ level_info_list = 14;</code>
+       * <code>repeated .IEDPGJDEMAJ level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IEDPGJDEMAJOuterClass.IEDPGJDEMAJ.Builder> 
            getLevelInfoListBuilderList() {
@@ -877,7 +877,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 PAFKENILOMD = 1;</code>
+       * <code>repeated uint32 PAFKENILOMD = 20001;</code>
        * @return A list containing the pAFKENILOMD.
        */
       public java.util.List<java.lang.Integer>
@@ -886,14 +886,14 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return pAFKENILOMD_;
       }
       /**
-       * <code>repeated uint32 PAFKENILOMD = 1;</code>
+       * <code>repeated uint32 PAFKENILOMD = 20001;</code>
        * @return The count of pAFKENILOMD.
        */
       public int getPAFKENILOMDCount() {
         return pAFKENILOMD_.size();
       }
       /**
-       * <code>repeated uint32 PAFKENILOMD = 1;</code>
+       * <code>repeated uint32 PAFKENILOMD = 20001;</code>
        * @param index The index of the element to return.
        * @return The pAFKENILOMD at the given index.
        */
@@ -901,7 +901,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return pAFKENILOMD_.getInt(index);
       }
       /**
-       * <code>repeated uint32 PAFKENILOMD = 1;</code>
+       * <code>repeated uint32 PAFKENILOMD = 20001;</code>
        * @param index The index to set the value at.
        * @param value The pAFKENILOMD to set.
        * @return This builder for chaining.
@@ -916,7 +916,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 PAFKENILOMD = 1;</code>
+       * <code>repeated uint32 PAFKENILOMD = 20001;</code>
        * @param value The pAFKENILOMD to add.
        * @return This builder for chaining.
        */
@@ -929,7 +929,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 PAFKENILOMD = 1;</code>
+       * <code>repeated uint32 PAFKENILOMD = 20001;</code>
        * @param values The pAFKENILOMD to add.
        * @return This builder for chaining.
        */
@@ -943,7 +943,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 PAFKENILOMD = 1;</code>
+       * <code>repeated uint32 PAFKENILOMD = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPAFKENILOMD() {
@@ -955,7 +955,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 20002;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -963,7 +963,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 20002;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
@@ -975,7 +975,7 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
@@ -1050,11 +1050,11 @@ public final class IKFFPHHDHJJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021IKFFPHHDHJJ.proto\032\021IEDPGJDEMAJ.proto\"]" +
-      "\n\013IKFFPHHDHJJ\022%\n\017level_info_list\030\016 \003(\0132\014" +
-      ".IEDPGJDEMAJ\022\023\n\013PAFKENILOMD\030\001 \003(\r\022\022\n\ndif" +
-      "ficulty\030\r \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\021IKFFPHHDHJJ.proto\032\021IEDPGJDEMAJ.proto\"c" +
+      "\n\013IKFFPHHDHJJ\022\'\n\017level_info_list\030\240\234\001 \003(\013" +
+      "2\014.IEDPGJDEMAJ\022\025\n\013PAFKENILOMD\030\241\234\001 \003(\r\022\024\n" +
+      "\ndifficulty\030\242\234\001 \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

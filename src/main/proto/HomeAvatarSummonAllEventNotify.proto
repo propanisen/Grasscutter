@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "HomeAvatarSummonEventInfo.proto";
 
 message HomeAvatarSummonAllEventNotify {
-  repeated HomeAvatarSummonEventInfo summon_event_list = 9;
+  repeated HomeAvatarSummonEventInfo summon_event_list = 2;
 }

@@ -31,17 +31,17 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 avatar_id_list = 8;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return A list containing the avatarIdList.
      */
     java.util.List<java.lang.Integer> getAvatarIdListList();
     /**
-     * <code>repeated uint32 avatar_id_list = 8;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return The count of avatarIdList.
      */
     int getAvatarIdListCount();
     /**
-     * <code>repeated uint32 avatar_id_list = 8;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarIdList at the given index.
      */
@@ -90,12 +90,12 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.ONKDGOGEBIKOuterClass.ONKDGOGEBIK.class, emu.grasscutter.net.proto.ONKDGOGEBIKOuterClass.ONKDGOGEBIK.Builder.class);
     }
 
-    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 8;
+    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList avatarIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 avatar_id_list = 8;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return A list containing the avatarIdList.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
       return avatarIdList_;
     }
     /**
-     * <code>repeated uint32 avatar_id_list = 8;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return The count of avatarIdList.
      */
     public int getAvatarIdListCount() {
       return avatarIdList_.size();
     }
     /**
-     * <code>repeated uint32 avatar_id_list = 8;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarIdList at the given index.
      */
@@ -136,7 +136,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       if (getAvatarIdListList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(avatarIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarIdList_.size(); i++) {
@@ -419,13 +419,13 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 56: {
                 int v = input.readUInt32();
                 ensureAvatarIdListIsMutable();
                 avatarIdList_.addInt(v);
                 break;
-              } // case 64
-              case 66: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarIdListIsMutable();
@@ -434,7 +434,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 66
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +460,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 8;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @return A list containing the avatarIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +469,14 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
         return avatarIdList_;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 8;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @return The count of avatarIdList.
        */
       public int getAvatarIdListCount() {
         return avatarIdList_.size();
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 8;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param index The index of the element to return.
        * @return The avatarIdList at the given index.
        */
@@ -484,7 +484,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
         return avatarIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 8;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The avatarIdList to set.
        * @return This builder for chaining.
@@ -499,7 +499,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 8;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param value The avatarIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 8;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param values The avatarIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 8;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarIdList() {
@@ -602,7 +602,7 @@ public final class ONKDGOGEBIKOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021ONKDGOGEBIK.proto\"%\n\013ONKDGOGEBIK\022\026\n\016av" +
-      "atar_id_list\030\010 \003(\rB\033\n\031emu.grasscutter.ne" +
+      "atar_id_list\030\007 \003(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

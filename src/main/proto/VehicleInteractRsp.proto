@@ -8,13 +8,13 @@ import "VehicleInteractType.proto";
 import "VehicleMember.proto";
 
 message VehicleInteractRsp {
-  Vector _vehicle_pos = 2;
-  VehicleMember member = 3;
-  Vector _vehicle_rot = 5;
-  VehicleInteractType interact_type = 13;
-  int32 retcode = 11;
-  uint32 _vehicle_type = 15;
+  Vector _vehicle_pos = 9;
+  VehicleMember member = 6;
+  Vector _vehicle_rot = 2;
+  VehicleInteractType interact_type = 1;
+  int32 retcode = 3;
+  uint32 _vehicle_type = 4;
   uint32 gadget_id = 7;
-  VehicleInteractReason interact_reason = 1;
-  uint32 entity_id = 9;
+  VehicleInteractReason interact_reason = 10;
+  uint32 entity_id = 11;
 }

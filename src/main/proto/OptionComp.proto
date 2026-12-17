@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "ICCPPEPMDEJ.proto";
 
 message OptionComp {
-  repeated ICCPPEPMDEJ option_list = 1;
+  repeated ICCPPEPMDEJ option_list = 2;
 }

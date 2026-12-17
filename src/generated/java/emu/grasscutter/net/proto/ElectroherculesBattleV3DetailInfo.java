@@ -31,41 +31,41 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP> 
         getLevelInfoListList();
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP getLevelInfoList(int index);
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHPOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHPOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 open_stage_list = 2;</code>
+     * <code>repeated uint32 open_stage_list = 3;</code>
      * @return A list containing the openStageList.
      */
     java.util.List<java.lang.Integer> getOpenStageListList();
     /**
-     * <code>repeated uint32 open_stage_list = 2;</code>
+     * <code>repeated uint32 open_stage_list = 3;</code>
      * @return The count of openStageList.
      */
     int getOpenStageListCount();
     /**
-     * <code>repeated uint32 open_stage_list = 2;</code>
+     * <code>repeated uint32 open_stage_list = 3;</code>
      * @param index The index of the element to return.
      * @return The openStageList at the given index.
      */
@@ -115,18 +115,18 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
               emu.grasscutter.net.proto.ElectroherculesBattleV3DetailInfo._ElectroherculesBattleV3DetailInfo.class, emu.grasscutter.net.proto.ElectroherculesBattleV3DetailInfo._ElectroherculesBattleV3DetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 9;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP> levelInfoList_;
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHPOrBuilder> 
@@ -134,21 +134,21 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
       return levelInfoList_;
     }
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+     * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHPOrBuilder getLevelInfoListOrBuilder(
@@ -156,12 +156,12 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
       return levelInfoList_.get(index);
     }
 
-    public static final int OPEN_STAGE_LIST_FIELD_NUMBER = 2;
+    public static final int OPEN_STAGE_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList openStageList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 open_stage_list = 2;</code>
+     * <code>repeated uint32 open_stage_list = 3;</code>
      * @return A list containing the openStageList.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
       return openStageList_;
     }
     /**
-     * <code>repeated uint32 open_stage_list = 2;</code>
+     * <code>repeated uint32 open_stage_list = 3;</code>
      * @return The count of openStageList.
      */
     public int getOpenStageListCount() {
       return openStageList_.size();
     }
     /**
-     * <code>repeated uint32 open_stage_list = 2;</code>
+     * <code>repeated uint32 open_stage_list = 3;</code>
      * @param index The index of the element to return.
      * @return The openStageList at the given index.
      */
@@ -202,14 +202,14 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
                         throws java.io.IOException {
       getSerializedSize();
       if (getOpenStageListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(openStageListMemoizedSerializedSize);
       }
       for (int i = 0; i < openStageList_.size(); i++) {
         output.writeUInt32NoTag(openStageList_.getInt(i));
       }
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(9, levelInfoList_.get(i));
+        output.writeMessage(8, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -549,13 +549,13 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
                 int v = input.readUInt32();
                 ensureOpenStageListIsMutable();
                 openStageList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureOpenStageListIsMutable();
@@ -564,8 +564,8 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 74: {
+              } // case 26
+              case 66: {
                 emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.parser(),
@@ -577,7 +577,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -608,7 +608,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
           emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHPOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -628,7 +628,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -638,7 +638,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP value) {
@@ -653,7 +653,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder builderForValue) {
@@ -667,7 +667,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP value) {
         if (levelInfoListBuilder_ == null) {
@@ -681,7 +681,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP value) {
@@ -696,7 +696,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder builderForValue) {
@@ -710,7 +710,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder builderForValue) {
@@ -724,7 +724,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP> values) {
@@ -739,7 +739,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -752,7 +752,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -765,14 +765,14 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHPOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -782,7 +782,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHPOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -793,14 +793,14 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.getDefaultInstance());
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder addLevelInfoListBuilder(
           int index) {
@@ -808,7 +808,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
             index, emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.getDefaultInstance());
       }
       /**
-       * <code>repeated .LBFLDOEMDHP level_info_list = 9;</code>
+       * <code>repeated .LBFLDOEMDHP level_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LBFLDOEMDHPOuterClass.LBFLDOEMDHP.Builder> 
            getLevelInfoListBuilderList() {
@@ -837,7 +837,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 2;</code>
+       * <code>repeated uint32 open_stage_list = 3;</code>
        * @return A list containing the openStageList.
        */
       public java.util.List<java.lang.Integer>
@@ -846,14 +846,14 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return openStageList_;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 2;</code>
+       * <code>repeated uint32 open_stage_list = 3;</code>
        * @return The count of openStageList.
        */
       public int getOpenStageListCount() {
         return openStageList_.size();
       }
       /**
-       * <code>repeated uint32 open_stage_list = 2;</code>
+       * <code>repeated uint32 open_stage_list = 3;</code>
        * @param index The index of the element to return.
        * @return The openStageList at the given index.
        */
@@ -861,7 +861,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return openStageList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 open_stage_list = 2;</code>
+       * <code>repeated uint32 open_stage_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The openStageList to set.
        * @return This builder for chaining.
@@ -876,7 +876,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 2;</code>
+       * <code>repeated uint32 open_stage_list = 3;</code>
        * @param value The openStageList to add.
        * @return This builder for chaining.
        */
@@ -889,7 +889,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 2;</code>
+       * <code>repeated uint32 open_stage_list = 3;</code>
        * @param values The openStageList to add.
        * @return This builder for chaining.
        */
@@ -903,7 +903,7 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 open_stage_list = 2;</code>
+       * <code>repeated uint32 open_stage_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenStageList() {
@@ -980,8 +980,8 @@ public final class ElectroherculesBattleV3DetailInfo extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n(_ElectroherculesBattleV3DetailInfo.pro" +
       "to\032\021LBFLDOEMDHP.proto\"d\n\"_Electrohercule" +
-      "sBattleV3DetailInfo\022%\n\017level_info_list\030\t" +
-      " \003(\0132\014.LBFLDOEMDHP\022\027\n\017open_stage_list\030\002 " +
+      "sBattleV3DetailInfo\022%\n\017level_info_list\030\010" +
+      " \003(\0132\014.LBFLDOEMDHP\022\027\n\017open_stage_list\030\003 " +
       "\003(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

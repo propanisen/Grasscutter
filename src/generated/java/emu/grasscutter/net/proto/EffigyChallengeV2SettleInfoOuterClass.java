@@ -61,7 +61,7 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
     boolean getCIKPIBCMPMB();
 
     /**
-     * <code>uint32 challenge_mode_difficulty = 20005;</code>
+     * <code>uint32 challenge_mode_difficulty = 4;</code>
      * @return The challengeModeDifficulty.
      */
     int getChallengeModeDifficulty();
@@ -163,10 +163,10 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       return cIKPIBCMPMB_;
     }
 
-    public static final int CHALLENGE_MODE_DIFFICULTY_FIELD_NUMBER = 20005;
+    public static final int CHALLENGE_MODE_DIFFICULTY_FIELD_NUMBER = 4;
     private int challengeModeDifficulty_ = 0;
     /**
-     * <code>uint32 challenge_mode_difficulty = 20005;</code>
+     * <code>uint32 challenge_mode_difficulty = 4;</code>
      * @return The challengeModeDifficulty.
      */
     @java.lang.Override
@@ -188,6 +188,9 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (challengeModeDifficulty_ != 0) {
+        output.writeUInt32(4, challengeModeDifficulty_);
+      }
       if (eEKKHPMNEJO_ != 0) {
         output.writeUInt32(20000, eEKKHPMNEJO_);
       }
@@ -203,13 +206,14 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       if (cIKPIBCMPMB_ != false) {
         output.writeBool(20004, cIKPIBCMPMB_);
       }
-      if (challengeModeDifficulty_ != 0) {
-        output.writeUInt32(20005, challengeModeDifficulty_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (challengeModeDifficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, challengeModeDifficulty_);
+      }
       if (eEKKHPMNEJO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20000, eEKKHPMNEJO_);
@@ -229,10 +233,6 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       if (cIKPIBCMPMB_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(20004, cIKPIBCMPMB_);
-      }
-      if (challengeModeDifficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, challengeModeDifficulty_);
       }
       return size;
     }
@@ -539,6 +539,11 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
+              case 32: {
+                challengeModeDifficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 32
               case 160000: {
                 eEKKHPMNEJO_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -564,11 +569,6 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
                 bitField0_ |= 0x00000010;
                 break;
               } // case 160032
-              case 160040: {
-                challengeModeDifficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -748,7 +748,7 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
 
       private int challengeModeDifficulty_ ;
       /**
-       * <code>uint32 challenge_mode_difficulty = 20005;</code>
+       * <code>uint32 challenge_mode_difficulty = 4;</code>
        * @return The challengeModeDifficulty.
        */
       @java.lang.Override
@@ -756,7 +756,7 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
         return challengeModeDifficulty_;
       }
       /**
-       * <code>uint32 challenge_mode_difficulty = 20005;</code>
+       * <code>uint32 challenge_mode_difficulty = 4;</code>
        * @param value The challengeModeDifficulty to set.
        * @return This builder for chaining.
        */
@@ -768,7 +768,7 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 challenge_mode_difficulty = 20005;</code>
+       * <code>uint32 challenge_mode_difficulty = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearChallengeModeDifficulty() {
@@ -843,13 +843,13 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!EffigyChallengeV2SettleInfo.proto\"\265\001\n\033" +
+      "\n!EffigyChallengeV2SettleInfo.proto\"\263\001\n\033" +
       "EffigyChallengeV2SettleInfo\022\025\n\013EEKKHPMNE" +
       "JO\030\240\234\001 \001(\r\022\025\n\013JGOODOMJLLJ\030\241\234\001 \001(\r\022\025\n\013MMB" +
       "MGOKCLJI\030\242\234\001 \001(\r\022\025\n\013DACBILBGHCK\030\243\234\001 \001(\010\022" +
-      "\025\n\013CIKPIBCMPMB\030\244\234\001 \001(\010\022#\n\031challenge_mode" +
-      "_difficulty\030\245\234\001 \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\025\n\013CIKPIBCMPMB\030\244\234\001 \001(\010\022!\n\031challenge_mode" +
+      "_difficulty\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

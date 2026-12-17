@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message BCFOEMEOBNF {
-  repeated uint32 EJEKEJMIJKM = 6;
+  repeated uint32 EJEKEJMIJKM = 20000;
 }

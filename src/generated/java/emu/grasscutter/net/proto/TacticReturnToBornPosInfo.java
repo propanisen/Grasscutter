@@ -31,7 +31,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float PBIFLPFDKCE = 5;</code>
+     * <code>float PBIFLPFDKCE = 20000;</code>
      * @return The pBIFLPFDKCE.
      */
     float getPBIFLPFDKCE();
@@ -43,25 +43,25 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
     int getSpeedLevel();
 
     /**
-     * <code>float IGGBLACBJMO = 4;</code>
+     * <code>float IGGBLACBJMO = 20001;</code>
      * @return The iGGBLACBJMO.
      */
     float getIGGBLACBJMO();
 
     /**
-     * <code>bool FDNGGBDBPKC = 1;</code>
+     * <code>bool FDNGGBDBPKC = 20002;</code>
      * @return The fDNGGBDBPKC.
      */
     boolean getFDNGGBDBPKC();
 
     /**
-     * <code>bool GHCPHBOKLLO = 3;</code>
+     * <code>bool GHCPHBOKLLO = 20003;</code>
      * @return The gHCPHBOKLLO.
      */
     boolean getGHCPHBOKLLO();
 
     /**
-     * <code>bool CLDHGCJEHHF = 6;</code>
+     * <code>bool CLDHGCJEHHF = 20004;</code>
      * @return The cLDHGCJEHHF.
      */
     boolean getCLDHGCJEHHF();
@@ -108,10 +108,10 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.class, emu.grasscutter.net.proto.TacticReturnToBornPosInfo._TacticReturnToBornPosInfo.Builder.class);
     }
 
-    public static final int PBIFLPFDKCE_FIELD_NUMBER = 5;
+    public static final int PBIFLPFDKCE_FIELD_NUMBER = 20000;
     private float pBIFLPFDKCE_ = 0F;
     /**
-     * <code>float PBIFLPFDKCE = 5;</code>
+     * <code>float PBIFLPFDKCE = 20000;</code>
      * @return The pBIFLPFDKCE.
      */
     @java.lang.Override
@@ -130,10 +130,10 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
       return speedLevel_;
     }
 
-    public static final int IGGBLACBJMO_FIELD_NUMBER = 4;
+    public static final int IGGBLACBJMO_FIELD_NUMBER = 20001;
     private float iGGBLACBJMO_ = 0F;
     /**
-     * <code>float IGGBLACBJMO = 4;</code>
+     * <code>float IGGBLACBJMO = 20001;</code>
      * @return The iGGBLACBJMO.
      */
     @java.lang.Override
@@ -141,10 +141,10 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
       return iGGBLACBJMO_;
     }
 
-    public static final int FDNGGBDBPKC_FIELD_NUMBER = 1;
+    public static final int FDNGGBDBPKC_FIELD_NUMBER = 20002;
     private boolean fDNGGBDBPKC_ = false;
     /**
-     * <code>bool FDNGGBDBPKC = 1;</code>
+     * <code>bool FDNGGBDBPKC = 20002;</code>
      * @return The fDNGGBDBPKC.
      */
     @java.lang.Override
@@ -152,10 +152,10 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
       return fDNGGBDBPKC_;
     }
 
-    public static final int GHCPHBOKLLO_FIELD_NUMBER = 3;
+    public static final int GHCPHBOKLLO_FIELD_NUMBER = 20003;
     private boolean gHCPHBOKLLO_ = false;
     /**
-     * <code>bool GHCPHBOKLLO = 3;</code>
+     * <code>bool GHCPHBOKLLO = 20003;</code>
      * @return The gHCPHBOKLLO.
      */
     @java.lang.Override
@@ -163,10 +163,10 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
       return gHCPHBOKLLO_;
     }
 
-    public static final int CLDHGCJEHHF_FIELD_NUMBER = 6;
+    public static final int CLDHGCJEHHF_FIELD_NUMBER = 20004;
     private boolean cLDHGCJEHHF_ = false;
     /**
-     * <code>bool CLDHGCJEHHF = 6;</code>
+     * <code>bool CLDHGCJEHHF = 20004;</code>
      * @return The cLDHGCJEHHF.
      */
     @java.lang.Override
@@ -188,51 +188,51 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fDNGGBDBPKC_ != false) {
-        output.writeBool(1, fDNGGBDBPKC_);
-      }
       if (speedLevel_ != 0) {
         output.writeInt32(2, speedLevel_);
       }
-      if (gHCPHBOKLLO_ != false) {
-        output.writeBool(3, gHCPHBOKLLO_);
+      if (java.lang.Float.floatToRawIntBits(pBIFLPFDKCE_) != 0) {
+        output.writeFloat(20000, pBIFLPFDKCE_);
       }
       if (java.lang.Float.floatToRawIntBits(iGGBLACBJMO_) != 0) {
-        output.writeFloat(4, iGGBLACBJMO_);
+        output.writeFloat(20001, iGGBLACBJMO_);
       }
-      if (java.lang.Float.floatToRawIntBits(pBIFLPFDKCE_) != 0) {
-        output.writeFloat(5, pBIFLPFDKCE_);
+      if (fDNGGBDBPKC_ != false) {
+        output.writeBool(20002, fDNGGBDBPKC_);
+      }
+      if (gHCPHBOKLLO_ != false) {
+        output.writeBool(20003, gHCPHBOKLLO_);
       }
       if (cLDHGCJEHHF_ != false) {
-        output.writeBool(6, cLDHGCJEHHF_);
+        output.writeBool(20004, cLDHGCJEHHF_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fDNGGBDBPKC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, fDNGGBDBPKC_);
-      }
       if (speedLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, speedLevel_);
       }
-      if (gHCPHBOKLLO_ != false) {
+      if (java.lang.Float.floatToRawIntBits(pBIFLPFDKCE_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, gHCPHBOKLLO_);
+          .computeFloatSize(20000, pBIFLPFDKCE_);
       }
       if (java.lang.Float.floatToRawIntBits(iGGBLACBJMO_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(4, iGGBLACBJMO_);
+          .computeFloatSize(20001, iGGBLACBJMO_);
       }
-      if (java.lang.Float.floatToRawIntBits(pBIFLPFDKCE_) != 0) {
+      if (fDNGGBDBPKC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(5, pBIFLPFDKCE_);
+          .computeBoolSize(20002, fDNGGBDBPKC_);
+      }
+      if (gHCPHBOKLLO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, gHCPHBOKLLO_);
       }
       if (cLDHGCJEHHF_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, cLDHGCJEHHF_);
+          .computeBoolSize(20004, cLDHGCJEHHF_);
       }
       return size;
     }
@@ -544,36 +544,36 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 8: {
-                fDNGGBDBPKC_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
               case 16: {
                 speedLevel_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 24: {
-                gHCPHBOKLLO_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 37: {
-                iGGBLACBJMO_ = input.readFloat();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 37
-              case 45: {
+              case 160005: {
                 pBIFLPFDKCE_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 45
-              case 48: {
+              } // case 160005
+              case 160013: {
+                iGGBLACBJMO_ = input.readFloat();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160013
+              case 160016: {
+                fDNGGBDBPKC_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160016
+              case 160024: {
+                gHCPHBOKLLO_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160024
+              case 160032: {
                 cLDHGCJEHHF_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 48
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -593,7 +593,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
 
       private float pBIFLPFDKCE_ ;
       /**
-       * <code>float PBIFLPFDKCE = 5;</code>
+       * <code>float PBIFLPFDKCE = 20000;</code>
        * @return The pBIFLPFDKCE.
        */
       @java.lang.Override
@@ -601,7 +601,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return pBIFLPFDKCE_;
       }
       /**
-       * <code>float PBIFLPFDKCE = 5;</code>
+       * <code>float PBIFLPFDKCE = 20000;</code>
        * @param value The pBIFLPFDKCE to set.
        * @return This builder for chaining.
        */
@@ -613,7 +613,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>float PBIFLPFDKCE = 5;</code>
+       * <code>float PBIFLPFDKCE = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPBIFLPFDKCE() {
@@ -657,7 +657,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
 
       private float iGGBLACBJMO_ ;
       /**
-       * <code>float IGGBLACBJMO = 4;</code>
+       * <code>float IGGBLACBJMO = 20001;</code>
        * @return The iGGBLACBJMO.
        */
       @java.lang.Override
@@ -665,7 +665,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return iGGBLACBJMO_;
       }
       /**
-       * <code>float IGGBLACBJMO = 4;</code>
+       * <code>float IGGBLACBJMO = 20001;</code>
        * @param value The iGGBLACBJMO to set.
        * @return This builder for chaining.
        */
@@ -677,7 +677,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>float IGGBLACBJMO = 4;</code>
+       * <code>float IGGBLACBJMO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIGGBLACBJMO() {
@@ -689,7 +689,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
 
       private boolean fDNGGBDBPKC_ ;
       /**
-       * <code>bool FDNGGBDBPKC = 1;</code>
+       * <code>bool FDNGGBDBPKC = 20002;</code>
        * @return The fDNGGBDBPKC.
        */
       @java.lang.Override
@@ -697,7 +697,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return fDNGGBDBPKC_;
       }
       /**
-       * <code>bool FDNGGBDBPKC = 1;</code>
+       * <code>bool FDNGGBDBPKC = 20002;</code>
        * @param value The fDNGGBDBPKC to set.
        * @return This builder for chaining.
        */
@@ -709,7 +709,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool FDNGGBDBPKC = 1;</code>
+       * <code>bool FDNGGBDBPKC = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearFDNGGBDBPKC() {
@@ -721,7 +721,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
 
       private boolean gHCPHBOKLLO_ ;
       /**
-       * <code>bool GHCPHBOKLLO = 3;</code>
+       * <code>bool GHCPHBOKLLO = 20003;</code>
        * @return The gHCPHBOKLLO.
        */
       @java.lang.Override
@@ -729,7 +729,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return gHCPHBOKLLO_;
       }
       /**
-       * <code>bool GHCPHBOKLLO = 3;</code>
+       * <code>bool GHCPHBOKLLO = 20003;</code>
        * @param value The gHCPHBOKLLO to set.
        * @return This builder for chaining.
        */
@@ -741,7 +741,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool GHCPHBOKLLO = 3;</code>
+       * <code>bool GHCPHBOKLLO = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearGHCPHBOKLLO() {
@@ -753,7 +753,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
 
       private boolean cLDHGCJEHHF_ ;
       /**
-       * <code>bool CLDHGCJEHHF = 6;</code>
+       * <code>bool CLDHGCJEHHF = 20004;</code>
        * @return The cLDHGCJEHHF.
        */
       @java.lang.Override
@@ -761,7 +761,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return cLDHGCJEHHF_;
       }
       /**
-       * <code>bool CLDHGCJEHHF = 6;</code>
+       * <code>bool CLDHGCJEHHF = 20004;</code>
        * @param value The cLDHGCJEHHF to set.
        * @return This builder for chaining.
        */
@@ -773,7 +773,7 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool CLDHGCJEHHF = 6;</code>
+       * <code>bool CLDHGCJEHHF = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearCLDHGCJEHHF() {
@@ -848,12 +848,12 @@ public final class TacticReturnToBornPosInfo extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n _TacticReturnToBornPosInfo.proto\"\232\001\n\032_" +
-      "TacticReturnToBornPosInfo\022\023\n\013PBIFLPFDKCE" +
-      "\030\005 \001(\002\022\023\n\013speed_level\030\002 \001(\005\022\023\n\013IGGBLACBJ" +
-      "MO\030\004 \001(\002\022\023\n\013FDNGGBDBPKC\030\001 \001(\010\022\023\n\013GHCPHBO" +
-      "KLLO\030\003 \001(\010\022\023\n\013CLDHGCJEHHF\030\006 \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n _TacticReturnToBornPosInfo.proto\"\244\001\n\032_" +
+      "TacticReturnToBornPosInfo\022\025\n\013PBIFLPFDKCE" +
+      "\030\240\234\001 \001(\002\022\023\n\013speed_level\030\002 \001(\005\022\025\n\013IGGBLAC" +
+      "BJMO\030\241\234\001 \001(\002\022\025\n\013FDNGGBDBPKC\030\242\234\001 \001(\010\022\025\n\013G" +
+      "HCPHBOKLLO\030\243\234\001 \001(\010\022\025\n\013CLDHGCJEHHF\030\244\234\001 \001(" +
+      "\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

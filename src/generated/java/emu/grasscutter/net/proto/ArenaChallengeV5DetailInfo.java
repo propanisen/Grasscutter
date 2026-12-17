@@ -31,49 +31,49 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK> 
         getLevelListList();
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK getLevelList(int index);
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     int getLevelListCount();
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECKOrBuilder> 
         getLevelListOrBuilderList();
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECKOrBuilder getLevelListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME> 
         getLevelInfoListList();
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME getLevelInfoList(int index);
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGMEOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGMEOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -122,18 +122,18 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.ArenaChallengeV5DetailInfo._ArenaChallengeV5DetailInfo.class, emu.grasscutter.net.proto.ArenaChallengeV5DetailInfo._ArenaChallengeV5DetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_LIST_FIELD_NUMBER = 14;
+    public static final int LEVEL_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK> levelList_;
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK> getLevelListList() {
       return levelList_;
     }
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECKOrBuilder> 
@@ -141,21 +141,21 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
       return levelList_;
     }
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     @java.lang.Override
     public int getLevelListCount() {
       return levelList_.size();
     }
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK getLevelList(int index) {
       return levelList_.get(index);
     }
     /**
-     * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+     * <code>repeated .DPEEOGGEECK level_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECKOrBuilder getLevelListOrBuilder(
@@ -163,18 +163,18 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
       return levelList_.get(index);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 15;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME> levelInfoList_;
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGMEOrBuilder> 
@@ -182,21 +182,21 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+     * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGMEOrBuilder getLevelInfoListOrBuilder(
@@ -219,10 +219,10 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelList_.size(); i++) {
-        output.writeMessage(14, levelList_.get(i));
+        output.writeMessage(11, levelList_.get(i));
       }
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(15, levelInfoList_.get(i));
+        output.writeMessage(12, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -583,7 +583,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 114: {
+              case 90: {
                 emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.parser(),
@@ -595,8 +595,8 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
                   levelListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
-              case 122: {
+              } // case 90
+              case 98: {
                 emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.parser(),
@@ -608,7 +608,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -639,7 +639,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK, emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder, emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECKOrBuilder> levelListBuilder_;
 
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK> getLevelListList() {
         if (levelListBuilder_ == null) {
@@ -649,7 +649,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public int getLevelListCount() {
         if (levelListBuilder_ == null) {
@@ -659,7 +659,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK getLevelList(int index) {
         if (levelListBuilder_ == null) {
@@ -669,7 +669,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder setLevelList(
           int index, emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK value) {
@@ -684,7 +684,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder setLevelList(
           int index, emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder builderForValue) {
@@ -698,7 +698,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder addLevelList(emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK value) {
         if (levelListBuilder_ == null) {
@@ -712,7 +712,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder addLevelList(
           int index, emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK value) {
@@ -727,7 +727,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder addLevelList(
           emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder builderForValue) {
@@ -741,7 +741,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder addLevelList(
           int index, emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder builderForValue) {
@@ -755,7 +755,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder addAllLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK> values) {
@@ -770,7 +770,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
@@ -783,7 +783,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public Builder removeLevelList(int index) {
         if (levelListBuilder_ == null) {
@@ -796,14 +796,14 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder getLevelListBuilder(
           int index) {
         return internalGetLevelListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECKOrBuilder getLevelListOrBuilder(
           int index) {
@@ -813,7 +813,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECKOrBuilder> 
            getLevelListOrBuilderList() {
@@ -824,14 +824,14 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder addLevelListBuilder() {
         return internalGetLevelListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.getDefaultInstance());
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder addLevelListBuilder(
           int index) {
@@ -839,7 +839,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.getDefaultInstance());
       }
       /**
-       * <code>repeated .DPEEOGGEECK level_list = 14;</code>
+       * <code>repeated .DPEEOGGEECK level_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DPEEOGGEECKOuterClass.DPEEOGGEECK.Builder> 
            getLevelListBuilderList() {
@@ -873,7 +873,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGMEOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -883,7 +883,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -893,7 +893,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -903,7 +903,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME value) {
@@ -918,7 +918,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder builderForValue) {
@@ -932,7 +932,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME value) {
         if (levelInfoListBuilder_ == null) {
@@ -946,7 +946,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME value) {
@@ -961,7 +961,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder builderForValue) {
@@ -975,7 +975,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder builderForValue) {
@@ -989,7 +989,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME> values) {
@@ -1004,7 +1004,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -1017,7 +1017,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -1030,14 +1030,14 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGMEOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -1047,7 +1047,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGMEOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -1058,14 +1058,14 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.getDefaultInstance());
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder addLevelInfoListBuilder(
           int index) {
@@ -1073,7 +1073,7 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.getDefaultInstance());
       }
       /**
-       * <code>repeated .MLLGCECGGME level_info_list = 15;</code>
+       * <code>repeated .MLLGCECGGME level_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder> 
            getLevelInfoListBuilderList() {
@@ -1161,8 +1161,8 @@ public final class ArenaChallengeV5DetailInfo extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_ArenaChallengeV5DetailInfo.proto\032\021DPE" +
       "EOGGEECK.proto\032\021MLLGCECGGME.proto\"f\n\033_Ar" +
-      "enaChallengeV5DetailInfo\022 \n\nlevel_list\030\016" +
-      " \003(\0132\014.DPEEOGGEECK\022%\n\017level_info_list\030\017 " +
+      "enaChallengeV5DetailInfo\022 \n\nlevel_list\030\013" +
+      " \003(\0132\014.DPEEOGGEECK\022%\n\017level_info_list\030\014 " +
       "\003(\0132\014.MLLGCECGGMEB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };

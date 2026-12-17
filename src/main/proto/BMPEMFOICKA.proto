@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "GKEDIBFPBOP.proto";
 
 message BMPEMFOICKA {
-  repeated GKEDIBFPBOP param_list = 6;
-  int32 retcode = 10;
+  repeated GKEDIBFPBOP param_list = 9;
+  int32 retcode = 8;
 }

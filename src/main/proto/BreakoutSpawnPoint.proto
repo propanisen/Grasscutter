@@ -11,6 +11,6 @@ message BreakoutSpawnPoint {
   repeated int32 int_param_list = 7;
   uint32 id = 1;
   uint32 brick_suite_id = 2;
-  uint32 MBBPLHFNMPF = 5;
-  uint32 DCFANKBDLIP = 4;
+  uint32 MBBPLHFNMPF = 20000;
+  uint32 DCFANKBDLIP = 20001;
 }

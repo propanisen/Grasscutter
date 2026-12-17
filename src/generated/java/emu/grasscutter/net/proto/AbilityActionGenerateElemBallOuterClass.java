@@ -31,32 +31,32 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 6;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 6;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 6;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>.Vector rot = 11;</code>
+     * <code>.Vector rot = 7;</code>
      * @return Whether the rot field is set.
      */
     boolean hasRot();
     /**
-     * <code>.Vector rot = 11;</code>
+     * <code>.Vector rot = 7;</code>
      * @return The rot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
     /**
-     * <code>.Vector rot = 11;</code>
+     * <code>.Vector rot = 7;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
   }
@@ -103,10 +103,10 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 10;
+    public static final int POS_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 6;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -114,7 +114,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 6;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -122,17 +122,17 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 10;</code>
+     * <code>.Vector pos = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int ROT_FIELD_NUMBER = 11;
+    public static final int ROT_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
     /**
-     * <code>.Vector rot = 11;</code>
+     * <code>.Vector rot = 7;</code>
      * @return Whether the rot field is set.
      */
     @java.lang.Override
@@ -140,7 +140,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector rot = 11;</code>
+     * <code>.Vector rot = 7;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector rot = 11;</code>
+     * <code>.Vector rot = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
@@ -170,10 +170,10 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getPos());
+        output.writeMessage(6, getPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(11, getRot());
+        output.writeMessage(7, getRot());
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,11 +181,11 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getPos());
+          .computeMessageSize(6, getPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getRot());
+          .computeMessageSize(7, getRot());
       }
       return size;
     }
@@ -479,20 +479,20 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 50: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
-              case 90: {
+              } // case 50
+              case 58: {
                 input.readMessage(
                     internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 90
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,14 +514,14 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -532,7 +532,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -546,7 +546,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -560,7 +560,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -581,7 +581,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -594,7 +594,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -602,7 +602,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -613,7 +613,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.Vector pos = 10;</code>
+       * <code>.Vector pos = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -633,14 +633,14 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -651,7 +651,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -665,7 +665,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -700,7 +700,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder clearRot() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -713,7 +713,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
         bitField0_ |= 0x00000002;
@@ -721,7 +721,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -732,7 +732,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.Vector rot = 11;</code>
+       * <code>.Vector rot = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -815,7 +815,7 @@ public final class AbilityActionGenerateElemBallOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#AbilityActionGenerateElemBall.proto\032\014V" +
       "ector.proto\"K\n\035AbilityActionGenerateElem" +
-      "Ball\022\024\n\003pos\030\n \001(\0132\007.Vector\022\024\n\003rot\030\013 \001(\0132" +
+      "Ball\022\024\n\003pos\030\006 \001(\0132\007.Vector\022\024\n\003rot\030\007 \001(\0132" +
       "\007.VectorBD\n\031emu.grasscutter.net.protoB\'A" +
       "bilityActionGenerateElemBallOuterClassb\006" +
       "proto3"

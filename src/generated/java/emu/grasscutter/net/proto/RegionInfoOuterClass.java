@@ -70,12 +70,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
     emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfigOrBuilder getNextResVersionConfigOrBuilder();
 
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
+     * <code>string PNMHGJPJPPF = 20000;</code>
      * @return The pNMHGJPJPPF.
      */
     java.lang.String getPNMHGJPJPPF();
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
+     * <code>string PNMHGJPJPPF = 20000;</code>
      * @return The bytes for pNMHGJPJPPF.
      */
     com.google.protobuf.ByteString
@@ -94,12 +94,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getHandbookUrlBytes();
 
     /**
-     * <code>string GPLMEKCGBIL = 40;</code>
+     * <code>string GPLMEKCGBIL = 20001;</code>
      * @return The gPLMEKCGBIL.
      */
     java.lang.String getGPLMEKCGBIL();
     /**
-     * <code>string GPLMEKCGBIL = 40;</code>
+     * <code>string GPLMEKCGBIL = 20001;</code>
      * @return The bytes for gPLMEKCGBIL.
      */
     com.google.protobuf.ByteString
@@ -205,12 +205,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getClientSilenceDataMd5Bytes();
 
     /**
-     * <code>string KJNKNEHJMDA = 46;</code>
+     * <code>string KJNKNEHJMDA = 20002;</code>
      * @return The kJNKNEHJMDA.
      */
     java.lang.String getKJNKNEHJMDA();
     /**
-     * <code>string KJNKNEHJMDA = 46;</code>
+     * <code>string KJNKNEHJMDA = 20002;</code>
      * @return The bytes for kJNKNEHJMDA.
      */
     com.google.protobuf.ByteString
@@ -265,12 +265,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getUserCenterUrlBytes();
 
     /**
-     * <code>string NKEJHLNPODC = 44;</code>
+     * <code>string NKEJHLNPODC = 20003;</code>
      * @return The nKEJHLNPODC.
      */
     java.lang.String getNKEJHLNPODC();
     /**
-     * <code>string NKEJHLNPODC = 44;</code>
+     * <code>string NKEJHLNPODC = 20003;</code>
      * @return The bytes for nKEJHLNPODC.
      */
     com.google.protobuf.ByteString
@@ -289,12 +289,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getGameBizBytes();
 
     /**
-     * <code>string KNPIODMJIID = 42;</code>
+     * <code>string KNPIODMJIID = 20004;</code>
      * @return The kNPIODMJIID.
      */
     java.lang.String getKNPIODMJIID();
     /**
-     * <code>string KNPIODMJIID = 42;</code>
+     * <code>string KNPIODMJIID = 20004;</code>
      * @return The bytes for kNPIODMJIID.
      */
     com.google.protobuf.ByteString
@@ -313,12 +313,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getClientDataMd5Bytes();
 
     /**
-     * <code>string GEHCCAFMAML = 45;</code>
+     * <code>string GEHCCAFMAML = 20005;</code>
      * @return The gEHCCAFMAML.
      */
     java.lang.String getGEHCCAFMAML();
     /**
-     * <code>string GEHCCAFMAML = 45;</code>
+     * <code>string GEHCCAFMAML = 20005;</code>
      * @return The bytes for gEHCCAFMAML.
      */
     com.google.protobuf.ByteString
@@ -337,24 +337,24 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getFeedbackUrlBytes();
 
     /**
-     * <code>string BHHDFKBGHIL = 41;</code>
+     * <code>string BHHDFKBGHIL = 20006;</code>
      * @return The bHHDFKBGHIL.
      */
     java.lang.String getBHHDFKBGHIL();
     /**
-     * <code>string BHHDFKBGHIL = 41;</code>
+     * <code>string BHHDFKBGHIL = 20006;</code>
      * @return The bytes for bHHDFKBGHIL.
      */
     com.google.protobuf.ByteString
         getBHHDFKBGHILBytes();
 
     /**
-     * <code>string PEPKNNPODEB = 39;</code>
+     * <code>string PEPKNNPODEB = 20007;</code>
      * @return The pEPKNNPODEB.
      */
     java.lang.String getPEPKNNPODEB();
     /**
-     * <code>string PEPKNNPODEB = 39;</code>
+     * <code>string PEPKNNPODEB = 20007;</code>
      * @return The bytes for pEPKNNPODEB.
      */
     com.google.protobuf.ByteString
@@ -367,12 +367,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
     com.google.protobuf.ByteString getSecretKey();
 
     /**
-     * <code>string GEFKKPHEPJE = 43;</code>
+     * <code>string GEFKKPHEPJE = 20008;</code>
      * @return The gEFKKPHEPJE.
      */
     java.lang.String getGEFKKPHEPJE();
     /**
-     * <code>string GEFKKPHEPJE = 43;</code>
+     * <code>string GEFKKPHEPJE = 20008;</code>
      * @return The bytes for gEFKKPHEPJE.
      */
     com.google.protobuf.ByteString
@@ -391,12 +391,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getNextResourceUrlBytes();
 
     /**
-     * <code>string IJJPBBCJFKN = 47;</code>
+     * <code>string IJJPBBCJFKN = 20009;</code>
      * @return The iJJPBBCJFKN.
      */
     java.lang.String getIJJPBBCJFKN();
     /**
-     * <code>string IJJPBBCJFKN = 47;</code>
+     * <code>string IJJPBBCJFKN = 20009;</code>
      * @return The bytes for iJJPBBCJFKN.
      */
     com.google.protobuf.ByteString
@@ -439,12 +439,12 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         getCdkeyUrlBytes();
 
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
+     * <code>string LMIPNFIMJNA = 20010;</code>
      * @return The lMIPNFIMJNA.
      */
     java.lang.String getLMIPNFIMJNA();
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
+     * <code>string LMIPNFIMJNA = 20010;</code>
      * @return The bytes for lMIPNFIMJNA.
      */
     com.google.protobuf.ByteString
@@ -667,11 +667,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       return nextResVersionConfig_ == null ? emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance() : nextResVersionConfig_;
     }
 
-    public static final int PNMHGJPJPPF_FIELD_NUMBER = 37;
+    public static final int PNMHGJPJPPF_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object pNMHGJPJPPF_ = "";
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
+     * <code>string PNMHGJPJPPF = 20000;</code>
      * @return The pNMHGJPJPPF.
      */
     @java.lang.Override
@@ -688,7 +688,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string PNMHGJPJPPF = 37;</code>
+     * <code>string PNMHGJPJPPF = 20000;</code>
      * @return The bytes for pNMHGJPJPPF.
      */
     @java.lang.Override
@@ -745,11 +745,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int GPLMEKCGBIL_FIELD_NUMBER = 40;
+    public static final int GPLMEKCGBIL_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gPLMEKCGBIL_ = "";
     /**
-     * <code>string GPLMEKCGBIL = 40;</code>
+     * <code>string GPLMEKCGBIL = 20001;</code>
      * @return The gPLMEKCGBIL.
      */
     @java.lang.Override
@@ -766,7 +766,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string GPLMEKCGBIL = 40;</code>
+     * <code>string GPLMEKCGBIL = 20001;</code>
      * @return The bytes for gPLMEKCGBIL.
      */
     @java.lang.Override
@@ -1083,11 +1083,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int KJNKNEHJMDA_FIELD_NUMBER = 46;
+    public static final int KJNKNEHJMDA_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private volatile java.lang.Object kJNKNEHJMDA_ = "";
     /**
-     * <code>string KJNKNEHJMDA = 46;</code>
+     * <code>string KJNKNEHJMDA = 20002;</code>
      * @return The kJNKNEHJMDA.
      */
     @java.lang.Override
@@ -1104,7 +1104,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string KJNKNEHJMDA = 46;</code>
+     * <code>string KJNKNEHJMDA = 20002;</code>
      * @return The bytes for kJNKNEHJMDA.
      */
     @java.lang.Override
@@ -1278,11 +1278,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int NKEJHLNPODC_FIELD_NUMBER = 44;
+    public static final int NKEJHLNPODC_FIELD_NUMBER = 20003;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nKEJHLNPODC_ = "";
     /**
-     * <code>string NKEJHLNPODC = 44;</code>
+     * <code>string NKEJHLNPODC = 20003;</code>
      * @return The nKEJHLNPODC.
      */
     @java.lang.Override
@@ -1299,7 +1299,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string NKEJHLNPODC = 44;</code>
+     * <code>string NKEJHLNPODC = 20003;</code>
      * @return The bytes for nKEJHLNPODC.
      */
     @java.lang.Override
@@ -1356,11 +1356,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int KNPIODMJIID_FIELD_NUMBER = 42;
+    public static final int KNPIODMJIID_FIELD_NUMBER = 20004;
     @SuppressWarnings("serial")
     private volatile java.lang.Object kNPIODMJIID_ = "";
     /**
-     * <code>string KNPIODMJIID = 42;</code>
+     * <code>string KNPIODMJIID = 20004;</code>
      * @return The kNPIODMJIID.
      */
     @java.lang.Override
@@ -1377,7 +1377,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string KNPIODMJIID = 42;</code>
+     * <code>string KNPIODMJIID = 20004;</code>
      * @return The bytes for kNPIODMJIID.
      */
     @java.lang.Override
@@ -1434,11 +1434,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int GEHCCAFMAML_FIELD_NUMBER = 45;
+    public static final int GEHCCAFMAML_FIELD_NUMBER = 20005;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gEHCCAFMAML_ = "";
     /**
-     * <code>string GEHCCAFMAML = 45;</code>
+     * <code>string GEHCCAFMAML = 20005;</code>
      * @return The gEHCCAFMAML.
      */
     @java.lang.Override
@@ -1455,7 +1455,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string GEHCCAFMAML = 45;</code>
+     * <code>string GEHCCAFMAML = 20005;</code>
      * @return The bytes for gEHCCAFMAML.
      */
     @java.lang.Override
@@ -1512,11 +1512,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int BHHDFKBGHIL_FIELD_NUMBER = 41;
+    public static final int BHHDFKBGHIL_FIELD_NUMBER = 20006;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bHHDFKBGHIL_ = "";
     /**
-     * <code>string BHHDFKBGHIL = 41;</code>
+     * <code>string BHHDFKBGHIL = 20006;</code>
      * @return The bHHDFKBGHIL.
      */
     @java.lang.Override
@@ -1533,7 +1533,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string BHHDFKBGHIL = 41;</code>
+     * <code>string BHHDFKBGHIL = 20006;</code>
      * @return The bytes for bHHDFKBGHIL.
      */
     @java.lang.Override
@@ -1551,11 +1551,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int PEPKNNPODEB_FIELD_NUMBER = 39;
+    public static final int PEPKNNPODEB_FIELD_NUMBER = 20007;
     @SuppressWarnings("serial")
     private volatile java.lang.Object pEPKNNPODEB_ = "";
     /**
-     * <code>string PEPKNNPODEB = 39;</code>
+     * <code>string PEPKNNPODEB = 20007;</code>
      * @return The pEPKNNPODEB.
      */
     @java.lang.Override
@@ -1572,7 +1572,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string PEPKNNPODEB = 39;</code>
+     * <code>string PEPKNNPODEB = 20007;</code>
      * @return The bytes for pEPKNNPODEB.
      */
     @java.lang.Override
@@ -1601,11 +1601,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       return secretKey_;
     }
 
-    public static final int GEFKKPHEPJE_FIELD_NUMBER = 43;
+    public static final int GEFKKPHEPJE_FIELD_NUMBER = 20008;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gEFKKPHEPJE_ = "";
     /**
-     * <code>string GEFKKPHEPJE = 43;</code>
+     * <code>string GEFKKPHEPJE = 20008;</code>
      * @return The gEFKKPHEPJE.
      */
     @java.lang.Override
@@ -1622,7 +1622,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string GEFKKPHEPJE = 43;</code>
+     * <code>string GEFKKPHEPJE = 20008;</code>
      * @return The bytes for gEFKKPHEPJE.
      */
     @java.lang.Override
@@ -1679,11 +1679,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int IJJPBBCJFKN_FIELD_NUMBER = 47;
+    public static final int IJJPBBCJFKN_FIELD_NUMBER = 20009;
     @SuppressWarnings("serial")
     private volatile java.lang.Object iJJPBBCJFKN_ = "";
     /**
-     * <code>string IJJPBBCJFKN = 47;</code>
+     * <code>string IJJPBBCJFKN = 20009;</code>
      * @return The iJJPBBCJFKN.
      */
     @java.lang.Override
@@ -1700,7 +1700,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string IJJPBBCJFKN = 47;</code>
+     * <code>string IJJPBBCJFKN = 20009;</code>
      * @return The bytes for iJJPBBCJFKN.
      */
     @java.lang.Override
@@ -1835,11 +1835,11 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
 
-    public static final int LMIPNFIMJNA_FIELD_NUMBER = 38;
+    public static final int LMIPNFIMJNA_FIELD_NUMBER = 20010;
     @SuppressWarnings("serial")
     private volatile java.lang.Object lMIPNFIMJNA_ = "";
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
+     * <code>string LMIPNFIMJNA = 20010;</code>
      * @return The lMIPNFIMJNA.
      */
     @java.lang.Override
@@ -1856,7 +1856,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string LMIPNFIMJNA = 38;</code>
+     * <code>string LMIPNFIMJNA = 20010;</code>
      * @return The bytes for lMIPNFIMJNA.
      */
     @java.lang.Override
@@ -2059,37 +2059,37 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         com.google.protobuf.GeneratedMessage.writeString(output, 36, gameBiz_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pNMHGJPJPPF_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 37, pNMHGJPJPPF_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lMIPNFIMJNA_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 38, lMIPNFIMJNA_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pEPKNNPODEB_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 39, pEPKNNPODEB_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, pNMHGJPJPPF_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gPLMEKCGBIL_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 40, gPLMEKCGBIL_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bHHDFKBGHIL_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 41, bHHDFKBGHIL_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kNPIODMJIID_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 42, kNPIODMJIID_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEFKKPHEPJE_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 43, gEFKKPHEPJE_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nKEJHLNPODC_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 44, nKEJHLNPODC_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEHCCAFMAML_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 45, gEHCCAFMAML_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20001, gPLMEKCGBIL_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kJNKNEHJMDA_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 46, kJNKNEHJMDA_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20002, kJNKNEHJMDA_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nKEJHLNPODC_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20003, nKEJHLNPODC_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kNPIODMJIID_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20004, kNPIODMJIID_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEHCCAFMAML_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20005, gEHCCAFMAML_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bHHDFKBGHIL_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20006, bHHDFKBGHIL_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pEPKNNPODEB_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20007, pEPKNNPODEB_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEFKKPHEPJE_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20008, gEFKKPHEPJE_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iJJPBBCJFKN_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 47, iJJPBBCJFKN_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20009, iJJPBBCJFKN_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lMIPNFIMJNA_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20010, lMIPNFIMJNA_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2190,41 +2190,41 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.GeneratedMessage.computeStringSize(36, gameBiz_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pNMHGJPJPPF_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(37, pNMHGJPJPPF_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, pNMHGJPJPPF_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lMIPNFIMJNA_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(38, lMIPNFIMJNA_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gPLMEKCGBIL_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20001, gPLMEKCGBIL_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pEPKNNPODEB_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(39, pEPKNNPODEB_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kJNKNEHJMDA_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, kJNKNEHJMDA_);
       }
       return size;
     }
     private int computeSerializedSize_1() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gPLMEKCGBIL_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(40, gPLMEKCGBIL_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bHHDFKBGHIL_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(41, bHHDFKBGHIL_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nKEJHLNPODC_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20003, nKEJHLNPODC_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kNPIODMJIID_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(42, kNPIODMJIID_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEFKKPHEPJE_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(43, gEFKKPHEPJE_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nKEJHLNPODC_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(44, nKEJHLNPODC_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20004, kNPIODMJIID_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEHCCAFMAML_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(45, gEHCCAFMAML_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20005, gEHCCAFMAML_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kJNKNEHJMDA_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(46, kJNKNEHJMDA_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bHHDFKBGHIL_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20006, bHHDFKBGHIL_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pEPKNNPODEB_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20007, pEPKNNPODEB_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gEFKKPHEPJE_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20008, gEFKKPHEPJE_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iJJPBBCJFKN_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(47, iJJPBBCJFKN_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20009, iJJPBBCJFKN_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lMIPNFIMJNA_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20010, lMIPNFIMJNA_);
       }
       return size;
     }
@@ -3159,61 +3159,61 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00100000;
                 break;
               } // case 290
-              case 298: {
+              case 160002: {
                 pNMHGJPJPPF_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 298
-              case 306: {
-                lMIPNFIMJNA_ = input.readStringRequireUtf8();
-                bitField1_ |= 0x00000004;
-                break;
-              } // case 306
-              case 314: {
-                pEPKNNPODEB_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x04000000;
-                break;
-              } // case 314
-              case 322: {
+              } // case 160002
+              case 160010: {
                 gPLMEKCGBIL_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 322
-              case 330: {
-                bHHDFKBGHIL_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x02000000;
-                break;
-              } // case 330
-              case 338: {
-                kNPIODMJIID_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00200000;
-                break;
-              } // case 338
-              case 346: {
-                gEFKKPHEPJE_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x10000000;
-                break;
-              } // case 346
-              case 354: {
-                nKEJHLNPODC_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00080000;
-                break;
-              } // case 354
-              case 362: {
-                gEHCCAFMAML_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00800000;
-                break;
-              } // case 362
-              case 370: {
+              } // case 160010
+              case 160018: {
                 kJNKNEHJMDA_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 370
-              case 378: {
+              } // case 160018
+              case 160026: {
+                nKEJHLNPODC_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 160026
+              case 160034: {
+                kNPIODMJIID_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 160034
+              case 160042: {
+                gEHCCAFMAML_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 160042
+              case 160050: {
+                bHHDFKBGHIL_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 160050
+              case 160058: {
+                pEPKNNPODEB_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x04000000;
+                break;
+              } // case 160058
+              case 160066: {
+                gEFKKPHEPJE_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x10000000;
+                break;
+              } // case 160066
+              case 160074: {
                 iJJPBBCJFKN_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x40000000;
                 break;
-              } // case 378
+              } // case 160074
+              case 160082: {
+                lMIPNFIMJNA_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 160082
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3497,7 +3497,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object pNMHGJPJPPF_ = "";
       /**
-       * <code>string PNMHGJPJPPF = 37;</code>
+       * <code>string PNMHGJPJPPF = 20000;</code>
        * @return The pNMHGJPJPPF.
        */
       public java.lang.String getPNMHGJPJPPF() {
@@ -3513,7 +3513,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string PNMHGJPJPPF = 37;</code>
+       * <code>string PNMHGJPJPPF = 20000;</code>
        * @return The bytes for pNMHGJPJPPF.
        */
       public com.google.protobuf.ByteString
@@ -3530,7 +3530,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string PNMHGJPJPPF = 37;</code>
+       * <code>string PNMHGJPJPPF = 20000;</code>
        * @param value The pNMHGJPJPPF to set.
        * @return This builder for chaining.
        */
@@ -3543,7 +3543,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string PNMHGJPJPPF = 37;</code>
+       * <code>string PNMHGJPJPPF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPNMHGJPJPPF() {
@@ -3553,7 +3553,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string PNMHGJPJPPF = 37;</code>
+       * <code>string PNMHGJPJPPF = 20000;</code>
        * @param value The bytes for pNMHGJPJPPF to set.
        * @return This builder for chaining.
        */
@@ -3641,7 +3641,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object gPLMEKCGBIL_ = "";
       /**
-       * <code>string GPLMEKCGBIL = 40;</code>
+       * <code>string GPLMEKCGBIL = 20001;</code>
        * @return The gPLMEKCGBIL.
        */
       public java.lang.String getGPLMEKCGBIL() {
@@ -3657,7 +3657,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string GPLMEKCGBIL = 40;</code>
+       * <code>string GPLMEKCGBIL = 20001;</code>
        * @return The bytes for gPLMEKCGBIL.
        */
       public com.google.protobuf.ByteString
@@ -3674,7 +3674,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string GPLMEKCGBIL = 40;</code>
+       * <code>string GPLMEKCGBIL = 20001;</code>
        * @param value The gPLMEKCGBIL to set.
        * @return This builder for chaining.
        */
@@ -3687,7 +3687,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string GPLMEKCGBIL = 40;</code>
+       * <code>string GPLMEKCGBIL = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearGPLMEKCGBIL() {
@@ -3697,7 +3697,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string GPLMEKCGBIL = 40;</code>
+       * <code>string GPLMEKCGBIL = 20001;</code>
        * @param value The bytes for gPLMEKCGBIL to set.
        * @return This builder for chaining.
        */
@@ -4336,7 +4336,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object kJNKNEHJMDA_ = "";
       /**
-       * <code>string KJNKNEHJMDA = 46;</code>
+       * <code>string KJNKNEHJMDA = 20002;</code>
        * @return The kJNKNEHJMDA.
        */
       public java.lang.String getKJNKNEHJMDA() {
@@ -4352,7 +4352,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string KJNKNEHJMDA = 46;</code>
+       * <code>string KJNKNEHJMDA = 20002;</code>
        * @return The bytes for kJNKNEHJMDA.
        */
       public com.google.protobuf.ByteString
@@ -4369,7 +4369,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string KJNKNEHJMDA = 46;</code>
+       * <code>string KJNKNEHJMDA = 20002;</code>
        * @param value The kJNKNEHJMDA to set.
        * @return This builder for chaining.
        */
@@ -4382,7 +4382,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string KJNKNEHJMDA = 46;</code>
+       * <code>string KJNKNEHJMDA = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearKJNKNEHJMDA() {
@@ -4392,7 +4392,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string KJNKNEHJMDA = 46;</code>
+       * <code>string KJNKNEHJMDA = 20002;</code>
        * @param value The bytes for kJNKNEHJMDA to set.
        * @return This builder for chaining.
        */
@@ -4696,7 +4696,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object nKEJHLNPODC_ = "";
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
+       * <code>string NKEJHLNPODC = 20003;</code>
        * @return The nKEJHLNPODC.
        */
       public java.lang.String getNKEJHLNPODC() {
@@ -4712,7 +4712,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
+       * <code>string NKEJHLNPODC = 20003;</code>
        * @return The bytes for nKEJHLNPODC.
        */
       public com.google.protobuf.ByteString
@@ -4729,7 +4729,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
+       * <code>string NKEJHLNPODC = 20003;</code>
        * @param value The nKEJHLNPODC to set.
        * @return This builder for chaining.
        */
@@ -4742,7 +4742,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
+       * <code>string NKEJHLNPODC = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearNKEJHLNPODC() {
@@ -4752,7 +4752,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string NKEJHLNPODC = 44;</code>
+       * <code>string NKEJHLNPODC = 20003;</code>
        * @param value The bytes for nKEJHLNPODC to set.
        * @return This builder for chaining.
        */
@@ -4840,7 +4840,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object kNPIODMJIID_ = "";
       /**
-       * <code>string KNPIODMJIID = 42;</code>
+       * <code>string KNPIODMJIID = 20004;</code>
        * @return The kNPIODMJIID.
        */
       public java.lang.String getKNPIODMJIID() {
@@ -4856,7 +4856,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string KNPIODMJIID = 42;</code>
+       * <code>string KNPIODMJIID = 20004;</code>
        * @return The bytes for kNPIODMJIID.
        */
       public com.google.protobuf.ByteString
@@ -4873,7 +4873,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string KNPIODMJIID = 42;</code>
+       * <code>string KNPIODMJIID = 20004;</code>
        * @param value The kNPIODMJIID to set.
        * @return This builder for chaining.
        */
@@ -4886,7 +4886,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string KNPIODMJIID = 42;</code>
+       * <code>string KNPIODMJIID = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearKNPIODMJIID() {
@@ -4896,7 +4896,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string KNPIODMJIID = 42;</code>
+       * <code>string KNPIODMJIID = 20004;</code>
        * @param value The bytes for kNPIODMJIID to set.
        * @return This builder for chaining.
        */
@@ -4984,7 +4984,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object gEHCCAFMAML_ = "";
       /**
-       * <code>string GEHCCAFMAML = 45;</code>
+       * <code>string GEHCCAFMAML = 20005;</code>
        * @return The gEHCCAFMAML.
        */
       public java.lang.String getGEHCCAFMAML() {
@@ -5000,7 +5000,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string GEHCCAFMAML = 45;</code>
+       * <code>string GEHCCAFMAML = 20005;</code>
        * @return The bytes for gEHCCAFMAML.
        */
       public com.google.protobuf.ByteString
@@ -5017,7 +5017,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string GEHCCAFMAML = 45;</code>
+       * <code>string GEHCCAFMAML = 20005;</code>
        * @param value The gEHCCAFMAML to set.
        * @return This builder for chaining.
        */
@@ -5030,7 +5030,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string GEHCCAFMAML = 45;</code>
+       * <code>string GEHCCAFMAML = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearGEHCCAFMAML() {
@@ -5040,7 +5040,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string GEHCCAFMAML = 45;</code>
+       * <code>string GEHCCAFMAML = 20005;</code>
        * @param value The bytes for gEHCCAFMAML to set.
        * @return This builder for chaining.
        */
@@ -5128,7 +5128,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object bHHDFKBGHIL_ = "";
       /**
-       * <code>string BHHDFKBGHIL = 41;</code>
+       * <code>string BHHDFKBGHIL = 20006;</code>
        * @return The bHHDFKBGHIL.
        */
       public java.lang.String getBHHDFKBGHIL() {
@@ -5144,7 +5144,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string BHHDFKBGHIL = 41;</code>
+       * <code>string BHHDFKBGHIL = 20006;</code>
        * @return The bytes for bHHDFKBGHIL.
        */
       public com.google.protobuf.ByteString
@@ -5161,7 +5161,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string BHHDFKBGHIL = 41;</code>
+       * <code>string BHHDFKBGHIL = 20006;</code>
        * @param value The bHHDFKBGHIL to set.
        * @return This builder for chaining.
        */
@@ -5174,7 +5174,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string BHHDFKBGHIL = 41;</code>
+       * <code>string BHHDFKBGHIL = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearBHHDFKBGHIL() {
@@ -5184,7 +5184,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string BHHDFKBGHIL = 41;</code>
+       * <code>string BHHDFKBGHIL = 20006;</code>
        * @param value The bytes for bHHDFKBGHIL to set.
        * @return This builder for chaining.
        */
@@ -5200,7 +5200,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object pEPKNNPODEB_ = "";
       /**
-       * <code>string PEPKNNPODEB = 39;</code>
+       * <code>string PEPKNNPODEB = 20007;</code>
        * @return The pEPKNNPODEB.
        */
       public java.lang.String getPEPKNNPODEB() {
@@ -5216,7 +5216,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string PEPKNNPODEB = 39;</code>
+       * <code>string PEPKNNPODEB = 20007;</code>
        * @return The bytes for pEPKNNPODEB.
        */
       public com.google.protobuf.ByteString
@@ -5233,7 +5233,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string PEPKNNPODEB = 39;</code>
+       * <code>string PEPKNNPODEB = 20007;</code>
        * @param value The pEPKNNPODEB to set.
        * @return This builder for chaining.
        */
@@ -5246,7 +5246,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string PEPKNNPODEB = 39;</code>
+       * <code>string PEPKNNPODEB = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearPEPKNNPODEB() {
@@ -5256,7 +5256,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string PEPKNNPODEB = 39;</code>
+       * <code>string PEPKNNPODEB = 20007;</code>
        * @param value The bytes for pEPKNNPODEB to set.
        * @return This builder for chaining.
        */
@@ -5304,7 +5304,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object gEFKKPHEPJE_ = "";
       /**
-       * <code>string GEFKKPHEPJE = 43;</code>
+       * <code>string GEFKKPHEPJE = 20008;</code>
        * @return The gEFKKPHEPJE.
        */
       public java.lang.String getGEFKKPHEPJE() {
@@ -5320,7 +5320,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string GEFKKPHEPJE = 43;</code>
+       * <code>string GEFKKPHEPJE = 20008;</code>
        * @return The bytes for gEFKKPHEPJE.
        */
       public com.google.protobuf.ByteString
@@ -5337,7 +5337,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string GEFKKPHEPJE = 43;</code>
+       * <code>string GEFKKPHEPJE = 20008;</code>
        * @param value The gEFKKPHEPJE to set.
        * @return This builder for chaining.
        */
@@ -5350,7 +5350,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string GEFKKPHEPJE = 43;</code>
+       * <code>string GEFKKPHEPJE = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearGEFKKPHEPJE() {
@@ -5360,7 +5360,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string GEFKKPHEPJE = 43;</code>
+       * <code>string GEFKKPHEPJE = 20008;</code>
        * @param value The bytes for gEFKKPHEPJE to set.
        * @return This builder for chaining.
        */
@@ -5448,7 +5448,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object iJJPBBCJFKN_ = "";
       /**
-       * <code>string IJJPBBCJFKN = 47;</code>
+       * <code>string IJJPBBCJFKN = 20009;</code>
        * @return The iJJPBBCJFKN.
        */
       public java.lang.String getIJJPBBCJFKN() {
@@ -5464,7 +5464,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string IJJPBBCJFKN = 47;</code>
+       * <code>string IJJPBBCJFKN = 20009;</code>
        * @return The bytes for iJJPBBCJFKN.
        */
       public com.google.protobuf.ByteString
@@ -5481,7 +5481,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string IJJPBBCJFKN = 47;</code>
+       * <code>string IJJPBBCJFKN = 20009;</code>
        * @param value The iJJPBBCJFKN to set.
        * @return This builder for chaining.
        */
@@ -5494,7 +5494,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string IJJPBBCJFKN = 47;</code>
+       * <code>string IJJPBBCJFKN = 20009;</code>
        * @return This builder for chaining.
        */
       public Builder clearIJJPBBCJFKN() {
@@ -5504,7 +5504,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string IJJPBBCJFKN = 47;</code>
+       * <code>string IJJPBBCJFKN = 20009;</code>
        * @param value The bytes for iJJPBBCJFKN to set.
        * @return This builder for chaining.
        */
@@ -5736,7 +5736,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private java.lang.Object lMIPNFIMJNA_ = "";
       /**
-       * <code>string LMIPNFIMJNA = 38;</code>
+       * <code>string LMIPNFIMJNA = 20010;</code>
        * @return The lMIPNFIMJNA.
        */
       public java.lang.String getLMIPNFIMJNA() {
@@ -5752,7 +5752,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string LMIPNFIMJNA = 38;</code>
+       * <code>string LMIPNFIMJNA = 20010;</code>
        * @return The bytes for lMIPNFIMJNA.
        */
       public com.google.protobuf.ByteString
@@ -5769,7 +5769,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>string LMIPNFIMJNA = 38;</code>
+       * <code>string LMIPNFIMJNA = 20010;</code>
        * @param value The lMIPNFIMJNA to set.
        * @return This builder for chaining.
        */
@@ -5782,7 +5782,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string LMIPNFIMJNA = 38;</code>
+       * <code>string LMIPNFIMJNA = 20010;</code>
        * @return This builder for chaining.
        */
       public Builder clearLMIPNFIMJNA() {
@@ -5792,7 +5792,7 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>string LMIPNFIMJNA = 38;</code>
+       * <code>string LMIPNFIMJNA = 20010;</code>
        * @param value The bytes for lMIPNFIMJNA to set.
        * @return This builder for chaining.
        */
@@ -6072,34 +6072,34 @@ public final class RegionInfoOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020RegionInfo.proto\032\026ResVersionConfig.pro" +
-      "to\"\226\010\n\nRegionInfo\022\030\n\020resource_url_bak\030\014 " +
+      "to\"\254\010\n\nRegionInfo\022\030\n\020resource_url_bak\030\014 " +
       "\001(\t\022\025\n\rgateserver_ip\030\001 \001(\t\0222\n\027next_res_v" +
-      "ersion_config\030# \001(\0132\021.ResVersionConfig\022\023" +
-      "\n\013PNMHGJPJPPF\030% \001(\t\022\024\n\014handbook_url\030\020 \001(" +
-      "\t\022\023\n\013GPLMEKCGBIL\030( \001(\t\022%\n\035client_silence" +
-      "_version_suffix\030\033 \001(\t\022-\n\022res_version_con" +
-      "fig\030\026 \001(\0132\021.ResVersionConfig\022\035\n\025client_v" +
-      "ersion_suffix\030\032 \001(\t\022\021\n\tarea_type\030\007 \001(\t\022\030" +
-      "\n\020pay_callback_url\030\003 \001(\t\022\020\n\010data_url\030\t \001" +
-      "(\t\022\024\n\014bulletin_url\030\013 \001(\t\022\037\n\027client_silen" +
-      "ce_data_md5\030\024 \001(\t\022\023\n\013KJNKNEHJMDA\030. \001(\t\022\024" +
-      "\n\014data_url_bak\030\r \001(\t\022\032\n\022privacy_policy_u" +
-      "rl\030! \001(\t\022\036\n\026official_community_url\030\030 \001(\t" +
-      "\022\027\n\017user_center_url\030\036 \001(\t\022\023\n\013NKEJHLNPODC" +
-      "\030, \001(\t\022\020\n\010game_biz\030$ \001(\t\022\023\n\013KNPIODMJIID\030" +
-      "* \001(\t\022\027\n\017client_data_md5\030\023 \001(\t\022\023\n\013GEHCCA" +
-      "FMAML\030- \001(\t\022\024\n\014feedback_url\030\n \001(\t\022\023\n\013BHH" +
-      "DFKBGHIL\030) \001(\t\022\023\n\013PEPKNNPODEB\030\' \001(\t\022\022\n\ns" +
-      "ecret_key\030\027 \001(\014\022\023\n\013GEFKKPHEPJE\030+ \001(\t\022\031\n\021" +
-      "next_resource_url\030\" \001(\t\022\023\n\013IJJPBBCJFKN\030/" +
-      " \001(\t\022\024\n\014resource_url\030\010 \001(\t\022\030\n\020account_bi" +
-      "nd_url\030\037 \001(\t\022\021\n\tcdkey_url\030  \001(\t\022\023\n\013LMIPN" +
-      "FIMJNA\030& \001(\t\022\036\n\026gateserver_domain_name\030\035" +
-      " \001(\t\022#\n\033client_silence_data_version\030\022 \001(" +
-      "\r\022\027\n\017gateserver_port\030\002 \001(\r\022\"\n\032use_gatese" +
-      "rver_domain_name\030\034 \001(\010\022\033\n\023client_data_ve" +
-      "rsion\030\016 \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "ersion_config\030# \001(\0132\021.ResVersionConfig\022\025" +
+      "\n\013PNMHGJPJPPF\030\240\234\001 \001(\t\022\024\n\014handbook_url\030\020 " +
+      "\001(\t\022\025\n\013GPLMEKCGBIL\030\241\234\001 \001(\t\022%\n\035client_sil" +
+      "ence_version_suffix\030\033 \001(\t\022-\n\022res_version" +
+      "_config\030\026 \001(\0132\021.ResVersionConfig\022\035\n\025clie" +
+      "nt_version_suffix\030\032 \001(\t\022\021\n\tarea_type\030\007 \001" +
+      "(\t\022\030\n\020pay_callback_url\030\003 \001(\t\022\020\n\010data_url" +
+      "\030\t \001(\t\022\024\n\014bulletin_url\030\013 \001(\t\022\037\n\027client_s" +
+      "ilence_data_md5\030\024 \001(\t\022\025\n\013KJNKNEHJMDA\030\242\234\001" +
+      " \001(\t\022\024\n\014data_url_bak\030\r \001(\t\022\032\n\022privacy_po" +
+      "licy_url\030! \001(\t\022\036\n\026official_community_url" +
+      "\030\030 \001(\t\022\027\n\017user_center_url\030\036 \001(\t\022\025\n\013NKEJH" +
+      "LNPODC\030\243\234\001 \001(\t\022\020\n\010game_biz\030$ \001(\t\022\025\n\013KNPI" +
+      "ODMJIID\030\244\234\001 \001(\t\022\027\n\017client_data_md5\030\023 \001(\t" +
+      "\022\025\n\013GEHCCAFMAML\030\245\234\001 \001(\t\022\024\n\014feedback_url\030" +
+      "\n \001(\t\022\025\n\013BHHDFKBGHIL\030\246\234\001 \001(\t\022\025\n\013PEPKNNPO" +
+      "DEB\030\247\234\001 \001(\t\022\022\n\nsecret_key\030\027 \001(\014\022\025\n\013GEFKK" +
+      "PHEPJE\030\250\234\001 \001(\t\022\031\n\021next_resource_url\030\" \001(" +
+      "\t\022\025\n\013IJJPBBCJFKN\030\251\234\001 \001(\t\022\024\n\014resource_url" +
+      "\030\010 \001(\t\022\030\n\020account_bind_url\030\037 \001(\t\022\021\n\tcdke" +
+      "y_url\030  \001(\t\022\025\n\013LMIPNFIMJNA\030\252\234\001 \001(\t\022\036\n\026ga" +
+      "teserver_domain_name\030\035 \001(\t\022#\n\033client_sil" +
+      "ence_data_version\030\022 \001(\r\022\027\n\017gateserver_po" +
+      "rt\030\002 \001(\r\022\"\n\032use_gateserver_domain_name\030\034" +
+      " \001(\010\022\033\n\023client_data_version\030\016 \001(\rB\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

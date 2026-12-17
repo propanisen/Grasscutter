@@ -6,7 +6,7 @@ import "ForwardType.proto";
 import "Vector.proto";
 
 message EvtAvatarExitFocusNotify {
-  Vector finish_forward = 4;
+  Vector finish_forward = 1;
   ForwardType forward_type = 14;
-  uint32 entity_id = 8;
+  uint32 entity_id = 7;
 }

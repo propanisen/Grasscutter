@@ -31,19 +31,19 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 forge_count = 1;</code>
+     * <code>uint32 forge_count = 14;</code>
      * @return The forgeCount.
      */
     int getForgeCount();
 
     /**
-     * <code>uint32 forge_id = 5;</code>
+     * <code>uint32 forge_id = 15;</code>
      * @return The forgeId.
      */
     int getForgeId();
 
     /**
-     * <code>uint32 avatar_id = 7;</code>
+     * <code>uint32 avatar_id = 6;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -90,10 +90,10 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.ForgeStartReqOuterClass.ForgeStartReq.class, emu.grasscutter.net.proto.ForgeStartReqOuterClass.ForgeStartReq.Builder.class);
     }
 
-    public static final int FORGE_COUNT_FIELD_NUMBER = 1;
+    public static final int FORGE_COUNT_FIELD_NUMBER = 14;
     private int forgeCount_ = 0;
     /**
-     * <code>uint32 forge_count = 1;</code>
+     * <code>uint32 forge_count = 14;</code>
      * @return The forgeCount.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
       return forgeCount_;
     }
 
-    public static final int FORGE_ID_FIELD_NUMBER = 5;
+    public static final int FORGE_ID_FIELD_NUMBER = 15;
     private int forgeId_ = 0;
     /**
-     * <code>uint32 forge_id = 5;</code>
+     * <code>uint32 forge_id = 15;</code>
      * @return The forgeId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
       return forgeId_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 7;
+    public static final int AVATAR_ID_FIELD_NUMBER = 6;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 7;</code>
+     * <code>uint32 avatar_id = 6;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (avatarId_ != 0) {
+        output.writeUInt32(6, avatarId_);
+      }
       if (forgeCount_ != 0) {
-        output.writeUInt32(1, forgeCount_);
+        output.writeUInt32(14, forgeCount_);
       }
       if (forgeId_ != 0) {
-        output.writeUInt32(5, forgeId_);
-      }
-      if (avatarId_ != 0) {
-        output.writeUInt32(7, avatarId_);
+        output.writeUInt32(15, forgeId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (avatarId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, avatarId_);
+      }
       if (forgeCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, forgeCount_);
+          .computeUInt32Size(14, forgeCount_);
       }
       if (forgeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, forgeId_);
-      }
-      if (avatarId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, avatarId_);
+          .computeUInt32Size(15, forgeId_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 8: {
-                forgeCount_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 40: {
-                forgeId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 56: {
+              case 48: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 56
+              } // case 48
+              case 112: {
+                forgeCount_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 112
+              case 120: {
+                forgeId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
 
       private int forgeCount_ ;
       /**
-       * <code>uint32 forge_count = 1;</code>
+       * <code>uint32 forge_count = 14;</code>
        * @return The forgeCount.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
         return forgeCount_;
       }
       /**
-       * <code>uint32 forge_count = 1;</code>
+       * <code>uint32 forge_count = 14;</code>
        * @param value The forgeCount to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 forge_count = 1;</code>
+       * <code>uint32 forge_count = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearForgeCount() {
@@ -498,7 +498,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
 
       private int forgeId_ ;
       /**
-       * <code>uint32 forge_id = 5;</code>
+       * <code>uint32 forge_id = 15;</code>
        * @return The forgeId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
         return forgeId_;
       }
       /**
-       * <code>uint32 forge_id = 5;</code>
+       * <code>uint32 forge_id = 15;</code>
        * @param value The forgeId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 forge_id = 5;</code>
+       * <code>uint32 forge_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearForgeId() {
@@ -530,7 +530,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 7;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 7;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 7;</code>
+       * <code>uint32 avatar_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -626,8 +626,8 @@ public final class ForgeStartReqOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023ForgeStartReq.proto\"I\n\rForgeStartReq\022\023" +
-      "\n\013forge_count\030\001 \001(\r\022\020\n\010forge_id\030\005 \001(\r\022\021\n" +
-      "\tavatar_id\030\007 \001(\rB\033\n\031emu.grasscutter.net." +
+      "\n\013forge_count\030\016 \001(\r\022\020\n\010forge_id\030\017 \001(\r\022\021\n" +
+      "\tavatar_id\030\006 \001(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

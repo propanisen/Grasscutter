@@ -31,25 +31,25 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string BCHNKBKIBGB = 502;</code>
+     * <code>string BCHNKBKIBGB = 20000;</code>
      * @return The bCHNKBKIBGB.
      */
     java.lang.String getBCHNKBKIBGB();
     /**
-     * <code>string BCHNKBKIBGB = 502;</code>
+     * <code>string BCHNKBKIBGB = 20000;</code>
      * @return The bytes for bCHNKBKIBGB.
      */
     com.google.protobuf.ByteString
         getBCHNKBKIBGBBytes();
 
     /**
-     * <code>int32 KLCHKFNGFLI = 501;</code>
+     * <code>int32 KLCHKFNGFLI = 20001;</code>
      * @return The kLCHKFNGFLI.
      */
     int getKLCHKFNGFLI();
 
     /**
-     * <code>int32 GFBEHOBEAPN = 503;</code>
+     * <code>int32 GFBEHOBEAPN = 20002;</code>
      * @return The gFBEHOBEAPN.
      */
     int getGFBEHOBEAPN();
@@ -97,11 +97,11 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.ELCEHBGKMMJOuterClass.ELCEHBGKMMJ.class, emu.grasscutter.net.proto.ELCEHBGKMMJOuterClass.ELCEHBGKMMJ.Builder.class);
     }
 
-    public static final int BCHNKBKIBGB_FIELD_NUMBER = 502;
+    public static final int BCHNKBKIBGB_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object bCHNKBKIBGB_ = "";
     /**
-     * <code>string BCHNKBKIBGB = 502;</code>
+     * <code>string BCHNKBKIBGB = 20000;</code>
      * @return The bCHNKBKIBGB.
      */
     @java.lang.Override
@@ -118,7 +118,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string BCHNKBKIBGB = 502;</code>
+     * <code>string BCHNKBKIBGB = 20000;</code>
      * @return The bytes for bCHNKBKIBGB.
      */
     @java.lang.Override
@@ -136,10 +136,10 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int KLCHKFNGFLI_FIELD_NUMBER = 501;
+    public static final int KLCHKFNGFLI_FIELD_NUMBER = 20001;
     private int kLCHKFNGFLI_ = 0;
     /**
-     * <code>int32 KLCHKFNGFLI = 501;</code>
+     * <code>int32 KLCHKFNGFLI = 20001;</code>
      * @return The kLCHKFNGFLI.
      */
     @java.lang.Override
@@ -147,10 +147,10 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
       return kLCHKFNGFLI_;
     }
 
-    public static final int GFBEHOBEAPN_FIELD_NUMBER = 503;
+    public static final int GFBEHOBEAPN_FIELD_NUMBER = 20002;
     private int gFBEHOBEAPN_ = 0;
     /**
-     * <code>int32 GFBEHOBEAPN = 503;</code>
+     * <code>int32 GFBEHOBEAPN = 20002;</code>
      * @return The gFBEHOBEAPN.
      */
     @java.lang.Override
@@ -172,29 +172,29 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (kLCHKFNGFLI_ != 0) {
-        output.writeInt32(501, kLCHKFNGFLI_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bCHNKBKIBGB_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 502, bCHNKBKIBGB_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, bCHNKBKIBGB_);
+      }
+      if (kLCHKFNGFLI_ != 0) {
+        output.writeInt32(20001, kLCHKFNGFLI_);
       }
       if (gFBEHOBEAPN_ != 0) {
-        output.writeInt32(503, gFBEHOBEAPN_);
+        output.writeInt32(20002, gFBEHOBEAPN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bCHNKBKIBGB_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, bCHNKBKIBGB_);
+      }
       if (kLCHKFNGFLI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(501, kLCHKFNGFLI_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bCHNKBKIBGB_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(502, bCHNKBKIBGB_);
+          .computeInt32Size(20001, kLCHKFNGFLI_);
       }
       if (gFBEHOBEAPN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(503, gFBEHOBEAPN_);
+          .computeInt32Size(20002, gFBEHOBEAPN_);
       }
       return size;
     }
@@ -468,21 +468,21 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 4008: {
-                kLCHKFNGFLI_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 4008
-              case 4018: {
+              case 160002: {
                 bCHNKBKIBGB_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 4018
-              case 4024: {
+              } // case 160002
+              case 160008: {
+                kLCHKFNGFLI_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 gFBEHOBEAPN_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 4024
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -502,7 +502,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object bCHNKBKIBGB_ = "";
       /**
-       * <code>string BCHNKBKIBGB = 502;</code>
+       * <code>string BCHNKBKIBGB = 20000;</code>
        * @return The bCHNKBKIBGB.
        */
       public java.lang.String getBCHNKBKIBGB() {
@@ -518,7 +518,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string BCHNKBKIBGB = 502;</code>
+       * <code>string BCHNKBKIBGB = 20000;</code>
        * @return The bytes for bCHNKBKIBGB.
        */
       public com.google.protobuf.ByteString
@@ -535,7 +535,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string BCHNKBKIBGB = 502;</code>
+       * <code>string BCHNKBKIBGB = 20000;</code>
        * @param value The bCHNKBKIBGB to set.
        * @return This builder for chaining.
        */
@@ -548,7 +548,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string BCHNKBKIBGB = 502;</code>
+       * <code>string BCHNKBKIBGB = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBCHNKBKIBGB() {
@@ -558,7 +558,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string BCHNKBKIBGB = 502;</code>
+       * <code>string BCHNKBKIBGB = 20000;</code>
        * @param value The bytes for bCHNKBKIBGB to set.
        * @return This builder for chaining.
        */
@@ -574,7 +574,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kLCHKFNGFLI_ ;
       /**
-       * <code>int32 KLCHKFNGFLI = 501;</code>
+       * <code>int32 KLCHKFNGFLI = 20001;</code>
        * @return The kLCHKFNGFLI.
        */
       @java.lang.Override
@@ -582,7 +582,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         return kLCHKFNGFLI_;
       }
       /**
-       * <code>int32 KLCHKFNGFLI = 501;</code>
+       * <code>int32 KLCHKFNGFLI = 20001;</code>
        * @param value The kLCHKFNGFLI to set.
        * @return This builder for chaining.
        */
@@ -594,7 +594,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 KLCHKFNGFLI = 501;</code>
+       * <code>int32 KLCHKFNGFLI = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearKLCHKFNGFLI() {
@@ -606,7 +606,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int gFBEHOBEAPN_ ;
       /**
-       * <code>int32 GFBEHOBEAPN = 503;</code>
+       * <code>int32 GFBEHOBEAPN = 20002;</code>
        * @return The gFBEHOBEAPN.
        */
       @java.lang.Override
@@ -614,7 +614,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         return gFBEHOBEAPN_;
       }
       /**
-       * <code>int32 GFBEHOBEAPN = 503;</code>
+       * <code>int32 GFBEHOBEAPN = 20002;</code>
        * @param value The gFBEHOBEAPN to set.
        * @return This builder for chaining.
        */
@@ -626,7 +626,7 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 GFBEHOBEAPN = 503;</code>
+       * <code>int32 GFBEHOBEAPN = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearGFBEHOBEAPN() {
@@ -701,10 +701,10 @@ public final class ELCEHBGKMMJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021ELCEHBGKMMJ.proto\"O\n\013ELCEHBGKMMJ\022\024\n\013BC" +
-      "HNKBKIBGB\030\366\003 \001(\t\022\024\n\013KLCHKFNGFLI\030\365\003 \001(\005\022\024" +
-      "\n\013GFBEHOBEAPN\030\367\003 \001(\005B\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\021ELCEHBGKMMJ.proto\"R\n\013ELCEHBGKMMJ\022\025\n\013BC" +
+      "HNKBKIBGB\030\240\234\001 \001(\t\022\025\n\013KLCHKFNGFLI\030\241\234\001 \001(\005" +
+      "\022\025\n\013GFBEHOBEAPN\030\242\234\001 \001(\005B\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

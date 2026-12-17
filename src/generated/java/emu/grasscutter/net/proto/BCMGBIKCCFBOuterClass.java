@@ -31,7 +31,7 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 config_id = 14;</code>
+     * <code>uint32 config_id = 20000;</code>
      * @return The configId.
      */
     int getConfigId();
@@ -78,10 +78,10 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BCMGBIKCCFBOuterClass.BCMGBIKCCFB.class, emu.grasscutter.net.proto.BCMGBIKCCFBOuterClass.BCMGBIKCCFB.Builder.class);
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 14;
+    public static final int CONFIG_ID_FIELD_NUMBER = 20000;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 14;</code>
+     * <code>uint32 config_id = 20000;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (configId_ != 0) {
-        output.writeUInt32(14, configId_);
+        output.writeUInt32(20000, configId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, configId_);
+          .computeUInt32Size(20000, configId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 112: {
+              case 160000: {
                 configId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 14;</code>
+       * <code>uint32 config_id = 20000;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 14;</code>
+       * <code>uint32 config_id = 20000;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 config_id = 14;</code>
+       * <code>uint32 config_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -481,9 +481,9 @@ public final class BCMGBIKCCFBOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BCMGBIKCCFB.proto\" \n\013BCMGBIKCCFB\022\021\n\tco" +
-      "nfig_id\030\016 \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\021BCMGBIKCCFB.proto\"\"\n\013BCMGBIKCCFB\022\023\n\tco" +
+      "nfig_id\030\240\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

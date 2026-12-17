@@ -31,13 +31,13 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool GEHDFDEEKEL = 7;</code>
+     * <code>bool GEHDFDEEKEL = 20000;</code>
      * @return The gEHDFDEEKEL.
      */
     boolean getGEHDFDEEKEL();
 
     /**
-     * <code>bool DHONHHFBAKP = 9;</code>
+     * <code>bool DHONHHFBAKP = 20001;</code>
      * @return The dHONHHFBAKP.
      */
     boolean getDHONHHFBAKP();
@@ -84,10 +84,10 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo.class, emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo.Builder.class);
     }
 
-    public static final int GEHDFDEEKEL_FIELD_NUMBER = 7;
+    public static final int GEHDFDEEKEL_FIELD_NUMBER = 20000;
     private boolean gEHDFDEEKEL_ = false;
     /**
-     * <code>bool GEHDFDEEKEL = 7;</code>
+     * <code>bool GEHDFDEEKEL = 20000;</code>
      * @return The gEHDFDEEKEL.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       return gEHDFDEEKEL_;
     }
 
-    public static final int DHONHHFBAKP_FIELD_NUMBER = 9;
+    public static final int DHONHHFBAKP_FIELD_NUMBER = 20001;
     private boolean dHONHHFBAKP_ = false;
     /**
-     * <code>bool DHONHHFBAKP = 9;</code>
+     * <code>bool DHONHHFBAKP = 20001;</code>
      * @return The dHONHHFBAKP.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (gEHDFDEEKEL_ != false) {
-        output.writeBool(7, gEHDFDEEKEL_);
+        output.writeBool(20000, gEHDFDEEKEL_);
       }
       if (dHONHHFBAKP_ != false) {
-        output.writeBool(9, dHONHHFBAKP_);
+        output.writeBool(20001, dHONHHFBAKP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (gEHDFDEEKEL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, gEHDFDEEKEL_);
+          .computeBoolSize(20000, gEHDFDEEKEL_);
       }
       if (dHONHHFBAKP_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, dHONHHFBAKP_);
+          .computeBoolSize(20001, dHONHHFBAKP_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 160000: {
                 gEHDFDEEKEL_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 72: {
+              } // case 160000
+              case 160008: {
                 dHONHHFBAKP_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
 
       private boolean gEHDFDEEKEL_ ;
       /**
-       * <code>bool GEHDFDEEKEL = 7;</code>
+       * <code>bool GEHDFDEEKEL = 20000;</code>
        * @return The gEHDFDEEKEL.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
         return gEHDFDEEKEL_;
       }
       /**
-       * <code>bool GEHDFDEEKEL = 7;</code>
+       * <code>bool GEHDFDEEKEL = 20000;</code>
        * @param value The gEHDFDEEKEL to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool GEHDFDEEKEL = 7;</code>
+       * <code>bool GEHDFDEEKEL = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearGEHDFDEEKEL() {
@@ -460,7 +460,7 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
 
       private boolean dHONHHFBAKP_ ;
       /**
-       * <code>bool DHONHHFBAKP = 9;</code>
+       * <code>bool DHONHHFBAKP = 20001;</code>
        * @return The dHONHHFBAKP.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
         return dHONHHFBAKP_;
       }
       /**
-       * <code>bool DHONHHFBAKP = 9;</code>
+       * <code>bool DHONHHFBAKP = 20001;</code>
        * @param value The dHONHHFBAKP to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool DHONHHFBAKP = 9;</code>
+       * <code>bool DHONHHFBAKP = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDHONHHFBAKP() {
@@ -555,10 +555,10 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026_PartyDetailInfo.proto\"<\n\020_PartyDetail" +
-      "Info\022\023\n\013GEHDFDEEKEL\030\007 \001(\010\022\023\n\013DHONHHFBAKP" +
-      "\030\t \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "\n\026_PartyDetailInfo.proto\"@\n\020_PartyDetail" +
+      "Info\022\025\n\013GEHDFDEEKEL\030\240\234\001 \001(\010\022\025\n\013DHONHHFBA" +
+      "KP\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

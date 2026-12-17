@@ -31,7 +31,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 20000;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
@@ -43,13 +43,13 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
     int getLevelId();
 
     /**
-     * <code>uint32 max_score = 10;</code>
+     * <code>uint32 max_score = 20001;</code>
      * @return The maxScore.
      */
     int getMaxScore();
 
     /**
-     * <code>uint32 cost_time = 13;</code>
+     * <code>uint32 cost_time = 20002;</code>
      * @return The costTime.
      */
     int getCostTime();
@@ -96,10 +96,10 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
               emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.class, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder.class);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 5;
+    public static final int IS_OPEN_FIELD_NUMBER = 20000;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 20000;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
       return levelId_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 10;
+    public static final int MAX_SCORE_FIELD_NUMBER = 20001;
     private int maxScore_ = 0;
     /**
-     * <code>uint32 max_score = 10;</code>
+     * <code>uint32 max_score = 20001;</code>
      * @return The maxScore.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
       return maxScore_;
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 13;
+    public static final int COST_TIME_FIELD_NUMBER = 20002;
     private int costTime_ = 0;
     /**
-     * <code>uint32 cost_time = 13;</code>
+     * <code>uint32 cost_time = 20002;</code>
      * @return The costTime.
      */
     @java.lang.Override
@@ -158,13 +158,13 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
         output.writeUInt32(3, levelId_);
       }
       if (isOpen_ != false) {
-        output.writeBool(5, isOpen_);
+        output.writeBool(20000, isOpen_);
       }
       if (maxScore_ != 0) {
-        output.writeUInt32(10, maxScore_);
+        output.writeUInt32(20001, maxScore_);
       }
       if (costTime_ != 0) {
-        output.writeUInt32(13, costTime_);
+        output.writeUInt32(20002, costTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -176,15 +176,15 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isOpen_);
+          .computeBoolSize(20000, isOpen_);
       }
       if (maxScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, maxScore_);
+          .computeUInt32Size(20001, maxScore_);
       }
       if (costTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, costTime_);
+          .computeUInt32Size(20002, costTime_);
       }
       return size;
     }
@@ -473,21 +473,21 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
-              case 40: {
+              case 160000: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 80: {
+              } // case 160000
+              case 160008: {
                 maxScore_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 104: {
+              } // case 160008
+              case 160016: {
                 costTime_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20000;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20000;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -571,7 +571,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
 
       private int maxScore_ ;
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @return The maxScore.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
         return maxScore_;
       }
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @param value The maxScore to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>uint32 max_score = 10;</code>
+       * <code>uint32 max_score = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
@@ -603,7 +603,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
 
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 13;</code>
+       * <code>uint32 cost_time = 20002;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 13;</code>
+       * <code>uint32 cost_time = 20002;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>uint32 cost_time = 13;</code>
+       * <code>uint32 cost_time = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
@@ -698,11 +698,11 @@ public final class EffigyChallengeV4LevelDataInfoOuterClass extends com.google.p
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n$EffigyChallengeV4LevelDataInfo.proto\"i" +
-      "\n\036EffigyChallengeV4LevelDataInfo\022\017\n\007is_o" +
-      "pen\030\005 \001(\010\022\020\n\010level_id\030\003 \001(\r\022\021\n\tmax_score" +
-      "\030\n \001(\r\022\021\n\tcost_time\030\r \001(\rB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n$EffigyChallengeV4LevelDataInfo.proto\"o" +
+      "\n\036EffigyChallengeV4LevelDataInfo\022\021\n\007is_o" +
+      "pen\030\240\234\001 \001(\010\022\020\n\010level_id\030\003 \001(\r\022\023\n\tmax_sco" +
+      "re\030\241\234\001 \001(\r\022\023\n\tcost_time\030\242\234\001 \001(\rB\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

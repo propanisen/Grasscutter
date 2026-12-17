@@ -31,19 +31,19 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 POBNCEDDLGD = 9;</code>
+     * <code>uint32 POBNCEDDLGD = 20000;</code>
      * @return The pOBNCEDDLGD.
      */
     int getPOBNCEDDLGD();
 
     /**
-     * <code>uint32 _goal_id = 12;</code>
+     * <code>uint32 _goal_id = 20001;</code>
      * @return The goalId.
      */
     int getGoalId();
 
     /**
-     * <code>uint32 IILFPOGNOCO = 6;</code>
+     * <code>uint32 IILFPOGNOCO = 20002;</code>
      * @return The iILFPOGNOCO.
      */
     int getIILFPOGNOCO();
@@ -90,10 +90,10 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.JLCGGDBJIJMOuterClass.JLCGGDBJIJM.class, emu.grasscutter.net.proto.JLCGGDBJIJMOuterClass.JLCGGDBJIJM.Builder.class);
     }
 
-    public static final int POBNCEDDLGD_FIELD_NUMBER = 9;
+    public static final int POBNCEDDLGD_FIELD_NUMBER = 20000;
     private int pOBNCEDDLGD_ = 0;
     /**
-     * <code>uint32 POBNCEDDLGD = 9;</code>
+     * <code>uint32 POBNCEDDLGD = 20000;</code>
      * @return The pOBNCEDDLGD.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
       return pOBNCEDDLGD_;
     }
 
-    public static final int _GOAL_ID_FIELD_NUMBER = 12;
+    public static final int _GOAL_ID_FIELD_NUMBER = 20001;
     private int GoalId_ = 0;
     /**
-     * <code>uint32 _goal_id = 12;</code>
+     * <code>uint32 _goal_id = 20001;</code>
      * @return The goalId.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
       return GoalId_;
     }
 
-    public static final int IILFPOGNOCO_FIELD_NUMBER = 6;
+    public static final int IILFPOGNOCO_FIELD_NUMBER = 20002;
     private int iILFPOGNOCO_ = 0;
     /**
-     * <code>uint32 IILFPOGNOCO = 6;</code>
+     * <code>uint32 IILFPOGNOCO = 20002;</code>
      * @return The iILFPOGNOCO.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iILFPOGNOCO_ != 0) {
-        output.writeUInt32(6, iILFPOGNOCO_);
-      }
       if (pOBNCEDDLGD_ != 0) {
-        output.writeUInt32(9, pOBNCEDDLGD_);
+        output.writeUInt32(20000, pOBNCEDDLGD_);
       }
       if (GoalId_ != 0) {
-        output.writeUInt32(12, GoalId_);
+        output.writeUInt32(20001, GoalId_);
+      }
+      if (iILFPOGNOCO_ != 0) {
+        output.writeUInt32(20002, iILFPOGNOCO_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iILFPOGNOCO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, iILFPOGNOCO_);
-      }
       if (pOBNCEDDLGD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, pOBNCEDDLGD_);
+          .computeUInt32Size(20000, pOBNCEDDLGD_);
       }
       if (GoalId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, GoalId_);
+          .computeUInt32Size(20001, GoalId_);
+      }
+      if (iILFPOGNOCO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, iILFPOGNOCO_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
-                iILFPOGNOCO_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 48
-              case 72: {
+              case 160000: {
                 pOBNCEDDLGD_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 96: {
+              } // case 160000
+              case 160008: {
                 GoalId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 160008
+              case 160016: {
+                iILFPOGNOCO_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pOBNCEDDLGD_ ;
       /**
-       * <code>uint32 POBNCEDDLGD = 9;</code>
+       * <code>uint32 POBNCEDDLGD = 20000;</code>
        * @return The pOBNCEDDLGD.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
         return pOBNCEDDLGD_;
       }
       /**
-       * <code>uint32 POBNCEDDLGD = 9;</code>
+       * <code>uint32 POBNCEDDLGD = 20000;</code>
        * @param value The pOBNCEDDLGD to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 POBNCEDDLGD = 9;</code>
+       * <code>uint32 POBNCEDDLGD = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPOBNCEDDLGD() {
@@ -498,7 +498,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int GoalId_ ;
       /**
-       * <code>uint32 _goal_id = 12;</code>
+       * <code>uint32 _goal_id = 20001;</code>
        * @return The goalId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
         return GoalId_;
       }
       /**
-       * <code>uint32 _goal_id = 12;</code>
+       * <code>uint32 _goal_id = 20001;</code>
        * @param value The goalId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _goal_id = 12;</code>
+       * <code>uint32 _goal_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearGoalId() {
@@ -530,7 +530,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iILFPOGNOCO_ ;
       /**
-       * <code>uint32 IILFPOGNOCO = 6;</code>
+       * <code>uint32 IILFPOGNOCO = 20002;</code>
        * @return The iILFPOGNOCO.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
         return iILFPOGNOCO_;
       }
       /**
-       * <code>uint32 IILFPOGNOCO = 6;</code>
+       * <code>uint32 IILFPOGNOCO = 20002;</code>
        * @param value The iILFPOGNOCO to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IILFPOGNOCO = 6;</code>
+       * <code>uint32 IILFPOGNOCO = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIILFPOGNOCO() {
@@ -625,10 +625,10 @@ public final class JLCGGDBJIJMOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021JLCGGDBJIJM.proto\"I\n\013JLCGGDBJIJM\022\023\n\013PO" +
-      "BNCEDDLGD\030\t \001(\r\022\020\n\010_goal_id\030\014 \001(\r\022\023\n\013IIL" +
-      "FPOGNOCO\030\006 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\021JLCGGDBJIJM.proto\"O\n\013JLCGGDBJIJM\022\025\n\013PO" +
+      "BNCEDDLGD\030\240\234\001 \001(\r\022\022\n\010_goal_id\030\241\234\001 \001(\r\022\025\n" +
+      "\013IILFPOGNOCO\030\242\234\001 \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

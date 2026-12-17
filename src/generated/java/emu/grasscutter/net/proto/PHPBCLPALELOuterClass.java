@@ -31,24 +31,24 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+     * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
      * @return A list containing the nHDHPIAOEGE.
      */
     java.util.List<java.lang.Integer> getNHDHPIAOEGEList();
     /**
-     * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+     * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
      * @return The count of nHDHPIAOEGE.
      */
     int getNHDHPIAOEGECount();
     /**
-     * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+     * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
      * @param index The index of the element to return.
      * @return The nHDHPIAOEGE at the given index.
      */
     int getNHDHPIAOEGE(int index);
 
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -66,19 +66,19 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
     int getNMHDKNDDLMC();
 
     /**
-     * <code>uint32 HNFMJGOFMBG = 11;</code>
+     * <code>uint32 HNFMJGOFMBG = 20002;</code>
      * @return The hNFMJGOFMBG.
      */
     int getHNFMJGOFMBG();
 
     /**
-     * <code>bool KIEMHBNNEBF = 12;</code>
+     * <code>bool KIEMHBNNEBF = 20003;</code>
      * @return The kIEMHBNNEBF.
      */
     boolean getKIEMHBNNEBF();
 
     /**
-     * <code>bool is_finish = 5;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
@@ -126,12 +126,12 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.class, emu.grasscutter.net.proto.PHPBCLPALELOuterClass.PHPBCLPALEL.Builder.class);
     }
 
-    public static final int NHDHPIAOEGE_FIELD_NUMBER = 6;
+    public static final int NHDHPIAOEGE_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList nHDHPIAOEGE_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+     * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
      * @return A list containing the nHDHPIAOEGE.
      */
     @java.lang.Override
@@ -140,14 +140,14 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       return nHDHPIAOEGE_;
     }
     /**
-     * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+     * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
      * @return The count of nHDHPIAOEGE.
      */
     public int getNHDHPIAOEGECount() {
       return nHDHPIAOEGE_.size();
     }
     /**
-     * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+     * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
      * @param index The index of the element to return.
      * @return The nHDHPIAOEGE at the given index.
      */
@@ -156,10 +156,10 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int nHDHPIAOEGEMemoizedSerializedSize = -1;
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20001;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -189,10 +189,10 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       return nMHDKNDDLMC_;
     }
 
-    public static final int HNFMJGOFMBG_FIELD_NUMBER = 11;
+    public static final int HNFMJGOFMBG_FIELD_NUMBER = 20002;
     private int hNFMJGOFMBG_ = 0;
     /**
-     * <code>uint32 HNFMJGOFMBG = 11;</code>
+     * <code>uint32 HNFMJGOFMBG = 20002;</code>
      * @return The hNFMJGOFMBG.
      */
     @java.lang.Override
@@ -200,10 +200,10 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       return hNFMJGOFMBG_;
     }
 
-    public static final int KIEMHBNNEBF_FIELD_NUMBER = 12;
+    public static final int KIEMHBNNEBF_FIELD_NUMBER = 20003;
     private boolean kIEMHBNNEBF_ = false;
     /**
-     * <code>bool KIEMHBNNEBF = 12;</code>
+     * <code>bool KIEMHBNNEBF = 20003;</code>
      * @return The kIEMHBNNEBF.
      */
     @java.lang.Override
@@ -211,10 +211,10 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       return kIEMHBNNEBF_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 5;
+    public static final int IS_FINISH_FIELD_NUMBER = 20004;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 5;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -243,24 +243,24 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       if (pDLNMDDFNPC_ != 0) {
         output.writeUInt32(2, pDLNMDDFNPC_);
       }
-      if (isFinish_ != false) {
-        output.writeBool(5, isFinish_);
-      }
       if (getNHDHPIAOEGEList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(nHDHPIAOEGEMemoizedSerializedSize);
       }
       for (int i = 0; i < nHDHPIAOEGE_.size(); i++) {
         output.writeUInt32NoTag(nHDHPIAOEGE_.getInt(i));
       }
       if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
+        output.writeUInt32(20001, levelId_);
       }
       if (hNFMJGOFMBG_ != 0) {
-        output.writeUInt32(11, hNFMJGOFMBG_);
+        output.writeUInt32(20002, hNFMJGOFMBG_);
       }
       if (kIEMHBNNEBF_ != false) {
-        output.writeBool(12, kIEMHBNNEBF_);
+        output.writeBool(20003, kIEMHBNNEBF_);
+      }
+      if (isFinish_ != false) {
+        output.writeBool(20004, isFinish_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -274,10 +274,6 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, pDLNMDDFNPC_);
       }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isFinish_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < nHDHPIAOEGE_.size(); i++) {
@@ -286,7 +282,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getNHDHPIAOEGEList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -294,15 +290,19 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
+          .computeUInt32Size(20001, levelId_);
       }
       if (hNFMJGOFMBG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, hNFMJGOFMBG_);
+          .computeUInt32Size(20002, hNFMJGOFMBG_);
       }
       if (kIEMHBNNEBF_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, kIEMHBNNEBF_);
+          .computeBoolSize(20003, kIEMHBNNEBF_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, isFinish_);
       }
       return size;
     }
@@ -641,18 +641,13 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000004;
                 break;
               } // case 16
-              case 40: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 40
-              case 48: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureNHDHPIAOEGEIsMutable();
                 nHDHPIAOEGE_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureNHDHPIAOEGEIsMutable();
@@ -661,22 +656,27 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
-              case 64: {
+              } // case 160002
+              case 160008: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 88: {
+              } // case 160008
+              case 160016: {
                 hNFMJGOFMBG_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 88
-              case 96: {
+              } // case 160016
+              case 160024: {
                 kIEMHBNNEBF_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 96
+              } // case 160024
+              case 160032: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -702,7 +702,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+       * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
        * @return A list containing the nHDHPIAOEGE.
        */
       public java.util.List<java.lang.Integer>
@@ -711,14 +711,14 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return nHDHPIAOEGE_;
       }
       /**
-       * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+       * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
        * @return The count of nHDHPIAOEGE.
        */
       public int getNHDHPIAOEGECount() {
         return nHDHPIAOEGE_.size();
       }
       /**
-       * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+       * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
        * @param index The index of the element to return.
        * @return The nHDHPIAOEGE at the given index.
        */
@@ -726,7 +726,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return nHDHPIAOEGE_.getInt(index);
       }
       /**
-       * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+       * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
        * @param index The index to set the value at.
        * @param value The nHDHPIAOEGE to set.
        * @return This builder for chaining.
@@ -741,7 +741,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+       * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
        * @param value The nHDHPIAOEGE to add.
        * @return This builder for chaining.
        */
@@ -754,7 +754,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+       * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
        * @param values The nHDHPIAOEGE to add.
        * @return This builder for chaining.
        */
@@ -768,7 +768,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 NHDHPIAOEGE = 6;</code>
+       * <code>repeated uint32 NHDHPIAOEGE = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearNHDHPIAOEGE() {
@@ -780,7 +780,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -788,7 +788,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -800,7 +800,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -876,7 +876,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hNFMJGOFMBG_ ;
       /**
-       * <code>uint32 HNFMJGOFMBG = 11;</code>
+       * <code>uint32 HNFMJGOFMBG = 20002;</code>
        * @return The hNFMJGOFMBG.
        */
       @java.lang.Override
@@ -884,7 +884,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return hNFMJGOFMBG_;
       }
       /**
-       * <code>uint32 HNFMJGOFMBG = 11;</code>
+       * <code>uint32 HNFMJGOFMBG = 20002;</code>
        * @param value The hNFMJGOFMBG to set.
        * @return This builder for chaining.
        */
@@ -896,7 +896,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HNFMJGOFMBG = 11;</code>
+       * <code>uint32 HNFMJGOFMBG = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearHNFMJGOFMBG() {
@@ -908,7 +908,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean kIEMHBNNEBF_ ;
       /**
-       * <code>bool KIEMHBNNEBF = 12;</code>
+       * <code>bool KIEMHBNNEBF = 20003;</code>
        * @return The kIEMHBNNEBF.
        */
       @java.lang.Override
@@ -916,7 +916,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return kIEMHBNNEBF_;
       }
       /**
-       * <code>bool KIEMHBNNEBF = 12;</code>
+       * <code>bool KIEMHBNNEBF = 20003;</code>
        * @param value The kIEMHBNNEBF to set.
        * @return This builder for chaining.
        */
@@ -928,7 +928,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool KIEMHBNNEBF = 12;</code>
+       * <code>bool KIEMHBNNEBF = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearKIEMHBNNEBF() {
@@ -940,7 +940,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 5;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -948,7 +948,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 5;</code>
+       * <code>bool is_finish = 20004;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -960,7 +960,7 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 5;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -1035,12 +1035,12 @@ public final class PHPBCLPALELOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PHPBCLPALEL.proto\"\233\001\n\013PHPBCLPALEL\022\023\n\013N" +
-      "HDHPIAOEGE\030\006 \003(\r\022\020\n\010level_id\030\010 \001(\r\022\023\n\013PD" +
-      "LNMDDFNPC\030\002 \001(\r\022\023\n\013NMHDKNDDLMC\030\001 \001(\r\022\023\n\013" +
-      "HNFMJGOFMBG\030\013 \001(\r\022\023\n\013KIEMHBNNEBF\030\014 \001(\010\022\021" +
-      "\n\tis_finish\030\005 \001(\010B\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\021PHPBCLPALEL.proto\"\245\001\n\013PHPBCLPALEL\022\025\n\013N" +
+      "HDHPIAOEGE\030\240\234\001 \003(\r\022\022\n\010level_id\030\241\234\001 \001(\r\022\023" +
+      "\n\013PDLNMDDFNPC\030\002 \001(\r\022\023\n\013NMHDKNDDLMC\030\001 \001(\r" +
+      "\022\025\n\013HNFMJGOFMBG\030\242\234\001 \001(\r\022\025\n\013KIEMHBNNEBF\030\243" +
+      "\234\001 \001(\010\022\023\n\tis_finish\030\244\234\001 \001(\010B\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

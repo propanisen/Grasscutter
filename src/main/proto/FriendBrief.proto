@@ -35,6 +35,6 @@ message FriendBrief {
   bool is_game_source = 25;
   bool is_mp_mode_available = 10;
   bool is_chat_no_disturb = 15;
-  bool IDMOJMKNNGO = 30;
+  bool IDMOJMKNNGO = 20001;
   FriendEnterHomeOption friend_enter_home_option = 23;
 }

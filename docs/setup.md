@@ -24,8 +24,8 @@ it as a service and updating it. The short version is in the [README](../README.
 | --- | --- |
 | Java | **Java 21** to run, **JDK 21** to build. |
 | MongoDB | Community Server, running before the server starts. |
-| Resources | The 7.2.0 resource pack from [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource), in `resources/` next to the jar. |
-| Game client | The anime game, version 7.2.0 (`GenshinImpact.exe`), with a client patch (see below). |
+| Resources | The resource pack from [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource), in `resources/` next to the jar. |
+| Game client | The anime game, version 7.3.0 (`GenshinImpact.exe`), with a client patch (see below). |
 
 **Client patch:** it points the game at your server, for example
 [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal).
@@ -45,7 +45,7 @@ played on a Debian 13 container.
    sudo systemctl enable --now mongod
    ```
 
-2. Download `grasscutter-7.2.0-<n>.zip` from the
+2. Download `grasscutter-7.3.0-<n>.zip` from the
    [latest release](https://github.com/propanisen/Grasscutter/releases/latest) and unpack it, for
    example to `/opt/grasscutter`. It contains the jar, the `data/` folder and start scripts.
 
@@ -223,12 +223,29 @@ hide the Battle Pass and the community, highlights, feedback and survey buttons,
 
 ### Android download mirror
 
-The Android 7.2 client downloads about 78 GB of game files after the first login. With
+The Android client downloads about 80 GB of game files after the first login. With
 `server.http.mirrorPath` set to a folder (for example `"/opt/gc-mirror"`), the server serves that
 folder at `/mirror`, and the Android region file sends the client there instead of to the
-official download server. Left empty, the client downloads from the official server. How to fill
-the folder is in [tools/android-mirror-7.2.0](../tools/android-mirror-7.2.0/README.md); the app
+official download server. Left empty, the client downloads from the official server. The app
 itself is built with [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
+
+To fill the folder, use `mirror.py` from Grasscutter-Android's
+[server-mirror](https://github.com/propanisen/Grasscutter-Android/tree/main/server-mirror) folder
+(Python 3 and adb, Linux, Windows or macOS):
+
+```sh
+cd Grasscutter-Android/server-mirror
+python3 mirror.py --to /opt/gc-mirror
+```
+
+- It guides you through everything: it asks for the device (a phone over USB or Waydroid), shows
+  how to turn on USB debugging or starts Waydroid, and offers to start the game.
+- It asks which voice languages the mirror gets, copies the game data (about 1.3 GB) from the
+  device because that part cannot be downloaded, then copies or downloads graphics, audio and
+  videos. At the end it writes the values the region file needs.
+- **Install the official game on the device first**, in the version you want. **Always pick
+  "Full Resources"** in its download menu. No root is needed.
+- Details and all options: [server-mirror/README.md](https://github.com/propanisen/Grasscutter-Android/blob/main/server-mirror/README.md).
 
 ## Running as a service
 
@@ -237,7 +254,7 @@ systemd unit, for example `/etc/systemd/system/grasscutter.service`:
 
 ```ini
 [Unit]
-Description=Grasscutter 7.2.0
+Description=Grasscutter 7.3.0
 After=network-online.target mongod.service
 Requires=mongod.service
 
@@ -260,7 +277,7 @@ tmux attach -t grasscutter   # console; leave it with Ctrl+B, then D
 
 ## Updating
 
-Stop the server, replace `grasscutter-7.2.0.jar` with the one from the new release, and start it
+Stop the server, replace `grasscutter-7.3.0.jar` with the one from the new release, and start it
 again. `config.json`, `data/` and the database are kept.
 
 **Update the resource pack as well**, while the server is stopped:
@@ -270,6 +287,58 @@ git -C resources pull
 ```
 
 The release notes say when a version needs new game data.
+
+### Moving to a new game version (7.2.0 → 7.3.0)
+
+A server follows one game version. When it moves to a new one, every player needs the new game
+client too. Accounts and save data carry over: the database of a 7.2.0 server works with 7.3.0
+unchanged (tested with a copy of a 7.2.0 database).
+
+**Before you start**
+
+- Tell your players. Once the server runs 7.3.0, a 7.2.0 client can no longer connect.
+- Players: keep a copy of your 7.2.0 game, then get 7.3.0 (see *For the players* below).
+
+**Steps on the server**
+
+1. Stop the server (`stop` in the console, or `sudo systemctl stop grasscutter`).
+2. Back up the database and the server folder. The database name is `databaseInfo.server.collection`
+   in `config.json` (default `grasscutter`):
+
+   ```sh
+   mongodump --db grasscutter --out backup-7.2.0
+   cp -a /opt/grasscutter /opt/grasscutter-7.2.0-backup
+   ```
+
+3. Download `grasscutter-7.3.0-<n>.zip` from the
+   [releases](https://github.com/propanisen/Grasscutter/releases) and unpack it somewhere else.
+4. Copy these files from it into the server folder:
+   - `grasscutter-7.3.0.jar`. You can delete `grasscutter-7.2.0.jar` afterwards.
+   - `start.sh` and `ServerStart.cmd`. They start the new jar. If you start the server another way,
+     change `grasscutter-7.2.0.jar` to `grasscutter-7.3.0.jar` there.
+5. Keep `config.json`, `resources/` and the database. Keep `data/` if you changed files in it;
+   otherwise you can take the `data/` folder of the new zip.
+6. Update the resource pack: `git -C resources pull`. 7.3.0 uses the same game data as 7.2.0.
+7. Start the server, log in with a 7.3.0 client and check that your account is there.
+
+**Going back.** Keep the backup until 7.3.0 runs well. To go back, stop the server, put the
+backup folder back and restore the database with
+`mongorestore --drop --db grasscutter backup-7.2.0/grasscutter`.
+
+**Android download mirror.** If your server hands out the Android game data, fill the mirror for
+7.3.0 with `mirror.py` (see [Android download mirror](#android-download-mirror)). The new files go
+into new folders next to the 7.2 ones, and `mirrorPath` stays the same. The 7.2 folders can be
+deleted once no 7.2.0 phone is left.
+
+**For the players**
+
+- **PC:** a 7.3.0 game and the patch for it.
+  [GCLauncher](https://github.com/propanisen/GCLauncher) reads the game version and downloads the
+  matching patch by itself. The last patch for 7.2.0 is v0.3.0 of
+  [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal); 7.3.0 needs a newer
+  one.
+- **Android:** build the app again from the 7.3.0 XAPK, see
+  [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
 
 ## Commands
 

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "PlayerHomeCompInfo.proto";
 
 message PlayerHomeCompInfoNotify {
-  PlayerHomeCompInfo comp_info = 11;
+  PlayerHomeCompInfo comp_info = 2;
 }

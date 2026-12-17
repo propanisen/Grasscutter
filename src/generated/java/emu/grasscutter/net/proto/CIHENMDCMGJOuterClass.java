@@ -31,48 +31,48 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 MBHKNKHKKCK = 14;</code>
+     * <code>uint32 MBHKNKHKKCK = 20000;</code>
      * @return The mBHKNKHKKCK.
      */
     int getMBHKNKHKKCK();
 
     /**
-     * <code>int32 local_id = 2;</code>
+     * <code>int32 local_id = 20001;</code>
      * @return The localId.
      */
     int getLocalId();
 
     /**
-     * <code>uint32 EKDNPKHMJIE = 4;</code>
+     * <code>uint32 EKDNPKHMJIE = 20002;</code>
      * @return The eKDNPKHMJIE.
      */
     int getEKDNPKHMJIE();
 
     /**
-     * <code>uint32 DLLKGHINFBJ = 13;</code>
+     * <code>uint32 DLLKGHINFBJ = 20003;</code>
      * @return The dLLKGHINFBJ.
      */
     int getDLLKGHINFBJ();
 
     /**
-     * <code>uint32 instanced_ability_id = 10;</code>
+     * <code>uint32 instanced_ability_id = 20004;</code>
      * @return The instancedAbilityId.
      */
     int getInstancedAbilityId();
 
     /**
-     * <code>uint32 BNBBLJCDMPJ = 12;</code>
+     * <code>uint32 BNBBLJCDMPJ = 20005;</code>
      * @return The bNBBLJCDMPJ.
      */
     int getBNBBLJCDMPJ();
 
     /**
-     * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+     * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
      * @return The enum numeric value on the wire for dDEOCNGLKPN.
      */
     int getDDEOCNGLKPNValue();
     /**
-     * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+     * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
      * @return The dDEOCNGLKPN.
      */
     emu.grasscutter.net.proto.NHLNPMELFHMOuterClass.NHLNPMELFHM getDDEOCNGLKPN();
@@ -120,10 +120,10 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CIHENMDCMGJOuterClass.CIHENMDCMGJ.class, emu.grasscutter.net.proto.CIHENMDCMGJOuterClass.CIHENMDCMGJ.Builder.class);
     }
 
-    public static final int MBHKNKHKKCK_FIELD_NUMBER = 14;
+    public static final int MBHKNKHKKCK_FIELD_NUMBER = 20000;
     private int mBHKNKHKKCK_ = 0;
     /**
-     * <code>uint32 MBHKNKHKKCK = 14;</code>
+     * <code>uint32 MBHKNKHKKCK = 20000;</code>
      * @return The mBHKNKHKKCK.
      */
     @java.lang.Override
@@ -131,10 +131,10 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       return mBHKNKHKKCK_;
     }
 
-    public static final int LOCAL_ID_FIELD_NUMBER = 2;
+    public static final int LOCAL_ID_FIELD_NUMBER = 20001;
     private int localId_ = 0;
     /**
-     * <code>int32 local_id = 2;</code>
+     * <code>int32 local_id = 20001;</code>
      * @return The localId.
      */
     @java.lang.Override
@@ -142,10 +142,10 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       return localId_;
     }
 
-    public static final int EKDNPKHMJIE_FIELD_NUMBER = 4;
+    public static final int EKDNPKHMJIE_FIELD_NUMBER = 20002;
     private int eKDNPKHMJIE_ = 0;
     /**
-     * <code>uint32 EKDNPKHMJIE = 4;</code>
+     * <code>uint32 EKDNPKHMJIE = 20002;</code>
      * @return The eKDNPKHMJIE.
      */
     @java.lang.Override
@@ -153,10 +153,10 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       return eKDNPKHMJIE_;
     }
 
-    public static final int DLLKGHINFBJ_FIELD_NUMBER = 13;
+    public static final int DLLKGHINFBJ_FIELD_NUMBER = 20003;
     private int dLLKGHINFBJ_ = 0;
     /**
-     * <code>uint32 DLLKGHINFBJ = 13;</code>
+     * <code>uint32 DLLKGHINFBJ = 20003;</code>
      * @return The dLLKGHINFBJ.
      */
     @java.lang.Override
@@ -164,10 +164,10 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       return dLLKGHINFBJ_;
     }
 
-    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 10;
+    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 20004;
     private int instancedAbilityId_ = 0;
     /**
-     * <code>uint32 instanced_ability_id = 10;</code>
+     * <code>uint32 instanced_ability_id = 20004;</code>
      * @return The instancedAbilityId.
      */
     @java.lang.Override
@@ -175,10 +175,10 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       return instancedAbilityId_;
     }
 
-    public static final int BNBBLJCDMPJ_FIELD_NUMBER = 12;
+    public static final int BNBBLJCDMPJ_FIELD_NUMBER = 20005;
     private int bNBBLJCDMPJ_ = 0;
     /**
-     * <code>uint32 BNBBLJCDMPJ = 12;</code>
+     * <code>uint32 BNBBLJCDMPJ = 20005;</code>
      * @return The bNBBLJCDMPJ.
      */
     @java.lang.Override
@@ -186,17 +186,17 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       return bNBBLJCDMPJ_;
     }
 
-    public static final int DDEOCNGLKPN_FIELD_NUMBER = 9;
+    public static final int DDEOCNGLKPN_FIELD_NUMBER = 20006;
     private int dDEOCNGLKPN_ = 0;
     /**
-     * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+     * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
      * @return The enum numeric value on the wire for dDEOCNGLKPN.
      */
     @java.lang.Override public int getDDEOCNGLKPNValue() {
       return dDEOCNGLKPN_;
     }
     /**
-     * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+     * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
      * @return The dDEOCNGLKPN.
      */
     @java.lang.Override public emu.grasscutter.net.proto.NHLNPMELFHMOuterClass.NHLNPMELFHM getDDEOCNGLKPN() {
@@ -218,58 +218,58 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (mBHKNKHKKCK_ != 0) {
+        output.writeUInt32(20000, mBHKNKHKKCK_);
+      }
       if (localId_ != 0) {
-        output.writeInt32(2, localId_);
+        output.writeInt32(20001, localId_);
       }
       if (eKDNPKHMJIE_ != 0) {
-        output.writeUInt32(4, eKDNPKHMJIE_);
-      }
-      if (dDEOCNGLKPN_ != emu.grasscutter.net.proto.NHLNPMELFHMOuterClass.NHLNPMELFHM.NHLNPMELFHM_GLOBAL.getNumber()) {
-        output.writeEnum(9, dDEOCNGLKPN_);
-      }
-      if (instancedAbilityId_ != 0) {
-        output.writeUInt32(10, instancedAbilityId_);
-      }
-      if (bNBBLJCDMPJ_ != 0) {
-        output.writeUInt32(12, bNBBLJCDMPJ_);
+        output.writeUInt32(20002, eKDNPKHMJIE_);
       }
       if (dLLKGHINFBJ_ != 0) {
-        output.writeUInt32(13, dLLKGHINFBJ_);
+        output.writeUInt32(20003, dLLKGHINFBJ_);
       }
-      if (mBHKNKHKKCK_ != 0) {
-        output.writeUInt32(14, mBHKNKHKKCK_);
+      if (instancedAbilityId_ != 0) {
+        output.writeUInt32(20004, instancedAbilityId_);
+      }
+      if (bNBBLJCDMPJ_ != 0) {
+        output.writeUInt32(20005, bNBBLJCDMPJ_);
+      }
+      if (dDEOCNGLKPN_ != emu.grasscutter.net.proto.NHLNPMELFHMOuterClass.NHLNPMELFHM.NHLNPMELFHM_GLOBAL.getNumber()) {
+        output.writeEnum(20006, dDEOCNGLKPN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (mBHKNKHKKCK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, mBHKNKHKKCK_);
+      }
       if (localId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, localId_);
+          .computeInt32Size(20001, localId_);
       }
       if (eKDNPKHMJIE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, eKDNPKHMJIE_);
-      }
-      if (dDEOCNGLKPN_ != emu.grasscutter.net.proto.NHLNPMELFHMOuterClass.NHLNPMELFHM.NHLNPMELFHM_GLOBAL.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, dDEOCNGLKPN_);
-      }
-      if (instancedAbilityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, instancedAbilityId_);
-      }
-      if (bNBBLJCDMPJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, bNBBLJCDMPJ_);
+          .computeUInt32Size(20002, eKDNPKHMJIE_);
       }
       if (dLLKGHINFBJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, dLLKGHINFBJ_);
+          .computeUInt32Size(20003, dLLKGHINFBJ_);
       }
-      if (mBHKNKHKKCK_ != 0) {
+      if (instancedAbilityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, mBHKNKHKKCK_);
+          .computeUInt32Size(20004, instancedAbilityId_);
+      }
+      if (bNBBLJCDMPJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, bNBBLJCDMPJ_);
+      }
+      if (dDEOCNGLKPN_ != emu.grasscutter.net.proto.NHLNPMELFHMOuterClass.NHLNPMELFHM.NHLNPMELFHM_GLOBAL.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(20006, dDEOCNGLKPN_);
       }
       return size;
     }
@@ -584,41 +584,41 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                localId_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 32: {
-                eKDNPKHMJIE_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 72: {
-                dDEOCNGLKPN_ = input.readEnum();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 72
-              case 80: {
-                instancedAbilityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 80
-              case 96: {
-                bNBBLJCDMPJ_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 96
-              case 104: {
-                dLLKGHINFBJ_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 104
-              case 112: {
+              case 160000: {
                 mBHKNKHKKCK_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 160000
+              case 160008: {
+                localId_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                eKDNPKHMJIE_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                dLLKGHINFBJ_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                instancedAbilityId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                bNBBLJCDMPJ_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
+              case 160048: {
+                dDEOCNGLKPN_ = input.readEnum();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160048
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -638,7 +638,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mBHKNKHKKCK_ ;
       /**
-       * <code>uint32 MBHKNKHKKCK = 14;</code>
+       * <code>uint32 MBHKNKHKKCK = 20000;</code>
        * @return The mBHKNKHKKCK.
        */
       @java.lang.Override
@@ -646,7 +646,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return mBHKNKHKKCK_;
       }
       /**
-       * <code>uint32 MBHKNKHKKCK = 14;</code>
+       * <code>uint32 MBHKNKHKKCK = 20000;</code>
        * @param value The mBHKNKHKKCK to set.
        * @return This builder for chaining.
        */
@@ -658,7 +658,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 MBHKNKHKKCK = 14;</code>
+       * <code>uint32 MBHKNKHKKCK = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMBHKNKHKKCK() {
@@ -670,7 +670,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int localId_ ;
       /**
-       * <code>int32 local_id = 2;</code>
+       * <code>int32 local_id = 20001;</code>
        * @return The localId.
        */
       @java.lang.Override
@@ -678,7 +678,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return localId_;
       }
       /**
-       * <code>int32 local_id = 2;</code>
+       * <code>int32 local_id = 20001;</code>
        * @param value The localId to set.
        * @return This builder for chaining.
        */
@@ -690,7 +690,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 local_id = 2;</code>
+       * <code>int32 local_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocalId() {
@@ -702,7 +702,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int eKDNPKHMJIE_ ;
       /**
-       * <code>uint32 EKDNPKHMJIE = 4;</code>
+       * <code>uint32 EKDNPKHMJIE = 20002;</code>
        * @return The eKDNPKHMJIE.
        */
       @java.lang.Override
@@ -710,7 +710,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return eKDNPKHMJIE_;
       }
       /**
-       * <code>uint32 EKDNPKHMJIE = 4;</code>
+       * <code>uint32 EKDNPKHMJIE = 20002;</code>
        * @param value The eKDNPKHMJIE to set.
        * @return This builder for chaining.
        */
@@ -722,7 +722,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 EKDNPKHMJIE = 4;</code>
+       * <code>uint32 EKDNPKHMJIE = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearEKDNPKHMJIE() {
@@ -734,7 +734,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dLLKGHINFBJ_ ;
       /**
-       * <code>uint32 DLLKGHINFBJ = 13;</code>
+       * <code>uint32 DLLKGHINFBJ = 20003;</code>
        * @return The dLLKGHINFBJ.
        */
       @java.lang.Override
@@ -742,7 +742,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return dLLKGHINFBJ_;
       }
       /**
-       * <code>uint32 DLLKGHINFBJ = 13;</code>
+       * <code>uint32 DLLKGHINFBJ = 20003;</code>
        * @param value The dLLKGHINFBJ to set.
        * @return This builder for chaining.
        */
@@ -754,7 +754,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DLLKGHINFBJ = 13;</code>
+       * <code>uint32 DLLKGHINFBJ = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearDLLKGHINFBJ() {
@@ -766,7 +766,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int instancedAbilityId_ ;
       /**
-       * <code>uint32 instanced_ability_id = 10;</code>
+       * <code>uint32 instanced_ability_id = 20004;</code>
        * @return The instancedAbilityId.
        */
       @java.lang.Override
@@ -774,7 +774,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return instancedAbilityId_;
       }
       /**
-       * <code>uint32 instanced_ability_id = 10;</code>
+       * <code>uint32 instanced_ability_id = 20004;</code>
        * @param value The instancedAbilityId to set.
        * @return This builder for chaining.
        */
@@ -786,7 +786,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 instanced_ability_id = 10;</code>
+       * <code>uint32 instanced_ability_id = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearInstancedAbilityId() {
@@ -798,7 +798,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bNBBLJCDMPJ_ ;
       /**
-       * <code>uint32 BNBBLJCDMPJ = 12;</code>
+       * <code>uint32 BNBBLJCDMPJ = 20005;</code>
        * @return The bNBBLJCDMPJ.
        */
       @java.lang.Override
@@ -806,7 +806,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return bNBBLJCDMPJ_;
       }
       /**
-       * <code>uint32 BNBBLJCDMPJ = 12;</code>
+       * <code>uint32 BNBBLJCDMPJ = 20005;</code>
        * @param value The bNBBLJCDMPJ to set.
        * @return This builder for chaining.
        */
@@ -818,7 +818,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BNBBLJCDMPJ = 12;</code>
+       * <code>uint32 BNBBLJCDMPJ = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearBNBBLJCDMPJ() {
@@ -830,14 +830,14 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dDEOCNGLKPN_ = 0;
       /**
-       * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+       * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
        * @return The enum numeric value on the wire for dDEOCNGLKPN.
        */
       @java.lang.Override public int getDDEOCNGLKPNValue() {
         return dDEOCNGLKPN_;
       }
       /**
-       * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+       * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
        * @param value The enum numeric value on the wire for dDEOCNGLKPN to set.
        * @return This builder for chaining.
        */
@@ -848,7 +848,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+       * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
        * @return The dDEOCNGLKPN.
        */
       @java.lang.Override
@@ -857,7 +857,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.NHLNPMELFHMOuterClass.NHLNPMELFHM.UNRECOGNIZED : result;
       }
       /**
-       * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+       * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
        * @param value The dDEOCNGLKPN to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -870,7 +870,7 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.NHLNPMELFHM DDEOCNGLKPN = 9;</code>
+       * <code>.NHLNPMELFHM DDEOCNGLKPN = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearDDEOCNGLKPN() {
@@ -945,13 +945,13 @@ public final class CIHENMDCMGJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CIHENMDCMGJ.proto\032\021NHLNPMELFHM.proto\"\264" +
-      "\001\n\013CIHENMDCMGJ\022\023\n\013MBHKNKHKKCK\030\016 \001(\r\022\020\n\010l" +
-      "ocal_id\030\002 \001(\005\022\023\n\013EKDNPKHMJIE\030\004 \001(\r\022\023\n\013DL" +
-      "LKGHINFBJ\030\r \001(\r\022\034\n\024instanced_ability_id\030" +
-      "\n \001(\r\022\023\n\013BNBBLJCDMPJ\030\014 \001(\r\022!\n\013DDEOCNGLKP" +
-      "N\030\t \001(\0162\014.NHLNPMELFHMB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "\n\021CIHENMDCMGJ.proto\032\021NHLNPMELFHM.proto\"\302" +
+      "\001\n\013CIHENMDCMGJ\022\025\n\013MBHKNKHKKCK\030\240\234\001 \001(\r\022\022\n" +
+      "\010local_id\030\241\234\001 \001(\005\022\025\n\013EKDNPKHMJIE\030\242\234\001 \001(\r" +
+      "\022\025\n\013DLLKGHINFBJ\030\243\234\001 \001(\r\022\036\n\024instanced_abi" +
+      "lity_id\030\244\234\001 \001(\r\022\025\n\013BNBBLJCDMPJ\030\245\234\001 \001(\r\022#" +
+      "\n\013DDEOCNGLKPN\030\246\234\001 \001(\0162\014.NHLNPMELFHMB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HomeChooseModuleRsp {
-  int32 retcode = 3;
-  uint32 module_id = 1;
+  int32 retcode = 14;
+  uint32 module_id = 5;
 }

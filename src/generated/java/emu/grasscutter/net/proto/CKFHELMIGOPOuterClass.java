@@ -31,11 +31,11 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     int getCGNCCOMCOBACount();
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     boolean containsCGNCCOMCOBA(
         long key);
@@ -46,28 +46,28 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Long, java.lang.Integer>
     getCGNCCOMCOBA();
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     java.util.Map<java.lang.Long, java.lang.Integer>
     getCGNCCOMCOBAMap();
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     int getCGNCCOMCOBAOrDefault(
         long key,
         int defaultValue);
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     int getCGNCCOMCOBAOrThrow(
         long key);
 
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     int getCCKHKMBCEGJCount();
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     boolean containsCCKHKMBCEGJ(
         long key);
@@ -78,101 +78,101 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Long, java.lang.Integer>
     getCCKHKMBCEGJ();
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     java.util.Map<java.lang.Long, java.lang.Integer>
     getCCKHKMBCEGJMap();
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     int getCCKHKMBCEGJOrDefault(
         long key,
         int defaultValue);
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     int getCCKHKMBCEGJOrThrow(
         long key);
 
     /**
-     * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+     * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
      * @return A list containing the kNPJGLLICAD.
      */
     java.util.List<java.lang.Integer> getKNPJGLLICADList();
     /**
-     * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+     * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
      * @return The count of kNPJGLLICAD.
      */
     int getKNPJGLLICADCount();
     /**
-     * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+     * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
      * @param index The index of the element to return.
      * @return The kNPJGLLICAD at the given index.
      */
     int getKNPJGLLICAD(int index);
 
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ> 
         getDDNFEHGKHFOList();
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ getDDNFEHGKHFO(int index);
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     int getDDNFEHGKHFOCount();
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJOrBuilder> 
         getDDNFEHGKHFOOrBuilderList();
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJOrBuilder getDDNFEHGKHFOOrBuilder(
         int index);
 
     /**
-     * <code>uint32 IECDLMNALEJ = 9;</code>
+     * <code>uint32 IECDLMNALEJ = 20004;</code>
      * @return The iECDLMNALEJ.
      */
     int getIECDLMNALEJ();
 
     /**
-     * <code>uint64 MIHDAJBFNKE = 13;</code>
+     * <code>uint64 MIHDAJBFNKE = 20005;</code>
      * @return The mIHDAJBFNKE.
      */
     long getMIHDAJBFNKE();
 
     /**
-     * <code>uint32 FLGHAOCLOAJ = 12;</code>
+     * <code>uint32 FLGHAOCLOAJ = 20006;</code>
      * @return The fLGHAOCLOAJ.
      */
     int getFLGHAOCLOAJ();
 
     /**
-     * <code>uint32 NDLKHEFOAJF = 5;</code>
+     * <code>uint32 NDLKHEFOAJF = 20007;</code>
      * @return The nDLKHEFOAJF.
      */
     int getNDLKHEFOAJF();
 
     /**
-     * <code>uint32 JLCDGPLJJMM = 6;</code>
+     * <code>uint32 JLCDGPLJJMM = 20008;</code>
      * @return The jLCDGPLJJMM.
      */
     int getJLCDGPLJJMM();
 
     /**
-     * <code>uint32 DILPAMLKLCC = 10;</code>
+     * <code>uint32 DILPAMLKLCC = 20009;</code>
      * @return The dILPAMLKLCC.
      */
     int getDILPAMLKLCC();
 
     /**
-     * <code>uint64 OAICLPJOICK = 4;</code>
+     * <code>uint64 OAICLPJOICK = 20010;</code>
      * @return The oAICLPJOICK.
      */
     long getOAICLPJOICK();
@@ -218,9 +218,9 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 8:
+        case 20000:
           return internalGetCGNCCOMCOBA();
-        case 3:
+        case 20001:
           return internalGetCCKHKMBCEGJ();
         default:
           throw new RuntimeException(
@@ -235,7 +235,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CKFHELMIGOPOuterClass.CKFHELMIGOP.class, emu.grasscutter.net.proto.CKFHELMIGOPOuterClass.CKFHELMIGOP.Builder.class);
     }
 
-    public static final int CGNCCOMCOBA_FIELD_NUMBER = 8;
+    public static final int CGNCCOMCOBA_FIELD_NUMBER = 20000;
     private static final class CGNCCOMCOBADefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Long, java.lang.Integer> defaultEntry =
@@ -262,7 +262,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return internalGetCGNCCOMCOBA().getMap().size();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     @java.lang.Override
     public boolean containsCGNCCOMCOBA(
@@ -279,14 +279,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return getCGNCCOMCOBAMap();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Long, java.lang.Integer> getCGNCCOMCOBAMap() {
       return internalGetCGNCCOMCOBA().getMap();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     @java.lang.Override
     public int getCGNCCOMCOBAOrDefault(
@@ -298,7 +298,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+     * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
      */
     @java.lang.Override
     public int getCGNCCOMCOBAOrThrow(
@@ -312,7 +312,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return map.get(key);
     }
 
-    public static final int CCKHKMBCEGJ_FIELD_NUMBER = 3;
+    public static final int CCKHKMBCEGJ_FIELD_NUMBER = 20001;
     private static final class CCKHKMBCEGJDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Long, java.lang.Integer> defaultEntry =
@@ -339,7 +339,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return internalGetCCKHKMBCEGJ().getMap().size();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     @java.lang.Override
     public boolean containsCCKHKMBCEGJ(
@@ -356,14 +356,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return getCCKHKMBCEGJMap();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Long, java.lang.Integer> getCCKHKMBCEGJMap() {
       return internalGetCCKHKMBCEGJ().getMap();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     @java.lang.Override
     public int getCCKHKMBCEGJOrDefault(
@@ -375,7 +375,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+     * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
      */
     @java.lang.Override
     public int getCCKHKMBCEGJOrThrow(
@@ -389,12 +389,12 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return map.get(key);
     }
 
-    public static final int KNPJGLLICAD_FIELD_NUMBER = 11;
+    public static final int KNPJGLLICAD_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList kNPJGLLICAD_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+     * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
      * @return A list containing the kNPJGLLICAD.
      */
     @java.lang.Override
@@ -403,14 +403,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return kNPJGLLICAD_;
     }
     /**
-     * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+     * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
      * @return The count of kNPJGLLICAD.
      */
     public int getKNPJGLLICADCount() {
       return kNPJGLLICAD_.size();
     }
     /**
-     * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+     * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
      * @param index The index of the element to return.
      * @return The kNPJGLLICAD at the given index.
      */
@@ -419,18 +419,18 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int kNPJGLLICADMemoizedSerializedSize = -1;
 
-    public static final int DDNFEHGKHFO_FIELD_NUMBER = 15;
+    public static final int DDNFEHGKHFO_FIELD_NUMBER = 20003;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ> dDNFEHGKHFO_;
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ> getDDNFEHGKHFOList() {
       return dDNFEHGKHFO_;
     }
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJOrBuilder> 
@@ -438,21 +438,21 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return dDNFEHGKHFO_;
     }
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     @java.lang.Override
     public int getDDNFEHGKHFOCount() {
       return dDNFEHGKHFO_.size();
     }
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ getDDNFEHGKHFO(int index) {
       return dDNFEHGKHFO_.get(index);
     }
     /**
-     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+     * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJOrBuilder getDDNFEHGKHFOOrBuilder(
@@ -460,10 +460,10 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return dDNFEHGKHFO_.get(index);
     }
 
-    public static final int IECDLMNALEJ_FIELD_NUMBER = 9;
+    public static final int IECDLMNALEJ_FIELD_NUMBER = 20004;
     private int iECDLMNALEJ_ = 0;
     /**
-     * <code>uint32 IECDLMNALEJ = 9;</code>
+     * <code>uint32 IECDLMNALEJ = 20004;</code>
      * @return The iECDLMNALEJ.
      */
     @java.lang.Override
@@ -471,10 +471,10 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return iECDLMNALEJ_;
     }
 
-    public static final int MIHDAJBFNKE_FIELD_NUMBER = 13;
+    public static final int MIHDAJBFNKE_FIELD_NUMBER = 20005;
     private long mIHDAJBFNKE_ = 0L;
     /**
-     * <code>uint64 MIHDAJBFNKE = 13;</code>
+     * <code>uint64 MIHDAJBFNKE = 20005;</code>
      * @return The mIHDAJBFNKE.
      */
     @java.lang.Override
@@ -482,10 +482,10 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return mIHDAJBFNKE_;
     }
 
-    public static final int FLGHAOCLOAJ_FIELD_NUMBER = 12;
+    public static final int FLGHAOCLOAJ_FIELD_NUMBER = 20006;
     private int fLGHAOCLOAJ_ = 0;
     /**
-     * <code>uint32 FLGHAOCLOAJ = 12;</code>
+     * <code>uint32 FLGHAOCLOAJ = 20006;</code>
      * @return The fLGHAOCLOAJ.
      */
     @java.lang.Override
@@ -493,10 +493,10 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return fLGHAOCLOAJ_;
     }
 
-    public static final int NDLKHEFOAJF_FIELD_NUMBER = 5;
+    public static final int NDLKHEFOAJF_FIELD_NUMBER = 20007;
     private int nDLKHEFOAJF_ = 0;
     /**
-     * <code>uint32 NDLKHEFOAJF = 5;</code>
+     * <code>uint32 NDLKHEFOAJF = 20007;</code>
      * @return The nDLKHEFOAJF.
      */
     @java.lang.Override
@@ -504,10 +504,10 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return nDLKHEFOAJF_;
     }
 
-    public static final int JLCDGPLJJMM_FIELD_NUMBER = 6;
+    public static final int JLCDGPLJJMM_FIELD_NUMBER = 20008;
     private int jLCDGPLJJMM_ = 0;
     /**
-     * <code>uint32 JLCDGPLJJMM = 6;</code>
+     * <code>uint32 JLCDGPLJJMM = 20008;</code>
      * @return The jLCDGPLJJMM.
      */
     @java.lang.Override
@@ -515,10 +515,10 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return jLCDGPLJJMM_;
     }
 
-    public static final int DILPAMLKLCC_FIELD_NUMBER = 10;
+    public static final int DILPAMLKLCC_FIELD_NUMBER = 20009;
     private int dILPAMLKLCC_ = 0;
     /**
-     * <code>uint32 DILPAMLKLCC = 10;</code>
+     * <code>uint32 DILPAMLKLCC = 20009;</code>
      * @return The dILPAMLKLCC.
      */
     @java.lang.Override
@@ -526,10 +526,10 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       return dILPAMLKLCC_;
     }
 
-    public static final int OAICLPJOICK_FIELD_NUMBER = 4;
+    public static final int OAICLPJOICK_FIELD_NUMBER = 20010;
     private long oAICLPJOICK_ = 0L;
     /**
-     * <code>uint64 OAICLPJOICK = 4;</code>
+     * <code>uint64 OAICLPJOICK = 20010;</code>
      * @return The oAICLPJOICK.
      */
     @java.lang.Override
@@ -555,72 +555,50 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.GeneratedMessage
         .serializeLongMapTo(
           output,
-          internalGetCCKHKMBCEGJ(),
-          CCKHKMBCEGJDefaultEntryHolder.defaultEntry,
-          3);
-      if (oAICLPJOICK_ != 0L) {
-        output.writeUInt64(4, oAICLPJOICK_);
-      }
-      if (nDLKHEFOAJF_ != 0) {
-        output.writeUInt32(5, nDLKHEFOAJF_);
-      }
-      if (jLCDGPLJJMM_ != 0) {
-        output.writeUInt32(6, jLCDGPLJJMM_);
-      }
+          internalGetCGNCCOMCOBA(),
+          CGNCCOMCOBADefaultEntryHolder.defaultEntry,
+          20000);
       com.google.protobuf.GeneratedMessage
         .serializeLongMapTo(
           output,
-          internalGetCGNCCOMCOBA(),
-          CGNCCOMCOBADefaultEntryHolder.defaultEntry,
-          8);
-      if (iECDLMNALEJ_ != 0) {
-        output.writeUInt32(9, iECDLMNALEJ_);
-      }
-      if (dILPAMLKLCC_ != 0) {
-        output.writeUInt32(10, dILPAMLKLCC_);
-      }
+          internalGetCCKHKMBCEGJ(),
+          CCKHKMBCEGJDefaultEntryHolder.defaultEntry,
+          20001);
       if (getKNPJGLLICADList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(160018);
         output.writeUInt32NoTag(kNPJGLLICADMemoizedSerializedSize);
       }
       for (int i = 0; i < kNPJGLLICAD_.size(); i++) {
         output.writeUInt32NoTag(kNPJGLLICAD_.getInt(i));
       }
-      if (fLGHAOCLOAJ_ != 0) {
-        output.writeUInt32(12, fLGHAOCLOAJ_);
+      for (int i = 0; i < dDNFEHGKHFO_.size(); i++) {
+        output.writeMessage(20003, dDNFEHGKHFO_.get(i));
+      }
+      if (iECDLMNALEJ_ != 0) {
+        output.writeUInt32(20004, iECDLMNALEJ_);
       }
       if (mIHDAJBFNKE_ != 0L) {
-        output.writeUInt64(13, mIHDAJBFNKE_);
+        output.writeUInt64(20005, mIHDAJBFNKE_);
       }
-      for (int i = 0; i < dDNFEHGKHFO_.size(); i++) {
-        output.writeMessage(15, dDNFEHGKHFO_.get(i));
+      if (fLGHAOCLOAJ_ != 0) {
+        output.writeUInt32(20006, fLGHAOCLOAJ_);
+      }
+      if (nDLKHEFOAJF_ != 0) {
+        output.writeUInt32(20007, nDLKHEFOAJF_);
+      }
+      if (jLCDGPLJJMM_ != 0) {
+        output.writeUInt32(20008, jLCDGPLJJMM_);
+      }
+      if (dILPAMLKLCC_ != 0) {
+        output.writeUInt32(20009, dILPAMLKLCC_);
+      }
+      if (oAICLPJOICK_ != 0L) {
+        output.writeUInt64(20010, oAICLPJOICK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      for (java.util.Map.Entry<java.lang.Long, java.lang.Integer> entry
-           : internalGetCCKHKMBCEGJ().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
-        cCKHKMBCEGJ__ = CCKHKMBCEGJDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, cCKHKMBCEGJ__);
-      }
-      if (oAICLPJOICK_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, oAICLPJOICK_);
-      }
-      if (nDLKHEFOAJF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, nDLKHEFOAJF_);
-      }
-      if (jLCDGPLJJMM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, jLCDGPLJJMM_);
-      }
       for (java.util.Map.Entry<java.lang.Long, java.lang.Integer> entry
            : internalGetCGNCCOMCOBA().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
@@ -629,15 +607,17 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(8, cGNCCOMCOBA__);
+            .computeMessageSize(20000, cGNCCOMCOBA__);
       }
-      if (iECDLMNALEJ_ != 0) {
+      for (java.util.Map.Entry<java.lang.Long, java.lang.Integer> entry
+           : internalGetCCKHKMBCEGJ().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
+        cCKHKMBCEGJ__ = CCKHKMBCEGJDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, iECDLMNALEJ_);
-      }
-      if (dILPAMLKLCC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, dILPAMLKLCC_);
+            .computeMessageSize(20001, cCKHKMBCEGJ__);
       }
       {
         int dataSize = 0;
@@ -647,19 +627,11 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getKNPJGLLICADList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         kNPJGLLICADMemoizedSerializedSize = dataSize;
-      }
-      if (fLGHAOCLOAJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, fLGHAOCLOAJ_);
-      }
-      if (mIHDAJBFNKE_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, mIHDAJBFNKE_);
       }
 
           {
@@ -668,8 +640,36 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(dDNFEHGKHFO_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
+      if (iECDLMNALEJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, iECDLMNALEJ_);
+      }
+      if (mIHDAJBFNKE_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20005, mIHDAJBFNKE_);
+      }
+      if (fLGHAOCLOAJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20006, fLGHAOCLOAJ_);
+      }
+      if (nDLKHEFOAJF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20007, nDLKHEFOAJF_);
+      }
+      if (jLCDGPLJJMM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20008, jLCDGPLJJMM_);
+      }
+      if (dILPAMLKLCC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20009, dILPAMLKLCC_);
+      }
+      if (oAICLPJOICK_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(20010, oAICLPJOICK_);
+      }
       return size;
     }
     @java.lang.Override
@@ -872,9 +872,9 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 8:
+          case 20000:
             return internalGetCGNCCOMCOBA();
-          case 3:
+          case 20001:
             return internalGetCCKHKMBCEGJ();
           default:
             throw new RuntimeException(
@@ -885,9 +885,9 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 8:
+          case 20000:
             return internalGetMutableCGNCCOMCOBA();
-          case 3:
+          case 20001:
             return internalGetMutableCCKHKMBCEGJ();
           default:
             throw new RuntimeException(
@@ -1114,31 +1114,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 26: {
-                com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
-                cCKHKMBCEGJ__ = input.readMessage(
-                    CCKHKMBCEGJDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableCCKHKMBCEGJ().getMutableMap().put(
-                    cCKHKMBCEGJ__.getKey(), cCKHKMBCEGJ__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 32: {
-                oAICLPJOICK_ = input.readUInt64();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 32
-              case 40: {
-                nDLKHEFOAJF_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 40
-              case 48: {
-                jLCDGPLJJMM_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 48
-              case 66: {
+              case 160002: {
                 com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
                 cGNCCOMCOBA__ = input.readMessage(
                     CGNCCOMCOBADefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -1146,24 +1122,23 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
                     cGNCCOMCOBA__.getKey(), cGNCCOMCOBA__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
-              case 72: {
-                iECDLMNALEJ_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 160002
+              case 160010: {
+                com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
+                cCKHKMBCEGJ__ = input.readMessage(
+                    CCKHKMBCEGJDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableCCKHKMBCEGJ().getMutableMap().put(
+                    cCKHKMBCEGJ__.getKey(), cCKHKMBCEGJ__.getValue());
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 80: {
-                dILPAMLKLCC_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 80
-              case 88: {
+              } // case 160010
+              case 160016: {
                 int v = input.readUInt32();
                 ensureKNPJGLLICADIsMutable();
                 kNPJGLLICAD_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 160016
+              case 160018: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureKNPJGLLICADIsMutable();
@@ -1172,18 +1147,8 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
-              case 96: {
-                fLGHAOCLOAJ_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 96
-              case 104: {
-                mIHDAJBFNKE_ = input.readUInt64();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 104
-              case 122: {
+              } // case 160018
+              case 160026: {
                 emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.parser(),
@@ -1195,7 +1160,42 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
                   dDNFEHGKHFOBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 160026
+              case 160032: {
+                iECDLMNALEJ_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                mIHDAJBFNKE_ = input.readUInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
+              case 160048: {
+                fLGHAOCLOAJ_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160048
+              case 160056: {
+                nDLKHEFOAJF_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160056
+              case 160064: {
+                jLCDGPLJJMM_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160064
+              case 160072: {
+                dILPAMLKLCC_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 160072
+              case 160080: {
+                oAICLPJOICK_ = input.readUInt64();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160080
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1240,7 +1240,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetCGNCCOMCOBA().getMap().size();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
        */
       @java.lang.Override
       public boolean containsCGNCCOMCOBA(
@@ -1257,14 +1257,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return getCGNCCOMCOBAMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Long, java.lang.Integer> getCGNCCOMCOBAMap() {
         return internalGetCGNCCOMCOBA().getMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
        */
       @java.lang.Override
       public int getCGNCCOMCOBAOrDefault(
@@ -1276,7 +1276,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
        */
       @java.lang.Override
       public int getCGNCCOMCOBAOrThrow(
@@ -1296,7 +1296,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
        */
       public Builder removeCGNCCOMCOBA(
           long key) {
@@ -1315,7 +1315,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMutableCGNCCOMCOBA().getMutableMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
        */
       public Builder putCGNCCOMCOBA(
           long key,
@@ -1328,7 +1328,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 8;</code>
+       * <code>map&lt;uint64, uint32&gt; CGNCCOMCOBA = 20000;</code>
        */
       public Builder putAllCGNCCOMCOBA(
           java.util.Map<java.lang.Long, java.lang.Integer> values) {
@@ -1365,7 +1365,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetCCKHKMBCEGJ().getMap().size();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
        */
       @java.lang.Override
       public boolean containsCCKHKMBCEGJ(
@@ -1382,14 +1382,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return getCCKHKMBCEGJMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Long, java.lang.Integer> getCCKHKMBCEGJMap() {
         return internalGetCCKHKMBCEGJ().getMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
        */
       @java.lang.Override
       public int getCCKHKMBCEGJOrDefault(
@@ -1401,7 +1401,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
        */
       @java.lang.Override
       public int getCCKHKMBCEGJOrThrow(
@@ -1421,7 +1421,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
        */
       public Builder removeCCKHKMBCEGJ(
           long key) {
@@ -1440,7 +1440,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMutableCCKHKMBCEGJ().getMutableMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
        */
       public Builder putCCKHKMBCEGJ(
           long key,
@@ -1453,7 +1453,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 3;</code>
+       * <code>map&lt;uint64, uint32&gt; CCKHKMBCEGJ = 20001;</code>
        */
       public Builder putAllCCKHKMBCEGJ(
           java.util.Map<java.lang.Long, java.lang.Integer> values) {
@@ -1471,7 +1471,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+       * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
        * @return A list containing the kNPJGLLICAD.
        */
       public java.util.List<java.lang.Integer>
@@ -1480,14 +1480,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return kNPJGLLICAD_;
       }
       /**
-       * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+       * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
        * @return The count of kNPJGLLICAD.
        */
       public int getKNPJGLLICADCount() {
         return kNPJGLLICAD_.size();
       }
       /**
-       * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+       * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
        * @param index The index of the element to return.
        * @return The kNPJGLLICAD at the given index.
        */
@@ -1495,7 +1495,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return kNPJGLLICAD_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+       * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
        * @param index The index to set the value at.
        * @param value The kNPJGLLICAD to set.
        * @return This builder for chaining.
@@ -1510,7 +1510,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+       * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
        * @param value The kNPJGLLICAD to add.
        * @return This builder for chaining.
        */
@@ -1523,7 +1523,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+       * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
        * @param values The kNPJGLLICAD to add.
        * @return This builder for chaining.
        */
@@ -1537,7 +1537,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 KNPJGLLICAD = 11;</code>
+       * <code>repeated uint32 KNPJGLLICAD = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearKNPJGLLICAD() {
@@ -1560,7 +1560,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJOrBuilder> dDNFEHGKHFOBuilder_;
 
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ> getDDNFEHGKHFOList() {
         if (dDNFEHGKHFOBuilder_ == null) {
@@ -1570,7 +1570,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public int getDDNFEHGKHFOCount() {
         if (dDNFEHGKHFOBuilder_ == null) {
@@ -1580,7 +1580,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ getDDNFEHGKHFO(int index) {
         if (dDNFEHGKHFOBuilder_ == null) {
@@ -1590,7 +1590,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder setDDNFEHGKHFO(
           int index, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ value) {
@@ -1605,7 +1605,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder setDDNFEHGKHFO(
           int index, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder builderForValue) {
@@ -1619,7 +1619,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder addDDNFEHGKHFO(emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ value) {
         if (dDNFEHGKHFOBuilder_ == null) {
@@ -1633,7 +1633,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder addDDNFEHGKHFO(
           int index, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ value) {
@@ -1648,7 +1648,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder addDDNFEHGKHFO(
           emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder builderForValue) {
@@ -1662,7 +1662,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder addDDNFEHGKHFO(
           int index, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder builderForValue) {
@@ -1676,7 +1676,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder addAllDDNFEHGKHFO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ> values) {
@@ -1691,7 +1691,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder clearDDNFEHGKHFO() {
         if (dDNFEHGKHFOBuilder_ == null) {
@@ -1704,7 +1704,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public Builder removeDDNFEHGKHFO(int index) {
         if (dDNFEHGKHFOBuilder_ == null) {
@@ -1717,14 +1717,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder getDDNFEHGKHFOBuilder(
           int index) {
         return internalGetDDNFEHGKHFOFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJOrBuilder getDDNFEHGKHFOOrBuilder(
           int index) {
@@ -1734,7 +1734,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJOrBuilder> 
            getDDNFEHGKHFOOrBuilderList() {
@@ -1745,14 +1745,14 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder addDDNFEHGKHFOBuilder() {
         return internalGetDDNFEHGKHFOFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder addDDNFEHGKHFOBuilder(
           int index) {
@@ -1760,7 +1760,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 15;</code>
+       * <code>repeated .PJFELCMPMKJ DDNFEHGKHFO = 20003;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PJFELCMPMKJOuterClass.PJFELCMPMKJ.Builder> 
            getDDNFEHGKHFOBuilderList() {
@@ -1783,7 +1783,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iECDLMNALEJ_ ;
       /**
-       * <code>uint32 IECDLMNALEJ = 9;</code>
+       * <code>uint32 IECDLMNALEJ = 20004;</code>
        * @return The iECDLMNALEJ.
        */
       @java.lang.Override
@@ -1791,7 +1791,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return iECDLMNALEJ_;
       }
       /**
-       * <code>uint32 IECDLMNALEJ = 9;</code>
+       * <code>uint32 IECDLMNALEJ = 20004;</code>
        * @param value The iECDLMNALEJ to set.
        * @return This builder for chaining.
        */
@@ -1803,7 +1803,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IECDLMNALEJ = 9;</code>
+       * <code>uint32 IECDLMNALEJ = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIECDLMNALEJ() {
@@ -1815,7 +1815,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
 
       private long mIHDAJBFNKE_ ;
       /**
-       * <code>uint64 MIHDAJBFNKE = 13;</code>
+       * <code>uint64 MIHDAJBFNKE = 20005;</code>
        * @return The mIHDAJBFNKE.
        */
       @java.lang.Override
@@ -1823,7 +1823,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return mIHDAJBFNKE_;
       }
       /**
-       * <code>uint64 MIHDAJBFNKE = 13;</code>
+       * <code>uint64 MIHDAJBFNKE = 20005;</code>
        * @param value The mIHDAJBFNKE to set.
        * @return This builder for chaining.
        */
@@ -1835,7 +1835,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 MIHDAJBFNKE = 13;</code>
+       * <code>uint64 MIHDAJBFNKE = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearMIHDAJBFNKE() {
@@ -1847,7 +1847,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fLGHAOCLOAJ_ ;
       /**
-       * <code>uint32 FLGHAOCLOAJ = 12;</code>
+       * <code>uint32 FLGHAOCLOAJ = 20006;</code>
        * @return The fLGHAOCLOAJ.
        */
       @java.lang.Override
@@ -1855,7 +1855,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return fLGHAOCLOAJ_;
       }
       /**
-       * <code>uint32 FLGHAOCLOAJ = 12;</code>
+       * <code>uint32 FLGHAOCLOAJ = 20006;</code>
        * @param value The fLGHAOCLOAJ to set.
        * @return This builder for chaining.
        */
@@ -1867,7 +1867,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FLGHAOCLOAJ = 12;</code>
+       * <code>uint32 FLGHAOCLOAJ = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearFLGHAOCLOAJ() {
@@ -1879,7 +1879,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nDLKHEFOAJF_ ;
       /**
-       * <code>uint32 NDLKHEFOAJF = 5;</code>
+       * <code>uint32 NDLKHEFOAJF = 20007;</code>
        * @return The nDLKHEFOAJF.
        */
       @java.lang.Override
@@ -1887,7 +1887,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return nDLKHEFOAJF_;
       }
       /**
-       * <code>uint32 NDLKHEFOAJF = 5;</code>
+       * <code>uint32 NDLKHEFOAJF = 20007;</code>
        * @param value The nDLKHEFOAJF to set.
        * @return This builder for chaining.
        */
@@ -1899,7 +1899,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 NDLKHEFOAJF = 5;</code>
+       * <code>uint32 NDLKHEFOAJF = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearNDLKHEFOAJF() {
@@ -1911,7 +1911,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int jLCDGPLJJMM_ ;
       /**
-       * <code>uint32 JLCDGPLJJMM = 6;</code>
+       * <code>uint32 JLCDGPLJJMM = 20008;</code>
        * @return The jLCDGPLJJMM.
        */
       @java.lang.Override
@@ -1919,7 +1919,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return jLCDGPLJJMM_;
       }
       /**
-       * <code>uint32 JLCDGPLJJMM = 6;</code>
+       * <code>uint32 JLCDGPLJJMM = 20008;</code>
        * @param value The jLCDGPLJJMM to set.
        * @return This builder for chaining.
        */
@@ -1931,7 +1931,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 JLCDGPLJJMM = 6;</code>
+       * <code>uint32 JLCDGPLJJMM = 20008;</code>
        * @return This builder for chaining.
        */
       public Builder clearJLCDGPLJJMM() {
@@ -1943,7 +1943,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dILPAMLKLCC_ ;
       /**
-       * <code>uint32 DILPAMLKLCC = 10;</code>
+       * <code>uint32 DILPAMLKLCC = 20009;</code>
        * @return The dILPAMLKLCC.
        */
       @java.lang.Override
@@ -1951,7 +1951,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return dILPAMLKLCC_;
       }
       /**
-       * <code>uint32 DILPAMLKLCC = 10;</code>
+       * <code>uint32 DILPAMLKLCC = 20009;</code>
        * @param value The dILPAMLKLCC to set.
        * @return This builder for chaining.
        */
@@ -1963,7 +1963,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DILPAMLKLCC = 10;</code>
+       * <code>uint32 DILPAMLKLCC = 20009;</code>
        * @return This builder for chaining.
        */
       public Builder clearDILPAMLKLCC() {
@@ -1975,7 +1975,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
 
       private long oAICLPJOICK_ ;
       /**
-       * <code>uint64 OAICLPJOICK = 4;</code>
+       * <code>uint64 OAICLPJOICK = 20010;</code>
        * @return The oAICLPJOICK.
        */
       @java.lang.Override
@@ -1983,7 +1983,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return oAICLPJOICK_;
       }
       /**
-       * <code>uint64 OAICLPJOICK = 4;</code>
+       * <code>uint64 OAICLPJOICK = 20010;</code>
        * @param value The oAICLPJOICK to set.
        * @return This builder for chaining.
        */
@@ -1995,7 +1995,7 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 OAICLPJOICK = 4;</code>
+       * <code>uint64 OAICLPJOICK = 20010;</code>
        * @return This builder for chaining.
        */
       public Builder clearOAICLPJOICK() {
@@ -2080,19 +2080,20 @@ public final class CKFHELMIGOPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CKFHELMIGOP.proto\032\021PJFELCMPMKJ.proto\"\250" +
-      "\003\n\013CKFHELMIGOP\0222\n\013CGNCCOMCOBA\030\010 \003(\0132\035.CK" +
-      "FHELMIGOP.CGNCCOMCOBAEntry\0222\n\013CCKHKMBCEG" +
-      "J\030\003 \003(\0132\035.CKFHELMIGOP.CCKHKMBCEGJEntry\022\023" +
-      "\n\013KNPJGLLICAD\030\013 \003(\r\022!\n\013DDNFEHGKHFO\030\017 \003(\013" +
-      "2\014.PJFELCMPMKJ\022\023\n\013IECDLMNALEJ\030\t \001(\r\022\023\n\013M" +
-      "IHDAJBFNKE\030\r \001(\004\022\023\n\013FLGHAOCLOAJ\030\014 \001(\r\022\023\n" +
-      "\013NDLKHEFOAJF\030\005 \001(\r\022\023\n\013JLCDGPLJJMM\030\006 \001(\r\022" +
-      "\023\n\013DILPAMLKLCC\030\n \001(\r\022\023\n\013OAICLPJOICK\030\004 \001(" +
-      "\004\0322\n\020CGNCCOMCOBAEntry\022\013\n\003key\030\001 \001(\004\022\r\n\005va" +
-      "lue\030\002 \001(\r:\0028\001\0322\n\020CCKHKMBCEGJEntry\022\013\n\003key" +
-      "\030\001 \001(\004\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n\021CKFHELMIGOP.proto\032\021PJFELCMPMKJ.proto\"\276" +
+      "\003\n\013CKFHELMIGOP\0224\n\013CGNCCOMCOBA\030\240\234\001 \003(\0132\035." +
+      "CKFHELMIGOP.CGNCCOMCOBAEntry\0224\n\013CCKHKMBC" +
+      "EGJ\030\241\234\001 \003(\0132\035.CKFHELMIGOP.CCKHKMBCEGJEnt" +
+      "ry\022\025\n\013KNPJGLLICAD\030\242\234\001 \003(\r\022#\n\013DDNFEHGKHFO" +
+      "\030\243\234\001 \003(\0132\014.PJFELCMPMKJ\022\025\n\013IECDLMNALEJ\030\244\234" +
+      "\001 \001(\r\022\025\n\013MIHDAJBFNKE\030\245\234\001 \001(\004\022\025\n\013FLGHAOCL" +
+      "OAJ\030\246\234\001 \001(\r\022\025\n\013NDLKHEFOAJF\030\247\234\001 \001(\r\022\025\n\013JL" +
+      "CDGPLJJMM\030\250\234\001 \001(\r\022\025\n\013DILPAMLKLCC\030\251\234\001 \001(\r" +
+      "\022\025\n\013OAICLPJOICK\030\252\234\001 \001(\004\0322\n\020CGNCCOMCOBAEn" +
+      "try\022\013\n\003key\030\001 \001(\004\022\r\n\005value\030\002 \001(\r:\0028\001\0322\n\020C" +
+      "CKHKMBCEGJEntry\022\013\n\003key\030\001 \001(\004\022\r\n\005value\030\002 " +
+      "\001(\r:\0028\001B\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Uint32Pair.proto";
 
 message FurnitureCurModuleArrangeCountNotify {
-  repeated Uint32Pair furniture_arrange_count_list = 10;
+  repeated Uint32Pair furniture_arrange_count_list = 5;
 }

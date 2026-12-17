@@ -31,31 +31,31 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 music_basic_id = 2;</code>
+     * <code>uint32 music_basic_id = 20000;</code>
      * @return The musicBasicId.
      */
     int getMusicBasicId();
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>bool is_new_record = 4;</code>
+     * <code>bool is_new_record = 20002;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>bool is_unlock_next_level = 3;</code>
+     * <code>bool is_unlock_next_level = 20003;</code>
      * @return The isUnlockNextLevel.
      */
     boolean getIsUnlockNextLevel();
 
     /**
-     * <code>uint64 ugc_guid = 5;</code>
+     * <code>uint64 ugc_guid = 20004;</code>
      * @return The ugcGuid.
      */
     long getUgcGuid();
@@ -102,10 +102,10 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.MusicGameSettleRspOuterClass.MusicGameSettleRsp.class, emu.grasscutter.net.proto.MusicGameSettleRspOuterClass.MusicGameSettleRsp.Builder.class);
     }
 
-    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 2;
+    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 20000;
     private int musicBasicId_ = 0;
     /**
-     * <code>uint32 music_basic_id = 2;</code>
+     * <code>uint32 music_basic_id = 20000;</code>
      * @return The musicBasicId.
      */
     @java.lang.Override
@@ -113,10 +113,10 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
       return musicBasicId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 20001;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
       return retcode_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 20002;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 4;</code>
+     * <code>bool is_new_record = 20002;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
       return isNewRecord_;
     }
 
-    public static final int IS_UNLOCK_NEXT_LEVEL_FIELD_NUMBER = 3;
+    public static final int IS_UNLOCK_NEXT_LEVEL_FIELD_NUMBER = 20003;
     private boolean isUnlockNextLevel_ = false;
     /**
-     * <code>bool is_unlock_next_level = 3;</code>
+     * <code>bool is_unlock_next_level = 20003;</code>
      * @return The isUnlockNextLevel.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
       return isUnlockNextLevel_;
     }
 
-    public static final int UGC_GUID_FIELD_NUMBER = 5;
+    public static final int UGC_GUID_FIELD_NUMBER = 20004;
     private long ugcGuid_ = 0L;
     /**
-     * <code>uint64 ugc_guid = 5;</code>
+     * <code>uint64 ugc_guid = 20004;</code>
      * @return The ugcGuid.
      */
     @java.lang.Override
@@ -171,44 +171,44 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       if (musicBasicId_ != 0) {
-        output.writeUInt32(2, musicBasicId_);
+        output.writeUInt32(20000, musicBasicId_);
       }
-      if (isUnlockNextLevel_ != false) {
-        output.writeBool(3, isUnlockNextLevel_);
+      if (retcode_ != 0) {
+        output.writeInt32(20001, retcode_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(4, isNewRecord_);
+        output.writeBool(20002, isNewRecord_);
+      }
+      if (isUnlockNextLevel_ != false) {
+        output.writeBool(20003, isUnlockNextLevel_);
       }
       if (ugcGuid_ != 0L) {
-        output.writeUInt64(5, ugcGuid_);
+        output.writeUInt64(20004, ugcGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
       if (musicBasicId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, musicBasicId_);
+          .computeUInt32Size(20000, musicBasicId_);
       }
-      if (isUnlockNextLevel_ != false) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isUnlockNextLevel_);
+          .computeInt32Size(20001, retcode_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isNewRecord_);
+          .computeBoolSize(20002, isNewRecord_);
+      }
+      if (isUnlockNextLevel_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20003, isUnlockNextLevel_);
       }
       if (ugcGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, ugcGuid_);
+          .computeUInt64Size(20004, ugcGuid_);
       }
       return size;
     }
@@ -505,31 +505,31 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
+              case 160000: {
                 musicBasicId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
-                isUnlockNextLevel_ = input.readBool();
-                bitField0_ |= 0x00000008;
+              } // case 160000
+              case 160008: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 32: {
+              } // case 160008
+              case 160016: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 40: {
+              } // case 160016
+              case 160024: {
+                isUnlockNextLevel_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
                 ugcGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
+              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -549,7 +549,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
 
       private int musicBasicId_ ;
       /**
-       * <code>uint32 music_basic_id = 2;</code>
+       * <code>uint32 music_basic_id = 20000;</code>
        * @return The musicBasicId.
        */
       @java.lang.Override
@@ -557,7 +557,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return musicBasicId_;
       }
       /**
-       * <code>uint32 music_basic_id = 2;</code>
+       * <code>uint32 music_basic_id = 20000;</code>
        * @param value The musicBasicId to set.
        * @return This builder for chaining.
        */
@@ -569,7 +569,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 music_basic_id = 2;</code>
+       * <code>uint32 music_basic_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMusicBasicId() {
@@ -581,7 +581,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -589,7 +589,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 20001;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -601,7 +601,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -613,7 +613,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 20002;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -621,7 +621,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 20002;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -633,7 +633,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -645,7 +645,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
 
       private boolean isUnlockNextLevel_ ;
       /**
-       * <code>bool is_unlock_next_level = 3;</code>
+       * <code>bool is_unlock_next_level = 20003;</code>
        * @return The isUnlockNextLevel.
        */
       @java.lang.Override
@@ -653,7 +653,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return isUnlockNextLevel_;
       }
       /**
-       * <code>bool is_unlock_next_level = 3;</code>
+       * <code>bool is_unlock_next_level = 20003;</code>
        * @param value The isUnlockNextLevel to set.
        * @return This builder for chaining.
        */
@@ -665,7 +665,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_unlock_next_level = 3;</code>
+       * <code>bool is_unlock_next_level = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUnlockNextLevel() {
@@ -677,7 +677,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
 
       private long ugcGuid_ ;
       /**
-       * <code>uint64 ugc_guid = 5;</code>
+       * <code>uint64 ugc_guid = 20004;</code>
        * @return The ugcGuid.
        */
       @java.lang.Override
@@ -685,7 +685,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return ugcGuid_;
       }
       /**
-       * <code>uint64 ugc_guid = 5;</code>
+       * <code>uint64 ugc_guid = 20004;</code>
        * @param value The ugcGuid to set.
        * @return This builder for chaining.
        */
@@ -697,7 +697,7 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint64 ugc_guid = 5;</code>
+       * <code>uint64 ugc_guid = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcGuid() {
@@ -772,11 +772,12 @@ public final class MusicGameSettleRspOuterClass extends com.google.protobuf.Gene
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\030MusicGameSettleRsp.proto\"\204\001\n\022MusicGame" +
-      "SettleRsp\022\026\n\016music_basic_id\030\002 \001(\r\022\017\n\007ret" +
-      "code\030\001 \001(\005\022\025\n\ris_new_record\030\004 \001(\010\022\034\n\024is_" +
-      "unlock_next_level\030\003 \001(\010\022\020\n\010ugc_guid\030\005 \001(" +
-      "\004B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\030MusicGameSettleRsp.proto\"\216\001\n\022MusicGame" +
+      "SettleRsp\022\030\n\016music_basic_id\030\240\234\001 \001(\r\022\021\n\007r" +
+      "etcode\030\241\234\001 \001(\005\022\027\n\ris_new_record\030\242\234\001 \001(\010\022" +
+      "\036\n\024is_unlock_next_level\030\243\234\001 \001(\010\022\022\n\010ugc_g" +
+      "uid\030\244\234\001 \001(\004B\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

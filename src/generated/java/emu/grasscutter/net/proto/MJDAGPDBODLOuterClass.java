@@ -31,41 +31,41 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB> 
         getLevelInfoListList();
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB getLevelInfoList(int index);
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDBOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDBOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+     * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
      * @return A list containing the jIKILCKLNBG.
      */
     java.util.List<java.lang.Integer> getJIKILCKLNBGList();
     /**
-     * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+     * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
      * @return The count of jIKILCKLNBG.
      */
     int getJIKILCKLNBGCount();
     /**
-     * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+     * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
      * @param index The index of the element to return.
      * @return The jIKILCKLNBG at the given index.
      */
@@ -115,18 +115,18 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MJDAGPDBODLOuterClass.MJDAGPDBODL.class, emu.grasscutter.net.proto.MJDAGPDBODLOuterClass.MJDAGPDBODL.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB> levelInfoList_;
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDBOrBuilder> 
@@ -134,21 +134,21 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_;
     }
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+     * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDBOrBuilder getLevelInfoListOrBuilder(
@@ -156,12 +156,12 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_.get(index);
     }
 
-    public static final int JIKILCKLNBG_FIELD_NUMBER = 11;
+    public static final int JIKILCKLNBG_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jIKILCKLNBG_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+     * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
      * @return A list containing the jIKILCKLNBG.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
       return jIKILCKLNBG_;
     }
     /**
-     * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+     * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
      * @return The count of jIKILCKLNBG.
      */
     public int getJIKILCKLNBGCount() {
       return jIKILCKLNBG_.size();
     }
     /**
-     * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+     * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
      * @param index The index of the element to return.
      * @return The jIKILCKLNBG at the given index.
      */
@@ -202,10 +202,10 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(1, levelInfoList_.get(i));
+        output.writeMessage(20000, levelInfoList_.get(i));
       }
       if (getJIKILCKLNBGList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(jIKILCKLNBGMemoizedSerializedSize);
       }
       for (int i = 0; i < jIKILCKLNBG_.size(); i++) {
@@ -222,7 +222,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(levelInfoList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
       {
         int dataSize = 0;
@@ -232,7 +232,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getJIKILCKLNBGList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -549,7 +549,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB m =
                     input.readMessage(
                         emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.parser(),
@@ -561,14 +561,14 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 88: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
                 ensureJIKILCKLNBGIsMutable();
                 jIKILCKLNBG_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureJIKILCKLNBGIsMutable();
@@ -577,7 +577,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -608,7 +608,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB, emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder, emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDBOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -618,7 +618,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -628,7 +628,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -638,7 +638,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB value) {
@@ -653,7 +653,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder builderForValue) {
@@ -667,7 +667,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB value) {
         if (levelInfoListBuilder_ == null) {
@@ -681,7 +681,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB value) {
@@ -696,7 +696,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder builderForValue) {
@@ -710,7 +710,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder builderForValue) {
@@ -724,7 +724,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB> values) {
@@ -739,7 +739,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -752,7 +752,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -765,14 +765,14 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDBOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -782,7 +782,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDBOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -793,14 +793,14 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.getDefaultInstance());
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder addLevelInfoListBuilder(
           int index) {
@@ -808,7 +808,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.getDefaultInstance());
       }
       /**
-       * <code>repeated .KDIBMDNOKDB level_info_list = 1;</code>
+       * <code>repeated .KDIBMDNOKDB level_info_list = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KDIBMDNOKDBOuterClass.KDIBMDNOKDB.Builder> 
            getLevelInfoListBuilderList() {
@@ -837,7 +837,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+       * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
        * @return A list containing the jIKILCKLNBG.
        */
       public java.util.List<java.lang.Integer>
@@ -846,14 +846,14 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return jIKILCKLNBG_;
       }
       /**
-       * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+       * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
        * @return The count of jIKILCKLNBG.
        */
       public int getJIKILCKLNBGCount() {
         return jIKILCKLNBG_.size();
       }
       /**
-       * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+       * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
        * @param index The index of the element to return.
        * @return The jIKILCKLNBG at the given index.
        */
@@ -861,7 +861,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return jIKILCKLNBG_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+       * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
        * @param index The index to set the value at.
        * @param value The jIKILCKLNBG to set.
        * @return This builder for chaining.
@@ -876,7 +876,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+       * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
        * @param value The jIKILCKLNBG to add.
        * @return This builder for chaining.
        */
@@ -889,7 +889,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+       * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
        * @param values The jIKILCKLNBG to add.
        * @return This builder for chaining.
        */
@@ -903,7 +903,7 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JIKILCKLNBG = 11;</code>
+       * <code>repeated uint32 JIKILCKLNBG = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJIKILCKLNBG() {
@@ -978,10 +978,10 @@ public final class MJDAGPDBODLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MJDAGPDBODL.proto\032\021KDIBMDNOKDB.proto\"I" +
-      "\n\013MJDAGPDBODL\022%\n\017level_info_list\030\001 \003(\0132\014" +
-      ".KDIBMDNOKDB\022\023\n\013JIKILCKLNBG\030\013 \003(\rB\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n\021MJDAGPDBODL.proto\032\021KDIBMDNOKDB.proto\"M" +
+      "\n\013MJDAGPDBODL\022\'\n\017level_info_list\030\240\234\001 \003(\013" +
+      "2\014.KDIBMDNOKDB\022\025\n\013JIKILCKLNBG\030\241\234\001 \003(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

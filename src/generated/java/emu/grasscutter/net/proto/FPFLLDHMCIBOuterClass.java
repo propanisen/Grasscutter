@@ -31,25 +31,25 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> 
         getAvatarListList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index);
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     int getAvatarListCount();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
         getAvatarListOrBuilderList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FPFLLDHMCIBOuterClass.FPFLLDHMCIB.class, emu.grasscutter.net.proto.FPFLLDHMCIBOuterClass.FPFLLDHMCIB.Builder.class);
     }
 
-    public static final int AVATAR_LIST_FIELD_NUMBER = 6;
+    public static final int AVATAR_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarList_;
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     @java.lang.Override
     public int getAvatarListCount() {
       return avatarList_.size();
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
       return avatarList_.get(index);
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
@@ -153,7 +153,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < avatarList_.size(); i++) {
-        output.writeMessage(6, avatarList_.get(i));
+        output.writeMessage(10, avatarList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 82: {
                 emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.parser(),
@@ -469,7 +469,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
                   avatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> avatarListBuilder_;
 
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
         if (avatarListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public int getAvatarListCount() {
         if (avatarListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -545,7 +545,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder addAvatarList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
         if (avatarListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -588,7 +588,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder addAvatarList(
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> values) {
@@ -631,7 +631,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public Builder removeAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder getAvatarListBuilder(
           int index) {
         return internalGetAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
            getAvatarListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder() {
         return internalGetAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 6;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder> 
            getAvatarListBuilderList() {
@@ -787,7 +787,7 @@ public final class FPFLLDHMCIBOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021FPFLLDHMCIB.proto\032\031_ActivityAvatarInfo" +
-      ".proto\"8\n\013FPFLLDHMCIB\022)\n\013avatar_list\030\006 \003" +
+      ".proto\"8\n\013FPFLLDHMCIB\022)\n\013avatar_list\030\n \003" +
       "(\0132\024._ActivityAvatarInfoB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };

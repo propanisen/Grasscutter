@@ -31,84 +31,84 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getLastUsedMaterialListList();
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getLastUsedMaterialList(int index);
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     int getLastUsedMaterialListCount();
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getLastUsedMaterialListOrBuilderList();
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getLastUsedMaterialListOrBuilder(
         int index);
 
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 4;</code>
      * @return Whether the rot field is set.
      */
     boolean hasRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 4;</code>
      * @return The rot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 4;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
 
     /**
-     * <code>uint32 gadget_entity_id = 6;</code>
+     * <code>uint32 gadget_entity_id = 15;</code>
      * @return The gadgetEntityId.
      */
     int getGadgetEntityId();
 
     /**
-     * <code>uint32 _collect_finish_time = 3;</code>
+     * <code>uint32 _collect_finish_time = 9;</code>
      * @return The collectFinishTime.
      */
     int getCollectFinishTime();
 
     /**
-     * <code>._WispCageState state = 7;</code>
+     * <code>._WispCageState state = 10;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>._WispCageState state = 7;</code>
+     * <code>._WispCageState state = 10;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.WispCageState._WispCageState getState();
 
     /**
-     * <code>uint32 scene_id = 9;</code>
+     * <code>uint32 scene_id = 7;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -158,10 +158,10 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 14;
+    public static final int POS_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -169,7 +169,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -177,25 +177,25 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int _LAST_USED_MATERIAL_LIST_FIELD_NUMBER = 15;
+    public static final int _LAST_USED_MATERIAL_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> LastUsedMaterialList_;
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getLastUsedMaterialListList() {
       return LastUsedMaterialList_;
     }
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -203,21 +203,21 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return LastUsedMaterialList_;
     }
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     @java.lang.Override
     public int getLastUsedMaterialListCount() {
       return LastUsedMaterialList_.size();
     }
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getLastUsedMaterialList(int index) {
       return LastUsedMaterialList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+     * <code>repeated .ItemParam _last_used_material_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getLastUsedMaterialListOrBuilder(
@@ -225,10 +225,10 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return LastUsedMaterialList_.get(index);
     }
 
-    public static final int ROT_FIELD_NUMBER = 13;
+    public static final int ROT_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 4;</code>
      * @return Whether the rot field is set.
      */
     @java.lang.Override
@@ -236,7 +236,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 4;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -244,17 +244,17 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
 
-    public static final int GADGET_ENTITY_ID_FIELD_NUMBER = 6;
+    public static final int GADGET_ENTITY_ID_FIELD_NUMBER = 15;
     private int gadgetEntityId_ = 0;
     /**
-     * <code>uint32 gadget_entity_id = 6;</code>
+     * <code>uint32 gadget_entity_id = 15;</code>
      * @return The gadgetEntityId.
      */
     @java.lang.Override
@@ -262,10 +262,10 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return gadgetEntityId_;
     }
 
-    public static final int _COLLECT_FINISH_TIME_FIELD_NUMBER = 3;
+    public static final int _COLLECT_FINISH_TIME_FIELD_NUMBER = 9;
     private int CollectFinishTime_ = 0;
     /**
-     * <code>uint32 _collect_finish_time = 3;</code>
+     * <code>uint32 _collect_finish_time = 9;</code>
      * @return The collectFinishTime.
      */
     @java.lang.Override
@@ -273,17 +273,17 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return CollectFinishTime_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 7;
+    public static final int STATE_FIELD_NUMBER = 10;
     private int state_ = 0;
     /**
-     * <code>._WispCageState state = 7;</code>
+     * <code>._WispCageState state = 10;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>._WispCageState state = 7;</code>
+     * <code>._WispCageState state = 10;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.WispCageState._WispCageState getState() {
@@ -291,10 +291,10 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       return result == null ? emu.grasscutter.net.proto.WispCageState._WispCageState.UNRECOGNIZED : result;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 9;
+    public static final int SCENE_ID_FIELD_NUMBER = 7;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 9;</code>
+     * <code>uint32 scene_id = 7;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -316,54 +316,38 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (CollectFinishTime_ != 0) {
-        output.writeUInt32(3, CollectFinishTime_);
-      }
-      if (gadgetEntityId_ != 0) {
-        output.writeUInt32(6, gadgetEntityId_);
-      }
-      if (state_ != emu.grasscutter.net.proto.WispCageState._WispCageState._WispCageState_WISP_CAGE_STATE_NOT_EXIST.getNumber()) {
-        output.writeEnum(7, state_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(9, sceneId_);
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(13, getRot());
+        output.writeMessage(4, getRot());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getPos());
+        output.writeMessage(5, getPos());
       }
       for (int i = 0; i < LastUsedMaterialList_.size(); i++) {
-        output.writeMessage(15, LastUsedMaterialList_.get(i));
+        output.writeMessage(6, LastUsedMaterialList_.get(i));
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(7, sceneId_);
+      }
+      if (CollectFinishTime_ != 0) {
+        output.writeUInt32(9, CollectFinishTime_);
+      }
+      if (state_ != emu.grasscutter.net.proto.WispCageState._WispCageState._WispCageState_WISP_CAGE_STATE_NOT_EXIST.getNumber()) {
+        output.writeEnum(10, state_);
+      }
+      if (gadgetEntityId_ != 0) {
+        output.writeUInt32(15, gadgetEntityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (CollectFinishTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, CollectFinishTime_);
-      }
-      if (gadgetEntityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, gadgetEntityId_);
-      }
-      if (state_ != emu.grasscutter.net.proto.WispCageState._WispCageState._WispCageState_WISP_CAGE_STATE_NOT_EXIST.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, state_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, sceneId_);
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getRot());
+          .computeMessageSize(4, getRot());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPos());
+          .computeMessageSize(5, getPos());
       }
 
           {
@@ -374,6 +358,22 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
             }
             size += 1 * count;
           }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, sceneId_);
+      }
+      if (CollectFinishTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, CollectFinishTime_);
+      }
+      if (state_ != emu.grasscutter.net.proto.WispCageState._WispCageState._WispCageState_WISP_CAGE_STATE_NOT_EXIST.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(10, state_);
+      }
+      if (gadgetEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, gadgetEntityId_);
+      }
       return size;
     }
     @java.lang.Override
@@ -762,41 +762,21 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 24: {
-                CollectFinishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 48: {
-                gadgetEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 56: {
-                state_ = input.readEnum();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 56
-              case 72: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 72
-              case 106: {
+              case 34: {
                 input.readMessage(
                     internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 106
-              case 114: {
+              } // case 34
+              case 42: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
-              case 122: {
+              } // case 42
+              case 50: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -808,7 +788,27 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
                   LastUsedMaterialListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 50
+              case 56: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 72: {
+                CollectFinishTime_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
+              case 80: {
+                state_ = input.readEnum();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 80
+              case 120: {
+                gadgetEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -830,14 +830,14 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -848,7 +848,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -862,7 +862,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -876,7 +876,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -897,7 +897,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -910,7 +910,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -918,7 +918,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -929,7 +929,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -958,7 +958,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> LastUsedMaterialListBuilder_;
 
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getLastUsedMaterialListList() {
         if (LastUsedMaterialListBuilder_ == null) {
@@ -968,7 +968,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public int getLastUsedMaterialListCount() {
         if (LastUsedMaterialListBuilder_ == null) {
@@ -978,7 +978,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getLastUsedMaterialList(int index) {
         if (LastUsedMaterialListBuilder_ == null) {
@@ -988,7 +988,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder setLastUsedMaterialList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -1003,7 +1003,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder setLastUsedMaterialList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1017,7 +1017,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder addLastUsedMaterialList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (LastUsedMaterialListBuilder_ == null) {
@@ -1031,7 +1031,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder addLastUsedMaterialList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -1046,7 +1046,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder addLastUsedMaterialList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1060,7 +1060,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder addLastUsedMaterialList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1074,7 +1074,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder addAllLastUsedMaterialList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -1089,7 +1089,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder clearLastUsedMaterialList() {
         if (LastUsedMaterialListBuilder_ == null) {
@@ -1102,7 +1102,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public Builder removeLastUsedMaterialList(int index) {
         if (LastUsedMaterialListBuilder_ == null) {
@@ -1115,14 +1115,14 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getLastUsedMaterialListBuilder(
           int index) {
         return internalGetLastUsedMaterialListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getLastUsedMaterialListOrBuilder(
           int index) {
@@ -1132,7 +1132,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getLastUsedMaterialListOrBuilderList() {
@@ -1143,14 +1143,14 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addLastUsedMaterialListBuilder() {
         return internalGetLastUsedMaterialListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addLastUsedMaterialListBuilder(
           int index) {
@@ -1158,7 +1158,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam _last_used_material_list = 15;</code>
+       * <code>repeated .ItemParam _last_used_material_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getLastUsedMaterialListBuilderList() {
@@ -1183,14 +1183,14 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -1201,7 +1201,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -1215,7 +1215,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1229,7 +1229,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -1250,7 +1250,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        */
       public Builder clearRot() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1263,7 +1263,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
         bitField0_ |= 0x00000004;
@@ -1271,7 +1271,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -1282,7 +1282,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1300,7 +1300,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
 
       private int gadgetEntityId_ ;
       /**
-       * <code>uint32 gadget_entity_id = 6;</code>
+       * <code>uint32 gadget_entity_id = 15;</code>
        * @return The gadgetEntityId.
        */
       @java.lang.Override
@@ -1308,7 +1308,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return gadgetEntityId_;
       }
       /**
-       * <code>uint32 gadget_entity_id = 6;</code>
+       * <code>uint32 gadget_entity_id = 15;</code>
        * @param value The gadgetEntityId to set.
        * @return This builder for chaining.
        */
@@ -1320,7 +1320,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 gadget_entity_id = 6;</code>
+       * <code>uint32 gadget_entity_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetEntityId() {
@@ -1332,7 +1332,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
 
       private int CollectFinishTime_ ;
       /**
-       * <code>uint32 _collect_finish_time = 3;</code>
+       * <code>uint32 _collect_finish_time = 9;</code>
        * @return The collectFinishTime.
        */
       @java.lang.Override
@@ -1340,7 +1340,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return CollectFinishTime_;
       }
       /**
-       * <code>uint32 _collect_finish_time = 3;</code>
+       * <code>uint32 _collect_finish_time = 9;</code>
        * @param value The collectFinishTime to set.
        * @return This builder for chaining.
        */
@@ -1352,7 +1352,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _collect_finish_time = 3;</code>
+       * <code>uint32 _collect_finish_time = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCollectFinishTime() {
@@ -1364,14 +1364,14 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
 
       private int state_ = 0;
       /**
-       * <code>._WispCageState state = 7;</code>
+       * <code>._WispCageState state = 10;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>._WispCageState state = 7;</code>
+       * <code>._WispCageState state = 10;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -1382,7 +1382,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._WispCageState state = 7;</code>
+       * <code>._WispCageState state = 10;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -1391,7 +1391,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return result == null ? emu.grasscutter.net.proto.WispCageState._WispCageState.UNRECOGNIZED : result;
       }
       /**
-       * <code>._WispCageState state = 7;</code>
+       * <code>._WispCageState state = 10;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1404,7 +1404,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._WispCageState state = 7;</code>
+       * <code>._WispCageState state = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -1416,7 +1416,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 7;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -1424,7 +1424,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 7;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -1436,7 +1436,7 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 scene_id = 9;</code>
+       * <code>uint32 scene_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1513,12 +1513,12 @@ public final class WispCageData extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\023_WispCageData.proto\032\017ItemParam.proto\032\014" +
       "Vector.proto\032\024_WispCageState.proto\"\323\001\n\r_" +
-      "WispCageData\022\024\n\003pos\030\016 \001(\0132\007.Vector\022,\n\030_l" +
-      "ast_used_material_list\030\017 \003(\0132\n.ItemParam" +
-      "\022\024\n\003rot\030\r \001(\0132\007.Vector\022\030\n\020gadget_entity_" +
-      "id\030\006 \001(\r\022\034\n\024_collect_finish_time\030\003 \001(\r\022\036" +
-      "\n\005state\030\007 \001(\0162\017._WispCageState\022\020\n\010scene_" +
-      "id\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "WispCageData\022\024\n\003pos\030\005 \001(\0132\007.Vector\022,\n\030_l" +
+      "ast_used_material_list\030\006 \003(\0132\n.ItemParam" +
+      "\022\024\n\003rot\030\004 \001(\0132\007.Vector\022\030\n\020gadget_entity_" +
+      "id\030\017 \001(\r\022\034\n\024_collect_finish_time\030\t \001(\r\022\036" +
+      "\n\005state\030\n \001(\0162\017._WispCageState\022\020\n\010scene_" +
+      "id\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

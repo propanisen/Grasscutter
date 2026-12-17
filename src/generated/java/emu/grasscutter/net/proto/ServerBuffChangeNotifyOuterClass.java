@@ -31,76 +31,76 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> 
         getServerBuffListList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index);
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     int getServerBuffListCount();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
         getServerBuffListOrBuilderList();
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 entity_id_list = 9;</code>
+     * <code>repeated uint32 entity_id_list = 1;</code>
      * @return A list containing the entityIdList.
      */
     java.util.List<java.lang.Integer> getEntityIdListList();
     /**
-     * <code>repeated uint32 entity_id_list = 9;</code>
+     * <code>repeated uint32 entity_id_list = 1;</code>
      * @return The count of entityIdList.
      */
     int getEntityIdListCount();
     /**
-     * <code>repeated uint32 entity_id_list = 9;</code>
+     * <code>repeated uint32 entity_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The entityIdList at the given index.
      */
     int getEntityIdList(int index);
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 4;</code>
+     * <code>repeated uint64 avatar_guid_list = 11;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 4;</code>
+     * <code>repeated uint64 avatar_guid_list = 11;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 4;</code>
+     * <code>repeated uint64 avatar_guid_list = 11;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
     long getAvatarGuidList(int index);
 
     /**
-     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
      * @return The enum numeric value on the wire for serverBuffChangeType.
      */
     int getServerBuffChangeTypeValue();
     /**
-     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
      * @return The serverBuffChangeType.
      */
     emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType getServerBuffChangeType();
 
     /**
-     * <code>bool is_creature_buff = 3;</code>
+     * <code>bool is_creature_buff = 15;</code>
      * @return The isCreatureBuff.
      */
     boolean getIsCreatureBuff();
@@ -268,18 +268,18 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       // @@protoc_insertion_point(enum_scope:ServerBuffChangeNotify.ServerBuffChangeType)
     }
 
-    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 14;
+    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_;
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
@@ -287,21 +287,21 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       return serverBuffList_;
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     @java.lang.Override
     public int getServerBuffListCount() {
       return serverBuffList_.size();
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
       return serverBuffList_.get(index);
     }
     /**
-     * <code>repeated .ServerBuff server_buff_list = 14;</code>
+     * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
@@ -309,12 +309,12 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       return serverBuffList_.get(index);
     }
 
-    public static final int ENTITY_ID_LIST_FIELD_NUMBER = 9;
+    public static final int ENTITY_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList entityIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 entity_id_list = 9;</code>
+     * <code>repeated uint32 entity_id_list = 1;</code>
      * @return A list containing the entityIdList.
      */
     @java.lang.Override
@@ -323,14 +323,14 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       return entityIdList_;
     }
     /**
-     * <code>repeated uint32 entity_id_list = 9;</code>
+     * <code>repeated uint32 entity_id_list = 1;</code>
      * @return The count of entityIdList.
      */
     public int getEntityIdListCount() {
       return entityIdList_.size();
     }
     /**
-     * <code>repeated uint32 entity_id_list = 9;</code>
+     * <code>repeated uint32 entity_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The entityIdList at the given index.
      */
@@ -339,12 +339,12 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
     }
     private int entityIdListMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 4;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 4;</code>
+     * <code>repeated uint64 avatar_guid_list = 11;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -353,14 +353,14 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 4;</code>
+     * <code>repeated uint64 avatar_guid_list = 11;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 4;</code>
+     * <code>repeated uint64 avatar_guid_list = 11;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -369,17 +369,17 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
     }
     private int avatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int SERVER_BUFF_CHANGE_TYPE_FIELD_NUMBER = 1;
+    public static final int SERVER_BUFF_CHANGE_TYPE_FIELD_NUMBER = 3;
     private int serverBuffChangeType_ = 0;
     /**
-     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
      * @return The enum numeric value on the wire for serverBuffChangeType.
      */
     @java.lang.Override public int getServerBuffChangeTypeValue() {
       return serverBuffChangeType_;
     }
     /**
-     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+     * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
      * @return The serverBuffChangeType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType getServerBuffChangeType() {
@@ -387,10 +387,10 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       return result == null ? emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType.UNRECOGNIZED : result;
     }
 
-    public static final int IS_CREATURE_BUFF_FIELD_NUMBER = 3;
+    public static final int IS_CREATURE_BUFF_FIELD_NUMBER = 15;
     private boolean isCreatureBuff_ = false;
     /**
-     * <code>bool is_creature_buff = 3;</code>
+     * <code>bool is_creature_buff = 15;</code>
      * @return The isCreatureBuff.
      */
     @java.lang.Override
@@ -413,55 +413,33 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (serverBuffChangeType_ != emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType.ServerBuffChangeType_ADD_SERVER_BUFF.getNumber()) {
-        output.writeEnum(1, serverBuffChangeType_);
-      }
-      if (isCreatureBuff_ != false) {
-        output.writeBool(3, isCreatureBuff_);
-      }
-      if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(34);
-        output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < avatarGuidList_.size(); i++) {
-        output.writeUInt64NoTag(avatarGuidList_.getLong(i));
-      }
       if (getEntityIdListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(entityIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < entityIdList_.size(); i++) {
         output.writeUInt32NoTag(entityIdList_.getInt(i));
       }
+      if (serverBuffChangeType_ != emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType.ServerBuffChangeType_ADD_SERVER_BUFF.getNumber()) {
+        output.writeEnum(3, serverBuffChangeType_);
+      }
       for (int i = 0; i < serverBuffList_.size(); i++) {
-        output.writeMessage(14, serverBuffList_.get(i));
+        output.writeMessage(8, serverBuffList_.get(i));
+      }
+      if (getAvatarGuidListList().size() > 0) {
+        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < avatarGuidList_.size(); i++) {
+        output.writeUInt64NoTag(avatarGuidList_.getLong(i));
+      }
+      if (isCreatureBuff_ != false) {
+        output.writeBool(15, isCreatureBuff_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (serverBuffChangeType_ != emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType.ServerBuffChangeType_ADD_SERVER_BUFF.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, serverBuffChangeType_);
-      }
-      if (isCreatureBuff_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isCreatureBuff_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < avatarGuidList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt64SizeNoTag(avatarGuidList_.getLong(i));
-        }
-        size += dataSize;
-        if (!getAvatarGuidListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        avatarGuidListMemoizedSerializedSize = dataSize;
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < entityIdList_.size(); i++) {
@@ -476,6 +454,10 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         }
         entityIdListMemoizedSerializedSize = dataSize;
       }
+      if (serverBuffChangeType_ != emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType.ServerBuffChangeType_ADD_SERVER_BUFF.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(3, serverBuffChangeType_);
+      }
 
           {
             final int count = serverBuffList_.size();
@@ -485,6 +467,24 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < avatarGuidList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt64SizeNoTag(avatarGuidList_.getLong(i));
+        }
+        size += dataSize;
+        if (!getAvatarGuidListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        avatarGuidListMemoizedSerializedSize = dataSize;
+      }
+      if (isCreatureBuff_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isCreatureBuff_);
+      }
       return size;
     }
     @java.lang.Override
@@ -841,38 +841,12 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 8: {
-                serverBuffChangeType_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 24: {
-                isCreatureBuff_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 32: {
-                long v = input.readUInt64();
-                ensureAvatarGuidListIsMutable();
-                avatarGuidList_.addLong(v);
-                break;
-              } // case 32
-              case 34: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureAvatarGuidListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  avatarGuidList_.addLong(input.readUInt64());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 34
-              case 72: {
                 int v = input.readUInt32();
                 ensureEntityIdListIsMutable();
                 entityIdList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEntityIdListIsMutable();
@@ -881,8 +855,13 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 114: {
+              } // case 10
+              case 24: {
+                serverBuffChangeType_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 24
+              case 66: {
                 emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.parser(),
@@ -894,7 +873,28 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
                   serverBuffListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 66
+              case 88: {
+                long v = input.readUInt64();
+                ensureAvatarGuidListIsMutable();
+                avatarGuidList_.addLong(v);
+                break;
+              } // case 88
+              case 90: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureAvatarGuidListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  avatarGuidList_.addLong(input.readUInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 90
+              case 120: {
+                isCreatureBuff_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -925,7 +925,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> serverBuffListBuilder_;
 
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
         if (serverBuffListBuilder_ == null) {
@@ -935,7 +935,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public int getServerBuffListCount() {
         if (serverBuffListBuilder_ == null) {
@@ -945,7 +945,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -955,7 +955,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -970,7 +970,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -984,7 +984,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder addServerBuffList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
         if (serverBuffListBuilder_ == null) {
@@ -998,7 +998,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -1013,7 +1013,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder addServerBuffList(
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1027,7 +1027,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1041,7 +1041,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
@@ -1056,7 +1056,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
@@ -1069,7 +1069,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public Builder removeServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -1082,14 +1082,14 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder getServerBuffListBuilder(
           int index) {
         return internalGetServerBuffListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
           int index) {
@@ -1099,7 +1099,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
            getServerBuffListOrBuilderList() {
@@ -1110,14 +1110,14 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder() {
         return internalGetServerBuffListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder(
           int index) {
@@ -1125,7 +1125,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
             index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 14;</code>
+       * <code>repeated .ServerBuff server_buff_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder> 
            getServerBuffListBuilderList() {
@@ -1154,7 +1154,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 9;</code>
+       * <code>repeated uint32 entity_id_list = 1;</code>
        * @return A list containing the entityIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1163,14 +1163,14 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return entityIdList_;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 9;</code>
+       * <code>repeated uint32 entity_id_list = 1;</code>
        * @return The count of entityIdList.
        */
       public int getEntityIdListCount() {
         return entityIdList_.size();
       }
       /**
-       * <code>repeated uint32 entity_id_list = 9;</code>
+       * <code>repeated uint32 entity_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The entityIdList at the given index.
        */
@@ -1178,7 +1178,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return entityIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 entity_id_list = 9;</code>
+       * <code>repeated uint32 entity_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The entityIdList to set.
        * @return This builder for chaining.
@@ -1193,7 +1193,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 9;</code>
+       * <code>repeated uint32 entity_id_list = 1;</code>
        * @param value The entityIdList to add.
        * @return This builder for chaining.
        */
@@ -1206,7 +1206,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 9;</code>
+       * <code>repeated uint32 entity_id_list = 1;</code>
        * @param values The entityIdList to add.
        * @return This builder for chaining.
        */
@@ -1220,7 +1220,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 9;</code>
+       * <code>repeated uint32 entity_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityIdList() {
@@ -1238,7 +1238,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 4;</code>
+       * <code>repeated uint64 avatar_guid_list = 11;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -1247,14 +1247,14 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 4;</code>
+       * <code>repeated uint64 avatar_guid_list = 11;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 4;</code>
+       * <code>repeated uint64 avatar_guid_list = 11;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -1262,7 +1262,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 4;</code>
+       * <code>repeated uint64 avatar_guid_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -1277,7 +1277,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 4;</code>
+       * <code>repeated uint64 avatar_guid_list = 11;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -1290,7 +1290,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 4;</code>
+       * <code>repeated uint64 avatar_guid_list = 11;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -1304,7 +1304,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 4;</code>
+       * <code>repeated uint64 avatar_guid_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -1316,14 +1316,14 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
 
       private int serverBuffChangeType_ = 0;
       /**
-       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
        * @return The enum numeric value on the wire for serverBuffChangeType.
        */
       @java.lang.Override public int getServerBuffChangeTypeValue() {
         return serverBuffChangeType_;
       }
       /**
-       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
        * @param value The enum numeric value on the wire for serverBuffChangeType to set.
        * @return This builder for chaining.
        */
@@ -1334,7 +1334,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
        * @return The serverBuffChangeType.
        */
       @java.lang.Override
@@ -1343,7 +1343,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return result == null ? emu.grasscutter.net.proto.ServerBuffChangeNotifyOuterClass.ServerBuffChangeNotify.ServerBuffChangeType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
        * @param value The serverBuffChangeType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1356,7 +1356,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 1;</code>
+       * <code>.ServerBuffChangeNotify.ServerBuffChangeType server_buff_change_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearServerBuffChangeType() {
@@ -1368,7 +1368,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
 
       private boolean isCreatureBuff_ ;
       /**
-       * <code>bool is_creature_buff = 3;</code>
+       * <code>bool is_creature_buff = 15;</code>
        * @return The isCreatureBuff.
        */
       @java.lang.Override
@@ -1376,7 +1376,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return isCreatureBuff_;
       }
       /**
-       * <code>bool is_creature_buff = 3;</code>
+       * <code>bool is_creature_buff = 15;</code>
        * @param value The isCreatureBuff to set.
        * @return This builder for chaining.
        */
@@ -1388,7 +1388,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>bool is_creature_buff = 3;</code>
+       * <code>bool is_creature_buff = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsCreatureBuff() {
@@ -1465,11 +1465,11 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034ServerBuffChangeNotify.proto\032\020ServerBu" +
       "ff.proto\"\306\002\n\026ServerBuffChangeNotify\022%\n\020s" +
-      "erver_buff_list\030\016 \003(\0132\013.ServerBuff\022\026\n\016en" +
-      "tity_id_list\030\t \003(\r\022\030\n\020avatar_guid_list\030\004" +
-      " \003(\004\022M\n\027server_buff_change_type\030\001 \001(\0162,." +
+      "erver_buff_list\030\010 \003(\0132\013.ServerBuff\022\026\n\016en" +
+      "tity_id_list\030\001 \003(\r\022\030\n\020avatar_guid_list\030\013" +
+      " \003(\004\022M\n\027server_buff_change_type\030\003 \001(\0162,." +
       "ServerBuffChangeNotify.ServerBuffChangeT" +
-      "ype\022\030\n\020is_creature_buff\030\003 \001(\010\"j\n\024ServerB" +
+      "ype\022\030\n\020is_creature_buff\030\017 \001(\010\"j\n\024ServerB" +
       "uffChangeType\022(\n$ServerBuffChangeType_AD" +
       "D_SERVER_BUFF\020\000\022(\n$ServerBuffChangeType_" +
       "DEL_SERVER_BUFF\020\001B\033\n\031emu.grasscutter.net" +

@@ -31,13 +31,13 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 2;</code>
+     * <code>uint32 scene_id = 10;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 point_id = 5;</code>
+     * <code>uint32 point_id = 7;</code>
      * @return The pointId.
      */
     int getPointId();
@@ -84,10 +84,10 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.SceneTransToPointReqOuterClass.SceneTransToPointReq.class, emu.grasscutter.net.proto.SceneTransToPointReqOuterClass.SceneTransToPointReq.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 2;
+    public static final int SCENE_ID_FIELD_NUMBER = 10;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 2;</code>
+     * <code>uint32 scene_id = 10;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
       return sceneId_;
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 5;
+    public static final int POINT_ID_FIELD_NUMBER = 7;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 5;</code>
+     * <code>uint32 point_id = 7;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (sceneId_ != 0) {
-        output.writeUInt32(2, sceneId_);
-      }
       if (pointId_ != 0) {
-        output.writeUInt32(5, pointId_);
+        output.writeUInt32(7, pointId_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(10, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, sceneId_);
-      }
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, pointId_);
+          .computeUInt32Size(7, pointId_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, sceneId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 16: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 40: {
+              case 56: {
                 pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 56
+              case 80: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 2;</code>
+       * <code>uint32 scene_id = 10;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 2;</code>
+       * <code>uint32 scene_id = 10;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 scene_id = 2;</code>
+       * <code>uint32 scene_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -458,7 +458,7 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 5;</code>
+       * <code>uint32 point_id = 7;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 5;</code>
+       * <code>uint32 point_id = 7;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 point_id = 5;</code>
+       * <code>uint32 point_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -554,8 +554,8 @@ public final class SceneTransToPointReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032SceneTransToPointReq.proto\":\n\024SceneTra" +
-      "nsToPointReq\022\020\n\010scene_id\030\002 \001(\r\022\020\n\010point_" +
-      "id\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "nsToPointReq\022\020\n\010scene_id\030\n \001(\r\022\020\n\010point_" +
+      "id\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

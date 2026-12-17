@@ -31,19 +31,19 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 1;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_open = 8;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool is_finished = 7;</code>
+     * <code>bool is_finished = 20002;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
@@ -90,10 +90,10 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.EEKBJIODHJEOuterClass.EEKBJIODHJE.class, emu.grasscutter.net.proto.EEKBJIODHJEOuterClass.EEKBJIODHJE.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20000;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 1;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 8;
+    public static final int IS_OPEN_FIELD_NUMBER = 20001;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 8;</code>
+     * <code>bool is_open = 20001;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 7;
+    public static final int IS_FINISHED_FIELD_NUMBER = 20002;
     private boolean isFinished_ = false;
     /**
-     * <code>bool is_finished = 7;</code>
+     * <code>bool is_finished = 20002;</code>
      * @return The isFinished.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (levelId_ != 0) {
-        output.writeUInt32(1, levelId_);
-      }
-      if (isFinished_ != false) {
-        output.writeBool(7, isFinished_);
+        output.writeUInt32(20000, levelId_);
       }
       if (isOpen_ != false) {
-        output.writeBool(8, isOpen_);
+        output.writeBool(20001, isOpen_);
+      }
+      if (isFinished_ != false) {
+        output.writeBool(20002, isFinished_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, levelId_);
-      }
-      if (isFinished_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isFinished_);
+          .computeUInt32Size(20000, levelId_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isOpen_);
+          .computeBoolSize(20001, isOpen_);
+      }
+      if (isFinished_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, isFinished_);
       }
       return size;
     }
@@ -434,21 +434,21 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 160000: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 56: {
-                isFinished_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 64: {
+              } // case 160000
+              case 160008: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 160008
+              case 160016: {
+                isFinished_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -500,7 +500,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 20001;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 20001;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 8;</code>
+       * <code>bool is_open = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -532,7 +532,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinished_ ;
       /**
-       * <code>bool is_finished = 7;</code>
+       * <code>bool is_finished = 20002;</code>
        * @return The isFinished.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
         return isFinished_;
       }
       /**
-       * <code>bool is_finished = 7;</code>
+       * <code>bool is_finished = 20002;</code>
        * @param value The isFinished to set.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finished = 7;</code>
+       * <code>bool is_finished = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
@@ -627,10 +627,10 @@ public final class EEKBJIODHJEOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021EEKBJIODHJE.proto\"E\n\013EEKBJIODHJE\022\020\n\010le" +
-      "vel_id\030\001 \001(\r\022\017\n\007is_open\030\010 \001(\010\022\023\n\013is_fini" +
-      "shed\030\007 \001(\010B\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\021EEKBJIODHJE.proto\"K\n\013EEKBJIODHJE\022\022\n\010le" +
+      "vel_id\030\240\234\001 \001(\r\022\021\n\007is_open\030\241\234\001 \001(\010\022\025\n\013is_" +
+      "finished\030\242\234\001 \001(\010B\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

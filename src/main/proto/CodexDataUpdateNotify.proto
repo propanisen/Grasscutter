@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "CodexType.proto";
 
 message CodexDataUpdateNotify {
-  uint32 id = 10;
-  bool OBEHJKBNDJG = 2;
-  CodexType type = 9;
-  uint32 weapon_max_promote_level = 6;
+  uint32 id = 5;
+  bool OBEHJKBNDJG = 9;
+  CodexType type = 6;
+  uint32 weapon_max_promote_level = 4;
 }

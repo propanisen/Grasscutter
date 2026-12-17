@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "DEGDFAOEICK.proto";
 
 message CEAFBJOBFJE {
-  uint32 EMBJNKGJLFN = 2;
-  DEGDFAOEICK KKFBGJGDAJI = 1;
+  uint32 EMBJNKGJLFN = 20000;
+  DEGDFAOEICK KKFBGJGDAJI = 20001;
 }

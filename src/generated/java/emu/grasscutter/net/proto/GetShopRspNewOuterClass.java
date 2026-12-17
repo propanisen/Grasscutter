@@ -31,30 +31,30 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+     * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
      * @return A list containing the dGINCLDAKFI.
      */
     java.util.List<java.lang.Integer> getDGINCLDAKFIList();
     /**
-     * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+     * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
      * @return The count of dGINCLDAKFI.
      */
     int getDGINCLDAKFICount();
     /**
-     * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+     * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
      * @param index The index of the element to return.
      * @return The dGINCLDAKFI at the given index.
      */
     int getDGINCLDAKFI(int index);
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 param = 11;</code>
+     * <code>uint32 param = 20002;</code>
      * @return The param.
      */
     int getParam();
@@ -102,12 +102,12 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.GetShopRspNewOuterClass.GetShopRspNew.class, emu.grasscutter.net.proto.GetShopRspNewOuterClass.GetShopRspNew.Builder.class);
     }
 
-    public static final int DGINCLDAKFI_FIELD_NUMBER = 10;
+    public static final int DGINCLDAKFI_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList dGINCLDAKFI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+     * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
      * @return A list containing the dGINCLDAKFI.
      */
     @java.lang.Override
@@ -116,14 +116,14 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
       return dGINCLDAKFI_;
     }
     /**
-     * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+     * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
      * @return The count of dGINCLDAKFI.
      */
     public int getDGINCLDAKFICount() {
       return dGINCLDAKFI_.size();
     }
     /**
-     * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+     * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
      * @param index The index of the element to return.
      * @return The dGINCLDAKFI at the given index.
      */
@@ -132,10 +132,10 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
     }
     private int dGINCLDAKFIMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 20001;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 20001;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -143,10 +143,10 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
       return retcode_;
     }
 
-    public static final int PARAM_FIELD_NUMBER = 11;
+    public static final int PARAM_FIELD_NUMBER = 20002;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 11;</code>
+     * <code>uint32 param = 20002;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -169,27 +169,23 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
-      }
       if (getDGINCLDAKFIList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(dGINCLDAKFIMemoizedSerializedSize);
       }
       for (int i = 0; i < dGINCLDAKFI_.size(); i++) {
         output.writeUInt32NoTag(dGINCLDAKFI_.getInt(i));
       }
+      if (retcode_ != 0) {
+        output.writeInt32(20001, retcode_);
+      }
       if (param_ != 0) {
-        output.writeUInt32(11, param_);
+        output.writeUInt32(20002, param_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < dGINCLDAKFI_.size(); i++) {
@@ -198,15 +194,19 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         }
         size += dataSize;
         if (!getDGINCLDAKFIList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         dGINCLDAKFIMemoizedSerializedSize = dataSize;
       }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20001, retcode_);
+      }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, param_);
+          .computeUInt32Size(20002, param_);
       }
       return size;
     }
@@ -489,18 +489,13 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 56: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 80: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureDGINCLDAKFIIsMutable();
                 dGINCLDAKFI_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDGINCLDAKFIIsMutable();
@@ -509,12 +504,17 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 88: {
+              } // case 160002
+              case 160008: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+       * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
        * @return A list containing the dGINCLDAKFI.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +549,14 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return dGINCLDAKFI_;
       }
       /**
-       * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+       * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
        * @return The count of dGINCLDAKFI.
        */
       public int getDGINCLDAKFICount() {
         return dGINCLDAKFI_.size();
       }
       /**
-       * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+       * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
        * @param index The index of the element to return.
        * @return The dGINCLDAKFI at the given index.
        */
@@ -564,7 +564,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return dGINCLDAKFI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+       * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
        * @param index The index to set the value at.
        * @param value The dGINCLDAKFI to set.
        * @return This builder for chaining.
@@ -579,7 +579,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+       * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
        * @param value The dGINCLDAKFI to add.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+       * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
        * @param values The dGINCLDAKFI to add.
        * @return This builder for chaining.
        */
@@ -606,7 +606,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated uint32 DGINCLDAKFI = 10;</code>
+       * <code>repeated uint32 DGINCLDAKFI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDGINCLDAKFI() {
@@ -618,7 +618,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -626,7 +626,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 20001;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -650,7 +650,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
 
       private int param_ ;
       /**
-       * <code>uint32 param = 11;</code>
+       * <code>uint32 param = 20002;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -658,7 +658,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return param_;
       }
       /**
-       * <code>uint32 param = 11;</code>
+       * <code>uint32 param = 20002;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -670,7 +670,7 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 param = 11;</code>
+       * <code>uint32 param = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -745,10 +745,10 @@ public final class GetShopRspNewOuterClass extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023GetShopRspNew.proto\"D\n\rGetShopRspNew\022\023" +
-      "\n\013DGINCLDAKFI\030\n \003(\r\022\017\n\007retcode\030\007 \001(\005\022\r\n\005" +
-      "param\030\013 \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "\n\023GetShopRspNew.proto\"J\n\rGetShopRspNew\022\025" +
+      "\n\013DGINCLDAKFI\030\240\234\001 \003(\r\022\021\n\007retcode\030\241\234\001 \001(\005" +
+      "\022\017\n\005param\030\242\234\001 \001(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

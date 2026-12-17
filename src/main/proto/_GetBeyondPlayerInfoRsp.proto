@@ -3,7 +3,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "_BeyondPlayerInfo.proto";
 // 7.2 JJBELBLGPKC, 22697.
 message _GetBeyondPlayerInfoRsp {
-  uint32 reason = 2;
-  int32 retcode = 10;
-  repeated _BeyondPlayerInfo _beyond_player_info = 12;
+  uint32 reason = 11;
+  int32 retcode = 9;
+  repeated _BeyondPlayerInfo _beyond_player_info = 2;
 }

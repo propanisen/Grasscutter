@@ -31,7 +31,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 watcher_id = 1;</code>
+     * <code>uint32 watcher_id = 14;</code>
      * @return The watcherId.
      */
     int getWatcherId();
@@ -43,13 +43,13 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
     boolean getIsTakenReward();
 
     /**
-     * <code>uint32 total_progress = 2;</code>
+     * <code>uint32 total_progress = 15;</code>
      * @return The totalProgress.
      */
     int getTotalProgress();
 
     /**
-     * <code>uint32 cur_progress = 14;</code>
+     * <code>uint32 cur_progress = 5;</code>
      * @return The curProgress.
      */
     int getCurProgress();
@@ -96,10 +96,10 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class, emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.Builder.class);
     }
 
-    public static final int WATCHER_ID_FIELD_NUMBER = 1;
+    public static final int WATCHER_ID_FIELD_NUMBER = 14;
     private int watcherId_ = 0;
     /**
-     * <code>uint32 watcher_id = 1;</code>
+     * <code>uint32 watcher_id = 14;</code>
      * @return The watcherId.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       return isTakenReward_;
     }
 
-    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 2;
+    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 15;
     private int totalProgress_ = 0;
     /**
-     * <code>uint32 total_progress = 2;</code>
+     * <code>uint32 total_progress = 15;</code>
      * @return The totalProgress.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       return totalProgress_;
     }
 
-    public static final int CUR_PROGRESS_FIELD_NUMBER = 14;
+    public static final int CUR_PROGRESS_FIELD_NUMBER = 5;
     private int curProgress_ = 0;
     /**
-     * <code>uint32 cur_progress = 14;</code>
+     * <code>uint32 cur_progress = 5;</code>
      * @return The curProgress.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (watcherId_ != 0) {
-        output.writeUInt32(1, watcherId_);
-      }
-      if (totalProgress_ != 0) {
-        output.writeUInt32(2, totalProgress_);
+      if (curProgress_ != 0) {
+        output.writeUInt32(5, curProgress_);
       }
       if (isTakenReward_ != false) {
         output.writeBool(9, isTakenReward_);
       }
-      if (curProgress_ != 0) {
-        output.writeUInt32(14, curProgress_);
+      if (watcherId_ != 0) {
+        output.writeUInt32(14, watcherId_);
+      }
+      if (totalProgress_ != 0) {
+        output.writeUInt32(15, totalProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (watcherId_ != 0) {
+      if (curProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, watcherId_);
-      }
-      if (totalProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, totalProgress_);
+          .computeUInt32Size(5, curProgress_);
       }
       if (isTakenReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(9, isTakenReward_);
       }
-      if (curProgress_ != 0) {
+      if (watcherId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, curProgress_);
+          .computeUInt32Size(14, watcherId_);
+      }
+      if (totalProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, totalProgress_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 8: {
-                watcherId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+              case 40: {
+                curProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 8
-              case 16: {
-                totalProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
+              } // case 40
               case 72: {
                 isTakenReward_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 72
               case 112: {
-                curProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                watcherId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 112
+              case 120: {
+                totalProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
 
       private int watcherId_ ;
       /**
-       * <code>uint32 watcher_id = 1;</code>
+       * <code>uint32 watcher_id = 14;</code>
        * @return The watcherId.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
         return watcherId_;
       }
       /**
-       * <code>uint32 watcher_id = 1;</code>
+       * <code>uint32 watcher_id = 14;</code>
        * @param value The watcherId to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 watcher_id = 1;</code>
+       * <code>uint32 watcher_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearWatcherId() {
@@ -571,7 +571,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
 
       private int totalProgress_ ;
       /**
-       * <code>uint32 total_progress = 2;</code>
+       * <code>uint32 total_progress = 15;</code>
        * @return The totalProgress.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
         return totalProgress_;
       }
       /**
-       * <code>uint32 total_progress = 2;</code>
+       * <code>uint32 total_progress = 15;</code>
        * @param value The totalProgress to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 total_progress = 2;</code>
+       * <code>uint32 total_progress = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalProgress() {
@@ -603,7 +603,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
 
       private int curProgress_ ;
       /**
-       * <code>uint32 cur_progress = 14;</code>
+       * <code>uint32 cur_progress = 5;</code>
        * @return The curProgress.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
         return curProgress_;
       }
       /**
-       * <code>uint32 cur_progress = 14;</code>
+       * <code>uint32 cur_progress = 5;</code>
        * @param value The curProgress to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 cur_progress = 14;</code>
+       * <code>uint32 cur_progress = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurProgress() {
@@ -699,9 +699,9 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031ActivityWatcherInfo.proto\"p\n\023ActivityW" +
-      "atcherInfo\022\022\n\nwatcher_id\030\001 \001(\r\022\027\n\017is_tak" +
-      "en_reward\030\t \001(\010\022\026\n\016total_progress\030\002 \001(\r\022" +
-      "\024\n\014cur_progress\030\016 \001(\rB\033\n\031emu.grasscutter" +
+      "atcherInfo\022\022\n\nwatcher_id\030\016 \001(\r\022\027\n\017is_tak" +
+      "en_reward\030\t \001(\010\022\026\n\016total_progress\030\017 \001(\r\022" +
+      "\024\n\014cur_progress\030\005 \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

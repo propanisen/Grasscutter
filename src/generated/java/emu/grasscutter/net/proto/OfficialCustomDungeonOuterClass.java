@@ -31,13 +31,13 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 win_times = 2;</code>
+     * <code>uint32 win_times = 3;</code>
      * @return The winTimes.
      */
     int getWinTimes();
 
     /**
-     * <code>uint32 dungeon_id = 6;</code>
+     * <code>uint32 dungeon_id = 1;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
@@ -84,10 +84,10 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.class, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder.class);
     }
 
-    public static final int WIN_TIMES_FIELD_NUMBER = 2;
+    public static final int WIN_TIMES_FIELD_NUMBER = 3;
     private int winTimes_ = 0;
     /**
-     * <code>uint32 win_times = 2;</code>
+     * <code>uint32 win_times = 3;</code>
      * @return The winTimes.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
       return winTimes_;
     }
 
-    public static final int DUNGEON_ID_FIELD_NUMBER = 6;
+    public static final int DUNGEON_ID_FIELD_NUMBER = 1;
     private int dungeonId_ = 0;
     /**
-     * <code>uint32 dungeon_id = 6;</code>
+     * <code>uint32 dungeon_id = 1;</code>
      * @return The dungeonId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (winTimes_ != 0) {
-        output.writeUInt32(2, winTimes_);
-      }
       if (dungeonId_ != 0) {
-        output.writeUInt32(6, dungeonId_);
+        output.writeUInt32(1, dungeonId_);
+      }
+      if (winTimes_ != 0) {
+        output.writeUInt32(3, winTimes_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (winTimes_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, winTimes_);
-      }
       if (dungeonId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, dungeonId_);
+          .computeUInt32Size(1, dungeonId_);
+      }
+      if (winTimes_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, winTimes_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 16: {
-                winTimes_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 48: {
+              case 8: {
                 dungeonId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 8
+              case 24: {
+                winTimes_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
 
       private int winTimes_ ;
       /**
-       * <code>uint32 win_times = 2;</code>
+       * <code>uint32 win_times = 3;</code>
        * @return The winTimes.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
         return winTimes_;
       }
       /**
-       * <code>uint32 win_times = 2;</code>
+       * <code>uint32 win_times = 3;</code>
        * @param value The winTimes to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 win_times = 2;</code>
+       * <code>uint32 win_times = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearWinTimes() {
@@ -458,7 +458,7 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
 
       private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 6;</code>
+       * <code>uint32 dungeon_id = 1;</code>
        * @return The dungeonId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
         return dungeonId_;
       }
       /**
-       * <code>uint32 dungeon_id = 6;</code>
+       * <code>uint32 dungeon_id = 1;</code>
        * @param value The dungeonId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 6;</code>
+       * <code>uint32 dungeon_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
@@ -554,8 +554,8 @@ public final class OfficialCustomDungeonOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033OfficialCustomDungeon.proto\">\n\025Officia" +
-      "lCustomDungeon\022\021\n\twin_times\030\002 \001(\r\022\022\n\ndun" +
-      "geon_id\030\006 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "lCustomDungeon\022\021\n\twin_times\030\003 \001(\r\022\022\n\ndun" +
+      "geon_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

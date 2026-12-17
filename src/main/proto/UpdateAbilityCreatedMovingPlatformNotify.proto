@@ -8,6 +8,6 @@ message UpdateAbilityCreatedMovingPlatformNotify {
     OpType_OP_ACTIVATE = 1;
     OpType_OP_DEACTIVATE = 2;
   }
-  UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;
-  uint32 entity_id = 10;
+  UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 4;
+  uint32 entity_id = 3;
 }

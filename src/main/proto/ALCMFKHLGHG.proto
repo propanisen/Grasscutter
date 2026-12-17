@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ALCMFKHLGHG {
-  repeated uint32 PMAGDGDGAJO = 11;
-  bool is_open = 7;
-  uint32 level_id = 12;
+  repeated uint32 PMAGDGDGAJO = 20000;
+  bool is_open = 20001;
+  uint32 level_id = 20002;
 }

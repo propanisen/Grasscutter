@@ -31,58 +31,58 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> 
         getMissionListList();
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission getMissionList(int index);
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     int getMissionListCount();
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> 
         getMissionListOrBuilderList();
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder getMissionListOrBuilder(
         int index);
 
     /**
-     * <code>.BattlePassSchedule cur_schedule = 9;</code>
+     * <code>.BattlePassSchedule cur_schedule = 7;</code>
      * @return Whether the curSchedule field is set.
      */
     boolean hasCurSchedule();
     /**
-     * <code>.BattlePassSchedule cur_schedule = 9;</code>
+     * <code>.BattlePassSchedule cur_schedule = 7;</code>
      * @return The curSchedule.
      */
     emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule getCurSchedule();
     /**
-     * <code>.BattlePassSchedule cur_schedule = 9;</code>
+     * <code>.BattlePassSchedule cur_schedule = 7;</code>
      */
     emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder getCurScheduleOrBuilder();
 
     /**
-     * <code>uint32 _battle_pass_plan = 12;</code>
+     * <code>uint32 _battle_pass_plan = 14;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
 
     /**
-     * <code>bool HBHFBAGFADF = 10;</code>
+     * <code>bool HBHFBAGFADF = 1;</code>
      * @return The hBHFBAGFADF.
      */
     boolean getHBHFBAGFADF();
 
     /**
-     * <code>bool is_viewed = 13;</code>
+     * <code>bool is_viewed = 4;</code>
      * @return The isViewed.
      */
     boolean getIsViewed();
@@ -137,18 +137,18 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
     }
 
     private int bitField0_;
-    public static final int MISSION_LIST_FIELD_NUMBER = 4;
+    public static final int MISSION_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_;
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> getMissionListList() {
       return missionList_;
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> 
@@ -156,21 +156,21 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       return missionList_;
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     @java.lang.Override
     public int getMissionListCount() {
       return missionList_.size();
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission getMissionList(int index) {
       return missionList_.get(index);
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder getMissionListOrBuilder(
@@ -178,10 +178,10 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       return missionList_.get(index);
     }
 
-    public static final int CUR_SCHEDULE_FIELD_NUMBER = 9;
+    public static final int CUR_SCHEDULE_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule curSchedule_;
     /**
-     * <code>.BattlePassSchedule cur_schedule = 9;</code>
+     * <code>.BattlePassSchedule cur_schedule = 7;</code>
      * @return Whether the curSchedule field is set.
      */
     @java.lang.Override
@@ -189,7 +189,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BattlePassSchedule cur_schedule = 9;</code>
+     * <code>.BattlePassSchedule cur_schedule = 7;</code>
      * @return The curSchedule.
      */
     @java.lang.Override
@@ -197,17 +197,17 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       return curSchedule_ == null ? emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.getDefaultInstance() : curSchedule_;
     }
     /**
-     * <code>.BattlePassSchedule cur_schedule = 9;</code>
+     * <code>.BattlePassSchedule cur_schedule = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
       return curSchedule_ == null ? emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.getDefaultInstance() : curSchedule_;
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 12;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 14;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 12;</code>
+     * <code>uint32 _battle_pass_plan = 14;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
@@ -215,10 +215,10 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       return BattlePassPlan_;
     }
 
-    public static final int HBHFBAGFADF_FIELD_NUMBER = 10;
+    public static final int HBHFBAGFADF_FIELD_NUMBER = 1;
     private boolean hBHFBAGFADF_ = false;
     /**
-     * <code>bool HBHFBAGFADF = 10;</code>
+     * <code>bool HBHFBAGFADF = 1;</code>
      * @return The hBHFBAGFADF.
      */
     @java.lang.Override
@@ -226,10 +226,10 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       return hBHFBAGFADF_;
     }
 
-    public static final int IS_VIEWED_FIELD_NUMBER = 13;
+    public static final int IS_VIEWED_FIELD_NUMBER = 4;
     private boolean isViewed_ = false;
     /**
-     * <code>bool is_viewed = 13;</code>
+     * <code>bool is_viewed = 4;</code>
      * @return The isViewed.
      */
     @java.lang.Override
@@ -262,28 +262,32 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (hBHFBAGFADF_ != false) {
+        output.writeBool(1, hBHFBAGFADF_);
+      }
       for (int i = 0; i < missionList_.size(); i++) {
-        output.writeMessage(4, missionList_.get(i));
+        output.writeMessage(3, missionList_.get(i));
+      }
+      if (isViewed_ != false) {
+        output.writeBool(4, isViewed_);
       }
       if (haveCurSchedule_ != false) {
         output.writeBool(5, haveCurSchedule_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getCurSchedule());
-      }
-      if (hBHFBAGFADF_ != false) {
-        output.writeBool(10, hBHFBAGFADF_);
+        output.writeMessage(7, getCurSchedule());
       }
       if (BattlePassPlan_ != 0) {
-        output.writeUInt32(12, BattlePassPlan_);
-      }
-      if (isViewed_ != false) {
-        output.writeBool(13, isViewed_);
+        output.writeUInt32(14, BattlePassPlan_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (hBHFBAGFADF_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, hBHFBAGFADF_);
+      }
 
           {
             final int count = missionList_.size();
@@ -293,25 +297,21 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
+      if (isViewed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(4, isViewed_);
+      }
       if (haveCurSchedule_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(5, haveCurSchedule_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getCurSchedule());
-      }
-      if (hBHFBAGFADF_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, hBHFBAGFADF_);
+          .computeMessageSize(7, getCurSchedule());
       }
       if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, BattlePassPlan_);
-      }
-      if (isViewed_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isViewed_);
+          .computeUInt32Size(14, BattlePassPlan_);
       }
       return size;
     }
@@ -681,7 +681,12 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 8: {
+                hBHFBAGFADF_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 8
+              case 26: {
                 emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.parser(),
@@ -693,34 +698,29 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
                   missionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 26
+              case 32: {
+                isViewed_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 32
               case 40: {
                 haveCurSchedule_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 40
-              case 74: {
+              case 58: {
                 input.readMessage(
                     internalGetCurScheduleFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 74
-              case 80: {
-                hBHFBAGFADF_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 96: {
+              } // case 58
+              case 112: {
                 BattlePassPlan_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
-              case 104: {
-                isViewed_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 104
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -751,7 +751,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> missionListBuilder_;
 
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> getMissionListList() {
         if (missionListBuilder_ == null) {
@@ -761,7 +761,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public int getMissionListCount() {
         if (missionListBuilder_ == null) {
@@ -771,7 +771,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission getMissionList(int index) {
         if (missionListBuilder_ == null) {
@@ -781,7 +781,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder setMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission value) {
@@ -796,7 +796,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder setMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder builderForValue) {
@@ -810,7 +810,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder addMissionList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission value) {
         if (missionListBuilder_ == null) {
@@ -824,7 +824,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder addMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission value) {
@@ -839,7 +839,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder addMissionList(
           emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder builderForValue) {
@@ -853,7 +853,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder addMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder builderForValue) {
@@ -867,7 +867,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder addAllMissionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> values) {
@@ -882,7 +882,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder clearMissionList() {
         if (missionListBuilder_ == null) {
@@ -895,7 +895,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public Builder removeMissionList(int index) {
         if (missionListBuilder_ == null) {
@@ -908,14 +908,14 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder getMissionListBuilder(
           int index) {
         return internalGetMissionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder getMissionListOrBuilder(
           int index) {
@@ -925,7 +925,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> 
            getMissionListOrBuilderList() {
@@ -936,14 +936,14 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder addMissionListBuilder() {
         return internalGetMissionListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.getDefaultInstance());
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder addMissionListBuilder(
           int index) {
@@ -951,7 +951,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.getDefaultInstance());
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder> 
            getMissionListBuilderList() {
@@ -976,14 +976,14 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder> curScheduleBuilder_;
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        * @return Whether the curSchedule field is set.
        */
       public boolean hasCurSchedule() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        * @return The curSchedule.
        */
       public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule getCurSchedule() {
@@ -994,7 +994,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        */
       public Builder setCurSchedule(emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule value) {
         if (curScheduleBuilder_ == null) {
@@ -1008,7 +1008,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        */
       public Builder setCurSchedule(
           emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder builderForValue) {
@@ -1022,7 +1022,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        */
       public Builder mergeCurSchedule(emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule value) {
         if (curScheduleBuilder_ == null) {
@@ -1043,7 +1043,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        */
       public Builder clearCurSchedule() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1056,7 +1056,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        */
       public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder getCurScheduleBuilder() {
         bitField0_ |= 0x00000002;
@@ -1064,7 +1064,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return internalGetCurScheduleFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        */
       public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
         if (curScheduleBuilder_ != null) {
@@ -1075,7 +1075,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 9;</code>
+       * <code>.BattlePassSchedule cur_schedule = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder> 
@@ -1093,7 +1093,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 12;</code>
+       * <code>uint32 _battle_pass_plan = 14;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -1101,7 +1101,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 12;</code>
+       * <code>uint32 _battle_pass_plan = 14;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
@@ -1113,7 +1113,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 12;</code>
+       * <code>uint32 _battle_pass_plan = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassPlan() {
@@ -1125,7 +1125,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
 
       private boolean hBHFBAGFADF_ ;
       /**
-       * <code>bool HBHFBAGFADF = 10;</code>
+       * <code>bool HBHFBAGFADF = 1;</code>
        * @return The hBHFBAGFADF.
        */
       @java.lang.Override
@@ -1133,7 +1133,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return hBHFBAGFADF_;
       }
       /**
-       * <code>bool HBHFBAGFADF = 10;</code>
+       * <code>bool HBHFBAGFADF = 1;</code>
        * @param value The hBHFBAGFADF to set.
        * @return This builder for chaining.
        */
@@ -1145,7 +1145,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>bool HBHFBAGFADF = 10;</code>
+       * <code>bool HBHFBAGFADF = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearHBHFBAGFADF() {
@@ -1157,7 +1157,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
 
       private boolean isViewed_ ;
       /**
-       * <code>bool is_viewed = 13;</code>
+       * <code>bool is_viewed = 4;</code>
        * @return The isViewed.
        */
       @java.lang.Override
@@ -1165,7 +1165,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return isViewed_;
       }
       /**
-       * <code>bool is_viewed = 13;</code>
+       * <code>bool is_viewed = 4;</code>
        * @param value The isViewed to set.
        * @return This builder for chaining.
        */
@@ -1177,7 +1177,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>bool is_viewed = 13;</code>
+       * <code>bool is_viewed = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsViewed() {
@@ -1287,10 +1287,10 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       "\n\035BattlePassAllDataNotify.proto\032\027BattleP" +
       "assMission.proto\032\030BattlePassSchedule.pro" +
       "to\"\314\001\n\027BattlePassAllDataNotify\022(\n\014missio" +
-      "n_list\030\004 \003(\0132\022.BattlePassMission\022)\n\014cur_" +
-      "schedule\030\t \001(\0132\023.BattlePassSchedule\022\031\n\021_" +
-      "battle_pass_plan\030\014 \001(\r\022\023\n\013HBHFBAGFADF\030\n " +
-      "\001(\010\022\021\n\tis_viewed\030\r \001(\010\022\031\n\021have_cur_sched" +
+      "n_list\030\003 \003(\0132\022.BattlePassMission\022)\n\014cur_" +
+      "schedule\030\007 \001(\0132\023.BattlePassSchedule\022\031\n\021_" +
+      "battle_pass_plan\030\016 \001(\r\022\023\n\013HBHFBAGFADF\030\001 " +
+      "\001(\010\022\021\n\tis_viewed\030\004 \001(\010\022\031\n\021have_cur_sched" +
       "ule\030\005 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };

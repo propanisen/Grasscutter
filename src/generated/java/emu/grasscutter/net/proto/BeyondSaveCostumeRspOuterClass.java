@@ -31,31 +31,31 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 source_style_index = 1;</code>
+     * <code>uint32 source_style_index = 5;</code>
      * @return The sourceStyleIndex.
      */
     int getSourceStyleIndex();
 
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 9;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 save_request_id = 11;</code>
+     * <code>uint32 save_request_id = 6;</code>
      * @return The saveRequestId.
      */
     int getSaveRequestId();
 
     /**
-     * <code>uint32 data_index = 13;</code>
+     * <code>uint32 data_index = 3;</code>
      * @return The dataIndex.
      */
     int getDataIndex();
@@ -106,10 +106,10 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.BeyondSaveCostumeRspOuterClass.BeyondSaveCostumeRsp.class, emu.grasscutter.net.proto.BeyondSaveCostumeRspOuterClass.BeyondSaveCostumeRsp.Builder.class);
     }
 
-    public static final int SOURCE_STYLE_INDEX_FIELD_NUMBER = 1;
+    public static final int SOURCE_STYLE_INDEX_FIELD_NUMBER = 5;
     private int sourceStyleIndex_ = 0;
     /**
-     * <code>uint32 source_style_index = 1;</code>
+     * <code>uint32 source_style_index = 5;</code>
      * @return The sourceStyleIndex.
      */
     @java.lang.Override
@@ -117,10 +117,10 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
       return sourceStyleIndex_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 2;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 9;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 9;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -128,10 +128,10 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
       return avatarGuid_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -139,10 +139,10 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
       return retcode_;
     }
 
-    public static final int SAVE_REQUEST_ID_FIELD_NUMBER = 11;
+    public static final int SAVE_REQUEST_ID_FIELD_NUMBER = 6;
     private int saveRequestId_ = 0;
     /**
-     * <code>uint32 save_request_id = 11;</code>
+     * <code>uint32 save_request_id = 6;</code>
      * @return The saveRequestId.
      */
     @java.lang.Override
@@ -150,10 +150,10 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
       return saveRequestId_;
     }
 
-    public static final int DATA_INDEX_FIELD_NUMBER = 13;
+    public static final int DATA_INDEX_FIELD_NUMBER = 3;
     private int dataIndex_ = 0;
     /**
-     * <code>uint32 data_index = 13;</code>
+     * <code>uint32 data_index = 3;</code>
      * @return The dataIndex.
      */
     @java.lang.Override
@@ -175,44 +175,44 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (dataIndex_ != 0) {
+        output.writeUInt32(3, dataIndex_);
+      }
       if (sourceStyleIndex_ != 0) {
-        output.writeUInt32(1, sourceStyleIndex_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(2, avatarGuid_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+        output.writeUInt32(5, sourceStyleIndex_);
       }
       if (saveRequestId_ != 0) {
-        output.writeUInt32(11, saveRequestId_);
+        output.writeUInt32(6, saveRequestId_);
       }
-      if (dataIndex_ != 0) {
-        output.writeUInt32(13, dataIndex_);
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(9, avatarGuid_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (dataIndex_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, dataIndex_);
+      }
       if (sourceStyleIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sourceStyleIndex_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, avatarGuid_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeUInt32Size(5, sourceStyleIndex_);
       }
       if (saveRequestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, saveRequestId_);
+          .computeUInt32Size(6, saveRequestId_);
       }
-      if (dataIndex_ != 0) {
+      if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, dataIndex_);
+          .computeUInt64Size(9, avatarGuid_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -511,31 +511,31 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
-                sourceStyleIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 16: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
               case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 88: {
-                saveRequestId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 104: {
                 dataIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 104
+              } // case 24
+              case 40: {
+                sourceStyleIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 48: {
+                saveRequestId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 48
+              case 72: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -555,7 +555,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
 
       private int sourceStyleIndex_ ;
       /**
-       * <code>uint32 source_style_index = 1;</code>
+       * <code>uint32 source_style_index = 5;</code>
        * @return The sourceStyleIndex.
        */
       @java.lang.Override
@@ -563,7 +563,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return sourceStyleIndex_;
       }
       /**
-       * <code>uint32 source_style_index = 1;</code>
+       * <code>uint32 source_style_index = 5;</code>
        * @param value The sourceStyleIndex to set.
        * @return This builder for chaining.
        */
@@ -575,7 +575,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 source_style_index = 1;</code>
+       * <code>uint32 source_style_index = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceStyleIndex() {
@@ -587,7 +587,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 9;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -595,7 +595,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 9;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -607,7 +607,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -619,7 +619,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -627,7 +627,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -639,7 +639,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -651,7 +651,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
 
       private int saveRequestId_ ;
       /**
-       * <code>uint32 save_request_id = 11;</code>
+       * <code>uint32 save_request_id = 6;</code>
        * @return The saveRequestId.
        */
       @java.lang.Override
@@ -659,7 +659,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return saveRequestId_;
       }
       /**
-       * <code>uint32 save_request_id = 11;</code>
+       * <code>uint32 save_request_id = 6;</code>
        * @param value The saveRequestId to set.
        * @return This builder for chaining.
        */
@@ -671,7 +671,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 save_request_id = 11;</code>
+       * <code>uint32 save_request_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearSaveRequestId() {
@@ -683,7 +683,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
 
       private int dataIndex_ ;
       /**
-       * <code>uint32 data_index = 13;</code>
+       * <code>uint32 data_index = 3;</code>
        * @return The dataIndex.
        */
       @java.lang.Override
@@ -691,7 +691,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return dataIndex_;
       }
       /**
-       * <code>uint32 data_index = 13;</code>
+       * <code>uint32 data_index = 3;</code>
        * @param value The dataIndex to set.
        * @return This builder for chaining.
        */
@@ -703,7 +703,7 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 data_index = 13;</code>
+       * <code>uint32 data_index = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearDataIndex() {
@@ -779,9 +779,9 @@ public final class BeyondSaveCostumeRspOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032BeyondSaveCostumeRsp.proto\"\205\001\n\024BeyondS" +
-      "aveCostumeRsp\022\032\n\022source_style_index\030\001 \001(" +
-      "\r\022\023\n\013avatar_guid\030\002 \001(\004\022\017\n\007retcode\030\003 \001(\005\022" +
-      "\027\n\017save_request_id\030\013 \001(\r\022\022\n\ndata_index\030\r" +
+      "aveCostumeRsp\022\032\n\022source_style_index\030\005 \001(" +
+      "\r\022\023\n\013avatar_guid\030\t \001(\004\022\017\n\007retcode\030\017 \001(\005\022" +
+      "\027\n\017save_request_id\030\006 \001(\r\022\022\n\ndata_index\030\003" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

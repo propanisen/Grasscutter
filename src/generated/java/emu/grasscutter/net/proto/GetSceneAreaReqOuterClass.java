@@ -31,13 +31,13 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 13;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 belong_uid = 4;</code>
+     * <code>uint32 belong_uid = 10;</code>
      * @return The belongUid.
      */
     int getBelongUid();
@@ -84,10 +84,10 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.GetSceneAreaReqOuterClass.GetSceneAreaReq.class, emu.grasscutter.net.proto.GetSceneAreaReqOuterClass.GetSceneAreaReq.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 10;
+    public static final int SCENE_ID_FIELD_NUMBER = 13;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 10;</code>
+     * <code>uint32 scene_id = 13;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
       return sceneId_;
     }
 
-    public static final int BELONG_UID_FIELD_NUMBER = 4;
+    public static final int BELONG_UID_FIELD_NUMBER = 10;
     private int belongUid_ = 0;
     /**
-     * <code>uint32 belong_uid = 4;</code>
+     * <code>uint32 belong_uid = 10;</code>
      * @return The belongUid.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (belongUid_ != 0) {
-        output.writeUInt32(4, belongUid_);
+        output.writeUInt32(10, belongUid_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(10, sceneId_);
+        output.writeUInt32(13, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
       int size = 0;
       if (belongUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, belongUid_);
+          .computeUInt32Size(10, belongUid_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, sceneId_);
+          .computeUInt32Size(13, sceneId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 80: {
                 belongUid_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 80: {
+              } // case 80
+              case 104: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 13;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 13;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 scene_id = 10;</code>
+       * <code>uint32 scene_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -458,7 +458,7 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
 
       private int belongUid_ ;
       /**
-       * <code>uint32 belong_uid = 4;</code>
+       * <code>uint32 belong_uid = 10;</code>
        * @return The belongUid.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
         return belongUid_;
       }
       /**
-       * <code>uint32 belong_uid = 4;</code>
+       * <code>uint32 belong_uid = 10;</code>
        * @param value The belongUid to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 belong_uid = 4;</code>
+       * <code>uint32 belong_uid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearBelongUid() {
@@ -554,7 +554,7 @@ public final class GetSceneAreaReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025GetSceneAreaReq.proto\"7\n\017GetSceneAreaR" +
-      "eq\022\020\n\010scene_id\030\n \001(\r\022\022\n\nbelong_uid\030\004 \001(\r" +
+      "eq\022\020\n\010scene_id\030\r \001(\r\022\022\n\nbelong_uid\030\n \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

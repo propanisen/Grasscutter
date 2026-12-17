@@ -31,39 +31,39 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+     * <code>repeated uint32 ODDLACNLJOF = 4;</code>
      * @return A list containing the oDDLACNLJOF.
      */
     java.util.List<java.lang.Integer> getODDLACNLJOFList();
     /**
-     * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+     * <code>repeated uint32 ODDLACNLJOF = 4;</code>
      * @return The count of oDDLACNLJOF.
      */
     int getODDLACNLJOFCount();
     /**
-     * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+     * <code>repeated uint32 ODDLACNLJOF = 4;</code>
      * @param index The index of the element to return.
      * @return The oDDLACNLJOF at the given index.
      */
     int getODDLACNLJOF(int index);
 
     /**
-     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
      * @return Whether the recommendDungeonEntryInfo field is set.
      */
     boolean hasRecommendDungeonEntryInfo();
     /**
-     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
      * @return The recommendDungeonEntryInfo.
      */
     emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo getRecommendDungeonEntryInfo();
     /**
-     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
      */
     emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder getRecommendDungeonEntryInfoOrBuilder();
 
     /**
-     * <code>uint32 dungeon_entry_id = 15;</code>
+     * <code>uint32 dungeon_entry_id = 2;</code>
      * @return The dungeonEntryId.
      */
     int getDungeonEntryId();
@@ -75,13 +75,13 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     boolean getIsQuickOpen();
 
     /**
-     * <code>bool EDEOIILGGJC = 12;</code>
+     * <code>bool EDEOIILGGJC = 13;</code>
      * @return The eDEOIILGGJC.
      */
     boolean getEDEOIILGGJC();
 
     /**
-     * <code>bool AKNPDDFHEKO = 13;</code>
+     * <code>bool AKNPDDFHEKO = 8;</code>
      * @return The aKNPDDFHEKO.
      */
     boolean getAKNPDDFHEKO();
@@ -93,7 +93,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     int getRecommendDungeonId();
 
     /**
-     * <code>uint32 dungeon_entry_config_id = 14;</code>
+     * <code>uint32 dungeon_entry_config_id = 12;</code>
      * @return The dungeonEntryConfigId.
      */
     int getDungeonEntryConfigId();
@@ -142,12 +142,12 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int ODDLACNLJOF_FIELD_NUMBER = 1;
+    public static final int ODDLACNLJOF_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList oDDLACNLJOF_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+     * <code>repeated uint32 ODDLACNLJOF = 4;</code>
      * @return A list containing the oDDLACNLJOF.
      */
     @java.lang.Override
@@ -156,14 +156,14 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return oDDLACNLJOF_;
     }
     /**
-     * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+     * <code>repeated uint32 ODDLACNLJOF = 4;</code>
      * @return The count of oDDLACNLJOF.
      */
     public int getODDLACNLJOFCount() {
       return oDDLACNLJOF_.size();
     }
     /**
-     * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+     * <code>repeated uint32 ODDLACNLJOF = 4;</code>
      * @param index The index of the element to return.
      * @return The oDDLACNLJOF at the given index.
      */
@@ -172,10 +172,10 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     }
     private int oDDLACNLJOFMemoizedSerializedSize = -1;
 
-    public static final int RECOMMEND_DUNGEON_ENTRY_INFO_FIELD_NUMBER = 3;
+    public static final int RECOMMEND_DUNGEON_ENTRY_INFO_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo recommendDungeonEntryInfo_;
     /**
-     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
      * @return Whether the recommendDungeonEntryInfo field is set.
      */
     @java.lang.Override
@@ -183,7 +183,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
      * @return The recommendDungeonEntryInfo.
      */
     @java.lang.Override
@@ -191,17 +191,17 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return recommendDungeonEntryInfo_ == null ? emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.getDefaultInstance() : recommendDungeonEntryInfo_;
     }
     /**
-     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+     * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder getRecommendDungeonEntryInfoOrBuilder() {
       return recommendDungeonEntryInfo_ == null ? emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.getDefaultInstance() : recommendDungeonEntryInfo_;
     }
 
-    public static final int DUNGEON_ENTRY_ID_FIELD_NUMBER = 15;
+    public static final int DUNGEON_ENTRY_ID_FIELD_NUMBER = 2;
     private int dungeonEntryId_ = 0;
     /**
-     * <code>uint32 dungeon_entry_id = 15;</code>
+     * <code>uint32 dungeon_entry_id = 2;</code>
      * @return The dungeonEntryId.
      */
     @java.lang.Override
@@ -220,10 +220,10 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return isQuickOpen_;
     }
 
-    public static final int EDEOIILGGJC_FIELD_NUMBER = 12;
+    public static final int EDEOIILGGJC_FIELD_NUMBER = 13;
     private boolean eDEOIILGGJC_ = false;
     /**
-     * <code>bool EDEOIILGGJC = 12;</code>
+     * <code>bool EDEOIILGGJC = 13;</code>
      * @return The eDEOIILGGJC.
      */
     @java.lang.Override
@@ -231,10 +231,10 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return eDEOIILGGJC_;
     }
 
-    public static final int AKNPDDFHEKO_FIELD_NUMBER = 13;
+    public static final int AKNPDDFHEKO_FIELD_NUMBER = 8;
     private boolean aKNPDDFHEKO_ = false;
     /**
-     * <code>bool AKNPDDFHEKO = 13;</code>
+     * <code>bool AKNPDDFHEKO = 8;</code>
      * @return The aKNPDDFHEKO.
      */
     @java.lang.Override
@@ -253,10 +253,10 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return recommendDungeonId_;
     }
 
-    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 14;
+    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 12;
     private int dungeonEntryConfigId_ = 0;
     /**
-     * <code>uint32 dungeon_entry_config_id = 14;</code>
+     * <code>uint32 dungeon_entry_config_id = 12;</code>
      * @return The dungeonEntryConfigId.
      */
     @java.lang.Override
@@ -279,15 +279,18 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getRecommendDungeonEntryInfo());
+      }
+      if (dungeonEntryId_ != 0) {
+        output.writeUInt32(2, dungeonEntryId_);
+      }
       if (getODDLACNLJOFList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(oDDLACNLJOFMemoizedSerializedSize);
       }
       for (int i = 0; i < oDDLACNLJOF_.size(); i++) {
         output.writeUInt32NoTag(oDDLACNLJOF_.getInt(i));
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getRecommendDungeonEntryInfo());
       }
       if (recommendDungeonId_ != 0) {
         output.writeUInt32(5, recommendDungeonId_);
@@ -295,22 +298,27 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       if (isQuickOpen_ != false) {
         output.writeBool(7, isQuickOpen_);
       }
-      if (eDEOIILGGJC_ != false) {
-        output.writeBool(12, eDEOIILGGJC_);
-      }
       if (aKNPDDFHEKO_ != false) {
-        output.writeBool(13, aKNPDDFHEKO_);
+        output.writeBool(8, aKNPDDFHEKO_);
       }
       if (dungeonEntryConfigId_ != 0) {
-        output.writeUInt32(14, dungeonEntryConfigId_);
+        output.writeUInt32(12, dungeonEntryConfigId_);
       }
-      if (dungeonEntryId_ != 0) {
-        output.writeUInt32(15, dungeonEntryId_);
+      if (eDEOIILGGJC_ != false) {
+        output.writeBool(13, eDEOIILGGJC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getRecommendDungeonEntryInfo());
+      }
+      if (dungeonEntryId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, dungeonEntryId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < oDDLACNLJOF_.size(); i++) {
@@ -325,10 +333,6 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         }
         oDDLACNLJOFMemoizedSerializedSize = dataSize;
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getRecommendDungeonEntryInfo());
-      }
       if (recommendDungeonId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, recommendDungeonId_);
@@ -337,21 +341,17 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(7, isQuickOpen_);
       }
-      if (eDEOIILGGJC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, eDEOIILGGJC_);
-      }
       if (aKNPDDFHEKO_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, aKNPDDFHEKO_);
+          .computeBoolSize(8, aKNPDDFHEKO_);
       }
       if (dungeonEntryConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, dungeonEntryConfigId_);
+          .computeUInt32Size(12, dungeonEntryConfigId_);
       }
-      if (dungeonEntryId_ != 0) {
+      if (eDEOIILGGJC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, dungeonEntryId_);
+          .computeBoolSize(13, eDEOIILGGJC_);
       }
       return size;
     }
@@ -712,13 +712,25 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 10: {
+                input.readMessage(
+                    internalGetRecommendDungeonEntryInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 10
+              case 16: {
+                dungeonEntryId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 16
+              case 32: {
                 int v = input.readUInt32();
                 ensureODDLACNLJOFIsMutable();
                 oDDLACNLJOF_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureODDLACNLJOFIsMutable();
@@ -727,14 +739,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
-              case 26: {
-                input.readMessage(
-                    internalGetRecommendDungeonEntryInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
+              } // case 34
               case 40: {
                 recommendDungeonId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
@@ -745,26 +750,21 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000008;
                 break;
               } // case 56
-              case 96: {
-                eDEOIILGGJC_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 104: {
+              case 64: {
                 aKNPDDFHEKO_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 104
-              case 112: {
+              } // case 64
+              case 96: {
                 dungeonEntryConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 112
-              case 120: {
-                dungeonEntryId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              } // case 96
+              case 104: {
+                eDEOIILGGJC_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 120
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -790,7 +790,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+       * <code>repeated uint32 ODDLACNLJOF = 4;</code>
        * @return A list containing the oDDLACNLJOF.
        */
       public java.util.List<java.lang.Integer>
@@ -799,14 +799,14 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return oDDLACNLJOF_;
       }
       /**
-       * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+       * <code>repeated uint32 ODDLACNLJOF = 4;</code>
        * @return The count of oDDLACNLJOF.
        */
       public int getODDLACNLJOFCount() {
         return oDDLACNLJOF_.size();
       }
       /**
-       * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+       * <code>repeated uint32 ODDLACNLJOF = 4;</code>
        * @param index The index of the element to return.
        * @return The oDDLACNLJOF at the given index.
        */
@@ -814,7 +814,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return oDDLACNLJOF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+       * <code>repeated uint32 ODDLACNLJOF = 4;</code>
        * @param index The index to set the value at.
        * @param value The oDDLACNLJOF to set.
        * @return This builder for chaining.
@@ -829,7 +829,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+       * <code>repeated uint32 ODDLACNLJOF = 4;</code>
        * @param value The oDDLACNLJOF to add.
        * @return This builder for chaining.
        */
@@ -842,7 +842,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+       * <code>repeated uint32 ODDLACNLJOF = 4;</code>
        * @param values The oDDLACNLJOF to add.
        * @return This builder for chaining.
        */
@@ -856,7 +856,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 ODDLACNLJOF = 1;</code>
+       * <code>repeated uint32 ODDLACNLJOF = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearODDLACNLJOF() {
@@ -870,14 +870,14 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder> recommendDungeonEntryInfoBuilder_;
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        * @return Whether the recommendDungeonEntryInfo field is set.
        */
       public boolean hasRecommendDungeonEntryInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        * @return The recommendDungeonEntryInfo.
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo getRecommendDungeonEntryInfo() {
@@ -888,7 +888,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        */
       public Builder setRecommendDungeonEntryInfo(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo value) {
         if (recommendDungeonEntryInfoBuilder_ == null) {
@@ -902,7 +902,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        */
       public Builder setRecommendDungeonEntryInfo(
           emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder builderForValue) {
@@ -916,7 +916,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        */
       public Builder mergeRecommendDungeonEntryInfo(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo value) {
         if (recommendDungeonEntryInfoBuilder_ == null) {
@@ -937,7 +937,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        */
       public Builder clearRecommendDungeonEntryInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -950,7 +950,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder getRecommendDungeonEntryInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -958,7 +958,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return internalGetRecommendDungeonEntryInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        */
       public emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder getRecommendDungeonEntryInfoOrBuilder() {
         if (recommendDungeonEntryInfoBuilder_ != null) {
@@ -969,7 +969,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 3;</code>
+       * <code>.DungeonEntryInfo recommend_dungeon_entry_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.Builder, emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfoOrBuilder> 
@@ -987,7 +987,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
 
       private int dungeonEntryId_ ;
       /**
-       * <code>uint32 dungeon_entry_id = 15;</code>
+       * <code>uint32 dungeon_entry_id = 2;</code>
        * @return The dungeonEntryId.
        */
       @java.lang.Override
@@ -995,7 +995,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return dungeonEntryId_;
       }
       /**
-       * <code>uint32 dungeon_entry_id = 15;</code>
+       * <code>uint32 dungeon_entry_id = 2;</code>
        * @param value The dungeonEntryId to set.
        * @return This builder for chaining.
        */
@@ -1007,7 +1007,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 dungeon_entry_id = 15;</code>
+       * <code>uint32 dungeon_entry_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonEntryId() {
@@ -1051,7 +1051,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
 
       private boolean eDEOIILGGJC_ ;
       /**
-       * <code>bool EDEOIILGGJC = 12;</code>
+       * <code>bool EDEOIILGGJC = 13;</code>
        * @return The eDEOIILGGJC.
        */
       @java.lang.Override
@@ -1059,7 +1059,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return eDEOIILGGJC_;
       }
       /**
-       * <code>bool EDEOIILGGJC = 12;</code>
+       * <code>bool EDEOIILGGJC = 13;</code>
        * @param value The eDEOIILGGJC to set.
        * @return This builder for chaining.
        */
@@ -1071,7 +1071,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool EDEOIILGGJC = 12;</code>
+       * <code>bool EDEOIILGGJC = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearEDEOIILGGJC() {
@@ -1083,7 +1083,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
 
       private boolean aKNPDDFHEKO_ ;
       /**
-       * <code>bool AKNPDDFHEKO = 13;</code>
+       * <code>bool AKNPDDFHEKO = 8;</code>
        * @return The aKNPDDFHEKO.
        */
       @java.lang.Override
@@ -1091,7 +1091,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return aKNPDDFHEKO_;
       }
       /**
-       * <code>bool AKNPDDFHEKO = 13;</code>
+       * <code>bool AKNPDDFHEKO = 8;</code>
        * @param value The aKNPDDFHEKO to set.
        * @return This builder for chaining.
        */
@@ -1103,7 +1103,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool AKNPDDFHEKO = 13;</code>
+       * <code>bool AKNPDDFHEKO = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAKNPDDFHEKO() {
@@ -1147,7 +1147,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
 
       private int dungeonEntryConfigId_ ;
       /**
-       * <code>uint32 dungeon_entry_config_id = 14;</code>
+       * <code>uint32 dungeon_entry_config_id = 12;</code>
        * @return The dungeonEntryConfigId.
        */
       @java.lang.Override
@@ -1155,7 +1155,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return dungeonEntryConfigId_;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 14;</code>
+       * <code>uint32 dungeon_entry_config_id = 12;</code>
        * @param value The dungeonEntryConfigId to set.
        * @return This builder for chaining.
        */
@@ -1167,7 +1167,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 14;</code>
+       * <code>uint32 dungeon_entry_config_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonEntryConfigId() {
@@ -1244,12 +1244,12 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033DailyDungeonEntryInfo.proto\032\026DungeonEn" +
       "tryInfo.proto\"\377\001\n\025DailyDungeonEntryInfo\022" +
-      "\023\n\013ODDLACNLJOF\030\001 \003(\r\0227\n\034recommend_dungeo" +
-      "n_entry_info\030\003 \001(\0132\021.DungeonEntryInfo\022\030\n" +
-      "\020dungeon_entry_id\030\017 \001(\r\022\025\n\ris_quick_open" +
-      "\030\007 \001(\010\022\023\n\013EDEOIILGGJC\030\014 \001(\010\022\023\n\013AKNPDDFHE" +
-      "KO\030\r \001(\010\022\034\n\024recommend_dungeon_id\030\005 \001(\r\022\037" +
-      "\n\027dungeon_entry_config_id\030\016 \001(\rB\033\n\031emu.g" +
+      "\023\n\013ODDLACNLJOF\030\004 \003(\r\0227\n\034recommend_dungeo" +
+      "n_entry_info\030\001 \001(\0132\021.DungeonEntryInfo\022\030\n" +
+      "\020dungeon_entry_id\030\002 \001(\r\022\025\n\ris_quick_open" +
+      "\030\007 \001(\010\022\023\n\013EDEOIILGGJC\030\r \001(\010\022\023\n\013AKNPDDFHE" +
+      "KO\030\010 \001(\010\022\034\n\024recommend_dungeon_id\030\005 \001(\r\022\037" +
+      "\n\027dungeon_entry_config_id\030\014 \001(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "IBDBBEBNGPO.proto";
 
 message HJINLJALMOP {
-  repeated IBDBBEBNGPO NKDKDDKOBHF = 501;
+  repeated IBDBBEBNGPO NKDKDDKOBHF = 20000;
 }

@@ -4,6 +4,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "ReliquaryLockScheme.proto";
 
 message SaveReliquarySetSchemeReq {
-  uint32 reliquary_set_id = 2;
-  ReliquaryLockScheme scheme = 15;
+  uint32 reliquary_set_id = 5;
+  ReliquaryLockScheme scheme = 4;
 }

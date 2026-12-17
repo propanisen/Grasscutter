@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message PLGPJEHKFNC {
-  float max_value = 2;
-  float DIFPAGLILPF = 1;
+  float max_value = 20000;
+  float DIFPAGLILPF = 20001;
 }

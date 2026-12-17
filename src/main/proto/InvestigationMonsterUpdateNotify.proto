@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "InvestigationMonster.proto";
 
 message InvestigationMonsterUpdateNotify {
-  InvestigationMonster investigation_monster = 12;
-  bool JDEPBCMJPOP = 4;
+  InvestigationMonster investigation_monster = 11;
+  bool JDEPBCMJPOP = 10;
 }

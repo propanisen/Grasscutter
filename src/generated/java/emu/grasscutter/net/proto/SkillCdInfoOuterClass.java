@@ -37,13 +37,13 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
     int getId();
 
     /**
-     * <code>float DFPAHNMMEFM = 2;</code>
+     * <code>float DFPAHNMMEFM = 20000;</code>
      * @return The dFPAHNMMEFM.
      */
     float getDFPAHNMMEFM();
 
     /**
-     * <code>float DHNJKCJCJIH = 3;</code>
+     * <code>float DHNJKCJCJIH = 20001;</code>
      * @return The dHNJKCJCJIH.
      */
     float getDHNJKCJCJIH();
@@ -101,10 +101,10 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
       return id_;
     }
 
-    public static final int DFPAHNMMEFM_FIELD_NUMBER = 2;
+    public static final int DFPAHNMMEFM_FIELD_NUMBER = 20000;
     private float dFPAHNMMEFM_ = 0F;
     /**
-     * <code>float DFPAHNMMEFM = 2;</code>
+     * <code>float DFPAHNMMEFM = 20000;</code>
      * @return The dFPAHNMMEFM.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
       return dFPAHNMMEFM_;
     }
 
-    public static final int DHNJKCJCJIH_FIELD_NUMBER = 3;
+    public static final int DHNJKCJCJIH_FIELD_NUMBER = 20001;
     private float dHNJKCJCJIH_ = 0F;
     /**
-     * <code>float DHNJKCJCJIH = 3;</code>
+     * <code>float DHNJKCJCJIH = 20001;</code>
      * @return The dHNJKCJCJIH.
      */
     @java.lang.Override
@@ -141,10 +141,10 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
         output.writeInt32(1, id_);
       }
       if (java.lang.Float.floatToRawIntBits(dFPAHNMMEFM_) != 0) {
-        output.writeFloat(2, dFPAHNMMEFM_);
+        output.writeFloat(20000, dFPAHNMMEFM_);
       }
       if (java.lang.Float.floatToRawIntBits(dHNJKCJCJIH_) != 0) {
-        output.writeFloat(3, dHNJKCJCJIH_);
+        output.writeFloat(20001, dHNJKCJCJIH_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -156,11 +156,11 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (java.lang.Float.floatToRawIntBits(dFPAHNMMEFM_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(2, dFPAHNMMEFM_);
+          .computeFloatSize(20000, dFPAHNMMEFM_);
       }
       if (java.lang.Float.floatToRawIntBits(dHNJKCJCJIH_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, dHNJKCJCJIH_);
+          .computeFloatSize(20001, dHNJKCJCJIH_);
       }
       return size;
     }
@@ -441,16 +441,16 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 21: {
+              case 160005: {
                 dFPAHNMMEFM_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 21
-              case 29: {
+              } // case 160005
+              case 160013: {
                 dHNJKCJCJIH_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 29
+              } // case 160013
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -502,7 +502,7 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
 
       private float dFPAHNMMEFM_ ;
       /**
-       * <code>float DFPAHNMMEFM = 2;</code>
+       * <code>float DFPAHNMMEFM = 20000;</code>
        * @return The dFPAHNMMEFM.
        */
       @java.lang.Override
@@ -510,7 +510,7 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
         return dFPAHNMMEFM_;
       }
       /**
-       * <code>float DFPAHNMMEFM = 2;</code>
+       * <code>float DFPAHNMMEFM = 20000;</code>
        * @param value The dFPAHNMMEFM to set.
        * @return This builder for chaining.
        */
@@ -522,7 +522,7 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float DFPAHNMMEFM = 2;</code>
+       * <code>float DFPAHNMMEFM = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDFPAHNMMEFM() {
@@ -534,7 +534,7 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
 
       private float dHNJKCJCJIH_ ;
       /**
-       * <code>float DHNJKCJCJIH = 3;</code>
+       * <code>float DHNJKCJCJIH = 20001;</code>
        * @return The dHNJKCJCJIH.
        */
       @java.lang.Override
@@ -542,7 +542,7 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
         return dHNJKCJCJIH_;
       }
       /**
-       * <code>float DHNJKCJCJIH = 3;</code>
+       * <code>float DHNJKCJCJIH = 20001;</code>
        * @param value The dHNJKCJCJIH to set.
        * @return This builder for chaining.
        */
@@ -554,7 +554,7 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float DHNJKCJCJIH = 3;</code>
+       * <code>float DHNJKCJCJIH = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDHNJKCJCJIH() {
@@ -629,10 +629,10 @@ public final class SkillCdInfoOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021SkillCdInfo.proto\"C\n\013SkillCdInfo\022\n\n\002id" +
-      "\030\001 \001(\005\022\023\n\013DFPAHNMMEFM\030\002 \001(\002\022\023\n\013DHNJKCJCJ" +
-      "IH\030\003 \001(\002B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021SkillCdInfo.proto\"G\n\013SkillCdInfo\022\n\n\002id" +
+      "\030\001 \001(\005\022\025\n\013DFPAHNMMEFM\030\240\234\001 \001(\002\022\025\n\013DHNJKCJ" +
+      "CJIH\030\241\234\001 \001(\002B\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,30 +31,30 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 param_list = 7;</code>
+     * <code>repeated uint32 param_list = 2;</code>
      * @return A list containing the paramList.
      */
     java.util.List<java.lang.Integer> getParamListList();
     /**
-     * <code>repeated uint32 param_list = 7;</code>
+     * <code>repeated uint32 param_list = 2;</code>
      * @return The count of paramList.
      */
     int getParamListCount();
     /**
-     * <code>repeated uint32 param_list = 7;</code>
+     * <code>repeated uint32 param_list = 2;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
     int getParamList(int index);
 
     /**
-     * <code>uint32 add_progress = 3;</code>
+     * <code>uint32 add_progress = 10;</code>
      * @return The addProgress.
      */
     int getAddProgress();
 
     /**
-     * <code>uint32 watcher_trigger_type = 10;</code>
+     * <code>uint32 watcher_trigger_type = 5;</code>
      * @return The watcherTriggerType.
      */
     int getWatcherTriggerType();
@@ -102,12 +102,12 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.WatcherEventTypeNotifyOuterClass.WatcherEventTypeNotify.class, emu.grasscutter.net.proto.WatcherEventTypeNotifyOuterClass.WatcherEventTypeNotify.Builder.class);
     }
 
-    public static final int PARAM_LIST_FIELD_NUMBER = 7;
+    public static final int PARAM_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList paramList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 param_list = 7;</code>
+     * <code>repeated uint32 param_list = 2;</code>
      * @return A list containing the paramList.
      */
     @java.lang.Override
@@ -116,14 +116,14 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
       return paramList_;
     }
     /**
-     * <code>repeated uint32 param_list = 7;</code>
+     * <code>repeated uint32 param_list = 2;</code>
      * @return The count of paramList.
      */
     public int getParamListCount() {
       return paramList_.size();
     }
     /**
-     * <code>repeated uint32 param_list = 7;</code>
+     * <code>repeated uint32 param_list = 2;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
@@ -132,10 +132,10 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
     }
     private int paramListMemoizedSerializedSize = -1;
 
-    public static final int ADD_PROGRESS_FIELD_NUMBER = 3;
+    public static final int ADD_PROGRESS_FIELD_NUMBER = 10;
     private int addProgress_ = 0;
     /**
-     * <code>uint32 add_progress = 3;</code>
+     * <code>uint32 add_progress = 10;</code>
      * @return The addProgress.
      */
     @java.lang.Override
@@ -143,10 +143,10 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
       return addProgress_;
     }
 
-    public static final int WATCHER_TRIGGER_TYPE_FIELD_NUMBER = 10;
+    public static final int WATCHER_TRIGGER_TYPE_FIELD_NUMBER = 5;
     private int watcherTriggerType_ = 0;
     /**
-     * <code>uint32 watcher_trigger_type = 10;</code>
+     * <code>uint32 watcher_trigger_type = 5;</code>
      * @return The watcherTriggerType.
      */
     @java.lang.Override
@@ -169,27 +169,23 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (addProgress_ != 0) {
-        output.writeUInt32(3, addProgress_);
-      }
       if (getParamListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(paramListMemoizedSerializedSize);
       }
       for (int i = 0; i < paramList_.size(); i++) {
         output.writeUInt32NoTag(paramList_.getInt(i));
       }
       if (watcherTriggerType_ != 0) {
-        output.writeUInt32(10, watcherTriggerType_);
+        output.writeUInt32(5, watcherTriggerType_);
+      }
+      if (addProgress_ != 0) {
+        output.writeUInt32(10, addProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (addProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, addProgress_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < paramList_.size(); i++) {
@@ -206,7 +202,11 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
       }
       if (watcherTriggerType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, watcherTriggerType_);
+          .computeUInt32Size(5, watcherTriggerType_);
+      }
+      if (addProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, addProgress_);
       }
       return size;
     }
@@ -489,18 +489,13 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 24: {
-                addProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 56: {
+              case 16: {
                 int v = input.readUInt32();
                 ensureParamListIsMutable();
                 paramList_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureParamListIsMutable();
@@ -509,10 +504,15 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 80: {
+              } // case 18
+              case 40: {
                 watcherTriggerType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 80: {
+                addProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 80
               default: {
@@ -540,7 +540,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 param_list = 7;</code>
+       * <code>repeated uint32 param_list = 2;</code>
        * @return A list containing the paramList.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +549,14 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return paramList_;
       }
       /**
-       * <code>repeated uint32 param_list = 7;</code>
+       * <code>repeated uint32 param_list = 2;</code>
        * @return The count of paramList.
        */
       public int getParamListCount() {
         return paramList_.size();
       }
       /**
-       * <code>repeated uint32 param_list = 7;</code>
+       * <code>repeated uint32 param_list = 2;</code>
        * @param index The index of the element to return.
        * @return The paramList at the given index.
        */
@@ -564,7 +564,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return paramList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 param_list = 7;</code>
+       * <code>repeated uint32 param_list = 2;</code>
        * @param index The index to set the value at.
        * @param value The paramList to set.
        * @return This builder for chaining.
@@ -579,7 +579,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 7;</code>
+       * <code>repeated uint32 param_list = 2;</code>
        * @param value The paramList to add.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 7;</code>
+       * <code>repeated uint32 param_list = 2;</code>
        * @param values The paramList to add.
        * @return This builder for chaining.
        */
@@ -606,7 +606,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 7;</code>
+       * <code>repeated uint32 param_list = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
@@ -618,7 +618,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
 
       private int addProgress_ ;
       /**
-       * <code>uint32 add_progress = 3;</code>
+       * <code>uint32 add_progress = 10;</code>
        * @return The addProgress.
        */
       @java.lang.Override
@@ -626,7 +626,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return addProgress_;
       }
       /**
-       * <code>uint32 add_progress = 3;</code>
+       * <code>uint32 add_progress = 10;</code>
        * @param value The addProgress to set.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 add_progress = 3;</code>
+       * <code>uint32 add_progress = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAddProgress() {
@@ -650,7 +650,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
 
       private int watcherTriggerType_ ;
       /**
-       * <code>uint32 watcher_trigger_type = 10;</code>
+       * <code>uint32 watcher_trigger_type = 5;</code>
        * @return The watcherTriggerType.
        */
       @java.lang.Override
@@ -658,7 +658,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return watcherTriggerType_;
       }
       /**
-       * <code>uint32 watcher_trigger_type = 10;</code>
+       * <code>uint32 watcher_trigger_type = 5;</code>
        * @param value The watcherTriggerType to set.
        * @return This builder for chaining.
        */
@@ -670,7 +670,7 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 watcher_trigger_type = 10;</code>
+       * <code>uint32 watcher_trigger_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearWatcherTriggerType() {
@@ -746,9 +746,9 @@ public final class WatcherEventTypeNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034WatcherEventTypeNotify.proto\"`\n\026Watche" +
-      "rEventTypeNotify\022\022\n\nparam_list\030\007 \003(\r\022\024\n\014" +
-      "add_progress\030\003 \001(\r\022\034\n\024watcher_trigger_ty" +
-      "pe\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "rEventTypeNotify\022\022\n\nparam_list\030\002 \003(\r\022\024\n\014" +
+      "add_progress\030\n \001(\r\022\034\n\024watcher_trigger_ty" +
+      "pe\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

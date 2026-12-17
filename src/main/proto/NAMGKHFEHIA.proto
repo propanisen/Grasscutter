@@ -3,12 +3,12 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message NAMGKHFEHIA {
-  repeated uint32 tag_list = 506;
-  int32 KAODIFBHJLO = 502;
-  bool PPJIFKBIKIL = 508;
-  bool LILACDAABJH = 507;
-  int32 JOFDFLCFCNJ = 504;
-  uint32 target_count = 503;
-  int32 OOOFHOMGHBJ = 501;
-  int32 NIEHOJOMPHD = 505;
+  repeated uint32 tag_list = 20000;
+  int32 KAODIFBHJLO = 20001;
+  bool PPJIFKBIKIL = 20002;
+  bool LILACDAABJH = 20003;
+  int32 JOFDFLCFCNJ = 20004;
+  uint32 target_count = 20005;
+  int32 OOOFHOMGHBJ = 20006;
+  int32 NIEHOJOMPHD = 20007;
 }

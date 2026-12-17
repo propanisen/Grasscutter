@@ -31,41 +31,41 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+     * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
      * @return A list containing the lEEFNCOJIGF.
      */
     java.util.List<java.lang.Integer> getLEEFNCOJIGFList();
     /**
-     * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+     * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
      * @return The count of lEEFNCOJIGF.
      */
     int getLEEFNCOJIGFCount();
     /**
-     * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+     * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
      * @param index The index of the element to return.
      * @return The lEEFNCOJIGF at the given index.
      */
     int getLEEFNCOJIGF(int index);
 
     /**
-     * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+     * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
      * @return A list containing the jMHACMLMGCM.
      */
     java.util.List<java.lang.Integer> getJMHACMLMGCMList();
     /**
-     * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+     * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
      * @return The count of jMHACMLMGCM.
      */
     int getJMHACMLMGCMCount();
     /**
-     * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+     * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
      * @param index The index of the element to return.
      * @return The jMHACMLMGCM at the given index.
      */
     int getJMHACMLMGCM(int index);
 
     /**
-     * <code>uint32 ACMCGGNFCPI = 8;</code>
+     * <code>uint32 ACMCGGNFCPI = 20002;</code>
      * @return The aCMCGGNFCPI.
      */
     int getACMCGGNFCPI();
@@ -114,12 +114,12 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.class, emu.grasscutter.net.proto.CADPEFKILCPOuterClass.CADPEFKILCP.Builder.class);
     }
 
-    public static final int LEEFNCOJIGF_FIELD_NUMBER = 12;
+    public static final int LEEFNCOJIGF_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lEEFNCOJIGF_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+     * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
      * @return A list containing the lEEFNCOJIGF.
      */
     @java.lang.Override
@@ -128,14 +128,14 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
       return lEEFNCOJIGF_;
     }
     /**
-     * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+     * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
      * @return The count of lEEFNCOJIGF.
      */
     public int getLEEFNCOJIGFCount() {
       return lEEFNCOJIGF_.size();
     }
     /**
-     * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+     * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
      * @param index The index of the element to return.
      * @return The lEEFNCOJIGF at the given index.
      */
@@ -144,12 +144,12 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int lEEFNCOJIGFMemoizedSerializedSize = -1;
 
-    public static final int JMHACMLMGCM_FIELD_NUMBER = 7;
+    public static final int JMHACMLMGCM_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jMHACMLMGCM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+     * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
      * @return A list containing the jMHACMLMGCM.
      */
     @java.lang.Override
@@ -158,14 +158,14 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
       return jMHACMLMGCM_;
     }
     /**
-     * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+     * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
      * @return The count of jMHACMLMGCM.
      */
     public int getJMHACMLMGCMCount() {
       return jMHACMLMGCM_.size();
     }
     /**
-     * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+     * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
      * @param index The index of the element to return.
      * @return The jMHACMLMGCM at the given index.
      */
@@ -174,10 +174,10 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int jMHACMLMGCMMemoizedSerializedSize = -1;
 
-    public static final int ACMCGGNFCPI_FIELD_NUMBER = 8;
+    public static final int ACMCGGNFCPI_FIELD_NUMBER = 20002;
     private int aCMCGGNFCPI_ = 0;
     /**
-     * <code>uint32 ACMCGGNFCPI = 8;</code>
+     * <code>uint32 ACMCGGNFCPI = 20002;</code>
      * @return The aCMCGGNFCPI.
      */
     @java.lang.Override
@@ -200,45 +200,27 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getLEEFNCOJIGFList().size() > 0) {
+        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(lEEFNCOJIGFMemoizedSerializedSize);
+      }
+      for (int i = 0; i < lEEFNCOJIGF_.size(); i++) {
+        output.writeUInt32NoTag(lEEFNCOJIGF_.getInt(i));
+      }
       if (getJMHACMLMGCMList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(jMHACMLMGCMMemoizedSerializedSize);
       }
       for (int i = 0; i < jMHACMLMGCM_.size(); i++) {
         output.writeUInt32NoTag(jMHACMLMGCM_.getInt(i));
       }
       if (aCMCGGNFCPI_ != 0) {
-        output.writeUInt32(8, aCMCGGNFCPI_);
-      }
-      if (getLEEFNCOJIGFList().size() > 0) {
-        output.writeUInt32NoTag(98);
-        output.writeUInt32NoTag(lEEFNCOJIGFMemoizedSerializedSize);
-      }
-      for (int i = 0; i < lEEFNCOJIGF_.size(); i++) {
-        output.writeUInt32NoTag(lEEFNCOJIGF_.getInt(i));
+        output.writeUInt32(20002, aCMCGGNFCPI_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < jMHACMLMGCM_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(jMHACMLMGCM_.getInt(i));
-        }
-        size += dataSize;
-        if (!getJMHACMLMGCMList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        jMHACMLMGCMMemoizedSerializedSize = dataSize;
-      }
-      if (aCMCGGNFCPI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, aCMCGGNFCPI_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < lEEFNCOJIGF_.size(); i++) {
@@ -247,11 +229,29 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getLEEFNCOJIGFList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         lEEFNCOJIGFMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < jMHACMLMGCM_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(jMHACMLMGCM_.getInt(i));
+        }
+        size += dataSize;
+        if (!getJMHACMLMGCMList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        jMHACMLMGCMMemoizedSerializedSize = dataSize;
+      }
+      if (aCMCGGNFCPI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, aCMCGGNFCPI_);
       }
       return size;
     }
@@ -545,34 +545,13 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 56: {
-                int v = input.readUInt32();
-                ensureJMHACMLMGCMIsMutable();
-                jMHACMLMGCM_.addInt(v);
-                break;
-              } // case 56
-              case 58: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureJMHACMLMGCMIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  jMHACMLMGCM_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 58
-              case 64: {
-                aCMCGGNFCPI_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 96: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureLEEFNCOJIGFIsMutable();
                 lEEFNCOJIGF_.addInt(v);
                 break;
-              } // case 96
-              case 98: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLEEFNCOJIGFIsMutable();
@@ -581,7 +560,28 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 98
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureJMHACMLMGCMIsMutable();
+                jMHACMLMGCM_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureJMHACMLMGCMIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  jMHACMLMGCM_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
+                aCMCGGNFCPI_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -607,7 +607,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+       * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
        * @return A list containing the lEEFNCOJIGF.
        */
       public java.util.List<java.lang.Integer>
@@ -616,14 +616,14 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return lEEFNCOJIGF_;
       }
       /**
-       * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+       * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
        * @return The count of lEEFNCOJIGF.
        */
       public int getLEEFNCOJIGFCount() {
         return lEEFNCOJIGF_.size();
       }
       /**
-       * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+       * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
        * @param index The index of the element to return.
        * @return The lEEFNCOJIGF at the given index.
        */
@@ -631,7 +631,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return lEEFNCOJIGF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+       * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
        * @param index The index to set the value at.
        * @param value The lEEFNCOJIGF to set.
        * @return This builder for chaining.
@@ -646,7 +646,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+       * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
        * @param value The lEEFNCOJIGF to add.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+       * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
        * @param values The lEEFNCOJIGF to add.
        * @return This builder for chaining.
        */
@@ -673,7 +673,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 LEEFNCOJIGF = 12;</code>
+       * <code>repeated uint32 LEEFNCOJIGF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLEEFNCOJIGF() {
@@ -691,7 +691,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+       * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
        * @return A list containing the jMHACMLMGCM.
        */
       public java.util.List<java.lang.Integer>
@@ -700,14 +700,14 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return jMHACMLMGCM_;
       }
       /**
-       * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+       * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
        * @return The count of jMHACMLMGCM.
        */
       public int getJMHACMLMGCMCount() {
         return jMHACMLMGCM_.size();
       }
       /**
-       * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+       * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
        * @param index The index of the element to return.
        * @return The jMHACMLMGCM at the given index.
        */
@@ -715,7 +715,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return jMHACMLMGCM_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+       * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
        * @param index The index to set the value at.
        * @param value The jMHACMLMGCM to set.
        * @return This builder for chaining.
@@ -730,7 +730,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+       * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
        * @param value The jMHACMLMGCM to add.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+       * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
        * @param values The jMHACMLMGCM to add.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JMHACMLMGCM = 7;</code>
+       * <code>repeated uint32 JMHACMLMGCM = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJMHACMLMGCM() {
@@ -769,7 +769,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aCMCGGNFCPI_ ;
       /**
-       * <code>uint32 ACMCGGNFCPI = 8;</code>
+       * <code>uint32 ACMCGGNFCPI = 20002;</code>
        * @return The aCMCGGNFCPI.
        */
       @java.lang.Override
@@ -777,7 +777,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return aCMCGGNFCPI_;
       }
       /**
-       * <code>uint32 ACMCGGNFCPI = 8;</code>
+       * <code>uint32 ACMCGGNFCPI = 20002;</code>
        * @param value The aCMCGGNFCPI to set.
        * @return This builder for chaining.
        */
@@ -789,7 +789,7 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 ACMCGGNFCPI = 8;</code>
+       * <code>uint32 ACMCGGNFCPI = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearACMCGGNFCPI() {
@@ -864,10 +864,10 @@ public final class CADPEFKILCPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CADPEFKILCP.proto\"L\n\013CADPEFKILCP\022\023\n\013LE" +
-      "EFNCOJIGF\030\014 \003(\r\022\023\n\013JMHACMLMGCM\030\007 \003(\r\022\023\n\013" +
-      "ACMCGGNFCPI\030\010 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\021CADPEFKILCP.proto\"R\n\013CADPEFKILCP\022\025\n\013LE" +
+      "EFNCOJIGF\030\240\234\001 \003(\r\022\025\n\013JMHACMLMGCM\030\241\234\001 \003(\r" +
+      "\022\025\n\013ACMCGGNFCPI\030\242\234\001 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

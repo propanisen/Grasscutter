@@ -31,82 +31,82 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 20000;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 20000;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
     long getAvatarGuidList(int index);
 
     /**
-     * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+     * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
      * @return A list containing the eliteMonsterIdList.
      */
     java.util.List<java.lang.Integer> getEliteMonsterIdListList();
     /**
-     * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+     * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
      * @return The count of eliteMonsterIdList.
      */
     int getEliteMonsterIdListCount();
     /**
-     * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+     * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The eliteMonsterIdList at the given index.
      */
     int getEliteMonsterIdList(int index);
 
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 20002;</code>
      * @return A list containing the monsterIdList.
      */
     java.util.List<java.lang.Integer> getMonsterIdListList();
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 20002;</code>
      * @return The count of monsterIdList.
      */
     int getMonsterIdListCount();
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 20002;</code>
      * @param index The index of the element to return.
      * @return The monsterIdList at the given index.
      */
     int getMonsterIdList(int index);
 
     /**
-     * <code>bool is_open = 15;</code>
+     * <code>bool is_open = 20003;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool is_finish = 2;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>uint32 max_score = 14;</code>
+     * <code>uint32 max_score = 20005;</code>
      * @return The maxScore.
      */
     int getMaxScore();
 
     /**
-     * <code>uint32 use_time = 1;</code>
+     * <code>uint32 use_time = 20006;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 20007;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -156,12 +156,12 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FEDNPBICDHBOuterClass.FEDNPBICDHB.class, emu.grasscutter.net.proto.FEDNPBICDHBOuterClass.FEDNPBICDHB.Builder.class);
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 9;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 20000;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 20000;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -186,12 +186,12 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int avatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int _ELITE_MONSTER_ID_LIST_FIELD_NUMBER = 4;
+    public static final int _ELITE_MONSTER_ID_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList EliteMonsterIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+     * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
      * @return A list containing the eliteMonsterIdList.
      */
     @java.lang.Override
@@ -200,14 +200,14 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       return EliteMonsterIdList_;
     }
     /**
-     * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+     * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
      * @return The count of eliteMonsterIdList.
      */
     public int getEliteMonsterIdListCount() {
       return EliteMonsterIdList_.size();
     }
     /**
-     * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+     * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The eliteMonsterIdList at the given index.
      */
@@ -216,12 +216,12 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int EliteMonsterIdListMemoizedSerializedSize = -1;
 
-    public static final int MONSTER_ID_LIST_FIELD_NUMBER = 11;
+    public static final int MONSTER_ID_LIST_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList monsterIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 20002;</code>
      * @return A list containing the monsterIdList.
      */
     @java.lang.Override
@@ -230,14 +230,14 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       return monsterIdList_;
     }
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 20002;</code>
      * @return The count of monsterIdList.
      */
     public int getMonsterIdListCount() {
       return monsterIdList_.size();
     }
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 20002;</code>
      * @param index The index of the element to return.
      * @return The monsterIdList at the given index.
      */
@@ -246,10 +246,10 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int monsterIdListMemoizedSerializedSize = -1;
 
-    public static final int IS_OPEN_FIELD_NUMBER = 15;
+    public static final int IS_OPEN_FIELD_NUMBER = 20003;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 15;</code>
+     * <code>bool is_open = 20003;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -257,10 +257,10 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 2;
+    public static final int IS_FINISH_FIELD_NUMBER = 20004;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 2;</code>
+     * <code>bool is_finish = 20004;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -268,10 +268,10 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 14;
+    public static final int MAX_SCORE_FIELD_NUMBER = 20005;
     private int maxScore_ = 0;
     /**
-     * <code>uint32 max_score = 14;</code>
+     * <code>uint32 max_score = 20005;</code>
      * @return The maxScore.
      */
     @java.lang.Override
@@ -279,10 +279,10 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       return maxScore_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 1;
+    public static final int USE_TIME_FIELD_NUMBER = 20006;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 1;</code>
+     * <code>uint32 use_time = 20006;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -290,10 +290,10 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       return useTime_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 7;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20007;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 7;</code>
+     * <code>uint32 level_id = 20007;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -316,53 +316,59 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (useTime_ != 0) {
-        output.writeUInt32(1, useTime_);
-      }
-      if (isFinish_ != false) {
-        output.writeBool(2, isFinish_);
-      }
-      if (getEliteMonsterIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
-        output.writeUInt32NoTag(EliteMonsterIdListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < EliteMonsterIdList_.size(); i++) {
-        output.writeUInt32NoTag(EliteMonsterIdList_.getInt(i));
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(7, levelId_);
-      }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
         output.writeUInt64NoTag(avatarGuidList_.getLong(i));
       }
+      if (getEliteMonsterIdListList().size() > 0) {
+        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(EliteMonsterIdListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < EliteMonsterIdList_.size(); i++) {
+        output.writeUInt32NoTag(EliteMonsterIdList_.getInt(i));
+      }
       if (getMonsterIdListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(160018);
         output.writeUInt32NoTag(monsterIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < monsterIdList_.size(); i++) {
         output.writeUInt32NoTag(monsterIdList_.getInt(i));
       }
-      if (maxScore_ != 0) {
-        output.writeUInt32(14, maxScore_);
-      }
       if (isOpen_ != false) {
-        output.writeBool(15, isOpen_);
+        output.writeBool(20003, isOpen_);
+      }
+      if (isFinish_ != false) {
+        output.writeBool(20004, isFinish_);
+      }
+      if (maxScore_ != 0) {
+        output.writeUInt32(20005, maxScore_);
+      }
+      if (useTime_ != 0) {
+        output.writeUInt32(20006, useTime_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(20007, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (useTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, useTime_);
-      }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isFinish_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < avatarGuidList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt64SizeNoTag(avatarGuidList_.getLong(i));
+        }
+        size += dataSize;
+        if (!getAvatarGuidListList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        avatarGuidListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -372,29 +378,11 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getEliteMonsterIdListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         EliteMonsterIdListMemoizedSerializedSize = dataSize;
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, levelId_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < avatarGuidList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt64SizeNoTag(avatarGuidList_.getLong(i));
-        }
-        size += dataSize;
-        if (!getAvatarGuidListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        avatarGuidListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -404,19 +392,31 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getMonsterIdListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         monsterIdListMemoizedSerializedSize = dataSize;
       }
-      if (maxScore_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, maxScore_);
-      }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isOpen_);
+          .computeBoolSize(20003, isOpen_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, isFinish_);
+      }
+      if (maxScore_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, maxScore_);
+      }
+      if (useTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20006, useTime_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20007, levelId_);
       }
       return size;
     }
@@ -778,44 +778,13 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 8
-              case 16: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 32: {
-                int v = input.readUInt32();
-                ensureEliteMonsterIdListIsMutable();
-                EliteMonsterIdList_.addInt(v);
-                break;
-              } // case 32
-              case 34: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureEliteMonsterIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  EliteMonsterIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 34
-              case 56: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 56
-              case 72: {
+              case 160000: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
                 avatarGuidList_.addLong(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarGuidListIsMutable();
@@ -824,14 +793,30 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 88: {
+              } // case 160002
+              case 160008: {
+                int v = input.readUInt32();
+                ensureEliteMonsterIdListIsMutable();
+                EliteMonsterIdList_.addInt(v);
+                break;
+              } // case 160008
+              case 160010: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureEliteMonsterIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  EliteMonsterIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160010
+              case 160016: {
                 int v = input.readUInt32();
                 ensureMonsterIdListIsMutable();
                 monsterIdList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 160016
+              case 160018: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMonsterIdListIsMutable();
@@ -840,17 +825,32 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
-              case 112: {
-                maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 112
-              case 120: {
+              } // case 160018
+              case 160024: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 120
+              } // case 160024
+              case 160032: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                maxScore_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
+              case 160048: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160048
+              case 160056: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160056
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -876,7 +876,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 20000;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -885,14 +885,14 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 20000;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -900,7 +900,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -915,7 +915,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 20000;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -928,7 +928,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 20000;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -942,7 +942,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -960,7 +960,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+       * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
        * @return A list containing the eliteMonsterIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -969,14 +969,14 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return EliteMonsterIdList_;
       }
       /**
-       * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+       * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
        * @return The count of eliteMonsterIdList.
        */
       public int getEliteMonsterIdListCount() {
         return EliteMonsterIdList_.size();
       }
       /**
-       * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+       * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
        * @param index The index of the element to return.
        * @return The eliteMonsterIdList at the given index.
        */
@@ -984,7 +984,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return EliteMonsterIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+       * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
        * @param index The index to set the value at.
        * @param value The eliteMonsterIdList to set.
        * @return This builder for chaining.
@@ -999,7 +999,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+       * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
        * @param value The eliteMonsterIdList to add.
        * @return This builder for chaining.
        */
@@ -1012,7 +1012,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+       * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
        * @param values The eliteMonsterIdList to add.
        * @return This builder for chaining.
        */
@@ -1026,7 +1026,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 _elite_monster_id_list = 4;</code>
+       * <code>repeated uint32 _elite_monster_id_list = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEliteMonsterIdList() {
@@ -1044,7 +1044,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 20002;</code>
        * @return A list containing the monsterIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1053,14 +1053,14 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return monsterIdList_;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 20002;</code>
        * @return The count of monsterIdList.
        */
       public int getMonsterIdListCount() {
         return monsterIdList_.size();
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 20002;</code>
        * @param index The index of the element to return.
        * @return The monsterIdList at the given index.
        */
@@ -1068,7 +1068,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return monsterIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 20002;</code>
        * @param index The index to set the value at.
        * @param value The monsterIdList to set.
        * @return This builder for chaining.
@@ -1083,7 +1083,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 20002;</code>
        * @param value The monsterIdList to add.
        * @return This builder for chaining.
        */
@@ -1096,7 +1096,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 20002;</code>
        * @param values The monsterIdList to add.
        * @return This builder for chaining.
        */
@@ -1110,7 +1110,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterIdList() {
@@ -1122,7 +1122,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 15;</code>
+       * <code>bool is_open = 20003;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -1130,7 +1130,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 15;</code>
+       * <code>bool is_open = 20003;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -1142,7 +1142,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 15;</code>
+       * <code>bool is_open = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -1154,7 +1154,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 2;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -1162,7 +1162,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 2;</code>
+       * <code>bool is_finish = 20004;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -1174,7 +1174,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 2;</code>
+       * <code>bool is_finish = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -1186,7 +1186,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int maxScore_ ;
       /**
-       * <code>uint32 max_score = 14;</code>
+       * <code>uint32 max_score = 20005;</code>
        * @return The maxScore.
        */
       @java.lang.Override
@@ -1194,7 +1194,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return maxScore_;
       }
       /**
-       * <code>uint32 max_score = 14;</code>
+       * <code>uint32 max_score = 20005;</code>
        * @param value The maxScore to set.
        * @return This builder for chaining.
        */
@@ -1206,7 +1206,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 max_score = 14;</code>
+       * <code>uint32 max_score = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
@@ -1218,7 +1218,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 1;</code>
+       * <code>uint32 use_time = 20006;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -1226,7 +1226,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 1;</code>
+       * <code>uint32 use_time = 20006;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -1238,7 +1238,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 use_time = 1;</code>
+       * <code>uint32 use_time = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -1250,7 +1250,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 20007;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1258,7 +1258,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 20007;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1270,7 +1270,7 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 7;</code>
+       * <code>uint32 level_id = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1345,13 +1345,13 @@ public final class FEDNPBICDHBOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FEDNPBICDHB.proto\"\273\001\n\013FEDNPBICDHB\022\030\n\020a" +
-      "vatar_guid_list\030\t \003(\004\022\036\n\026_elite_monster_" +
-      "id_list\030\004 \003(\r\022\027\n\017monster_id_list\030\013 \003(\r\022\017" +
-      "\n\007is_open\030\017 \001(\010\022\021\n\tis_finish\030\002 \001(\010\022\021\n\tma" +
-      "x_score\030\016 \001(\r\022\020\n\010use_time\030\001 \001(\r\022\020\n\010level" +
-      "_id\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "\n\021FEDNPBICDHB.proto\"\313\001\n\013FEDNPBICDHB\022\032\n\020a" +
+      "vatar_guid_list\030\240\234\001 \003(\004\022 \n\026_elite_monste" +
+      "r_id_list\030\241\234\001 \003(\r\022\031\n\017monster_id_list\030\242\234\001" +
+      " \003(\r\022\021\n\007is_open\030\243\234\001 \001(\010\022\023\n\tis_finish\030\244\234\001" +
+      " \001(\010\022\023\n\tmax_score\030\245\234\001 \001(\r\022\022\n\010use_time\030\246\234" +
+      "\001 \001(\r\022\022\n\010level_id\030\247\234\001 \001(\rB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

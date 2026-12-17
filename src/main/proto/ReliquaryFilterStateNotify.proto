@@ -4,5 +4,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Uint32Pair.proto";
 
 message ReliquaryFilterStateNotify {
-  repeated Uint32Pair reliquary_filter_state_map = 10;
+  repeated Uint32Pair reliquary_filter_state_map = 1;
 }

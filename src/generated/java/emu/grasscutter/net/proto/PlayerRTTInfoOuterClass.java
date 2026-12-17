@@ -31,7 +31,7 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 uid = 10;</code>
+     * <code>uint32 uid = 12;</code>
      * @return The uid.
      */
     int getUid();
@@ -84,10 +84,10 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.class, emu.grasscutter.net.proto.PlayerRTTInfoOuterClass.PlayerRTTInfo.Builder.class);
     }
 
-    public static final int UID_FIELD_NUMBER = 10;
+    public static final int UID_FIELD_NUMBER = 12;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 10;</code>
+     * <code>uint32 uid = 12;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
         output.writeUInt32(5, rtt_);
       }
       if (uid_ != 0) {
-        output.writeUInt32(10, uid_);
+        output.writeUInt32(12, uid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,7 +136,7 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, uid_);
+          .computeUInt32Size(12, uid_);
       }
       return size;
     }
@@ -402,11 +402,11 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
                 bitField0_ |= 0x00000002;
                 break;
               } // case 40
-              case 80: {
+              case 96: {
                 uid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 12;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
         return uid_;
       }
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 12;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -554,7 +554,7 @@ public final class PlayerRTTInfoOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023PlayerRTTInfo.proto\")\n\rPlayerRTTInfo\022\013" +
-      "\n\003uid\030\n \001(\r\022\013\n\003rtt\030\005 \001(\rB\033\n\031emu.grasscut" +
+      "\n\003uid\030\014 \001(\r\022\013\n\003rtt\030\005 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

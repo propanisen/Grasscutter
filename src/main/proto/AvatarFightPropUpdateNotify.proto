@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AvatarFightPropUpdateNotify {
-  map<uint32, float> fight_prop_map = 14;
-  uint64 avatar_guid = 6;
+  map<uint32, float> fight_prop_map = 12;
+  uint64 avatar_guid = 10;
 }

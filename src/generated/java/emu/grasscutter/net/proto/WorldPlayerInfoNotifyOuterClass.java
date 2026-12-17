@@ -31,90 +31,90 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 player_uid_list = 5;</code>
+     * <code>repeated uint32 player_uid_list = 1;</code>
      * @return A list containing the playerUidList.
      */
     java.util.List<java.lang.Integer> getPlayerUidListList();
     /**
-     * <code>repeated uint32 player_uid_list = 5;</code>
+     * <code>repeated uint32 player_uid_list = 1;</code>
      * @return The count of playerUidList.
      */
     int getPlayerUidListCount();
     /**
-     * <code>repeated uint32 player_uid_list = 5;</code>
+     * <code>repeated uint32 player_uid_list = 1;</code>
      * @param index The index of the element to return.
      * @return The playerUidList at the given index.
      */
     int getPlayerUidList(int index);
 
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> 
         getPlayerWidgetInfoListList();
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo getPlayerWidgetInfoList(int index);
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     int getPlayerWidgetInfoListCount();
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfoOrBuilder> 
         getPlayerWidgetInfoListOrBuilderList();
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfoOrBuilder getPlayerWidgetInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> 
         getPlayerInfoListList();
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfoList(int index);
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     int getPlayerInfoListCount();
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
         getPlayerInfoListOrBuilderList();
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> 
         getBeyondPlayerInfoListList();
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo getBeyondPlayerInfoList(int index);
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     int getBeyondPlayerInfoListCount();
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> 
         getBeyondPlayerInfoListOrBuilderList();
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder getBeyondPlayerInfoListOrBuilder(
         int index);
@@ -165,12 +165,12 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.WorldPlayerInfoNotifyOuterClass.WorldPlayerInfoNotify.class, emu.grasscutter.net.proto.WorldPlayerInfoNotifyOuterClass.WorldPlayerInfoNotify.Builder.class);
     }
 
-    public static final int PLAYER_UID_LIST_FIELD_NUMBER = 5;
+    public static final int PLAYER_UID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList playerUidList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 player_uid_list = 5;</code>
+     * <code>repeated uint32 player_uid_list = 1;</code>
      * @return A list containing the playerUidList.
      */
     @java.lang.Override
@@ -179,14 +179,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       return playerUidList_;
     }
     /**
-     * <code>repeated uint32 player_uid_list = 5;</code>
+     * <code>repeated uint32 player_uid_list = 1;</code>
      * @return The count of playerUidList.
      */
     public int getPlayerUidListCount() {
       return playerUidList_.size();
     }
     /**
-     * <code>repeated uint32 player_uid_list = 5;</code>
+     * <code>repeated uint32 player_uid_list = 1;</code>
      * @param index The index of the element to return.
      * @return The playerUidList at the given index.
      */
@@ -195,18 +195,18 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
     }
     private int playerUidListMemoizedSerializedSize = -1;
 
-    public static final int PLAYER_WIDGET_INFO_LIST_FIELD_NUMBER = 12;
+    public static final int PLAYER_WIDGET_INFO_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> playerWidgetInfoList_;
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> getPlayerWidgetInfoListList() {
       return playerWidgetInfoList_;
     }
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfoOrBuilder> 
@@ -214,21 +214,21 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       return playerWidgetInfoList_;
     }
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     @java.lang.Override
     public int getPlayerWidgetInfoListCount() {
       return playerWidgetInfoList_.size();
     }
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo getPlayerWidgetInfoList(int index) {
       return playerWidgetInfoList_.get(index);
     }
     /**
-     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+     * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfoOrBuilder getPlayerWidgetInfoListOrBuilder(
@@ -236,18 +236,18 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       return playerWidgetInfoList_.get(index);
     }
 
-    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 14;
+    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> playerInfoList_;
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> getPlayerInfoListList() {
       return playerInfoList_;
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
@@ -255,21 +255,21 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       return playerInfoList_;
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public int getPlayerInfoListCount() {
       return playerInfoList_.size();
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfoList(int index) {
       return playerInfoList_.get(index);
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
@@ -277,18 +277,18 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       return playerInfoList_.get(index);
     }
 
-    public static final int _BEYOND_PLAYER_INFO_LIST_FIELD_NUMBER = 15;
+    public static final int _BEYOND_PLAYER_INFO_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> BeyondPlayerInfoList_;
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> getBeyondPlayerInfoListList() {
       return BeyondPlayerInfoList_;
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> 
@@ -296,21 +296,21 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       return BeyondPlayerInfoList_;
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     @java.lang.Override
     public int getBeyondPlayerInfoListCount() {
       return BeyondPlayerInfoList_.size();
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo getBeyondPlayerInfoList(int index) {
       return BeyondPlayerInfoList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder getBeyondPlayerInfoListOrBuilder(
@@ -334,20 +334,20 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
                         throws java.io.IOException {
       getSerializedSize();
       if (getPlayerUidListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(playerUidListMemoizedSerializedSize);
       }
       for (int i = 0; i < playerUidList_.size(); i++) {
         output.writeUInt32NoTag(playerUidList_.getInt(i));
       }
-      for (int i = 0; i < playerWidgetInfoList_.size(); i++) {
-        output.writeMessage(12, playerWidgetInfoList_.get(i));
-      }
       for (int i = 0; i < playerInfoList_.size(); i++) {
-        output.writeMessage(14, playerInfoList_.get(i));
+        output.writeMessage(4, playerInfoList_.get(i));
+      }
+      for (int i = 0; i < playerWidgetInfoList_.size(); i++) {
+        output.writeMessage(6, playerWidgetInfoList_.get(i));
       }
       for (int i = 0; i < BeyondPlayerInfoList_.size(); i++) {
-        output.writeMessage(15, BeyondPlayerInfoList_.get(i));
+        output.writeMessage(12, BeyondPlayerInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -369,19 +369,19 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       }
 
           {
-            final int count = playerWidgetInfoList_.size();
+            final int count = playerInfoList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(playerWidgetInfoList_.get(i));
+                .computeMessageSizeNoTag(playerInfoList_.get(i));
             }
             size += 1 * count;
           }
 
           {
-            final int count = playerInfoList_.size();
+            final int count = playerWidgetInfoList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(playerInfoList_.get(i));
+                .computeMessageSizeNoTag(playerWidgetInfoList_.get(i));
             }
             size += 1 * count;
           }
@@ -801,13 +801,13 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
                 int v = input.readUInt32();
                 ensurePlayerUidListIsMutable();
                 playerUidList_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePlayerUidListIsMutable();
@@ -816,21 +816,8 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 98: {
-                emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.parser(),
-                        extensionRegistry);
-                if (playerWidgetInfoListBuilder_ == null) {
-                  ensurePlayerWidgetInfoListIsMutable();
-                  playerWidgetInfoList_.add(m);
-                } else {
-                  playerWidgetInfoListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 98
-              case 114: {
+              } // case 10
+              case 34: {
                 emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.parser(),
@@ -842,8 +829,21 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
                   playerInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
-              case 122: {
+              } // case 34
+              case 50: {
+                emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.parser(),
+                        extensionRegistry);
+                if (playerWidgetInfoListBuilder_ == null) {
+                  ensurePlayerWidgetInfoListIsMutable();
+                  playerWidgetInfoList_.add(m);
+                } else {
+                  playerWidgetInfoListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 50
+              case 98: {
                 emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.parser(),
@@ -855,7 +855,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
                   BeyondPlayerInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -881,7 +881,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 5;</code>
+       * <code>repeated uint32 player_uid_list = 1;</code>
        * @return A list containing the playerUidList.
        */
       public java.util.List<java.lang.Integer>
@@ -890,14 +890,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return playerUidList_;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 5;</code>
+       * <code>repeated uint32 player_uid_list = 1;</code>
        * @return The count of playerUidList.
        */
       public int getPlayerUidListCount() {
         return playerUidList_.size();
       }
       /**
-       * <code>repeated uint32 player_uid_list = 5;</code>
+       * <code>repeated uint32 player_uid_list = 1;</code>
        * @param index The index of the element to return.
        * @return The playerUidList at the given index.
        */
@@ -905,7 +905,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return playerUidList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 player_uid_list = 5;</code>
+       * <code>repeated uint32 player_uid_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The playerUidList to set.
        * @return This builder for chaining.
@@ -920,7 +920,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 5;</code>
+       * <code>repeated uint32 player_uid_list = 1;</code>
        * @param value The playerUidList to add.
        * @return This builder for chaining.
        */
@@ -933,7 +933,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 5;</code>
+       * <code>repeated uint32 player_uid_list = 1;</code>
        * @param values The playerUidList to add.
        * @return This builder for chaining.
        */
@@ -947,7 +947,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 5;</code>
+       * <code>repeated uint32 player_uid_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
@@ -970,7 +970,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfoOrBuilder> playerWidgetInfoListBuilder_;
 
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> getPlayerWidgetInfoListList() {
         if (playerWidgetInfoListBuilder_ == null) {
@@ -980,7 +980,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public int getPlayerWidgetInfoListCount() {
         if (playerWidgetInfoListBuilder_ == null) {
@@ -990,7 +990,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo getPlayerWidgetInfoList(int index) {
         if (playerWidgetInfoListBuilder_ == null) {
@@ -1000,7 +1000,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder setPlayerWidgetInfoList(
           int index, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo value) {
@@ -1015,7 +1015,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder setPlayerWidgetInfoList(
           int index, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder builderForValue) {
@@ -1029,7 +1029,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder addPlayerWidgetInfoList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo value) {
         if (playerWidgetInfoListBuilder_ == null) {
@@ -1043,7 +1043,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder addPlayerWidgetInfoList(
           int index, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo value) {
@@ -1058,7 +1058,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder addPlayerWidgetInfoList(
           emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder builderForValue) {
@@ -1072,7 +1072,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder addPlayerWidgetInfoList(
           int index, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder builderForValue) {
@@ -1086,7 +1086,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder addAllPlayerWidgetInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> values) {
@@ -1101,7 +1101,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder clearPlayerWidgetInfoList() {
         if (playerWidgetInfoListBuilder_ == null) {
@@ -1114,7 +1114,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public Builder removePlayerWidgetInfoList(int index) {
         if (playerWidgetInfoListBuilder_ == null) {
@@ -1127,14 +1127,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder getPlayerWidgetInfoListBuilder(
           int index) {
         return internalGetPlayerWidgetInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfoOrBuilder getPlayerWidgetInfoListOrBuilder(
           int index) {
@@ -1144,7 +1144,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfoOrBuilder> 
            getPlayerWidgetInfoListOrBuilderList() {
@@ -1155,14 +1155,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder addPlayerWidgetInfoListBuilder() {
         return internalGetPlayerWidgetInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder addPlayerWidgetInfoListBuilder(
           int index) {
@@ -1170,7 +1170,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 12;</code>
+       * <code>repeated .PlayerWidgetInfo player_widget_info_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.Builder> 
            getPlayerWidgetInfoListBuilderList() {
@@ -1204,7 +1204,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> playerInfoListBuilder_;
 
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> getPlayerInfoListList() {
         if (playerInfoListBuilder_ == null) {
@@ -1214,7 +1214,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public int getPlayerInfoListCount() {
         if (playerInfoListBuilder_ == null) {
@@ -1224,7 +1224,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -1234,7 +1234,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
@@ -1249,7 +1249,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -1263,7 +1263,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (playerInfoListBuilder_ == null) {
@@ -1277,7 +1277,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
@@ -1292,7 +1292,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -1306,7 +1306,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -1320,7 +1320,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> values) {
@@ -1335,7 +1335,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
@@ -1348,7 +1348,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public Builder removePlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -1361,14 +1361,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder getPlayerInfoListBuilder(
           int index) {
         return internalGetPlayerInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
           int index) {
@@ -1378,7 +1378,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
            getPlayerInfoListOrBuilderList() {
@@ -1389,14 +1389,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder addPlayerInfoListBuilder() {
         return internalGetPlayerInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder addPlayerInfoListBuilder(
           int index) {
@@ -1404,7 +1404,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 14;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder> 
            getPlayerInfoListBuilderList() {
@@ -1438,7 +1438,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> BeyondPlayerInfoListBuilder_;
 
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> getBeyondPlayerInfoListList() {
         if (BeyondPlayerInfoListBuilder_ == null) {
@@ -1448,7 +1448,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public int getBeyondPlayerInfoListCount() {
         if (BeyondPlayerInfoListBuilder_ == null) {
@@ -1458,7 +1458,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo getBeyondPlayerInfoList(int index) {
         if (BeyondPlayerInfoListBuilder_ == null) {
@@ -1468,7 +1468,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder setBeyondPlayerInfoList(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo value) {
@@ -1483,7 +1483,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder setBeyondPlayerInfoList(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder builderForValue) {
@@ -1497,7 +1497,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder addBeyondPlayerInfoList(emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo value) {
         if (BeyondPlayerInfoListBuilder_ == null) {
@@ -1511,7 +1511,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder addBeyondPlayerInfoList(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo value) {
@@ -1526,7 +1526,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder addBeyondPlayerInfoList(
           emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder builderForValue) {
@@ -1540,7 +1540,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder addBeyondPlayerInfoList(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder builderForValue) {
@@ -1554,7 +1554,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder addAllBeyondPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> values) {
@@ -1569,7 +1569,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder clearBeyondPlayerInfoList() {
         if (BeyondPlayerInfoListBuilder_ == null) {
@@ -1582,7 +1582,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public Builder removeBeyondPlayerInfoList(int index) {
         if (BeyondPlayerInfoListBuilder_ == null) {
@@ -1595,14 +1595,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder getBeyondPlayerInfoListBuilder(
           int index) {
         return internalGetBeyondPlayerInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder getBeyondPlayerInfoListOrBuilder(
           int index) {
@@ -1612,7 +1612,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> 
            getBeyondPlayerInfoListOrBuilderList() {
@@ -1623,14 +1623,14 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder addBeyondPlayerInfoListBuilder() {
         return internalGetBeyondPlayerInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder addBeyondPlayerInfoListBuilder(
           int index) {
@@ -1638,7 +1638,7 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 15;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder> 
            getBeyondPlayerInfoListBuilderList() {
@@ -1727,10 +1727,10 @@ public final class WorldPlayerInfoNotifyOuterClass extends com.google.protobuf.G
       "\n\033WorldPlayerInfoNotify.proto\032\026OnlinePla" +
       "yerInfo.proto\032\026PlayerWidgetInfo.proto\032\027_" +
       "BeyondPlayerInfo.proto\"\307\001\n\025WorldPlayerIn" +
-      "foNotify\022\027\n\017player_uid_list\030\005 \003(\r\0222\n\027pla" +
-      "yer_widget_info_list\030\014 \003(\0132\021.PlayerWidge" +
-      "tInfo\022+\n\020player_info_list\030\016 \003(\0132\021.Online" +
-      "PlayerInfo\0224\n\030_beyond_player_info_list\030\017" +
+      "foNotify\022\027\n\017player_uid_list\030\001 \003(\r\0222\n\027pla" +
+      "yer_widget_info_list\030\006 \003(\0132\021.PlayerWidge" +
+      "tInfo\022+\n\020player_info_list\030\004 \003(\0132\021.Online" +
+      "PlayerInfo\0224\n\030_beyond_player_info_list\030\014" +
       " \003(\0132\022._BeyondPlayerInfoB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };

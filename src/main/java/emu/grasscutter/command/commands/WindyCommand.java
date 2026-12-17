@@ -36,6 +36,7 @@ public final class WindyCommand implements CommandHandler {
                         "RemoveCensorship",
                         "Remove-censorship script sent."));
         commandLine.addSubcommand("uid", new Uid(sender, targetPlayer));
+        commandLine.addSubcommand("probe", new Probe(sender, targetPlayer));
         return commandLine;
     }
 
@@ -206,6 +207,43 @@ public final class WindyCommand implements CommandHandler {
             }
             targetPlayer.sendPacket(new PacketWindSeedClientNotify(chunk));
             CommandOutput.sendMessage(sender, "UID watermark set to " + joined);
+        }
+    }
+
+    /**
+     * Sends the login watermark chunk under an explicit CmdId and payload field, to find the 7.3
+     * number of the normal Lua shell notify (candidates 29731/4, 20249/4, 2858/3). A wrong
+     * candidate can crash the client; log in again and try the next one.
+     */
+    @CommandLine.Command(name = "probe")
+    private static final class Probe implements Runnable {
+        private final Player sender;
+        private final Player targetPlayer;
+
+        @Parameters(index = "0", paramLabel = "<cmdId>", description = "CmdId to send under")
+        private int cmdId;
+
+        @Parameters(index = "1", paramLabel = "<field>", description = "Payload field number")
+        private int field;
+
+        private Probe(Player sender, Player targetPlayer) {
+            this.sender = sender;
+            this.targetPlayer = targetPlayer;
+        }
+
+        @Override
+        public void run() {
+            if (!hasPermission(sender, targetPlayer) || !hasNode(sender, "server.windy")) return;
+            if (cmdId <= 0 || field <= 0) {
+                CommandOutput.sendMessage(sender, "Usage: /windy probe <cmdId> <field>");
+                return;
+            }
+            targetPlayer.sendPacket(
+                    new PacketWindSeedClientNotify(LuaShell.getLuaShell(), cmdId, field));
+            emu.grasscutter.Grasscutter.getLogger()
+                    .info("[WatermarkProbe] sent cmdId={} field={}", cmdId, field);
+            CommandOutput.sendMessage(
+                    sender, "Watermark sent with CmdId " + cmdId + ", field " + field + ".");
         }
     }
 

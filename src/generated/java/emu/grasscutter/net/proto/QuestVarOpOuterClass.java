@@ -31,19 +31,19 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 value = 5;</code>
+     * <code>int32 value = 12;</code>
      * @return The value.
      */
     int getValue();
 
     /**
-     * <code>bool is_add = 13;</code>
+     * <code>bool is_add = 4;</code>
      * @return The isAdd.
      */
     boolean getIsAdd();
 
     /**
-     * <code>uint32 index = 10;</code>
+     * <code>uint32 index = 5;</code>
      * @return The index.
      */
     int getIndex();
@@ -90,10 +90,10 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class, emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.Builder.class);
     }
 
-    public static final int VALUE_FIELD_NUMBER = 5;
+    public static final int VALUE_FIELD_NUMBER = 12;
     private int value_ = 0;
     /**
-     * <code>int32 value = 5;</code>
+     * <code>int32 value = 12;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
       return value_;
     }
 
-    public static final int IS_ADD_FIELD_NUMBER = 13;
+    public static final int IS_ADD_FIELD_NUMBER = 4;
     private boolean isAdd_ = false;
     /**
-     * <code>bool is_add = 13;</code>
+     * <code>bool is_add = 4;</code>
      * @return The isAdd.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
       return isAdd_;
     }
 
-    public static final int INDEX_FIELD_NUMBER = 10;
+    public static final int INDEX_FIELD_NUMBER = 5;
     private int index_ = 0;
     /**
-     * <code>uint32 index = 10;</code>
+     * <code>uint32 index = 5;</code>
      * @return The index.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (value_ != 0) {
-        output.writeInt32(5, value_);
+      if (isAdd_ != false) {
+        output.writeBool(4, isAdd_);
       }
       if (index_ != 0) {
-        output.writeUInt32(10, index_);
+        output.writeUInt32(5, index_);
       }
-      if (isAdd_ != false) {
-        output.writeBool(13, isAdd_);
+      if (value_ != 0) {
+        output.writeInt32(12, value_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (value_ != 0) {
+      if (isAdd_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, value_);
+          .computeBoolSize(4, isAdd_);
       }
       if (index_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, index_);
+          .computeUInt32Size(5, index_);
       }
-      if (isAdd_ != false) {
+      if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isAdd_);
+          .computeInt32Size(12, value_);
       }
       return size;
     }
@@ -433,21 +433,21 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 40: {
-                value_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
-              case 80: {
-                index_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 80
-              case 104: {
+              case 32: {
                 isAdd_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 32
+              case 40: {
+                index_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 96: {
+                value_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
 
       private int value_ ;
       /**
-       * <code>int32 value = 5;</code>
+       * <code>int32 value = 12;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
         return value_;
       }
       /**
-       * <code>int32 value = 5;</code>
+       * <code>int32 value = 12;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>int32 value = 5;</code>
+       * <code>int32 value = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -499,7 +499,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
 
       private boolean isAdd_ ;
       /**
-       * <code>bool is_add = 13;</code>
+       * <code>bool is_add = 4;</code>
        * @return The isAdd.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
         return isAdd_;
       }
       /**
-       * <code>bool is_add = 13;</code>
+       * <code>bool is_add = 4;</code>
        * @param value The isAdd to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool is_add = 13;</code>
+       * <code>bool is_add = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAdd() {
@@ -531,7 +531,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
 
       private int index_ ;
       /**
-       * <code>uint32 index = 10;</code>
+       * <code>uint32 index = 5;</code>
        * @return The index.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
         return index_;
       }
       /**
-       * <code>uint32 index = 10;</code>
+       * <code>uint32 index = 5;</code>
        * @param value The index to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 index = 10;</code>
+       * <code>uint32 index = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
@@ -627,7 +627,7 @@ public final class QuestVarOpOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020QuestVarOp.proto\":\n\nQuestVarOp\022\r\n\005valu" +
-      "e\030\005 \001(\005\022\016\n\006is_add\030\r \001(\010\022\r\n\005index\030\n \001(\rB\033" +
+      "e\030\014 \001(\005\022\016\n\006is_add\030\004 \001(\010\022\r\n\005index\030\005 \001(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Investigation.proto";
 
 message PlayerInvestigationNotify {
-  repeated Investigation investigation_list = 2;
+  repeated Investigation investigation_list = 4;
 }

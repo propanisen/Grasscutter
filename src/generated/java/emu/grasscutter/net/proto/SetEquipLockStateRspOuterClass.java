@@ -31,19 +31,19 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 target_equip_guid = 10;</code>
+     * <code>uint64 target_equip_guid = 12;</code>
      * @return The targetEquipGuid.
      */
     long getTargetEquipGuid();
 
     /**
-     * <code>bool is_locked = 14;</code>
+     * <code>bool is_locked = 2;</code>
      * @return The isLocked.
      */
     boolean getIsLocked();
 
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -90,10 +90,10 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.SetEquipLockStateRspOuterClass.SetEquipLockStateRsp.class, emu.grasscutter.net.proto.SetEquipLockStateRspOuterClass.SetEquipLockStateRsp.Builder.class);
     }
 
-    public static final int TARGET_EQUIP_GUID_FIELD_NUMBER = 10;
+    public static final int TARGET_EQUIP_GUID_FIELD_NUMBER = 12;
     private long targetEquipGuid_ = 0L;
     /**
-     * <code>uint64 target_equip_guid = 10;</code>
+     * <code>uint64 target_equip_guid = 12;</code>
      * @return The targetEquipGuid.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
       return targetEquipGuid_;
     }
 
-    public static final int IS_LOCKED_FIELD_NUMBER = 14;
+    public static final int IS_LOCKED_FIELD_NUMBER = 2;
     private boolean isLocked_ = false;
     /**
-     * <code>bool is_locked = 14;</code>
+     * <code>bool is_locked = 2;</code>
      * @return The isLocked.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
       return isLocked_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
+      if (isLocked_ != false) {
+        output.writeBool(2, isLocked_);
       }
       if (targetEquipGuid_ != 0L) {
-        output.writeUInt64(10, targetEquipGuid_);
+        output.writeUInt64(12, targetEquipGuid_);
       }
-      if (isLocked_ != false) {
-        output.writeBool(14, isLocked_);
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
+      if (isLocked_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
+          .computeBoolSize(2, isLocked_);
       }
       if (targetEquipGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(10, targetEquipGuid_);
+          .computeUInt64Size(12, targetEquipGuid_);
       }
-      if (isLocked_ != false) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isLocked_);
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -434,21 +434,21 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 72: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 80: {
-                targetEquipGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 80
-              case 112: {
+              case 16: {
                 isLocked_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 16
+              case 96: {
+                targetEquipGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
 
       private long targetEquipGuid_ ;
       /**
-       * <code>uint64 target_equip_guid = 10;</code>
+       * <code>uint64 target_equip_guid = 12;</code>
        * @return The targetEquipGuid.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
         return targetEquipGuid_;
       }
       /**
-       * <code>uint64 target_equip_guid = 10;</code>
+       * <code>uint64 target_equip_guid = 12;</code>
        * @param value The targetEquipGuid to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint64 target_equip_guid = 10;</code>
+       * <code>uint64 target_equip_guid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetEquipGuid() {
@@ -500,7 +500,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
 
       private boolean isLocked_ ;
       /**
-       * <code>bool is_locked = 14;</code>
+       * <code>bool is_locked = 2;</code>
        * @return The isLocked.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
         return isLocked_;
       }
       /**
-       * <code>bool is_locked = 14;</code>
+       * <code>bool is_locked = 2;</code>
        * @param value The isLocked to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_locked = 14;</code>
+       * <code>bool is_locked = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLocked() {
@@ -532,7 +532,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -628,8 +628,8 @@ public final class SetEquipLockStateRspOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032SetEquipLockStateRsp.proto\"U\n\024SetEquip" +
-      "LockStateRsp\022\031\n\021target_equip_guid\030\n \001(\004\022" +
-      "\021\n\tis_locked\030\016 \001(\010\022\017\n\007retcode\030\t \001(\005B\033\n\031e" +
+      "LockStateRsp\022\031\n\021target_equip_guid\030\014 \001(\004\022" +
+      "\021\n\tis_locked\030\002 \001(\010\022\017\n\007retcode\030\017 \001(\005B\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

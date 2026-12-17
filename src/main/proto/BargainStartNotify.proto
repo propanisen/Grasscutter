@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "BargainSnapshot.proto";
 
 message BargainStartNotify {
-  BargainSnapshot snapshot = 15;
-  uint32 bargain_id = 11;
+  BargainSnapshot snapshot = 12;
+  uint32 bargain_id = 10;
 }

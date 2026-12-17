@@ -31,49 +31,49 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string name = 4;</code>
+     * <code>string name = 20000;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
-     * <code>string name = 4;</code>
+     * <code>string name = 20000;</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
         getNameBytes();
 
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> 
         getCardListList();
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry getCardList(int index);
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     int getCardListCount();
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> 
         getCardListOrBuilderList();
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder getCardListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 audit_state = 2;</code>
+     * <code>uint32 audit_state = 20002;</code>
      * @return The auditState.
      */
     int getAuditState();
 
     /**
-     * <code>uint32 slot_id = 6;</code>
+     * <code>uint32 slot_id = 20003;</code>
      * @return The slotId.
      */
     int getSlotId();
@@ -122,11 +122,11 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FNMMKAMBICNOuterClass.FNMMKAMBICN.class, emu.grasscutter.net.proto.FNMMKAMBICNOuterClass.FNMMKAMBICN.Builder.class);
     }
 
-    public static final int NAME_FIELD_NUMBER = 4;
+    public static final int NAME_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
-     * <code>string name = 4;</code>
+     * <code>string name = 20000;</code>
      * @return The name.
      */
     @java.lang.Override
@@ -143,7 +143,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string name = 4;</code>
+     * <code>string name = 20000;</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -161,18 +161,18 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int CARD_LIST_FIELD_NUMBER = 11;
+    public static final int CARD_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> cardList_;
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> getCardListList() {
       return cardList_;
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> 
@@ -180,21 +180,21 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
       return cardList_;
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     @java.lang.Override
     public int getCardListCount() {
       return cardList_.size();
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry getCardList(int index) {
       return cardList_.get(index);
     }
     /**
-     * <code>repeated .LanV5CardEntry card_list = 11;</code>
+     * <code>repeated .LanV5CardEntry card_list = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder getCardListOrBuilder(
@@ -202,10 +202,10 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
       return cardList_.get(index);
     }
 
-    public static final int AUDIT_STATE_FIELD_NUMBER = 2;
+    public static final int AUDIT_STATE_FIELD_NUMBER = 20002;
     private int auditState_ = 0;
     /**
-     * <code>uint32 audit_state = 2;</code>
+     * <code>uint32 audit_state = 20002;</code>
      * @return The auditState.
      */
     @java.lang.Override
@@ -213,10 +213,10 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
       return auditState_;
     }
 
-    public static final int SLOT_ID_FIELD_NUMBER = 6;
+    public static final int SLOT_ID_FIELD_NUMBER = 20003;
     private int slotId_ = 0;
     /**
-     * <code>uint32 slot_id = 6;</code>
+     * <code>uint32 slot_id = 20003;</code>
      * @return The slotId.
      */
     @java.lang.Override
@@ -238,32 +238,24 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (auditState_ != 0) {
-        output.writeUInt32(2, auditState_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 4, name_);
-      }
-      if (slotId_ != 0) {
-        output.writeUInt32(6, slotId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, name_);
       }
       for (int i = 0; i < cardList_.size(); i++) {
-        output.writeMessage(11, cardList_.get(i));
+        output.writeMessage(20001, cardList_.get(i));
+      }
+      if (auditState_ != 0) {
+        output.writeUInt32(20002, auditState_);
+      }
+      if (slotId_ != 0) {
+        output.writeUInt32(20003, slotId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (auditState_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, auditState_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, name_);
-      }
-      if (slotId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, slotId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, name_);
       }
 
           {
@@ -272,8 +264,16 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(cardList_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
+      if (auditState_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, auditState_);
+      }
+      if (slotId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, slotId_);
+      }
       return size;
     }
     @java.lang.Override
@@ -598,22 +598,12 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                auditState_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 34: {
+              case 160002: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 34
-              case 48: {
-                slotId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 90: {
+              } // case 160002
+              case 160010: {
                 emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry m =
                     input.readMessage(
                         emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.parser(),
@@ -625,7 +615,17 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
                   cardListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
+              } // case 160010
+              case 160016: {
+                auditState_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                slotId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -645,7 +645,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object name_ = "";
       /**
-       * <code>string name = 4;</code>
+       * <code>string name = 20000;</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -661,7 +661,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string name = 4;</code>
+       * <code>string name = 20000;</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -678,7 +678,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string name = 4;</code>
+       * <code>string name = 20000;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -691,7 +691,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string name = 4;</code>
+       * <code>string name = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
@@ -701,7 +701,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string name = 4;</code>
+       * <code>string name = 20000;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -728,7 +728,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> cardListBuilder_;
 
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> getCardListList() {
         if (cardListBuilder_ == null) {
@@ -738,7 +738,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public int getCardListCount() {
         if (cardListBuilder_ == null) {
@@ -748,7 +748,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry getCardList(int index) {
         if (cardListBuilder_ == null) {
@@ -758,7 +758,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder setCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry value) {
@@ -773,7 +773,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder setCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder builderForValue) {
@@ -787,7 +787,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder addCardList(emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry value) {
         if (cardListBuilder_ == null) {
@@ -801,7 +801,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder addCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry value) {
@@ -816,7 +816,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder addCardList(
           emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder builderForValue) {
@@ -830,7 +830,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder addCardList(
           int index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder builderForValue) {
@@ -844,7 +844,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder addAllCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry> values) {
@@ -859,7 +859,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder clearCardList() {
         if (cardListBuilder_ == null) {
@@ -872,7 +872,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public Builder removeCardList(int index) {
         if (cardListBuilder_ == null) {
@@ -885,14 +885,14 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder getCardListBuilder(
           int index) {
         return internalGetCardListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder getCardListOrBuilder(
           int index) {
@@ -902,7 +902,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntryOrBuilder> 
            getCardListOrBuilderList() {
@@ -913,14 +913,14 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder addCardListBuilder() {
         return internalGetCardListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder addCardListBuilder(
           int index) {
@@ -928,7 +928,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .LanV5CardEntry card_list = 11;</code>
+       * <code>repeated .LanV5CardEntry card_list = 20001;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.LanV5CardEntryOuterClass.LanV5CardEntry.Builder> 
            getCardListBuilderList() {
@@ -951,7 +951,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int auditState_ ;
       /**
-       * <code>uint32 audit_state = 2;</code>
+       * <code>uint32 audit_state = 20002;</code>
        * @return The auditState.
        */
       @java.lang.Override
@@ -959,7 +959,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return auditState_;
       }
       /**
-       * <code>uint32 audit_state = 2;</code>
+       * <code>uint32 audit_state = 20002;</code>
        * @param value The auditState to set.
        * @return This builder for chaining.
        */
@@ -971,7 +971,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 audit_state = 2;</code>
+       * <code>uint32 audit_state = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearAuditState() {
@@ -983,7 +983,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
 
       private int slotId_ ;
       /**
-       * <code>uint32 slot_id = 6;</code>
+       * <code>uint32 slot_id = 20003;</code>
        * @return The slotId.
        */
       @java.lang.Override
@@ -991,7 +991,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return slotId_;
       }
       /**
-       * <code>uint32 slot_id = 6;</code>
+       * <code>uint32 slot_id = 20003;</code>
        * @param value The slotId to set.
        * @return This builder for chaining.
        */
@@ -1003,7 +1003,7 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 slot_id = 6;</code>
+       * <code>uint32 slot_id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearSlotId() {
@@ -1079,10 +1079,10 @@ public final class FNMMKAMBICNOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021FNMMKAMBICN.proto\032\024LanV5CardEntry.prot" +
-      "o\"e\n\013FNMMKAMBICN\022\014\n\004name\030\004 \001(\t\022\"\n\tcard_l" +
-      "ist\030\013 \003(\0132\017.LanV5CardEntry\022\023\n\013audit_stat" +
-      "e\030\002 \001(\r\022\017\n\007slot_id\030\006 \001(\rB\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "o\"m\n\013FNMMKAMBICN\022\016\n\004name\030\240\234\001 \001(\t\022$\n\tcard" +
+      "_list\030\241\234\001 \003(\0132\017.LanV5CardEntry\022\025\n\013audit_" +
+      "state\030\242\234\001 \001(\r\022\021\n\007slot_id\030\243\234\001 \001(\rB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

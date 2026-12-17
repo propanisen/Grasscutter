@@ -31,24 +31,24 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 factor_list = 9;</code>
+     * <code>repeated uint32 factor_list = 13;</code>
      * @return A list containing the factorList.
      */
     java.util.List<java.lang.Integer> getFactorListList();
     /**
-     * <code>repeated uint32 factor_list = 9;</code>
+     * <code>repeated uint32 factor_list = 13;</code>
      * @return The count of factorList.
      */
     int getFactorListCount();
     /**
-     * <code>repeated uint32 factor_list = 9;</code>
+     * <code>repeated uint32 factor_list = 13;</code>
      * @param index The index of the element to return.
      * @return The factorList at the given index.
      */
     int getFactorList(int index);
 
     /**
-     * <code>uint32 entrance_id = 12;</code>
+     * <code>uint32 entrance_id = 15;</code>
      * @return The entranceId.
      */
     int getEntranceId();
@@ -102,12 +102,12 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.class, emu.grasscutter.net.proto.ParentQuestRandomInfoOuterClass.ParentQuestRandomInfo.Builder.class);
     }
 
-    public static final int FACTOR_LIST_FIELD_NUMBER = 9;
+    public static final int FACTOR_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList factorList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 factor_list = 9;</code>
+     * <code>repeated uint32 factor_list = 13;</code>
      * @return A list containing the factorList.
      */
     @java.lang.Override
@@ -116,14 +116,14 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
       return factorList_;
     }
     /**
-     * <code>repeated uint32 factor_list = 9;</code>
+     * <code>repeated uint32 factor_list = 13;</code>
      * @return The count of factorList.
      */
     public int getFactorListCount() {
       return factorList_.size();
     }
     /**
-     * <code>repeated uint32 factor_list = 9;</code>
+     * <code>repeated uint32 factor_list = 13;</code>
      * @param index The index of the element to return.
      * @return The factorList at the given index.
      */
@@ -132,10 +132,10 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
     }
     private int factorListMemoizedSerializedSize = -1;
 
-    public static final int ENTRANCE_ID_FIELD_NUMBER = 12;
+    public static final int ENTRANCE_ID_FIELD_NUMBER = 15;
     private int entranceId_ = 0;
     /**
-     * <code>uint32 entrance_id = 12;</code>
+     * <code>uint32 entrance_id = 15;</code>
      * @return The entranceId.
      */
     @java.lang.Override
@@ -173,14 +173,14 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         output.writeUInt32(6, templateId_);
       }
       if (getFactorListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(factorListMemoizedSerializedSize);
       }
       for (int i = 0; i < factorList_.size(); i++) {
         output.writeUInt32NoTag(factorList_.getInt(i));
       }
       if (entranceId_ != 0) {
-        output.writeUInt32(12, entranceId_);
+        output.writeUInt32(15, entranceId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -206,7 +206,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
       }
       if (entranceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, entranceId_);
+          .computeUInt32Size(15, entranceId_);
       }
       return size;
     }
@@ -494,13 +494,13 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000004;
                 break;
               } // case 48
-              case 72: {
+              case 104: {
                 int v = input.readUInt32();
                 ensureFactorListIsMutable();
                 factorList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureFactorListIsMutable();
@@ -509,12 +509,12 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 96: {
+              } // case 106
+              case 120: {
                 entranceId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 factor_list = 9;</code>
+       * <code>repeated uint32 factor_list = 13;</code>
        * @return A list containing the factorList.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +549,14 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         return factorList_;
       }
       /**
-       * <code>repeated uint32 factor_list = 9;</code>
+       * <code>repeated uint32 factor_list = 13;</code>
        * @return The count of factorList.
        */
       public int getFactorListCount() {
         return factorList_.size();
       }
       /**
-       * <code>repeated uint32 factor_list = 9;</code>
+       * <code>repeated uint32 factor_list = 13;</code>
        * @param index The index of the element to return.
        * @return The factorList at the given index.
        */
@@ -564,7 +564,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         return factorList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 factor_list = 9;</code>
+       * <code>repeated uint32 factor_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The factorList to set.
        * @return This builder for chaining.
@@ -579,7 +579,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 factor_list = 9;</code>
+       * <code>repeated uint32 factor_list = 13;</code>
        * @param value The factorList to add.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 factor_list = 9;</code>
+       * <code>repeated uint32 factor_list = 13;</code>
        * @param values The factorList to add.
        * @return This builder for chaining.
        */
@@ -606,7 +606,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 factor_list = 9;</code>
+       * <code>repeated uint32 factor_list = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearFactorList() {
@@ -618,7 +618,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
 
       private int entranceId_ ;
       /**
-       * <code>uint32 entrance_id = 12;</code>
+       * <code>uint32 entrance_id = 15;</code>
        * @return The entranceId.
        */
       @java.lang.Override
@@ -626,7 +626,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         return entranceId_;
       }
       /**
-       * <code>uint32 entrance_id = 12;</code>
+       * <code>uint32 entrance_id = 15;</code>
        * @param value The entranceId to set.
        * @return This builder for chaining.
        */
@@ -638,7 +638,7 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 entrance_id = 12;</code>
+       * <code>uint32 entrance_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntranceId() {
@@ -746,8 +746,8 @@ public final class ParentQuestRandomInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033ParentQuestRandomInfo.proto\"V\n\025ParentQ" +
-      "uestRandomInfo\022\023\n\013factor_list\030\t \003(\r\022\023\n\013e" +
-      "ntrance_id\030\014 \001(\r\022\023\n\013template_id\030\006 \001(\rB\033\n" +
+      "uestRandomInfo\022\023\n\013factor_list\030\r \003(\r\022\023\n\013e" +
+      "ntrance_id\030\017 \001(\r\022\023\n\013template_id\030\006 \001(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

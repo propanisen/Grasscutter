@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Retcode.proto";
 
 message DungeonPlayerDieRsp {
-  int32 retcode = 7;
+  int32 retcode = 3;
 }

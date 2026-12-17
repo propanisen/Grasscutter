@@ -31,34 +31,34 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+     * <code>._ClientPlayDetailInfo detail_info = 8;</code>
      * @return Whether the detailInfo field is set.
      */
     boolean hasDetailInfo();
     /**
-     * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+     * <code>._ClientPlayDetailInfo detail_info = 8;</code>
      * @return The detailInfo.
      */
     emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo getDetailInfo();
     /**
-     * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+     * <code>._ClientPlayDetailInfo detail_info = 8;</code>
      */
     emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfoOrBuilder getDetailInfoOrBuilder();
 
     /**
-     * <code>uint32 best_record = 14;</code>
+     * <code>uint32 best_record = 13;</code>
      * @return The bestRecord.
      */
     int getBestRecord();
 
     /**
-     * <code>uint32 level_id = 15;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 4;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
@@ -118,10 +118,10 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
     }
 
     private int bitField0_;
-    public static final int DETAIL_INFO_FIELD_NUMBER = 13;
+    public static final int DETAIL_INFO_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo detailInfo_;
     /**
-     * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+     * <code>._ClientPlayDetailInfo detail_info = 8;</code>
      * @return Whether the detailInfo field is set.
      */
     @java.lang.Override
@@ -129,7 +129,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+     * <code>._ClientPlayDetailInfo detail_info = 8;</code>
      * @return The detailInfo.
      */
     @java.lang.Override
@@ -137,17 +137,17 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
       return detailInfo_ == null ? emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo.getDefaultInstance() : detailInfo_;
     }
     /**
-     * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+     * <code>._ClientPlayDetailInfo detail_info = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfoOrBuilder getDetailInfoOrBuilder() {
       return detailInfo_ == null ? emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo.getDefaultInstance() : detailInfo_;
     }
 
-    public static final int BEST_RECORD_FIELD_NUMBER = 14;
+    public static final int BEST_RECORD_FIELD_NUMBER = 13;
     private int bestRecord_ = 0;
     /**
-     * <code>uint32 best_record = 14;</code>
+     * <code>uint32 best_record = 13;</code>
      * @return The bestRecord.
      */
     @java.lang.Override
@@ -155,10 +155,10 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
       return bestRecord_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 15;
+    public static final int LEVEL_ID_FIELD_NUMBER = 10;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 15;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -166,10 +166,10 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
       return levelId_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 5;
+    public static final int IS_OPEN_FIELD_NUMBER = 4;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 5;</code>
+     * <code>bool is_open = 4;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -214,16 +214,16 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isOpen_ != false) {
-        output.writeBool(5, isOpen_);
+        output.writeBool(4, isOpen_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getDetailInfo());
-      }
-      if (bestRecord_ != 0) {
-        output.writeUInt32(14, bestRecord_);
+        output.writeMessage(8, getDetailInfo());
       }
       if (levelId_ != 0) {
-        output.writeUInt32(15, levelId_);
+        output.writeUInt32(10, levelId_);
+      }
+      if (bestRecord_ != 0) {
+        output.writeUInt32(13, bestRecord_);
       }
       if (PlayTimes_ != 0) {
         output.writeUInt32(20000, PlayTimes_);
@@ -237,19 +237,19 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
       int size = 0;
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, isOpen_);
+          .computeBoolSize(4, isOpen_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getDetailInfo());
-      }
-      if (bestRecord_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, bestRecord_);
+          .computeMessageSize(8, getDetailInfo());
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, levelId_);
+          .computeUInt32Size(10, levelId_);
+      }
+      if (bestRecord_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, bestRecord_);
       }
       if (PlayTimes_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -583,28 +583,28 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 32: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 40
-              case 106: {
+              } // case 32
+              case 66: {
                 input.readMessage(
                     internalGetDetailInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
-              case 112: {
-                bestRecord_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
-              case 120: {
+              } // case 66
+              case 80: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 80
+              case 104: {
+                bestRecord_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               case 160000: {
                 PlayTimes_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -636,14 +636,14 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo, emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo.Builder, emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfoOrBuilder> detailInfoBuilder_;
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        * @return Whether the detailInfo field is set.
        */
       public boolean hasDetailInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        * @return The detailInfo.
        */
       public emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo getDetailInfo() {
@@ -654,7 +654,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        */
       public Builder setDetailInfo(emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo value) {
         if (detailInfoBuilder_ == null) {
@@ -668,7 +668,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        */
       public Builder setDetailInfo(
           emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo.Builder builderForValue) {
@@ -682,7 +682,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        */
       public Builder mergeDetailInfo(emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo value) {
         if (detailInfoBuilder_ == null) {
@@ -703,7 +703,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        */
       public Builder clearDetailInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -716,7 +716,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo.Builder getDetailInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -724,7 +724,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return internalGetDetailInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfoOrBuilder getDetailInfoOrBuilder() {
         if (detailInfoBuilder_ != null) {
@@ -735,7 +735,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>._ClientPlayDetailInfo detail_info = 13;</code>
+       * <code>._ClientPlayDetailInfo detail_info = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo, emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfo.Builder, emu.grasscutter.net.proto.ClientPlayDetailInfo._ClientPlayDetailInfoOrBuilder> 
@@ -753,7 +753,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
 
       private int bestRecord_ ;
       /**
-       * <code>uint32 best_record = 14;</code>
+       * <code>uint32 best_record = 13;</code>
        * @return The bestRecord.
        */
       @java.lang.Override
@@ -761,7 +761,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return bestRecord_;
       }
       /**
-       * <code>uint32 best_record = 14;</code>
+       * <code>uint32 best_record = 13;</code>
        * @param value The bestRecord to set.
        * @return This builder for chaining.
        */
@@ -773,7 +773,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 best_record = 14;</code>
+       * <code>uint32 best_record = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearBestRecord() {
@@ -785,7 +785,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 10;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -793,7 +793,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 10;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -805,7 +805,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -817,7 +817,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 4;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -825,7 +825,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 4;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -837,7 +837,7 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>bool is_open = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -978,9 +978,9 @@ public final class ClientPlayLevelInfo extends com.google.protobuf.GeneratedFile
     java.lang.String[] descriptorData = {
       "\n\032_ClientPlayLevelInfo.proto\032\033_ClientPla" +
       "yDetailInfo.proto\"\253\001\n\024_ClientPlayLevelIn" +
-      "fo\022+\n\013detail_info\030\r \001(\0132\026._ClientPlayDet" +
-      "ailInfo\022\023\n\013best_record\030\016 \001(\r\022\020\n\010level_id" +
-      "\030\017 \001(\r\022\017\n\007is_open\030\005 \001(\010\022\025\n\013_play_times\030\240" +
+      "fo\022+\n\013detail_info\030\010 \001(\0132\026._ClientPlayDet" +
+      "ailInfo\022\023\n\013best_record\030\r \001(\r\022\020\n\010level_id" +
+      "\030\n \001(\r\022\017\n\007is_open\030\004 \001(\010\022\025\n\013_play_times\030\240" +
       "\234\001 \001(\r\022\027\n\r_finish_times\030\241\234\001 \001(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };

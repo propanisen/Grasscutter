@@ -31,48 +31,48 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 6;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 collect_num = 9;</code>
+     * <code>uint32 collect_num = 5;</code>
      * @return The collectNum.
      */
     int getCollectNum();
 
     /**
-     * <code>bool is_new_record = 7;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>.GalleryStopReason reason = 1;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.GalleryStopReason reason = 1;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>uint32 _max_collect_num = 13;</code>
+     * <code>uint32 _max_collect_num = 9;</code>
      * @return The maxCollectNum.
      */
     int getMaxCollectNum();
 
     /**
-     * <code>uint32 use_time = 6;</code>
+     * <code>uint32 use_time = 14;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>uint32 score = 4;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     int getScore();
@@ -120,10 +120,10 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.LanternRiteV6ParkourSettleInfo._LanternRiteV6ParkourSettleInfo.class, emu.grasscutter.net.proto.LanternRiteV6ParkourSettleInfo._LanternRiteV6ParkourSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    public static final int LEVEL_ID_FIELD_NUMBER = 6;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 6;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -131,10 +131,10 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
       return levelId_;
     }
 
-    public static final int COLLECT_NUM_FIELD_NUMBER = 9;
+    public static final int COLLECT_NUM_FIELD_NUMBER = 5;
     private int collectNum_ = 0;
     /**
-     * <code>uint32 collect_num = 9;</code>
+     * <code>uint32 collect_num = 5;</code>
      * @return The collectNum.
      */
     @java.lang.Override
@@ -142,10 +142,10 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
       return collectNum_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 7;</code>
+     * <code>bool is_new_record = 8;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -153,17 +153,17 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
       return isNewRecord_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 1;
+    public static final int REASON_FIELD_NUMBER = 4;
     private int reason_ = 0;
     /**
-     * <code>.GalleryStopReason reason = 1;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.GalleryStopReason reason = 1;</code>
+     * <code>.GalleryStopReason reason = 4;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
@@ -171,10 +171,10 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int _MAX_COLLECT_NUM_FIELD_NUMBER = 13;
+    public static final int _MAX_COLLECT_NUM_FIELD_NUMBER = 9;
     private int MaxCollectNum_ = 0;
     /**
-     * <code>uint32 _max_collect_num = 13;</code>
+     * <code>uint32 _max_collect_num = 9;</code>
      * @return The maxCollectNum.
      */
     @java.lang.Override
@@ -182,10 +182,10 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
       return MaxCollectNum_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 6;
+    public static final int USE_TIME_FIELD_NUMBER = 14;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 6;</code>
+     * <code>uint32 use_time = 14;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -193,10 +193,10 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
       return useTime_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 4;
+    public static final int SCORE_FIELD_NUMBER = 2;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 4;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -218,58 +218,58 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        output.writeEnum(1, reason_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(2, levelId_);
-      }
       if (score_ != 0) {
-        output.writeUInt32(4, score_);
+        output.writeUInt32(2, score_);
       }
-      if (useTime_ != 0) {
-        output.writeUInt32(6, useTime_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(7, isNewRecord_);
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+        output.writeEnum(4, reason_);
       }
       if (collectNum_ != 0) {
-        output.writeUInt32(9, collectNum_);
+        output.writeUInt32(5, collectNum_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(6, levelId_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(8, isNewRecord_);
       }
       if (MaxCollectNum_ != 0) {
-        output.writeUInt32(13, MaxCollectNum_);
+        output.writeUInt32(9, MaxCollectNum_);
+      }
+      if (useTime_ != 0) {
+        output.writeUInt32(14, useTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, reason_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, levelId_);
-      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, score_);
+          .computeUInt32Size(2, score_);
       }
-      if (useTime_ != 0) {
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, useTime_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isNewRecord_);
+          .computeEnumSize(4, reason_);
       }
       if (collectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, collectNum_);
+          .computeUInt32Size(5, collectNum_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, levelId_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, isNewRecord_);
       }
       if (MaxCollectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, MaxCollectNum_);
+          .computeUInt32Size(9, MaxCollectNum_);
+      }
+      if (useTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, useTime_);
       }
       return size;
     }
@@ -585,41 +585,41 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
-                reason_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
               case 16: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 32: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
+              } // case 16
+              case 32: {
+                reason_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
               } // case 32
-              case 48: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 56: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 72: {
+              case 40: {
                 collectNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 104: {
+              } // case 40
+              case 48: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
+              case 64: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 72: {
                 MaxCollectNum_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 104
+              } // case 72
+              case 112: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -639,7 +639,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 6;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -647,7 +647,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 6;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -659,7 +659,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -671,7 +671,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
 
       private int collectNum_ ;
       /**
-       * <code>uint32 collect_num = 9;</code>
+       * <code>uint32 collect_num = 5;</code>
        * @return The collectNum.
        */
       @java.lang.Override
@@ -679,7 +679,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return collectNum_;
       }
       /**
-       * <code>uint32 collect_num = 9;</code>
+       * <code>uint32 collect_num = 5;</code>
        * @param value The collectNum to set.
        * @return This builder for chaining.
        */
@@ -691,7 +691,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 collect_num = 9;</code>
+       * <code>uint32 collect_num = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCollectNum() {
@@ -703,7 +703,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 7;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -711,7 +711,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 7;</code>
+       * <code>bool is_new_record = 8;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -723,7 +723,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_new_record = 7;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -735,14 +735,14 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
 
       private int reason_ = 0;
       /**
-       * <code>.GalleryStopReason reason = 1;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.GalleryStopReason reason = 1;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -753,7 +753,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 1;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -762,7 +762,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GalleryStopReason reason = 1;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -775,7 +775,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 1;</code>
+       * <code>.GalleryStopReason reason = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -787,7 +787,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
 
       private int MaxCollectNum_ ;
       /**
-       * <code>uint32 _max_collect_num = 13;</code>
+       * <code>uint32 _max_collect_num = 9;</code>
        * @return The maxCollectNum.
        */
       @java.lang.Override
@@ -795,7 +795,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return MaxCollectNum_;
       }
       /**
-       * <code>uint32 _max_collect_num = 13;</code>
+       * <code>uint32 _max_collect_num = 9;</code>
        * @param value The maxCollectNum to set.
        * @return This builder for chaining.
        */
@@ -807,7 +807,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 _max_collect_num = 13;</code>
+       * <code>uint32 _max_collect_num = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxCollectNum() {
@@ -819,7 +819,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 6;</code>
+       * <code>uint32 use_time = 14;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -827,7 +827,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 6;</code>
+       * <code>uint32 use_time = 14;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
@@ -839,7 +839,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 use_time = 6;</code>
+       * <code>uint32 use_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
@@ -851,7 +851,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
 
       private int score_ ;
       /**
-       * <code>uint32 score = 4;</code>
+       * <code>uint32 score = 2;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -859,7 +859,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return score_;
       }
       /**
-       * <code>uint32 score = 4;</code>
+       * <code>uint32 score = 2;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -871,7 +871,7 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 score = 4;</code>
+       * <code>uint32 score = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -948,11 +948,11 @@ public final class LanternRiteV6ParkourSettleInfo extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n%_LanternRiteV6ParkourSettleInfo.proto\032" +
       "\027GalleryStopReason.proto\"\276\001\n\037_LanternRit" +
-      "eV6ParkourSettleInfo\022\020\n\010level_id\030\002 \001(\r\022\023" +
-      "\n\013collect_num\030\t \001(\r\022\025\n\ris_new_record\030\007 \001" +
-      "(\010\022\"\n\006reason\030\001 \001(\0162\022.GalleryStopReason\022\030" +
-      "\n\020_max_collect_num\030\r \001(\r\022\020\n\010use_time\030\006 \001" +
-      "(\r\022\r\n\005score\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
+      "eV6ParkourSettleInfo\022\020\n\010level_id\030\006 \001(\r\022\023" +
+      "\n\013collect_num\030\005 \001(\r\022\025\n\ris_new_record\030\010 \001" +
+      "(\010\022\"\n\006reason\030\004 \001(\0162\022.GalleryStopReason\022\030" +
+      "\n\020_max_collect_num\030\t \001(\r\022\020\n\010use_time\030\016 \001" +
+      "(\r\022\r\n\005score\030\002 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

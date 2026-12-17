@@ -31,88 +31,88 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string _creator_online_id = 13;</code>
+     * <code>string _creator_online_id = 2;</code>
      * @return The creatorOnlineId.
      */
     java.lang.String getCreatorOnlineId();
     /**
-     * <code>string _creator_online_id = 13;</code>
+     * <code>string _creator_online_id = 2;</code>
      * @return The bytes for creatorOnlineId.
      */
     com.google.protobuf.ByteString
         getCreatorOnlineIdBytes();
 
     /**
-     * <code>string _xuid = 7;</code>
+     * <code>string _xuid = 6;</code>
      * @return The xuid.
      */
     java.lang.String getXuid();
     /**
-     * <code>string _xuid = 7;</code>
+     * <code>string _xuid = 6;</code>
      * @return The bytes for xuid.
      */
     com.google.protobuf.ByteString
         getXuidBytes();
 
     /**
-     * <code>string psn_id = 6;</code>
+     * <code>string psn_id = 20000;</code>
      * @return The psnId.
      */
     java.lang.String getPsnId();
     /**
-     * <code>string psn_id = 6;</code>
+     * <code>string psn_id = 20000;</code>
      * @return The bytes for psnId.
      */
     com.google.protobuf.ByteString
         getPsnIdBytes();
 
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 20001;</code>
      * @return Whether the profilePicture field is set.
      */
     boolean hasProfilePicture();
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 20001;</code>
      * @return The profilePicture.
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture();
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 20001;</code>
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
 
     /**
-     * <code>string nickname = 2;</code>
+     * <code>string nickname = 11;</code>
      * @return The nickname.
      */
     java.lang.String getNickname();
     /**
-     * <code>string nickname = 2;</code>
+     * <code>string nickname = 11;</code>
      * @return The bytes for nickname.
      */
     com.google.protobuf.ByteString
         getNicknameBytes();
 
     /**
-     * <code>string _xbox_gamertag = 10;</code>
+     * <code>string _xbox_gamertag = 20002;</code>
      * @return The xboxGamertag.
      */
     java.lang.String getXboxGamertag();
     /**
-     * <code>string _xbox_gamertag = 10;</code>
+     * <code>string _xbox_gamertag = 20002;</code>
      * @return The bytes for xboxGamertag.
      */
     com.google.protobuf.ByteString
         getXboxGamertagBytes();
 
     /**
-     * <code>uint32 uid = 12;</code>
+     * <code>uint32 uid = 8;</code>
      * @return The uid.
      */
     int getUid();
 
     /**
-     * <code>fixed64 LPGBINFHLJD = 15;</code>
+     * <code>fixed64 LPGBINFHLJD = 20003;</code>
      * @return The lPGBINFHLJD.
      */
     long getLPGBINFHLJD();
@@ -165,11 +165,11 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int _CREATOR_ONLINE_ID_FIELD_NUMBER = 13;
+    public static final int _CREATOR_ONLINE_ID_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object CreatorOnlineId_ = "";
     /**
-     * <code>string _creator_online_id = 13;</code>
+     * <code>string _creator_online_id = 2;</code>
      * @return The creatorOnlineId.
      */
     @java.lang.Override
@@ -186,7 +186,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string _creator_online_id = 13;</code>
+     * <code>string _creator_online_id = 2;</code>
      * @return The bytes for creatorOnlineId.
      */
     @java.lang.Override
@@ -204,11 +204,11 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int _XUID_FIELD_NUMBER = 7;
+    public static final int _XUID_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object Xuid_ = "";
     /**
-     * <code>string _xuid = 7;</code>
+     * <code>string _xuid = 6;</code>
      * @return The xuid.
      */
     @java.lang.Override
@@ -225,7 +225,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string _xuid = 7;</code>
+     * <code>string _xuid = 6;</code>
      * @return The bytes for xuid.
      */
     @java.lang.Override
@@ -243,11 +243,11 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int PSN_ID_FIELD_NUMBER = 6;
+    public static final int PSN_ID_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object psnId_ = "";
     /**
-     * <code>string psn_id = 6;</code>
+     * <code>string psn_id = 20000;</code>
      * @return The psnId.
      */
     @java.lang.Override
@@ -264,7 +264,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string psn_id = 6;</code>
+     * <code>string psn_id = 20000;</code>
      * @return The bytes for psnId.
      */
     @java.lang.Override
@@ -282,10 +282,10 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int PROFILE_PICTURE_FIELD_NUMBER = 5;
+    public static final int PROFILE_PICTURE_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 20001;</code>
      * @return Whether the profilePicture field is set.
      */
     @java.lang.Override
@@ -293,7 +293,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 20001;</code>
      * @return The profilePicture.
      */
     @java.lang.Override
@@ -301,18 +301,18 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
     /**
-     * <code>.ProfilePicture profile_picture = 5;</code>
+     * <code>.ProfilePicture profile_picture = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
 
-    public static final int NICKNAME_FIELD_NUMBER = 2;
+    public static final int NICKNAME_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickname_ = "";
     /**
-     * <code>string nickname = 2;</code>
+     * <code>string nickname = 11;</code>
      * @return The nickname.
      */
     @java.lang.Override
@@ -329,7 +329,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string nickname = 2;</code>
+     * <code>string nickname = 11;</code>
      * @return The bytes for nickname.
      */
     @java.lang.Override
@@ -347,11 +347,11 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 10;
+    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private volatile java.lang.Object XboxGamertag_ = "";
     /**
-     * <code>string _xbox_gamertag = 10;</code>
+     * <code>string _xbox_gamertag = 20002;</code>
      * @return The xboxGamertag.
      */
     @java.lang.Override
@@ -368,7 +368,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string _xbox_gamertag = 10;</code>
+     * <code>string _xbox_gamertag = 20002;</code>
      * @return The bytes for xboxGamertag.
      */
     @java.lang.Override
@@ -386,10 +386,10 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int UID_FIELD_NUMBER = 12;
+    public static final int UID_FIELD_NUMBER = 8;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 12;</code>
+     * <code>uint32 uid = 8;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -397,10 +397,10 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       return uid_;
     }
 
-    public static final int LPGBINFHLJD_FIELD_NUMBER = 15;
+    public static final int LPGBINFHLJD_FIELD_NUMBER = 20003;
     private long lPGBINFHLJD_ = 0L;
     /**
-     * <code>fixed64 LPGBINFHLJD = 15;</code>
+     * <code>fixed64 LPGBINFHLJD = 20003;</code>
      * @return The lPGBINFHLJD.
      */
     @java.lang.Override
@@ -422,60 +422,60 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, nickname_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getProfilePicture());
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 6, psnId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(CreatorOnlineId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, CreatorOnlineId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, Xuid_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 10, XboxGamertag_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 6, Xuid_);
       }
       if (uid_ != 0) {
-        output.writeUInt32(12, uid_);
+        output.writeUInt32(8, uid_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(CreatorOnlineId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 13, CreatorOnlineId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 11, nickname_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, psnId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(20001, getProfilePicture());
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20002, XboxGamertag_);
       }
       if (lPGBINFHLJD_ != 0L) {
-        output.writeFixed64(15, lPGBINFHLJD_);
+        output.writeFixed64(20003, lPGBINFHLJD_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, nickname_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getProfilePicture());
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, psnId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(CreatorOnlineId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, CreatorOnlineId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(Xuid_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, Xuid_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, XboxGamertag_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, Xuid_);
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, uid_);
+          .computeUInt32Size(8, uid_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(CreatorOnlineId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, CreatorOnlineId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, nickname_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(psnId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, psnId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, getProfilePicture());
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, XboxGamertag_);
       }
       if (lPGBINFHLJD_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed64Size(15, lPGBINFHLJD_);
+          .computeFixed64Size(20003, lPGBINFHLJD_);
       }
       return size;
     }
@@ -834,47 +834,47 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
                 done = true;
                 break;
               case 18: {
+                CreatorOnlineId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              case 50: {
+                Xuid_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 50
+              case 64: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 64
+              case 90: {
                 nickname_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 18
-              case 42: {
+              } // case 90
+              case 160002: {
+                psnId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 42
-              case 50: {
-                psnId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 50
-              case 58: {
-                Xuid_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 58
-              case 82: {
+              } // case 160010
+              case 160018: {
                 XboxGamertag_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 82
-              case 96: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 96
-              case 106: {
-                CreatorOnlineId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 106
-              case 121: {
+              } // case 160018
+              case 160025: {
                 lPGBINFHLJD_ = input.readFixed64();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 121
+              } // case 160025
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -894,7 +894,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object CreatorOnlineId_ = "";
       /**
-       * <code>string _creator_online_id = 13;</code>
+       * <code>string _creator_online_id = 2;</code>
        * @return The creatorOnlineId.
        */
       public java.lang.String getCreatorOnlineId() {
@@ -910,7 +910,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _creator_online_id = 13;</code>
+       * <code>string _creator_online_id = 2;</code>
        * @return The bytes for creatorOnlineId.
        */
       public com.google.protobuf.ByteString
@@ -927,7 +927,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _creator_online_id = 13;</code>
+       * <code>string _creator_online_id = 2;</code>
        * @param value The creatorOnlineId to set.
        * @return This builder for chaining.
        */
@@ -940,7 +940,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _creator_online_id = 13;</code>
+       * <code>string _creator_online_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreatorOnlineId() {
@@ -950,7 +950,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _creator_online_id = 13;</code>
+       * <code>string _creator_online_id = 2;</code>
        * @param value The bytes for creatorOnlineId to set.
        * @return This builder for chaining.
        */
@@ -966,7 +966,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object Xuid_ = "";
       /**
-       * <code>string _xuid = 7;</code>
+       * <code>string _xuid = 6;</code>
        * @return The xuid.
        */
       public java.lang.String getXuid() {
@@ -982,7 +982,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _xuid = 7;</code>
+       * <code>string _xuid = 6;</code>
        * @return The bytes for xuid.
        */
       public com.google.protobuf.ByteString
@@ -999,7 +999,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _xuid = 7;</code>
+       * <code>string _xuid = 6;</code>
        * @param value The xuid to set.
        * @return This builder for chaining.
        */
@@ -1012,7 +1012,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _xuid = 7;</code>
+       * <code>string _xuid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearXuid() {
@@ -1022,7 +1022,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _xuid = 7;</code>
+       * <code>string _xuid = 6;</code>
        * @param value The bytes for xuid to set.
        * @return This builder for chaining.
        */
@@ -1038,7 +1038,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object psnId_ = "";
       /**
-       * <code>string psn_id = 6;</code>
+       * <code>string psn_id = 20000;</code>
        * @return The psnId.
        */
       public java.lang.String getPsnId() {
@@ -1054,7 +1054,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string psn_id = 6;</code>
+       * <code>string psn_id = 20000;</code>
        * @return The bytes for psnId.
        */
       public com.google.protobuf.ByteString
@@ -1071,7 +1071,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string psn_id = 6;</code>
+       * <code>string psn_id = 20000;</code>
        * @param value The psnId to set.
        * @return This builder for chaining.
        */
@@ -1084,7 +1084,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string psn_id = 6;</code>
+       * <code>string psn_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPsnId() {
@@ -1094,7 +1094,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string psn_id = 6;</code>
+       * <code>string psn_id = 20000;</code>
        * @param value The bytes for psnId to set.
        * @return This builder for chaining.
        */
@@ -1112,14 +1112,14 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> profilePictureBuilder_;
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        * @return Whether the profilePicture field is set.
        */
       public boolean hasProfilePicture() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        * @return The profilePicture.
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
@@ -1130,7 +1130,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        */
       public Builder setProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
@@ -1144,7 +1144,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        */
       public Builder setProfilePicture(
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder builderForValue) {
@@ -1158,7 +1158,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        */
       public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
@@ -1179,7 +1179,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        */
       public Builder clearProfilePicture() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -1192,7 +1192,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
         bitField0_ |= 0x00000008;
@@ -1200,7 +1200,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetProfilePictureFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
         if (profilePictureBuilder_ != null) {
@@ -1211,7 +1211,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ProfilePicture profile_picture = 5;</code>
+       * <code>.ProfilePicture profile_picture = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> 
@@ -1229,7 +1229,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object nickname_ = "";
       /**
-       * <code>string nickname = 2;</code>
+       * <code>string nickname = 11;</code>
        * @return The nickname.
        */
       public java.lang.String getNickname() {
@@ -1245,7 +1245,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string nickname = 2;</code>
+       * <code>string nickname = 11;</code>
        * @return The bytes for nickname.
        */
       public com.google.protobuf.ByteString
@@ -1262,7 +1262,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string nickname = 2;</code>
+       * <code>string nickname = 11;</code>
        * @param value The nickname to set.
        * @return This builder for chaining.
        */
@@ -1275,7 +1275,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string nickname = 2;</code>
+       * <code>string nickname = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickname() {
@@ -1285,7 +1285,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string nickname = 2;</code>
+       * <code>string nickname = 11;</code>
        * @param value The bytes for nickname to set.
        * @return This builder for chaining.
        */
@@ -1301,7 +1301,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object XboxGamertag_ = "";
       /**
-       * <code>string _xbox_gamertag = 10;</code>
+       * <code>string _xbox_gamertag = 20002;</code>
        * @return The xboxGamertag.
        */
       public java.lang.String getXboxGamertag() {
@@ -1317,7 +1317,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _xbox_gamertag = 10;</code>
+       * <code>string _xbox_gamertag = 20002;</code>
        * @return The bytes for xboxGamertag.
        */
       public com.google.protobuf.ByteString
@@ -1334,7 +1334,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string _xbox_gamertag = 10;</code>
+       * <code>string _xbox_gamertag = 20002;</code>
        * @param value The xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -1347,7 +1347,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 10;</code>
+       * <code>string _xbox_gamertag = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearXboxGamertag() {
@@ -1357,7 +1357,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string _xbox_gamertag = 10;</code>
+       * <code>string _xbox_gamertag = 20002;</code>
        * @param value The bytes for xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -1373,7 +1373,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 12;</code>
+       * <code>uint32 uid = 8;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -1381,7 +1381,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return uid_;
       }
       /**
-       * <code>uint32 uid = 12;</code>
+       * <code>uint32 uid = 8;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -1393,7 +1393,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 uid = 12;</code>
+       * <code>uint32 uid = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -1405,7 +1405,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
 
       private long lPGBINFHLJD_ ;
       /**
-       * <code>fixed64 LPGBINFHLJD = 15;</code>
+       * <code>fixed64 LPGBINFHLJD = 20003;</code>
        * @return The lPGBINFHLJD.
        */
       @java.lang.Override
@@ -1413,7 +1413,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return lPGBINFHLJD_;
       }
       /**
-       * <code>fixed64 LPGBINFHLJD = 15;</code>
+       * <code>fixed64 LPGBINFHLJD = 20003;</code>
        * @param value The lPGBINFHLJD to set.
        * @return This builder for chaining.
        */
@@ -1425,7 +1425,7 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>fixed64 LPGBINFHLJD = 15;</code>
+       * <code>fixed64 LPGBINFHLJD = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearLPGBINFHLJD() {
@@ -1501,12 +1501,12 @@ public final class EDLMACJNHGPOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021EDLMACJNHGP.proto\032\024ProfilePicture.prot" +
-      "o\"\276\001\n\013EDLMACJNHGP\022\032\n\022_creator_online_id\030" +
-      "\r \001(\t\022\r\n\005_xuid\030\007 \001(\t\022\016\n\006psn_id\030\006 \001(\t\022(\n\017" +
-      "profile_picture\030\005 \001(\0132\017.ProfilePicture\022\020" +
-      "\n\010nickname\030\002 \001(\t\022\026\n\016_xbox_gamertag\030\n \001(\t" +
-      "\022\013\n\003uid\030\014 \001(\r\022\023\n\013LPGBINFHLJD\030\017 \001(\006B\033\n\031em" +
-      "u.grasscutter.net.protob\006proto3"
+      "o\"\306\001\n\013EDLMACJNHGP\022\032\n\022_creator_online_id\030" +
+      "\002 \001(\t\022\r\n\005_xuid\030\006 \001(\t\022\020\n\006psn_id\030\240\234\001 \001(\t\022*" +
+      "\n\017profile_picture\030\241\234\001 \001(\0132\017.ProfilePictu" +
+      "re\022\020\n\010nickname\030\013 \001(\t\022\030\n\016_xbox_gamertag\030\242" +
+      "\234\001 \001(\t\022\013\n\003uid\030\010 \001(\r\022\025\n\013LPGBINFHLJD\030\243\234\001 \001" +
+      "(\006B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

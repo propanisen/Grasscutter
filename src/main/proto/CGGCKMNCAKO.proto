@@ -6,9 +6,9 @@ import "DACMDDCLPNH.proto";
 import "PHMCFKLKEDO.proto";
 
 message CGGCKMNCAKO {
-  DACMDDCLPNH KOCIGEHDEPP = 9;
-  uint32 max_level = 3;
-  PHMCFKLKEDO state = 7;
-  uint32 level = 12;
-  uint32 LIGGJOPGIHJ = 10;
+  DACMDDCLPNH KOCIGEHDEPP = 20000;
+  uint32 max_level = 20001;
+  PHMCFKLKEDO state = 20002;
+  uint32 level = 20003;
+  uint32 LIGGJOPGIHJ = 20004;
 }

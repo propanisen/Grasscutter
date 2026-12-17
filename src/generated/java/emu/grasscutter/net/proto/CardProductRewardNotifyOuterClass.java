@@ -31,31 +31,31 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string product_id = 7;</code>
+     * <code>string product_id = 10;</code>
      * @return The productId.
      */
     java.lang.String getProductId();
     /**
-     * <code>string product_id = 7;</code>
+     * <code>string product_id = 10;</code>
      * @return The bytes for productId.
      */
     com.google.protobuf.ByteString
         getProductIdBytes();
 
     /**
-     * <code>bool OABOKBGPEHG = 8;</code>
+     * <code>bool OABOKBGPEHG = 3;</code>
      * @return The oABOKBGPEHG.
      */
     boolean getOABOKBGPEHG();
 
     /**
-     * <code>uint32 hcoin = 14;</code>
+     * <code>uint32 hcoin = 5;</code>
      * @return The hcoin.
      */
     int getHcoin();
 
     /**
-     * <code>uint32 remain_days = 4;</code>
+     * <code>uint32 remain_days = 1;</code>
      * @return The remainDays.
      */
     int getRemainDays();
@@ -103,11 +103,11 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.CardProductRewardNotifyOuterClass.CardProductRewardNotify.class, emu.grasscutter.net.proto.CardProductRewardNotifyOuterClass.CardProductRewardNotify.Builder.class);
     }
 
-    public static final int PRODUCT_ID_FIELD_NUMBER = 7;
+    public static final int PRODUCT_ID_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object productId_ = "";
     /**
-     * <code>string product_id = 7;</code>
+     * <code>string product_id = 10;</code>
      * @return The productId.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       }
     }
     /**
-     * <code>string product_id = 7;</code>
+     * <code>string product_id = 10;</code>
      * @return The bytes for productId.
      */
     @java.lang.Override
@@ -142,10 +142,10 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       }
     }
 
-    public static final int OABOKBGPEHG_FIELD_NUMBER = 8;
+    public static final int OABOKBGPEHG_FIELD_NUMBER = 3;
     private boolean oABOKBGPEHG_ = false;
     /**
-     * <code>bool OABOKBGPEHG = 8;</code>
+     * <code>bool OABOKBGPEHG = 3;</code>
      * @return The oABOKBGPEHG.
      */
     @java.lang.Override
@@ -153,10 +153,10 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       return oABOKBGPEHG_;
     }
 
-    public static final int HCOIN_FIELD_NUMBER = 14;
+    public static final int HCOIN_FIELD_NUMBER = 5;
     private int hcoin_ = 0;
     /**
-     * <code>uint32 hcoin = 14;</code>
+     * <code>uint32 hcoin = 5;</code>
      * @return The hcoin.
      */
     @java.lang.Override
@@ -164,10 +164,10 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       return hcoin_;
     }
 
-    public static final int REMAIN_DAYS_FIELD_NUMBER = 4;
+    public static final int REMAIN_DAYS_FIELD_NUMBER = 1;
     private int remainDays_ = 0;
     /**
-     * <code>uint32 remain_days = 4;</code>
+     * <code>uint32 remain_days = 1;</code>
      * @return The remainDays.
      */
     @java.lang.Override
@@ -190,16 +190,16 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (remainDays_ != 0) {
-        output.writeUInt32(4, remainDays_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 7, productId_);
+        output.writeUInt32(1, remainDays_);
       }
       if (oABOKBGPEHG_ != false) {
-        output.writeBool(8, oABOKBGPEHG_);
+        output.writeBool(3, oABOKBGPEHG_);
       }
       if (hcoin_ != 0) {
-        output.writeUInt32(14, hcoin_);
+        output.writeUInt32(5, hcoin_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 10, productId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -207,18 +207,18 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       int size = 0;
       if (remainDays_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, remainDays_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, productId_);
+          .computeUInt32Size(1, remainDays_);
       }
       if (oABOKBGPEHG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, oABOKBGPEHG_);
+          .computeBoolSize(3, oABOKBGPEHG_);
       }
       if (hcoin_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, hcoin_);
+          .computeUInt32Size(5, hcoin_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, productId_);
       }
       return size;
     }
@@ -504,26 +504,26 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 8: {
                 remainDays_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
-              case 58: {
-                productId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 58
-              case 64: {
+              } // case 8
+              case 24: {
                 oABOKBGPEHG_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 112: {
+              } // case 24
+              case 40: {
                 hcoin_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 40
+              case 82: {
+                productId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -543,7 +543,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
 
       private java.lang.Object productId_ = "";
       /**
-       * <code>string product_id = 7;</code>
+       * <code>string product_id = 10;</code>
        * @return The productId.
        */
       public java.lang.String getProductId() {
@@ -559,7 +559,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>string product_id = 7;</code>
+       * <code>string product_id = 10;</code>
        * @return The bytes for productId.
        */
       public com.google.protobuf.ByteString
@@ -576,7 +576,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>string product_id = 7;</code>
+       * <code>string product_id = 10;</code>
        * @param value The productId to set.
        * @return This builder for chaining.
        */
@@ -589,7 +589,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>string product_id = 7;</code>
+       * <code>string product_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearProductId() {
@@ -599,7 +599,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>string product_id = 7;</code>
+       * <code>string product_id = 10;</code>
        * @param value The bytes for productId to set.
        * @return This builder for chaining.
        */
@@ -615,7 +615,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
 
       private boolean oABOKBGPEHG_ ;
       /**
-       * <code>bool OABOKBGPEHG = 8;</code>
+       * <code>bool OABOKBGPEHG = 3;</code>
        * @return The oABOKBGPEHG.
        */
       @java.lang.Override
@@ -623,7 +623,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return oABOKBGPEHG_;
       }
       /**
-       * <code>bool OABOKBGPEHG = 8;</code>
+       * <code>bool OABOKBGPEHG = 3;</code>
        * @param value The oABOKBGPEHG to set.
        * @return This builder for chaining.
        */
@@ -635,7 +635,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>bool OABOKBGPEHG = 8;</code>
+       * <code>bool OABOKBGPEHG = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOABOKBGPEHG() {
@@ -647,7 +647,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
 
       private int hcoin_ ;
       /**
-       * <code>uint32 hcoin = 14;</code>
+       * <code>uint32 hcoin = 5;</code>
        * @return The hcoin.
        */
       @java.lang.Override
@@ -655,7 +655,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return hcoin_;
       }
       /**
-       * <code>uint32 hcoin = 14;</code>
+       * <code>uint32 hcoin = 5;</code>
        * @param value The hcoin to set.
        * @return This builder for chaining.
        */
@@ -667,7 +667,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 hcoin = 14;</code>
+       * <code>uint32 hcoin = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearHcoin() {
@@ -679,7 +679,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
 
       private int remainDays_ ;
       /**
-       * <code>uint32 remain_days = 4;</code>
+       * <code>uint32 remain_days = 1;</code>
        * @return The remainDays.
        */
       @java.lang.Override
@@ -687,7 +687,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return remainDays_;
       }
       /**
-       * <code>uint32 remain_days = 4;</code>
+       * <code>uint32 remain_days = 1;</code>
        * @param value The remainDays to set.
        * @return This builder for chaining.
        */
@@ -699,7 +699,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 remain_days = 4;</code>
+       * <code>uint32 remain_days = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRemainDays() {
@@ -775,9 +775,9 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035CardProductRewardNotify.proto\"f\n\027CardP" +
-      "roductRewardNotify\022\022\n\nproduct_id\030\007 \001(\t\022\023" +
-      "\n\013OABOKBGPEHG\030\010 \001(\010\022\r\n\005hcoin\030\016 \001(\r\022\023\n\013re" +
-      "main_days\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "roductRewardNotify\022\022\n\nproduct_id\030\n \001(\t\022\023" +
+      "\n\013OABOKBGPEHG\030\003 \001(\010\022\r\n\005hcoin\030\005 \001(\r\022\023\n\013re" +
+      "main_days\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,31 +31,31 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 schedule_id = 4;</code>
+     * <code>uint32 schedule_id = 8;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA> 
         getBFCKJBCPFLFList();
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA getBFCKJBCPFLF(int index);
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     int getBFCKJBCPFLFCount();
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHAOrBuilder> 
         getBFCKJBCPFLFOrBuilderList();
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHAOrBuilder getBFCKJBCPFLFOrBuilder(
         int index);
@@ -103,10 +103,10 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PPOBOBDKPHIOuterClass.PPOBOBDKPHI.class, emu.grasscutter.net.proto.PPOBOBDKPHIOuterClass.PPOBOBDKPHI.Builder.class);
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 4;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 8;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 4;</code>
+     * <code>uint32 schedule_id = 8;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -114,18 +114,18 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
       return scheduleId_;
     }
 
-    public static final int BFCKJBCPFLF_FIELD_NUMBER = 12;
+    public static final int BFCKJBCPFLF_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA> bFCKJBCPFLF_;
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA> getBFCKJBCPFLFList() {
       return bFCKJBCPFLF_;
     }
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHAOrBuilder> 
@@ -133,21 +133,21 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
       return bFCKJBCPFLF_;
     }
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     @java.lang.Override
     public int getBFCKJBCPFLFCount() {
       return bFCKJBCPFLF_.size();
     }
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA getBFCKJBCPFLF(int index) {
       return bFCKJBCPFLF_.get(index);
     }
     /**
-     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+     * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHAOrBuilder getBFCKJBCPFLFOrBuilder(
@@ -169,20 +169,16 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (scheduleId_ != 0) {
-        output.writeUInt32(4, scheduleId_);
-      }
       for (int i = 0; i < bFCKJBCPFLF_.size(); i++) {
-        output.writeMessage(12, bFCKJBCPFLF_.get(i));
+        output.writeMessage(7, bFCKJBCPFLF_.get(i));
+      }
+      if (scheduleId_ != 0) {
+        output.writeUInt32(8, scheduleId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (scheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, scheduleId_);
-      }
 
           {
             final int count = bFCKJBCPFLF_.size();
@@ -192,6 +188,10 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (scheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, scheduleId_);
+      }
       return size;
     }
     @java.lang.Override
@@ -492,12 +492,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
-                scheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
-              case 98: {
+              case 58: {
                 emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA m =
                     input.readMessage(
                         emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.parser(),
@@ -509,7 +504,12 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
                   bFCKJBCPFLFBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 58
+              case 64: {
+                scheduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -529,7 +529,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 4;</code>
+       * <code>uint32 schedule_id = 8;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -537,7 +537,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 4;</code>
+       * <code>uint32 schedule_id = 8;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 4;</code>
+       * <code>uint32 schedule_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -572,7 +572,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA, emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder, emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHAOrBuilder> bFCKJBCPFLFBuilder_;
 
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA> getBFCKJBCPFLFList() {
         if (bFCKJBCPFLFBuilder_ == null) {
@@ -582,7 +582,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public int getBFCKJBCPFLFCount() {
         if (bFCKJBCPFLFBuilder_ == null) {
@@ -592,7 +592,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA getBFCKJBCPFLF(int index) {
         if (bFCKJBCPFLFBuilder_ == null) {
@@ -602,7 +602,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder setBFCKJBCPFLF(
           int index, emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA value) {
@@ -617,7 +617,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder setBFCKJBCPFLF(
           int index, emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder builderForValue) {
@@ -631,7 +631,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder addBFCKJBCPFLF(emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA value) {
         if (bFCKJBCPFLFBuilder_ == null) {
@@ -645,7 +645,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder addBFCKJBCPFLF(
           int index, emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA value) {
@@ -660,7 +660,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder addBFCKJBCPFLF(
           emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder builderForValue) {
@@ -674,7 +674,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder addBFCKJBCPFLF(
           int index, emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder builderForValue) {
@@ -688,7 +688,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder addAllBFCKJBCPFLF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA> values) {
@@ -703,7 +703,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder clearBFCKJBCPFLF() {
         if (bFCKJBCPFLFBuilder_ == null) {
@@ -716,7 +716,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public Builder removeBFCKJBCPFLF(int index) {
         if (bFCKJBCPFLFBuilder_ == null) {
@@ -729,14 +729,14 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder getBFCKJBCPFLFBuilder(
           int index) {
         return internalGetBFCKJBCPFLFFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHAOrBuilder getBFCKJBCPFLFOrBuilder(
           int index) {
@@ -746,7 +746,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHAOrBuilder> 
            getBFCKJBCPFLFOrBuilderList() {
@@ -757,14 +757,14 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder addBFCKJBCPFLFBuilder() {
         return internalGetBFCKJBCPFLFFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.getDefaultInstance());
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder addBFCKJBCPFLFBuilder(
           int index) {
@@ -772,7 +772,7 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.getDefaultInstance());
       }
       /**
-       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 12;</code>
+       * <code>repeated .KFBPPANOKHA BFCKJBCPFLF = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.KFBPPANOKHAOuterClass.KFBPPANOKHA.Builder> 
            getBFCKJBCPFLFBuilderList() {
@@ -859,8 +859,8 @@ public final class PPOBOBDKPHIOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021PPOBOBDKPHI.proto\032\021KFBPPANOKHA.proto\"E" +
-      "\n\013PPOBOBDKPHI\022\023\n\013schedule_id\030\004 \001(\r\022!\n\013BF" +
-      "CKJBCPFLF\030\014 \003(\0132\014.KFBPPANOKHAB\033\n\031emu.gra" +
+      "\n\013PPOBOBDKPHI\022\023\n\013schedule_id\030\010 \001(\r\022!\n\013BF" +
+      "CKJBCPFLF\030\007 \003(\0132\014.KFBPPANOKHAB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

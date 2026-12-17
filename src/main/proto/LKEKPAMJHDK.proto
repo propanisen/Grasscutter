@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message LKEKPAMJHDK {
-  repeated uint32 EALCNKHEMHE = 7;
-  bool is_finish = 14;
-  bool is_open = 15;
-  bool MNGLBAEBKDA = 1;
+  repeated uint32 EALCNKHEMHE = 15;
+  bool is_finish = 20000;
+  bool is_open = 20001;
+  bool MNGLBAEBKDA = 20002;
 }

@@ -31,25 +31,25 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string PAAJJAHNMJP = 1;</code>
+     * <code>string PAAJJAHNMJP = 2;</code>
      * @return The pAAJJAHNMJP.
      */
     java.lang.String getPAAJJAHNMJP();
     /**
-     * <code>string PAAJJAHNMJP = 1;</code>
+     * <code>string PAAJJAHNMJP = 2;</code>
      * @return The bytes for pAAJJAHNMJP.
      */
     com.google.protobuf.ByteString
         getPAAJJAHNMJPBytes();
 
     /**
-     * <code>int32 IJJECLJEAHH = 3;</code>
+     * <code>int32 IJJECLJEAHH = 1;</code>
      * @return The iJJECLJEAHH.
      */
     int getIJJECLJEAHH();
 
     /**
-     * <code>bool is_active = 2;</code>
+     * <code>bool is_active = 3;</code>
      * @return The isActive.
      */
     boolean getIsActive();
@@ -97,11 +97,11 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.class, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder.class);
     }
 
-    public static final int PAAJJAHNMJP_FIELD_NUMBER = 1;
+    public static final int PAAJJAHNMJP_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object pAAJJAHNMJP_ = "";
     /**
-     * <code>string PAAJJAHNMJP = 1;</code>
+     * <code>string PAAJJAHNMJP = 2;</code>
      * @return The pAAJJAHNMJP.
      */
     @java.lang.Override
@@ -118,7 +118,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string PAAJJAHNMJP = 1;</code>
+     * <code>string PAAJJAHNMJP = 2;</code>
      * @return The bytes for pAAJJAHNMJP.
      */
     @java.lang.Override
@@ -136,10 +136,10 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int IJJECLJEAHH_FIELD_NUMBER = 3;
+    public static final int IJJECLJEAHH_FIELD_NUMBER = 1;
     private int iJJECLJEAHH_ = 0;
     /**
-     * <code>int32 IJJECLJEAHH = 3;</code>
+     * <code>int32 IJJECLJEAHH = 1;</code>
      * @return The iJJECLJEAHH.
      */
     @java.lang.Override
@@ -147,10 +147,10 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
       return iJJECLJEAHH_;
     }
 
-    public static final int IS_ACTIVE_FIELD_NUMBER = 2;
+    public static final int IS_ACTIVE_FIELD_NUMBER = 3;
     private boolean isActive_ = false;
     /**
-     * <code>bool is_active = 2;</code>
+     * <code>bool is_active = 3;</code>
      * @return The isActive.
      */
     @java.lang.Override
@@ -172,29 +172,29 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (iJJECLJEAHH_ != 0) {
+        output.writeInt32(1, iJJECLJEAHH_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pAAJJAHNMJP_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1, pAAJJAHNMJP_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, pAAJJAHNMJP_);
       }
       if (isActive_ != false) {
-        output.writeBool(2, isActive_);
-      }
-      if (iJJECLJEAHH_ != 0) {
-        output.writeInt32(3, iJJECLJEAHH_);
+        output.writeBool(3, isActive_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (iJJECLJEAHH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, iJJECLJEAHH_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(pAAJJAHNMJP_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, pAAJJAHNMJP_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, pAAJJAHNMJP_);
       }
       if (isActive_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isActive_);
-      }
-      if (iJJECLJEAHH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, iJJECLJEAHH_);
+          .computeBoolSize(3, isActive_);
       }
       return size;
     }
@@ -469,19 +469,19 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 8: {
+                iJJECLJEAHH_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 8
+              case 18: {
                 pAAJJAHNMJP_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 16: {
+              } // case 18
+              case 24: {
                 isActive_ = input.readBool();
                 bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 24: {
-                iJJECLJEAHH_ = input.readInt32();
-                bitField0_ |= 0x00000002;
                 break;
               } // case 24
               default: {
@@ -503,7 +503,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object pAAJJAHNMJP_ = "";
       /**
-       * <code>string PAAJJAHNMJP = 1;</code>
+       * <code>string PAAJJAHNMJP = 2;</code>
        * @return The pAAJJAHNMJP.
        */
       public java.lang.String getPAAJJAHNMJP() {
@@ -519,7 +519,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PAAJJAHNMJP = 1;</code>
+       * <code>string PAAJJAHNMJP = 2;</code>
        * @return The bytes for pAAJJAHNMJP.
        */
       public com.google.protobuf.ByteString
@@ -536,7 +536,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string PAAJJAHNMJP = 1;</code>
+       * <code>string PAAJJAHNMJP = 2;</code>
        * @param value The pAAJJAHNMJP to set.
        * @return This builder for chaining.
        */
@@ -549,7 +549,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PAAJJAHNMJP = 1;</code>
+       * <code>string PAAJJAHNMJP = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPAAJJAHNMJP() {
@@ -559,7 +559,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string PAAJJAHNMJP = 1;</code>
+       * <code>string PAAJJAHNMJP = 2;</code>
        * @param value The bytes for pAAJJAHNMJP to set.
        * @return This builder for chaining.
        */
@@ -575,7 +575,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iJJECLJEAHH_ ;
       /**
-       * <code>int32 IJJECLJEAHH = 3;</code>
+       * <code>int32 IJJECLJEAHH = 1;</code>
        * @return The iJJECLJEAHH.
        */
       @java.lang.Override
@@ -583,7 +583,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         return iJJECLJEAHH_;
       }
       /**
-       * <code>int32 IJJECLJEAHH = 3;</code>
+       * <code>int32 IJJECLJEAHH = 1;</code>
        * @param value The iJJECLJEAHH to set.
        * @return This builder for chaining.
        */
@@ -595,7 +595,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 IJJECLJEAHH = 3;</code>
+       * <code>int32 IJJECLJEAHH = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIJJECLJEAHH() {
@@ -607,7 +607,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isActive_ ;
       /**
-       * <code>bool is_active = 2;</code>
+       * <code>bool is_active = 3;</code>
        * @return The isActive.
        */
       @java.lang.Override
@@ -615,7 +615,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         return isActive_;
       }
       /**
-       * <code>bool is_active = 2;</code>
+       * <code>bool is_active = 3;</code>
        * @param value The isActive to set.
        * @return This builder for chaining.
        */
@@ -627,7 +627,7 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_active = 2;</code>
+       * <code>bool is_active = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsActive() {
@@ -703,8 +703,8 @@ public final class ICCPPEPMDEJOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021ICCPPEPMDEJ.proto\"J\n\013ICCPPEPMDEJ\022\023\n\013PA" +
-      "AJJAHNMJP\030\001 \001(\t\022\023\n\013IJJECLJEAHH\030\003 \001(\005\022\021\n\t" +
-      "is_active\030\002 \001(\010B\033\n\031emu.grasscutter.net.p" +
+      "AJJAHNMJP\030\002 \001(\t\022\023\n\013IJJECLJEAHH\030\001 \001(\005\022\021\n\t" +
+      "is_active\030\003 \001(\010B\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

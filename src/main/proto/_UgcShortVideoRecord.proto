@@ -7,10 +7,10 @@ import "Vector.proto";
 message _UgcShortVideoRecord {
   Vector FKEJGKDKMNF = 20000;
   Vector LCLFPBMNJHF = 20001;
-  repeated string _replay_config_name_list = 15;
+  repeated string _replay_config_name_list = 1;
   float KKHKIILOLLN = 20002;
   float COKFPGMKCHI = 20003;
   bool HIMEMDELPIO = 20004;
   bool FOJNJFAHNBH = 20005;
-  uint32 _camera_config_id = 8;
+  uint32 _camera_config_id = 5;
 }

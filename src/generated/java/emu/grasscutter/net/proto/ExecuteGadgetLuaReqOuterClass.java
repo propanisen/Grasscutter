@@ -31,25 +31,25 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 param1 = 5;</code>
+     * <code>int32 param1 = 4;</code>
      * @return The param1.
      */
     int getParam1();
 
     /**
-     * <code>int32 param3 = 11;</code>
+     * <code>int32 param3 = 7;</code>
      * @return The param3.
      */
     int getParam3();
 
     /**
-     * <code>uint32 source_entity_id = 4;</code>
+     * <code>uint32 source_entity_id = 5;</code>
      * @return The sourceEntityId.
      */
     int getSourceEntityId();
 
     /**
-     * <code>int32 param2 = 1;</code>
+     * <code>int32 param2 = 11;</code>
      * @return The param2.
      */
     int getParam2();
@@ -96,10 +96,10 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.ExecuteGadgetLuaReqOuterClass.ExecuteGadgetLuaReq.class, emu.grasscutter.net.proto.ExecuteGadgetLuaReqOuterClass.ExecuteGadgetLuaReq.Builder.class);
     }
 
-    public static final int PARAM1_FIELD_NUMBER = 5;
+    public static final int PARAM1_FIELD_NUMBER = 4;
     private int param1_ = 0;
     /**
-     * <code>int32 param1 = 5;</code>
+     * <code>int32 param1 = 4;</code>
      * @return The param1.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
       return param1_;
     }
 
-    public static final int PARAM3_FIELD_NUMBER = 11;
+    public static final int PARAM3_FIELD_NUMBER = 7;
     private int param3_ = 0;
     /**
-     * <code>int32 param3 = 11;</code>
+     * <code>int32 param3 = 7;</code>
      * @return The param3.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
       return param3_;
     }
 
-    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 4;
+    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 5;
     private int sourceEntityId_ = 0;
     /**
-     * <code>uint32 source_entity_id = 4;</code>
+     * <code>uint32 source_entity_id = 5;</code>
      * @return The sourceEntityId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
       return sourceEntityId_;
     }
 
-    public static final int PARAM2_FIELD_NUMBER = 1;
+    public static final int PARAM2_FIELD_NUMBER = 11;
     private int param2_ = 0;
     /**
-     * <code>int32 param2 = 1;</code>
+     * <code>int32 param2 = 11;</code>
      * @return The param2.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (param2_ != 0) {
-        output.writeInt32(1, param2_);
+      if (param1_ != 0) {
+        output.writeInt32(4, param1_);
       }
       if (sourceEntityId_ != 0) {
-        output.writeUInt32(4, sourceEntityId_);
-      }
-      if (param1_ != 0) {
-        output.writeInt32(5, param1_);
+        output.writeUInt32(5, sourceEntityId_);
       }
       if (param3_ != 0) {
-        output.writeInt32(11, param3_);
+        output.writeInt32(7, param3_);
+      }
+      if (param2_ != 0) {
+        output.writeInt32(11, param2_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (param2_ != 0) {
+      if (param1_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, param2_);
+          .computeInt32Size(4, param1_);
       }
       if (sourceEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sourceEntityId_);
-      }
-      if (param1_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, param1_);
+          .computeUInt32Size(5, sourceEntityId_);
       }
       if (param3_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, param3_);
+          .computeInt32Size(7, param3_);
+      }
+      if (param2_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, param2_);
       }
       return size;
     }
@@ -467,24 +467,24 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 8: {
-                param2_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
               case 32: {
-                sourceEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 40: {
                 param1_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
+              } // case 32
+              case 40: {
+                sourceEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
               } // case 40
-              case 88: {
+              case 56: {
                 param3_ = input.readInt32();
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 88: {
+                param2_ = input.readInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 88
               default: {
@@ -506,7 +506,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
 
       private int param1_ ;
       /**
-       * <code>int32 param1 = 5;</code>
+       * <code>int32 param1 = 4;</code>
        * @return The param1.
        */
       @java.lang.Override
@@ -514,7 +514,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return param1_;
       }
       /**
-       * <code>int32 param1 = 5;</code>
+       * <code>int32 param1 = 4;</code>
        * @param value The param1 to set.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>int32 param1 = 5;</code>
+       * <code>int32 param1 = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam1() {
@@ -538,7 +538,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
 
       private int param3_ ;
       /**
-       * <code>int32 param3 = 11;</code>
+       * <code>int32 param3 = 7;</code>
        * @return The param3.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return param3_;
       }
       /**
-       * <code>int32 param3 = 11;</code>
+       * <code>int32 param3 = 7;</code>
        * @param value The param3 to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>int32 param3 = 11;</code>
+       * <code>int32 param3 = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam3() {
@@ -570,7 +570,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
 
       private int sourceEntityId_ ;
       /**
-       * <code>uint32 source_entity_id = 4;</code>
+       * <code>uint32 source_entity_id = 5;</code>
        * @return The sourceEntityId.
        */
       @java.lang.Override
@@ -578,7 +578,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return sourceEntityId_;
       }
       /**
-       * <code>uint32 source_entity_id = 4;</code>
+       * <code>uint32 source_entity_id = 5;</code>
        * @param value The sourceEntityId to set.
        * @return This builder for chaining.
        */
@@ -590,7 +590,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 source_entity_id = 4;</code>
+       * <code>uint32 source_entity_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceEntityId() {
@@ -602,7 +602,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
 
       private int param2_ ;
       /**
-       * <code>int32 param2 = 1;</code>
+       * <code>int32 param2 = 11;</code>
        * @return The param2.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return param2_;
       }
       /**
-       * <code>int32 param2 = 1;</code>
+       * <code>int32 param2 = 11;</code>
        * @param value The param2 to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>int32 param2 = 1;</code>
+       * <code>int32 param2 = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam2() {
@@ -698,8 +698,8 @@ public final class ExecuteGadgetLuaReqOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031ExecuteGadgetLuaReq.proto\"_\n\023ExecuteGa" +
-      "dgetLuaReq\022\016\n\006param1\030\005 \001(\005\022\016\n\006param3\030\013 \001" +
-      "(\005\022\030\n\020source_entity_id\030\004 \001(\r\022\016\n\006param2\030\001" +
+      "dgetLuaReq\022\016\n\006param1\030\004 \001(\005\022\016\n\006param3\030\007 \001" +
+      "(\005\022\030\n\020source_entity_id\030\005 \001(\r\022\016\n\006param2\030\013" +
       " \001(\005B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

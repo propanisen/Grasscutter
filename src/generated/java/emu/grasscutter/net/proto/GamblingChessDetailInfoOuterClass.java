@@ -31,78 +31,78 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 settled_stage_id_list = 13;</code>
+     * <code>repeated uint32 settled_stage_id_list = 8;</code>
      * @return A list containing the settledStageIdList.
      */
     java.util.List<java.lang.Integer> getSettledStageIdListList();
     /**
-     * <code>repeated uint32 settled_stage_id_list = 13;</code>
+     * <code>repeated uint32 settled_stage_id_list = 8;</code>
      * @return The count of settledStageIdList.
      */
     int getSettledStageIdListCount();
     /**
-     * <code>repeated uint32 settled_stage_id_list = 13;</code>
+     * <code>repeated uint32 settled_stage_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The settledStageIdList at the given index.
      */
     int getSettledStageIdList(int index);
 
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo> 
         getStageVoteInfoListList();
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo getStageVoteInfoList(int index);
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     int getStageVoteInfoListCount();
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfoOrBuilder> 
         getStageVoteInfoListOrBuilderList();
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfoOrBuilder getStageVoteInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo> 
         getStageInfoListList();
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo getStageInfoList(int index);
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     int getStageInfoListCount();
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfoOrBuilder> 
         getStageInfoListOrBuilderList();
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfoOrBuilder getStageInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 timestamp = 9;</code>
+     * <code>uint32 timestamp = 2;</code>
      * @return The timestamp.
      */
     int getTimestamp();
 
     /**
-     * <code>uint32 cur_stage_id = 14;</code>
+     * <code>uint32 cur_stage_id = 7;</code>
      * @return The curStageId.
      */
     int getCurStageId();
@@ -152,12 +152,12 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GamblingChessDetailInfoOuterClass.GamblingChessDetailInfo.class, emu.grasscutter.net.proto.GamblingChessDetailInfoOuterClass.GamblingChessDetailInfo.Builder.class);
     }
 
-    public static final int SETTLED_STAGE_ID_LIST_FIELD_NUMBER = 13;
+    public static final int SETTLED_STAGE_ID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList settledStageIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 settled_stage_id_list = 13;</code>
+     * <code>repeated uint32 settled_stage_id_list = 8;</code>
      * @return A list containing the settledStageIdList.
      */
     @java.lang.Override
@@ -166,14 +166,14 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       return settledStageIdList_;
     }
     /**
-     * <code>repeated uint32 settled_stage_id_list = 13;</code>
+     * <code>repeated uint32 settled_stage_id_list = 8;</code>
      * @return The count of settledStageIdList.
      */
     public int getSettledStageIdListCount() {
       return settledStageIdList_.size();
     }
     /**
-     * <code>repeated uint32 settled_stage_id_list = 13;</code>
+     * <code>repeated uint32 settled_stage_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The settledStageIdList at the given index.
      */
@@ -182,18 +182,18 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
     }
     private int settledStageIdListMemoizedSerializedSize = -1;
 
-    public static final int STAGE_VOTE_INFO_LIST_FIELD_NUMBER = 11;
+    public static final int STAGE_VOTE_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo> stageVoteInfoList_;
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo> getStageVoteInfoListList() {
       return stageVoteInfoList_;
     }
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfoOrBuilder> 
@@ -201,21 +201,21 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       return stageVoteInfoList_;
     }
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     @java.lang.Override
     public int getStageVoteInfoListCount() {
       return stageVoteInfoList_.size();
     }
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo getStageVoteInfoList(int index) {
       return stageVoteInfoList_.get(index);
     }
     /**
-     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+     * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfoOrBuilder getStageVoteInfoListOrBuilder(
@@ -223,18 +223,18 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       return stageVoteInfoList_.get(index);
     }
 
-    public static final int STAGE_INFO_LIST_FIELD_NUMBER = 2;
+    public static final int STAGE_INFO_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo> stageInfoList_;
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo> getStageInfoListList() {
       return stageInfoList_;
     }
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfoOrBuilder> 
@@ -242,21 +242,21 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       return stageInfoList_;
     }
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     @java.lang.Override
     public int getStageInfoListCount() {
       return stageInfoList_.size();
     }
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo getStageInfoList(int index) {
       return stageInfoList_.get(index);
     }
     /**
-     * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+     * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfoOrBuilder getStageInfoListOrBuilder(
@@ -264,10 +264,10 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       return stageInfoList_.get(index);
     }
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 9;
+    public static final int TIMESTAMP_FIELD_NUMBER = 2;
     private int timestamp_ = 0;
     /**
-     * <code>uint32 timestamp = 9;</code>
+     * <code>uint32 timestamp = 2;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -275,10 +275,10 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       return timestamp_;
     }
 
-    public static final int CUR_STAGE_ID_FIELD_NUMBER = 14;
+    public static final int CUR_STAGE_ID_FIELD_NUMBER = 7;
     private int curStageId_ = 0;
     /**
-     * <code>uint32 cur_stage_id = 14;</code>
+     * <code>uint32 cur_stage_id = 7;</code>
      * @return The curStageId.
      */
     @java.lang.Override
@@ -301,42 +301,29 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < stageInfoList_.size(); i++) {
-        output.writeMessage(2, stageInfoList_.get(i));
+      for (int i = 0; i < stageVoteInfoList_.size(); i++) {
+        output.writeMessage(1, stageVoteInfoList_.get(i));
       }
       if (timestamp_ != 0) {
-        output.writeUInt32(9, timestamp_);
+        output.writeUInt32(2, timestamp_);
       }
-      for (int i = 0; i < stageVoteInfoList_.size(); i++) {
-        output.writeMessage(11, stageVoteInfoList_.get(i));
+      for (int i = 0; i < stageInfoList_.size(); i++) {
+        output.writeMessage(5, stageInfoList_.get(i));
+      }
+      if (curStageId_ != 0) {
+        output.writeUInt32(7, curStageId_);
       }
       if (getSettledStageIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(settledStageIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < settledStageIdList_.size(); i++) {
         output.writeUInt32NoTag(settledStageIdList_.getInt(i));
       }
-      if (curStageId_ != 0) {
-        output.writeUInt32(14, curStageId_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = stageInfoList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(stageInfoList_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (timestamp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, timestamp_);
-      }
 
           {
             final int count = stageVoteInfoList_.size();
@@ -346,6 +333,23 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
+      if (timestamp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, timestamp_);
+      }
+
+          {
+            final int count = stageInfoList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(stageInfoList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (curStageId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, curStageId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < settledStageIdList_.size(); i++) {
@@ -359,10 +363,6 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
               .computeInt32SizeNoTag(dataSize);
         }
         settledStageIdListMemoizedSerializedSize = dataSize;
-      }
-      if (curStageId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, curStageId_);
       }
       return size;
     }
@@ -745,25 +745,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 18: {
-                emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.parser(),
-                        extensionRegistry);
-                if (stageInfoListBuilder_ == null) {
-                  ensureStageInfoListIsMutable();
-                  stageInfoList_.add(m);
-                } else {
-                  stageInfoListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 18
-              case 72: {
-                timestamp_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
-              case 90: {
+              case 10: {
                 emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.parser(),
@@ -775,14 +757,37 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
                   stageVoteInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
-              case 104: {
+              } // case 10
+              case 16: {
+                timestamp_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 16
+              case 42: {
+                emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.parser(),
+                        extensionRegistry);
+                if (stageInfoListBuilder_ == null) {
+                  ensureStageInfoListIsMutable();
+                  stageInfoList_.add(m);
+                } else {
+                  stageInfoListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 42
+              case 56: {
+                curStageId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 56
+              case 64: {
                 int v = input.readUInt32();
                 ensureSettledStageIdListIsMutable();
                 settledStageIdList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureSettledStageIdListIsMutable();
@@ -791,12 +796,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
-              case 112: {
-                curStageId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 112
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -822,7 +822,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 settled_stage_id_list = 13;</code>
+       * <code>repeated uint32 settled_stage_id_list = 8;</code>
        * @return A list containing the settledStageIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -831,14 +831,14 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return settledStageIdList_;
       }
       /**
-       * <code>repeated uint32 settled_stage_id_list = 13;</code>
+       * <code>repeated uint32 settled_stage_id_list = 8;</code>
        * @return The count of settledStageIdList.
        */
       public int getSettledStageIdListCount() {
         return settledStageIdList_.size();
       }
       /**
-       * <code>repeated uint32 settled_stage_id_list = 13;</code>
+       * <code>repeated uint32 settled_stage_id_list = 8;</code>
        * @param index The index of the element to return.
        * @return The settledStageIdList at the given index.
        */
@@ -846,7 +846,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return settledStageIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 settled_stage_id_list = 13;</code>
+       * <code>repeated uint32 settled_stage_id_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The settledStageIdList to set.
        * @return This builder for chaining.
@@ -861,7 +861,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 settled_stage_id_list = 13;</code>
+       * <code>repeated uint32 settled_stage_id_list = 8;</code>
        * @param value The settledStageIdList to add.
        * @return This builder for chaining.
        */
@@ -874,7 +874,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 settled_stage_id_list = 13;</code>
+       * <code>repeated uint32 settled_stage_id_list = 8;</code>
        * @param values The settledStageIdList to add.
        * @return This builder for chaining.
        */
@@ -888,7 +888,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 settled_stage_id_list = 13;</code>
+       * <code>repeated uint32 settled_stage_id_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearSettledStageIdList() {
@@ -911,7 +911,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo, emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder, emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfoOrBuilder> stageVoteInfoListBuilder_;
 
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo> getStageVoteInfoListList() {
         if (stageVoteInfoListBuilder_ == null) {
@@ -921,7 +921,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public int getStageVoteInfoListCount() {
         if (stageVoteInfoListBuilder_ == null) {
@@ -931,7 +931,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo getStageVoteInfoList(int index) {
         if (stageVoteInfoListBuilder_ == null) {
@@ -941,7 +941,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder setStageVoteInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo value) {
@@ -956,7 +956,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder setStageVoteInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder builderForValue) {
@@ -970,7 +970,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder addStageVoteInfoList(emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo value) {
         if (stageVoteInfoListBuilder_ == null) {
@@ -984,7 +984,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder addStageVoteInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo value) {
@@ -999,7 +999,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder addStageVoteInfoList(
           emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder builderForValue) {
@@ -1013,7 +1013,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder addStageVoteInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder builderForValue) {
@@ -1027,7 +1027,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder addAllStageVoteInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo> values) {
@@ -1042,7 +1042,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder clearStageVoteInfoList() {
         if (stageVoteInfoListBuilder_ == null) {
@@ -1055,7 +1055,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public Builder removeStageVoteInfoList(int index) {
         if (stageVoteInfoListBuilder_ == null) {
@@ -1068,14 +1068,14 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder getStageVoteInfoListBuilder(
           int index) {
         return internalGetStageVoteInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfoOrBuilder getStageVoteInfoListOrBuilder(
           int index) {
@@ -1085,7 +1085,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfoOrBuilder> 
            getStageVoteInfoListOrBuilderList() {
@@ -1096,14 +1096,14 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder addStageVoteInfoListBuilder() {
         return internalGetStageVoteInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder addStageVoteInfoListBuilder(
           int index) {
@@ -1111,7 +1111,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 11;</code>
+       * <code>repeated .GamblingChessStageVoteInfo stage_vote_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessStageVoteInfoOuterClass.GamblingChessStageVoteInfo.Builder> 
            getStageVoteInfoListBuilderList() {
@@ -1145,7 +1145,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo, emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder, emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfoOrBuilder> stageInfoListBuilder_;
 
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo> getStageInfoListList() {
         if (stageInfoListBuilder_ == null) {
@@ -1155,7 +1155,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public int getStageInfoListCount() {
         if (stageInfoListBuilder_ == null) {
@@ -1165,7 +1165,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo getStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
@@ -1175,7 +1175,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder setStageInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo value) {
@@ -1190,7 +1190,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder setStageInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder builderForValue) {
@@ -1204,7 +1204,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder addStageInfoList(emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo value) {
         if (stageInfoListBuilder_ == null) {
@@ -1218,7 +1218,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder addStageInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo value) {
@@ -1233,7 +1233,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder addStageInfoList(
           emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder builderForValue) {
@@ -1247,7 +1247,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder addStageInfoList(
           int index, emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder builderForValue) {
@@ -1261,7 +1261,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo> values) {
@@ -1276,7 +1276,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
@@ -1289,7 +1289,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public Builder removeStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
@@ -1302,14 +1302,14 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder getStageInfoListBuilder(
           int index) {
         return internalGetStageInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfoOrBuilder getStageInfoListOrBuilder(
           int index) {
@@ -1319,7 +1319,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfoOrBuilder> 
            getStageInfoListOrBuilderList() {
@@ -1330,14 +1330,14 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder addStageInfoListBuilder() {
         return internalGetStageInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder addStageInfoListBuilder(
           int index) {
@@ -1345,7 +1345,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessStageInfo stage_info_list = 2;</code>
+       * <code>repeated .GamblingChessStageInfo stage_info_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessStageInfoOuterClass.GamblingChessStageInfo.Builder> 
            getStageInfoListBuilderList() {
@@ -1368,7 +1368,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
 
       private int timestamp_ ;
       /**
-       * <code>uint32 timestamp = 9;</code>
+       * <code>uint32 timestamp = 2;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -1376,7 +1376,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return timestamp_;
       }
       /**
-       * <code>uint32 timestamp = 9;</code>
+       * <code>uint32 timestamp = 2;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -1388,7 +1388,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 timestamp = 9;</code>
+       * <code>uint32 timestamp = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -1400,7 +1400,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
 
       private int curStageId_ ;
       /**
-       * <code>uint32 cur_stage_id = 14;</code>
+       * <code>uint32 cur_stage_id = 7;</code>
        * @return The curStageId.
        */
       @java.lang.Override
@@ -1408,7 +1408,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return curStageId_;
       }
       /**
-       * <code>uint32 cur_stage_id = 14;</code>
+       * <code>uint32 cur_stage_id = 7;</code>
        * @param value The curStageId to set.
        * @return This builder for chaining.
        */
@@ -1420,7 +1420,7 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 cur_stage_id = 14;</code>
+       * <code>uint32 cur_stage_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurStageId() {
@@ -1498,11 +1498,11 @@ public final class GamblingChessDetailInfoOuterClass extends com.google.protobuf
       "\n\035GamblingChessDetailInfo.proto\032\034Gamblin" +
       "gChessStageInfo.proto\032 GamblingChessStag" +
       "eVoteInfo.proto\"\316\001\n\027GamblingChessDetailI" +
-      "nfo\022\035\n\025settled_stage_id_list\030\r \003(\r\0229\n\024st" +
-      "age_vote_info_list\030\013 \003(\0132\033.GamblingChess" +
-      "StageVoteInfo\0220\n\017stage_info_list\030\002 \003(\0132\027" +
-      ".GamblingChessStageInfo\022\021\n\ttimestamp\030\t \001" +
-      "(\r\022\024\n\014cur_stage_id\030\016 \001(\rB\033\n\031emu.grasscut" +
+      "nfo\022\035\n\025settled_stage_id_list\030\010 \003(\r\0229\n\024st" +
+      "age_vote_info_list\030\001 \003(\0132\033.GamblingChess" +
+      "StageVoteInfo\0220\n\017stage_info_list\030\005 \003(\0132\027" +
+      ".GamblingChessStageInfo\022\021\n\ttimestamp\030\002 \001" +
+      "(\r\022\024\n\014cur_stage_id\030\007 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

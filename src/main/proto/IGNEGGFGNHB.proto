@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message IGNEGGFGNHB {
-  uint32 coin_num = 8;
-  bool is_finish = 14;
-  bool KIEMHBNNEBF = 3;
-  uint32 OMNIHFNCEIN = 9;
+  uint32 coin_num = 20000;
+  bool is_finish = 20001;
+  bool KIEMHBNNEBF = 20002;
+  uint32 OMNIHFNCEIN = 20003;
 }

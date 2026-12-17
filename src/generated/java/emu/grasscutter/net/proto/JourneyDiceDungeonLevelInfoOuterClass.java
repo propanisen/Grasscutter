@@ -31,30 +31,30 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 last_team_info_list = 7;</code>
+     * <code>repeated uint64 last_team_info_list = 20000;</code>
      * @return A list containing the lastTeamInfoList.
      */
     java.util.List<java.lang.Long> getLastTeamInfoListList();
     /**
-     * <code>repeated uint64 last_team_info_list = 7;</code>
+     * <code>repeated uint64 last_team_info_list = 20000;</code>
      * @return The count of lastTeamInfoList.
      */
     int getLastTeamInfoListCount();
     /**
-     * <code>repeated uint64 last_team_info_list = 7;</code>
+     * <code>repeated uint64 last_team_info_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The lastTeamInfoList at the given index.
      */
     long getLastTeamInfoList(int index);
 
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 max_score = 11;</code>
+     * <code>uint32 max_score = 20002;</code>
      * @return The maxScore.
      */
     int getMaxScore();
@@ -108,12 +108,12 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
               emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.class, emu.grasscutter.net.proto.JourneyDiceDungeonLevelInfoOuterClass.JourneyDiceDungeonLevelInfo.Builder.class);
     }
 
-    public static final int LAST_TEAM_INFO_LIST_FIELD_NUMBER = 7;
+    public static final int LAST_TEAM_INFO_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList lastTeamInfoList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 last_team_info_list = 7;</code>
+     * <code>repeated uint64 last_team_info_list = 20000;</code>
      * @return A list containing the lastTeamInfoList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
       return lastTeamInfoList_;
     }
     /**
-     * <code>repeated uint64 last_team_info_list = 7;</code>
+     * <code>repeated uint64 last_team_info_list = 20000;</code>
      * @return The count of lastTeamInfoList.
      */
     public int getLastTeamInfoListCount() {
       return lastTeamInfoList_.size();
     }
     /**
-     * <code>repeated uint64 last_team_info_list = 7;</code>
+     * <code>repeated uint64 last_team_info_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The lastTeamInfoList at the given index.
      */
@@ -138,10 +138,10 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
     }
     private int lastTeamInfoListMemoizedSerializedSize = -1;
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 4;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20001;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 20001;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -149,10 +149,10 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
       return levelId_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 11;
+    public static final int MAX_SCORE_FIELD_NUMBER = 20002;
     private int maxScore_ = 0;
     /**
-     * <code>uint32 max_score = 11;</code>
+     * <code>uint32 max_score = 20002;</code>
      * @return The maxScore.
      */
     @java.lang.Override
@@ -189,18 +189,18 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
       if (lastDifficulty_ != 0) {
         output.writeUInt32(1, lastDifficulty_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
-      }
       if (getLastTeamInfoListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(lastTeamInfoListMemoizedSerializedSize);
       }
       for (int i = 0; i < lastTeamInfoList_.size(); i++) {
         output.writeUInt64NoTag(lastTeamInfoList_.getLong(i));
       }
+      if (levelId_ != 0) {
+        output.writeUInt32(20001, levelId_);
+      }
       if (maxScore_ != 0) {
-        output.writeUInt32(11, maxScore_);
+        output.writeUInt32(20002, maxScore_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -210,10 +210,6 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, lastDifficulty_);
       }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < lastTeamInfoList_.size(); i++) {
@@ -222,15 +218,19 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         }
         size += dataSize;
         if (!getLastTeamInfoListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         lastTeamInfoListMemoizedSerializedSize = dataSize;
       }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, levelId_);
+      }
       if (maxScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, maxScore_);
+          .computeUInt32Size(20002, maxScore_);
       }
       return size;
     }
@@ -529,18 +529,13 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
                 bitField0_ |= 0x00000008;
                 break;
               } // case 8
-              case 32: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 56: {
+              case 160000: {
                 long v = input.readUInt64();
                 ensureLastTeamInfoListIsMutable();
                 lastTeamInfoList_.addLong(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLastTeamInfoListIsMutable();
@@ -549,12 +544,17 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 88: {
+              } // case 160002
+              case 160008: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 maxScore_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 last_team_info_list = 7;</code>
+       * <code>repeated uint64 last_team_info_list = 20000;</code>
        * @return A list containing the lastTeamInfoList.
        */
       public java.util.List<java.lang.Long>
@@ -589,14 +589,14 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return lastTeamInfoList_;
       }
       /**
-       * <code>repeated uint64 last_team_info_list = 7;</code>
+       * <code>repeated uint64 last_team_info_list = 20000;</code>
        * @return The count of lastTeamInfoList.
        */
       public int getLastTeamInfoListCount() {
         return lastTeamInfoList_.size();
       }
       /**
-       * <code>repeated uint64 last_team_info_list = 7;</code>
+       * <code>repeated uint64 last_team_info_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The lastTeamInfoList at the given index.
        */
@@ -604,7 +604,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return lastTeamInfoList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 last_team_info_list = 7;</code>
+       * <code>repeated uint64 last_team_info_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The lastTeamInfoList to set.
        * @return This builder for chaining.
@@ -619,7 +619,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint64 last_team_info_list = 7;</code>
+       * <code>repeated uint64 last_team_info_list = 20000;</code>
        * @param value The lastTeamInfoList to add.
        * @return This builder for chaining.
        */
@@ -632,7 +632,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint64 last_team_info_list = 7;</code>
+       * <code>repeated uint64 last_team_info_list = 20000;</code>
        * @param values The lastTeamInfoList to add.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint64 last_team_info_list = 7;</code>
+       * <code>repeated uint64 last_team_info_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLastTeamInfoList() {
@@ -658,7 +658,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -666,7 +666,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -678,7 +678,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 level_id = 4;</code>
+       * <code>uint32 level_id = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -690,7 +690,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
 
       private int maxScore_ ;
       /**
-       * <code>uint32 max_score = 11;</code>
+       * <code>uint32 max_score = 20002;</code>
        * @return The maxScore.
        */
       @java.lang.Override
@@ -698,7 +698,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return maxScore_;
       }
       /**
-       * <code>uint32 max_score = 11;</code>
+       * <code>uint32 max_score = 20002;</code>
        * @param value The maxScore to set.
        * @return This builder for chaining.
        */
@@ -710,7 +710,7 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 max_score = 11;</code>
+       * <code>uint32 max_score = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
@@ -817,11 +817,11 @@ public final class JourneyDiceDungeonLevelInfoOuterClass extends com.google.prot
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!JourneyDiceDungeonLevelInfo.proto\"x\n\033J" +
-      "ourneyDiceDungeonLevelInfo\022\033\n\023last_team_" +
-      "info_list\030\007 \003(\004\022\020\n\010level_id\030\004 \001(\r\022\021\n\tmax" +
-      "_score\030\013 \001(\r\022\027\n\017last_difficulty\030\001 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n!JourneyDiceDungeonLevelInfo.proto\"~\n\033J" +
+      "ourneyDiceDungeonLevelInfo\022\035\n\023last_team_" +
+      "info_list\030\240\234\001 \003(\004\022\022\n\010level_id\030\241\234\001 \001(\r\022\023\n" +
+      "\tmax_score\030\242\234\001 \001(\r\022\027\n\017last_difficulty\030\001 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

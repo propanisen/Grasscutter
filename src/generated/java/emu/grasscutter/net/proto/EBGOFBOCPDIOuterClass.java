@@ -37,19 +37,19 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
     int getMIBKOHJMCPD();
 
     /**
-     * <code>bool MLNKPJDBLBD = 5;</code>
+     * <code>bool MLNKPJDBLBD = 20000;</code>
      * @return The mLNKPJDBLBD.
      */
     boolean getMLNKPJDBLBD();
 
     /**
-     * <code>bool BKDPIJGILMM = 1;</code>
+     * <code>bool BKDPIJGILMM = 20001;</code>
      * @return The bKDPIJGILMM.
      */
     boolean getBKDPIJGILMM();
 
     /**
-     * <code>bool MONJLHDADJO = 3;</code>
+     * <code>bool MONJLHDADJO = 20002;</code>
      * @return The mONJLHDADJO.
      */
     boolean getMONJLHDADJO();
@@ -113,10 +113,10 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
       return mIBKOHJMCPD_;
     }
 
-    public static final int MLNKPJDBLBD_FIELD_NUMBER = 5;
+    public static final int MLNKPJDBLBD_FIELD_NUMBER = 20000;
     private boolean mLNKPJDBLBD_ = false;
     /**
-     * <code>bool MLNKPJDBLBD = 5;</code>
+     * <code>bool MLNKPJDBLBD = 20000;</code>
      * @return The mLNKPJDBLBD.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
       return mLNKPJDBLBD_;
     }
 
-    public static final int BKDPIJGILMM_FIELD_NUMBER = 1;
+    public static final int BKDPIJGILMM_FIELD_NUMBER = 20001;
     private boolean bKDPIJGILMM_ = false;
     /**
-     * <code>bool BKDPIJGILMM = 1;</code>
+     * <code>bool BKDPIJGILMM = 20001;</code>
      * @return The bKDPIJGILMM.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
       return bKDPIJGILMM_;
     }
 
-    public static final int MONJLHDADJO_FIELD_NUMBER = 3;
+    public static final int MONJLHDADJO_FIELD_NUMBER = 20002;
     private boolean mONJLHDADJO_ = false;
     /**
-     * <code>bool MONJLHDADJO = 3;</code>
+     * <code>bool MONJLHDADJO = 20002;</code>
      * @return The mONJLHDADJO.
      */
     @java.lang.Override
@@ -171,36 +171,28 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bKDPIJGILMM_ != false) {
-        output.writeBool(1, bKDPIJGILMM_);
-      }
       if (mIBKOHJMCPD_ != 0) {
         output.writeInt32(2, mIBKOHJMCPD_);
-      }
-      if (mONJLHDADJO_ != false) {
-        output.writeBool(3, mONJLHDADJO_);
       }
       if (iKLHCJEKOKF_ != 0) {
         output.writeUInt32(4, iKLHCJEKOKF_);
       }
       if (mLNKPJDBLBD_ != false) {
-        output.writeBool(5, mLNKPJDBLBD_);
+        output.writeBool(20000, mLNKPJDBLBD_);
+      }
+      if (bKDPIJGILMM_ != false) {
+        output.writeBool(20001, bKDPIJGILMM_);
+      }
+      if (mONJLHDADJO_ != false) {
+        output.writeBool(20002, mONJLHDADJO_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bKDPIJGILMM_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, bKDPIJGILMM_);
-      }
       if (mIBKOHJMCPD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, mIBKOHJMCPD_);
-      }
-      if (mONJLHDADJO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, mONJLHDADJO_);
       }
       if (iKLHCJEKOKF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -208,7 +200,15 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (mLNKPJDBLBD_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, mLNKPJDBLBD_);
+          .computeBoolSize(20000, mLNKPJDBLBD_);
+      }
+      if (bKDPIJGILMM_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, bKDPIJGILMM_);
+      }
+      if (mONJLHDADJO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20002, mONJLHDADJO_);
       }
       return size;
     }
@@ -505,31 +505,31 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                bKDPIJGILMM_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
               case 16: {
                 mIBKOHJMCPD_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 16
-              case 24: {
-                mONJLHDADJO_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
               case 32: {
                 iKLHCJEKOKF_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 32
-              case 40: {
+              case 160000: {
                 mLNKPJDBLBD_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 160000
+              case 160008: {
+                bKDPIJGILMM_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160008
+              case 160016: {
+                mONJLHDADJO_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -581,7 +581,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean mLNKPJDBLBD_ ;
       /**
-       * <code>bool MLNKPJDBLBD = 5;</code>
+       * <code>bool MLNKPJDBLBD = 20000;</code>
        * @return The mLNKPJDBLBD.
        */
       @java.lang.Override
@@ -589,7 +589,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
         return mLNKPJDBLBD_;
       }
       /**
-       * <code>bool MLNKPJDBLBD = 5;</code>
+       * <code>bool MLNKPJDBLBD = 20000;</code>
        * @param value The mLNKPJDBLBD to set.
        * @return This builder for chaining.
        */
@@ -601,7 +601,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool MLNKPJDBLBD = 5;</code>
+       * <code>bool MLNKPJDBLBD = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMLNKPJDBLBD() {
@@ -613,7 +613,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean bKDPIJGILMM_ ;
       /**
-       * <code>bool BKDPIJGILMM = 1;</code>
+       * <code>bool BKDPIJGILMM = 20001;</code>
        * @return The bKDPIJGILMM.
        */
       @java.lang.Override
@@ -621,7 +621,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
         return bKDPIJGILMM_;
       }
       /**
-       * <code>bool BKDPIJGILMM = 1;</code>
+       * <code>bool BKDPIJGILMM = 20001;</code>
        * @param value The bKDPIJGILMM to set.
        * @return This builder for chaining.
        */
@@ -633,7 +633,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool BKDPIJGILMM = 1;</code>
+       * <code>bool BKDPIJGILMM = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearBKDPIJGILMM() {
@@ -645,7 +645,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean mONJLHDADJO_ ;
       /**
-       * <code>bool MONJLHDADJO = 3;</code>
+       * <code>bool MONJLHDADJO = 20002;</code>
        * @return The mONJLHDADJO.
        */
       @java.lang.Override
@@ -653,7 +653,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
         return mONJLHDADJO_;
       }
       /**
-       * <code>bool MONJLHDADJO = 3;</code>
+       * <code>bool MONJLHDADJO = 20002;</code>
        * @param value The mONJLHDADJO to set.
        * @return This builder for chaining.
        */
@@ -665,7 +665,7 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool MONJLHDADJO = 3;</code>
+       * <code>bool MONJLHDADJO = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMONJLHDADJO() {
@@ -772,11 +772,11 @@ public final class EBGOFBOCPDIOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021EBGOFBOCPDI.proto\"v\n\013EBGOFBOCPDI\022\023\n\013MI" +
-      "BKOHJMCPD\030\002 \001(\005\022\023\n\013MLNKPJDBLBD\030\005 \001(\010\022\023\n\013" +
-      "BKDPIJGILMM\030\001 \001(\010\022\023\n\013MONJLHDADJO\030\003 \001(\010\022\023" +
-      "\n\013IKLHCJEKOKF\030\004 \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\n\021EBGOFBOCPDI.proto\"|\n\013EBGOFBOCPDI\022\023\n\013MI" +
+      "BKOHJMCPD\030\002 \001(\005\022\025\n\013MLNKPJDBLBD\030\240\234\001 \001(\010\022\025" +
+      "\n\013BKDPIJGILMM\030\241\234\001 \001(\010\022\025\n\013MONJLHDADJO\030\242\234\001" +
+      " \001(\010\022\023\n\013IKLHCJEKOKF\030\004 \001(\rB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

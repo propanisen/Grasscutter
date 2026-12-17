@@ -31,25 +31,25 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 GFIOCBDAHFE = 3;</code>
+     * <code>int32 GFIOCBDAHFE = 20000;</code>
      * @return The gFIOCBDAHFE.
      */
     int getGFIOCBDAHFE();
 
     /**
-     * <code>int32 NCGPNAAHOEP = 2;</code>
+     * <code>int32 NCGPNAAHOEP = 20001;</code>
      * @return The nCGPNAAHOEP.
      */
     int getNCGPNAAHOEP();
 
     /**
-     * <code>bool KHEJLNDOHPI = 1;</code>
+     * <code>bool KHEJLNDOHPI = 20002;</code>
      * @return The kHEJLNDOHPI.
      */
     boolean getKHEJLNDOHPI();
 
     /**
-     * <code>bool HOIOBBJGJCP = 4;</code>
+     * <code>bool HOIOBBJGJCP = 20003;</code>
      * @return The hOIOBBJGJCP.
      */
     boolean getHOIOBBJGJCP();
@@ -96,10 +96,10 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BKNLEJAHPKDOuterClass.BKNLEJAHPKD.class, emu.grasscutter.net.proto.BKNLEJAHPKDOuterClass.BKNLEJAHPKD.Builder.class);
     }
 
-    public static final int GFIOCBDAHFE_FIELD_NUMBER = 3;
+    public static final int GFIOCBDAHFE_FIELD_NUMBER = 20000;
     private int gFIOCBDAHFE_ = 0;
     /**
-     * <code>int32 GFIOCBDAHFE = 3;</code>
+     * <code>int32 GFIOCBDAHFE = 20000;</code>
      * @return The gFIOCBDAHFE.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
       return gFIOCBDAHFE_;
     }
 
-    public static final int NCGPNAAHOEP_FIELD_NUMBER = 2;
+    public static final int NCGPNAAHOEP_FIELD_NUMBER = 20001;
     private int nCGPNAAHOEP_ = 0;
     /**
-     * <code>int32 NCGPNAAHOEP = 2;</code>
+     * <code>int32 NCGPNAAHOEP = 20001;</code>
      * @return The nCGPNAAHOEP.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
       return nCGPNAAHOEP_;
     }
 
-    public static final int KHEJLNDOHPI_FIELD_NUMBER = 1;
+    public static final int KHEJLNDOHPI_FIELD_NUMBER = 20002;
     private boolean kHEJLNDOHPI_ = false;
     /**
-     * <code>bool KHEJLNDOHPI = 1;</code>
+     * <code>bool KHEJLNDOHPI = 20002;</code>
      * @return The kHEJLNDOHPI.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
       return kHEJLNDOHPI_;
     }
 
-    public static final int HOIOBBJGJCP_FIELD_NUMBER = 4;
+    public static final int HOIOBBJGJCP_FIELD_NUMBER = 20003;
     private boolean hOIOBBJGJCP_ = false;
     /**
-     * <code>bool HOIOBBJGJCP = 4;</code>
+     * <code>bool HOIOBBJGJCP = 20003;</code>
      * @return The hOIOBBJGJCP.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (kHEJLNDOHPI_ != false) {
-        output.writeBool(1, kHEJLNDOHPI_);
+      if (gFIOCBDAHFE_ != 0) {
+        output.writeInt32(20000, gFIOCBDAHFE_);
       }
       if (nCGPNAAHOEP_ != 0) {
-        output.writeInt32(2, nCGPNAAHOEP_);
+        output.writeInt32(20001, nCGPNAAHOEP_);
       }
-      if (gFIOCBDAHFE_ != 0) {
-        output.writeInt32(3, gFIOCBDAHFE_);
+      if (kHEJLNDOHPI_ != false) {
+        output.writeBool(20002, kHEJLNDOHPI_);
       }
       if (hOIOBBJGJCP_ != false) {
-        output.writeBool(4, hOIOBBJGJCP_);
+        output.writeBool(20003, hOIOBBJGJCP_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kHEJLNDOHPI_ != false) {
+      if (gFIOCBDAHFE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, kHEJLNDOHPI_);
+          .computeInt32Size(20000, gFIOCBDAHFE_);
       }
       if (nCGPNAAHOEP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, nCGPNAAHOEP_);
+          .computeInt32Size(20001, nCGPNAAHOEP_);
       }
-      if (gFIOCBDAHFE_ != 0) {
+      if (kHEJLNDOHPI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, gFIOCBDAHFE_);
+          .computeBoolSize(20002, kHEJLNDOHPI_);
       }
       if (hOIOBBJGJCP_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, hOIOBBJGJCP_);
+          .computeBoolSize(20003, hOIOBBJGJCP_);
       }
       return size;
     }
@@ -469,26 +469,26 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                kHEJLNDOHPI_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 16: {
-                nCGPNAAHOEP_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 24: {
+              case 160000: {
                 gFIOCBDAHFE_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 32: {
+              } // case 160000
+              case 160008: {
+                nCGPNAAHOEP_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                kHEJLNDOHPI_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
                 hOIOBBJGJCP_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -508,7 +508,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int gFIOCBDAHFE_ ;
       /**
-       * <code>int32 GFIOCBDAHFE = 3;</code>
+       * <code>int32 GFIOCBDAHFE = 20000;</code>
        * @return The gFIOCBDAHFE.
        */
       @java.lang.Override
@@ -516,7 +516,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return gFIOCBDAHFE_;
       }
       /**
-       * <code>int32 GFIOCBDAHFE = 3;</code>
+       * <code>int32 GFIOCBDAHFE = 20000;</code>
        * @param value The gFIOCBDAHFE to set.
        * @return This builder for chaining.
        */
@@ -528,7 +528,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 GFIOCBDAHFE = 3;</code>
+       * <code>int32 GFIOCBDAHFE = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearGFIOCBDAHFE() {
@@ -540,7 +540,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nCGPNAAHOEP_ ;
       /**
-       * <code>int32 NCGPNAAHOEP = 2;</code>
+       * <code>int32 NCGPNAAHOEP = 20001;</code>
        * @return The nCGPNAAHOEP.
        */
       @java.lang.Override
@@ -548,7 +548,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return nCGPNAAHOEP_;
       }
       /**
-       * <code>int32 NCGPNAAHOEP = 2;</code>
+       * <code>int32 NCGPNAAHOEP = 20001;</code>
        * @param value The nCGPNAAHOEP to set.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 NCGPNAAHOEP = 2;</code>
+       * <code>int32 NCGPNAAHOEP = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearNCGPNAAHOEP() {
@@ -572,7 +572,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean kHEJLNDOHPI_ ;
       /**
-       * <code>bool KHEJLNDOHPI = 1;</code>
+       * <code>bool KHEJLNDOHPI = 20002;</code>
        * @return The kHEJLNDOHPI.
        */
       @java.lang.Override
@@ -580,7 +580,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return kHEJLNDOHPI_;
       }
       /**
-       * <code>bool KHEJLNDOHPI = 1;</code>
+       * <code>bool KHEJLNDOHPI = 20002;</code>
        * @param value The kHEJLNDOHPI to set.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool KHEJLNDOHPI = 1;</code>
+       * <code>bool KHEJLNDOHPI = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearKHEJLNDOHPI() {
@@ -604,7 +604,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean hOIOBBJGJCP_ ;
       /**
-       * <code>bool HOIOBBJGJCP = 4;</code>
+       * <code>bool HOIOBBJGJCP = 20003;</code>
        * @return The hOIOBBJGJCP.
        */
       @java.lang.Override
@@ -612,7 +612,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return hOIOBBJGJCP_;
       }
       /**
-       * <code>bool HOIOBBJGJCP = 4;</code>
+       * <code>bool HOIOBBJGJCP = 20003;</code>
        * @param value The hOIOBBJGJCP to set.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool HOIOBBJGJCP = 4;</code>
+       * <code>bool HOIOBBJGJCP = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearHOIOBBJGJCP() {
@@ -699,10 +699,11 @@ public final class BKNLEJAHPKDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BKNLEJAHPKD.proto\"a\n\013BKNLEJAHPKD\022\023\n\013GF" +
-      "IOCBDAHFE\030\003 \001(\005\022\023\n\013NCGPNAAHOEP\030\002 \001(\005\022\023\n\013" +
-      "KHEJLNDOHPI\030\001 \001(\010\022\023\n\013HOIOBBJGJCP\030\004 \001(\010B\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021BKNLEJAHPKD.proto\"i\n\013BKNLEJAHPKD\022\025\n\013GF" +
+      "IOCBDAHFE\030\240\234\001 \001(\005\022\025\n\013NCGPNAAHOEP\030\241\234\001 \001(\005" +
+      "\022\025\n\013KHEJLNDOHPI\030\242\234\001 \001(\010\022\025\n\013HOIOBBJGJCP\030\243" +
+      "\234\001 \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -1,42 +1,21 @@
 package emu.grasscutter.server.packet.send;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import com.google.protobuf.CodedInputStream;
 import emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify;
-import java.util.HashMap;
 import org.junit.jupiter.api.Test;
 
-/** The mailbox kept "receiving mail" because the 7.2 page fields were never sent. */
 class PacketGetAllMailResultNotifyTest {
+    /**
+     * 7.3 GetAllMailResultNotify: retcode is 11 and is_collected 3, the two unnamed uint32s 4 and
+     * 2 are the page fields. Writing 1 onto 11 made the client show "internal server error".
+     */
     @Test
-    void pageFieldsGoOutAsOneAndTheMessageStillParses() throws Exception {
-        var message =
-                GetAllMailResultNotify.newBuilder()
-                        .setTransaction("2-1-0")
-                        .setIsCollected(false)
-                        .build()
-                        .toByteArray();
-
-        byte[] sent = PacketGetAllMailResultNotify.withPageFields(message);
-
-        // The known fields are unchanged.
-        var parsed = GetAllMailResultNotify.parseFrom(sent);
-        assertEquals("2-1-0", parsed.getTransaction());
-
-        // Every candidate number carries the value 1, none of them is a known field.
-        var values = new HashMap<Integer, Long>();
-        var in = CodedInputStream.newInstance(sent);
-        for (int tag; (tag = in.readTag()) != 0; ) {
-            int field = tag >>> 3;
-            if ((tag & 7) == 0) values.put(field, in.readUInt64());
-            else in.skipField(tag);
-        }
-        for (int field : PacketGetAllMailResultNotify.PAGE_FIELD_CANDIDATES) {
-            assertEquals(1L, values.get(field), "field " + field);
-            assertNull(
-                    GetAllMailResultNotify.getDescriptor().findFieldByNumber(field),
-                    "field " + field + " is a known field");
-        }
+    void pageFieldsUseThe73Numbers() {
+        var fields = GetAllMailResultNotify.getDescriptor();
+        assertEquals(4, fields.findFieldByName("total_page_count").getNumber());
+        assertEquals(2, fields.findFieldByName("page_index").getNumber());
+        assertEquals(11, fields.findFieldByName("retcode").getNumber());
+        assertEquals(3, fields.findFieldByName("is_collected").getNumber());
     }
 }

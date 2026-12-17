@@ -3,7 +3,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 
 message GetReliquaryPurchaseRsp {
-  uint32 schedule_id = 4;
-  uint32 config_id = 5;
-  int32 retcode = 11;
+  uint32 schedule_id = 12;
+  uint32 config_id = 14;
+  int32 retcode = 6;
 }

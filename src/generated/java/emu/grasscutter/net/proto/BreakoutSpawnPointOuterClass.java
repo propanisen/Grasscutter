@@ -108,13 +108,13 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
     int getBrickSuiteId();
 
     /**
-     * <code>uint32 MBBPLHFNMPF = 5;</code>
+     * <code>uint32 MBBPLHFNMPF = 20000;</code>
      * @return The mBBPLHFNMPF.
      */
     int getMBBPLHFNMPF();
 
     /**
-     * <code>uint32 DCFANKBDLIP = 4;</code>
+     * <code>uint32 DCFANKBDLIP = 20001;</code>
      * @return The dCFANKBDLIP.
      */
     int getDCFANKBDLIP();
@@ -298,10 +298,10 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
       return brickSuiteId_;
     }
 
-    public static final int MBBPLHFNMPF_FIELD_NUMBER = 5;
+    public static final int MBBPLHFNMPF_FIELD_NUMBER = 20000;
     private int mBBPLHFNMPF_ = 0;
     /**
-     * <code>uint32 MBBPLHFNMPF = 5;</code>
+     * <code>uint32 MBBPLHFNMPF = 20000;</code>
      * @return The mBBPLHFNMPF.
      */
     @java.lang.Override
@@ -309,10 +309,10 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
       return mBBPLHFNMPF_;
     }
 
-    public static final int DCFANKBDLIP_FIELD_NUMBER = 4;
+    public static final int DCFANKBDLIP_FIELD_NUMBER = 20001;
     private int dCFANKBDLIP_ = 0;
     /**
-     * <code>uint32 DCFANKBDLIP = 4;</code>
+     * <code>uint32 DCFANKBDLIP = 20001;</code>
      * @return The dCFANKBDLIP.
      */
     @java.lang.Override
@@ -344,12 +344,6 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
       for (int i = 0; i < spawnedBrickList_.size(); i++) {
         output.writeMessage(3, spawnedBrickList_.get(i));
       }
-      if (dCFANKBDLIP_ != 0) {
-        output.writeUInt32(4, dCFANKBDLIP_);
-      }
-      if (mBBPLHFNMPF_ != 0) {
-        output.writeUInt32(5, mBBPLHFNMPF_);
-      }
       for (int i = 0; i < dLDMILGJGGE_.size(); i++) {
         output.writeMessage(6, dLDMILGJGGE_.get(i));
       }
@@ -359,6 +353,12 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
       }
       for (int i = 0; i < intParamList_.size(); i++) {
         output.writeInt32NoTag(intParamList_.getInt(i));
+      }
+      if (mBBPLHFNMPF_ != 0) {
+        output.writeUInt32(20000, mBBPLHFNMPF_);
+      }
+      if (dCFANKBDLIP_ != 0) {
+        output.writeUInt32(20001, dCFANKBDLIP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -381,14 +381,6 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
             }
             size += 1 * count;
           }
-      if (dCFANKBDLIP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, dCFANKBDLIP_);
-      }
-      if (mBBPLHFNMPF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, mBBPLHFNMPF_);
-      }
 
           {
             final int count = dLDMILGJGGE_.size();
@@ -411,6 +403,14 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
               .computeInt32SizeNoTag(dataSize);
         }
         intParamListMemoizedSerializedSize = dataSize;
+      }
+      if (mBBPLHFNMPF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, mBBPLHFNMPF_);
+      }
+      if (dCFANKBDLIP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, dCFANKBDLIP_);
       }
       return size;
     }
@@ -838,16 +838,6 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
                 }
                 break;
               } // case 26
-              case 32: {
-                dCFANKBDLIP_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 32
-              case 40: {
-                mBBPLHFNMPF_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 40
               case 50: {
                 emu.grasscutter.net.proto.Vector2Int._Vector2Int m =
                     input.readMessage(
@@ -877,6 +867,16 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
                 input.popLimit(limit);
                 break;
               } // case 58
+              case 160000: {
+                mBBPLHFNMPF_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160000
+              case 160008: {
+                dCFANKBDLIP_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1512,7 +1512,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
 
       private int mBBPLHFNMPF_ ;
       /**
-       * <code>uint32 MBBPLHFNMPF = 5;</code>
+       * <code>uint32 MBBPLHFNMPF = 20000;</code>
        * @return The mBBPLHFNMPF.
        */
       @java.lang.Override
@@ -1520,7 +1520,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
         return mBBPLHFNMPF_;
       }
       /**
-       * <code>uint32 MBBPLHFNMPF = 5;</code>
+       * <code>uint32 MBBPLHFNMPF = 20000;</code>
        * @param value The mBBPLHFNMPF to set.
        * @return This builder for chaining.
        */
@@ -1532,7 +1532,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 MBBPLHFNMPF = 5;</code>
+       * <code>uint32 MBBPLHFNMPF = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMBBPLHFNMPF() {
@@ -1544,7 +1544,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
 
       private int dCFANKBDLIP_ ;
       /**
-       * <code>uint32 DCFANKBDLIP = 4;</code>
+       * <code>uint32 DCFANKBDLIP = 20001;</code>
        * @return The dCFANKBDLIP.
        */
       @java.lang.Override
@@ -1552,7 +1552,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
         return dCFANKBDLIP_;
       }
       /**
-       * <code>uint32 DCFANKBDLIP = 4;</code>
+       * <code>uint32 DCFANKBDLIP = 20001;</code>
        * @param value The dCFANKBDLIP to set.
        * @return This builder for chaining.
        */
@@ -1564,7 +1564,7 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 DCFANKBDLIP = 4;</code>
+       * <code>uint32 DCFANKBDLIP = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDCFANKBDLIP() {
@@ -1640,14 +1640,14 @@ public final class BreakoutSpawnPointOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030BreakoutSpawnPoint.proto\032\034BreakoutPhys" +
-      "icalObject.proto\032\021_Vector2Int.proto\"\322\001\n\022" +
+      "icalObject.proto\032\021_Vector2Int.proto\"\326\001\n\022" +
       "BreakoutSpawnPoint\0223\n\022spawned_brick_list" +
       "\030\003 \003(\0132\027.BreakoutPhysicalObject\022!\n\013DLDMI" +
       "LGJGGE\030\006 \003(\0132\014._Vector2Int\022\026\n\016int_param_" +
       "list\030\007 \003(\005\022\n\n\002id\030\001 \001(\r\022\026\n\016brick_suite_id" +
-      "\030\002 \001(\r\022\023\n\013MBBPLHFNMPF\030\005 \001(\r\022\023\n\013DCFANKBDL" +
-      "IP\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\030\002 \001(\r\022\025\n\013MBBPLHFNMPF\030\240\234\001 \001(\r\022\025\n\013DCFANKB" +
+      "DLIP\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,32 +31,32 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._LanV6CardDetail card = 6;</code>
+     * <code>._LanV6CardDetail card = 13;</code>
      * @return Whether the card field is set.
      */
     boolean hasCard();
     /**
-     * <code>._LanV6CardDetail card = 6;</code>
+     * <code>._LanV6CardDetail card = 13;</code>
      * @return The card.
      */
     emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail getCard();
     /**
-     * <code>._LanV6CardDetail card = 6;</code>
+     * <code>._LanV6CardDetail card = 13;</code>
      */
     emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder getCardOrBuilder();
 
     /**
-     * <code>._LanV6LanternGiftSource source = 9;</code>
+     * <code>._LanV6LanternGiftSource source = 7;</code>
      * @return Whether the source field is set.
      */
     boolean hasSource();
     /**
-     * <code>._LanV6LanternGiftSource source = 9;</code>
+     * <code>._LanV6LanternGiftSource source = 7;</code>
      * @return The source.
      */
     emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource getSource();
     /**
-     * <code>._LanV6LanternGiftSource source = 9;</code>
+     * <code>._LanV6LanternGiftSource source = 7;</code>
      */
     emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSourceOrBuilder getSourceOrBuilder();
   }
@@ -103,10 +103,10 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
-    public static final int CARD_FIELD_NUMBER = 6;
+    public static final int CARD_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail card_;
     /**
-     * <code>._LanV6CardDetail card = 6;</code>
+     * <code>._LanV6CardDetail card = 13;</code>
      * @return Whether the card field is set.
      */
     @java.lang.Override
@@ -114,7 +114,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._LanV6CardDetail card = 6;</code>
+     * <code>._LanV6CardDetail card = 13;</code>
      * @return The card.
      */
     @java.lang.Override
@@ -122,17 +122,17 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       return card_ == null ? emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.getDefaultInstance() : card_;
     }
     /**
-     * <code>._LanV6CardDetail card = 6;</code>
+     * <code>._LanV6CardDetail card = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder getCardOrBuilder() {
       return card_ == null ? emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.getDefaultInstance() : card_;
     }
 
-    public static final int SOURCE_FIELD_NUMBER = 9;
+    public static final int SOURCE_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource source_;
     /**
-     * <code>._LanV6LanternGiftSource source = 9;</code>
+     * <code>._LanV6LanternGiftSource source = 7;</code>
      * @return Whether the source field is set.
      */
     @java.lang.Override
@@ -140,7 +140,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._LanV6LanternGiftSource source = 9;</code>
+     * <code>._LanV6LanternGiftSource source = 7;</code>
      * @return The source.
      */
     @java.lang.Override
@@ -148,7 +148,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       return source_ == null ? emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource.getDefaultInstance() : source_;
     }
     /**
-     * <code>._LanV6LanternGiftSource source = 9;</code>
+     * <code>._LanV6LanternGiftSource source = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSourceOrBuilder getSourceOrBuilder() {
@@ -169,23 +169,23 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getCard());
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(9, getSource());
+        output.writeMessage(7, getSource());
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(13, getCard());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getCard());
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getSource());
+          .computeMessageSize(7, getSource());
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getCard());
       }
       return size;
     }
@@ -479,20 +479,20 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 50: {
-                input.readMessage(
-                    internalGetCardFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 50
-              case 74: {
+              case 58: {
                 input.readMessage(
                     internalGetSourceFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 74
+              } // case 58
+              case 106: {
+                input.readMessage(
+                    internalGetCardFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,14 +514,14 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder> cardBuilder_;
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        * @return Whether the card field is set.
        */
       public boolean hasCard() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        * @return The card.
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail getCard() {
@@ -532,7 +532,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        */
       public Builder setCard(emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail value) {
         if (cardBuilder_ == null) {
@@ -546,7 +546,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        */
       public Builder setCard(
           emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder builderForValue) {
@@ -560,7 +560,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        */
       public Builder mergeCard(emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail value) {
         if (cardBuilder_ == null) {
@@ -581,7 +581,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        */
       public Builder clearCard() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -594,7 +594,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder getCardBuilder() {
         bitField0_ |= 0x00000001;
@@ -602,7 +602,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return internalGetCardFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        */
       public emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder getCardOrBuilder() {
         if (cardBuilder_ != null) {
@@ -613,7 +613,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._LanV6CardDetail card = 6;</code>
+       * <code>._LanV6CardDetail card = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetail.Builder, emu.grasscutter.net.proto.LanV6CardDetail._LanV6CardDetailOrBuilder> 
@@ -633,14 +633,14 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource, emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource.Builder, emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSourceOrBuilder> sourceBuilder_;
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        * @return Whether the source field is set.
        */
       public boolean hasSource() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        * @return The source.
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource getSource() {
@@ -651,7 +651,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        */
       public Builder setSource(emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource value) {
         if (sourceBuilder_ == null) {
@@ -665,7 +665,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        */
       public Builder setSource(
           emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource.Builder builderForValue) {
@@ -679,7 +679,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        */
       public Builder mergeSource(emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource value) {
         if (sourceBuilder_ == null) {
@@ -700,7 +700,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        */
       public Builder clearSource() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -713,7 +713,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource.Builder getSourceBuilder() {
         bitField0_ |= 0x00000002;
@@ -721,7 +721,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         return internalGetSourceFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        */
       public emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSourceOrBuilder getSourceOrBuilder() {
         if (sourceBuilder_ != null) {
@@ -732,7 +732,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._LanV6LanternGiftSource source = 9;</code>
+       * <code>._LanV6LanternGiftSource source = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource, emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSource.Builder, emu.grasscutter.net.proto.LanV6LanternGiftSource._LanV6LanternGiftSourceOrBuilder> 
@@ -816,7 +816,7 @@ public final class LanV6LanternGiftDetail extends com.google.protobuf.GeneratedF
       "\n\035_LanV6LanternGiftDetail.proto\032\026_LanV6C" +
       "ardDetail.proto\032\035_LanV6LanternGiftSource" +
       ".proto\"d\n\027_LanV6LanternGiftDetail\022\037\n\004car" +
-      "d\030\006 \001(\0132\021._LanV6CardDetail\022(\n\006source\030\t \001" +
+      "d\030\r \001(\0132\021._LanV6CardDetail\022(\n\006source\030\007 \001" +
       "(\0132\030._LanV6LanternGiftSourceB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };

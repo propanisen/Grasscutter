@@ -31,7 +31,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 EJCBIDMALLD = 1;</code>
+     * <code>int32 EJCBIDMALLD = 2;</code>
      * @return The eJCBIDMALLD.
      */
     int getEJCBIDMALLD();
@@ -78,10 +78,10 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.class, emu.grasscutter.net.proto.AvatarDisturberCompOuterClass.AvatarDisturberComp.Builder.class);
     }
 
-    public static final int EJCBIDMALLD_FIELD_NUMBER = 1;
+    public static final int EJCBIDMALLD_FIELD_NUMBER = 2;
     private int eJCBIDMALLD_ = 0;
     /**
-     * <code>int32 EJCBIDMALLD = 1;</code>
+     * <code>int32 EJCBIDMALLD = 2;</code>
      * @return The eJCBIDMALLD.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (eJCBIDMALLD_ != 0) {
-        output.writeInt32(1, eJCBIDMALLD_);
+        output.writeInt32(2, eJCBIDMALLD_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (eJCBIDMALLD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, eJCBIDMALLD_);
+          .computeInt32Size(2, eJCBIDMALLD_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 16: {
                 eJCBIDMALLD_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
 
       private int eJCBIDMALLD_ ;
       /**
-       * <code>int32 EJCBIDMALLD = 1;</code>
+       * <code>int32 EJCBIDMALLD = 2;</code>
        * @return The eJCBIDMALLD.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
         return eJCBIDMALLD_;
       }
       /**
-       * <code>int32 EJCBIDMALLD = 1;</code>
+       * <code>int32 EJCBIDMALLD = 2;</code>
        * @param value The eJCBIDMALLD to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>int32 EJCBIDMALLD = 1;</code>
+       * <code>int32 EJCBIDMALLD = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearEJCBIDMALLD() {
@@ -482,7 +482,7 @@ public final class AvatarDisturberCompOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031AvatarDisturberComp.proto\"*\n\023AvatarDis" +
-      "turberComp\022\023\n\013EJCBIDMALLD\030\001 \001(\005B\033\n\031emu.g" +
+      "turberComp\022\023\n\013EJCBIDMALLD\030\002 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

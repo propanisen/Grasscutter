@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _AvatarExtraLevelUpgradeRsp {
-  uint64 avatar_guid = 1;
-  uint32 old_level = 8;
-  int32 retcode = 2;
-  uint32 cur_level = 13;
+  uint64 avatar_guid = 12;
+  uint32 old_level = 13;
+  int32 retcode = 7;
+  uint32 cur_level = 14;
 }

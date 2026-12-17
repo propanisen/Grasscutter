@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message FMDFIKLPPGO {
-  repeated uint32 LBFEIKNJNPM = 10;
+  repeated uint32 LBFEIKNJNPM = 20000;
 }

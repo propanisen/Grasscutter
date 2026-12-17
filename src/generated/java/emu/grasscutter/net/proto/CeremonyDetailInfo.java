@@ -46,17 +46,17 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
     emu.grasscutter.net.proto.EJIGDIIFDBIOuterClass.EJIGDIIFDBIOrBuilder getMFNFNCFKEHOOrBuilder();
 
     /**
-     * <code>.MHENKMCEHHJ battle_info = 12;</code>
+     * <code>.MHENKMCEHHJ battle_info = 7;</code>
      * @return Whether the battleInfo field is set.
      */
     boolean hasBattleInfo();
     /**
-     * <code>.MHENKMCEHHJ battle_info = 12;</code>
+     * <code>.MHENKMCEHHJ battle_info = 7;</code>
      * @return The battleInfo.
      */
     emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ getBattleInfo();
     /**
-     * <code>.MHENKMCEHHJ battle_info = 12;</code>
+     * <code>.MHENKMCEHHJ battle_info = 7;</code>
      */
     emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJOrBuilder getBattleInfoOrBuilder();
 
@@ -144,10 +144,10 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
       return mFNFNCFKEHO_ == null ? emu.grasscutter.net.proto.EJIGDIIFDBIOuterClass.EJIGDIIFDBI.getDefaultInstance() : mFNFNCFKEHO_;
     }
 
-    public static final int BATTLE_INFO_FIELD_NUMBER = 12;
+    public static final int BATTLE_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ battleInfo_;
     /**
-     * <code>.MHENKMCEHHJ battle_info = 12;</code>
+     * <code>.MHENKMCEHHJ battle_info = 7;</code>
      * @return Whether the battleInfo field is set.
      */
     @java.lang.Override
@@ -155,7 +155,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.MHENKMCEHHJ battle_info = 12;</code>
+     * <code>.MHENKMCEHHJ battle_info = 7;</code>
      * @return The battleInfo.
      */
     @java.lang.Override
@@ -163,7 +163,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
       return battleInfo_ == null ? emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ.getDefaultInstance() : battleInfo_;
     }
     /**
-     * <code>.MHENKMCEHHJ battle_info = 12;</code>
+     * <code>.MHENKMCEHHJ battle_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJOrBuilder getBattleInfoOrBuilder() {
@@ -211,7 +211,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(12, getBattleInfo());
+        output.writeMessage(7, getBattleInfo());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getMFNFNCFKEHO());
@@ -225,7 +225,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
       int size = 0;
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getBattleInfo());
+          .computeMessageSize(7, getBattleInfo());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -551,13 +551,13 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 98: {
+              case 58: {
                 input.readMessage(
                     internalGetBattleInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 98
+              } // case 58
               case 160002: {
                 input.readMessage(
                     internalGetMFNFNCFKEHOFieldBuilder().getBuilder(),
@@ -712,14 +712,14 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ, emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ.Builder, emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJOrBuilder> battleInfoBuilder_;
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        * @return Whether the battleInfo field is set.
        */
       public boolean hasBattleInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        * @return The battleInfo.
        */
       public emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ getBattleInfo() {
@@ -730,7 +730,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        */
       public Builder setBattleInfo(emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ value) {
         if (battleInfoBuilder_ == null) {
@@ -744,7 +744,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        */
       public Builder setBattleInfo(
           emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ.Builder builderForValue) {
@@ -758,7 +758,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        */
       public Builder mergeBattleInfo(emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ value) {
         if (battleInfoBuilder_ == null) {
@@ -779,7 +779,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        */
       public Builder clearBattleInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -792,7 +792,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        */
       public emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ.Builder getBattleInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -800,7 +800,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
         return internalGetBattleInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        */
       public emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJOrBuilder getBattleInfoOrBuilder() {
         if (battleInfoBuilder_ != null) {
@@ -811,7 +811,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.MHENKMCEHHJ battle_info = 12;</code>
+       * <code>.MHENKMCEHHJ battle_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ, emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ.Builder, emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJOrBuilder> 
@@ -1015,7 +1015,7 @@ public final class CeremonyDetailInfo extends com.google.protobuf.GeneratedFile 
       ".proto\032\021MHENKMCEHHJ.proto\032\021PDKKLGIEJCN.p" +
       "roto\"\202\001\n\023_CeremonyDetailInfo\022#\n\013MFNFNCFK" +
       "EHO\030\240\234\001 \001(\0132\014.EJIGDIIFDBI\022!\n\013battle_info" +
-      "\030\014 \001(\0132\014.MHENKMCEHHJ\022#\n\013PMPNJDABMKM\030\241\234\001 " +
+      "\030\007 \001(\0132\014.MHENKMCEHHJ\022#\n\013PMPNJDABMKM\030\241\234\001 " +
       "\001(\0132\014.PDKKLGIEJCNB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };

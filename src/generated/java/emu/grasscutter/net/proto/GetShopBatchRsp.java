@@ -31,25 +31,25 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShopOuterClass.Shop> 
         getShopListList();
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     emu.grasscutter.net.proto.ShopOuterClass.Shop getShopList(int index);
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     int getShopListCount();
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder> 
         getShopListOrBuilderList();
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder getShopListOrBuilder(
         int index);
@@ -103,18 +103,18 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.GetShopBatchRsp._GetShopBatchRsp.class, emu.grasscutter.net.proto.GetShopBatchRsp._GetShopBatchRsp.Builder.class);
     }
 
-    public static final int _SHOP_LIST_FIELD_NUMBER = 10;
+    public static final int _SHOP_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShopOuterClass.Shop> ShopList_;
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShopOuterClass.Shop> getShopListList() {
       return ShopList_;
     }
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder> 
@@ -122,21 +122,21 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
       return ShopList_;
     }
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     @java.lang.Override
     public int getShopListCount() {
       return ShopList_.size();
     }
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopOuterClass.Shop getShopList(int index) {
       return ShopList_.get(index);
     }
     /**
-     * <code>repeated .Shop _shop_list = 10;</code>
+     * <code>repeated .Shop _shop_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder getShopListOrBuilder(
@@ -173,7 +173,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         output.writeInt32(2, retcode_);
       }
       for (int i = 0; i < ShopList_.size(); i++) {
-        output.writeMessage(10, ShopList_.get(i));
+        output.writeMessage(5, ShopList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -497,7 +497,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 82: {
+              case 42: {
                 emu.grasscutter.net.proto.ShopOuterClass.Shop m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShopOuterClass.Shop.parser(),
@@ -509,7 +509,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
                   ShopListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ShopOuterClass.Shop, emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder, emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder> ShopListBuilder_;
 
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopOuterClass.Shop> getShopListList() {
         if (ShopListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public int getShopListCount() {
         if (ShopListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopOuterClass.Shop getShopList(int index) {
         if (ShopListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder setShopList(
           int index, emu.grasscutter.net.proto.ShopOuterClass.Shop value) {
@@ -585,7 +585,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder setShopList(
           int index, emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder addShopList(emu.grasscutter.net.proto.ShopOuterClass.Shop value) {
         if (ShopListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder addShopList(
           int index, emu.grasscutter.net.proto.ShopOuterClass.Shop value) {
@@ -628,7 +628,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder addShopList(
           emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder addShopList(
           int index, emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder addAllShopList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopOuterClass.Shop> values) {
@@ -671,7 +671,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder clearShopList() {
         if (ShopListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public Builder removeShopList(int index) {
         if (ShopListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder getShopListBuilder(
           int index) {
         return internalGetShopListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder getShopListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder> 
            getShopListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder addShopListBuilder() {
         return internalGetShopListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShopOuterClass.Shop.getDefaultInstance());
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder addShopListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ShopOuterClass.Shop.getDefaultInstance());
       }
       /**
-       * <code>repeated .Shop _shop_list = 10;</code>
+       * <code>repeated .Shop _shop_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder> 
            getShopListBuilderList() {
@@ -859,7 +859,7 @@ public final class GetShopBatchRsp extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_GetShopBatchRsp.proto\032\nShop.proto\">\n\020" +
-      "_GetShopBatchRsp\022\031\n\n_shop_list\030\n \003(\0132\005.S" +
+      "_GetShopBatchRsp\022\031\n\n_shop_list\030\005 \003(\0132\005.S" +
       "hop\022\017\n\007retcode\030\002 \001(\005B\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };

@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "BHJLAGLDHCO.proto";
 
 message MLLGCECGGME {
-  repeated BHJLAGLDHCO IOEDAJLIHPC = 3;
-  bool is_open = 14;
-  uint32 KHJHFLNMNPC = 5;
+  repeated BHJLAGLDHCO IOEDAJLIHPC = 6;
+  bool is_open = 4;
+  uint32 KHJHFLNMNPC = 8;
 }

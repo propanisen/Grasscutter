@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message IMPFHAGJHCE {
-  uint32 BMNOGGNIIFO = 2;
-  uint32 MPKGOMIOBOL = 1;
-  uint32 AGBBCDCFJIP = 3;
+  uint32 BMNOGGNIIFO = 20000;
+  uint32 MPKGOMIOBOL = 20001;
+  uint32 AGBBCDCFJIP = 20002;
 }

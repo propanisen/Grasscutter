@@ -31,24 +31,24 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EDDKANMEDNL source = 1;</code>
+     * <code>.EDDKANMEDNL source = 5;</code>
      * @return The enum numeric value on the wire for source.
      */
     int getSourceValue();
     /**
-     * <code>.EDDKANMEDNL source = 1;</code>
+     * <code>.EDDKANMEDNL source = 5;</code>
      * @return The source.
      */
     emu.grasscutter.net.proto.EDDKANMEDNLOuterClass.EDDKANMEDNL getSource();
 
     /**
-     * <code>uint32 avatar_id = 8;</code>
+     * <code>uint32 avatar_id = 11;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 NOMMHKJEGDK = 13;</code>
+     * <code>uint32 NOMMHKJEGDK = 6;</code>
      * @return The nOMMHKJEGDK.
      */
     int getNOMMHKJEGDK();
@@ -96,17 +96,17 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IHNALHEKDIDOuterClass.IHNALHEKDID.class, emu.grasscutter.net.proto.IHNALHEKDIDOuterClass.IHNALHEKDID.Builder.class);
     }
 
-    public static final int SOURCE_FIELD_NUMBER = 1;
+    public static final int SOURCE_FIELD_NUMBER = 5;
     private int source_ = 0;
     /**
-     * <code>.EDDKANMEDNL source = 1;</code>
+     * <code>.EDDKANMEDNL source = 5;</code>
      * @return The enum numeric value on the wire for source.
      */
     @java.lang.Override public int getSourceValue() {
       return source_;
     }
     /**
-     * <code>.EDDKANMEDNL source = 1;</code>
+     * <code>.EDDKANMEDNL source = 5;</code>
      * @return The source.
      */
     @java.lang.Override public emu.grasscutter.net.proto.EDDKANMEDNLOuterClass.EDDKANMEDNL getSource() {
@@ -114,10 +114,10 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
       return result == null ? emu.grasscutter.net.proto.EDDKANMEDNLOuterClass.EDDKANMEDNL.UNRECOGNIZED : result;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 8;
+    public static final int AVATAR_ID_FIELD_NUMBER = 11;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 8;</code>
+     * <code>uint32 avatar_id = 11;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -125,10 +125,10 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
       return avatarId_;
     }
 
-    public static final int NOMMHKJEGDK_FIELD_NUMBER = 13;
+    public static final int NOMMHKJEGDK_FIELD_NUMBER = 6;
     private int nOMMHKJEGDK_ = 0;
     /**
-     * <code>uint32 NOMMHKJEGDK = 13;</code>
+     * <code>uint32 NOMMHKJEGDK = 6;</code>
      * @return The nOMMHKJEGDK.
      */
     @java.lang.Override
@@ -151,13 +151,13 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (source_ != emu.grasscutter.net.proto.EDDKANMEDNLOuterClass.EDDKANMEDNL.EDDKANMEDNL_NONE.getNumber()) {
-        output.writeEnum(1, source_);
-      }
-      if (avatarId_ != 0) {
-        output.writeUInt32(8, avatarId_);
+        output.writeEnum(5, source_);
       }
       if (nOMMHKJEGDK_ != 0) {
-        output.writeUInt32(13, nOMMHKJEGDK_);
+        output.writeUInt32(6, nOMMHKJEGDK_);
+      }
+      if (avatarId_ != 0) {
+        output.writeUInt32(11, avatarId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -165,15 +165,15 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (source_ != emu.grasscutter.net.proto.EDDKANMEDNLOuterClass.EDDKANMEDNL.EDDKANMEDNL_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, source_);
-      }
-      if (avatarId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, avatarId_);
+          .computeEnumSize(5, source_);
       }
       if (nOMMHKJEGDK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, nOMMHKJEGDK_);
+          .computeUInt32Size(6, nOMMHKJEGDK_);
+      }
+      if (avatarId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, avatarId_);
       }
       return size;
     }
@@ -444,21 +444,21 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 40: {
                 source_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 64: {
-                avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 104: {
+              } // case 40
+              case 48: {
                 nOMMHKJEGDK_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 48
+              case 88: {
+                avatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -478,14 +478,14 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int source_ = 0;
       /**
-       * <code>.EDDKANMEDNL source = 1;</code>
+       * <code>.EDDKANMEDNL source = 5;</code>
        * @return The enum numeric value on the wire for source.
        */
       @java.lang.Override public int getSourceValue() {
         return source_;
       }
       /**
-       * <code>.EDDKANMEDNL source = 1;</code>
+       * <code>.EDDKANMEDNL source = 5;</code>
        * @param value The enum numeric value on the wire for source to set.
        * @return This builder for chaining.
        */
@@ -496,7 +496,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EDDKANMEDNL source = 1;</code>
+       * <code>.EDDKANMEDNL source = 5;</code>
        * @return The source.
        */
       @java.lang.Override
@@ -505,7 +505,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.EDDKANMEDNLOuterClass.EDDKANMEDNL.UNRECOGNIZED : result;
       }
       /**
-       * <code>.EDDKANMEDNL source = 1;</code>
+       * <code>.EDDKANMEDNL source = 5;</code>
        * @param value The source to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -518,7 +518,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.EDDKANMEDNL source = 1;</code>
+       * <code>.EDDKANMEDNL source = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearSource() {
@@ -530,7 +530,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 8;</code>
+       * <code>uint32 avatar_id = 11;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 8;</code>
+       * <code>uint32 avatar_id = 11;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 8;</code>
+       * <code>uint32 avatar_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -562,7 +562,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int nOMMHKJEGDK_ ;
       /**
-       * <code>uint32 NOMMHKJEGDK = 13;</code>
+       * <code>uint32 NOMMHKJEGDK = 6;</code>
        * @return The nOMMHKJEGDK.
        */
       @java.lang.Override
@@ -570,7 +570,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
         return nOMMHKJEGDK_;
       }
       /**
-       * <code>uint32 NOMMHKJEGDK = 13;</code>
+       * <code>uint32 NOMMHKJEGDK = 6;</code>
        * @param value The nOMMHKJEGDK to set.
        * @return This builder for chaining.
        */
@@ -582,7 +582,7 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 NOMMHKJEGDK = 13;</code>
+       * <code>uint32 NOMMHKJEGDK = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearNOMMHKJEGDK() {
@@ -658,8 +658,8 @@ public final class IHNALHEKDIDOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021IHNALHEKDID.proto\032\021EDDKANMEDNL.proto\"S" +
-      "\n\013IHNALHEKDID\022\034\n\006source\030\001 \001(\0162\014.EDDKANME" +
-      "DNL\022\021\n\tavatar_id\030\010 \001(\r\022\023\n\013NOMMHKJEGDK\030\r " +
+      "\n\013IHNALHEKDID\022\034\n\006source\030\005 \001(\0162\014.EDDKANME" +
+      "DNL\022\021\n\tavatar_id\030\013 \001(\r\022\023\n\013NOMMHKJEGDK\030\006 " +
       "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

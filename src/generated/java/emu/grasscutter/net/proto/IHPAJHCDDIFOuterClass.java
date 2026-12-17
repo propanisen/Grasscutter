@@ -31,36 +31,36 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 data_list = 4;</code>
+     * <code>repeated uint32 data_list = 20000;</code>
      * @return A list containing the dataList.
      */
     java.util.List<java.lang.Integer> getDataListList();
     /**
-     * <code>repeated uint32 data_list = 4;</code>
+     * <code>repeated uint32 data_list = 20000;</code>
      * @return The count of dataList.
      */
     int getDataListCount();
     /**
-     * <code>repeated uint32 data_list = 4;</code>
+     * <code>repeated uint32 data_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The dataList at the given index.
      */
     int getDataList(int index);
 
     /**
-     * <code>int32 GBFLALGBMFD = 2;</code>
+     * <code>int32 GBFLALGBMFD = 20001;</code>
      * @return The gBFLALGBMFD.
      */
     int getGBFLALGBMFD();
 
     /**
-     * <code>uint32 KPLIBHECJBL = 3;</code>
+     * <code>uint32 KPLIBHECJBL = 20002;</code>
      * @return The kPLIBHECJBL.
      */
     int getKPLIBHECJBL();
 
     /**
-     * <code>int32 IJFIIPKODAF = 1;</code>
+     * <code>int32 IJFIIPKODAF = 20003;</code>
      * @return The iJFIIPKODAF.
      */
     int getIJFIIPKODAF();
@@ -108,12 +108,12 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.class, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder.class);
     }
 
-    public static final int DATA_LIST_FIELD_NUMBER = 4;
+    public static final int DATA_LIST_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList dataList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 data_list = 4;</code>
+     * <code>repeated uint32 data_list = 20000;</code>
      * @return A list containing the dataList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
       return dataList_;
     }
     /**
-     * <code>repeated uint32 data_list = 4;</code>
+     * <code>repeated uint32 data_list = 20000;</code>
      * @return The count of dataList.
      */
     public int getDataListCount() {
       return dataList_.size();
     }
     /**
-     * <code>repeated uint32 data_list = 4;</code>
+     * <code>repeated uint32 data_list = 20000;</code>
      * @param index The index of the element to return.
      * @return The dataList at the given index.
      */
@@ -138,10 +138,10 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int dataListMemoizedSerializedSize = -1;
 
-    public static final int GBFLALGBMFD_FIELD_NUMBER = 2;
+    public static final int GBFLALGBMFD_FIELD_NUMBER = 20001;
     private int gBFLALGBMFD_ = 0;
     /**
-     * <code>int32 GBFLALGBMFD = 2;</code>
+     * <code>int32 GBFLALGBMFD = 20001;</code>
      * @return The gBFLALGBMFD.
      */
     @java.lang.Override
@@ -149,10 +149,10 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
       return gBFLALGBMFD_;
     }
 
-    public static final int KPLIBHECJBL_FIELD_NUMBER = 3;
+    public static final int KPLIBHECJBL_FIELD_NUMBER = 20002;
     private int kPLIBHECJBL_ = 0;
     /**
-     * <code>uint32 KPLIBHECJBL = 3;</code>
+     * <code>uint32 KPLIBHECJBL = 20002;</code>
      * @return The kPLIBHECJBL.
      */
     @java.lang.Override
@@ -160,10 +160,10 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
       return kPLIBHECJBL_;
     }
 
-    public static final int IJFIIPKODAF_FIELD_NUMBER = 1;
+    public static final int IJFIIPKODAF_FIELD_NUMBER = 20003;
     private int iJFIIPKODAF_ = 0;
     /**
-     * <code>int32 IJFIIPKODAF = 1;</code>
+     * <code>int32 IJFIIPKODAF = 20003;</code>
      * @return The iJFIIPKODAF.
      */
     @java.lang.Override
@@ -186,38 +186,26 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (iJFIIPKODAF_ != 0) {
-        output.writeInt32(1, iJFIIPKODAF_);
-      }
-      if (gBFLALGBMFD_ != 0) {
-        output.writeInt32(2, gBFLALGBMFD_);
-      }
-      if (kPLIBHECJBL_ != 0) {
-        output.writeUInt32(3, kPLIBHECJBL_);
-      }
       if (getDataListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(dataListMemoizedSerializedSize);
       }
       for (int i = 0; i < dataList_.size(); i++) {
         output.writeUInt32NoTag(dataList_.getInt(i));
       }
+      if (gBFLALGBMFD_ != 0) {
+        output.writeInt32(20001, gBFLALGBMFD_);
+      }
+      if (kPLIBHECJBL_ != 0) {
+        output.writeUInt32(20002, kPLIBHECJBL_);
+      }
+      if (iJFIIPKODAF_ != 0) {
+        output.writeInt32(20003, iJFIIPKODAF_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iJFIIPKODAF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, iJFIIPKODAF_);
-      }
-      if (gBFLALGBMFD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, gBFLALGBMFD_);
-      }
-      if (kPLIBHECJBL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, kPLIBHECJBL_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < dataList_.size(); i++) {
@@ -226,11 +214,23 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getDataListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         dataListMemoizedSerializedSize = dataSize;
+      }
+      if (gBFLALGBMFD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20001, gBFLALGBMFD_);
+      }
+      if (kPLIBHECJBL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, kPLIBHECJBL_);
+      }
+      if (iJFIIPKODAF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20003, iJFIIPKODAF_);
       }
       return size;
     }
@@ -524,28 +524,13 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                iJFIIPKODAF_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 16: {
-                gBFLALGBMFD_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 24: {
-                kPLIBHECJBL_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 32: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureDataListIsMutable();
                 dataList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDataListIsMutable();
@@ -554,7 +539,22 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
+              } // case 160002
+              case 160008: {
+                gBFLALGBMFD_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                kPLIBHECJBL_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                iJFIIPKODAF_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +580,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
+       * <code>repeated uint32 data_list = 20000;</code>
        * @return A list containing the dataList.
        */
       public java.util.List<java.lang.Integer>
@@ -589,14 +589,14 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return dataList_;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
+       * <code>repeated uint32 data_list = 20000;</code>
        * @return The count of dataList.
        */
       public int getDataListCount() {
         return dataList_.size();
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
+       * <code>repeated uint32 data_list = 20000;</code>
        * @param index The index of the element to return.
        * @return The dataList at the given index.
        */
@@ -604,7 +604,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return dataList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
+       * <code>repeated uint32 data_list = 20000;</code>
        * @param index The index to set the value at.
        * @param value The dataList to set.
        * @return This builder for chaining.
@@ -619,7 +619,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
+       * <code>repeated uint32 data_list = 20000;</code>
        * @param value The dataList to add.
        * @return This builder for chaining.
        */
@@ -632,7 +632,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
+       * <code>repeated uint32 data_list = 20000;</code>
        * @param values The dataList to add.
        * @return This builder for chaining.
        */
@@ -646,7 +646,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
+       * <code>repeated uint32 data_list = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearDataList() {
@@ -658,7 +658,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int gBFLALGBMFD_ ;
       /**
-       * <code>int32 GBFLALGBMFD = 2;</code>
+       * <code>int32 GBFLALGBMFD = 20001;</code>
        * @return The gBFLALGBMFD.
        */
       @java.lang.Override
@@ -666,7 +666,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return gBFLALGBMFD_;
       }
       /**
-       * <code>int32 GBFLALGBMFD = 2;</code>
+       * <code>int32 GBFLALGBMFD = 20001;</code>
        * @param value The gBFLALGBMFD to set.
        * @return This builder for chaining.
        */
@@ -678,7 +678,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 GBFLALGBMFD = 2;</code>
+       * <code>int32 GBFLALGBMFD = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBFLALGBMFD() {
@@ -690,7 +690,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kPLIBHECJBL_ ;
       /**
-       * <code>uint32 KPLIBHECJBL = 3;</code>
+       * <code>uint32 KPLIBHECJBL = 20002;</code>
        * @return The kPLIBHECJBL.
        */
       @java.lang.Override
@@ -698,7 +698,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return kPLIBHECJBL_;
       }
       /**
-       * <code>uint32 KPLIBHECJBL = 3;</code>
+       * <code>uint32 KPLIBHECJBL = 20002;</code>
        * @param value The kPLIBHECJBL to set.
        * @return This builder for chaining.
        */
@@ -710,7 +710,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 KPLIBHECJBL = 3;</code>
+       * <code>uint32 KPLIBHECJBL = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearKPLIBHECJBL() {
@@ -722,7 +722,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iJFIIPKODAF_ ;
       /**
-       * <code>int32 IJFIIPKODAF = 1;</code>
+       * <code>int32 IJFIIPKODAF = 20003;</code>
        * @return The iJFIIPKODAF.
        */
       @java.lang.Override
@@ -730,7 +730,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return iJFIIPKODAF_;
       }
       /**
-       * <code>int32 IJFIIPKODAF = 1;</code>
+       * <code>int32 IJFIIPKODAF = 20003;</code>
        * @param value The iJFIIPKODAF to set.
        * @return This builder for chaining.
        */
@@ -742,7 +742,7 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 IJFIIPKODAF = 1;</code>
+       * <code>int32 IJFIIPKODAF = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearIJFIIPKODAF() {
@@ -817,10 +817,11 @@ public final class IHPAJHCDDIFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021IHPAJHCDDIF.proto\"_\n\013IHPAJHCDDIF\022\021\n\tda" +
-      "ta_list\030\004 \003(\r\022\023\n\013GBFLALGBMFD\030\002 \001(\005\022\023\n\013KP" +
-      "LIBHECJBL\030\003 \001(\r\022\023\n\013IJFIIPKODAF\030\001 \001(\005B\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\021IHPAJHCDDIF.proto\"g\n\013IHPAJHCDDIF\022\023\n\tda" +
+      "ta_list\030\240\234\001 \003(\r\022\025\n\013GBFLALGBMFD\030\241\234\001 \001(\005\022\025" +
+      "\n\013KPLIBHECJBL\030\242\234\001 \001(\r\022\025\n\013IJFIIPKODAF\030\243\234\001" +
+      " \001(\005B\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

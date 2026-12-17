@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "SceneEntityInfo.proto";
 
 message AvatarTraceEffectChangeNotify {
-  SceneEntityInfo entity_info = 13;
+  SceneEntityInfo entity_info = 6;
 }

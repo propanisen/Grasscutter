@@ -31,25 +31,25 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN> 
         getLevelInfoListList();
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN getLevelInfoList(int index);
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMNOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMNOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ.class, emu.grasscutter.net.proto.MHENKMCEHHJOuterClass.MHENKMCEHHJ.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 3;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN> levelInfoList_;
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMNOrBuilder> 
@@ -116,21 +116,21 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
       return levelInfoList_;
     }
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+     * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMNOrBuilder getLevelInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(3, levelInfoList_.get(i));
+        output.writeMessage(15, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 122: {
                 emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN m =
                     input.readMessage(
                         emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.parser(),
@@ -469,7 +469,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN, emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder, emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMNOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN value) {
@@ -545,7 +545,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN value) {
         if (levelInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN value) {
@@ -588,7 +588,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN> values) {
@@ -631,7 +631,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMNOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMNOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.getDefaultInstance());
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder addLevelInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.getDefaultInstance());
       }
       /**
-       * <code>repeated .NHKBDCPGNMN level_info_list = 3;</code>
+       * <code>repeated .NHKBDCPGNMN level_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.NHKBDCPGNMNOuterClass.NHKBDCPGNMN.Builder> 
            getLevelInfoListBuilderList() {
@@ -787,7 +787,7 @@ public final class MHENKMCEHHJOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021MHENKMCEHHJ.proto\032\021NHKBDCPGNMN.proto\"4" +
-      "\n\013MHENKMCEHHJ\022%\n\017level_info_list\030\003 \003(\0132\014" +
+      "\n\013MHENKMCEHHJ\022%\n\017level_info_list\030\017 \003(\0132\014" +
       ".NHKBDCPGNMNB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };

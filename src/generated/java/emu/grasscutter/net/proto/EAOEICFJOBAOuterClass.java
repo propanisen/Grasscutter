@@ -31,37 +31,37 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getBGKNOBGMOIPList();
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getBGKNOBGMOIP(int index);
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     int getBGKNOBGMOIPCount();
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getBGKNOBGMOIPOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getBGKNOBGMOIPOrBuilder(
         int index);
 
     /**
-     * <code>uint32 finish_time = 15;</code>
+     * <code>uint32 finish_time = 20001;</code>
      * @return The finishTime.
      */
     int getFinishTime();
 
     /**
-     * <code>bool KEHLBIHCOBB = 13;</code>
+     * <code>bool KEHLBIHCOBB = 12;</code>
      * @return The kEHLBIHCOBB.
      */
     boolean getKEHLBIHCOBB();
@@ -109,18 +109,18 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.class, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder.class);
     }
 
-    public static final int BGKNOBGMOIP_FIELD_NUMBER = 8;
+    public static final int BGKNOBGMOIP_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> bGKNOBGMOIP_;
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getBGKNOBGMOIPList() {
       return bGKNOBGMOIP_;
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -128,21 +128,21 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
       return bGKNOBGMOIP_;
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     @java.lang.Override
     public int getBGKNOBGMOIPCount() {
       return bGKNOBGMOIP_.size();
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getBGKNOBGMOIP(int index) {
       return bGKNOBGMOIP_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+     * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getBGKNOBGMOIPOrBuilder(
@@ -150,10 +150,10 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
       return bGKNOBGMOIP_.get(index);
     }
 
-    public static final int FINISH_TIME_FIELD_NUMBER = 15;
+    public static final int FINISH_TIME_FIELD_NUMBER = 20001;
     private int finishTime_ = 0;
     /**
-     * <code>uint32 finish_time = 15;</code>
+     * <code>uint32 finish_time = 20001;</code>
      * @return The finishTime.
      */
     @java.lang.Override
@@ -161,10 +161,10 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
       return finishTime_;
     }
 
-    public static final int KEHLBIHCOBB_FIELD_NUMBER = 13;
+    public static final int KEHLBIHCOBB_FIELD_NUMBER = 12;
     private boolean kEHLBIHCOBB_ = false;
     /**
-     * <code>bool KEHLBIHCOBB = 13;</code>
+     * <code>bool KEHLBIHCOBB = 12;</code>
      * @return The kEHLBIHCOBB.
      */
     @java.lang.Override
@@ -186,19 +186,23 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < bGKNOBGMOIP_.size(); i++) {
-        output.writeMessage(8, bGKNOBGMOIP_.get(i));
-      }
       if (kEHLBIHCOBB_ != false) {
-        output.writeBool(13, kEHLBIHCOBB_);
+        output.writeBool(12, kEHLBIHCOBB_);
+      }
+      for (int i = 0; i < bGKNOBGMOIP_.size(); i++) {
+        output.writeMessage(20000, bGKNOBGMOIP_.get(i));
       }
       if (finishTime_ != 0) {
-        output.writeUInt32(15, finishTime_);
+        output.writeUInt32(20001, finishTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (kEHLBIHCOBB_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, kEHLBIHCOBB_);
+      }
 
           {
             final int count = bGKNOBGMOIP_.size();
@@ -206,15 +210,11 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(bGKNOBGMOIP_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
-      if (kEHLBIHCOBB_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, kEHLBIHCOBB_);
-      }
       if (finishTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, finishTime_);
+          .computeUInt32Size(20001, finishTime_);
       }
       return size;
     }
@@ -528,7 +528,12 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 96: {
+                kEHLBIHCOBB_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 160002: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -540,17 +545,12 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
                   bGKNOBGMOIPBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 104: {
-                kEHLBIHCOBB_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 104
-              case 120: {
+              } // case 160002
+              case 160008: {
                 finishTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -581,7 +581,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> bGKNOBGMOIPBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getBGKNOBGMOIPList() {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -591,7 +591,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public int getBGKNOBGMOIPCount() {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -601,7 +601,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getBGKNOBGMOIP(int index) {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -611,7 +611,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder setBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -626,7 +626,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder setBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -640,7 +640,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder addBGKNOBGMOIP(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -654,7 +654,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder addBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -669,7 +669,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder addBGKNOBGMOIP(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -683,7 +683,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder addBGKNOBGMOIP(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -697,7 +697,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder addAllBGKNOBGMOIP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -712,7 +712,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder clearBGKNOBGMOIP() {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -725,7 +725,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public Builder removeBGKNOBGMOIP(int index) {
         if (bGKNOBGMOIPBuilder_ == null) {
@@ -738,14 +738,14 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getBGKNOBGMOIPBuilder(
           int index) {
         return internalGetBGKNOBGMOIPFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getBGKNOBGMOIPOrBuilder(
           int index) {
@@ -755,7 +755,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getBGKNOBGMOIPOrBuilderList() {
@@ -766,14 +766,14 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addBGKNOBGMOIPBuilder() {
         return internalGetBGKNOBGMOIPFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addBGKNOBGMOIPBuilder(
           int index) {
@@ -781,7 +781,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair BGKNOBGMOIP = 8;</code>
+       * <code>repeated .Uint32Pair BGKNOBGMOIP = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getBGKNOBGMOIPBuilderList() {
@@ -804,7 +804,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int finishTime_ ;
       /**
-       * <code>uint32 finish_time = 15;</code>
+       * <code>uint32 finish_time = 20001;</code>
        * @return The finishTime.
        */
       @java.lang.Override
@@ -812,7 +812,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return finishTime_;
       }
       /**
-       * <code>uint32 finish_time = 15;</code>
+       * <code>uint32 finish_time = 20001;</code>
        * @param value The finishTime to set.
        * @return This builder for chaining.
        */
@@ -824,7 +824,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 finish_time = 15;</code>
+       * <code>uint32 finish_time = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishTime() {
@@ -836,7 +836,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean kEHLBIHCOBB_ ;
       /**
-       * <code>bool KEHLBIHCOBB = 13;</code>
+       * <code>bool KEHLBIHCOBB = 12;</code>
        * @return The kEHLBIHCOBB.
        */
       @java.lang.Override
@@ -844,7 +844,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return kEHLBIHCOBB_;
       }
       /**
-       * <code>bool KEHLBIHCOBB = 13;</code>
+       * <code>bool KEHLBIHCOBB = 12;</code>
        * @param value The kEHLBIHCOBB to set.
        * @return This builder for chaining.
        */
@@ -856,7 +856,7 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool KEHLBIHCOBB = 13;</code>
+       * <code>bool KEHLBIHCOBB = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearKEHLBIHCOBB() {
@@ -931,11 +931,11 @@ public final class EAOEICFJOBAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021EAOEICFJOBA.proto\032\020Uint32Pair.proto\"Y\n" +
-      "\013EAOEICFJOBA\022 \n\013BGKNOBGMOIP\030\010 \003(\0132\013.Uint" +
-      "32Pair\022\023\n\013finish_time\030\017 \001(\r\022\023\n\013KEHLBIHCO" +
-      "BB\030\r \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021EAOEICFJOBA.proto\032\020Uint32Pair.proto\"]\n" +
+      "\013EAOEICFJOBA\022\"\n\013BGKNOBGMOIP\030\240\234\001 \003(\0132\013.Ui" +
+      "nt32Pair\022\025\n\013finish_time\030\241\234\001 \001(\r\022\023\n\013KEHLB" +
+      "IHCOBB\030\014 \001(\010B\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

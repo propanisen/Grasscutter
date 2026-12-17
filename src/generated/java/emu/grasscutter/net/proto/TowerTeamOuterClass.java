@@ -31,24 +31,24 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 10;</code>
+     * <code>repeated uint64 avatar_guid_list = 3;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 10;</code>
+     * <code>repeated uint64 avatar_guid_list = 3;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 10;</code>
+     * <code>repeated uint64 avatar_guid_list = 3;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
     long getAvatarGuidList(int index);
 
     /**
-     * <code>uint32 tower_team_id = 4;</code>
+     * <code>uint32 tower_team_id = 1;</code>
      * @return The towerTeamId.
      */
     int getTowerTeamId();
@@ -96,12 +96,12 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.class, emu.grasscutter.net.proto.TowerTeamOuterClass.TowerTeam.Builder.class);
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 10;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 10;</code>
+     * <code>repeated uint64 avatar_guid_list = 3;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 10;</code>
+     * <code>repeated uint64 avatar_guid_list = 3;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 10;</code>
+     * <code>repeated uint64 avatar_guid_list = 3;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -126,10 +126,10 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int avatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int TOWER_TEAM_ID_FIELD_NUMBER = 4;
+    public static final int TOWER_TEAM_ID_FIELD_NUMBER = 1;
     private int towerTeamId_ = 0;
     /**
-     * <code>uint32 tower_team_id = 4;</code>
+     * <code>uint32 tower_team_id = 1;</code>
      * @return The towerTeamId.
      */
     @java.lang.Override
@@ -153,10 +153,10 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
                         throws java.io.IOException {
       getSerializedSize();
       if (towerTeamId_ != 0) {
-        output.writeUInt32(4, towerTeamId_);
+        output.writeUInt32(1, towerTeamId_);
       }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -168,7 +168,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
       int size = 0;
       if (towerTeamId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, towerTeamId_);
+          .computeUInt32Size(1, towerTeamId_);
       }
       {
         int dataSize = 0;
@@ -454,18 +454,18 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 8: {
                 towerTeamId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 80: {
+              } // case 8
+              case 24: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
                 avatarGuidList_.addLong(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarGuidListIsMutable();
@@ -474,7 +474,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 3;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -509,14 +509,14 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 3;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 3;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -524,7 +524,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 3;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 3;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -578,7 +578,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
 
       private int towerTeamId_ ;
       /**
-       * <code>uint32 tower_team_id = 4;</code>
+       * <code>uint32 tower_team_id = 1;</code>
        * @return The towerTeamId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         return towerTeamId_;
       }
       /**
-       * <code>uint32 tower_team_id = 4;</code>
+       * <code>uint32 tower_team_id = 1;</code>
        * @param value The towerTeamId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 tower_team_id = 4;</code>
+       * <code>uint32 tower_team_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearTowerTeamId() {
@@ -674,7 +674,7 @@ public final class TowerTeamOuterClass extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\017TowerTeam.proto\"<\n\tTowerTeam\022\030\n\020avatar" +
-      "_guid_list\030\n \003(\004\022\025\n\rtower_team_id\030\004 \001(\rB" +
+      "_guid_list\030\003 \003(\004\022\025\n\rtower_team_id\030\001 \001(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

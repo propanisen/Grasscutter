@@ -31,7 +31,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 stage_id = 14;</code>
+     * <code>uint32 stage_id = 20000;</code>
      * @return The stageId.
      */
     int getStageId();
@@ -43,7 +43,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
     boolean getIsOpen();
 
     /**
-     * <code>bool is_finish = 4;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
@@ -96,10 +96,10 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.class, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder.class);
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 14;
+    public static final int STAGE_ID_FIELD_NUMBER = 20000;
     private int stageId_ = 0;
     /**
-     * <code>uint32 stage_id = 14;</code>
+     * <code>uint32 stage_id = 20000;</code>
      * @return The stageId.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
       return isOpen_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 4;
+    public static final int IS_FINISH_FIELD_NUMBER = 20001;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 4;</code>
+     * <code>bool is_finish = 20001;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -160,11 +160,11 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
       if (isOpen_ != false) {
         output.writeBool(3, isOpen_);
       }
-      if (isFinish_ != false) {
-        output.writeBool(4, isFinish_);
-      }
       if (stageId_ != 0) {
-        output.writeUInt32(14, stageId_);
+        output.writeUInt32(20000, stageId_);
+      }
+      if (isFinish_ != false) {
+        output.writeBool(20001, isFinish_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -178,13 +178,13 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isOpen_);
       }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isFinish_);
-      }
       if (stageId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, stageId_);
+          .computeUInt32Size(20000, stageId_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20001, isFinish_);
       }
       return size;
     }
@@ -479,16 +479,16 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
-              case 32: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 112: {
+              case 160000: {
                 stageId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 160000
+              case 160008: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -508,7 +508,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
 
       private int stageId_ ;
       /**
-       * <code>uint32 stage_id = 14;</code>
+       * <code>uint32 stage_id = 20000;</code>
        * @return The stageId.
        */
       @java.lang.Override
@@ -516,7 +516,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
         return stageId_;
       }
       /**
-       * <code>uint32 stage_id = 14;</code>
+       * <code>uint32 stage_id = 20000;</code>
        * @param value The stageId to set.
        * @return This builder for chaining.
        */
@@ -528,7 +528,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 stage_id = 14;</code>
+       * <code>uint32 stage_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
@@ -572,7 +572,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 4;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -580,7 +580,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 4;</code>
+       * <code>bool is_finish = 20001;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -592,7 +592,7 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool is_finish = 4;</code>
+       * <code>bool is_finish = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -699,10 +699,10 @@ public final class PacmanStageDataOuterClass extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025PacmanStageData.proto\"[\n\017PacmanStageDa" +
-      "ta\022\020\n\010stage_id\030\016 \001(\r\022\017\n\007is_open\030\003 \001(\010\022\021\n" +
-      "\tis_finish\030\004 \001(\010\022\022\n\nbest_score\030\001 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\025PacmanStageData.proto\"_\n\017PacmanStageDa" +
+      "ta\022\022\n\010stage_id\030\240\234\001 \001(\r\022\017\n\007is_open\030\003 \001(\010\022" +
+      "\023\n\tis_finish\030\241\234\001 \001(\010\022\022\n\nbest_score\030\001 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

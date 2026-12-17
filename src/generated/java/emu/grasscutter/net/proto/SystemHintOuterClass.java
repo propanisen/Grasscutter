@@ -31,7 +31,7 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 type = 6;</code>
+     * <code>uint32 type = 20000;</code>
      * @return The type.
      */
     int getType();
@@ -78,10 +78,10 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.SystemHintOuterClass.SystemHint.class, emu.grasscutter.net.proto.SystemHintOuterClass.SystemHint.Builder.class);
     }
 
-    public static final int TYPE_FIELD_NUMBER = 6;
+    public static final int TYPE_FIELD_NUMBER = 20000;
     private int type_ = 0;
     /**
-     * <code>uint32 type = 6;</code>
+     * <code>uint32 type = 20000;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (type_ != 0) {
-        output.writeUInt32(6, type_);
+        output.writeUInt32(20000, type_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, type_);
+          .computeUInt32Size(20000, type_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 160000: {
                 type_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
 
       private int type_ ;
       /**
-       * <code>uint32 type = 6;</code>
+       * <code>uint32 type = 20000;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
         return type_;
       }
       /**
-       * <code>uint32 type = 6;</code>
+       * <code>uint32 type = 20000;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 type = 6;</code>
+       * <code>uint32 type = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -481,9 +481,9 @@ public final class SystemHintOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020SystemHint.proto\"\032\n\nSystemHint\022\014\n\004type" +
-      "\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "\n\020SystemHint.proto\"\034\n\nSystemHint\022\016\n\004type" +
+      "\030\240\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

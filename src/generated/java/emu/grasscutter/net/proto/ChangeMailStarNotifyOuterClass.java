@@ -31,24 +31,24 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 mail_id_list = 2;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return A list containing the mailIdList.
      */
     java.util.List<java.lang.Integer> getMailIdListList();
     /**
-     * <code>repeated uint32 mail_id_list = 2;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return The count of mailIdList.
      */
     int getMailIdListCount();
     /**
-     * <code>repeated uint32 mail_id_list = 2;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
     int getMailIdList(int index);
 
     /**
-     * <code>bool is_star = 7;</code>
+     * <code>bool is_star = 4;</code>
      * @return The isStar.
      */
     boolean getIsStar();
@@ -96,12 +96,12 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.ChangeMailStarNotifyOuterClass.ChangeMailStarNotify.class, emu.grasscutter.net.proto.ChangeMailStarNotifyOuterClass.ChangeMailStarNotify.Builder.class);
     }
 
-    public static final int MAIL_ID_LIST_FIELD_NUMBER = 2;
+    public static final int MAIL_ID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mailIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 mail_id_list = 2;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return A list containing the mailIdList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
       return mailIdList_;
     }
     /**
-     * <code>repeated uint32 mail_id_list = 2;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return The count of mailIdList.
      */
     public int getMailIdListCount() {
       return mailIdList_.size();
     }
     /**
-     * <code>repeated uint32 mail_id_list = 2;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
@@ -126,10 +126,10 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
     }
     private int mailIdListMemoizedSerializedSize = -1;
 
-    public static final int IS_STAR_FIELD_NUMBER = 7;
+    public static final int IS_STAR_FIELD_NUMBER = 4;
     private boolean isStar_ = false;
     /**
-     * <code>bool is_star = 7;</code>
+     * <code>bool is_star = 4;</code>
      * @return The isStar.
      */
     @java.lang.Override
@@ -152,20 +152,24 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (isStar_ != false) {
+        output.writeBool(4, isStar_);
+      }
       if (getMailIdListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(mailIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < mailIdList_.size(); i++) {
         output.writeUInt32NoTag(mailIdList_.getInt(i));
       }
-      if (isStar_ != false) {
-        output.writeBool(7, isStar_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (isStar_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(4, isStar_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < mailIdList_.size(); i++) {
@@ -179,10 +183,6 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
               .computeInt32SizeNoTag(dataSize);
         }
         mailIdListMemoizedSerializedSize = dataSize;
-      }
-      if (isStar_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isStar_);
       }
       return size;
     }
@@ -455,13 +455,18 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 32: {
+                isStar_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 56: {
                 int v = input.readUInt32();
                 ensureMailIdListIsMutable();
                 mailIdList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMailIdListIsMutable();
@@ -470,12 +475,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 56: {
-                isStar_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -501,7 +501,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 2;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @return A list containing the mailIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -510,14 +510,14 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         return mailIdList_;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 2;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @return The count of mailIdList.
        */
       public int getMailIdListCount() {
         return mailIdList_.size();
       }
       /**
-       * <code>repeated uint32 mail_id_list = 2;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param index The index of the element to return.
        * @return The mailIdList at the given index.
        */
@@ -525,7 +525,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         return mailIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 mail_id_list = 2;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The mailIdList to set.
        * @return This builder for chaining.
@@ -540,7 +540,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 2;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param value The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -553,7 +553,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 2;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param values The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -567,7 +567,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 2;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearMailIdList() {
@@ -579,7 +579,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
 
       private boolean isStar_ ;
       /**
-       * <code>bool is_star = 7;</code>
+       * <code>bool is_star = 4;</code>
        * @return The isStar.
        */
       @java.lang.Override
@@ -587,7 +587,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         return isStar_;
       }
       /**
-       * <code>bool is_star = 7;</code>
+       * <code>bool is_star = 4;</code>
        * @param value The isStar to set.
        * @return This builder for chaining.
        */
@@ -599,7 +599,7 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_star = 7;</code>
+       * <code>bool is_star = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsStar() {
@@ -675,8 +675,8 @@ public final class ChangeMailStarNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032ChangeMailStarNotify.proto\"=\n\024ChangeMa" +
-      "ilStarNotify\022\024\n\014mail_id_list\030\002 \003(\r\022\017\n\007is" +
-      "_star\030\007 \001(\010B\033\n\031emu.grasscutter.net.proto" +
+      "ilStarNotify\022\024\n\014mail_id_list\030\007 \003(\r\022\017\n\007is" +
+      "_star\030\004 \001(\010B\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

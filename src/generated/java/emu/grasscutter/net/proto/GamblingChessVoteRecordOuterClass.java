@@ -31,31 +31,31 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 12;</code>
+     * <code>uint32 score = 1;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 game_id = 8;</code>
+     * <code>uint32 game_id = 9;</code>
      * @return The gameId.
      */
     int getGameId();
 
     /**
-     * <code>uint32 camp_id = 2;</code>
+     * <code>uint32 camp_id = 13;</code>
      * @return The campId.
      */
     int getCampId();
 
     /**
-     * <code>uint32 count = 13;</code>
+     * <code>uint32 count = 10;</code>
      * @return The count.
      */
     int getCount();
 
     /**
-     * <code>uint32 settle_score = 15;</code>
+     * <code>uint32 settle_score = 14;</code>
      * @return The settleScore.
      */
     int getSettleScore();
@@ -102,10 +102,10 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class, emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 12;
+    public static final int SCORE_FIELD_NUMBER = 1;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 12;</code>
+     * <code>uint32 score = 1;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -113,10 +113,10 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
       return score_;
     }
 
-    public static final int GAME_ID_FIELD_NUMBER = 8;
+    public static final int GAME_ID_FIELD_NUMBER = 9;
     private int gameId_ = 0;
     /**
-     * <code>uint32 game_id = 8;</code>
+     * <code>uint32 game_id = 9;</code>
      * @return The gameId.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
       return gameId_;
     }
 
-    public static final int CAMP_ID_FIELD_NUMBER = 2;
+    public static final int CAMP_ID_FIELD_NUMBER = 13;
     private int campId_ = 0;
     /**
-     * <code>uint32 camp_id = 2;</code>
+     * <code>uint32 camp_id = 13;</code>
      * @return The campId.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
       return campId_;
     }
 
-    public static final int COUNT_FIELD_NUMBER = 13;
+    public static final int COUNT_FIELD_NUMBER = 10;
     private int count_ = 0;
     /**
-     * <code>uint32 count = 13;</code>
+     * <code>uint32 count = 10;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
       return count_;
     }
 
-    public static final int SETTLE_SCORE_FIELD_NUMBER = 15;
+    public static final int SETTLE_SCORE_FIELD_NUMBER = 14;
     private int settleScore_ = 0;
     /**
-     * <code>uint32 settle_score = 15;</code>
+     * <code>uint32 settle_score = 14;</code>
      * @return The settleScore.
      */
     @java.lang.Override
@@ -171,44 +171,44 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (campId_ != 0) {
-        output.writeUInt32(2, campId_);
+      if (score_ != 0) {
+        output.writeUInt32(1, score_);
       }
       if (gameId_ != 0) {
-        output.writeUInt32(8, gameId_);
-      }
-      if (score_ != 0) {
-        output.writeUInt32(12, score_);
+        output.writeUInt32(9, gameId_);
       }
       if (count_ != 0) {
-        output.writeUInt32(13, count_);
+        output.writeUInt32(10, count_);
+      }
+      if (campId_ != 0) {
+        output.writeUInt32(13, campId_);
       }
       if (settleScore_ != 0) {
-        output.writeUInt32(15, settleScore_);
+        output.writeUInt32(14, settleScore_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (campId_ != 0) {
+      if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, campId_);
+          .computeUInt32Size(1, score_);
       }
       if (gameId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, gameId_);
-      }
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, score_);
+          .computeUInt32Size(9, gameId_);
       }
       if (count_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, count_);
+          .computeUInt32Size(10, count_);
+      }
+      if (campId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, campId_);
       }
       if (settleScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, settleScore_);
+          .computeUInt32Size(14, settleScore_);
       }
       return size;
     }
@@ -502,31 +502,31 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 16: {
-                campId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 64: {
-                gameId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 96: {
+              case 8: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
-              case 104: {
+              } // case 8
+              case 72: {
+                gameId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 80: {
                 count_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
+              } // case 80
+              case 104: {
+                campId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
               } // case 104
-              case 120: {
+              case 112: {
                 settleScore_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 120
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -546,7 +546,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
 
       private int score_ ;
       /**
-       * <code>uint32 score = 12;</code>
+       * <code>uint32 score = 1;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -554,7 +554,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return score_;
       }
       /**
-       * <code>uint32 score = 12;</code>
+       * <code>uint32 score = 1;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 score = 12;</code>
+       * <code>uint32 score = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -578,7 +578,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
 
       private int gameId_ ;
       /**
-       * <code>uint32 game_id = 8;</code>
+       * <code>uint32 game_id = 9;</code>
        * @return The gameId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return gameId_;
       }
       /**
-       * <code>uint32 game_id = 8;</code>
+       * <code>uint32 game_id = 9;</code>
        * @param value The gameId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 game_id = 8;</code>
+       * <code>uint32 game_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameId() {
@@ -610,7 +610,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
 
       private int campId_ ;
       /**
-       * <code>uint32 camp_id = 2;</code>
+       * <code>uint32 camp_id = 13;</code>
        * @return The campId.
        */
       @java.lang.Override
@@ -618,7 +618,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return campId_;
       }
       /**
-       * <code>uint32 camp_id = 2;</code>
+       * <code>uint32 camp_id = 13;</code>
        * @param value The campId to set.
        * @return This builder for chaining.
        */
@@ -630,7 +630,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 camp_id = 2;</code>
+       * <code>uint32 camp_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCampId() {
@@ -642,7 +642,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
 
       private int count_ ;
       /**
-       * <code>uint32 count = 13;</code>
+       * <code>uint32 count = 10;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -650,7 +650,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return count_;
       }
       /**
-       * <code>uint32 count = 13;</code>
+       * <code>uint32 count = 10;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
@@ -662,7 +662,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 count = 13;</code>
+       * <code>uint32 count = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
@@ -674,7 +674,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
 
       private int settleScore_ ;
       /**
-       * <code>uint32 settle_score = 15;</code>
+       * <code>uint32 settle_score = 14;</code>
        * @return The settleScore.
        */
       @java.lang.Override
@@ -682,7 +682,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return settleScore_;
       }
       /**
-       * <code>uint32 settle_score = 15;</code>
+       * <code>uint32 settle_score = 14;</code>
        * @param value The settleScore to set.
        * @return This builder for chaining.
        */
@@ -694,7 +694,7 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 settle_score = 15;</code>
+       * <code>uint32 settle_score = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSettleScore() {
@@ -770,9 +770,9 @@ public final class GamblingChessVoteRecordOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GamblingChessVoteRecord.proto\"o\n\027Gambl" +
-      "ingChessVoteRecord\022\r\n\005score\030\014 \001(\r\022\017\n\007gam" +
-      "e_id\030\010 \001(\r\022\017\n\007camp_id\030\002 \001(\r\022\r\n\005count\030\r \001" +
-      "(\r\022\024\n\014settle_score\030\017 \001(\rB\033\n\031emu.grasscut" +
+      "ingChessVoteRecord\022\r\n\005score\030\001 \001(\r\022\017\n\007gam" +
+      "e_id\030\t \001(\r\022\017\n\007camp_id\030\r \001(\r\022\r\n\005count\030\n \001" +
+      "(\r\022\024\n\014settle_score\030\016 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

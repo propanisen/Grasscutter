@@ -119,7 +119,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>uint32 MLPBHLGJCHH = 11;</code>
+     * <code>uint32 MLPBHLGJCHH = 20000;</code>
      * @return The mLPBHLGJCHH.
      */
     int getMLPBHLGJCHH();
@@ -137,7 +137,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
     int getId();
 
     /**
-     * <code>uint32 EKNOCDAOCOO = 13;</code>
+     * <code>uint32 EKNOCDAOCOO = 20001;</code>
      * @return The eKNOCDAOCOO.
      */
     int getEKNOCDAOCOO();
@@ -149,7 +149,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
     int getConfigId();
 
     /**
-     * <code>uint32 HPDBLGPPNBM = 5;</code>
+     * <code>uint32 HPDBLGPPNBM = 20002;</code>
      * @return The hPDBLGPPNBM.
      */
     int getHPDBLGPPNBM();
@@ -359,10 +359,10 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
       return dLDMILGJGGE_.get(index);
     }
 
-    public static final int MLPBHLGJCHH_FIELD_NUMBER = 11;
+    public static final int MLPBHLGJCHH_FIELD_NUMBER = 20000;
     private int mLPBHLGJCHH_ = 0;
     /**
-     * <code>uint32 MLPBHLGJCHH = 11;</code>
+     * <code>uint32 MLPBHLGJCHH = 20000;</code>
      * @return The mLPBHLGJCHH.
      */
     @java.lang.Override
@@ -392,10 +392,10 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
       return id_;
     }
 
-    public static final int EKNOCDAOCOO_FIELD_NUMBER = 13;
+    public static final int EKNOCDAOCOO_FIELD_NUMBER = 20001;
     private int eKNOCDAOCOO_ = 0;
     /**
-     * <code>uint32 EKNOCDAOCOO = 13;</code>
+     * <code>uint32 EKNOCDAOCOO = 20001;</code>
      * @return The eKNOCDAOCOO.
      */
     @java.lang.Override
@@ -414,10 +414,10 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
       return configId_;
     }
 
-    public static final int HPDBLGPPNBM_FIELD_NUMBER = 5;
+    public static final int HPDBLGPPNBM_FIELD_NUMBER = 20002;
     private int hPDBLGPPNBM_ = 0;
     /**
-     * <code>uint32 HPDBLGPPNBM = 5;</code>
+     * <code>uint32 HPDBLGPPNBM = 20002;</code>
      * @return The hPDBLGPPNBM.
      */
     @java.lang.Override
@@ -463,9 +463,6 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(4, getANLGEJIKLBE());
       }
-      if (hPDBLGPPNBM_ != 0) {
-        output.writeUInt32(5, hPDBLGPPNBM_);
-      }
       if (getAEDCGAMENCNList().size() > 0) {
         output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(aEDCGAMENCNMemoizedSerializedSize);
@@ -483,17 +480,20 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
       for (int i = 0; i < intParamList_.size(); i++) {
         output.writeInt32NoTag(intParamList_.getInt(i));
       }
-      if (mLPBHLGJCHH_ != 0) {
-        output.writeUInt32(11, mLPBHLGJCHH_);
-      }
       if (configId_ != 0) {
         output.writeUInt32(12, configId_);
       }
-      if (eKNOCDAOCOO_ != 0) {
-        output.writeUInt32(13, eKNOCDAOCOO_);
-      }
       if (kJIINMAADME_ != 0) {
         output.writeInt32(14, kJIINMAADME_);
+      }
+      if (mLPBHLGJCHH_ != 0) {
+        output.writeUInt32(20000, mLPBHLGJCHH_);
+      }
+      if (eKNOCDAOCOO_ != 0) {
+        output.writeUInt32(20001, eKNOCDAOCOO_);
+      }
+      if (hPDBLGPPNBM_ != 0) {
+        output.writeUInt32(20002, hPDBLGPPNBM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -514,10 +514,6 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getANLGEJIKLBE());
-      }
-      if (hPDBLGPPNBM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, hPDBLGPPNBM_);
       }
       {
         int dataSize = 0;
@@ -556,21 +552,25 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         }
         intParamListMemoizedSerializedSize = dataSize;
       }
-      if (mLPBHLGJCHH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, mLPBHLGJCHH_);
-      }
       if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, configId_);
       }
-      if (eKNOCDAOCOO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, eKNOCDAOCOO_);
-      }
       if (kJIINMAADME_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(14, kJIINMAADME_);
+      }
+      if (mLPBHLGJCHH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, mLPBHLGJCHH_);
+      }
+      if (eKNOCDAOCOO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, eKNOCDAOCOO_);
+      }
+      if (hPDBLGPPNBM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, hPDBLGPPNBM_);
       }
       return size;
     }
@@ -1062,11 +1062,6 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 40: {
-                hPDBLGPPNBM_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 40
               case 48: {
                 int v = input.readUInt32();
                 ensureAEDCGAMENCNIsMutable();
@@ -1112,26 +1107,31 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
                 input.popLimit(limit);
                 break;
               } // case 74
-              case 88: {
-                mLPBHLGJCHH_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 88
               case 96: {
                 configId_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 96
-              case 104: {
-                eKNOCDAOCOO_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 104
               case 112: {
                 kJIINMAADME_ = input.readInt32();
                 bitField0_ |= 0x00000800;
                 break;
               } // case 112
+              case 160000: {
+                mLPBHLGJCHH_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160000
+              case 160008: {
+                eKNOCDAOCOO_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 160008
+              case 160016: {
+                hPDBLGPPNBM_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1791,7 +1791,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mLPBHLGJCHH_ ;
       /**
-       * <code>uint32 MLPBHLGJCHH = 11;</code>
+       * <code>uint32 MLPBHLGJCHH = 20000;</code>
        * @return The mLPBHLGJCHH.
        */
       @java.lang.Override
@@ -1799,7 +1799,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         return mLPBHLGJCHH_;
       }
       /**
-       * <code>uint32 MLPBHLGJCHH = 11;</code>
+       * <code>uint32 MLPBHLGJCHH = 20000;</code>
        * @param value The mLPBHLGJCHH to set.
        * @return This builder for chaining.
        */
@@ -1811,7 +1811,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 MLPBHLGJCHH = 11;</code>
+       * <code>uint32 MLPBHLGJCHH = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMLPBHLGJCHH() {
@@ -1887,7 +1887,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int eKNOCDAOCOO_ ;
       /**
-       * <code>uint32 EKNOCDAOCOO = 13;</code>
+       * <code>uint32 EKNOCDAOCOO = 20001;</code>
        * @return The eKNOCDAOCOO.
        */
       @java.lang.Override
@@ -1895,7 +1895,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         return eKNOCDAOCOO_;
       }
       /**
-       * <code>uint32 EKNOCDAOCOO = 13;</code>
+       * <code>uint32 EKNOCDAOCOO = 20001;</code>
        * @param value The eKNOCDAOCOO to set.
        * @return This builder for chaining.
        */
@@ -1907,7 +1907,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 EKNOCDAOCOO = 13;</code>
+       * <code>uint32 EKNOCDAOCOO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearEKNOCDAOCOO() {
@@ -1951,7 +1951,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
 
       private int hPDBLGPPNBM_ ;
       /**
-       * <code>uint32 HPDBLGPPNBM = 5;</code>
+       * <code>uint32 HPDBLGPPNBM = 20002;</code>
        * @return The hPDBLGPPNBM.
        */
       @java.lang.Override
@@ -1959,7 +1959,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         return hPDBLGPPNBM_;
       }
       /**
-       * <code>uint32 HPDBLGPPNBM = 5;</code>
+       * <code>uint32 HPDBLGPPNBM = 20002;</code>
        * @param value The hPDBLGPPNBM to set.
        * @return This builder for chaining.
        */
@@ -1971,7 +1971,7 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 HPDBLGPPNBM = 5;</code>
+       * <code>uint32 HPDBLGPPNBM = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearHPDBLGPPNBM() {
@@ -2078,16 +2078,16 @@ public final class LKILCHLHHLLOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LKILCHLHHLL.proto\032\021_Vector2Int.proto\"\240" +
+      "\n\021LKILCHLHHLL.proto\032\021_Vector2Int.proto\"\246" +
       "\002\n\013LKILCHLHHLL\022\023\n\013AEDCGAMENCN\030\006 \003(\r\022\026\n\016i" +
       "nt_param_list\030\t \003(\005\022\031\n\003pos\030\002 \001(\0132\014._Vect" +
       "or2Int\022!\n\013ANLGEJIKLBE\030\004 \001(\0132\014._Vector2In" +
-      "t\022!\n\013DLDMILGJGGE\030\007 \003(\0132\014._Vector2Int\022\023\n\013" +
-      "MLPBHLGJCHH\030\013 \001(\r\022\020\n\010rotation\030\003 \001(\005\022\n\n\002i" +
-      "d\030\001 \001(\r\022\023\n\013EKNOCDAOCOO\030\r \001(\r\022\021\n\tconfig_i" +
-      "d\030\014 \001(\r\022\023\n\013HPDBLGPPNBM\030\005 \001(\r\022\023\n\013KJIINMAA" +
-      "DME\030\016 \001(\005B\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "t\022!\n\013DLDMILGJGGE\030\007 \003(\0132\014._Vector2Int\022\025\n\013" +
+      "MLPBHLGJCHH\030\240\234\001 \001(\r\022\020\n\010rotation\030\003 \001(\005\022\n\n" +
+      "\002id\030\001 \001(\r\022\025\n\013EKNOCDAOCOO\030\241\234\001 \001(\r\022\021\n\tconf" +
+      "ig_id\030\014 \001(\r\022\025\n\013HPDBLGPPNBM\030\242\234\001 \001(\r\022\023\n\013KJ" +
+      "IINMAADME\030\016 \001(\005B\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

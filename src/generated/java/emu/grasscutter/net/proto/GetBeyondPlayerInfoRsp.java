@@ -31,37 +31,37 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 reason = 2;</code>
+     * <code>uint32 reason = 11;</code>
      * @return The reason.
      */
     int getReason();
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> 
         getBeyondPlayerInfoList();
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo getBeyondPlayerInfo(int index);
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     int getBeyondPlayerInfoCount();
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> 
         getBeyondPlayerInfoOrBuilderList();
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder getBeyondPlayerInfoOrBuilder(
         int index);
@@ -113,10 +113,10 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.GetBeyondPlayerInfoRsp._GetBeyondPlayerInfoRsp.class, emu.grasscutter.net.proto.GetBeyondPlayerInfoRsp._GetBeyondPlayerInfoRsp.Builder.class);
     }
 
-    public static final int REASON_FIELD_NUMBER = 2;
+    public static final int REASON_FIELD_NUMBER = 11;
     private int reason_ = 0;
     /**
-     * <code>uint32 reason = 2;</code>
+     * <code>uint32 reason = 11;</code>
      * @return The reason.
      */
     @java.lang.Override
@@ -124,10 +124,10 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
       return reason_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -135,18 +135,18 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
       return retcode_;
     }
 
-    public static final int _BEYOND_PLAYER_INFO_FIELD_NUMBER = 12;
+    public static final int _BEYOND_PLAYER_INFO_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> BeyondPlayerInfo_;
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> getBeyondPlayerInfoList() {
       return BeyondPlayerInfo_;
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> 
@@ -154,21 +154,21 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
       return BeyondPlayerInfo_;
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     @java.lang.Override
     public int getBeyondPlayerInfoCount() {
       return BeyondPlayerInfo_.size();
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo getBeyondPlayerInfo(int index) {
       return BeyondPlayerInfo_.get(index);
     }
     /**
-     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+     * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder getBeyondPlayerInfoOrBuilder(
@@ -190,27 +190,19 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (reason_ != 0) {
-        output.writeUInt32(2, reason_);
+      for (int i = 0; i < BeyondPlayerInfo_.size(); i++) {
+        output.writeMessage(2, BeyondPlayerInfo_.get(i));
       }
       if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+        output.writeInt32(9, retcode_);
       }
-      for (int i = 0; i < BeyondPlayerInfo_.size(); i++) {
-        output.writeMessage(12, BeyondPlayerInfo_.get(i));
+      if (reason_ != 0) {
+        output.writeUInt32(11, reason_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (reason_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, reason_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
-      }
 
           {
             final int count = BeyondPlayerInfo_.size();
@@ -220,6 +212,14 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
+      }
+      if (reason_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, reason_);
+      }
       return size;
     }
     @java.lang.Override
@@ -535,17 +535,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 16: {
-                reason_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 80: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 80
-              case 98: {
+              case 18: {
                 emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.parser(),
@@ -557,7 +547,17 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
                   BeyondPlayerInfoBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 18
+              case 72: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 88: {
+                reason_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -577,7 +577,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
 
       private int reason_ ;
       /**
-       * <code>uint32 reason = 2;</code>
+       * <code>uint32 reason = 11;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -585,7 +585,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return reason_;
       }
       /**
-       * <code>uint32 reason = 2;</code>
+       * <code>uint32 reason = 11;</code>
        * @param value The reason to set.
        * @return This builder for chaining.
        */
@@ -597,7 +597,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 reason = 2;</code>
+       * <code>uint32 reason = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -609,7 +609,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 9;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -617,7 +617,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 9;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -629,7 +629,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -652,7 +652,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> BeyondPlayerInfoBuilder_;
 
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> getBeyondPlayerInfoList() {
         if (BeyondPlayerInfoBuilder_ == null) {
@@ -662,7 +662,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public int getBeyondPlayerInfoCount() {
         if (BeyondPlayerInfoBuilder_ == null) {
@@ -672,7 +672,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo getBeyondPlayerInfo(int index) {
         if (BeyondPlayerInfoBuilder_ == null) {
@@ -682,7 +682,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder setBeyondPlayerInfo(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo value) {
@@ -697,7 +697,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder setBeyondPlayerInfo(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder builderForValue) {
@@ -711,7 +711,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder addBeyondPlayerInfo(emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo value) {
         if (BeyondPlayerInfoBuilder_ == null) {
@@ -725,7 +725,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder addBeyondPlayerInfo(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo value) {
@@ -740,7 +740,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder addBeyondPlayerInfo(
           emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder builderForValue) {
@@ -754,7 +754,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder addBeyondPlayerInfo(
           int index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder builderForValue) {
@@ -768,7 +768,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder addAllBeyondPlayerInfo(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo> values) {
@@ -783,7 +783,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder clearBeyondPlayerInfo() {
         if (BeyondPlayerInfoBuilder_ == null) {
@@ -796,7 +796,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public Builder removeBeyondPlayerInfo(int index) {
         if (BeyondPlayerInfoBuilder_ == null) {
@@ -809,14 +809,14 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder getBeyondPlayerInfoBuilder(
           int index) {
         return internalGetBeyondPlayerInfoFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder getBeyondPlayerInfoOrBuilder(
           int index) {
@@ -826,7 +826,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfoOrBuilder> 
            getBeyondPlayerInfoOrBuilderList() {
@@ -837,14 +837,14 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder addBeyondPlayerInfoBuilder() {
         return internalGetBeyondPlayerInfoFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder addBeyondPlayerInfoBuilder(
           int index) {
@@ -852,7 +852,7 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 12;</code>
+       * <code>repeated ._BeyondPlayerInfo _beyond_player_info = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder> 
            getBeyondPlayerInfoBuilderList() {
@@ -940,8 +940,8 @@ public final class GetBeyondPlayerInfoRsp extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_GetBeyondPlayerInfoRsp.proto\032\027_Beyond" +
       "PlayerInfo.proto\"k\n\027_GetBeyondPlayerInfo" +
-      "Rsp\022\016\n\006reason\030\002 \001(\r\022\017\n\007retcode\030\n \001(\005\022/\n\023" +
-      "_beyond_player_info\030\014 \003(\0132\022._BeyondPlaye" +
+      "Rsp\022\016\n\006reason\030\013 \001(\r\022\017\n\007retcode\030\t \001(\005\022/\n\023" +
+      "_beyond_player_info\030\002 \003(\0132\022._BeyondPlaye" +
       "rInfoB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };

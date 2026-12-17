@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message QueryCodexMonsterBeKilledNumRsp {
-  repeated uint32 codex_id_list = 9;
+  repeated uint32 codex_id_list = 1;
   repeated uint32 GOIJKJBPKAF = 20000;
   repeated uint32 BMCNAMPBGAF = 20001;
-  int32 retcode = 4;
+  int32 retcode = 14;
 }

@@ -4,5 +4,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "GKEDIBFPBOP.proto";
 
 message JDPEKGBJFDA {
-  GKEDIBFPBOP ODHLHLFNLGD = 6;
+  GKEDIBFPBOP ODHLHLFNLGD = 2;
 }

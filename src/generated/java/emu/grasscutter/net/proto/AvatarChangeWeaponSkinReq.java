@@ -31,23 +31,23 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 weapon_skin_id = 12;</code>
+     * <code>uint32 weapon_skin_id = 9;</code>
      * @return The weaponSkinId.
      */
     int getWeaponSkinId();
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -96,10 +96,10 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.AvatarChangeWeaponSkinReq._AvatarChangeWeaponSkinReq.class, emu.grasscutter.net.proto.AvatarChangeWeaponSkinReq._AvatarChangeWeaponSkinReq.Builder.class);
     }
 
-    public static final int WEAPON_SKIN_ID_FIELD_NUMBER = 12;
+    public static final int WEAPON_SKIN_ID_FIELD_NUMBER = 9;
     private int weaponSkinId_ = 0;
     /**
-     * <code>uint32 weapon_skin_id = 12;</code>
+     * <code>uint32 weapon_skin_id = 9;</code>
      * @return The weaponSkinId.
      */
     @java.lang.Override
@@ -107,12 +107,12 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
       return weaponSkinId_;
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 9;
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -121,14 +121,14 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 9;</code>
+     * <code>repeated uint64 avatar_guid_list = 6;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -153,14 +153,14 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
                         throws java.io.IOException {
       getSerializedSize();
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
         output.writeUInt64NoTag(avatarGuidList_.getLong(i));
       }
       if (weaponSkinId_ != 0) {
-        output.writeUInt32(12, weaponSkinId_);
+        output.writeUInt32(9, weaponSkinId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -182,7 +182,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
       }
       if (weaponSkinId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, weaponSkinId_);
+          .computeUInt32Size(9, weaponSkinId_);
       }
       return size;
     }
@@ -454,13 +454,13 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 48: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
                 avatarGuidList_.addLong(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarGuidListIsMutable();
@@ -469,12 +469,12 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 96: {
+              } // case 50
+              case 72: {
                 weaponSkinId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -494,7 +494,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
 
       private int weaponSkinId_ ;
       /**
-       * <code>uint32 weapon_skin_id = 12;</code>
+       * <code>uint32 weapon_skin_id = 9;</code>
        * @return The weaponSkinId.
        */
       @java.lang.Override
@@ -502,7 +502,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         return weaponSkinId_;
       }
       /**
-       * <code>uint32 weapon_skin_id = 12;</code>
+       * <code>uint32 weapon_skin_id = 9;</code>
        * @param value The weaponSkinId to set.
        * @return This builder for chaining.
        */
@@ -514,7 +514,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 weapon_skin_id = 12;</code>
+       * <code>uint32 weapon_skin_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeaponSkinId() {
@@ -532,7 +532,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -541,14 +541,14 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -556,7 +556,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -571,7 +571,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -584,7 +584,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 9;</code>
+       * <code>repeated uint64 avatar_guid_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
@@ -675,7 +675,7 @@ public final class AvatarChangeWeaponSkinReq extends com.google.protobuf.Generat
     java.lang.String[] descriptorData = {
       "\n _AvatarChangeWeaponSkinReq.proto\"N\n\032_A" +
       "vatarChangeWeaponSkinReq\022\026\n\016weapon_skin_" +
-      "id\030\014 \001(\r\022\030\n\020avatar_guid_list\030\t \003(\004B\033\n\031em" +
+      "id\030\t \001(\r\022\030\n\020avatar_guid_list\030\006 \003(\004B\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,24 +31,24 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 seen_module_id_list = 10;</code>
+     * <code>repeated uint32 seen_module_id_list = 8;</code>
      * @return A list containing the seenModuleIdList.
      */
     java.util.List<java.lang.Integer> getSeenModuleIdListList();
     /**
-     * <code>repeated uint32 seen_module_id_list = 10;</code>
+     * <code>repeated uint32 seen_module_id_list = 8;</code>
      * @return The count of seenModuleIdList.
      */
     int getSeenModuleIdListCount();
     /**
-     * <code>repeated uint32 seen_module_id_list = 10;</code>
+     * <code>repeated uint32 seen_module_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The seenModuleIdList at the given index.
      */
     int getSeenModuleIdList(int index);
 
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -96,12 +96,12 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.HomeModuleSeenRspOuterClass.HomeModuleSeenRsp.class, emu.grasscutter.net.proto.HomeModuleSeenRspOuterClass.HomeModuleSeenRsp.Builder.class);
     }
 
-    public static final int SEEN_MODULE_ID_LIST_FIELD_NUMBER = 10;
+    public static final int SEEN_MODULE_ID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList seenModuleIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 seen_module_id_list = 10;</code>
+     * <code>repeated uint32 seen_module_id_list = 8;</code>
      * @return A list containing the seenModuleIdList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
       return seenModuleIdList_;
     }
     /**
-     * <code>repeated uint32 seen_module_id_list = 10;</code>
+     * <code>repeated uint32 seen_module_id_list = 8;</code>
      * @return The count of seenModuleIdList.
      */
     public int getSeenModuleIdListCount() {
       return seenModuleIdList_.size();
     }
     /**
-     * <code>repeated uint32 seen_module_id_list = 10;</code>
+     * <code>repeated uint32 seen_module_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The seenModuleIdList at the given index.
      */
@@ -126,10 +126,10 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
     }
     private int seenModuleIdListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -152,20 +152,24 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
+      }
       if (getSeenModuleIdListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(seenModuleIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < seenModuleIdList_.size(); i++) {
         output.writeUInt32NoTag(seenModuleIdList_.getInt(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < seenModuleIdList_.size(); i++) {
@@ -179,10 +183,6 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
               .computeInt32SizeNoTag(dataSize);
         }
         seenModuleIdListMemoizedSerializedSize = dataSize;
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -454,13 +454,18 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 48: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 64: {
                 int v = input.readUInt32();
                 ensureSeenModuleIdListIsMutable();
                 seenModuleIdList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureSeenModuleIdListIsMutable();
@@ -469,12 +474,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 88: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 seen_module_id_list = 10;</code>
+       * <code>repeated uint32 seen_module_id_list = 8;</code>
        * @return A list containing the seenModuleIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         return seenModuleIdList_;
       }
       /**
-       * <code>repeated uint32 seen_module_id_list = 10;</code>
+       * <code>repeated uint32 seen_module_id_list = 8;</code>
        * @return The count of seenModuleIdList.
        */
       public int getSeenModuleIdListCount() {
         return seenModuleIdList_.size();
       }
       /**
-       * <code>repeated uint32 seen_module_id_list = 10;</code>
+       * <code>repeated uint32 seen_module_id_list = 8;</code>
        * @param index The index of the element to return.
        * @return The seenModuleIdList at the given index.
        */
@@ -524,7 +524,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         return seenModuleIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 seen_module_id_list = 10;</code>
+       * <code>repeated uint32 seen_module_id_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The seenModuleIdList to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 seen_module_id_list = 10;</code>
+       * <code>repeated uint32 seen_module_id_list = 8;</code>
        * @param value The seenModuleIdList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 seen_module_id_list = 10;</code>
+       * <code>repeated uint32 seen_module_id_list = 8;</code>
        * @param values The seenModuleIdList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 seen_module_id_list = 10;</code>
+       * <code>repeated uint32 seen_module_id_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearSeenModuleIdList() {
@@ -578,7 +578,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -674,8 +674,8 @@ public final class HomeModuleSeenRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027HomeModuleSeenRsp.proto\"A\n\021HomeModuleS" +
-      "eenRsp\022\033\n\023seen_module_id_list\030\n \003(\r\022\017\n\007r" +
-      "etcode\030\013 \001(\005B\033\n\031emu.grasscutter.net.prot" +
+      "eenRsp\022\033\n\023seen_module_id_list\030\010 \003(\r\022\017\n\007r" +
+      "etcode\030\006 \001(\005B\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

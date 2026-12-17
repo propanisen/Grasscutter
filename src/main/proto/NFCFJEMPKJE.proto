@@ -5,11 +5,11 @@ option java_package = "emu.grasscutter.net.proto";
 import "HHEDHCFPEKM.proto";
 
 message NFCFJEMPKJE {
-  string JMJIDPBBGEA = 502;
-  HHEDHCFPEKM offset = 503;
-  uint32 EKNOCDAOCOO = 504;
-  bool JPDHFDCOILK = 507;
-  bool DFNHKGLCCLL = 505;
-  bool BCFAMMOALOB = 506;
-  bool PBEMNOKOBGF = 501;
+  string JMJIDPBBGEA = 20000;
+  HHEDHCFPEKM offset = 20001;
+  uint32 EKNOCDAOCOO = 20002;
+  bool JPDHFDCOILK = 20003;
+  bool DFNHKGLCCLL = 20004;
+  bool BCFAMMOALOB = 20005;
+  bool PBEMNOKOBGF = 20006;
 }

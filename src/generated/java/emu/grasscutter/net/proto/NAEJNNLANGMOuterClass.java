@@ -31,25 +31,25 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>string FGPPFLHBCHC = 12;</code>
+     * <code>string FGPPFLHBCHC = 5;</code>
      * @return The fGPPFLHBCHC.
      */
     java.lang.String getFGPPFLHBCHC();
     /**
-     * <code>string FGPPFLHBCHC = 12;</code>
+     * <code>string FGPPFLHBCHC = 5;</code>
      * @return The bytes for fGPPFLHBCHC.
      */
     com.google.protobuf.ByteString
         getFGPPFLHBCHCBytes();
 
     /**
-     * <code>uint32 CKOMAKMKPCH = 15;</code>
+     * <code>uint32 CKOMAKMKPCH = 1;</code>
      * @return The cKOMAKMKPCH.
      */
     int getCKOMAKMKPCH();
@@ -101,10 +101,10 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NAEJNNLANGMOuterClass.NAEJNNLANGM.class, emu.grasscutter.net.proto.NAEJNNLANGMOuterClass.NAEJNNLANGM.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -112,11 +112,11 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
       return retcode_;
     }
 
-    public static final int FGPPFLHBCHC_FIELD_NUMBER = 12;
+    public static final int FGPPFLHBCHC_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object fGPPFLHBCHC_ = "";
     /**
-     * <code>string FGPPFLHBCHC = 12;</code>
+     * <code>string FGPPFLHBCHC = 5;</code>
      * @return The fGPPFLHBCHC.
      */
     @java.lang.Override
@@ -133,7 +133,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string FGPPFLHBCHC = 12;</code>
+     * <code>string FGPPFLHBCHC = 5;</code>
      * @return The bytes for fGPPFLHBCHC.
      */
     @java.lang.Override
@@ -151,10 +151,10 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int CKOMAKMKPCH_FIELD_NUMBER = 15;
+    public static final int CKOMAKMKPCH_FIELD_NUMBER = 1;
     private int cKOMAKMKPCH_ = 0;
     /**
-     * <code>uint32 CKOMAKMKPCH = 15;</code>
+     * <code>uint32 CKOMAKMKPCH = 1;</code>
      * @return The cKOMAKMKPCH.
      */
     @java.lang.Override
@@ -176,29 +176,29 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
+      if (cKOMAKMKPCH_ != 0) {
+        output.writeUInt32(1, cKOMAKMKPCH_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fGPPFLHBCHC_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 12, fGPPFLHBCHC_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 5, fGPPFLHBCHC_);
       }
-      if (cKOMAKMKPCH_ != 0) {
-        output.writeUInt32(15, cKOMAKMKPCH_);
+      if (retcode_ != 0) {
+        output.writeInt32(8, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fGPPFLHBCHC_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, fGPPFLHBCHC_);
-      }
       if (cKOMAKMKPCH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, cKOMAKMKPCH_);
+          .computeUInt32Size(1, cKOMAKMKPCH_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fGPPFLHBCHC_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, fGPPFLHBCHC_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, retcode_);
       }
       return size;
     }
@@ -477,20 +477,20 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
                 done = true;
                 break;
               case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 98: {
-                fGPPFLHBCHC_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 98
-              case 120: {
                 cKOMAKMKPCH_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 8
+              case 42: {
+                fGPPFLHBCHC_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 42
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -510,7 +510,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -518,7 +518,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -530,7 +530,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -542,7 +542,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object fGPPFLHBCHC_ = "";
       /**
-       * <code>string FGPPFLHBCHC = 12;</code>
+       * <code>string FGPPFLHBCHC = 5;</code>
        * @return The fGPPFLHBCHC.
        */
       public java.lang.String getFGPPFLHBCHC() {
@@ -558,7 +558,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string FGPPFLHBCHC = 12;</code>
+       * <code>string FGPPFLHBCHC = 5;</code>
        * @return The bytes for fGPPFLHBCHC.
        */
       public com.google.protobuf.ByteString
@@ -575,7 +575,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string FGPPFLHBCHC = 12;</code>
+       * <code>string FGPPFLHBCHC = 5;</code>
        * @param value The fGPPFLHBCHC to set.
        * @return This builder for chaining.
        */
@@ -588,7 +588,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string FGPPFLHBCHC = 12;</code>
+       * <code>string FGPPFLHBCHC = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearFGPPFLHBCHC() {
@@ -598,7 +598,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string FGPPFLHBCHC = 12;</code>
+       * <code>string FGPPFLHBCHC = 5;</code>
        * @param value The bytes for fGPPFLHBCHC to set.
        * @return This builder for chaining.
        */
@@ -614,7 +614,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cKOMAKMKPCH_ ;
       /**
-       * <code>uint32 CKOMAKMKPCH = 15;</code>
+       * <code>uint32 CKOMAKMKPCH = 1;</code>
        * @return The cKOMAKMKPCH.
        */
       @java.lang.Override
@@ -622,7 +622,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         return cKOMAKMKPCH_;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 15;</code>
+       * <code>uint32 CKOMAKMKPCH = 1;</code>
        * @param value The cKOMAKMKPCH to set.
        * @return This builder for chaining.
        */
@@ -634,7 +634,7 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CKOMAKMKPCH = 15;</code>
+       * <code>uint32 CKOMAKMKPCH = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCKOMAKMKPCH() {
@@ -710,8 +710,8 @@ public final class NAEJNNLANGMOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021NAEJNNLANGM.proto\"H\n\013NAEJNNLANGM\022\017\n\007re" +
-      "tcode\030\001 \001(\005\022\023\n\013FGPPFLHBCHC\030\014 \001(\t\022\023\n\013CKOM" +
-      "AKMKPCH\030\017 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "tcode\030\010 \001(\005\022\023\n\013FGPPFLHBCHC\030\005 \001(\t\022\023\n\013CKOM" +
+      "AKMKPCH\030\001 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

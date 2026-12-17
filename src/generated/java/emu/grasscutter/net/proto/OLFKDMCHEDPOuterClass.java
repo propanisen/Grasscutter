@@ -31,24 +31,24 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string product_id = 1;</code>
+     * <code>string product_id = 20000;</code>
      * @return The productId.
      */
     java.lang.String getProductId();
     /**
-     * <code>string product_id = 1;</code>
+     * <code>string product_id = 20000;</code>
      * @return The bytes for productId.
      */
     com.google.protobuf.ByteString
         getProductIdBytes();
 
     /**
-     * <code>string price_tier = 2;</code>
+     * <code>string price_tier = 20001;</code>
      * @return The priceTier.
      */
     java.lang.String getPriceTier();
     /**
-     * <code>string price_tier = 2;</code>
+     * <code>string price_tier = 20001;</code>
      * @return The bytes for priceTier.
      */
     com.google.protobuf.ByteString
@@ -98,11 +98,11 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.class, emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.Builder.class);
     }
 
-    public static final int PRODUCT_ID_FIELD_NUMBER = 1;
+    public static final int PRODUCT_ID_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private volatile java.lang.Object productId_ = "";
     /**
-     * <code>string product_id = 1;</code>
+     * <code>string product_id = 20000;</code>
      * @return The productId.
      */
     @java.lang.Override
@@ -119,7 +119,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string product_id = 1;</code>
+     * <code>string product_id = 20000;</code>
      * @return The bytes for productId.
      */
     @java.lang.Override
@@ -137,11 +137,11 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
 
-    public static final int PRICE_TIER_FIELD_NUMBER = 2;
+    public static final int PRICE_TIER_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private volatile java.lang.Object priceTier_ = "";
     /**
-     * <code>string price_tier = 2;</code>
+     * <code>string price_tier = 20001;</code>
      * @return The priceTier.
      */
     @java.lang.Override
@@ -158,7 +158,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string price_tier = 2;</code>
+     * <code>string price_tier = 20001;</code>
      * @return The bytes for priceTier.
      */
     @java.lang.Override
@@ -191,20 +191,20 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1, productId_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20000, productId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(priceTier_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, priceTier_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 20001, priceTier_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, productId_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, productId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(priceTier_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, priceTier_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20001, priceTier_);
       }
       return size;
     }
@@ -469,16 +469,16 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 160002: {
                 productId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 18: {
+              } // case 160002
+              case 160010: {
                 priceTier_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -498,7 +498,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object productId_ = "";
       /**
-       * <code>string product_id = 1;</code>
+       * <code>string product_id = 20000;</code>
        * @return The productId.
        */
       public java.lang.String getProductId() {
@@ -514,7 +514,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string product_id = 1;</code>
+       * <code>string product_id = 20000;</code>
        * @return The bytes for productId.
        */
       public com.google.protobuf.ByteString
@@ -531,7 +531,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string product_id = 1;</code>
+       * <code>string product_id = 20000;</code>
        * @param value The productId to set.
        * @return This builder for chaining.
        */
@@ -544,7 +544,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string product_id = 1;</code>
+       * <code>string product_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearProductId() {
@@ -554,7 +554,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string product_id = 1;</code>
+       * <code>string product_id = 20000;</code>
        * @param value The bytes for productId to set.
        * @return This builder for chaining.
        */
@@ -570,7 +570,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object priceTier_ = "";
       /**
-       * <code>string price_tier = 2;</code>
+       * <code>string price_tier = 20001;</code>
        * @return The priceTier.
        */
       public java.lang.String getPriceTier() {
@@ -586,7 +586,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string price_tier = 2;</code>
+       * <code>string price_tier = 20001;</code>
        * @return The bytes for priceTier.
        */
       public com.google.protobuf.ByteString
@@ -603,7 +603,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string price_tier = 2;</code>
+       * <code>string price_tier = 20001;</code>
        * @param value The priceTier to set.
        * @return This builder for chaining.
        */
@@ -616,7 +616,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string price_tier = 2;</code>
+       * <code>string price_tier = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPriceTier() {
@@ -626,7 +626,7 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string price_tier = 2;</code>
+       * <code>string price_tier = 20001;</code>
        * @param value The bytes for priceTier to set.
        * @return This builder for chaining.
        */
@@ -705,9 +705,9 @@ public final class OLFKDMCHEDPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021OLFKDMCHEDP.proto\"5\n\013OLFKDMCHEDP\022\022\n\npr" +
-      "oduct_id\030\001 \001(\t\022\022\n\nprice_tier\030\002 \001(\tB\033\n\031em" +
-      "u.grasscutter.net.protob\006proto3"
+      "\n\021OLFKDMCHEDP.proto\"9\n\013OLFKDMCHEDP\022\024\n\npr" +
+      "oduct_id\030\240\234\001 \001(\t\022\024\n\nprice_tier\030\241\234\001 \001(\tB\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

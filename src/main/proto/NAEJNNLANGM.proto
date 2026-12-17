@@ -3,7 +3,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 // Pinned 7.2 reference; unresolved field names retained.
 message NAEJNNLANGM {
-  int32 retcode = 1;
-  string FGPPFLHBCHC = 12;
-  uint32 CKOMAKMKPCH = 15;
+  int32 retcode = 8;
+  string FGPPFLHBCHC = 5;
+  uint32 CKOMAKMKPCH = 1;
 }

@@ -103,13 +103,13 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
     int getAFOELHPKJOP();
 
     /**
-     * <code>uint32 qte_count = 9;</code>
+     * <code>uint32 qte_count = 11;</code>
      * @return The qteCount.
      */
     int getQteCount();
 
     /**
-     * <code>uint32 score = 1;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     int getScore();
@@ -127,7 +127,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
     int getIDJGDOGIJFE();
 
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 12;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -302,10 +302,10 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
       return aFOELHPKJOP_;
     }
 
-    public static final int QTE_COUNT_FIELD_NUMBER = 9;
+    public static final int QTE_COUNT_FIELD_NUMBER = 11;
     private int qteCount_ = 0;
     /**
-     * <code>uint32 qte_count = 9;</code>
+     * <code>uint32 qte_count = 11;</code>
      * @return The qteCount.
      */
     @java.lang.Override
@@ -313,10 +313,10 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
       return qteCount_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 1;
+    public static final int SCORE_FIELD_NUMBER = 3;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 1;</code>
+     * <code>uint32 score = 3;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -346,10 +346,10 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
       return iDJGDOGIJFE_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 12;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 8;</code>
+     * <code>bool is_new_record = 12;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -372,13 +372,13 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (score_ != 0) {
-        output.writeUInt32(1, score_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(8, isNewRecord_);
+        output.writeUInt32(3, score_);
       }
       if (qteCount_ != 0) {
-        output.writeUInt32(9, qteCount_);
+        output.writeUInt32(11, qteCount_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(12, isNewRecord_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(13, levelId_);
@@ -410,15 +410,15 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
       int size = 0;
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, score_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isNewRecord_);
+          .computeUInt32Size(3, score_);
       }
       if (qteCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, qteCount_);
+          .computeUInt32Size(11, qteCount_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isNewRecord_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -899,21 +899,21 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 24: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 8
-              case 64: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 64
-              case 72: {
+              } // case 24
+              case 88: {
                 qteCount_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 72
+              } // case 88
+              case 96: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 96
               case 104: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
@@ -1585,7 +1585,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
 
       private int qteCount_ ;
       /**
-       * <code>uint32 qte_count = 9;</code>
+       * <code>uint32 qte_count = 11;</code>
        * @return The qteCount.
        */
       @java.lang.Override
@@ -1593,7 +1593,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
         return qteCount_;
       }
       /**
-       * <code>uint32 qte_count = 9;</code>
+       * <code>uint32 qte_count = 11;</code>
        * @param value The qteCount to set.
        * @return This builder for chaining.
        */
@@ -1605,7 +1605,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 qte_count = 9;</code>
+       * <code>uint32 qte_count = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearQteCount() {
@@ -1617,7 +1617,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
 
       private int score_ ;
       /**
-       * <code>uint32 score = 1;</code>
+       * <code>uint32 score = 3;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -1625,7 +1625,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
         return score_;
       }
       /**
-       * <code>uint32 score = 1;</code>
+       * <code>uint32 score = 3;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -1637,7 +1637,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 score = 1;</code>
+       * <code>uint32 score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -1713,7 +1713,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 12;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -1721,7 +1721,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 12;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -1733,7 +1733,7 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool is_new_record = 8;</code>
+       * <code>bool is_new_record = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -1814,9 +1814,9 @@ public final class LoliGolfDungeonSettleInfo extends com.google.protobuf.Generat
       "\"\n\013KHEMPDGCLGG\030\241\234\001 \003(\0132\013.Uint32Pair\022\025\n\013F" +
       "HKOLIDKNBA\030\242\234\001 \001(\r\022\025\n\013JOELLBHNGDL\030\243\234\001 \001(" +
       "\r\022\025\n\013BMMIKCIJLHN\030\244\234\001 \001(\r\022\025\n\013AFOELHPKJOP\030" +
-      "\245\234\001 \001(\r\022\021\n\tqte_count\030\t \001(\r\022\r\n\005score\030\001 \001(" +
+      "\245\234\001 \001(\r\022\021\n\tqte_count\030\013 \001(\r\022\r\n\005score\030\003 \001(" +
       "\r\022\020\n\010level_id\030\r \001(\r\022\025\n\013IDJGDOGIJFE\030\247\234\001 \001" +
-      "(\r\022\025\n\ris_new_record\030\010 \001(\010B\033\n\031emu.grasscu" +
+      "(\r\022\025\n\ris_new_record\030\014 \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

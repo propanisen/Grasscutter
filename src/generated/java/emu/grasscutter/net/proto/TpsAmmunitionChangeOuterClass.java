@@ -37,7 +37,7 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
     int getAmmunitionConfigId();
 
     /**
-     * <code>int32 change_count = 2;</code>
+     * <code>int32 change_count = 11;</code>
      * @return The changeCount.
      */
     int getChangeCount();
@@ -95,10 +95,10 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
       return ammunitionConfigId_;
     }
 
-    public static final int CHANGE_COUNT_FIELD_NUMBER = 2;
+    public static final int CHANGE_COUNT_FIELD_NUMBER = 11;
     private int changeCount_ = 0;
     /**
-     * <code>int32 change_count = 2;</code>
+     * <code>int32 change_count = 11;</code>
      * @return The changeCount.
      */
     @java.lang.Override
@@ -121,7 +121,7 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (changeCount_ != 0) {
-        output.writeInt32(2, changeCount_);
+        output.writeInt32(11, changeCount_);
       }
       if (ammunitionConfigId_ != 0) {
         output.writeUInt32(20000, ammunitionConfigId_);
@@ -132,7 +132,7 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (changeCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, changeCount_);
+          .computeInt32Size(11, changeCount_);
       }
       if (ammunitionConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -397,11 +397,11 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 88: {
                 changeCount_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 88
               case 160000: {
                 ammunitionConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -458,7 +458,7 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
 
       private int changeCount_ ;
       /**
-       * <code>int32 change_count = 2;</code>
+       * <code>int32 change_count = 11;</code>
        * @return The changeCount.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
         return changeCount_;
       }
       /**
-       * <code>int32 change_count = 2;</code>
+       * <code>int32 change_count = 11;</code>
        * @param value The changeCount to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>int32 change_count = 2;</code>
+       * <code>int32 change_count = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearChangeCount() {
@@ -555,7 +555,7 @@ public final class TpsAmmunitionChangeOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031TpsAmmunitionChange.proto\"K\n\023TpsAmmuni" +
       "tionChange\022\036\n\024ammunition_config_id\030\240\234\001 \001" +
-      "(\r\022\024\n\014change_count\030\002 \001(\005B\033\n\031emu.grasscut" +
+      "(\r\022\024\n\014change_count\030\013 \001(\005B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

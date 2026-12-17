@@ -10,7 +10,7 @@ message ScenePlayerSoundNotify {
     PlaySoundType_PLAY_SOUND_START = 1;
     PlaySoundType_PLAY_SOUND_STOP = 2;
   }
-  string sound_name = 6;
-  Vector play_pos = 13;
-  ScenePlayerSoundNotify.PlaySoundType play_type = 15;
+  string sound_name = 8;
+  Vector play_pos = 12;
+  ScenePlayerSoundNotify.PlaySoundType play_type = 5;
 }

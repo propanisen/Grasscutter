@@ -18,7 +18,7 @@ public class HandlerSeeMonsterReq extends PacketHandler {
                 monsterId = SeeMonsterReq.parseFrom(payload).getMonsterId();
             }
         } catch (Throwable ignored) {
-            monsterId = readVarintField(payload, 1);
+            monsterId = readVarintField(payload, 14);
         }
 
         if (monsterId > 0) {

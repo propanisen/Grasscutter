@@ -31,49 +31,49 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+     * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
      * @return A list containing the bJPDBEKODPL.
      */
     java.util.List<java.lang.Integer> getBJPDBEKODPLList();
     /**
-     * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+     * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
      * @return The count of bJPDBEKODPL.
      */
     int getBJPDBEKODPLCount();
     /**
-     * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+     * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
      * @param index The index of the element to return.
      * @return The bJPDBEKODPL at the given index.
      */
     int getBJPDBEKODPL(int index);
 
     /**
-     * <code>._OrderInfo order_info = 9;</code>
+     * <code>._OrderInfo order_info = 20001;</code>
      * @return Whether the orderInfo field is set.
      */
     boolean hasOrderInfo();
     /**
-     * <code>._OrderInfo order_info = 9;</code>
+     * <code>._OrderInfo order_info = 20001;</code>
      * @return The orderInfo.
      */
     emu.grasscutter.net.proto.OrderInfo._OrderInfo getOrderInfo();
     /**
-     * <code>._OrderInfo order_info = 9;</code>
+     * <code>._OrderInfo order_info = 20001;</code>
      */
     emu.grasscutter.net.proto.OrderInfo._OrderInfoOrBuilder getOrderInfoOrBuilder();
 
     /**
-     * <code>._ExamInfo exam_info = 7;</code>
+     * <code>._ExamInfo exam_info = 20002;</code>
      * @return Whether the examInfo field is set.
      */
     boolean hasExamInfo();
     /**
-     * <code>._ExamInfo exam_info = 7;</code>
+     * <code>._ExamInfo exam_info = 20002;</code>
      * @return The examInfo.
      */
     emu.grasscutter.net.proto.ExamInfo._ExamInfo getExamInfo();
     /**
-     * <code>._ExamInfo exam_info = 7;</code>
+     * <code>._ExamInfo exam_info = 20002;</code>
      */
     emu.grasscutter.net.proto.ExamInfo._ExamInfoOrBuilder getExamInfoOrBuilder();
 
@@ -128,8 +128,8 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      ORDER_INFO(9),
-      EXAM_INFO(7),
+      ORDER_INFO(20001),
+      EXAM_INFO(20002),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -147,8 +147,8 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 9: return ORDER_INFO;
-          case 7: return EXAM_INFO;
+          case 20001: return ORDER_INFO;
+          case 20002: return EXAM_INFO;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -164,12 +164,12 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
           detailCase_);
     }
 
-    public static final int BJPDBEKODPL_FIELD_NUMBER = 11;
+    public static final int BJPDBEKODPL_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList bJPDBEKODPL_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+     * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
      * @return A list containing the bJPDBEKODPL.
      */
     @java.lang.Override
@@ -178,14 +178,14 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
       return bJPDBEKODPL_;
     }
     /**
-     * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+     * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
      * @return The count of bJPDBEKODPL.
      */
     public int getBJPDBEKODPLCount() {
       return bJPDBEKODPL_.size();
     }
     /**
-     * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+     * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
      * @param index The index of the element to return.
      * @return The bJPDBEKODPL at the given index.
      */
@@ -194,63 +194,63 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int bJPDBEKODPLMemoizedSerializedSize = -1;
 
-    public static final int ORDER_INFO_FIELD_NUMBER = 9;
+    public static final int ORDER_INFO_FIELD_NUMBER = 20001;
     /**
-     * <code>._OrderInfo order_info = 9;</code>
+     * <code>._OrderInfo order_info = 20001;</code>
      * @return Whether the orderInfo field is set.
      */
     @java.lang.Override
     public boolean hasOrderInfo() {
-      return detailCase_ == 9;
+      return detailCase_ == 20001;
     }
     /**
-     * <code>._OrderInfo order_info = 9;</code>
+     * <code>._OrderInfo order_info = 20001;</code>
      * @return The orderInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OrderInfo._OrderInfo getOrderInfo() {
-      if (detailCase_ == 9) {
+      if (detailCase_ == 20001) {
          return (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_;
       }
       return emu.grasscutter.net.proto.OrderInfo._OrderInfo.getDefaultInstance();
     }
     /**
-     * <code>._OrderInfo order_info = 9;</code>
+     * <code>._OrderInfo order_info = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OrderInfo._OrderInfoOrBuilder getOrderInfoOrBuilder() {
-      if (detailCase_ == 9) {
+      if (detailCase_ == 20001) {
          return (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_;
       }
       return emu.grasscutter.net.proto.OrderInfo._OrderInfo.getDefaultInstance();
     }
 
-    public static final int EXAM_INFO_FIELD_NUMBER = 7;
+    public static final int EXAM_INFO_FIELD_NUMBER = 20002;
     /**
-     * <code>._ExamInfo exam_info = 7;</code>
+     * <code>._ExamInfo exam_info = 20002;</code>
      * @return Whether the examInfo field is set.
      */
     @java.lang.Override
     public boolean hasExamInfo() {
-      return detailCase_ == 7;
+      return detailCase_ == 20002;
     }
     /**
-     * <code>._ExamInfo exam_info = 7;</code>
+     * <code>._ExamInfo exam_info = 20002;</code>
      * @return The examInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExamInfo._ExamInfo getExamInfo() {
-      if (detailCase_ == 7) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_;
       }
       return emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance();
     }
     /**
-     * <code>._ExamInfo exam_info = 7;</code>
+     * <code>._ExamInfo exam_info = 20002;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ExamInfo._ExamInfoOrBuilder getExamInfoOrBuilder() {
-      if (detailCase_ == 7) {
+      if (detailCase_ == 20002) {
          return (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_;
       }
       return emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance();
@@ -271,31 +271,23 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (detailCase_ == 7) {
-        output.writeMessage(7, (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_);
-      }
-      if (detailCase_ == 9) {
-        output.writeMessage(9, (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_);
-      }
       if (getBJPDBEKODPLList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(bJPDBEKODPLMemoizedSerializedSize);
       }
       for (int i = 0; i < bJPDBEKODPL_.size(); i++) {
         output.writeUInt32NoTag(bJPDBEKODPL_.getInt(i));
       }
+      if (detailCase_ == 20001) {
+        output.writeMessage(20001, (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_);
+      }
+      if (detailCase_ == 20002) {
+        output.writeMessage(20002, (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (detailCase_ == 7) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_);
-      }
-      if (detailCase_ == 9) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < bJPDBEKODPL_.size(); i++) {
@@ -304,11 +296,19 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getBJPDBEKODPLList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         bJPDBEKODPLMemoizedSerializedSize = dataSize;
+      }
+      if (detailCase_ == 20001) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20001, (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_);
+      }
+      if (detailCase_ == 20002) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20002, (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_);
       }
       return size;
     }
@@ -338,11 +338,11 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
           .equals(other.getBJPDBEKODPLList())) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 9:
+        case 20001:
           if (!getOrderInfo()
               .equals(other.getOrderInfo())) return false;
           break;
-        case 7:
+        case 20002:
           if (!getExamInfo()
               .equals(other.getExamInfo())) return false;
           break;
@@ -365,11 +365,11 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         hash = (53 * hash) + getBJPDBEKODPLList().hashCode();
       }
       switch (detailCase_) {
-        case 9:
+        case 20001:
           hash = (37 * hash) + ORDER_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getOrderInfo().hashCode();
           break;
-        case 7:
+        case 20002:
           hash = (37 * hash) + EXAM_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getExamInfo().hashCode();
           break;
@@ -559,11 +559,11 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartialOneofs(emu.grasscutter.net.proto.KKILGCLBMCJOuterClass.KKILGCLBMCJ result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 9 &&
+        if (detailCase_ == 20001 &&
             orderInfoBuilder_ != null) {
           result.detail_ = orderInfoBuilder_.build();
         }
-        if (detailCase_ == 7 &&
+        if (detailCase_ == 20002 &&
             examInfoBuilder_ != null) {
           result.detail_ = examInfoBuilder_.build();
         }
@@ -629,27 +629,13 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 58: {
-                input.readMessage(
-                    internalGetExamInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 7;
-                break;
-              } // case 58
-              case 74: {
-                input.readMessage(
-                    internalGetOrderInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 9;
-                break;
-              } // case 74
-              case 88: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureBJPDBEKODPLIsMutable();
                 bJPDBEKODPL_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBJPDBEKODPLIsMutable();
@@ -658,7 +644,21 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 160002
+              case 160010: {
+                input.readMessage(
+                    internalGetOrderInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 20001;
+                break;
+              } // case 160010
+              case 160018: {
+                input.readMessage(
+                    internalGetExamInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 20002;
+                break;
+              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -699,7 +699,7 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+       * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
        * @return A list containing the bJPDBEKODPL.
        */
       public java.util.List<java.lang.Integer>
@@ -708,14 +708,14 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         return bJPDBEKODPL_;
       }
       /**
-       * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+       * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
        * @return The count of bJPDBEKODPL.
        */
       public int getBJPDBEKODPLCount() {
         return bJPDBEKODPL_.size();
       }
       /**
-       * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+       * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
        * @param index The index of the element to return.
        * @return The bJPDBEKODPL at the given index.
        */
@@ -723,7 +723,7 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         return bJPDBEKODPL_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+       * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
        * @param index The index to set the value at.
        * @param value The bJPDBEKODPL to set.
        * @return This builder for chaining.
@@ -738,7 +738,7 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+       * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
        * @param value The bJPDBEKODPL to add.
        * @return This builder for chaining.
        */
@@ -751,7 +751,7 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+       * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
        * @param values The bJPDBEKODPL to add.
        * @return This builder for chaining.
        */
@@ -765,7 +765,7 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BJPDBEKODPL = 11;</code>
+       * <code>repeated uint32 BJPDBEKODPL = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBJPDBEKODPL() {
@@ -778,33 +778,33 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OrderInfo._OrderInfo, emu.grasscutter.net.proto.OrderInfo._OrderInfo.Builder, emu.grasscutter.net.proto.OrderInfo._OrderInfoOrBuilder> orderInfoBuilder_;
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        * @return Whether the orderInfo field is set.
        */
       @java.lang.Override
       public boolean hasOrderInfo() {
-        return detailCase_ == 9;
+        return detailCase_ == 20001;
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        * @return The orderInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OrderInfo._OrderInfo getOrderInfo() {
         if (orderInfoBuilder_ == null) {
-          if (detailCase_ == 9) {
+          if (detailCase_ == 20001) {
             return (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_;
           }
           return emu.grasscutter.net.proto.OrderInfo._OrderInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 9) {
+          if (detailCase_ == 20001) {
             return orderInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.OrderInfo._OrderInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        */
       public Builder setOrderInfo(emu.grasscutter.net.proto.OrderInfo._OrderInfo value) {
         if (orderInfoBuilder_ == null) {
@@ -814,11 +814,11 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           orderInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 9;
+        detailCase_ = 20001;
         return this;
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        */
       public Builder setOrderInfo(
           emu.grasscutter.net.proto.OrderInfo._OrderInfo.Builder builderForValue) {
@@ -828,15 +828,15 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           orderInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 9;
+        detailCase_ = 20001;
         return this;
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        */
       public Builder mergeOrderInfo(emu.grasscutter.net.proto.OrderInfo._OrderInfo value) {
         if (orderInfoBuilder_ == null) {
-          if (detailCase_ == 9 &&
+          if (detailCase_ == 20001 &&
               detail_ != emu.grasscutter.net.proto.OrderInfo._OrderInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.OrderInfo._OrderInfo.newBuilder((emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -845,27 +845,27 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 9) {
+          if (detailCase_ == 20001) {
             orderInfoBuilder_.mergeFrom(value);
           } else {
             orderInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 9;
+        detailCase_ = 20001;
         return this;
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        */
       public Builder clearOrderInfo() {
         if (orderInfoBuilder_ == null) {
-          if (detailCase_ == 9) {
+          if (detailCase_ == 20001) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 9) {
+          if (detailCase_ == 20001) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -874,33 +874,33 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        */
       public emu.grasscutter.net.proto.OrderInfo._OrderInfo.Builder getOrderInfoBuilder() {
         return internalGetOrderInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.OrderInfo._OrderInfoOrBuilder getOrderInfoOrBuilder() {
-        if ((detailCase_ == 9) && (orderInfoBuilder_ != null)) {
+        if ((detailCase_ == 20001) && (orderInfoBuilder_ != null)) {
           return orderInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 9) {
+          if (detailCase_ == 20001) {
             return (emu.grasscutter.net.proto.OrderInfo._OrderInfo) detail_;
           }
           return emu.grasscutter.net.proto.OrderInfo._OrderInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._OrderInfo order_info = 9;</code>
+       * <code>._OrderInfo order_info = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.OrderInfo._OrderInfo, emu.grasscutter.net.proto.OrderInfo._OrderInfo.Builder, emu.grasscutter.net.proto.OrderInfo._OrderInfoOrBuilder> 
           internalGetOrderInfoFieldBuilder() {
         if (orderInfoBuilder_ == null) {
-          if (!(detailCase_ == 9)) {
+          if (!(detailCase_ == 20001)) {
             detail_ = emu.grasscutter.net.proto.OrderInfo._OrderInfo.getDefaultInstance();
           }
           orderInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -910,7 +910,7 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 9;
+        detailCase_ = 20001;
         onChanged();
         return orderInfoBuilder_;
       }
@@ -918,33 +918,33 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ExamInfo._ExamInfo, emu.grasscutter.net.proto.ExamInfo._ExamInfo.Builder, emu.grasscutter.net.proto.ExamInfo._ExamInfoOrBuilder> examInfoBuilder_;
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        * @return Whether the examInfo field is set.
        */
       @java.lang.Override
       public boolean hasExamInfo() {
-        return detailCase_ == 7;
+        return detailCase_ == 20002;
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        * @return The examInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ExamInfo._ExamInfo getExamInfo() {
         if (examInfoBuilder_ == null) {
-          if (detailCase_ == 7) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_;
           }
           return emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 7) {
+          if (detailCase_ == 20002) {
             return examInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        */
       public Builder setExamInfo(emu.grasscutter.net.proto.ExamInfo._ExamInfo value) {
         if (examInfoBuilder_ == null) {
@@ -954,11 +954,11 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           examInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 7;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        */
       public Builder setExamInfo(
           emu.grasscutter.net.proto.ExamInfo._ExamInfo.Builder builderForValue) {
@@ -968,15 +968,15 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           examInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 7;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        */
       public Builder mergeExamInfo(emu.grasscutter.net.proto.ExamInfo._ExamInfo value) {
         if (examInfoBuilder_ == null) {
-          if (detailCase_ == 7 &&
+          if (detailCase_ == 20002 &&
               detail_ != emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ExamInfo._ExamInfo.newBuilder((emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -985,27 +985,27 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
           }
           onChanged();
         } else {
-          if (detailCase_ == 7) {
+          if (detailCase_ == 20002) {
             examInfoBuilder_.mergeFrom(value);
           } else {
             examInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 7;
+        detailCase_ = 20002;
         return this;
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        */
       public Builder clearExamInfo() {
         if (examInfoBuilder_ == null) {
-          if (detailCase_ == 7) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 7) {
+          if (detailCase_ == 20002) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1014,33 +1014,33 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        */
       public emu.grasscutter.net.proto.ExamInfo._ExamInfo.Builder getExamInfoBuilder() {
         return internalGetExamInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ExamInfo._ExamInfoOrBuilder getExamInfoOrBuilder() {
-        if ((detailCase_ == 7) && (examInfoBuilder_ != null)) {
+        if ((detailCase_ == 20002) && (examInfoBuilder_ != null)) {
           return examInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 7) {
+          if (detailCase_ == 20002) {
             return (emu.grasscutter.net.proto.ExamInfo._ExamInfo) detail_;
           }
           return emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ExamInfo exam_info = 7;</code>
+       * <code>._ExamInfo exam_info = 20002;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ExamInfo._ExamInfo, emu.grasscutter.net.proto.ExamInfo._ExamInfo.Builder, emu.grasscutter.net.proto.ExamInfo._ExamInfoOrBuilder> 
           internalGetExamInfoFieldBuilder() {
         if (examInfoBuilder_ == null) {
-          if (!(detailCase_ == 7)) {
+          if (!(detailCase_ == 20002)) {
             detail_ = emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance();
           }
           examInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1050,7 +1050,7 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 7;
+        detailCase_ = 20002;
         onChanged();
         return examInfoBuilder_;
       }
@@ -1121,11 +1121,11 @@ public final class KKILGCLBMCJOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021KKILGCLBMCJ.proto\032\017_ExamInfo.proto\032\020_O" +
-      "rderInfo.proto\"p\n\013KKILGCLBMCJ\022\023\n\013BJPDBEK" +
-      "ODPL\030\013 \003(\r\022!\n\norder_info\030\t \001(\0132\013._OrderI" +
-      "nfoH\000\022\037\n\texam_info\030\007 \001(\0132\n._ExamInfoH\000B\010" +
-      "\n\006detailB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "rderInfo.proto\"v\n\013KKILGCLBMCJ\022\025\n\013BJPDBEK" +
+      "ODPL\030\240\234\001 \003(\r\022#\n\norder_info\030\241\234\001 \001(\0132\013._Or" +
+      "derInfoH\000\022!\n\texam_info\030\242\234\001 \001(\0132\n._ExamIn" +
+      "foH\000B\010\n\006detailB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,19 +31,19 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param = 8;</code>
+     * <code>uint32 param = 20000;</code>
      * @return The param.
      */
     int getParam();
 
     /**
-     * <code>uint32 avatar_type = 4;</code>
+     * <code>uint32 avatar_type = 20001;</code>
      * @return The avatarType.
      */
     int getAvatarType();
 
     /**
-     * <code>uint32 LHBDPFNAFJO = 14;</code>
+     * <code>uint32 LHBDPFNAFJO = 20002;</code>
      * @return The lHBDPFNAFJO.
      */
     int getLHBDPFNAFJO();
@@ -90,10 +90,10 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.class, emu.grasscutter.net.proto.AFCJANIEJKCOuterClass.AFCJANIEJKC.Builder.class);
     }
 
-    public static final int PARAM_FIELD_NUMBER = 8;
+    public static final int PARAM_FIELD_NUMBER = 20000;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 8;</code>
+     * <code>uint32 param = 20000;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
       return param_;
     }
 
-    public static final int AVATAR_TYPE_FIELD_NUMBER = 4;
+    public static final int AVATAR_TYPE_FIELD_NUMBER = 20001;
     private int avatarType_ = 0;
     /**
-     * <code>uint32 avatar_type = 4;</code>
+     * <code>uint32 avatar_type = 20001;</code>
      * @return The avatarType.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
       return avatarType_;
     }
 
-    public static final int LHBDPFNAFJO_FIELD_NUMBER = 14;
+    public static final int LHBDPFNAFJO_FIELD_NUMBER = 20002;
     private int lHBDPFNAFJO_ = 0;
     /**
-     * <code>uint32 LHBDPFNAFJO = 14;</code>
+     * <code>uint32 LHBDPFNAFJO = 20002;</code>
      * @return The lHBDPFNAFJO.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarType_ != 0) {
-        output.writeUInt32(4, avatarType_);
-      }
       if (param_ != 0) {
-        output.writeUInt32(8, param_);
+        output.writeUInt32(20000, param_);
+      }
+      if (avatarType_ != 0) {
+        output.writeUInt32(20001, avatarType_);
       }
       if (lHBDPFNAFJO_ != 0) {
-        output.writeUInt32(14, lHBDPFNAFJO_);
+        output.writeUInt32(20002, lHBDPFNAFJO_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, avatarType_);
-      }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, param_);
+          .computeUInt32Size(20000, param_);
+      }
+      if (avatarType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, avatarType_);
       }
       if (lHBDPFNAFJO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, lHBDPFNAFJO_);
+          .computeUInt32Size(20002, lHBDPFNAFJO_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
-                avatarType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 64: {
+              case 160000: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 112: {
+              } // case 160000
+              case 160008: {
+                avatarType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
                 lHBDPFNAFJO_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int param_ ;
       /**
-       * <code>uint32 param = 8;</code>
+       * <code>uint32 param = 20000;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
         return param_;
       }
       /**
-       * <code>uint32 param = 8;</code>
+       * <code>uint32 param = 20000;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 param = 8;</code>
+       * <code>uint32 param = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -498,7 +498,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int avatarType_ ;
       /**
-       * <code>uint32 avatar_type = 4;</code>
+       * <code>uint32 avatar_type = 20001;</code>
        * @return The avatarType.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
         return avatarType_;
       }
       /**
-       * <code>uint32 avatar_type = 4;</code>
+       * <code>uint32 avatar_type = 20001;</code>
        * @param value The avatarType to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 avatar_type = 4;</code>
+       * <code>uint32 avatar_type = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarType() {
@@ -530,7 +530,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lHBDPFNAFJO_ ;
       /**
-       * <code>uint32 LHBDPFNAFJO = 14;</code>
+       * <code>uint32 LHBDPFNAFJO = 20002;</code>
        * @return The lHBDPFNAFJO.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
         return lHBDPFNAFJO_;
       }
       /**
-       * <code>uint32 LHBDPFNAFJO = 14;</code>
+       * <code>uint32 LHBDPFNAFJO = 20002;</code>
        * @param value The lHBDPFNAFJO to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LHBDPFNAFJO = 14;</code>
+       * <code>uint32 LHBDPFNAFJO = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLHBDPFNAFJO() {
@@ -625,10 +625,10 @@ public final class AFCJANIEJKCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021AFCJANIEJKC.proto\"F\n\013AFCJANIEJKC\022\r\n\005pa" +
-      "ram\030\010 \001(\r\022\023\n\013avatar_type\030\004 \001(\r\022\023\n\013LHBDPF" +
-      "NAFJO\030\016 \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "\n\021AFCJANIEJKC.proto\"L\n\013AFCJANIEJKC\022\017\n\005pa" +
+      "ram\030\240\234\001 \001(\r\022\025\n\013avatar_type\030\241\234\001 \001(\r\022\025\n\013LH" +
+      "BDPFNAFJO\030\242\234\001 \001(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

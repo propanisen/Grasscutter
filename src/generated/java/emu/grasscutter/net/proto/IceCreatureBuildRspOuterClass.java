@@ -31,33 +31,33 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IceCreatureLimitType limit_type = 12;</code>
+     * <code>.IceCreatureLimitType limit_type = 9;</code>
      * @return The enum numeric value on the wire for limitType.
      */
     int getLimitTypeValue();
     /**
-     * <code>.IceCreatureLimitType limit_type = 12;</code>
+     * <code>.IceCreatureLimitType limit_type = 9;</code>
      * @return The limitType.
      */
     emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType getLimitType();
 
     /**
-     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
      * @return Whether the iceCreatureGadgetInfo field is set.
      */
     boolean hasIceCreatureGadgetInfo();
     /**
-     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
      * @return The iceCreatureGadgetInfo.
      */
     emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo getIceCreatureGadgetInfo();
     /**
-     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
      */
     emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder getIceCreatureGadgetInfoOrBuilder();
 
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -106,17 +106,17 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int LIMIT_TYPE_FIELD_NUMBER = 12;
+    public static final int LIMIT_TYPE_FIELD_NUMBER = 9;
     private int limitType_ = 0;
     /**
-     * <code>.IceCreatureLimitType limit_type = 12;</code>
+     * <code>.IceCreatureLimitType limit_type = 9;</code>
      * @return The enum numeric value on the wire for limitType.
      */
     @java.lang.Override public int getLimitTypeValue() {
       return limitType_;
     }
     /**
-     * <code>.IceCreatureLimitType limit_type = 12;</code>
+     * <code>.IceCreatureLimitType limit_type = 9;</code>
      * @return The limitType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType getLimitType() {
@@ -124,10 +124,10 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
       return result == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.UNRECOGNIZED : result;
     }
 
-    public static final int ICE_CREATURE_GADGET_INFO_FIELD_NUMBER = 8;
+    public static final int ICE_CREATURE_GADGET_INFO_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo iceCreatureGadgetInfo_;
     /**
-     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
      * @return Whether the iceCreatureGadgetInfo field is set.
      */
     @java.lang.Override
@@ -135,7 +135,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
      * @return The iceCreatureGadgetInfo.
      */
     @java.lang.Override
@@ -143,17 +143,17 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
       return iceCreatureGadgetInfo_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.getDefaultInstance() : iceCreatureGadgetInfo_;
     }
     /**
-     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+     * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder getIceCreatureGadgetInfoOrBuilder() {
       return iceCreatureGadgetInfo_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.getDefaultInstance() : iceCreatureGadgetInfo_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -176,13 +176,13 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getIceCreatureGadgetInfo());
+        output.writeMessage(6, getIceCreatureGadgetInfo());
       }
       if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeInt32(8, retcode_);
       }
       if (limitType_ != emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_NONE.getNumber()) {
-        output.writeEnum(12, limitType_);
+        output.writeEnum(9, limitType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,15 +190,15 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getIceCreatureGadgetInfo());
+          .computeMessageSize(6, getIceCreatureGadgetInfo());
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeInt32Size(8, retcode_);
       }
       if (limitType_ != emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(12, limitType_);
+          .computeEnumSize(9, limitType_);
       }
       return size;
     }
@@ -489,23 +489,23 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 50: {
                 input.readMessage(
                     internalGetIceCreatureGadgetInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 66
-              case 88: {
+              } // case 50
+              case 64: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 96: {
+              } // case 64
+              case 72: {
                 limitType_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -525,14 +525,14 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
 
       private int limitType_ = 0;
       /**
-       * <code>.IceCreatureLimitType limit_type = 12;</code>
+       * <code>.IceCreatureLimitType limit_type = 9;</code>
        * @return The enum numeric value on the wire for limitType.
        */
       @java.lang.Override public int getLimitTypeValue() {
         return limitType_;
       }
       /**
-       * <code>.IceCreatureLimitType limit_type = 12;</code>
+       * <code>.IceCreatureLimitType limit_type = 9;</code>
        * @param value The enum numeric value on the wire for limitType to set.
        * @return This builder for chaining.
        */
@@ -543,7 +543,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.IceCreatureLimitType limit_type = 12;</code>
+       * <code>.IceCreatureLimitType limit_type = 9;</code>
        * @return The limitType.
        */
       @java.lang.Override
@@ -552,7 +552,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return result == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.IceCreatureLimitType limit_type = 12;</code>
+       * <code>.IceCreatureLimitType limit_type = 9;</code>
        * @param value The limitType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -565,7 +565,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.IceCreatureLimitType limit_type = 12;</code>
+       * <code>.IceCreatureLimitType limit_type = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLimitType() {
@@ -579,14 +579,14 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder> iceCreatureGadgetInfoBuilder_;
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        * @return Whether the iceCreatureGadgetInfo field is set.
        */
       public boolean hasIceCreatureGadgetInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        * @return The iceCreatureGadgetInfo.
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo getIceCreatureGadgetInfo() {
@@ -597,7 +597,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        */
       public Builder setIceCreatureGadgetInfo(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo value) {
         if (iceCreatureGadgetInfoBuilder_ == null) {
@@ -611,7 +611,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        */
       public Builder setIceCreatureGadgetInfo(
           emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder builderForValue) {
@@ -625,7 +625,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        */
       public Builder mergeIceCreatureGadgetInfo(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo value) {
         if (iceCreatureGadgetInfoBuilder_ == null) {
@@ -646,7 +646,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        */
       public Builder clearIceCreatureGadgetInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -659,7 +659,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder getIceCreatureGadgetInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -667,7 +667,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return internalGetIceCreatureGadgetInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        */
       public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder getIceCreatureGadgetInfoOrBuilder() {
         if (iceCreatureGadgetInfoBuilder_ != null) {
@@ -678,7 +678,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 8;</code>
+       * <code>.IceCreatureGadgetInfo ice_creature_gadget_info = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.Builder, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfoOrBuilder> 
@@ -696,7 +696,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -704,7 +704,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -716,7 +716,7 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -793,9 +793,9 @@ public final class IceCreatureBuildRspOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031IceCreatureBuildRsp.proto\032\033IceCreature" +
       "GadgetInfo.proto\"\213\001\n\023IceCreatureBuildRsp" +
-      "\022)\n\nlimit_type\030\014 \001(\0162\025.IceCreatureLimitT" +
-      "ype\0228\n\030ice_creature_gadget_info\030\010 \001(\0132\026." +
-      "IceCreatureGadgetInfo\022\017\n\007retcode\030\013 \001(\005B\033" +
+      "\022)\n\nlimit_type\030\t \001(\0162\025.IceCreatureLimitT" +
+      "ype\0228\n\030ice_creature_gadget_info\030\006 \001(\0132\026." +
+      "IceCreatureGadgetInfo\022\017\n\007retcode\030\010 \001(\005B\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

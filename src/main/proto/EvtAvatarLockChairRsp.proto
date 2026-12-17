@@ -5,9 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message EvtAvatarLockChairRsp {
-  Vector position = 13;
-  int32 retcode = 4;
-  int32 direction = 11;
-  uint32 entity_id = 14;
-  uint64 chair_id = 1;
+  Vector position = 11;
+  int32 retcode = 1;
+  int32 direction = 6;
+  uint32 entity_id = 13;
+  uint64 chair_id = 10;
 }

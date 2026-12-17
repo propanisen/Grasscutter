@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "_ActivityAvatarInfo.proto";
 
 message NOJCFCNEIMJ {
-  repeated _ActivityAvatarInfo avatar_info_list = 2;
-  uint32 difficulty = 13;
-  uint32 BOAKDOGPPPG = 15;
-  bool IMEPIKDEFHA = 4;
+  repeated _ActivityAvatarInfo avatar_info_list = 20000;
+  uint32 difficulty = 20001;
+  uint32 BOAKDOGPPPG = 20002;
+  bool IMEPIKDEFHA = 20003;
 }

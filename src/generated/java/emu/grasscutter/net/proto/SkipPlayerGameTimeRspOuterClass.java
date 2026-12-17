@@ -31,19 +31,19 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 20000;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 client_game_time = 7;</code>
+     * <code>uint32 client_game_time = 20001;</code>
      * @return The clientGameTime.
      */
     int getClientGameTime();
 
     /**
-     * <code>uint32 game_time = 13;</code>
+     * <code>uint32 game_time = 20002;</code>
      * @return The gameTime.
      */
     int getGameTime();
@@ -90,10 +90,10 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.SkipPlayerGameTimeRspOuterClass.SkipPlayerGameTimeRsp.class, emu.grasscutter.net.proto.SkipPlayerGameTimeRspOuterClass.SkipPlayerGameTimeRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 20000;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 20000;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
       return retcode_;
     }
 
-    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 7;
+    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 20001;
     private int clientGameTime_ = 0;
     /**
-     * <code>uint32 client_game_time = 7;</code>
+     * <code>uint32 client_game_time = 20001;</code>
      * @return The clientGameTime.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
       return clientGameTime_;
     }
 
-    public static final int GAME_TIME_FIELD_NUMBER = 13;
+    public static final int GAME_TIME_FIELD_NUMBER = 20002;
     private int gameTime_ = 0;
     /**
-     * <code>uint32 game_time = 13;</code>
+     * <code>uint32 game_time = 20002;</code>
      * @return The gameTime.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
+        output.writeInt32(20000, retcode_);
       }
       if (clientGameTime_ != 0) {
-        output.writeUInt32(7, clientGameTime_);
+        output.writeUInt32(20001, clientGameTime_);
       }
       if (gameTime_ != 0) {
-        output.writeUInt32(13, gameTime_);
+        output.writeUInt32(20002, gameTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
+          .computeInt32Size(20000, retcode_);
       }
       if (clientGameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, clientGameTime_);
+          .computeUInt32Size(20001, clientGameTime_);
       }
       if (gameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, gameTime_);
+          .computeUInt32Size(20002, gameTime_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 160000: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 56: {
+              } // case 160000
+              case 160008: {
                 clientGameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 104: {
+              } // case 160008
+              case 160016: {
                 gameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 20000;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 20000;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -498,7 +498,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
 
       private int clientGameTime_ ;
       /**
-       * <code>uint32 client_game_time = 7;</code>
+       * <code>uint32 client_game_time = 20001;</code>
        * @return The clientGameTime.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
         return clientGameTime_;
       }
       /**
-       * <code>uint32 client_game_time = 7;</code>
+       * <code>uint32 client_game_time = 20001;</code>
        * @param value The clientGameTime to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 client_game_time = 7;</code>
+       * <code>uint32 client_game_time = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientGameTime() {
@@ -530,7 +530,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
 
       private int gameTime_ ;
       /**
-       * <code>uint32 game_time = 13;</code>
+       * <code>uint32 game_time = 20002;</code>
        * @return The gameTime.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
         return gameTime_;
       }
       /**
-       * <code>uint32 game_time = 13;</code>
+       * <code>uint32 game_time = 20002;</code>
        * @param value The gameTime to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 game_time = 13;</code>
+       * <code>uint32 game_time = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameTime() {
@@ -625,10 +625,10 @@ public final class SkipPlayerGameTimeRspOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033SkipPlayerGameTimeRsp.proto\"U\n\025SkipPla" +
-      "yerGameTimeRsp\022\017\n\007retcode\030\006 \001(\005\022\030\n\020clien" +
-      "t_game_time\030\007 \001(\r\022\021\n\tgame_time\030\r \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\033SkipPlayerGameTimeRsp.proto\"[\n\025SkipPla" +
+      "yerGameTimeRsp\022\021\n\007retcode\030\240\234\001 \001(\005\022\032\n\020cli" +
+      "ent_game_time\030\241\234\001 \001(\r\022\023\n\tgame_time\030\242\234\001 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

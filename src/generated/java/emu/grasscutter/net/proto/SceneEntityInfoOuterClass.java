@@ -70,17 +70,17 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         int index);
 
     /**
-     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
      * @return Whether the kCKNNKCAFCE field is set.
      */
     boolean hasKCKNNKCAFCE();
     /**
-     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
      * @return The kCKNNKCAFCE.
      */
     emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA getKCKNNKCAFCE();
     /**
-     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
      */
     emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKCKNNKCAFCEOrBuilder();
 
@@ -209,17 +209,17 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         int index);
 
     /**
-     * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+     * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
      * @return Whether the dGACEKDBNKC field is set.
      */
     boolean hasDGACEKDBNKC();
     /**
-     * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+     * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
      * @return The dGACEKDBNKC.
      */
     emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL getDGACEKDBNKC();
     /**
-     * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+     * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
      */
     emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFLOrBuilder getDGACEKDBNKCOrBuilder();
 
@@ -545,10 +545,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       return fightPropList_.get(index);
     }
 
-    public static final int KCKNNKCAFCE_FIELD_NUMBER = 24;
+    public static final int KCKNNKCAFCE_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA kCKNNKCAFCE_;
     /**
-     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
      * @return Whether the kCKNNKCAFCE field is set.
      */
     @java.lang.Override
@@ -556,7 +556,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
      * @return The kCKNNKCAFCE.
      */
     @java.lang.Override
@@ -564,7 +564,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       return kCKNNKCAFCE_ == null ? emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.getDefaultInstance() : kCKNNKCAFCE_;
     }
     /**
-     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+     * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKCKNNKCAFCEOrBuilder() {
@@ -796,10 +796,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       return entityEnvironmentInfoList_.get(index);
     }
 
-    public static final int DGACEKDBNKC_FIELD_NUMBER = 27;
+    public static final int DGACEKDBNKC_FIELD_NUMBER = 20001;
     private emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL dGACEKDBNKC_;
     /**
-     * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+     * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
      * @return Whether the dGACEKDBNKC field is set.
      */
     @java.lang.Override
@@ -807,7 +807,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+     * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
      * @return The dGACEKDBNKC.
      */
     @java.lang.Override
@@ -815,7 +815,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       return dGACEKDBNKC_ == null ? emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL.getDefaultInstance() : dGACEKDBNKC_;
     }
     /**
-     * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+     * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFLOrBuilder getDGACEKDBNKCOrBuilder() {
@@ -1183,17 +1183,17 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       for (int i = 0; i < serverBuffList_.size(); i++) {
         output.writeMessage(23, serverBuffList_.get(i));
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(24, getKCKNNKCAFCE());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(25, getInterpolateMoveInfo());
       }
       if (lDAODDFLPGB_ != 0) {
         output.writeUInt32(26, lDAODDFLPGB_);
       }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(20000, getKCKNNKCAFCE());
+      }
       if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(27, getDGACEKDBNKC());
+        output.writeMessage(20001, getDGACEKDBNKC());
       }
       getUnknownFields().writeTo(output);
     }
@@ -1303,10 +1303,6 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
             }
             size += 2 * count;
           }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(24, getKCKNNKCAFCE());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(25, getInterpolateMoveInfo());
@@ -1315,9 +1311,13 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(26, lDAODDFLPGB_);
       }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20000, getKCKNNKCAFCE());
+      }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(27, getDGACEKDBNKC());
+          .computeMessageSize(20001, getDGACEKDBNKC());
       }
       return size;
     }
@@ -2303,13 +2303,6 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
                 }
                 break;
               } // case 186
-              case 194: {
-                input.readMessage(
-                    internalGetKCKNNKCAFCEFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 194
               case 202: {
                 input.readMessage(
                     internalGetInterpolateMoveInfoFieldBuilder().getBuilder(),
@@ -2322,13 +2315,20 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
                 bitField0_ |= 0x00040000;
                 break;
               } // case 208
-              case 218: {
+              case 160002: {
+                input.readMessage(
+                    internalGetKCKNNKCAFCEFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160002
+              case 160010: {
                 input.readMessage(
                     internalGetDGACEKDBNKCFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 218
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2718,14 +2718,14 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder> kCKNNKCAFCEBuilder_;
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        * @return Whether the kCKNNKCAFCE field is set.
        */
       public boolean hasKCKNNKCAFCE() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        * @return The kCKNNKCAFCE.
        */
       public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA getKCKNNKCAFCE() {
@@ -2736,7 +2736,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        */
       public Builder setKCKNNKCAFCE(emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA value) {
         if (kCKNNKCAFCEBuilder_ == null) {
@@ -2750,7 +2750,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        */
       public Builder setKCKNNKCAFCE(
           emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder builderForValue) {
@@ -2764,7 +2764,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        */
       public Builder mergeKCKNNKCAFCE(emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA value) {
         if (kCKNNKCAFCEBuilder_ == null) {
@@ -2785,7 +2785,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        */
       public Builder clearKCKNNKCAFCE() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -2798,7 +2798,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        */
       public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder getKCKNNKCAFCEBuilder() {
         bitField0_ |= 0x00000004;
@@ -2806,7 +2806,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return internalGetKCKNNKCAFCEFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        */
       public emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder getKCKNNKCAFCEOrBuilder() {
         if (kCKNNKCAFCEBuilder_ != null) {
@@ -2817,7 +2817,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 24;</code>
+       * <code>.ILFPMCGGMOA KCKNNKCAFCE = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOA.Builder, emu.grasscutter.net.proto.ILFPMCGGMOAOuterClass.ILFPMCGGMOAOrBuilder> 
@@ -3841,14 +3841,14 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL, emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL.Builder, emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFLOrBuilder> dGACEKDBNKCBuilder_;
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        * @return Whether the dGACEKDBNKC field is set.
        */
       public boolean hasDGACEKDBNKC() {
         return ((bitField0_ & 0x00000200) != 0);
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        * @return The dGACEKDBNKC.
        */
       public emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL getDGACEKDBNKC() {
@@ -3859,7 +3859,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        */
       public Builder setDGACEKDBNKC(emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL value) {
         if (dGACEKDBNKCBuilder_ == null) {
@@ -3873,7 +3873,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        */
       public Builder setDGACEKDBNKC(
           emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL.Builder builderForValue) {
@@ -3887,7 +3887,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        */
       public Builder mergeDGACEKDBNKC(emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL value) {
         if (dGACEKDBNKCBuilder_ == null) {
@@ -3908,7 +3908,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        */
       public Builder clearDGACEKDBNKC() {
         bitField0_ = (bitField0_ & ~0x00000200);
@@ -3921,7 +3921,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        */
       public emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL.Builder getDGACEKDBNKCBuilder() {
         bitField0_ |= 0x00000200;
@@ -3929,7 +3929,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return internalGetDGACEKDBNKCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        */
       public emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFLOrBuilder getDGACEKDBNKCOrBuilder() {
         if (dGACEKDBNKCBuilder_ != null) {
@@ -3940,7 +3940,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.JCCEBIEEGFL DGACEKDBNKC = 27;</code>
+       * <code>.JCCEBIEEGFL DGACEKDBNKC = 20001;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL, emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFL.Builder, emu.grasscutter.net.proto.JCCEBIEEGFLOuterClass.JCCEBIEEGFLOrBuilder> 
@@ -5274,30 +5274,30 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       "EntityType.proto\032\025SceneAvatarInfo.proto\032" +
       "\025SceneGadgetInfo.proto\032\026SceneMonsterInfo" +
       ".proto\032\022SceneNpcInfo.proto\032\020ServerBuff.p" +
-      "roto\032\032_InterpolateMoveInfo.proto\"\326\006\n\017Sce" +
+      "roto\032\032_InterpolateMoveInfo.proto\"\332\006\n\017Sce" +
       "neEntityInfo\0225\n\026_interpolate_move_info\030\031" +
       " \001(\0132\025._InterpolateMoveInfo\022\'\n\017fight_pro" +
-      "p_list\030\006 \003(\0132\016.FightPropPair\022!\n\013KCKNNKCA" +
-      "FCE\030\030 \001(\0132\014.ILFPMCGGMOA\022\020\n\010tag_list\030\026 \003(" +
-      "\t\022\034\n\tprop_list\030\005 \003(\0132\t.PropPair\022;\n\022anima" +
-      "tor_para_list\030\t \003(\0132\037.AnimatorParameterV" +
-      "alueInfoPair\0223\n\025entity_authority_info\030\025 " +
-      "\001(\0132\024.EntityAuthorityInfo\022\014\n\004name\030\003 \001(\t\022" +
-      "<\n\034entity_environment_info_list\030\024 \003(\0132\026." +
-      "EntityEnvironmentInfo\022!\n\013DGACEKDBNKC\030\033 \001" +
-      "(\0132\014.JCCEBIEEGFL\022 \n\013motion_info\030\004 \001(\0132\013." +
-      "MotionInfo\022-\n\022entity_client_data\030\023 \001(\0132\021" +
-      ".EntityClientData\022%\n\020server_buff_list\030\027 " +
-      "\003(\0132\013.ServerBuff\022\037\n\027last_move_scene_time" +
-      "_ms\030\021 \001(\r\022\022\n\nlife_state\030\007 \001(\r\022\036\n\026last_mo" +
-      "ve_reliable_seq\030\022 \001(\r\022\021\n\tentity_id\030\002 \001(\r" +
-      "\022$\n\013entity_type\030\001 \001(\0162\017.ProtEntityType\022\023" +
-      "\n\013LDAODDFLPGB\030\032 \001(\r\022\"\n\006avatar\030\n \001(\0132\020.Sc" +
-      "eneAvatarInfoH\000\022$\n\007monster\030\013 \001(\0132\021.Scene" +
-      "MonsterInfoH\000\022\034\n\003npc\030\014 \001(\0132\r.SceneNpcInf" +
-      "oH\000\022\"\n\006gadget\030\r \001(\0132\020.SceneGadgetInfoH\000B" +
-      "\010\n\006entityB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "p_list\030\006 \003(\0132\016.FightPropPair\022#\n\013KCKNNKCA" +
+      "FCE\030\240\234\001 \001(\0132\014.ILFPMCGGMOA\022\020\n\010tag_list\030\026 " +
+      "\003(\t\022\034\n\tprop_list\030\005 \003(\0132\t.PropPair\022;\n\022ani" +
+      "mator_para_list\030\t \003(\0132\037.AnimatorParamete" +
+      "rValueInfoPair\0223\n\025entity_authority_info\030" +
+      "\025 \001(\0132\024.EntityAuthorityInfo\022\014\n\004name\030\003 \001(" +
+      "\t\022<\n\034entity_environment_info_list\030\024 \003(\0132" +
+      "\026.EntityEnvironmentInfo\022#\n\013DGACEKDBNKC\030\241" +
+      "\234\001 \001(\0132\014.JCCEBIEEGFL\022 \n\013motion_info\030\004 \001(" +
+      "\0132\013.MotionInfo\022-\n\022entity_client_data\030\023 \001" +
+      "(\0132\021.EntityClientData\022%\n\020server_buff_lis" +
+      "t\030\027 \003(\0132\013.ServerBuff\022\037\n\027last_move_scene_" +
+      "time_ms\030\021 \001(\r\022\022\n\nlife_state\030\007 \001(\r\022\036\n\026las" +
+      "t_move_reliable_seq\030\022 \001(\r\022\021\n\tentity_id\030\002" +
+      " \001(\r\022$\n\013entity_type\030\001 \001(\0162\017.ProtEntityTy" +
+      "pe\022\023\n\013LDAODDFLPGB\030\032 \001(\r\022\"\n\006avatar\030\n \001(\0132" +
+      "\020.SceneAvatarInfoH\000\022$\n\007monster\030\013 \001(\0132\021.S" +
+      "ceneMonsterInfoH\000\022\034\n\003npc\030\014 \001(\0132\r.SceneNp" +
+      "cInfoH\000\022\"\n\006gadget\030\r \001(\0132\020.SceneGadgetInf" +
+      "oH\000B\010\n\006entityB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

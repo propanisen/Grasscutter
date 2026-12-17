@@ -31,7 +31,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 13;</code>
+     * <code>uint64 avatar_guid = 3;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
@@ -43,13 +43,13 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
     int getHourTime();
 
     /**
-     * <code>uint32 exp_id = 5;</code>
+     * <code>uint32 exp_id = 6;</code>
      * @return The expId.
      */
     int getExpId();
 
     /**
-     * <code>float shorten_ratio = 1;</code>
+     * <code>float shorten_ratio = 5;</code>
      * @return The shortenRatio.
      */
     float getShortenRatio();
@@ -96,10 +96,10 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.class, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 3;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 13;</code>
+     * <code>uint64 avatar_guid = 3;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
       return hourTime_;
     }
 
-    public static final int EXP_ID_FIELD_NUMBER = 5;
+    public static final int EXP_ID_FIELD_NUMBER = 6;
     private int expId_ = 0;
     /**
-     * <code>uint32 exp_id = 5;</code>
+     * <code>uint32 exp_id = 6;</code>
      * @return The expId.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
       return expId_;
     }
 
-    public static final int SHORTEN_RATIO_FIELD_NUMBER = 1;
+    public static final int SHORTEN_RATIO_FIELD_NUMBER = 5;
     private float shortenRatio_ = 0F;
     /**
-     * <code>float shorten_ratio = 1;</code>
+     * <code>float shorten_ratio = 5;</code>
      * @return The shortenRatio.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(3, avatarGuid_);
+      }
       if (java.lang.Float.floatToRawIntBits(shortenRatio_) != 0) {
-        output.writeFloat(1, shortenRatio_);
+        output.writeFloat(5, shortenRatio_);
       }
       if (expId_ != 0) {
-        output.writeUInt32(5, expId_);
+        output.writeUInt32(6, expId_);
       }
       if (hourTime_ != 0) {
         output.writeUInt32(12, hourTime_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(13, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(3, avatarGuid_);
+      }
       if (java.lang.Float.floatToRawIntBits(shortenRatio_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, shortenRatio_);
+          .computeFloatSize(5, shortenRatio_);
       }
       if (expId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, expId_);
+          .computeUInt32Size(6, expId_);
       }
       if (hourTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, hourTime_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, avatarGuid_);
       }
       return size;
     }
@@ -470,26 +470,26 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 13: {
+              case 24: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
+              case 45: {
                 shortenRatio_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 13
-              case 40: {
+              } // case 45
+              case 48: {
                 expId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 40
+              } // case 48
               case 96: {
                 hourTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 96
-              case 104: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -509,7 +509,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -517,7 +517,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -529,7 +529,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 13;</code>
+       * <code>uint64 avatar_guid = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -573,7 +573,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
 
       private int expId_ ;
       /**
-       * <code>uint32 exp_id = 5;</code>
+       * <code>uint32 exp_id = 6;</code>
        * @return The expId.
        */
       @java.lang.Override
@@ -581,7 +581,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
         return expId_;
       }
       /**
-       * <code>uint32 exp_id = 5;</code>
+       * <code>uint32 exp_id = 6;</code>
        * @param value The expId to set.
        * @return This builder for chaining.
        */
@@ -593,7 +593,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 exp_id = 5;</code>
+       * <code>uint32 exp_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearExpId() {
@@ -605,7 +605,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
 
       private float shortenRatio_ ;
       /**
-       * <code>float shorten_ratio = 1;</code>
+       * <code>float shorten_ratio = 5;</code>
        * @return The shortenRatio.
        */
       @java.lang.Override
@@ -613,7 +613,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
         return shortenRatio_;
       }
       /**
-       * <code>float shorten_ratio = 1;</code>
+       * <code>float shorten_ratio = 5;</code>
        * @param value The shortenRatio to set.
        * @return This builder for chaining.
        */
@@ -625,7 +625,7 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>float shorten_ratio = 1;</code>
+       * <code>float shorten_ratio = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearShortenRatio() {
@@ -702,8 +702,8 @@ public final class AvatarExpeditionBasicInfo extends com.google.protobuf.Generat
     java.lang.String[] descriptorData = {
       "\n _AvatarExpeditionBasicInfo.proto\"k\n\032_A" +
       "vatarExpeditionBasicInfo\022\023\n\013avatar_guid\030" +
-      "\r \001(\004\022\021\n\thour_time\030\014 \001(\r\022\016\n\006exp_id\030\005 \001(\r" +
-      "\022\025\n\rshorten_ratio\030\001 \001(\002B\033\n\031emu.grasscutt" +
+      "\003 \001(\004\022\021\n\thour_time\030\014 \001(\r\022\016\n\006exp_id\030\006 \001(\r" +
+      "\022\025\n\rshorten_ratio\030\005 \001(\002B\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

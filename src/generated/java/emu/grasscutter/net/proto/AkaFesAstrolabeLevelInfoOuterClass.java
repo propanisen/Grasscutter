@@ -31,13 +31,13 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 min_finish_time = 15;</code>
+     * <code>uint32 min_finish_time = 20001;</code>
      * @return The minFinishTime.
      */
     int getMinFinishTime();
@@ -84,10 +84,10 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.class, emu.grasscutter.net.proto.AkaFesAstrolabeLevelInfoOuterClass.AkaFesAstrolabeLevelInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 13;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20000;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 20000;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
       return levelId_;
     }
 
-    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 15;
+    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 20001;
     private int minFinishTime_ = 0;
     /**
-     * <code>uint32 min_finish_time = 15;</code>
+     * <code>uint32 min_finish_time = 20001;</code>
      * @return The minFinishTime.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (levelId_ != 0) {
-        output.writeUInt32(13, levelId_);
+        output.writeUInt32(20000, levelId_);
       }
       if (minFinishTime_ != 0) {
-        output.writeUInt32(15, minFinishTime_);
+        output.writeUInt32(20001, minFinishTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
       int size = 0;
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, levelId_);
+          .computeUInt32Size(20000, levelId_);
       }
       if (minFinishTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, minFinishTime_);
+          .computeUInt32Size(20001, minFinishTime_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 160000: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
-              case 120: {
+              } // case 160000
+              case 160008: {
                 minFinishTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -458,7 +458,7 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
 
       private int minFinishTime_ ;
       /**
-       * <code>uint32 min_finish_time = 15;</code>
+       * <code>uint32 min_finish_time = 20001;</code>
        * @return The minFinishTime.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
         return minFinishTime_;
       }
       /**
-       * <code>uint32 min_finish_time = 15;</code>
+       * <code>uint32 min_finish_time = 20001;</code>
        * @param value The minFinishTime to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 min_finish_time = 15;</code>
+       * <code>uint32 min_finish_time = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearMinFinishTime() {
@@ -553,10 +553,10 @@ public final class AkaFesAstrolabeLevelInfoOuterClass extends com.google.protobu
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036AkaFesAstrolabeLevelInfo.proto\"E\n\030AkaF" +
-      "esAstrolabeLevelInfo\022\020\n\010level_id\030\r \001(\r\022\027" +
-      "\n\017min_finish_time\030\017 \001(\rB\033\n\031emu.grasscutt" +
-      "er.net.protob\006proto3"
+      "\n\036AkaFesAstrolabeLevelInfo.proto\"I\n\030AkaF" +
+      "esAstrolabeLevelInfo\022\022\n\010level_id\030\240\234\001 \001(\r" +
+      "\022\031\n\017min_finish_time\030\241\234\001 \001(\rB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

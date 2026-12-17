@@ -31,47 +31,47 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
      * @return Whether the curLevelInfo field is set.
      */
     boolean hasCurLevelInfo();
     /**
-     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
      * @return The curLevelInfo.
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo getCurLevelInfo();
     /**
-     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfoOrBuilder getCurLevelInfoOrBuilder();
 
     /**
-     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
      * @return Whether the techInfo field is set.
      */
     boolean hasTechInfo();
     /**
-     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
      * @return The techInfo.
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo getTechInfo();
     /**
-     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfoOrBuilder getTechInfoOrBuilder();
 
     /**
-     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
      * @return Whether the danmakuRecord field is set.
      */
     boolean hasDanmakuRecord();
     /**
-     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
      * @return The danmakuRecord.
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord getDanmakuRecord();
     /**
-     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
      */
     emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecordOrBuilder getDanmakuRecordOrBuilder();
   }
@@ -118,10 +118,10 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
-    public static final int _CUR_LEVEL_INFO_FIELD_NUMBER = 10;
+    public static final int _CUR_LEVEL_INFO_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo CurLevelInfo_;
     /**
-     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
      * @return Whether the curLevelInfo field is set.
      */
     @java.lang.Override
@@ -129,7 +129,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
      * @return The curLevelInfo.
      */
     @java.lang.Override
@@ -137,17 +137,17 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       return CurLevelInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo.getDefaultInstance() : CurLevelInfo_;
     }
     /**
-     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+     * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfoOrBuilder getCurLevelInfoOrBuilder() {
       return CurLevelInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo.getDefaultInstance() : CurLevelInfo_;
     }
 
-    public static final int _TECH_INFO_FIELD_NUMBER = 15;
+    public static final int _TECH_INFO_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo TechInfo_;
     /**
-     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
      * @return Whether the techInfo field is set.
      */
     @java.lang.Override
@@ -155,7 +155,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
      * @return The techInfo.
      */
     @java.lang.Override
@@ -163,17 +163,17 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       return TechInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.getDefaultInstance() : TechInfo_;
     }
     /**
-     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+     * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfoOrBuilder getTechInfoOrBuilder() {
       return TechInfo_ == null ? emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.getDefaultInstance() : TechInfo_;
     }
 
-    public static final int _DANMAKU_RECORD_FIELD_NUMBER = 4;
+    public static final int _DANMAKU_RECORD_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord DanmakuRecord_;
     /**
-     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
      * @return Whether the danmakuRecord field is set.
      */
     @java.lang.Override
@@ -181,7 +181,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
      * @return The danmakuRecord.
      */
     @java.lang.Override
@@ -189,7 +189,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       return DanmakuRecord_ == null ? emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord.getDefaultInstance() : DanmakuRecord_;
     }
     /**
-     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+     * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecordOrBuilder getDanmakuRecordOrBuilder() {
@@ -211,13 +211,13 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(4, getDanmakuRecord());
+        output.writeMessage(1, getDanmakuRecord());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getCurLevelInfo());
+        output.writeMessage(9, getCurLevelInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(15, getTechInfo());
+        output.writeMessage(11, getTechInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -225,15 +225,15 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       int size = 0;
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getDanmakuRecord());
+          .computeMessageSize(1, getDanmakuRecord());
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getCurLevelInfo());
+          .computeMessageSize(9, getCurLevelInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getTechInfo());
+          .computeMessageSize(11, getTechInfo());
       }
       return size;
     }
@@ -551,27 +551,27 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 10: {
                 input.readMessage(
                     internalGetDanmakuRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 34
-              case 82: {
+              } // case 10
+              case 74: {
                 input.readMessage(
                     internalGetCurLevelInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
-              case 122: {
+              } // case 74
+              case 90: {
                 input.readMessage(
                     internalGetTechInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 122
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -593,14 +593,14 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo, emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfoOrBuilder> CurLevelInfoBuilder_;
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        * @return Whether the curLevelInfo field is set.
        */
       public boolean hasCurLevelInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        * @return The curLevelInfo.
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo getCurLevelInfo() {
@@ -611,7 +611,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        */
       public Builder setCurLevelInfo(emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo value) {
         if (CurLevelInfoBuilder_ == null) {
@@ -625,7 +625,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        */
       public Builder setCurLevelInfo(
           emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo.Builder builderForValue) {
@@ -639,7 +639,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        */
       public Builder mergeCurLevelInfo(emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo value) {
         if (CurLevelInfoBuilder_ == null) {
@@ -660,7 +660,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        */
       public Builder clearCurLevelInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -673,7 +673,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo.Builder getCurLevelInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -681,7 +681,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return internalGetCurLevelInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfoOrBuilder getCurLevelInfoOrBuilder() {
         if (CurLevelInfoBuilder_ != null) {
@@ -692,7 +692,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 10;</code>
+       * <code>._LanternRiteV6DanmakuLevelInfo _cur_level_info = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo, emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuLevelInfo._LanternRiteV6DanmakuLevelInfoOrBuilder> 
@@ -712,14 +712,14 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo, emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfoOrBuilder> TechInfoBuilder_;
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        * @return Whether the techInfo field is set.
        */
       public boolean hasTechInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        * @return The techInfo.
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo getTechInfo() {
@@ -730,7 +730,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        */
       public Builder setTechInfo(emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo value) {
         if (TechInfoBuilder_ == null) {
@@ -744,7 +744,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        */
       public Builder setTechInfo(
           emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.Builder builderForValue) {
@@ -758,7 +758,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        */
       public Builder mergeTechInfo(emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo value) {
         if (TechInfoBuilder_ == null) {
@@ -779,7 +779,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        */
       public Builder clearTechInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -792,7 +792,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.Builder getTechInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -800,7 +800,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return internalGetTechInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfoOrBuilder getTechInfoOrBuilder() {
         if (TechInfoBuilder_ != null) {
@@ -811,7 +811,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 15;</code>
+       * <code>._LanternRiteV6DanmakuTechInfo _tech_info = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo, emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfo.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuTechInfo._LanternRiteV6DanmakuTechInfoOrBuilder> 
@@ -831,14 +831,14 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord, emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecordOrBuilder> DanmakuRecordBuilder_;
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        * @return Whether the danmakuRecord field is set.
        */
       public boolean hasDanmakuRecord() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        * @return The danmakuRecord.
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord getDanmakuRecord() {
@@ -849,7 +849,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        */
       public Builder setDanmakuRecord(emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord value) {
         if (DanmakuRecordBuilder_ == null) {
@@ -863,7 +863,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        */
       public Builder setDanmakuRecord(
           emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord.Builder builderForValue) {
@@ -877,7 +877,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        */
       public Builder mergeDanmakuRecord(emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord value) {
         if (DanmakuRecordBuilder_ == null) {
@@ -898,7 +898,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        */
       public Builder clearDanmakuRecord() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -911,7 +911,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord.Builder getDanmakuRecordBuilder() {
         bitField0_ |= 0x00000004;
@@ -919,7 +919,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         return internalGetDanmakuRecordFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecordOrBuilder getDanmakuRecordOrBuilder() {
         if (DanmakuRecordBuilder_ != null) {
@@ -930,7 +930,7 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 4;</code>
+       * <code>._LanternRiteV6DanmakuRecord _danmaku_record = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord, emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecord.Builder, emu.grasscutter.net.proto.LanternRiteV6DanmakuRecord._LanternRiteV6DanmakuRecordOrBuilder> 
@@ -1015,10 +1015,10 @@ public final class LanternRiteV6DanmakuInfo extends com.google.protobuf.Generate
       "ernRiteV6DanmakuLevelInfo.proto\032!_Lanter" +
       "nRiteV6DanmakuRecord.proto\032#_LanternRite" +
       "V6DanmakuTechInfo.proto\"\300\001\n\031_LanternRite" +
-      "V6DanmakuInfo\0228\n\017_cur_level_info\030\n \001(\0132\037" +
+      "V6DanmakuInfo\0228\n\017_cur_level_info\030\t \001(\0132\037" +
       "._LanternRiteV6DanmakuLevelInfo\0222\n\n_tech" +
-      "_info\030\017 \001(\0132\036._LanternRiteV6DanmakuTechI" +
-      "nfo\0225\n\017_danmaku_record\030\004 \001(\0132\034._LanternR" +
+      "_info\030\013 \001(\0132\036._LanternRiteV6DanmakuTechI" +
+      "nfo\0225\n\017_danmaku_record\030\001 \001(\0132\034._LanternR" +
       "iteV6DanmakuRecordB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };

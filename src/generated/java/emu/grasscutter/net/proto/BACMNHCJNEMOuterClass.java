@@ -75,7 +75,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
     int getPassCdTime();
 
     /**
-     * <code>int32 KGOALNNNBDB = 1;</code>
+     * <code>int32 KGOALNNNBDB = 20000;</code>
      * @return The kGOALNNNBDB.
      */
     int getKGOALNNNBDB();
@@ -87,7 +87,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
     int getSlotId();
 
     /**
-     * <code>int32 ILHKIHFDJLB = 6;</code>
+     * <code>int32 ILHKIHFDJLB = 20001;</code>
      * @return The iLHKIHFDJLB.
      */
     int getILHKIHFDJLB();
@@ -214,10 +214,10 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
       return passCdTime_;
     }
 
-    public static final int KGOALNNNBDB_FIELD_NUMBER = 1;
+    public static final int KGOALNNNBDB_FIELD_NUMBER = 20000;
     private int kGOALNNNBDB_ = 0;
     /**
-     * <code>int32 KGOALNNNBDB = 1;</code>
+     * <code>int32 KGOALNNNBDB = 20000;</code>
      * @return The kGOALNNNBDB.
      */
     @java.lang.Override
@@ -236,10 +236,10 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
       return slotId_;
     }
 
-    public static final int ILHKIHFDJLB_FIELD_NUMBER = 6;
+    public static final int ILHKIHFDJLB_FIELD_NUMBER = 20001;
     private int iLHKIHFDJLB_ = 0;
     /**
-     * <code>int32 ILHKIHFDJLB = 6;</code>
+     * <code>int32 ILHKIHFDJLB = 20001;</code>
      * @return The iLHKIHFDJLB.
      */
     @java.lang.Override
@@ -262,9 +262,6 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (kGOALNNNBDB_ != 0) {
-        output.writeInt32(1, kGOALNNNBDB_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(2, getAOAFABJAIAP());
       }
@@ -281,20 +278,19 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
       for (int i = 0; i < fullCdTimeList_.size(); i++) {
         output.writeUInt32NoTag(fullCdTimeList_.getInt(i));
       }
-      if (iLHKIHFDJLB_ != 0) {
-        output.writeInt32(6, iLHKIHFDJLB_);
-      }
       if (dNJADJFIJKO_ != 0) {
         output.writeUInt32(7, dNJADJFIJKO_);
+      }
+      if (kGOALNNNBDB_ != 0) {
+        output.writeInt32(20000, kGOALNNNBDB_);
+      }
+      if (iLHKIHFDJLB_ != 0) {
+        output.writeInt32(20001, iLHKIHFDJLB_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kGOALNNNBDB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, kGOALNNNBDB_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getAOAFABJAIAP());
@@ -321,13 +317,17 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
         }
         fullCdTimeListMemoizedSerializedSize = dataSize;
       }
-      if (iLHKIHFDJLB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, iLHKIHFDJLB_);
-      }
       if (dNJADJFIJKO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, dNJADJFIJKO_);
+      }
+      if (kGOALNNNBDB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20000, kGOALNNNBDB_);
+      }
+      if (iLHKIHFDJLB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(20001, iLHKIHFDJLB_);
       }
       return size;
     }
@@ -674,11 +674,6 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                kGOALNNNBDB_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
               case 18: {
                 input.readMessage(
                     internalGetAOAFABJAIAPFieldBuilder().getBuilder(),
@@ -712,16 +707,21 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
                 input.popLimit(limit);
                 break;
               } // case 42
-              case 48: {
-                iLHKIHFDJLB_ = input.readInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 48
               case 56: {
                 dNJADJFIJKO_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 56
+              case 160000: {
+                kGOALNNNBDB_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160000
+              case 160008: {
+                iLHKIHFDJLB_ = input.readInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1008,7 +1008,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int kGOALNNNBDB_ ;
       /**
-       * <code>int32 KGOALNNNBDB = 1;</code>
+       * <code>int32 KGOALNNNBDB = 20000;</code>
        * @return The kGOALNNNBDB.
        */
       @java.lang.Override
@@ -1016,7 +1016,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
         return kGOALNNNBDB_;
       }
       /**
-       * <code>int32 KGOALNNNBDB = 1;</code>
+       * <code>int32 KGOALNNNBDB = 20000;</code>
        * @param value The kGOALNNNBDB to set.
        * @return This builder for chaining.
        */
@@ -1028,7 +1028,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 KGOALNNNBDB = 1;</code>
+       * <code>int32 KGOALNNNBDB = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearKGOALNNNBDB() {
@@ -1072,7 +1072,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iLHKIHFDJLB_ ;
       /**
-       * <code>int32 ILHKIHFDJLB = 6;</code>
+       * <code>int32 ILHKIHFDJLB = 20001;</code>
        * @return The iLHKIHFDJLB.
        */
       @java.lang.Override
@@ -1080,7 +1080,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
         return iLHKIHFDJLB_;
       }
       /**
-       * <code>int32 ILHKIHFDJLB = 6;</code>
+       * <code>int32 ILHKIHFDJLB = 20001;</code>
        * @param value The iLHKIHFDJLB to set.
        * @return This builder for chaining.
        */
@@ -1092,7 +1092,7 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 ILHKIHFDJLB = 6;</code>
+       * <code>int32 ILHKIHFDJLB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearILHKIHFDJLB() {
@@ -1168,12 +1168,12 @@ public final class BACMNHCJNEMOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021BACMNHCJNEM.proto\032\023_CurrentPhase.proto" +
-      "\"\263\001\n\013BACMNHCJNEM\022#\n\013AOAFABJAIAP\030\002 \001(\0132\016." +
+      "\"\267\001\n\013BACMNHCJNEM\022#\n\013AOAFABJAIAP\030\002 \001(\0132\016." +
       "_CurrentPhase\022\031\n\021full_cd_time_list\030\005 \003(\r" +
       "\022\023\n\013DNJADJFIJKO\030\007 \001(\r\022\024\n\014pass_cd_time\030\004 " +
-      "\001(\r\022\023\n\013KGOALNNNBDB\030\001 \001(\005\022\017\n\007slot_id\030\003 \001(" +
-      "\005\022\023\n\013ILHKIHFDJLB\030\006 \001(\005B\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\001(\r\022\025\n\013KGOALNNNBDB\030\240\234\001 \001(\005\022\017\n\007slot_id\030\003 " +
+      "\001(\005\022\025\n\013ILHKIHFDJLB\030\241\234\001 \001(\005B\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

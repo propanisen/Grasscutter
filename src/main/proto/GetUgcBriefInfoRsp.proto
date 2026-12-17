@@ -6,10 +6,10 @@ import "UgcMusicBriefInfo.proto";
 import "UgcType.proto";
 
 message GetUgcBriefInfoRsp {
-  int32 retcode = 5;
-  UgcType ugc_type = 12;
-  uint64 ugc_guid = 13;
+  int32 retcode = 14;
+  UgcType ugc_type = 6;
+  uint64 ugc_guid = 2;
   oneof brief {
-    UgcMusicBriefInfo music_brief_info = 4;
+    UgcMusicBriefInfo music_brief_info = 15;
   }
 }

@@ -31,25 +31,25 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 LAPJDMHDDIP = 12;</code>
+     * <code>uint32 LAPJDMHDDIP = 20000;</code>
      * @return The lAPJDMHDDIP.
      */
     int getLAPJDMHDDIP();
 
     /**
-     * <code>uint32 rotation = 14;</code>
+     * <code>uint32 rotation = 20001;</code>
      * @return The rotation.
      */
     int getRotation();
 
     /**
-     * <code>uint32 MHFDNNEMNJB = 1;</code>
+     * <code>uint32 MHFDNNEMNJB = 20002;</code>
      * @return The mHFDNNEMNJB.
      */
     int getMHFDNNEMNJB();
 
     /**
-     * <code>uint32 DNIBBKLBBJE = 4;</code>
+     * <code>uint32 DNIBBKLBBJE = 20003;</code>
      * @return The dNIBBKLBBJE.
      */
     int getDNIBBKLBBJE();
@@ -96,10 +96,10 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.KDHFFAMFLKCOuterClass.KDHFFAMFLKC.class, emu.grasscutter.net.proto.KDHFFAMFLKCOuterClass.KDHFFAMFLKC.Builder.class);
     }
 
-    public static final int LAPJDMHDDIP_FIELD_NUMBER = 12;
+    public static final int LAPJDMHDDIP_FIELD_NUMBER = 20000;
     private int lAPJDMHDDIP_ = 0;
     /**
-     * <code>uint32 LAPJDMHDDIP = 12;</code>
+     * <code>uint32 LAPJDMHDDIP = 20000;</code>
      * @return The lAPJDMHDDIP.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
       return lAPJDMHDDIP_;
     }
 
-    public static final int ROTATION_FIELD_NUMBER = 14;
+    public static final int ROTATION_FIELD_NUMBER = 20001;
     private int rotation_ = 0;
     /**
-     * <code>uint32 rotation = 14;</code>
+     * <code>uint32 rotation = 20001;</code>
      * @return The rotation.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
       return rotation_;
     }
 
-    public static final int MHFDNNEMNJB_FIELD_NUMBER = 1;
+    public static final int MHFDNNEMNJB_FIELD_NUMBER = 20002;
     private int mHFDNNEMNJB_ = 0;
     /**
-     * <code>uint32 MHFDNNEMNJB = 1;</code>
+     * <code>uint32 MHFDNNEMNJB = 20002;</code>
      * @return The mHFDNNEMNJB.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
       return mHFDNNEMNJB_;
     }
 
-    public static final int DNIBBKLBBJE_FIELD_NUMBER = 4;
+    public static final int DNIBBKLBBJE_FIELD_NUMBER = 20003;
     private int dNIBBKLBBJE_ = 0;
     /**
-     * <code>uint32 DNIBBKLBBJE = 4;</code>
+     * <code>uint32 DNIBBKLBBJE = 20003;</code>
      * @return The dNIBBKLBBJE.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (mHFDNNEMNJB_ != 0) {
-        output.writeUInt32(1, mHFDNNEMNJB_);
-      }
-      if (dNIBBKLBBJE_ != 0) {
-        output.writeUInt32(4, dNIBBKLBBJE_);
-      }
       if (lAPJDMHDDIP_ != 0) {
-        output.writeUInt32(12, lAPJDMHDDIP_);
+        output.writeUInt32(20000, lAPJDMHDDIP_);
       }
       if (rotation_ != 0) {
-        output.writeUInt32(14, rotation_);
+        output.writeUInt32(20001, rotation_);
+      }
+      if (mHFDNNEMNJB_ != 0) {
+        output.writeUInt32(20002, mHFDNNEMNJB_);
+      }
+      if (dNIBBKLBBJE_ != 0) {
+        output.writeUInt32(20003, dNIBBKLBBJE_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mHFDNNEMNJB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, mHFDNNEMNJB_);
-      }
-      if (dNIBBKLBBJE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, dNIBBKLBBJE_);
-      }
       if (lAPJDMHDDIP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, lAPJDMHDDIP_);
+          .computeUInt32Size(20000, lAPJDMHDDIP_);
       }
       if (rotation_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, rotation_);
+          .computeUInt32Size(20001, rotation_);
+      }
+      if (mHFDNNEMNJB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, mHFDNNEMNJB_);
+      }
+      if (dNIBBKLBBJE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, dNIBBKLBBJE_);
       }
       return size;
     }
@@ -467,26 +467,26 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                mHFDNNEMNJB_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 32: {
-                dNIBBKLBBJE_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 96: {
+              case 160000: {
                 lAPJDMHDDIP_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
-              case 112: {
+              } // case 160000
+              case 160008: {
                 rotation_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 160008
+              case 160016: {
+                mHFDNNEMNJB_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                dNIBBKLBBJE_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -506,7 +506,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lAPJDMHDDIP_ ;
       /**
-       * <code>uint32 LAPJDMHDDIP = 12;</code>
+       * <code>uint32 LAPJDMHDDIP = 20000;</code>
        * @return The lAPJDMHDDIP.
        */
       @java.lang.Override
@@ -514,7 +514,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return lAPJDMHDDIP_;
       }
       /**
-       * <code>uint32 LAPJDMHDDIP = 12;</code>
+       * <code>uint32 LAPJDMHDDIP = 20000;</code>
        * @param value The lAPJDMHDDIP to set.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LAPJDMHDDIP = 12;</code>
+       * <code>uint32 LAPJDMHDDIP = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearLAPJDMHDDIP() {
@@ -538,7 +538,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int rotation_ ;
       /**
-       * <code>uint32 rotation = 14;</code>
+       * <code>uint32 rotation = 20001;</code>
        * @return The rotation.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return rotation_;
       }
       /**
-       * <code>uint32 rotation = 14;</code>
+       * <code>uint32 rotation = 20001;</code>
        * @param value The rotation to set.
        * @return This builder for chaining.
        */
@@ -558,7 +558,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 rotation = 14;</code>
+       * <code>uint32 rotation = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearRotation() {
@@ -570,7 +570,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mHFDNNEMNJB_ ;
       /**
-       * <code>uint32 MHFDNNEMNJB = 1;</code>
+       * <code>uint32 MHFDNNEMNJB = 20002;</code>
        * @return The mHFDNNEMNJB.
        */
       @java.lang.Override
@@ -578,7 +578,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return mHFDNNEMNJB_;
       }
       /**
-       * <code>uint32 MHFDNNEMNJB = 1;</code>
+       * <code>uint32 MHFDNNEMNJB = 20002;</code>
        * @param value The mHFDNNEMNJB to set.
        * @return This builder for chaining.
        */
@@ -590,7 +590,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 MHFDNNEMNJB = 1;</code>
+       * <code>uint32 MHFDNNEMNJB = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearMHFDNNEMNJB() {
@@ -602,7 +602,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dNIBBKLBBJE_ ;
       /**
-       * <code>uint32 DNIBBKLBBJE = 4;</code>
+       * <code>uint32 DNIBBKLBBJE = 20003;</code>
        * @return The dNIBBKLBBJE.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return dNIBBKLBBJE_;
       }
       /**
-       * <code>uint32 DNIBBKLBBJE = 4;</code>
+       * <code>uint32 DNIBBKLBBJE = 20003;</code>
        * @param value The dNIBBKLBBJE to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DNIBBKLBBJE = 4;</code>
+       * <code>uint32 DNIBBKLBBJE = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearDNIBBKLBBJE() {
@@ -697,10 +697,10 @@ public final class KDHFFAMFLKCOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KDHFFAMFLKC.proto\"^\n\013KDHFFAMFLKC\022\023\n\013LA" +
-      "PJDMHDDIP\030\014 \001(\r\022\020\n\010rotation\030\016 \001(\r\022\023\n\013MHF" +
-      "DNNEMNJB\030\001 \001(\r\022\023\n\013DNIBBKLBBJE\030\004 \001(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\021KDHFFAMFLKC.proto\"f\n\013KDHFFAMFLKC\022\025\n\013LA" +
+      "PJDMHDDIP\030\240\234\001 \001(\r\022\022\n\010rotation\030\241\234\001 \001(\r\022\025\n" +
+      "\013MHFDNNEMNJB\030\242\234\001 \001(\r\022\025\n\013DNIBBKLBBJE\030\243\234\001 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

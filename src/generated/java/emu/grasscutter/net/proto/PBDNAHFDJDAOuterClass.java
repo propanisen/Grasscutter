@@ -31,66 +31,66 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     java.util.List<emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG> 
         getJFCGNHPCFEDList();
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG getJFCGNHPCFED(int index);
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     int getJFCGNHPCFEDCount();
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACGOrBuilder> 
         getJFCGNHPCFEDOrBuilderList();
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACGOrBuilder getJFCGNHPCFEDOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 affix_list = 13;</code>
+     * <code>repeated uint32 affix_list = 20001;</code>
      * @return A list containing the affixList.
      */
     java.util.List<java.lang.Integer> getAffixListList();
     /**
-     * <code>repeated uint32 affix_list = 13;</code>
+     * <code>repeated uint32 affix_list = 20001;</code>
      * @return The count of affixList.
      */
     int getAffixListCount();
     /**
-     * <code>repeated uint32 affix_list = 13;</code>
+     * <code>repeated uint32 affix_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The affixList at the given index.
      */
     int getAffixList(int index);
 
     /**
-     * <code>uint32 BFMIKLCCDLD = 10;</code>
+     * <code>uint32 BFMIKLCCDLD = 20002;</code>
      * @return The bFMIKLCCDLD.
      */
     int getBFMIKLCCDLD();
 
     /**
-     * <code>uint32 _chess_level_up_id = 11;</code>
+     * <code>uint32 _chess_level_up_id = 20003;</code>
      * @return The chessLevelUpId.
      */
     int getChessLevelUpId();
 
     /**
-     * <code>uint32 _auto_chess_chess_id = 2;</code>
+     * <code>uint32 _auto_chess_chess_id = 20004;</code>
      * @return The autoChessChessId.
      */
     int getAutoChessChessId();
 
     /**
-     * <code>uint32 index = 5;</code>
+     * <code>uint32 index = 20005;</code>
      * @return The index.
      */
     int getIndex();
@@ -139,18 +139,18 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.PBDNAHFDJDAOuterClass.PBDNAHFDJDA.class, emu.grasscutter.net.proto.PBDNAHFDJDAOuterClass.PBDNAHFDJDA.Builder.class);
     }
 
-    public static final int JFCGNHPCFED_FIELD_NUMBER = 7;
+    public static final int JFCGNHPCFED_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG> jFCGNHPCFED_;
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG> getJFCGNHPCFEDList() {
       return jFCGNHPCFED_;
     }
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACGOrBuilder> 
@@ -158,21 +158,21 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       return jFCGNHPCFED_;
     }
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     @java.lang.Override
     public int getJFCGNHPCFEDCount() {
       return jFCGNHPCFED_.size();
     }
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG getJFCGNHPCFED(int index) {
       return jFCGNHPCFED_.get(index);
     }
     /**
-     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+     * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACGOrBuilder getJFCGNHPCFEDOrBuilder(
@@ -180,12 +180,12 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       return jFCGNHPCFED_.get(index);
     }
 
-    public static final int AFFIX_LIST_FIELD_NUMBER = 13;
+    public static final int AFFIX_LIST_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList affixList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 affix_list = 13;</code>
+     * <code>repeated uint32 affix_list = 20001;</code>
      * @return A list containing the affixList.
      */
     @java.lang.Override
@@ -194,14 +194,14 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       return affixList_;
     }
     /**
-     * <code>repeated uint32 affix_list = 13;</code>
+     * <code>repeated uint32 affix_list = 20001;</code>
      * @return The count of affixList.
      */
     public int getAffixListCount() {
       return affixList_.size();
     }
     /**
-     * <code>repeated uint32 affix_list = 13;</code>
+     * <code>repeated uint32 affix_list = 20001;</code>
      * @param index The index of the element to return.
      * @return The affixList at the given index.
      */
@@ -210,10 +210,10 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int affixListMemoizedSerializedSize = -1;
 
-    public static final int BFMIKLCCDLD_FIELD_NUMBER = 10;
+    public static final int BFMIKLCCDLD_FIELD_NUMBER = 20002;
     private int bFMIKLCCDLD_ = 0;
     /**
-     * <code>uint32 BFMIKLCCDLD = 10;</code>
+     * <code>uint32 BFMIKLCCDLD = 20002;</code>
      * @return The bFMIKLCCDLD.
      */
     @java.lang.Override
@@ -221,10 +221,10 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       return bFMIKLCCDLD_;
     }
 
-    public static final int _CHESS_LEVEL_UP_ID_FIELD_NUMBER = 11;
+    public static final int _CHESS_LEVEL_UP_ID_FIELD_NUMBER = 20003;
     private int ChessLevelUpId_ = 0;
     /**
-     * <code>uint32 _chess_level_up_id = 11;</code>
+     * <code>uint32 _chess_level_up_id = 20003;</code>
      * @return The chessLevelUpId.
      */
     @java.lang.Override
@@ -232,10 +232,10 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       return ChessLevelUpId_;
     }
 
-    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 2;
+    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 20004;
     private int AutoChessChessId_ = 0;
     /**
-     * <code>uint32 _auto_chess_chess_id = 2;</code>
+     * <code>uint32 _auto_chess_chess_id = 20004;</code>
      * @return The autoChessChessId.
      */
     @java.lang.Override
@@ -243,10 +243,10 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       return AutoChessChessId_;
     }
 
-    public static final int INDEX_FIELD_NUMBER = 5;
+    public static final int INDEX_FIELD_NUMBER = 20005;
     private int index_ = 0;
     /**
-     * <code>uint32 index = 5;</code>
+     * <code>uint32 index = 20005;</code>
      * @return The index.
      */
     @java.lang.Override
@@ -269,40 +269,32 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (AutoChessChessId_ != 0) {
-        output.writeUInt32(2, AutoChessChessId_);
-      }
-      if (index_ != 0) {
-        output.writeUInt32(5, index_);
-      }
       for (int i = 0; i < jFCGNHPCFED_.size(); i++) {
-        output.writeMessage(7, jFCGNHPCFED_.get(i));
-      }
-      if (bFMIKLCCDLD_ != 0) {
-        output.writeUInt32(10, bFMIKLCCDLD_);
-      }
-      if (ChessLevelUpId_ != 0) {
-        output.writeUInt32(11, ChessLevelUpId_);
+        output.writeMessage(20000, jFCGNHPCFED_.get(i));
       }
       if (getAffixListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(affixListMemoizedSerializedSize);
       }
       for (int i = 0; i < affixList_.size(); i++) {
         output.writeUInt32NoTag(affixList_.getInt(i));
       }
+      if (bFMIKLCCDLD_ != 0) {
+        output.writeUInt32(20002, bFMIKLCCDLD_);
+      }
+      if (ChessLevelUpId_ != 0) {
+        output.writeUInt32(20003, ChessLevelUpId_);
+      }
+      if (AutoChessChessId_ != 0) {
+        output.writeUInt32(20004, AutoChessChessId_);
+      }
+      if (index_ != 0) {
+        output.writeUInt32(20005, index_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (AutoChessChessId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, AutoChessChessId_);
-      }
-      if (index_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, index_);
-      }
 
           {
             final int count = jFCGNHPCFED_.size();
@@ -310,16 +302,8 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(jFCGNHPCFED_.get(i));
             }
-            size += 1 * count;
+            size += 3 * count;
           }
-      if (bFMIKLCCDLD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, bFMIKLCCDLD_);
-      }
-      if (ChessLevelUpId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, ChessLevelUpId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < affixList_.size(); i++) {
@@ -328,11 +312,27 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getAffixListList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         affixListMemoizedSerializedSize = dataSize;
+      }
+      if (bFMIKLCCDLD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, bFMIKLCCDLD_);
+      }
+      if (ChessLevelUpId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20003, ChessLevelUpId_);
+      }
+      if (AutoChessChessId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20004, AutoChessChessId_);
+      }
+      if (index_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20005, index_);
       }
       return size;
     }
@@ -689,17 +689,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                AutoChessChessId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 40: {
-                index_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 40
-              case 58: {
+              case 160002: {
                 emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG m =
                     input.readMessage(
                         emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.parser(),
@@ -711,24 +701,14 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
                   jFCGNHPCFEDBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 80: {
-                bFMIKLCCDLD_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 80
-              case 88: {
-                ChessLevelUpId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 104: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
                 ensureAffixListIsMutable();
                 affixList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAffixListIsMutable();
@@ -737,7 +717,27 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 160010
+              case 160016: {
+                bFMIKLCCDLD_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
+              case 160024: {
+                ChessLevelUpId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 160024
+              case 160032: {
+                AutoChessChessId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                index_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -768,7 +768,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACGOrBuilder> jFCGNHPCFEDBuilder_;
 
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG> getJFCGNHPCFEDList() {
         if (jFCGNHPCFEDBuilder_ == null) {
@@ -778,7 +778,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public int getJFCGNHPCFEDCount() {
         if (jFCGNHPCFEDBuilder_ == null) {
@@ -788,7 +788,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG getJFCGNHPCFED(int index) {
         if (jFCGNHPCFEDBuilder_ == null) {
@@ -798,7 +798,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder setJFCGNHPCFED(
           int index, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG value) {
@@ -813,7 +813,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder setJFCGNHPCFED(
           int index, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder builderForValue) {
@@ -827,7 +827,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder addJFCGNHPCFED(emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG value) {
         if (jFCGNHPCFEDBuilder_ == null) {
@@ -841,7 +841,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder addJFCGNHPCFED(
           int index, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG value) {
@@ -856,7 +856,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder addJFCGNHPCFED(
           emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder builderForValue) {
@@ -870,7 +870,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder addJFCGNHPCFED(
           int index, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder builderForValue) {
@@ -884,7 +884,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder addAllJFCGNHPCFED(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG> values) {
@@ -899,7 +899,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder clearJFCGNHPCFED() {
         if (jFCGNHPCFEDBuilder_ == null) {
@@ -912,7 +912,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public Builder removeJFCGNHPCFED(int index) {
         if (jFCGNHPCFEDBuilder_ == null) {
@@ -925,14 +925,14 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder getJFCGNHPCFEDBuilder(
           int index) {
         return internalGetJFCGNHPCFEDFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACGOrBuilder getJFCGNHPCFEDOrBuilder(
           int index) {
@@ -942,7 +942,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACGOrBuilder> 
            getJFCGNHPCFEDOrBuilderList() {
@@ -953,14 +953,14 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder addJFCGNHPCFEDBuilder() {
         return internalGetJFCGNHPCFEDFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.getDefaultInstance());
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder addJFCGNHPCFEDBuilder(
           int index) {
@@ -968,7 +968,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.getDefaultInstance());
       }
       /**
-       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 7;</code>
+       * <code>repeated .JGMPOFADACG JFCGNHPCFED = 20000;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JGMPOFADACGOuterClass.JGMPOFADACG.Builder> 
            getJFCGNHPCFEDBuilderList() {
@@ -997,7 +997,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 affix_list = 13;</code>
+       * <code>repeated uint32 affix_list = 20001;</code>
        * @return A list containing the affixList.
        */
       public java.util.List<java.lang.Integer>
@@ -1006,14 +1006,14 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return affixList_;
       }
       /**
-       * <code>repeated uint32 affix_list = 13;</code>
+       * <code>repeated uint32 affix_list = 20001;</code>
        * @return The count of affixList.
        */
       public int getAffixListCount() {
         return affixList_.size();
       }
       /**
-       * <code>repeated uint32 affix_list = 13;</code>
+       * <code>repeated uint32 affix_list = 20001;</code>
        * @param index The index of the element to return.
        * @return The affixList at the given index.
        */
@@ -1021,7 +1021,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return affixList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 affix_list = 13;</code>
+       * <code>repeated uint32 affix_list = 20001;</code>
        * @param index The index to set the value at.
        * @param value The affixList to set.
        * @return This builder for chaining.
@@ -1036,7 +1036,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 13;</code>
+       * <code>repeated uint32 affix_list = 20001;</code>
        * @param value The affixList to add.
        * @return This builder for chaining.
        */
@@ -1049,7 +1049,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 13;</code>
+       * <code>repeated uint32 affix_list = 20001;</code>
        * @param values The affixList to add.
        * @return This builder for chaining.
        */
@@ -1063,7 +1063,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 13;</code>
+       * <code>repeated uint32 affix_list = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
@@ -1075,7 +1075,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bFMIKLCCDLD_ ;
       /**
-       * <code>uint32 BFMIKLCCDLD = 10;</code>
+       * <code>uint32 BFMIKLCCDLD = 20002;</code>
        * @return The bFMIKLCCDLD.
        */
       @java.lang.Override
@@ -1083,7 +1083,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return bFMIKLCCDLD_;
       }
       /**
-       * <code>uint32 BFMIKLCCDLD = 10;</code>
+       * <code>uint32 BFMIKLCCDLD = 20002;</code>
        * @param value The bFMIKLCCDLD to set.
        * @return This builder for chaining.
        */
@@ -1095,7 +1095,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BFMIKLCCDLD = 10;</code>
+       * <code>uint32 BFMIKLCCDLD = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearBFMIKLCCDLD() {
@@ -1107,7 +1107,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ChessLevelUpId_ ;
       /**
-       * <code>uint32 _chess_level_up_id = 11;</code>
+       * <code>uint32 _chess_level_up_id = 20003;</code>
        * @return The chessLevelUpId.
        */
       @java.lang.Override
@@ -1115,7 +1115,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return ChessLevelUpId_;
       }
       /**
-       * <code>uint32 _chess_level_up_id = 11;</code>
+       * <code>uint32 _chess_level_up_id = 20003;</code>
        * @param value The chessLevelUpId to set.
        * @return This builder for chaining.
        */
@@ -1127,7 +1127,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _chess_level_up_id = 11;</code>
+       * <code>uint32 _chess_level_up_id = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearChessLevelUpId() {
@@ -1139,7 +1139,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int AutoChessChessId_ ;
       /**
-       * <code>uint32 _auto_chess_chess_id = 2;</code>
+       * <code>uint32 _auto_chess_chess_id = 20004;</code>
        * @return The autoChessChessId.
        */
       @java.lang.Override
@@ -1147,7 +1147,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return AutoChessChessId_;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 2;</code>
+       * <code>uint32 _auto_chess_chess_id = 20004;</code>
        * @param value The autoChessChessId to set.
        * @return This builder for chaining.
        */
@@ -1159,7 +1159,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 2;</code>
+       * <code>uint32 _auto_chess_chess_id = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearAutoChessChessId() {
@@ -1171,7 +1171,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
 
       private int index_ ;
       /**
-       * <code>uint32 index = 5;</code>
+       * <code>uint32 index = 20005;</code>
        * @return The index.
        */
       @java.lang.Override
@@ -1179,7 +1179,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return index_;
       }
       /**
-       * <code>uint32 index = 5;</code>
+       * <code>uint32 index = 20005;</code>
        * @param value The index to set.
        * @return This builder for chaining.
        */
@@ -1191,7 +1191,7 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 index = 5;</code>
+       * <code>uint32 index = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
@@ -1266,12 +1266,13 @@ public final class PBDNAHFDJDAOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021PBDNAHFDJDA.proto\032\021JGMPOFADACG.proto\"\242" +
-      "\001\n\013PBDNAHFDJDA\022!\n\013JFCGNHPCFED\030\007 \003(\0132\014.JG" +
-      "MPOFADACG\022\022\n\naffix_list\030\r \003(\r\022\023\n\013BFMIKLC" +
-      "CDLD\030\n \001(\r\022\032\n\022_chess_level_up_id\030\013 \001(\r\022\034" +
-      "\n\024_auto_chess_chess_id\030\002 \001(\r\022\r\n\005index\030\005 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021PBDNAHFDJDA.proto\032\021JGMPOFADACG.proto\"\256" +
+      "\001\n\013PBDNAHFDJDA\022#\n\013JFCGNHPCFED\030\240\234\001 \003(\0132\014." +
+      "JGMPOFADACG\022\024\n\naffix_list\030\241\234\001 \003(\r\022\025\n\013BFM" +
+      "IKLCCDLD\030\242\234\001 \001(\r\022\034\n\022_chess_level_up_id\030\243" +
+      "\234\001 \001(\r\022\036\n\024_auto_chess_chess_id\030\244\234\001 \001(\r\022\017" +
+      "\n\005index\030\245\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,24 +31,24 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 option_list = 12;</code>
+     * <code>repeated uint32 option_list = 2;</code>
      * @return A list containing the optionList.
      */
     java.util.List<java.lang.Integer> getOptionListList();
     /**
-     * <code>repeated uint32 option_list = 12;</code>
+     * <code>repeated uint32 option_list = 2;</code>
      * @return The count of optionList.
      */
     int getOptionListCount();
     /**
-     * <code>repeated uint32 option_list = 12;</code>
+     * <code>repeated uint32 option_list = 2;</code>
      * @param index The index of the element to return.
      * @return The optionList at the given index.
      */
     int getOptionList(int index);
 
     /**
-     * <code>uint32 gadget_entity_id = 3;</code>
+     * <code>uint32 gadget_entity_id = 1;</code>
      * @return The gadgetEntityId.
      */
     int getGadgetEntityId();
@@ -96,12 +96,12 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.WorktopOptionNotifyOuterClass.WorktopOptionNotify.class, emu.grasscutter.net.proto.WorktopOptionNotifyOuterClass.WorktopOptionNotify.Builder.class);
     }
 
-    public static final int OPTION_LIST_FIELD_NUMBER = 12;
+    public static final int OPTION_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList optionList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 option_list = 12;</code>
+     * <code>repeated uint32 option_list = 2;</code>
      * @return A list containing the optionList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
       return optionList_;
     }
     /**
-     * <code>repeated uint32 option_list = 12;</code>
+     * <code>repeated uint32 option_list = 2;</code>
      * @return The count of optionList.
      */
     public int getOptionListCount() {
       return optionList_.size();
     }
     /**
-     * <code>repeated uint32 option_list = 12;</code>
+     * <code>repeated uint32 option_list = 2;</code>
      * @param index The index of the element to return.
      * @return The optionList at the given index.
      */
@@ -126,10 +126,10 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
     }
     private int optionListMemoizedSerializedSize = -1;
 
-    public static final int GADGET_ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int GADGET_ENTITY_ID_FIELD_NUMBER = 1;
     private int gadgetEntityId_ = 0;
     /**
-     * <code>uint32 gadget_entity_id = 3;</code>
+     * <code>uint32 gadget_entity_id = 1;</code>
      * @return The gadgetEntityId.
      */
     @java.lang.Override
@@ -153,10 +153,10 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
                         throws java.io.IOException {
       getSerializedSize();
       if (gadgetEntityId_ != 0) {
-        output.writeUInt32(3, gadgetEntityId_);
+        output.writeUInt32(1, gadgetEntityId_);
       }
       if (getOptionListList().size() > 0) {
-        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(optionListMemoizedSerializedSize);
       }
       for (int i = 0; i < optionList_.size(); i++) {
@@ -168,7 +168,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (gadgetEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gadgetEntityId_);
+          .computeUInt32Size(1, gadgetEntityId_);
       }
       {
         int dataSize = 0;
@@ -454,18 +454,18 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 gadgetEntityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 96: {
+              } // case 8
+              case 16: {
                 int v = input.readUInt32();
                 ensureOptionListIsMutable();
                 optionList_.addInt(v);
                 break;
-              } // case 96
-              case 98: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureOptionListIsMutable();
@@ -474,7 +474,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
                 }
                 input.popLimit(limit);
                 break;
-              } // case 98
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 option_list = 12;</code>
+       * <code>repeated uint32 option_list = 2;</code>
        * @return A list containing the optionList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         return optionList_;
       }
       /**
-       * <code>repeated uint32 option_list = 12;</code>
+       * <code>repeated uint32 option_list = 2;</code>
        * @return The count of optionList.
        */
       public int getOptionListCount() {
         return optionList_.size();
       }
       /**
-       * <code>repeated uint32 option_list = 12;</code>
+       * <code>repeated uint32 option_list = 2;</code>
        * @param index The index of the element to return.
        * @return The optionList at the given index.
        */
@@ -524,7 +524,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         return optionList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 option_list = 12;</code>
+       * <code>repeated uint32 option_list = 2;</code>
        * @param index The index to set the value at.
        * @param value The optionList to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 option_list = 12;</code>
+       * <code>repeated uint32 option_list = 2;</code>
        * @param value The optionList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 option_list = 12;</code>
+       * <code>repeated uint32 option_list = 2;</code>
        * @param values The optionList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 option_list = 12;</code>
+       * <code>repeated uint32 option_list = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOptionList() {
@@ -578,7 +578,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
 
       private int gadgetEntityId_ ;
       /**
-       * <code>uint32 gadget_entity_id = 3;</code>
+       * <code>uint32 gadget_entity_id = 1;</code>
        * @return The gadgetEntityId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         return gadgetEntityId_;
       }
       /**
-       * <code>uint32 gadget_entity_id = 3;</code>
+       * <code>uint32 gadget_entity_id = 1;</code>
        * @param value The gadgetEntityId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 gadget_entity_id = 3;</code>
+       * <code>uint32 gadget_entity_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetEntityId() {
@@ -674,8 +674,8 @@ public final class WorktopOptionNotifyOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031WorktopOptionNotify.proto\"D\n\023WorktopOp" +
-      "tionNotify\022\023\n\013option_list\030\014 \003(\r\022\030\n\020gadge" +
-      "t_entity_id\030\003 \001(\rB\033\n\031emu.grasscutter.net" +
+      "tionNotify\022\023\n\013option_list\030\002 \003(\r\022\030\n\020gadge" +
+      "t_entity_id\030\001 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

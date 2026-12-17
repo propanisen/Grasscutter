@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "ItemParam.proto";
 
 message HomeAvatarRewardEventGetRsp {
-  repeated ItemParam item_list = 10;
-  int32 retcode = 2;
-  uint32 event_id = 11;
+  repeated ItemParam item_list = 6;
+  int32 retcode = 11;
+  uint32 event_id = 7;
 }

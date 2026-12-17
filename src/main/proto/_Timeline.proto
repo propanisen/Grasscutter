@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "DLFMKKOHGGC.proto";
 
 message _Timeline {
-  DLFMKKOHGGC LCDHNFNNGNA = 4;
-  DLFMKKOHGGC DPANJEBHAKI = 1;
+  DLFMKKOHGGC LCDHNFNNGNA = 20000;
+  DLFMKKOHGGC DPANJEBHAKI = 20001;
   uint32 version = 3;
-  uint32 OLFKHJJGHHA = 2;
+  uint32 OLFKHJJGHHA = 20003;
 }

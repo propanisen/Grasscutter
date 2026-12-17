@@ -154,17 +154,17 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
     emu.grasscutter.net.proto.MPJDIGIFJMAOuterClass.MPJDIGIFJMAOrBuilder getAEGECEPLBKKOrBuilder();
 
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return Whether the basicInfo field is set.
      */
     boolean hasBasicInfo();
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return The basicInfo.
      */
     emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ getBasicInfo();
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      */
     emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder getBasicInfoOrBuilder();
 
@@ -440,10 +440,10 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
       return aEGECEPLBKK_ == null ? emu.grasscutter.net.proto.MPJDIGIFJMAOuterClass.MPJDIGIFJMA.getDefaultInstance() : aEGECEPLBKK_;
     }
 
-    public static final int BASIC_INFO_FIELD_NUMBER = 2;
+    public static final int BASIC_INFO_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ basicInfo_;
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return Whether the basicInfo field is set.
      */
     @java.lang.Override
@@ -451,7 +451,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000020) != 0);
     }
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      * @return The basicInfo.
      */
     @java.lang.Override
@@ -459,7 +459,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
       return basicInfo_ == null ? emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.getDefaultInstance() : basicInfo_;
     }
     /**
-     * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+     * <code>.BBCHHKCMIOJ basic_info = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder getBasicInfoOrBuilder() {
@@ -507,7 +507,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(2, getBasicInfo());
+        output.writeMessage(8, getBasicInfo());
       }
       for (int i = 0; i < cCKABEMPMAP_.size(); i++) {
         output.writeMessage(20000, cCKABEMPMAP_.get(i));
@@ -539,7 +539,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBasicInfo());
+          .computeMessageSize(8, getBasicInfo());
       }
 
           {
@@ -1097,13 +1097,13 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 66: {
                 input.readMessage(
                     internalGetBasicInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 18
+              } // case 66
               case 160002: {
                 emu.grasscutter.net.proto.CDOHBLNEKCJOuterClass.CDOHBLNEKCJ m =
                     input.readMessage(
@@ -2256,14 +2256,14 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder> basicInfoBuilder_;
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        * @return Whether the basicInfo field is set.
        */
       public boolean hasBasicInfo() {
         return ((bitField0_ & 0x00000080) != 0);
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        * @return The basicInfo.
        */
       public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ getBasicInfo() {
@@ -2274,7 +2274,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder setBasicInfo(emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ value) {
         if (basicInfoBuilder_ == null) {
@@ -2288,7 +2288,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder setBasicInfo(
           emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder builderForValue) {
@@ -2302,7 +2302,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder mergeBasicInfo(emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ value) {
         if (basicInfoBuilder_ == null) {
@@ -2323,7 +2323,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public Builder clearBasicInfo() {
         bitField0_ = (bitField0_ & ~0x00000080);
@@ -2336,7 +2336,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder getBasicInfoBuilder() {
         bitField0_ |= 0x00000080;
@@ -2344,7 +2344,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
         return internalGetBasicInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       public emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder getBasicInfoOrBuilder() {
         if (basicInfoBuilder_ != null) {
@@ -2355,7 +2355,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.BBCHHKCMIOJ basic_info = 2;</code>
+       * <code>.BBCHHKCMIOJ basic_info = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJ.Builder, emu.grasscutter.net.proto.BBCHHKCMIOJOuterClass.BBCHHKCMIOJOrBuilder> 
@@ -2567,7 +2567,7 @@ public final class AlchemySimDetailInfo extends com.google.protobuf.GeneratedFil
       "2\014.LGNCGIEICJJ\022#\n\013IJGCBAKELPE\030\244\234\001 \001(\0132\014." +
       "FLJBHAGNLOF\022#\n\013KLIJBFPJEDF\030\245\234\001 \001(\0132\014.HMN" +
       "AKLDLGGF\022#\n\013AEGECEPLBKK\030\246\234\001 \001(\0132\014.MPJDIG" +
-      "IFJMA\022 \n\nbasic_info\030\002 \001(\0132\014.BBCHHKCMIOJ\022" +
+      "IFJMA\022 \n\nbasic_info\030\010 \001(\0132\014.BBCHHKCMIOJ\022" +
       "#\n\013PMMPDHCPONP\030\247\234\001 \001(\0132\014.CKFHELMIGOPB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };

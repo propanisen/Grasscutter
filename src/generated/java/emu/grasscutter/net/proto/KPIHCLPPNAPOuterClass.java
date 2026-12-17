@@ -31,13 +31,13 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _obtain_time = 10;</code>
+     * <code>uint32 _obtain_time = 20000;</code>
      * @return The obtainTime.
      */
     int getObtainTime();
 
     /**
-     * <code>uint32 BGLLMEOJFOO = 11;</code>
+     * <code>uint32 BGLLMEOJFOO = 20001;</code>
      * @return The bGLLMEOJFOO.
      */
     int getBGLLMEOJFOO();
@@ -88,10 +88,10 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.class, emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP.Builder.class);
     }
 
-    public static final int _OBTAIN_TIME_FIELD_NUMBER = 10;
+    public static final int _OBTAIN_TIME_FIELD_NUMBER = 20000;
     private int ObtainTime_ = 0;
     /**
-     * <code>uint32 _obtain_time = 10;</code>
+     * <code>uint32 _obtain_time = 20000;</code>
      * @return The obtainTime.
      */
     @java.lang.Override
@@ -99,10 +99,10 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
       return ObtainTime_;
     }
 
-    public static final int BGLLMEOJFOO_FIELD_NUMBER = 11;
+    public static final int BGLLMEOJFOO_FIELD_NUMBER = 20001;
     private int bGLLMEOJFOO_ = 0;
     /**
-     * <code>uint32 BGLLMEOJFOO = 11;</code>
+     * <code>uint32 BGLLMEOJFOO = 20001;</code>
      * @return The bGLLMEOJFOO.
      */
     @java.lang.Override
@@ -125,10 +125,10 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (ObtainTime_ != 0) {
-        output.writeUInt32(10, ObtainTime_);
+        output.writeUInt32(20000, ObtainTime_);
       }
       if (bGLLMEOJFOO_ != 0) {
-        output.writeUInt32(11, bGLLMEOJFOO_);
+        output.writeUInt32(20001, bGLLMEOJFOO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,11 +136,11 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (ObtainTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, ObtainTime_);
+          .computeUInt32Size(20000, ObtainTime_);
       }
       if (bGLLMEOJFOO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, bGLLMEOJFOO_);
+          .computeUInt32Size(20001, bGLLMEOJFOO_);
       }
       return size;
     }
@@ -405,16 +405,16 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 160000: {
                 ObtainTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 88: {
+              } // case 160000
+              case 160008: {
                 bGLLMEOJFOO_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -434,7 +434,7 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ObtainTime_ ;
       /**
-       * <code>uint32 _obtain_time = 10;</code>
+       * <code>uint32 _obtain_time = 20000;</code>
        * @return The obtainTime.
        */
       @java.lang.Override
@@ -442,7 +442,7 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
         return ObtainTime_;
       }
       /**
-       * <code>uint32 _obtain_time = 10;</code>
+       * <code>uint32 _obtain_time = 20000;</code>
        * @param value The obtainTime to set.
        * @return This builder for chaining.
        */
@@ -454,7 +454,7 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 _obtain_time = 10;</code>
+       * <code>uint32 _obtain_time = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearObtainTime() {
@@ -466,7 +466,7 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
 
       private int bGLLMEOJFOO_ ;
       /**
-       * <code>uint32 BGLLMEOJFOO = 11;</code>
+       * <code>uint32 BGLLMEOJFOO = 20001;</code>
        * @return The bGLLMEOJFOO.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
         return bGLLMEOJFOO_;
       }
       /**
-       * <code>uint32 BGLLMEOJFOO = 11;</code>
+       * <code>uint32 BGLLMEOJFOO = 20001;</code>
        * @param value The bGLLMEOJFOO to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 BGLLMEOJFOO = 11;</code>
+       * <code>uint32 BGLLMEOJFOO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearBGLLMEOJFOO() {
@@ -561,9 +561,9 @@ public final class KPIHCLPPNAPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KPIHCLPPNAP.proto\"8\n\013KPIHCLPPNAP\022\024\n\014_o" +
-      "btain_time\030\n \001(\r\022\023\n\013BGLLMEOJFOO\030\013 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\021KPIHCLPPNAP.proto\"<\n\013KPIHCLPPNAP\022\026\n\014_o" +
+      "btain_time\030\240\234\001 \001(\r\022\025\n\013BGLLMEOJFOO\030\241\234\001 \001(" +
+      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

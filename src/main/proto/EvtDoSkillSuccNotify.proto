@@ -7,7 +7,7 @@ import "Vector.proto";
 
 message EvtDoSkillSuccNotify {
   Vector forward = 11;
-  ForwardType forward_type = 7;
-  uint32 skill_id = 14;
-  uint32 caster_id = 13;
+  ForwardType forward_type = 13;
+  uint32 skill_id = 5;
+  uint32 caster_id = 7;
 }

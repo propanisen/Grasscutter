@@ -38,7 +38,7 @@ message AvatarInfo {
   uint32 avatar_type = 19;
   bool is_focus = 18;
   uint64 guid = 2;
-  uint32 LDHKKNPGIMH = 30;
+  uint32 LDHKKNPGIMH = 20000;
   uint32 _trace_effect_id = 31;
   uint32 core_proud_skill_level = 13;
   uint32 wearing_flycloak_id = 21;
@@ -48,6 +48,6 @@ message AvatarInfo {
   uint32 born_time = 23;
   AvatarExpeditionState expedition_state = 16;
   uint32 life_state = 4;
-  uint32 JMFFNNBEHGG = 29;
+  uint32 JMFFNNBEHGG = 20001;
   uint32 avatar_id = 1;
 }

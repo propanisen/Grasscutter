@@ -31,32 +31,32 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+     * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
      * @return Whether the gEKGLENKCJA field is set.
      */
     boolean hasGEKGLENKCJA();
     /**
-     * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+     * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
      * @return The gEKGLENKCJA.
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getGEKGLENKCJA();
     /**
-     * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+     * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getGEKGLENKCJAOrBuilder();
 
     /**
-     * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+     * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
      * @return A list containing the iMNCDNIEBIH.
      */
     java.util.List<java.lang.Integer> getIMNCDNIEBIHList();
     /**
-     * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+     * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
      * @return The count of iMNCDNIEBIH.
      */
     int getIMNCDNIEBIHCount();
     /**
-     * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+     * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
      * @param index The index of the element to return.
      * @return The iMNCDNIEBIH at the given index.
      */
@@ -112,10 +112,10 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int GEKGLENKCJA_FIELD_NUMBER = 2;
+    public static final int GEKGLENKCJA_FIELD_NUMBER = 20000;
     private emu.grasscutter.net.proto.CurrentPhase._CurrentPhase gEKGLENKCJA_;
     /**
-     * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+     * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
      * @return Whether the gEKGLENKCJA field is set.
      */
     @java.lang.Override
@@ -123,7 +123,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+     * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
      * @return The gEKGLENKCJA.
      */
     @java.lang.Override
@@ -131,19 +131,19 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       return gEKGLENKCJA_ == null ? emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance() : gEKGLENKCJA_;
     }
     /**
-     * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+     * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getGEKGLENKCJAOrBuilder() {
       return gEKGLENKCJA_ == null ? emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance() : gEKGLENKCJA_;
     }
 
-    public static final int IMNCDNIEBIH_FIELD_NUMBER = 3;
+    public static final int IMNCDNIEBIH_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList iMNCDNIEBIH_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+     * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
      * @return A list containing the iMNCDNIEBIH.
      */
     @java.lang.Override
@@ -152,14 +152,14 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       return iMNCDNIEBIH_;
     }
     /**
-     * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+     * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
      * @return The count of iMNCDNIEBIH.
      */
     public int getIMNCDNIEBIHCount() {
       return iMNCDNIEBIH_.size();
     }
     /**
-     * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+     * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
      * @param index The index of the element to return.
      * @return The iMNCDNIEBIH at the given index.
      */
@@ -198,10 +198,10 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         output.writeInt32(1, talkId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getGEKGLENKCJA());
+        output.writeMessage(20000, getGEKGLENKCJA());
       }
       if (getIMNCDNIEBIHList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(iMNCDNIEBIHMemoizedSerializedSize);
       }
       for (int i = 0; i < iMNCDNIEBIH_.size(); i++) {
@@ -217,7 +217,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getGEKGLENKCJA());
+          .computeMessageSize(20000, getGEKGLENKCJA());
       }
       {
         int dataSize = 0;
@@ -227,7 +227,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
         size += dataSize;
         if (!getIMNCDNIEBIHList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -539,20 +539,20 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
                 bitField0_ |= 0x00000004;
                 break;
               } // case 8
-              case 18: {
+              case 160002: {
                 input.readMessage(
                     internalGetGEKGLENKCJAFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 24: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
                 ensureIMNCDNIEBIHIsMutable();
                 iMNCDNIEBIH_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureIMNCDNIEBIHIsMutable();
@@ -561,7 +561,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
+              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -583,14 +583,14 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder, emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> gEKGLENKCJABuilder_;
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        * @return Whether the gEKGLENKCJA field is set.
        */
       public boolean hasGEKGLENKCJA() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        * @return The gEKGLENKCJA.
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getGEKGLENKCJA() {
@@ -601,7 +601,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        */
       public Builder setGEKGLENKCJA(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
         if (gEKGLENKCJABuilder_ == null) {
@@ -615,7 +615,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        */
       public Builder setGEKGLENKCJA(
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder builderForValue) {
@@ -629,7 +629,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        */
       public Builder mergeGEKGLENKCJA(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
         if (gEKGLENKCJABuilder_ == null) {
@@ -650,7 +650,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        */
       public Builder clearGEKGLENKCJA() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -663,7 +663,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder getGEKGLENKCJABuilder() {
         bitField0_ |= 0x00000001;
@@ -671,7 +671,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return internalGetGEKGLENKCJAFieldBuilder().getBuilder();
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getGEKGLENKCJAOrBuilder() {
         if (gEKGLENKCJABuilder_ != null) {
@@ -682,7 +682,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._CurrentPhase GEKGLENKCJA = 2;</code>
+       * <code>._CurrentPhase GEKGLENKCJA = 20000;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder, emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> 
@@ -706,7 +706,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+       * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
        * @return A list containing the iMNCDNIEBIH.
        */
       public java.util.List<java.lang.Integer>
@@ -715,14 +715,14 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return iMNCDNIEBIH_;
       }
       /**
-       * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+       * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
        * @return The count of iMNCDNIEBIH.
        */
       public int getIMNCDNIEBIHCount() {
         return iMNCDNIEBIH_.size();
       }
       /**
-       * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+       * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
        * @param index The index of the element to return.
        * @return The iMNCDNIEBIH at the given index.
        */
@@ -730,7 +730,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return iMNCDNIEBIH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+       * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
        * @param index The index to set the value at.
        * @param value The iMNCDNIEBIH to set.
        * @return This builder for chaining.
@@ -745,7 +745,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+       * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
        * @param value The iMNCDNIEBIH to add.
        * @return This builder for chaining.
        */
@@ -758,7 +758,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+       * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
        * @param values The iMNCDNIEBIH to add.
        * @return This builder for chaining.
        */
@@ -772,7 +772,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated uint32 IMNCDNIEBIH = 3;</code>
+       * <code>repeated uint32 IMNCDNIEBIH = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIMNCDNIEBIH() {
@@ -879,11 +879,11 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\016TalkComp.proto\032\023_CurrentPhase.proto\"U\n" +
-      "\010TalkComp\022#\n\013GEKGLENKCJA\030\002 \001(\0132\016._Curren" +
-      "tPhase\022\023\n\013IMNCDNIEBIH\030\003 \003(\r\022\017\n\007talk_id\030\001" +
-      " \001(\005B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\016TalkComp.proto\032\023_CurrentPhase.proto\"Y\n" +
+      "\010TalkComp\022%\n\013GEKGLENKCJA\030\240\234\001 \001(\0132\016._Curr" +
+      "entPhase\022\025\n\013IMNCDNIEBIH\030\241\234\001 \003(\r\022\017\n\007talk_" +
+      "id\030\001 \001(\005B\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

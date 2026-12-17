@@ -31,31 +31,31 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN> 
         getLevelInfoListList();
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN getLevelInfoList(int index);
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMNOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMNOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>bool is_special_reward_taken = 1;</code>
+     * <code>bool is_special_reward_taken = 10;</code>
      * @return The isSpecialRewardTaken.
      */
     boolean getIsSpecialRewardTaken();
@@ -103,18 +103,18 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.NatlanRaceDetailInfo._NatlanRaceDetailInfo.class, emu.grasscutter.net.proto.NatlanRaceDetailInfo._NatlanRaceDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 9;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN> levelInfoList_;
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMNOrBuilder> 
@@ -122,21 +122,21 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
       return levelInfoList_;
     }
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+     * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMNOrBuilder getLevelInfoListOrBuilder(
@@ -144,10 +144,10 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
       return levelInfoList_.get(index);
     }
 
-    public static final int IS_SPECIAL_REWARD_TAKEN_FIELD_NUMBER = 1;
+    public static final int IS_SPECIAL_REWARD_TAKEN_FIELD_NUMBER = 10;
     private boolean isSpecialRewardTaken_ = false;
     /**
-     * <code>bool is_special_reward_taken = 1;</code>
+     * <code>bool is_special_reward_taken = 10;</code>
      * @return The isSpecialRewardTaken.
      */
     @java.lang.Override
@@ -169,20 +169,16 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isSpecialRewardTaken_ != false) {
-        output.writeBool(1, isSpecialRewardTaken_);
-      }
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(9, levelInfoList_.get(i));
+        output.writeMessage(1, levelInfoList_.get(i));
+      }
+      if (isSpecialRewardTaken_ != false) {
+        output.writeBool(10, isSpecialRewardTaken_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isSpecialRewardTaken_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isSpecialRewardTaken_);
-      }
 
           {
             final int count = levelInfoList_.size();
@@ -192,6 +188,10 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
             }
             size += 1 * count;
           }
+      if (isSpecialRewardTaken_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, isSpecialRewardTaken_);
+      }
       return size;
     }
     @java.lang.Override
@@ -493,12 +493,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 8: {
-                isSpecialRewardTaken_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 74: {
+              case 10: {
                 emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.parser(),
@@ -510,7 +505,12 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 10
+              case 80: {
+                isSpecialRewardTaken_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +541,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN, emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder, emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMNOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -551,7 +551,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -561,7 +561,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -571,7 +571,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN value) {
@@ -586,7 +586,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder builderForValue) {
@@ -600,7 +600,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN value) {
         if (levelInfoListBuilder_ == null) {
@@ -614,7 +614,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN value) {
@@ -629,7 +629,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder builderForValue) {
@@ -643,7 +643,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder builderForValue) {
@@ -657,7 +657,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN> values) {
@@ -672,7 +672,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -685,7 +685,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -698,14 +698,14 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMNOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -715,7 +715,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMNOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -726,14 +726,14 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.getDefaultInstance());
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder addLevelInfoListBuilder(
           int index) {
@@ -741,7 +741,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.getDefaultInstance());
       }
       /**
-       * <code>repeated .GMBNGIKAPMN level_info_list = 9;</code>
+       * <code>repeated .GMBNGIKAPMN level_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GMBNGIKAPMNOuterClass.GMBNGIKAPMN.Builder> 
            getLevelInfoListBuilderList() {
@@ -764,7 +764,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
 
       private boolean isSpecialRewardTaken_ ;
       /**
-       * <code>bool is_special_reward_taken = 1;</code>
+       * <code>bool is_special_reward_taken = 10;</code>
        * @return The isSpecialRewardTaken.
        */
       @java.lang.Override
@@ -772,7 +772,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return isSpecialRewardTaken_;
       }
       /**
-       * <code>bool is_special_reward_taken = 1;</code>
+       * <code>bool is_special_reward_taken = 10;</code>
        * @param value The isSpecialRewardTaken to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool is_special_reward_taken = 1;</code>
+       * <code>bool is_special_reward_taken = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSpecialRewardTaken() {
@@ -861,8 +861,8 @@ public final class NatlanRaceDetailInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_NatlanRaceDetailInfo.proto\032\021GMBNGIKAP" +
       "MN.proto\"_\n\025_NatlanRaceDetailInfo\022%\n\017lev" +
-      "el_info_list\030\t \003(\0132\014.GMBNGIKAPMN\022\037\n\027is_s" +
-      "pecial_reward_taken\030\001 \001(\010B\033\n\031emu.grasscu" +
+      "el_info_list\030\001 \003(\0132\014.GMBNGIKAPMN\022\037\n\027is_s" +
+      "pecial_reward_taken\030\n \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

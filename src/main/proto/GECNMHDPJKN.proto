@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "FEDNPBICDHB.proto";
 
 message GECNMHDPJKN {
-  repeated FEDNPBICDHB MMPCGCJGJHJ = 15;
+  repeated FEDNPBICDHB MMPCGCJGJHJ = 20000;
 }

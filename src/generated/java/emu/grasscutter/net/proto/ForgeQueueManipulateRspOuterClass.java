@@ -55,66 +55,66 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         int index);
 
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
         getReturnItemListList();
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getReturnItemList(int index);
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     int getReturnItemListCount();
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
         getReturnItemListOrBuilderList();
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getReturnItemListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
         getOutputItemListList();
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOutputItemList(int index);
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     int getOutputItemListCount();
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
         getOutputItemListOrBuilderList();
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOutputItemListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+     * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
      * @return The enum numeric value on the wire for manipulateType.
      */
     int getManipulateTypeValue();
     /**
-     * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+     * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
      * @return The manipulateType.
      */
     emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType getManipulateType();
@@ -206,18 +206,18 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       return extraOutputItemList_.get(index);
     }
 
-    public static final int RETURN_ITEM_LIST_FIELD_NUMBER = 8;
+    public static final int RETURN_ITEM_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> returnItemList_;
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getReturnItemListList() {
       return returnItemList_;
     }
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
@@ -225,21 +225,21 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       return returnItemList_;
     }
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     @java.lang.Override
     public int getReturnItemListCount() {
       return returnItemList_.size();
     }
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getReturnItemList(int index) {
       return returnItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemHint return_item_list = 8;</code>
+     * <code>repeated .ItemHint return_item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getReturnItemListOrBuilder(
@@ -247,18 +247,18 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       return returnItemList_.get(index);
     }
 
-    public static final int OUTPUT_ITEM_LIST_FIELD_NUMBER = 15;
+    public static final int OUTPUT_ITEM_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> outputItemList_;
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getOutputItemListList() {
       return outputItemList_;
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
@@ -266,21 +266,21 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       return outputItemList_;
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     @java.lang.Override
     public int getOutputItemListCount() {
       return outputItemList_.size();
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOutputItemList(int index) {
       return outputItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 15;</code>
+     * <code>repeated .ItemHint output_item_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOutputItemListOrBuilder(
@@ -288,10 +288,10 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       return outputItemList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -299,17 +299,17 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       return retcode_;
     }
 
-    public static final int MANIPULATE_TYPE_FIELD_NUMBER = 5;
+    public static final int MANIPULATE_TYPE_FIELD_NUMBER = 12;
     private int manipulateType_ = 0;
     /**
-     * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+     * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
      * @return The enum numeric value on the wire for manipulateType.
      */
     @java.lang.Override public int getManipulateTypeValue() {
       return manipulateType_;
     }
     /**
-     * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+     * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
      * @return The manipulateType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType getManipulateType() {
@@ -331,38 +331,25 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      for (int i = 0; i < returnItemList_.size(); i++) {
+        output.writeMessage(2, returnItemList_.get(i));
+      }
       for (int i = 0; i < extraOutputItemList_.size(); i++) {
         output.writeMessage(3, extraOutputItemList_.get(i));
       }
-      if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
-        output.writeEnum(5, manipulateType_);
-      }
-      for (int i = 0; i < returnItemList_.size(); i++) {
-        output.writeMessage(8, returnItemList_.get(i));
+      for (int i = 0; i < outputItemList_.size(); i++) {
+        output.writeMessage(9, outputItemList_.get(i));
       }
       if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
+        output.writeInt32(11, retcode_);
       }
-      for (int i = 0; i < outputItemList_.size(); i++) {
-        output.writeMessage(15, outputItemList_.get(i));
+      if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
+        output.writeEnum(12, manipulateType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = extraOutputItemList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(extraOutputItemList_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, manipulateType_);
-      }
 
           {
             final int count = returnItemList_.size();
@@ -372,10 +359,15 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
-      }
+
+          {
+            final int count = extraOutputItemList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(extraOutputItemList_.get(i));
+            }
+            size += 1 * count;
+          }
 
           {
             final int count = outputItemList_.size();
@@ -385,6 +377,14 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, retcode_);
+      }
+      if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(12, manipulateType_);
+      }
       return size;
     }
     @java.lang.Override
@@ -791,6 +791,19 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
+              case 18: {
+                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
+                        extensionRegistry);
+                if (returnItemListBuilder_ == null) {
+                  ensureReturnItemListIsMutable();
+                  returnItemList_.add(m);
+                } else {
+                  returnItemListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
               case 26: {
                 emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
                     input.readMessage(
@@ -804,30 +817,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
                 }
                 break;
               } // case 26
-              case 40: {
-                manipulateType_ = input.readEnum();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 40
-              case 66: {
-                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
-                        extensionRegistry);
-                if (returnItemListBuilder_ == null) {
-                  ensureReturnItemListIsMutable();
-                  returnItemList_.add(m);
-                } else {
-                  returnItemListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 66
-              case 72: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
-              case 122: {
+              case 74: {
                 emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
@@ -839,7 +829,17 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
                   outputItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 74
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
+              case 96: {
+                manipulateType_ = input.readEnum();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1104,7 +1104,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> returnItemListBuilder_;
 
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getReturnItemListList() {
         if (returnItemListBuilder_ == null) {
@@ -1114,7 +1114,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public int getReturnItemListCount() {
         if (returnItemListBuilder_ == null) {
@@ -1124,7 +1124,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getReturnItemList(int index) {
         if (returnItemListBuilder_ == null) {
@@ -1134,7 +1134,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder setReturnItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1149,7 +1149,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder setReturnItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1163,7 +1163,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder addReturnItemList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
         if (returnItemListBuilder_ == null) {
@@ -1177,7 +1177,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder addReturnItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1192,7 +1192,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder addReturnItemList(
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1206,7 +1206,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder addReturnItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1220,7 +1220,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder addAllReturnItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
@@ -1235,7 +1235,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder clearReturnItemList() {
         if (returnItemListBuilder_ == null) {
@@ -1248,7 +1248,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public Builder removeReturnItemList(int index) {
         if (returnItemListBuilder_ == null) {
@@ -1261,14 +1261,14 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getReturnItemListBuilder(
           int index) {
         return internalGetReturnItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getReturnItemListOrBuilder(
           int index) {
@@ -1278,7 +1278,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
            getReturnItemListOrBuilderList() {
@@ -1289,14 +1289,14 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addReturnItemListBuilder() {
         return internalGetReturnItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addReturnItemListBuilder(
           int index) {
@@ -1304,7 +1304,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint return_item_list = 8;</code>
+       * <code>repeated .ItemHint return_item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
            getReturnItemListBuilderList() {
@@ -1338,7 +1338,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> outputItemListBuilder_;
 
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getOutputItemListList() {
         if (outputItemListBuilder_ == null) {
@@ -1348,7 +1348,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public int getOutputItemListCount() {
         if (outputItemListBuilder_ == null) {
@@ -1358,7 +1358,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOutputItemList(int index) {
         if (outputItemListBuilder_ == null) {
@@ -1368,7 +1368,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder setOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1383,7 +1383,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder setOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1397,7 +1397,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder addOutputItemList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
         if (outputItemListBuilder_ == null) {
@@ -1411,7 +1411,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder addOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1426,7 +1426,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder addOutputItemList(
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1440,7 +1440,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder addOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1454,7 +1454,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder addAllOutputItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
@@ -1469,7 +1469,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder clearOutputItemList() {
         if (outputItemListBuilder_ == null) {
@@ -1482,7 +1482,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public Builder removeOutputItemList(int index) {
         if (outputItemListBuilder_ == null) {
@@ -1495,14 +1495,14 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getOutputItemListBuilder(
           int index) {
         return internalGetOutputItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOutputItemListOrBuilder(
           int index) {
@@ -1512,7 +1512,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
            getOutputItemListOrBuilderList() {
@@ -1523,14 +1523,14 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addOutputItemListBuilder() {
         return internalGetOutputItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addOutputItemListBuilder(
           int index) {
@@ -1538,7 +1538,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 15;</code>
+       * <code>repeated .ItemHint output_item_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
            getOutputItemListBuilderList() {
@@ -1561,7 +1561,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1569,7 +1569,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1581,7 +1581,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1593,14 +1593,14 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
 
       private int manipulateType_ = 0;
       /**
-       * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+       * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
        * @return The enum numeric value on the wire for manipulateType.
        */
       @java.lang.Override public int getManipulateTypeValue() {
         return manipulateType_;
       }
       /**
-       * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+       * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
        * @param value The enum numeric value on the wire for manipulateType to set.
        * @return This builder for chaining.
        */
@@ -1611,7 +1611,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+       * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
        * @return The manipulateType.
        */
       @java.lang.Override
@@ -1620,7 +1620,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return result == null ? emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+       * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
        * @param value The manipulateType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1633,7 +1633,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.ForgeQueueManipulateType manipulate_type = 5;</code>
+       * <code>.ForgeQueueManipulateType manipulate_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearManipulateType() {
@@ -1712,9 +1712,9 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       "eueManipulateType.proto\032\016ItemHint.proto\"" +
       "\323\001\n\027ForgeQueueManipulateRsp\022)\n\026extra_out" +
       "put_item_list\030\003 \003(\0132\t.ItemHint\022#\n\020return" +
-      "_item_list\030\010 \003(\0132\t.ItemHint\022#\n\020output_it" +
-      "em_list\030\017 \003(\0132\t.ItemHint\022\017\n\007retcode\030\t \001(" +
-      "\005\0222\n\017manipulate_type\030\005 \001(\0162\031.ForgeQueueM" +
+      "_item_list\030\002 \003(\0132\t.ItemHint\022#\n\020output_it" +
+      "em_list\030\t \003(\0132\t.ItemHint\022\017\n\007retcode\030\013 \001(" +
+      "\005\0222\n\017manipulate_type\030\014 \001(\0162\031.ForgeQueueM" +
       "anipulateTypeB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };

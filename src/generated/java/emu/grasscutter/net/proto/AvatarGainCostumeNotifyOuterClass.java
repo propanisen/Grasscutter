@@ -31,7 +31,7 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 costume_id = 1;</code>
+     * <code>uint32 costume_id = 12;</code>
      * @return The costumeId.
      */
     int getCostumeId();
@@ -78,10 +78,10 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.AvatarGainCostumeNotifyOuterClass.AvatarGainCostumeNotify.class, emu.grasscutter.net.proto.AvatarGainCostumeNotifyOuterClass.AvatarGainCostumeNotify.Builder.class);
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 1;
+    public static final int COSTUME_ID_FIELD_NUMBER = 12;
     private int costumeId_ = 0;
     /**
-     * <code>uint32 costume_id = 1;</code>
+     * <code>uint32 costume_id = 12;</code>
      * @return The costumeId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (costumeId_ != 0) {
-        output.writeUInt32(1, costumeId_);
+        output.writeUInt32(12, costumeId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
       int size = 0;
       if (costumeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, costumeId_);
+          .computeUInt32Size(12, costumeId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 96: {
                 costumeId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
 
       private int costumeId_ ;
       /**
-       * <code>uint32 costume_id = 1;</code>
+       * <code>uint32 costume_id = 12;</code>
        * @return The costumeId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
         return costumeId_;
       }
       /**
-       * <code>uint32 costume_id = 1;</code>
+       * <code>uint32 costume_id = 12;</code>
        * @param value The costumeId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 costume_id = 1;</code>
+       * <code>uint32 costume_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
@@ -482,7 +482,7 @@ public final class AvatarGainCostumeNotifyOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035AvatarGainCostumeNotify.proto\"-\n\027Avata" +
-      "rGainCostumeNotify\022\022\n\ncostume_id\030\001 \001(\rB\033" +
+      "rGainCostumeNotify\022\022\n\ncostume_id\030\014 \001(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,93 +31,93 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+     * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
      * @return A list containing the bGKNOBGMOIP.
      */
     java.util.List<java.lang.Integer> getBGKNOBGMOIPList();
     /**
-     * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+     * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
      * @return The count of bGKNOBGMOIP.
      */
     int getBGKNOBGMOIPCount();
     /**
-     * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+     * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
      * @param index The index of the element to return.
      * @return The bGKNOBGMOIP at the given index.
      */
     int getBGKNOBGMOIP(int index);
 
     /**
-     * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+     * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
      * @return A list containing the jFAEGBAKLOB.
      */
     java.util.List<java.lang.Integer> getJFAEGBAKLOBList();
     /**
-     * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+     * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
      * @return The count of jFAEGBAKLOB.
      */
     int getJFAEGBAKLOBCount();
     /**
-     * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+     * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
      * @param index The index of the element to return.
      * @return The jFAEGBAKLOB at the given index.
      */
     int getJFAEGBAKLOB(int index);
 
     /**
-     * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+     * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
      * @return A list containing the eBFKBDLLJGC.
      */
     java.util.List<java.lang.Integer> getEBFKBDLLJGCList();
     /**
-     * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+     * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
      * @return The count of eBFKBDLLJGC.
      */
     int getEBFKBDLLJGCCount();
     /**
-     * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+     * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
      * @param index The index of the element to return.
      * @return The eBFKBDLLJGC at the given index.
      */
     int getEBFKBDLLJGC(int index);
 
     /**
-     * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+     * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
      * @return A list containing the aHAPLEIGAPI.
      */
     java.util.List<java.lang.Integer> getAHAPLEIGAPIList();
     /**
-     * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+     * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
      * @return The count of aHAPLEIGAPI.
      */
     int getAHAPLEIGAPICount();
     /**
-     * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+     * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
      * @param index The index of the element to return.
      * @return The aHAPLEIGAPI at the given index.
      */
     int getAHAPLEIGAPI(int index);
 
     /**
-     * <code>bool is_open = 3;</code>
+     * <code>bool is_open = 20004;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool is_finish = 6;</code>
+     * <code>bool is_finish = 20005;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
 
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 20006;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 score = 8;</code>
+     * <code>uint32 score = 20007;</code>
      * @return The score.
      */
     int getScore();
@@ -168,12 +168,12 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NPLDPCGLKMKOuterClass.NPLDPCGLKMK.class, emu.grasscutter.net.proto.NPLDPCGLKMKOuterClass.NPLDPCGLKMK.Builder.class);
     }
 
-    public static final int BGKNOBGMOIP_FIELD_NUMBER = 4;
+    public static final int BGKNOBGMOIP_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList bGKNOBGMOIP_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+     * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
      * @return A list containing the bGKNOBGMOIP.
      */
     @java.lang.Override
@@ -182,14 +182,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       return bGKNOBGMOIP_;
     }
     /**
-     * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+     * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
      * @return The count of bGKNOBGMOIP.
      */
     public int getBGKNOBGMOIPCount() {
       return bGKNOBGMOIP_.size();
     }
     /**
-     * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+     * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
      * @param index The index of the element to return.
      * @return The bGKNOBGMOIP at the given index.
      */
@@ -198,12 +198,12 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int bGKNOBGMOIPMemoizedSerializedSize = -1;
 
-    public static final int JFAEGBAKLOB_FIELD_NUMBER = 13;
+    public static final int JFAEGBAKLOB_FIELD_NUMBER = 20001;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jFAEGBAKLOB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+     * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
      * @return A list containing the jFAEGBAKLOB.
      */
     @java.lang.Override
@@ -212,14 +212,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       return jFAEGBAKLOB_;
     }
     /**
-     * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+     * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
      * @return The count of jFAEGBAKLOB.
      */
     public int getJFAEGBAKLOBCount() {
       return jFAEGBAKLOB_.size();
     }
     /**
-     * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+     * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
      * @param index The index of the element to return.
      * @return The jFAEGBAKLOB at the given index.
      */
@@ -228,12 +228,12 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int jFAEGBAKLOBMemoizedSerializedSize = -1;
 
-    public static final int EBFKBDLLJGC_FIELD_NUMBER = 5;
+    public static final int EBFKBDLLJGC_FIELD_NUMBER = 20002;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList eBFKBDLLJGC_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+     * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
      * @return A list containing the eBFKBDLLJGC.
      */
     @java.lang.Override
@@ -242,14 +242,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       return eBFKBDLLJGC_;
     }
     /**
-     * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+     * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
      * @return The count of eBFKBDLLJGC.
      */
     public int getEBFKBDLLJGCCount() {
       return eBFKBDLLJGC_.size();
     }
     /**
-     * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+     * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
      * @param index The index of the element to return.
      * @return The eBFKBDLLJGC at the given index.
      */
@@ -258,12 +258,12 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int eBFKBDLLJGCMemoizedSerializedSize = -1;
 
-    public static final int AHAPLEIGAPI_FIELD_NUMBER = 15;
+    public static final int AHAPLEIGAPI_FIELD_NUMBER = 20003;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList aHAPLEIGAPI_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+     * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
      * @return A list containing the aHAPLEIGAPI.
      */
     @java.lang.Override
@@ -272,14 +272,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       return aHAPLEIGAPI_;
     }
     /**
-     * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+     * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
      * @return The count of aHAPLEIGAPI.
      */
     public int getAHAPLEIGAPICount() {
       return aHAPLEIGAPI_.size();
     }
     /**
-     * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+     * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
      * @param index The index of the element to return.
      * @return The aHAPLEIGAPI at the given index.
      */
@@ -288,10 +288,10 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int aHAPLEIGAPIMemoizedSerializedSize = -1;
 
-    public static final int IS_OPEN_FIELD_NUMBER = 3;
+    public static final int IS_OPEN_FIELD_NUMBER = 20004;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 3;</code>
+     * <code>bool is_open = 20004;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -299,10 +299,10 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 6;
+    public static final int IS_FINISH_FIELD_NUMBER = 20005;
     private boolean isFinish_ = false;
     /**
-     * <code>bool is_finish = 6;</code>
+     * <code>bool is_finish = 20005;</code>
      * @return The isFinish.
      */
     @java.lang.Override
@@ -310,10 +310,10 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 9;
+    public static final int LEVEL_ID_FIELD_NUMBER = 20006;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 9;</code>
+     * <code>uint32 level_id = 20006;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -321,10 +321,10 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 8;
+    public static final int SCORE_FIELD_NUMBER = 20007;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 8;</code>
+     * <code>uint32 score = 20007;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -347,54 +347,50 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (isOpen_ != false) {
-        output.writeBool(3, isOpen_);
-      }
       if (getBGKNOBGMOIPList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(bGKNOBGMOIPMemoizedSerializedSize);
       }
       for (int i = 0; i < bGKNOBGMOIP_.size(); i++) {
         output.writeUInt32NoTag(bGKNOBGMOIP_.getInt(i));
       }
-      if (getEBFKBDLLJGCList().size() > 0) {
-        output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(eBFKBDLLJGCMemoizedSerializedSize);
-      }
-      for (int i = 0; i < eBFKBDLLJGC_.size(); i++) {
-        output.writeUInt32NoTag(eBFKBDLLJGC_.getInt(i));
-      }
-      if (isFinish_ != false) {
-        output.writeBool(6, isFinish_);
-      }
-      if (score_ != 0) {
-        output.writeUInt32(8, score_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(9, levelId_);
-      }
       if (getJFAEGBAKLOBList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(160010);
         output.writeUInt32NoTag(jFAEGBAKLOBMemoizedSerializedSize);
       }
       for (int i = 0; i < jFAEGBAKLOB_.size(); i++) {
         output.writeUInt32NoTag(jFAEGBAKLOB_.getInt(i));
       }
+      if (getEBFKBDLLJGCList().size() > 0) {
+        output.writeUInt32NoTag(160018);
+        output.writeUInt32NoTag(eBFKBDLLJGCMemoizedSerializedSize);
+      }
+      for (int i = 0; i < eBFKBDLLJGC_.size(); i++) {
+        output.writeUInt32NoTag(eBFKBDLLJGC_.getInt(i));
+      }
       if (getAHAPLEIGAPIList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(160026);
         output.writeUInt32NoTag(aHAPLEIGAPIMemoizedSerializedSize);
       }
       for (int i = 0; i < aHAPLEIGAPI_.size(); i++) {
         output.writeUInt32NoTag(aHAPLEIGAPI_.getInt(i));
       }
+      if (isOpen_ != false) {
+        output.writeBool(20004, isOpen_);
+      }
+      if (isFinish_ != false) {
+        output.writeBool(20005, isFinish_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(20006, levelId_);
+      }
+      if (score_ != 0) {
+        output.writeUInt32(20007, score_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isOpen_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < bGKNOBGMOIP_.size(); i++) {
@@ -403,37 +399,11 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getBGKNOBGMOIPList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         bGKNOBGMOIPMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < eBFKBDLLJGC_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(eBFKBDLLJGC_.getInt(i));
-        }
-        size += dataSize;
-        if (!getEBFKBDLLJGCList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        eBFKBDLLJGCMemoizedSerializedSize = dataSize;
-      }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isFinish_);
-      }
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, score_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, levelId_);
       }
       {
         int dataSize = 0;
@@ -443,11 +413,25 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getJFAEGBAKLOBList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         jFAEGBAKLOBMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < eBFKBDLLJGC_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(eBFKBDLLJGC_.getInt(i));
+        }
+        size += dataSize;
+        if (!getEBFKBDLLJGCList().isEmpty()) {
+          size += 3;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        eBFKBDLLJGCMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -457,11 +441,27 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getAHAPLEIGAPIList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         aHAPLEIGAPIMemoizedSerializedSize = dataSize;
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, isOpen_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20005, isFinish_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20006, levelId_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20007, score_);
       }
       return size;
     }
@@ -834,18 +834,13 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 24
-              case 32: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureBGKNOBGMOIPIsMutable();
                 bGKNOBGMOIP_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBGKNOBGMOIPIsMutable();
@@ -854,45 +849,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 40: {
-                int v = input.readUInt32();
-                ensureEBFKBDLLJGCIsMutable();
-                eBFKBDLLJGC_.addInt(v);
-                break;
-              } // case 40
-              case 42: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureEBFKBDLLJGCIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  eBFKBDLLJGC_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 42
-              case 48: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 64: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 64
-              case 72: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 72
-              case 104: {
+              } // case 160002
+              case 160008: {
                 int v = input.readUInt32();
                 ensureJFAEGBAKLOBIsMutable();
                 jFAEGBAKLOB_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 160008
+              case 160010: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureJFAEGBAKLOBIsMutable();
@@ -901,14 +865,30 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
-              case 120: {
+              } // case 160010
+              case 160016: {
+                int v = input.readUInt32();
+                ensureEBFKBDLLJGCIsMutable();
+                eBFKBDLLJGC_.addInt(v);
+                break;
+              } // case 160016
+              case 160018: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureEBFKBDLLJGCIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  eBFKBDLLJGC_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 160018
+              case 160024: {
                 int v = input.readUInt32();
                 ensureAHAPLEIGAPIIsMutable();
                 aHAPLEIGAPI_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 160024
+              case 160026: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAHAPLEIGAPIIsMutable();
@@ -917,7 +897,27 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 160026
+              case 160032: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
+              case 160040: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 160040
+              case 160048: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 160048
+              case 160056: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 160056
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -943,7 +943,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+       * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
        * @return A list containing the bGKNOBGMOIP.
        */
       public java.util.List<java.lang.Integer>
@@ -952,14 +952,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return bGKNOBGMOIP_;
       }
       /**
-       * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+       * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
        * @return The count of bGKNOBGMOIP.
        */
       public int getBGKNOBGMOIPCount() {
         return bGKNOBGMOIP_.size();
       }
       /**
-       * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+       * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
        * @param index The index of the element to return.
        * @return The bGKNOBGMOIP at the given index.
        */
@@ -967,7 +967,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return bGKNOBGMOIP_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+       * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
        * @param index The index to set the value at.
        * @param value The bGKNOBGMOIP to set.
        * @return This builder for chaining.
@@ -982,7 +982,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+       * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
        * @param value The bGKNOBGMOIP to add.
        * @return This builder for chaining.
        */
@@ -995,7 +995,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+       * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
        * @param values The bGKNOBGMOIP to add.
        * @return This builder for chaining.
        */
@@ -1009,7 +1009,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 BGKNOBGMOIP = 4;</code>
+       * <code>repeated uint32 BGKNOBGMOIP = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearBGKNOBGMOIP() {
@@ -1027,7 +1027,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+       * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
        * @return A list containing the jFAEGBAKLOB.
        */
       public java.util.List<java.lang.Integer>
@@ -1036,14 +1036,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return jFAEGBAKLOB_;
       }
       /**
-       * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+       * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
        * @return The count of jFAEGBAKLOB.
        */
       public int getJFAEGBAKLOBCount() {
         return jFAEGBAKLOB_.size();
       }
       /**
-       * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+       * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
        * @param index The index of the element to return.
        * @return The jFAEGBAKLOB at the given index.
        */
@@ -1051,7 +1051,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return jFAEGBAKLOB_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+       * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
        * @param index The index to set the value at.
        * @param value The jFAEGBAKLOB to set.
        * @return This builder for chaining.
@@ -1066,7 +1066,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+       * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
        * @param value The jFAEGBAKLOB to add.
        * @return This builder for chaining.
        */
@@ -1079,7 +1079,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+       * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
        * @param values The jFAEGBAKLOB to add.
        * @return This builder for chaining.
        */
@@ -1093,7 +1093,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 JFAEGBAKLOB = 13;</code>
+       * <code>repeated uint32 JFAEGBAKLOB = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearJFAEGBAKLOB() {
@@ -1111,7 +1111,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+       * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
        * @return A list containing the eBFKBDLLJGC.
        */
       public java.util.List<java.lang.Integer>
@@ -1120,14 +1120,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return eBFKBDLLJGC_;
       }
       /**
-       * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+       * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
        * @return The count of eBFKBDLLJGC.
        */
       public int getEBFKBDLLJGCCount() {
         return eBFKBDLLJGC_.size();
       }
       /**
-       * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+       * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
        * @param index The index of the element to return.
        * @return The eBFKBDLLJGC at the given index.
        */
@@ -1135,7 +1135,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return eBFKBDLLJGC_.getInt(index);
       }
       /**
-       * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+       * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
        * @param index The index to set the value at.
        * @param value The eBFKBDLLJGC to set.
        * @return This builder for chaining.
@@ -1150,7 +1150,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+       * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
        * @param value The eBFKBDLLJGC to add.
        * @return This builder for chaining.
        */
@@ -1163,7 +1163,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+       * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
        * @param values The eBFKBDLLJGC to add.
        * @return This builder for chaining.
        */
@@ -1177,7 +1177,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EBFKBDLLJGC = 5;</code>
+       * <code>repeated uint32 EBFKBDLLJGC = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearEBFKBDLLJGC() {
@@ -1195,7 +1195,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+       * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
        * @return A list containing the aHAPLEIGAPI.
        */
       public java.util.List<java.lang.Integer>
@@ -1204,14 +1204,14 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return aHAPLEIGAPI_;
       }
       /**
-       * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+       * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
        * @return The count of aHAPLEIGAPI.
        */
       public int getAHAPLEIGAPICount() {
         return aHAPLEIGAPI_.size();
       }
       /**
-       * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+       * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
        * @param index The index of the element to return.
        * @return The aHAPLEIGAPI at the given index.
        */
@@ -1219,7 +1219,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return aHAPLEIGAPI_.getInt(index);
       }
       /**
-       * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+       * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
        * @param index The index to set the value at.
        * @param value The aHAPLEIGAPI to set.
        * @return This builder for chaining.
@@ -1234,7 +1234,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+       * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
        * @param value The aHAPLEIGAPI to add.
        * @return This builder for chaining.
        */
@@ -1247,7 +1247,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+       * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
        * @param values The aHAPLEIGAPI to add.
        * @return This builder for chaining.
        */
@@ -1261,7 +1261,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 AHAPLEIGAPI = 15;</code>
+       * <code>repeated uint32 AHAPLEIGAPI = 20003;</code>
        * @return This builder for chaining.
        */
       public Builder clearAHAPLEIGAPI() {
@@ -1273,7 +1273,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 3;</code>
+       * <code>bool is_open = 20004;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -1281,7 +1281,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 3;</code>
+       * <code>bool is_open = 20004;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
@@ -1293,7 +1293,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_open = 3;</code>
+       * <code>bool is_open = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
@@ -1305,7 +1305,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean isFinish_ ;
       /**
-       * <code>bool is_finish = 6;</code>
+       * <code>bool is_finish = 20005;</code>
        * @return The isFinish.
        */
       @java.lang.Override
@@ -1313,7 +1313,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return isFinish_;
       }
       /**
-       * <code>bool is_finish = 6;</code>
+       * <code>bool is_finish = 20005;</code>
        * @param value The isFinish to set.
        * @return This builder for chaining.
        */
@@ -1325,7 +1325,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_finish = 6;</code>
+       * <code>bool is_finish = 20005;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
@@ -1337,7 +1337,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20006;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1345,7 +1345,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20006;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -1357,7 +1357,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 9;</code>
+       * <code>uint32 level_id = 20006;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -1369,7 +1369,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
 
       private int score_ ;
       /**
-       * <code>uint32 score = 8;</code>
+       * <code>uint32 score = 20007;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -1377,7 +1377,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return score_;
       }
       /**
-       * <code>uint32 score = 8;</code>
+       * <code>uint32 score = 20007;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -1389,7 +1389,7 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 score = 8;</code>
+       * <code>uint32 score = 20007;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -1464,12 +1464,13 @@ public final class NPLDPCGLKMKOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NPLDPCGLKMK.proto\"\246\001\n\013NPLDPCGLKMK\022\023\n\013B" +
-      "GKNOBGMOIP\030\004 \003(\r\022\023\n\013JFAEGBAKLOB\030\r \003(\r\022\023\n" +
-      "\013EBFKBDLLJGC\030\005 \003(\r\022\023\n\013AHAPLEIGAPI\030\017 \003(\r\022" +
-      "\017\n\007is_open\030\003 \001(\010\022\021\n\tis_finish\030\006 \001(\010\022\020\n\010l" +
-      "evel_id\030\t \001(\r\022\r\n\005score\030\010 \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "\n\021NPLDPCGLKMK.proto\"\266\001\n\013NPLDPCGLKMK\022\025\n\013B" +
+      "GKNOBGMOIP\030\240\234\001 \003(\r\022\025\n\013JFAEGBAKLOB\030\241\234\001 \003(" +
+      "\r\022\025\n\013EBFKBDLLJGC\030\242\234\001 \003(\r\022\025\n\013AHAPLEIGAPI\030" +
+      "\243\234\001 \003(\r\022\021\n\007is_open\030\244\234\001 \001(\010\022\023\n\tis_finish\030" +
+      "\245\234\001 \001(\010\022\022\n\010level_id\030\246\234\001 \001(\r\022\017\n\005score\030\247\234\001" +
+      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

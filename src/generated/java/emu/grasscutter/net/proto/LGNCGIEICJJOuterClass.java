@@ -31,19 +31,19 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 PPDNPDCLNPI = 7;</code>
+     * <code>uint32 PPDNPDCLNPI = 20000;</code>
      * @return The pPDNPDCLNPI.
      */
     int getPPDNPDCLNPI();
 
     /**
-     * <code>uint32 LEPDJFGGDLO = 14;</code>
+     * <code>uint32 LEPDJFGGDLO = 20001;</code>
      * @return The lEPDJFGGDLO.
      */
     int getLEPDJFGGDLO();
 
     /**
-     * <code>uint32 DNIBBKLBBJE = 6;</code>
+     * <code>uint32 DNIBBKLBBJE = 20002;</code>
      * @return The dNIBBKLBBJE.
      */
     int getDNIBBKLBBJE();
@@ -90,10 +90,10 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LGNCGIEICJJOuterClass.LGNCGIEICJJ.class, emu.grasscutter.net.proto.LGNCGIEICJJOuterClass.LGNCGIEICJJ.Builder.class);
     }
 
-    public static final int PPDNPDCLNPI_FIELD_NUMBER = 7;
+    public static final int PPDNPDCLNPI_FIELD_NUMBER = 20000;
     private int pPDNPDCLNPI_ = 0;
     /**
-     * <code>uint32 PPDNPDCLNPI = 7;</code>
+     * <code>uint32 PPDNPDCLNPI = 20000;</code>
      * @return The pPDNPDCLNPI.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
       return pPDNPDCLNPI_;
     }
 
-    public static final int LEPDJFGGDLO_FIELD_NUMBER = 14;
+    public static final int LEPDJFGGDLO_FIELD_NUMBER = 20001;
     private int lEPDJFGGDLO_ = 0;
     /**
-     * <code>uint32 LEPDJFGGDLO = 14;</code>
+     * <code>uint32 LEPDJFGGDLO = 20001;</code>
      * @return The lEPDJFGGDLO.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
       return lEPDJFGGDLO_;
     }
 
-    public static final int DNIBBKLBBJE_FIELD_NUMBER = 6;
+    public static final int DNIBBKLBBJE_FIELD_NUMBER = 20002;
     private int dNIBBKLBBJE_ = 0;
     /**
-     * <code>uint32 DNIBBKLBBJE = 6;</code>
+     * <code>uint32 DNIBBKLBBJE = 20002;</code>
      * @return The dNIBBKLBBJE.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (dNIBBKLBBJE_ != 0) {
-        output.writeUInt32(6, dNIBBKLBBJE_);
-      }
       if (pPDNPDCLNPI_ != 0) {
-        output.writeUInt32(7, pPDNPDCLNPI_);
+        output.writeUInt32(20000, pPDNPDCLNPI_);
       }
       if (lEPDJFGGDLO_ != 0) {
-        output.writeUInt32(14, lEPDJFGGDLO_);
+        output.writeUInt32(20001, lEPDJFGGDLO_);
+      }
+      if (dNIBBKLBBJE_ != 0) {
+        output.writeUInt32(20002, dNIBBKLBBJE_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (dNIBBKLBBJE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, dNIBBKLBBJE_);
-      }
       if (pPDNPDCLNPI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, pPDNPDCLNPI_);
+          .computeUInt32Size(20000, pPDNPDCLNPI_);
       }
       if (lEPDJFGGDLO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, lEPDJFGGDLO_);
+          .computeUInt32Size(20001, lEPDJFGGDLO_);
+      }
+      if (dNIBBKLBBJE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, dNIBBKLBBJE_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
-                dNIBBKLBBJE_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 48
-              case 56: {
+              case 160000: {
                 pPDNPDCLNPI_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 112: {
+              } // case 160000
+              case 160008: {
                 lEPDJFGGDLO_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 160008
+              case 160016: {
+                dNIBBKLBBJE_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int pPDNPDCLNPI_ ;
       /**
-       * <code>uint32 PPDNPDCLNPI = 7;</code>
+       * <code>uint32 PPDNPDCLNPI = 20000;</code>
        * @return The pPDNPDCLNPI.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
         return pPDNPDCLNPI_;
       }
       /**
-       * <code>uint32 PPDNPDCLNPI = 7;</code>
+       * <code>uint32 PPDNPDCLNPI = 20000;</code>
        * @param value The pPDNPDCLNPI to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PPDNPDCLNPI = 7;</code>
+       * <code>uint32 PPDNPDCLNPI = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearPPDNPDCLNPI() {
@@ -498,7 +498,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lEPDJFGGDLO_ ;
       /**
-       * <code>uint32 LEPDJFGGDLO = 14;</code>
+       * <code>uint32 LEPDJFGGDLO = 20001;</code>
        * @return The lEPDJFGGDLO.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
         return lEPDJFGGDLO_;
       }
       /**
-       * <code>uint32 LEPDJFGGDLO = 14;</code>
+       * <code>uint32 LEPDJFGGDLO = 20001;</code>
        * @param value The lEPDJFGGDLO to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LEPDJFGGDLO = 14;</code>
+       * <code>uint32 LEPDJFGGDLO = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearLEPDJFGGDLO() {
@@ -530,7 +530,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int dNIBBKLBBJE_ ;
       /**
-       * <code>uint32 DNIBBKLBBJE = 6;</code>
+       * <code>uint32 DNIBBKLBBJE = 20002;</code>
        * @return The dNIBBKLBBJE.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
         return dNIBBKLBBJE_;
       }
       /**
-       * <code>uint32 DNIBBKLBBJE = 6;</code>
+       * <code>uint32 DNIBBKLBBJE = 20002;</code>
        * @param value The dNIBBKLBBJE to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 DNIBBKLBBJE = 6;</code>
+       * <code>uint32 DNIBBKLBBJE = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearDNIBBKLBBJE() {
@@ -625,10 +625,10 @@ public final class LGNCGIEICJJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LGNCGIEICJJ.proto\"L\n\013LGNCGIEICJJ\022\023\n\013PP" +
-      "DNPDCLNPI\030\007 \001(\r\022\023\n\013LEPDJFGGDLO\030\016 \001(\r\022\023\n\013" +
-      "DNIBBKLBBJE\030\006 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\021LGNCGIEICJJ.proto\"R\n\013LGNCGIEICJJ\022\025\n\013PP" +
+      "DNPDCLNPI\030\240\234\001 \001(\r\022\025\n\013LEPDJFGGDLO\030\241\234\001 \001(\r" +
+      "\022\025\n\013DNIBBKLBBJE\030\242\234\001 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

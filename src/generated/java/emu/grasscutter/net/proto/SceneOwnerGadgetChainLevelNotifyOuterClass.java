@@ -31,17 +31,17 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_enter_world = 3;</code>
+     * <code>bool is_enter_world = 12;</code>
      * @return The isEnterWorld.
      */
     boolean getIsEnterWorld();
 
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     int getGadgetChainLevelMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     boolean containsGadgetChainLevelMap(
         int key);
@@ -52,18 +52,18 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGadgetChainLevelMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGadgetChainLevelMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     int getGadgetChainLevelMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     int getGadgetChainLevelMapOrThrow(
         int key);
@@ -107,7 +107,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 11:
+        case 7:
           return internalGetGadgetChainLevelMap();
         default:
           throw new RuntimeException(
@@ -122,10 +122,10 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
               emu.grasscutter.net.proto.SceneOwnerGadgetChainLevelNotifyOuterClass.SceneOwnerGadgetChainLevelNotify.class, emu.grasscutter.net.proto.SceneOwnerGadgetChainLevelNotifyOuterClass.SceneOwnerGadgetChainLevelNotify.Builder.class);
     }
 
-    public static final int IS_ENTER_WORLD_FIELD_NUMBER = 3;
+    public static final int IS_ENTER_WORLD_FIELD_NUMBER = 12;
     private boolean isEnterWorld_ = false;
     /**
-     * <code>bool is_enter_world = 3;</code>
+     * <code>bool is_enter_world = 12;</code>
      * @return The isEnterWorld.
      */
     @java.lang.Override
@@ -133,7 +133,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
       return isEnterWorld_;
     }
 
-    public static final int GADGET_CHAIN_LEVEL_MAP_FIELD_NUMBER = 11;
+    public static final int GADGET_CHAIN_LEVEL_MAP_FIELD_NUMBER = 7;
     private static final class GadgetChainLevelMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -160,7 +160,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
       return internalGetGadgetChainLevelMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     @java.lang.Override
     public boolean containsGadgetChainLevelMap(
@@ -177,14 +177,14 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
       return getGadgetChainLevelMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getGadgetChainLevelMapMap() {
       return internalGetGadgetChainLevelMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     @java.lang.Override
     public int getGadgetChainLevelMapOrDefault(
@@ -196,7 +196,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
      */
     @java.lang.Override
     public int getGadgetChainLevelMapOrThrow(
@@ -224,23 +224,19 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isEnterWorld_ != false) {
-        output.writeBool(3, isEnterWorld_);
-      }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetGadgetChainLevelMap(),
           GadgetChainLevelMapDefaultEntryHolder.defaultEntry,
-          11);
+          7);
+      if (isEnterWorld_ != false) {
+        output.writeBool(12, isEnterWorld_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isEnterWorld_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isEnterWorld_);
-      }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetGadgetChainLevelMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
@@ -249,7 +245,11 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(11, gadgetChainLevelMap__);
+            .computeMessageSize(7, gadgetChainLevelMap__);
+      }
+      if (isEnterWorld_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isEnterWorld_);
       }
       return size;
     }
@@ -410,7 +410,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 7:
             return internalGetGadgetChainLevelMap();
           default:
             throw new RuntimeException(
@@ -421,7 +421,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 7:
             return internalGetMutableGadgetChainLevelMap();
           default:
             throw new RuntimeException(
@@ -536,12 +536,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 24: {
-                isEnterWorld_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 90: {
+              case 58: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 gadgetChainLevelMap__ = input.readMessage(
                     GadgetChainLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -549,7 +544,12 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
                     gadgetChainLevelMap__.getKey(), gadgetChainLevelMap__.getValue());
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 90
+              } // case 58
+              case 96: {
+                isEnterWorld_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -569,7 +569,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
 
       private boolean isEnterWorld_ ;
       /**
-       * <code>bool is_enter_world = 3;</code>
+       * <code>bool is_enter_world = 12;</code>
        * @return The isEnterWorld.
        */
       @java.lang.Override
@@ -577,7 +577,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return isEnterWorld_;
       }
       /**
-       * <code>bool is_enter_world = 3;</code>
+       * <code>bool is_enter_world = 12;</code>
        * @param value The isEnterWorld to set.
        * @return This builder for chaining.
        */
@@ -589,7 +589,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>bool is_enter_world = 3;</code>
+       * <code>bool is_enter_world = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnterWorld() {
@@ -626,7 +626,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return internalGetGadgetChainLevelMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
        */
       @java.lang.Override
       public boolean containsGadgetChainLevelMap(
@@ -643,14 +643,14 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return getGadgetChainLevelMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getGadgetChainLevelMapMap() {
         return internalGetGadgetChainLevelMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
        */
       @java.lang.Override
       public int getGadgetChainLevelMapOrDefault(
@@ -662,7 +662,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
        */
       @java.lang.Override
       public int getGadgetChainLevelMapOrThrow(
@@ -682,7 +682,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
        */
       public Builder removeGadgetChainLevelMap(
           int key) {
@@ -701,7 +701,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return internalGetMutableGadgetChainLevelMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
        */
       public Builder putGadgetChainLevelMap(
           int key,
@@ -714,7 +714,7 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 7;</code>
        */
       public Builder putAllGadgetChainLevelMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -796,8 +796,8 @@ public final class SceneOwnerGadgetChainLevelNotifyOuterClass extends com.google
     java.lang.String[] descriptorData = {
       "\n&SceneOwnerGadgetChainLevelNotify.proto" +
       "\"\322\001\n SceneOwnerGadgetChainLevelNotify\022\026\n" +
-      "\016is_enter_world\030\003 \001(\010\022Z\n\026gadget_chain_le" +
-      "vel_map\030\013 \003(\0132:.SceneOwnerGadgetChainLev" +
+      "\016is_enter_world\030\014 \001(\010\022Z\n\026gadget_chain_le" +
+      "vel_map\030\007 \003(\0132:.SceneOwnerGadgetChainLev" +
       "elNotify.GadgetChainLevelMapEntry\032:\n\030Gad" +
       "getChainLevelMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005va" +
       "lue\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net.pro" +

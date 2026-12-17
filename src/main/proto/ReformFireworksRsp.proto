@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ReformFireworksRsp {
-  int32 retcode = 12;
+  int32 retcode = 9;
 }

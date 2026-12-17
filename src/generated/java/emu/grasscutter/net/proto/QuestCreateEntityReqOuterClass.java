@@ -52,13 +52,13 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
     int getParentQuestId();
 
     /**
-     * <code>bool is_rewind = 2;</code>
+     * <code>bool is_rewind = 3;</code>
      * @return The isRewind.
      */
     boolean getIsRewind();
 
     /**
-     * <code>uint32 quest_id = 3;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     int getQuestId();
@@ -143,10 +143,10 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
       return parentQuestId_;
     }
 
-    public static final int IS_REWIND_FIELD_NUMBER = 2;
+    public static final int IS_REWIND_FIELD_NUMBER = 3;
     private boolean isRewind_ = false;
     /**
-     * <code>bool is_rewind = 2;</code>
+     * <code>bool is_rewind = 3;</code>
      * @return The isRewind.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
       return isRewind_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 3;
+    public static final int QUEST_ID_FIELD_NUMBER = 6;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 3;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -180,10 +180,10 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isRewind_ != false) {
-        output.writeBool(2, isRewind_);
+        output.writeBool(3, isRewind_);
       }
       if (questId_ != 0) {
-        output.writeUInt32(3, questId_);
+        output.writeUInt32(6, questId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(8, getEntity());
@@ -197,11 +197,11 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (isRewind_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isRewind_);
+          .computeBoolSize(3, isRewind_);
       }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, questId_);
+          .computeUInt32Size(6, questId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -513,16 +513,16 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
                 isRewind_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 16
-              case 24: {
+              } // case 24
+              case 48: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 24
+              } // case 48
               case 66: {
                 input.readMessage(
                     internalGetEntityFieldBuilder().getBuilder(),
@@ -705,7 +705,7 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
 
       private boolean isRewind_ ;
       /**
-       * <code>bool is_rewind = 2;</code>
+       * <code>bool is_rewind = 3;</code>
        * @return The isRewind.
        */
       @java.lang.Override
@@ -713,7 +713,7 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
         return isRewind_;
       }
       /**
-       * <code>bool is_rewind = 2;</code>
+       * <code>bool is_rewind = 3;</code>
        * @param value The isRewind to set.
        * @return This builder for chaining.
        */
@@ -725,7 +725,7 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>bool is_rewind = 2;</code>
+       * <code>bool is_rewind = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRewind() {
@@ -737,7 +737,7 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 3;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -745,7 +745,7 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 3;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 quest_id = 3;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -835,8 +835,8 @@ public final class QuestCreateEntityReqOuterClass extends com.google.protobuf.Ge
       "\n\032QuestCreateEntityReq.proto\032\026CreateEnti" +
       "tyInfo.proto\"w\n\024QuestCreateEntityReq\022!\n\006" +
       "entity\030\010 \001(\0132\021.CreateEntityInfo\022\027\n\017paren" +
-      "t_quest_id\030\n \001(\r\022\021\n\tis_rewind\030\002 \001(\010\022\020\n\010q" +
-      "uest_id\030\003 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "t_quest_id\030\n \001(\r\022\021\n\tis_rewind\030\003 \001(\010\022\020\n\010q" +
+      "uest_id\030\006 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

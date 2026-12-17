@@ -31,11 +31,11 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     int getELGGPGHLKIHCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     boolean containsELGGPGHLKIH(
         int key);
@@ -46,24 +46,24 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getELGGPGHLKIH();
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getELGGPGHLKIHMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     int getELGGPGHLKIHOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     int getELGGPGHLKIHOrThrow(
         int key);
 
     /**
-     * <code>bool is_gcg_pve_mode_open = 13;</code>
+     * <code>bool is_gcg_pve_mode_open = 15;</code>
      * @return The isGcgPveModeOpen.
      */
     boolean getIsGcgPveModeOpen();
@@ -107,7 +107,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 4:
+        case 9:
           return internalGetELGGPGHLKIH();
         default:
           throw new RuntimeException(
@@ -122,7 +122,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo.class, emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo.Builder.class);
     }
 
-    public static final int ELGGPGHLKIH_FIELD_NUMBER = 4;
+    public static final int ELGGPGHLKIH_FIELD_NUMBER = 9;
     private static final class ELGGPGHLKIHDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -149,7 +149,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       return internalGetELGGPGHLKIH().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     @java.lang.Override
     public boolean containsELGGPGHLKIH(
@@ -166,14 +166,14 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       return getELGGPGHLKIHMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getELGGPGHLKIHMap() {
       return internalGetELGGPGHLKIH().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     @java.lang.Override
     public int getELGGPGHLKIHOrDefault(
@@ -185,7 +185,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
      */
     @java.lang.Override
     public int getELGGPGHLKIHOrThrow(
@@ -199,10 +199,10 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       return map.get(key);
     }
 
-    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 13;
+    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 15;
     private boolean isGcgPveModeOpen_ = false;
     /**
-     * <code>bool is_gcg_pve_mode_open = 13;</code>
+     * <code>bool is_gcg_pve_mode_open = 15;</code>
      * @return The isGcgPveModeOpen.
      */
     @java.lang.Override
@@ -229,9 +229,9 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
           output,
           internalGetELGGPGHLKIH(),
           ELGGPGHLKIHDefaultEntryHolder.defaultEntry,
-          4);
+          9);
       if (isGcgPveModeOpen_ != false) {
-        output.writeBool(13, isGcgPveModeOpen_);
+        output.writeBool(15, isGcgPveModeOpen_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -245,11 +245,11 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(4, eLGGPGHLKIH__);
+            .computeMessageSize(9, eLGGPGHLKIH__);
       }
       if (isGcgPveModeOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isGcgPveModeOpen_);
+          .computeBoolSize(15, isGcgPveModeOpen_);
       }
       return size;
     }
@@ -410,7 +410,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
+          case 9:
             return internalGetELGGPGHLKIH();
           default:
             throw new RuntimeException(
@@ -421,7 +421,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
+          case 9:
             return internalGetMutableELGGPGHLKIH();
           default:
             throw new RuntimeException(
@@ -536,7 +536,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 74: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 eLGGPGHLKIH__ = input.readMessage(
                     ELGGPGHLKIHDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -544,12 +544,12 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
                     eLGGPGHLKIH__.getKey(), eLGGPGHLKIH__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 34
-              case 104: {
+              } // case 74
+              case 120: {
                 isGcgPveModeOpen_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -594,7 +594,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return internalGetELGGPGHLKIH().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
        */
       @java.lang.Override
       public boolean containsELGGPGHLKIH(
@@ -611,14 +611,14 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return getELGGPGHLKIHMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getELGGPGHLKIHMap() {
         return internalGetELGGPGHLKIH().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
        */
       @java.lang.Override
       public int getELGGPGHLKIHOrDefault(
@@ -630,7 +630,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
        */
       @java.lang.Override
       public int getELGGPGHLKIHOrThrow(
@@ -650,7 +650,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
        */
       public Builder removeELGGPGHLKIH(
           int key) {
@@ -669,7 +669,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return internalGetMutableELGGPGHLKIH().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
        */
       public Builder putELGGPGHLKIH(
           int key,
@@ -682,7 +682,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 4;</code>
+       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 9;</code>
        */
       public Builder putAllELGGPGHLKIH(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -694,7 +694,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
 
       private boolean isGcgPveModeOpen_ ;
       /**
-       * <code>bool is_gcg_pve_mode_open = 13;</code>
+       * <code>bool is_gcg_pve_mode_open = 15;</code>
        * @return The isGcgPveModeOpen.
        */
       @java.lang.Override
@@ -702,7 +702,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return isGcgPveModeOpen_;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 13;</code>
+       * <code>bool is_gcg_pve_mode_open = 15;</code>
        * @param value The isGcgPveModeOpen to set.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 13;</code>
+       * <code>bool is_gcg_pve_mode_open = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGcgPveModeOpen() {
@@ -795,9 +795,9 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\037_GCGPveInfiniteDetailInfo.proto\"\257\001\n\031_G" +
-      "CGPveInfiniteDetailInfo\022@\n\013ELGGPGHLKIH\030\004" +
+      "CGPveInfiniteDetailInfo\022@\n\013ELGGPGHLKIH\030\t" +
       " \003(\0132+._GCGPveInfiniteDetailInfo.ELGGPGH" +
-      "LKIHEntry\022\034\n\024is_gcg_pve_mode_open\030\r \001(\010\032" +
+      "LKIHEntry\022\034\n\024is_gcg_pve_mode_open\030\017 \001(\010\032" +
       "2\n\020ELGGPGHLKIHEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005valu" +
       "e\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"

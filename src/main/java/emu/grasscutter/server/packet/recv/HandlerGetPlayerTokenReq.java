@@ -166,6 +166,11 @@ public class HandlerGetPlayerTokenReq extends PacketHandler {
             var existsSession = exists.getSession();
             if (existsSession != session) {
                 exists.onLogout();
+                // The new login loads this player from the database next; write it first, or the
+                // queued logout save can land after that read and the player is back at the old
+                // position (seen with the 7.3 client, which often logs in again before the old
+                // connection is closed).
+                emu.grasscutter.database.DatabaseHelper.savePlayerNow(exists);
                 existsSession.close();
                 Grasscutter.getLogger()
                         .warn(

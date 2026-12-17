@@ -113,7 +113,7 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
         int index);
 
     /**
-     * <code>bool LBCGNOOJDIC = 13;</code>
+     * <code>bool LBCGNOOJDIC = 9;</code>
      * @return The lBCGNOOJDIC.
      */
     boolean getLBCGNOOJDIC();
@@ -306,10 +306,10 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
       return eDECCPJFDAF_.get(index);
     }
 
-    public static final int LBCGNOOJDIC_FIELD_NUMBER = 13;
+    public static final int LBCGNOOJDIC_FIELD_NUMBER = 9;
     private boolean lBCGNOOJDIC_ = false;
     /**
-     * <code>bool LBCGNOOJDIC = 13;</code>
+     * <code>bool LBCGNOOJDIC = 9;</code>
      * @return The lBCGNOOJDIC.
      */
     @java.lang.Override
@@ -333,7 +333,7 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
                         throws java.io.IOException {
       getSerializedSize();
       if (lBCGNOOJDIC_ != false) {
-        output.writeBool(13, lBCGNOOJDIC_);
+        output.writeBool(9, lBCGNOOJDIC_);
       }
       for (int i = 0; i < lINFLLHOJEE_.size(); i++) {
         output.writeMessage(20000, lINFLLHOJEE_.get(i));
@@ -361,7 +361,7 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
       int size = 0;
       if (lBCGNOOJDIC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, lBCGNOOJDIC_);
+          .computeBoolSize(9, lBCGNOOJDIC_);
       }
 
           {
@@ -802,11 +802,11 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 72: {
                 lBCGNOOJDIC_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 104
+              } // case 72
               case 160002: {
                 emu.grasscutter.net.proto.BCMGBIKCCFBOuterClass.BCMGBIKCCFB m =
                     input.readMessage(
@@ -1520,7 +1520,7 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
 
       private boolean lBCGNOOJDIC_ ;
       /**
-       * <code>bool LBCGNOOJDIC = 13;</code>
+       * <code>bool LBCGNOOJDIC = 9;</code>
        * @return The lBCGNOOJDIC.
        */
       @java.lang.Override
@@ -1528,7 +1528,7 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
         return lBCGNOOJDIC_;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 13;</code>
+       * <code>bool LBCGNOOJDIC = 9;</code>
        * @param value The lBCGNOOJDIC to set.
        * @return This builder for chaining.
        */
@@ -1540,7 +1540,7 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 13;</code>
+       * <code>bool LBCGNOOJDIC = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLBCGNOOJDIC() {
@@ -1620,7 +1620,7 @@ public final class HideAndSeekV4ActivityDetailInfo extends com.google.protobuf.G
       "tivityDetailInfo\022#\n\013LINFLLHOJEE\030\240\234\001 \003(\0132" +
       "\014.BCMGBIKCCFB\022\025\n\013BBKJJPHJADK\030\241\234\001 \003(\r\022\025\n\013" +
       "KNDGADIAKME\030\242\234\001 \003(\r\022#\n\013EDECCPJFDAF\030\243\234\001 \003" +
-      "(\0132\014.BCMGBIKCCFB\022\023\n\013LBCGNOOJDIC\030\r \001(\010B\033\n" +
+      "(\0132\014.BCMGBIKCCFB\022\023\n\013LBCGNOOJDIC\030\t \001(\010B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

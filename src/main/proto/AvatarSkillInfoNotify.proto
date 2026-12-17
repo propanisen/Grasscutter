@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "AvatarSkillInfo.proto";
 
 message AvatarSkillInfoNotify {
-  map<uint32, AvatarSkillInfo> skill_map = 15;
-  uint64 guid = 1;
+  map<uint32, AvatarSkillInfo> skill_map = 5;
+  uint64 guid = 10;
 }

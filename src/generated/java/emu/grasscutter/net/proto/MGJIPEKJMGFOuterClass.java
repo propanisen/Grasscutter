@@ -31,19 +31,19 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CNEAOHFFOJE = 13;</code>
+     * <code>uint32 CNEAOHFFOJE = 20000;</code>
      * @return The cNEAOHFFOJE.
      */
     int getCNEAOHFFOJE();
 
     /**
-     * <code>uint32 IJHHNNPPAFM = 9;</code>
+     * <code>uint32 IJHHNNPPAFM = 20001;</code>
      * @return The iJHHNNPPAFM.
      */
     int getIJHHNNPPAFM();
 
     /**
-     * <code>uint32 LICONHNCIPB = 12;</code>
+     * <code>uint32 LICONHNCIPB = 20002;</code>
      * @return The lICONHNCIPB.
      */
     int getLICONHNCIPB();
@@ -90,10 +90,10 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MGJIPEKJMGFOuterClass.MGJIPEKJMGF.class, emu.grasscutter.net.proto.MGJIPEKJMGFOuterClass.MGJIPEKJMGF.Builder.class);
     }
 
-    public static final int CNEAOHFFOJE_FIELD_NUMBER = 13;
+    public static final int CNEAOHFFOJE_FIELD_NUMBER = 20000;
     private int cNEAOHFFOJE_ = 0;
     /**
-     * <code>uint32 CNEAOHFFOJE = 13;</code>
+     * <code>uint32 CNEAOHFFOJE = 20000;</code>
      * @return The cNEAOHFFOJE.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
       return cNEAOHFFOJE_;
     }
 
-    public static final int IJHHNNPPAFM_FIELD_NUMBER = 9;
+    public static final int IJHHNNPPAFM_FIELD_NUMBER = 20001;
     private int iJHHNNPPAFM_ = 0;
     /**
-     * <code>uint32 IJHHNNPPAFM = 9;</code>
+     * <code>uint32 IJHHNNPPAFM = 20001;</code>
      * @return The iJHHNNPPAFM.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
       return iJHHNNPPAFM_;
     }
 
-    public static final int LICONHNCIPB_FIELD_NUMBER = 12;
+    public static final int LICONHNCIPB_FIELD_NUMBER = 20002;
     private int lICONHNCIPB_ = 0;
     /**
-     * <code>uint32 LICONHNCIPB = 12;</code>
+     * <code>uint32 LICONHNCIPB = 20002;</code>
      * @return The lICONHNCIPB.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (cNEAOHFFOJE_ != 0) {
+        output.writeUInt32(20000, cNEAOHFFOJE_);
+      }
       if (iJHHNNPPAFM_ != 0) {
-        output.writeUInt32(9, iJHHNNPPAFM_);
+        output.writeUInt32(20001, iJHHNNPPAFM_);
       }
       if (lICONHNCIPB_ != 0) {
-        output.writeUInt32(12, lICONHNCIPB_);
-      }
-      if (cNEAOHFFOJE_ != 0) {
-        output.writeUInt32(13, cNEAOHFFOJE_);
+        output.writeUInt32(20002, lICONHNCIPB_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cNEAOHFFOJE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20000, cNEAOHFFOJE_);
+      }
       if (iJHHNNPPAFM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, iJHHNNPPAFM_);
+          .computeUInt32Size(20001, iJHHNNPPAFM_);
       }
       if (lICONHNCIPB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, lICONHNCIPB_);
-      }
-      if (cNEAOHFFOJE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, cNEAOHFFOJE_);
+          .computeUInt32Size(20002, lICONHNCIPB_);
       }
       return size;
     }
@@ -432,21 +432,21 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 72: {
-                iJHHNNPPAFM_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 96: {
-                lICONHNCIPB_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
-              case 104: {
+              case 160000: {
                 cNEAOHFFOJE_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 160000
+              case 160008: {
+                iJHHNNPPAFM_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
+              case 160016: {
+                lICONHNCIPB_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cNEAOHFFOJE_ ;
       /**
-       * <code>uint32 CNEAOHFFOJE = 13;</code>
+       * <code>uint32 CNEAOHFFOJE = 20000;</code>
        * @return The cNEAOHFFOJE.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
         return cNEAOHFFOJE_;
       }
       /**
-       * <code>uint32 CNEAOHFFOJE = 13;</code>
+       * <code>uint32 CNEAOHFFOJE = 20000;</code>
        * @param value The cNEAOHFFOJE to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CNEAOHFFOJE = 13;</code>
+       * <code>uint32 CNEAOHFFOJE = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearCNEAOHFFOJE() {
@@ -498,7 +498,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int iJHHNNPPAFM_ ;
       /**
-       * <code>uint32 IJHHNNPPAFM = 9;</code>
+       * <code>uint32 IJHHNNPPAFM = 20001;</code>
        * @return The iJHHNNPPAFM.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
         return iJHHNNPPAFM_;
       }
       /**
-       * <code>uint32 IJHHNNPPAFM = 9;</code>
+       * <code>uint32 IJHHNNPPAFM = 20001;</code>
        * @param value The iJHHNNPPAFM to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 IJHHNNPPAFM = 9;</code>
+       * <code>uint32 IJHHNNPPAFM = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearIJHHNNPPAFM() {
@@ -530,7 +530,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int lICONHNCIPB_ ;
       /**
-       * <code>uint32 LICONHNCIPB = 12;</code>
+       * <code>uint32 LICONHNCIPB = 20002;</code>
        * @return The lICONHNCIPB.
        */
       @java.lang.Override
@@ -538,7 +538,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
         return lICONHNCIPB_;
       }
       /**
-       * <code>uint32 LICONHNCIPB = 12;</code>
+       * <code>uint32 LICONHNCIPB = 20002;</code>
        * @param value The lICONHNCIPB to set.
        * @return This builder for chaining.
        */
@@ -550,7 +550,7 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 LICONHNCIPB = 12;</code>
+       * <code>uint32 LICONHNCIPB = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearLICONHNCIPB() {
@@ -625,10 +625,10 @@ public final class MGJIPEKJMGFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MGJIPEKJMGF.proto\"L\n\013MGJIPEKJMGF\022\023\n\013CN" +
-      "EAOHFFOJE\030\r \001(\r\022\023\n\013IJHHNNPPAFM\030\t \001(\r\022\023\n\013" +
-      "LICONHNCIPB\030\014 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\021MGJIPEKJMGF.proto\"R\n\013MGJIPEKJMGF\022\025\n\013CN" +
+      "EAOHFFOJE\030\240\234\001 \001(\r\022\025\n\013IJHHNNPPAFM\030\241\234\001 \001(\r" +
+      "\022\025\n\013LICONHNCIPB\030\242\234\001 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

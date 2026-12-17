@@ -31,11 +31,11 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     int getFightPropMapCount();
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     boolean containsFightPropMap(
         int key);
@@ -46,24 +46,24 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
     java.util.Map<java.lang.Integer, java.lang.Float>
     getFightPropMap();
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Float>
     getFightPropMapMap();
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     float getFightPropMapOrDefault(
         int key,
         float defaultValue);
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     float getFightPropMapOrThrow(
         int key);
 
     /**
-     * <code>uint64 avatar_guid = 6;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
@@ -107,7 +107,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 14:
+        case 12:
           return internalGetFightPropMap();
         default:
           throw new RuntimeException(
@@ -122,7 +122,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
               emu.grasscutter.net.proto.AvatarFightPropUpdateNotifyOuterClass.AvatarFightPropUpdateNotify.class, emu.grasscutter.net.proto.AvatarFightPropUpdateNotifyOuterClass.AvatarFightPropUpdateNotify.Builder.class);
     }
 
-    public static final int FIGHT_PROP_MAP_FIELD_NUMBER = 14;
+    public static final int FIGHT_PROP_MAP_FIELD_NUMBER = 12;
     private static final class FightPropMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Float> defaultEntry =
@@ -149,7 +149,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
       return internalGetFightPropMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     @java.lang.Override
     public boolean containsFightPropMap(
@@ -166,14 +166,14 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
       return getFightPropMapMap();
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Float> getFightPropMapMap() {
       return internalGetFightPropMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     @java.lang.Override
     public float getFightPropMapOrDefault(
@@ -185,7 +185,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
      */
     @java.lang.Override
     public float getFightPropMapOrThrow(
@@ -199,10 +199,10 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
       return map.get(key);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 6;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 6;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -225,21 +225,21 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(6, avatarGuid_);
+        output.writeUInt64(10, avatarGuid_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetFightPropMap(),
           FightPropMapDefaultEntryHolder.defaultEntry,
-          14);
+          12);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(6, avatarGuid_);
+          .computeUInt64Size(10, avatarGuid_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Float> entry
            : internalGetFightPropMap().getMap().entrySet()) {
@@ -249,7 +249,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(14, fightPropMap__);
+            .computeMessageSize(12, fightPropMap__);
       }
       return size;
     }
@@ -410,7 +410,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 14:
+          case 12:
             return internalGetFightPropMap();
           default:
             throw new RuntimeException(
@@ -421,7 +421,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 14:
+          case 12:
             return internalGetMutableFightPropMap();
           default:
             throw new RuntimeException(
@@ -536,12 +536,12 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 80: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 114: {
+              } // case 80
+              case 98: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Float>
                 fightPropMap__ = input.readMessage(
                     FightPropMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -549,7 +549,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
                     fightPropMap__.getKey(), fightPropMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -594,7 +594,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return internalGetFightPropMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
        */
       @java.lang.Override
       public boolean containsFightPropMap(
@@ -611,14 +611,14 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return getFightPropMapMap();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Float> getFightPropMapMap() {
         return internalGetFightPropMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
        */
       @java.lang.Override
       public float getFightPropMapOrDefault(
@@ -630,7 +630,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
        */
       @java.lang.Override
       public float getFightPropMapOrThrow(
@@ -650,7 +650,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
        */
       public Builder removeFightPropMap(
           int key) {
@@ -669,7 +669,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return internalGetMutableFightPropMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
        */
       public Builder putFightPropMap(
           int key,
@@ -682,7 +682,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 14;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 12;</code>
        */
       public Builder putAllFightPropMap(
           java.util.Map<java.lang.Integer, java.lang.Float> values) {
@@ -694,7 +694,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 6;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -702,7 +702,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 6;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 6;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -796,8 +796,8 @@ public final class AvatarFightPropUpdateNotifyOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!AvatarFightPropUpdateNotify.proto\"\257\001\n\033" +
       "AvatarFightPropUpdateNotify\022F\n\016fight_pro" +
-      "p_map\030\016 \003(\0132..AvatarFightPropUpdateNotif" +
-      "y.FightPropMapEntry\022\023\n\013avatar_guid\030\006 \001(\004" +
+      "p_map\030\014 \003(\0132..AvatarFightPropUpdateNotif" +
+      "y.FightPropMapEntry\022\023\n\013avatar_guid\030\n \001(\004" +
       "\0323\n\021FightPropMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005va" +
       "lue\030\002 \001(\002:\0028\001B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"

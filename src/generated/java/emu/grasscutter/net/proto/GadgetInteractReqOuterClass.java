@@ -55,7 +55,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
     boolean getIKDIFBEOEKM();
 
     /**
-     * <code>bool AJDBEGMCGKD = 8;</code>
+     * <code>bool AJDBEGMCGKD = 20004;</code>
      * @return The aJDBEGMCGKD.
      */
     boolean getAJDBEGMCGKD();
@@ -67,41 +67,41 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
     boolean getHDJABIODGCI();
 
     /**
-     * <code>.InterOpType op_type = 5;</code>
+     * <code>.InterOpType op_type = 15;</code>
      * @return The enum numeric value on the wire for opType.
      */
     int getOpTypeValue();
     /**
-     * <code>.InterOpType op_type = 5;</code>
+     * <code>.InterOpType op_type = 15;</code>
      * @return The opType.
      */
     emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType getOpType();
 
     /**
-     * <code>uint32 EBEELPIEKEL = 1;</code>
+     * <code>uint32 EBEELPIEKEL = 4;</code>
      * @return The eBEELPIEKEL.
      */
     int getEBEELPIEKEL();
 
     /**
-     * <code>.ResinCostType resin_cost_type = 6;</code>
+     * <code>.ResinCostType resin_cost_type = 13;</code>
      * @return The enum numeric value on the wire for resinCostType.
      */
     int getResinCostTypeValue();
     /**
-     * <code>.ResinCostType resin_cost_type = 6;</code>
+     * <code>.ResinCostType resin_cost_type = 13;</code>
      * @return The resinCostType.
      */
     emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType getResinCostType();
 
     /**
-     * <code>uint32 gadget_id = 7;</code>
+     * <code>uint32 gadget_id = 8;</code>
      * @return The gadgetId.
      */
     int getGadgetId();
 
     /**
-     * <code>uint32 ALLPOOBNNPH = 15;</code>
+     * <code>uint32 ALLPOOBNNPH = 10;</code>
      * @return The aLLPOOBNNPH.
      */
     int getALLPOOBNNPH();
@@ -113,7 +113,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
     int getGadgetEntityId();
 
     /**
-     * <code>uint32 CJIPKAIPCIB = 12;</code>
+     * <code>uint32 CJIPKAIPCIB = 3;</code>
      * @return The cJIPKAIPCIB.
      */
     int getCJIPKAIPCIB();
@@ -206,10 +206,10 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return iKDIFBEOEKM_;
     }
 
-    public static final int AJDBEGMCGKD_FIELD_NUMBER = 8;
+    public static final int AJDBEGMCGKD_FIELD_NUMBER = 20004;
     private boolean aJDBEGMCGKD_ = false;
     /**
-     * <code>bool AJDBEGMCGKD = 8;</code>
+     * <code>bool AJDBEGMCGKD = 20004;</code>
      * @return The aJDBEGMCGKD.
      */
     @java.lang.Override
@@ -228,17 +228,17 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return hDJABIODGCI_;
     }
 
-    public static final int OP_TYPE_FIELD_NUMBER = 5;
+    public static final int OP_TYPE_FIELD_NUMBER = 15;
     private int opType_ = 0;
     /**
-     * <code>.InterOpType op_type = 5;</code>
+     * <code>.InterOpType op_type = 15;</code>
      * @return The enum numeric value on the wire for opType.
      */
     @java.lang.Override public int getOpTypeValue() {
       return opType_;
     }
     /**
-     * <code>.InterOpType op_type = 5;</code>
+     * <code>.InterOpType op_type = 15;</code>
      * @return The opType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType getOpType() {
@@ -246,10 +246,10 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return result == null ? emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.UNRECOGNIZED : result;
     }
 
-    public static final int EBEELPIEKEL_FIELD_NUMBER = 1;
+    public static final int EBEELPIEKEL_FIELD_NUMBER = 4;
     private int eBEELPIEKEL_ = 0;
     /**
-     * <code>uint32 EBEELPIEKEL = 1;</code>
+     * <code>uint32 EBEELPIEKEL = 4;</code>
      * @return The eBEELPIEKEL.
      */
     @java.lang.Override
@@ -257,17 +257,17 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return eBEELPIEKEL_;
     }
 
-    public static final int RESIN_COST_TYPE_FIELD_NUMBER = 6;
+    public static final int RESIN_COST_TYPE_FIELD_NUMBER = 13;
     private int resinCostType_ = 0;
     /**
-     * <code>.ResinCostType resin_cost_type = 6;</code>
+     * <code>.ResinCostType resin_cost_type = 13;</code>
      * @return The enum numeric value on the wire for resinCostType.
      */
     @java.lang.Override public int getResinCostTypeValue() {
       return resinCostType_;
     }
     /**
-     * <code>.ResinCostType resin_cost_type = 6;</code>
+     * <code>.ResinCostType resin_cost_type = 13;</code>
      * @return The resinCostType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType getResinCostType() {
@@ -275,10 +275,10 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return result == null ? emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType.UNRECOGNIZED : result;
     }
 
-    public static final int GADGET_ID_FIELD_NUMBER = 7;
+    public static final int GADGET_ID_FIELD_NUMBER = 8;
     private int gadgetId_ = 0;
     /**
-     * <code>uint32 gadget_id = 7;</code>
+     * <code>uint32 gadget_id = 8;</code>
      * @return The gadgetId.
      */
     @java.lang.Override
@@ -286,10 +286,10 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return gadgetId_;
     }
 
-    public static final int ALLPOOBNNPH_FIELD_NUMBER = 15;
+    public static final int ALLPOOBNNPH_FIELD_NUMBER = 10;
     private int aLLPOOBNNPH_ = 0;
     /**
-     * <code>uint32 ALLPOOBNNPH = 15;</code>
+     * <code>uint32 ALLPOOBNNPH = 10;</code>
      * @return The aLLPOOBNNPH.
      */
     @java.lang.Override
@@ -308,10 +308,10 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return gadgetEntityId_;
     }
 
-    public static final int CJIPKAIPCIB_FIELD_NUMBER = 12;
+    public static final int CJIPKAIPCIB_FIELD_NUMBER = 3;
     private int cJIPKAIPCIB_ = 0;
     /**
-     * <code>uint32 CJIPKAIPCIB = 12;</code>
+     * <code>uint32 CJIPKAIPCIB = 3;</code>
      * @return The cJIPKAIPCIB.
      */
     @java.lang.Override
@@ -333,29 +333,26 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (cJIPKAIPCIB_ != 0) {
+        output.writeUInt32(3, cJIPKAIPCIB_);
+      }
       if (eBEELPIEKEL_ != 0) {
-        output.writeUInt32(1, eBEELPIEKEL_);
-      }
-      if (opType_ != emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH.getNumber()) {
-        output.writeEnum(5, opType_);
-      }
-      if (resinCostType_ != emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType.ResinCostType_NONE.getNumber()) {
-        output.writeEnum(6, resinCostType_);
+        output.writeUInt32(4, eBEELPIEKEL_);
       }
       if (gadgetId_ != 0) {
-        output.writeUInt32(7, gadgetId_);
+        output.writeUInt32(8, gadgetId_);
       }
-      if (aJDBEGMCGKD_ != false) {
-        output.writeBool(8, aJDBEGMCGKD_);
+      if (aLLPOOBNNPH_ != 0) {
+        output.writeUInt32(10, aLLPOOBNNPH_);
       }
       if (gadgetEntityId_ != 0) {
         output.writeUInt32(11, gadgetEntityId_);
       }
-      if (cJIPKAIPCIB_ != 0) {
-        output.writeUInt32(12, cJIPKAIPCIB_);
+      if (resinCostType_ != emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType.ResinCostType_NONE.getNumber()) {
+        output.writeEnum(13, resinCostType_);
       }
-      if (aLLPOOBNNPH_ != 0) {
-        output.writeUInt32(15, aLLPOOBNNPH_);
+      if (opType_ != emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH.getNumber()) {
+        output.writeEnum(15, opType_);
       }
       if (dOGHJJCHDLF_ != false) {
         output.writeBool(20000, dOGHJJCHDLF_);
@@ -369,6 +366,9 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       if (iKDIFBEOEKM_ != false) {
         output.writeBool(20003, iKDIFBEOEKM_);
       }
+      if (aJDBEGMCGKD_ != false) {
+        output.writeBool(20004, aJDBEGMCGKD_);
+      }
       if (hDJABIODGCI_ != false) {
         output.writeBool(20005, hDJABIODGCI_);
       }
@@ -376,37 +376,33 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cJIPKAIPCIB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, cJIPKAIPCIB_);
+      }
       if (eBEELPIEKEL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, eBEELPIEKEL_);
-      }
-      if (opType_ != emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, opType_);
-      }
-      if (resinCostType_ != emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType.ResinCostType_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, resinCostType_);
+          .computeUInt32Size(4, eBEELPIEKEL_);
       }
       if (gadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, gadgetId_);
+          .computeUInt32Size(8, gadgetId_);
       }
-      if (aJDBEGMCGKD_ != false) {
+      if (aLLPOOBNNPH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, aJDBEGMCGKD_);
+          .computeUInt32Size(10, aLLPOOBNNPH_);
       }
       if (gadgetEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(11, gadgetEntityId_);
       }
-      if (cJIPKAIPCIB_ != 0) {
+      if (resinCostType_ != emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType.ResinCostType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, cJIPKAIPCIB_);
+          .computeEnumSize(13, resinCostType_);
       }
-      if (aLLPOOBNNPH_ != 0) {
+      if (opType_ != emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, aLLPOOBNNPH_);
+          .computeEnumSize(15, opType_);
       }
       if (dOGHJJCHDLF_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -423,6 +419,10 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       if (iKDIFBEOEKM_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(20003, iKDIFBEOEKM_);
+      }
+      if (aJDBEGMCGKD_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(20004, aJDBEGMCGKD_);
       }
       if (hDJABIODGCI_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -812,44 +812,39 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 24: {
+                cJIPKAIPCIB_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 24
+              case 32: {
                 eBEELPIEKEL_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 8
-              case 40: {
-                opType_ = input.readEnum();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 40
-              case 48: {
-                resinCostType_ = input.readEnum();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 48
-              case 56: {
+              } // case 32
+              case 64: {
                 gadgetId_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 56
-              case 64: {
-                aJDBEGMCGKD_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
               } // case 64
+              case 80: {
+                aLLPOOBNNPH_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 80
               case 88: {
                 gadgetEntityId_ = input.readUInt32();
                 bitField0_ |= 0x00000800;
                 break;
               } // case 88
-              case 96: {
-                cJIPKAIPCIB_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+              case 104: {
+                resinCostType_ = input.readEnum();
+                bitField0_ |= 0x00000100;
                 break;
-              } // case 96
+              } // case 104
               case 120: {
-                aLLPOOBNNPH_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                opType_ = input.readEnum();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 120
               case 160000: {
@@ -872,6 +867,11 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
                 bitField0_ |= 0x00000008;
                 break;
               } // case 160024
+              case 160032: {
+                aJDBEGMCGKD_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 160032
               case 160040: {
                 hDJABIODGCI_ = input.readBool();
                 bitField0_ |= 0x00000020;
@@ -1024,7 +1024,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private boolean aJDBEGMCGKD_ ;
       /**
-       * <code>bool AJDBEGMCGKD = 8;</code>
+       * <code>bool AJDBEGMCGKD = 20004;</code>
        * @return The aJDBEGMCGKD.
        */
       @java.lang.Override
@@ -1032,7 +1032,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return aJDBEGMCGKD_;
       }
       /**
-       * <code>bool AJDBEGMCGKD = 8;</code>
+       * <code>bool AJDBEGMCGKD = 20004;</code>
        * @param value The aJDBEGMCGKD to set.
        * @return This builder for chaining.
        */
@@ -1044,7 +1044,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool AJDBEGMCGKD = 8;</code>
+       * <code>bool AJDBEGMCGKD = 20004;</code>
        * @return This builder for chaining.
        */
       public Builder clearAJDBEGMCGKD() {
@@ -1088,14 +1088,14 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private int opType_ = 0;
       /**
-       * <code>.InterOpType op_type = 5;</code>
+       * <code>.InterOpType op_type = 15;</code>
        * @return The enum numeric value on the wire for opType.
        */
       @java.lang.Override public int getOpTypeValue() {
         return opType_;
       }
       /**
-       * <code>.InterOpType op_type = 5;</code>
+       * <code>.InterOpType op_type = 15;</code>
        * @param value The enum numeric value on the wire for opType to set.
        * @return This builder for chaining.
        */
@@ -1106,7 +1106,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.InterOpType op_type = 5;</code>
+       * <code>.InterOpType op_type = 15;</code>
        * @return The opType.
        */
       @java.lang.Override
@@ -1115,7 +1115,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return result == null ? emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.InterOpType op_type = 5;</code>
+       * <code>.InterOpType op_type = 15;</code>
        * @param value The opType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1128,7 +1128,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.InterOpType op_type = 5;</code>
+       * <code>.InterOpType op_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpType() {
@@ -1140,7 +1140,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private int eBEELPIEKEL_ ;
       /**
-       * <code>uint32 EBEELPIEKEL = 1;</code>
+       * <code>uint32 EBEELPIEKEL = 4;</code>
        * @return The eBEELPIEKEL.
        */
       @java.lang.Override
@@ -1148,7 +1148,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return eBEELPIEKEL_;
       }
       /**
-       * <code>uint32 EBEELPIEKEL = 1;</code>
+       * <code>uint32 EBEELPIEKEL = 4;</code>
        * @param value The eBEELPIEKEL to set.
        * @return This builder for chaining.
        */
@@ -1160,7 +1160,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 EBEELPIEKEL = 1;</code>
+       * <code>uint32 EBEELPIEKEL = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearEBEELPIEKEL() {
@@ -1172,14 +1172,14 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private int resinCostType_ = 0;
       /**
-       * <code>.ResinCostType resin_cost_type = 6;</code>
+       * <code>.ResinCostType resin_cost_type = 13;</code>
        * @return The enum numeric value on the wire for resinCostType.
        */
       @java.lang.Override public int getResinCostTypeValue() {
         return resinCostType_;
       }
       /**
-       * <code>.ResinCostType resin_cost_type = 6;</code>
+       * <code>.ResinCostType resin_cost_type = 13;</code>
        * @param value The enum numeric value on the wire for resinCostType to set.
        * @return This builder for chaining.
        */
@@ -1190,7 +1190,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ResinCostType resin_cost_type = 6;</code>
+       * <code>.ResinCostType resin_cost_type = 13;</code>
        * @return The resinCostType.
        */
       @java.lang.Override
@@ -1199,7 +1199,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return result == null ? emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ResinCostType resin_cost_type = 6;</code>
+       * <code>.ResinCostType resin_cost_type = 13;</code>
        * @param value The resinCostType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1212,7 +1212,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.ResinCostType resin_cost_type = 6;</code>
+       * <code>.ResinCostType resin_cost_type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearResinCostType() {
@@ -1224,7 +1224,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private int gadgetId_ ;
       /**
-       * <code>uint32 gadget_id = 7;</code>
+       * <code>uint32 gadget_id = 8;</code>
        * @return The gadgetId.
        */
       @java.lang.Override
@@ -1232,7 +1232,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return gadgetId_;
       }
       /**
-       * <code>uint32 gadget_id = 7;</code>
+       * <code>uint32 gadget_id = 8;</code>
        * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
@@ -1244,7 +1244,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 7;</code>
+       * <code>uint32 gadget_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
@@ -1256,7 +1256,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private int aLLPOOBNNPH_ ;
       /**
-       * <code>uint32 ALLPOOBNNPH = 15;</code>
+       * <code>uint32 ALLPOOBNNPH = 10;</code>
        * @return The aLLPOOBNNPH.
        */
       @java.lang.Override
@@ -1264,7 +1264,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return aLLPOOBNNPH_;
       }
       /**
-       * <code>uint32 ALLPOOBNNPH = 15;</code>
+       * <code>uint32 ALLPOOBNNPH = 10;</code>
        * @param value The aLLPOOBNNPH to set.
        * @return This builder for chaining.
        */
@@ -1276,7 +1276,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 ALLPOOBNNPH = 15;</code>
+       * <code>uint32 ALLPOOBNNPH = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearALLPOOBNNPH() {
@@ -1320,7 +1320,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private int cJIPKAIPCIB_ ;
       /**
-       * <code>uint32 CJIPKAIPCIB = 12;</code>
+       * <code>uint32 CJIPKAIPCIB = 3;</code>
        * @return The cJIPKAIPCIB.
        */
       @java.lang.Override
@@ -1328,7 +1328,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return cJIPKAIPCIB_;
       }
       /**
-       * <code>uint32 CJIPKAIPCIB = 12;</code>
+       * <code>uint32 CJIPKAIPCIB = 3;</code>
        * @param value The cJIPKAIPCIB to set.
        * @return This builder for chaining.
        */
@@ -1340,7 +1340,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 CJIPKAIPCIB = 12;</code>
+       * <code>uint32 CJIPKAIPCIB = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCJIPKAIPCIB() {
@@ -1416,16 +1416,17 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027GadgetInteractReq.proto\032\021InterOpType.p" +
-      "roto\032\023ResinCostType.proto\"\317\002\n\021GadgetInte" +
+      "roto\032\023ResinCostType.proto\"\321\002\n\021GadgetInte" +
       "ractReq\022\025\n\013DOGHJJCHDLF\030\240\234\001 \001(\010\022\025\n\013IKMNHO" +
       "HNBKJ\030\241\234\001 \001(\010\022\025\n\013LPCDPGNKGFL\030\242\234\001 \001(\010\022\025\n\013" +
-      "IKDIFBEOEKM\030\243\234\001 \001(\010\022\023\n\013AJDBEGMCGKD\030\010 \001(\010" +
-      "\022\025\n\013HDJABIODGCI\030\245\234\001 \001(\010\022\035\n\007op_type\030\005 \001(\016" +
-      "2\014.InterOpType\022\023\n\013EBEELPIEKEL\030\001 \001(\r\022\'\n\017r" +
-      "esin_cost_type\030\006 \001(\0162\016.ResinCostType\022\021\n\t" +
-      "gadget_id\030\007 \001(\r\022\023\n\013ALLPOOBNNPH\030\017 \001(\r\022\030\n\020" +
-      "gadget_entity_id\030\013 \001(\r\022\023\n\013CJIPKAIPCIB\030\014 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "IKDIFBEOEKM\030\243\234\001 \001(\010\022\025\n\013AJDBEGMCGKD\030\244\234\001 \001" +
+      "(\010\022\025\n\013HDJABIODGCI\030\245\234\001 \001(\010\022\035\n\007op_type\030\017 \001" +
+      "(\0162\014.InterOpType\022\023\n\013EBEELPIEKEL\030\004 \001(\r\022\'\n" +
+      "\017resin_cost_type\030\r \001(\0162\016.ResinCostType\022\021" +
+      "\n\tgadget_id\030\010 \001(\r\022\023\n\013ALLPOOBNNPH\030\n \001(\r\022\030" +
+      "\n\020gadget_entity_id\030\013 \001(\r\022\023\n\013CJIPKAIPCIB\030" +
+      "\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

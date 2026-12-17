@@ -31,13 +31,13 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 prop_type = 5;</code>
+     * <code>uint32 prop_type = 12;</code>
      * @return The propType.
      */
     int getPropType();
 
     /**
-     * <code>uint32 prop_delta = 7;</code>
+     * <code>uint32 prop_delta = 4;</code>
      * @return The propDelta.
      */
     int getPropDelta();
@@ -84,10 +84,10 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.PlayerPropChangeNotifyOuterClass.PlayerPropChangeNotify.class, emu.grasscutter.net.proto.PlayerPropChangeNotifyOuterClass.PlayerPropChangeNotify.Builder.class);
     }
 
-    public static final int PROP_TYPE_FIELD_NUMBER = 5;
+    public static final int PROP_TYPE_FIELD_NUMBER = 12;
     private int propType_ = 0;
     /**
-     * <code>uint32 prop_type = 5;</code>
+     * <code>uint32 prop_type = 12;</code>
      * @return The propType.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
       return propType_;
     }
 
-    public static final int PROP_DELTA_FIELD_NUMBER = 7;
+    public static final int PROP_DELTA_FIELD_NUMBER = 4;
     private int propDelta_ = 0;
     /**
-     * <code>uint32 prop_delta = 7;</code>
+     * <code>uint32 prop_delta = 4;</code>
      * @return The propDelta.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (propType_ != 0) {
-        output.writeUInt32(5, propType_);
-      }
       if (propDelta_ != 0) {
-        output.writeUInt32(7, propDelta_);
+        output.writeUInt32(4, propDelta_);
+      }
+      if (propType_ != 0) {
+        output.writeUInt32(12, propType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (propType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, propType_);
-      }
       if (propDelta_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, propDelta_);
+          .computeUInt32Size(4, propDelta_);
+      }
+      if (propType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, propType_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 40: {
-                propType_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
-              case 56: {
+              case 32: {
                 propDelta_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 32
+              case 96: {
+                propType_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
 
       private int propType_ ;
       /**
-       * <code>uint32 prop_type = 5;</code>
+       * <code>uint32 prop_type = 12;</code>
        * @return The propType.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
         return propType_;
       }
       /**
-       * <code>uint32 prop_type = 5;</code>
+       * <code>uint32 prop_type = 12;</code>
        * @param value The propType to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 prop_type = 5;</code>
+       * <code>uint32 prop_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearPropType() {
@@ -458,7 +458,7 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
 
       private int propDelta_ ;
       /**
-       * <code>uint32 prop_delta = 7;</code>
+       * <code>uint32 prop_delta = 4;</code>
        * @return The propDelta.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
         return propDelta_;
       }
       /**
-       * <code>uint32 prop_delta = 7;</code>
+       * <code>uint32 prop_delta = 4;</code>
        * @param value The propDelta to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 prop_delta = 7;</code>
+       * <code>uint32 prop_delta = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPropDelta() {
@@ -554,8 +554,8 @@ public final class PlayerPropChangeNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034PlayerPropChangeNotify.proto\"?\n\026Player" +
-      "PropChangeNotify\022\021\n\tprop_type\030\005 \001(\r\022\022\n\np" +
-      "rop_delta\030\007 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "PropChangeNotify\022\021\n\tprop_type\030\014 \001(\r\022\022\n\np" +
+      "rop_delta\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

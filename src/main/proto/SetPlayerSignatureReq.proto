@@ -4,5 +4,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message SetPlayerSignatureReq {
-  string signature = 9;
+  string signature = 6;
 }

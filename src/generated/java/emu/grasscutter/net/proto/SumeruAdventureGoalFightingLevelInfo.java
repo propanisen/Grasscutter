@@ -31,22 +31,22 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
      * @return Whether the mFJAFOAHPDA field is set.
      */
     boolean hasMFJAFOAHPDA();
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
      * @return The mFJAFOAHPDA.
      */
     emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ getMFJAFOAHPDA();
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
      */
     emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder getMFJAFOAHPDAOrBuilder();
 
     /**
-     * <code>uint32 LLGCHCADBJF = 14;</code>
+     * <code>uint32 LLGCHCADBJF = 11;</code>
      * @return The lLGCHCADBJF.
      */
     int getLLGCHCADBJF();
@@ -94,10 +94,10 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
     }
 
     private int bitField0_;
-    public static final int MFJAFOAHPDA_FIELD_NUMBER = 11;
+    public static final int MFJAFOAHPDA_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ mFJAFOAHPDA_;
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
      * @return Whether the mFJAFOAHPDA field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
      * @return The mFJAFOAHPDA.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       return mFJAFOAHPDA_ == null ? emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.getDefaultInstance() : mFJAFOAHPDA_;
     }
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder getMFJAFOAHPDAOrBuilder() {
       return mFJAFOAHPDA_ == null ? emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.getDefaultInstance() : mFJAFOAHPDA_;
     }
 
-    public static final int LLGCHCADBJF_FIELD_NUMBER = 14;
+    public static final int LLGCHCADBJF_FIELD_NUMBER = 11;
     private int lLGCHCADBJF_ = 0;
     /**
-     * <code>uint32 LLGCHCADBJF = 14;</code>
+     * <code>uint32 LLGCHCADBJF = 11;</code>
      * @return The lLGCHCADBJF.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getMFJAFOAHPDA());
+        output.writeMessage(4, getMFJAFOAHPDA());
       }
       if (lLGCHCADBJF_ != 0) {
-        output.writeUInt32(14, lLGCHCADBJF_);
+        output.writeUInt32(11, lLGCHCADBJF_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getMFJAFOAHPDA());
+          .computeMessageSize(4, getMFJAFOAHPDA());
       }
       if (lLGCHCADBJF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, lLGCHCADBJF_);
+          .computeUInt32Size(11, lLGCHCADBJF_);
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 34: {
                 input.readMessage(
                     internalGetMFJAFOAHPDAFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
-              case 112: {
+              } // case 34
+              case 88: {
                 lLGCHCADBJF_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder> mFJAFOAHPDABuilder_;
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        * @return Whether the mFJAFOAHPDA field is set.
        */
       public boolean hasMFJAFOAHPDA() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        * @return The mFJAFOAHPDA.
        */
       public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ getMFJAFOAHPDA() {
@@ -493,7 +493,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         }
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        */
       public Builder setMFJAFOAHPDA(emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ value) {
         if (mFJAFOAHPDABuilder_ == null) {
@@ -507,7 +507,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        */
       public Builder setMFJAFOAHPDA(
           emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        */
       public Builder mergeMFJAFOAHPDA(emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ value) {
         if (mFJAFOAHPDABuilder_ == null) {
@@ -542,7 +542,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        */
       public Builder clearMFJAFOAHPDA() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        */
       public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder getMFJAFOAHPDABuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         return internalGetMFJAFOAHPDAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        */
       public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder getMFJAFOAHPDAOrBuilder() {
         if (mFJAFOAHPDABuilder_ != null) {
@@ -574,7 +574,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         }
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder> 
@@ -592,7 +592,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
 
       private int lLGCHCADBJF_ ;
       /**
-       * <code>uint32 LLGCHCADBJF = 14;</code>
+       * <code>uint32 LLGCHCADBJF = 11;</code>
        * @return The lLGCHCADBJF.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         return lLGCHCADBJF_;
       }
       /**
-       * <code>uint32 LLGCHCADBJF = 14;</code>
+       * <code>uint32 LLGCHCADBJF = 11;</code>
        * @param value The lLGCHCADBJF to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 LLGCHCADBJF = 14;</code>
+       * <code>uint32 LLGCHCADBJF = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearLLGCHCADBJF() {
@@ -690,7 +690,7 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       "\n+_SumeruAdventureGoalFightingLevelInfo." +
       "proto\032\021NOJCFCNEIMJ.proto\"_\n%_SumeruAdven" +
       "tureGoalFightingLevelInfo\022!\n\013MFJAFOAHPDA" +
-      "\030\013 \001(\0132\014.NOJCFCNEIMJ\022\023\n\013LLGCHCADBJF\030\016 \001(" +
+      "\030\004 \001(\0132\014.NOJCFCNEIMJ\022\023\n\013LLGCHCADBJF\030\013 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

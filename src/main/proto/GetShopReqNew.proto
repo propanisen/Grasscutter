@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message GetShopReqNew {
-  uint32 param = 9;
+  uint32 param = 20000;
 }

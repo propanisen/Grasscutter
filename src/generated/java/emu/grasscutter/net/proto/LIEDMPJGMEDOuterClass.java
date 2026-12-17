@@ -31,19 +31,19 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float MMAFKIIIHGC = 3;</code>
+     * <code>float MMAFKIIIHGC = 20000;</code>
      * @return The mMAFKIIIHGC.
      */
     float getMMAFKIIIHGC();
 
     /**
-     * <code>float PFJKCFCGGGE = 2;</code>
+     * <code>float PFJKCFCGGGE = 20001;</code>
      * @return The pFJKCFCGGGE.
      */
     float getPFJKCFCGGGE();
 
     /**
-     * <code>uint32 FAICONIIIAN = 1;</code>
+     * <code>uint32 FAICONIIIAN = 20002;</code>
      * @return The fAICONIIIAN.
      */
     int getFAICONIIIAN();
@@ -90,10 +90,10 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.class, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder.class);
     }
 
-    public static final int MMAFKIIIHGC_FIELD_NUMBER = 3;
+    public static final int MMAFKIIIHGC_FIELD_NUMBER = 20000;
     private float mMAFKIIIHGC_ = 0F;
     /**
-     * <code>float MMAFKIIIHGC = 3;</code>
+     * <code>float MMAFKIIIHGC = 20000;</code>
      * @return The mMAFKIIIHGC.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
       return mMAFKIIIHGC_;
     }
 
-    public static final int PFJKCFCGGGE_FIELD_NUMBER = 2;
+    public static final int PFJKCFCGGGE_FIELD_NUMBER = 20001;
     private float pFJKCFCGGGE_ = 0F;
     /**
-     * <code>float PFJKCFCGGGE = 2;</code>
+     * <code>float PFJKCFCGGGE = 20001;</code>
      * @return The pFJKCFCGGGE.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
       return pFJKCFCGGGE_;
     }
 
-    public static final int FAICONIIIAN_FIELD_NUMBER = 1;
+    public static final int FAICONIIIAN_FIELD_NUMBER = 20002;
     private int fAICONIIIAN_ = 0;
     /**
-     * <code>uint32 FAICONIIIAN = 1;</code>
+     * <code>uint32 FAICONIIIAN = 20002;</code>
      * @return The fAICONIIIAN.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fAICONIIIAN_ != 0) {
-        output.writeUInt32(1, fAICONIIIAN_);
+      if (java.lang.Float.floatToRawIntBits(mMAFKIIIHGC_) != 0) {
+        output.writeFloat(20000, mMAFKIIIHGC_);
       }
       if (java.lang.Float.floatToRawIntBits(pFJKCFCGGGE_) != 0) {
-        output.writeFloat(2, pFJKCFCGGGE_);
+        output.writeFloat(20001, pFJKCFCGGGE_);
       }
-      if (java.lang.Float.floatToRawIntBits(mMAFKIIIHGC_) != 0) {
-        output.writeFloat(3, mMAFKIIIHGC_);
+      if (fAICONIIIAN_ != 0) {
+        output.writeUInt32(20002, fAICONIIIAN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fAICONIIIAN_ != 0) {
+      if (java.lang.Float.floatToRawIntBits(mMAFKIIIHGC_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, fAICONIIIAN_);
+          .computeFloatSize(20000, mMAFKIIIHGC_);
       }
       if (java.lang.Float.floatToRawIntBits(pFJKCFCGGGE_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(2, pFJKCFCGGGE_);
+          .computeFloatSize(20001, pFJKCFCGGGE_);
       }
-      if (java.lang.Float.floatToRawIntBits(mMAFKIIIHGC_) != 0) {
+      if (fAICONIIIAN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, mMAFKIIIHGC_);
+          .computeUInt32Size(20002, fAICONIIIAN_);
       }
       return size;
     }
@@ -436,21 +436,21 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                fAICONIIIAN_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 21: {
-                pFJKCFCGGGE_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 21
-              case 29: {
+              case 160005: {
                 mMAFKIIIHGC_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 29
+              } // case 160005
+              case 160013: {
+                pFJKCFCGGGE_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160013
+              case 160016: {
+                fAICONIIIAN_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -470,7 +470,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
 
       private float mMAFKIIIHGC_ ;
       /**
-       * <code>float MMAFKIIIHGC = 3;</code>
+       * <code>float MMAFKIIIHGC = 20000;</code>
        * @return The mMAFKIIIHGC.
        */
       @java.lang.Override
@@ -478,7 +478,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
         return mMAFKIIIHGC_;
       }
       /**
-       * <code>float MMAFKIIIHGC = 3;</code>
+       * <code>float MMAFKIIIHGC = 20000;</code>
        * @param value The mMAFKIIIHGC to set.
        * @return This builder for chaining.
        */
@@ -490,7 +490,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float MMAFKIIIHGC = 3;</code>
+       * <code>float MMAFKIIIHGC = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearMMAFKIIIHGC() {
@@ -502,7 +502,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
 
       private float pFJKCFCGGGE_ ;
       /**
-       * <code>float PFJKCFCGGGE = 2;</code>
+       * <code>float PFJKCFCGGGE = 20001;</code>
        * @return The pFJKCFCGGGE.
        */
       @java.lang.Override
@@ -510,7 +510,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
         return pFJKCFCGGGE_;
       }
       /**
-       * <code>float PFJKCFCGGGE = 2;</code>
+       * <code>float PFJKCFCGGGE = 20001;</code>
        * @param value The pFJKCFCGGGE to set.
        * @return This builder for chaining.
        */
@@ -522,7 +522,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>float PFJKCFCGGGE = 2;</code>
+       * <code>float PFJKCFCGGGE = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearPFJKCFCGGGE() {
@@ -534,7 +534,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int fAICONIIIAN_ ;
       /**
-       * <code>uint32 FAICONIIIAN = 1;</code>
+       * <code>uint32 FAICONIIIAN = 20002;</code>
        * @return The fAICONIIIAN.
        */
       @java.lang.Override
@@ -542,7 +542,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
         return fAICONIIIAN_;
       }
       /**
-       * <code>uint32 FAICONIIIAN = 1;</code>
+       * <code>uint32 FAICONIIIAN = 20002;</code>
        * @param value The fAICONIIIAN to set.
        * @return This builder for chaining.
        */
@@ -554,7 +554,7 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 FAICONIIIAN = 1;</code>
+       * <code>uint32 FAICONIIIAN = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearFAICONIIIAN() {
@@ -629,10 +629,10 @@ public final class LIEDMPJGMEDOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LIEDMPJGMED.proto\"L\n\013LIEDMPJGMED\022\023\n\013MM" +
-      "AFKIIIHGC\030\003 \001(\002\022\023\n\013PFJKCFCGGGE\030\002 \001(\002\022\023\n\013" +
-      "FAICONIIIAN\030\001 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\021LIEDMPJGMED.proto\"R\n\013LIEDMPJGMED\022\025\n\013MM" +
+      "AFKIIIHGC\030\240\234\001 \001(\002\022\025\n\013PFJKCFCGGGE\030\241\234\001 \001(\002" +
+      "\022\025\n\013FAICONIIIAN\030\242\234\001 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

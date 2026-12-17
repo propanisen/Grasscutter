@@ -30,13 +30,13 @@ message SocialDetail {
   Birthday birthday = 6;
   ProfilePicture profile_picture = 25;
   uint32 finish_achievement_num = 18;
-  uint32 OMGDPJCAAAI = 44;
+  uint32 OMGDPJCAAAI = 20000;
   bool is_chat_no_disturb = 16;
   bool is_in_blacklist = 15;
   bool is_show_avatar = 21;
   bool is_mp_mode_available = 12;
   SocialDetail._DetailVersionType data_version = 36;
-  uint32 EBHKKOIGCAO = 41;
+  uint32 EBHKKOIGCAO = 20001;
   uint32 _ley_line_challenge_last_best_time = 38;
   uint32 _role_combat_round = 27;
   uint32 name_card_id = 14;
@@ -54,10 +54,10 @@ message SocialDetail {
   uint32 _ley_line_challenge_last_schedule_id = 39;
   PlatformType platform_type = 31;
   uint32 uid = 1;
-  bool LDKHOKLNEBP = 42;
+  bool LDKHOKLNEBP = 20002;
   bool is_friend = 11;
   bool _is_show_constellation_num = 33;
-  bool LMBOLJGNPMP = 40;
+  bool LMBOLJGNPMP = 20003;
   uint32 avatar_id = 4;
   uint32 _role_combat_star_num = 32;
 }

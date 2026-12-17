@@ -31,24 +31,24 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+     * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
      * @return A list containing the fEFKMIBCKAN.
      */
     java.util.List<java.lang.Integer> getFEFKMIBCKANList();
     /**
-     * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+     * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
      * @return The count of fEFKMIBCKAN.
      */
     int getFEFKMIBCKANCount();
     /**
-     * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+     * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
      * @param index The index of the element to return.
      * @return The fEFKMIBCKAN at the given index.
      */
     int getFEFKMIBCKAN(int index);
 
     /**
-     * <code>uint32 count = 8;</code>
+     * <code>uint32 count = 20001;</code>
      * @return The count.
      */
     int getCount();
@@ -96,12 +96,12 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.AHKBALPHAABOuterClass.AHKBALPHAAB.class, emu.grasscutter.net.proto.AHKBALPHAABOuterClass.AHKBALPHAAB.Builder.class);
     }
 
-    public static final int FEFKMIBCKAN_FIELD_NUMBER = 11;
+    public static final int FEFKMIBCKAN_FIELD_NUMBER = 20000;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList fEFKMIBCKAN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+     * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
      * @return A list containing the fEFKMIBCKAN.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
       return fEFKMIBCKAN_;
     }
     /**
-     * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+     * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
      * @return The count of fEFKMIBCKAN.
      */
     public int getFEFKMIBCKANCount() {
       return fEFKMIBCKAN_.size();
     }
     /**
-     * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+     * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
      * @param index The index of the element to return.
      * @return The fEFKMIBCKAN at the given index.
      */
@@ -126,10 +126,10 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int fEFKMIBCKANMemoizedSerializedSize = -1;
 
-    public static final int COUNT_FIELD_NUMBER = 8;
+    public static final int COUNT_FIELD_NUMBER = 20001;
     private int count_ = 0;
     /**
-     * <code>uint32 count = 8;</code>
+     * <code>uint32 count = 20001;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -152,24 +152,20 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (count_ != 0) {
-        output.writeUInt32(8, count_);
-      }
       if (getFEFKMIBCKANList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(fEFKMIBCKANMemoizedSerializedSize);
       }
       for (int i = 0; i < fEFKMIBCKAN_.size(); i++) {
         output.writeUInt32NoTag(fEFKMIBCKAN_.getInt(i));
       }
+      if (count_ != 0) {
+        output.writeUInt32(20001, count_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (count_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, count_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < fEFKMIBCKAN_.size(); i++) {
@@ -178,11 +174,15 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getFEFKMIBCKANList().isEmpty()) {
-          size += 1;
+          size += 3;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         fEFKMIBCKANMemoizedSerializedSize = dataSize;
+      }
+      if (count_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20001, count_);
       }
       return size;
     }
@@ -454,18 +454,13 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 64: {
-                count_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 88: {
+              case 160000: {
                 int v = input.readUInt32();
                 ensureFEFKMIBCKANIsMutable();
                 fEFKMIBCKAN_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 160000
+              case 160002: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureFEFKMIBCKANIsMutable();
@@ -474,7 +469,12 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 160002
+              case 160008: {
+                count_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+       * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
        * @return A list containing the fEFKMIBCKAN.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         return fEFKMIBCKAN_;
       }
       /**
-       * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+       * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
        * @return The count of fEFKMIBCKAN.
        */
       public int getFEFKMIBCKANCount() {
         return fEFKMIBCKAN_.size();
       }
       /**
-       * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+       * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
        * @param index The index of the element to return.
        * @return The fEFKMIBCKAN at the given index.
        */
@@ -524,7 +524,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         return fEFKMIBCKAN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+       * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
        * @param index The index to set the value at.
        * @param value The fEFKMIBCKAN to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+       * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
        * @param value The fEFKMIBCKAN to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+       * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
        * @param values The fEFKMIBCKAN to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 FEFKMIBCKAN = 11;</code>
+       * <code>repeated uint32 FEFKMIBCKAN = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearFEFKMIBCKAN() {
@@ -578,7 +578,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
 
       private int count_ ;
       /**
-       * <code>uint32 count = 8;</code>
+       * <code>uint32 count = 20001;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         return count_;
       }
       /**
-       * <code>uint32 count = 8;</code>
+       * <code>uint32 count = 20001;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 count = 8;</code>
+       * <code>uint32 count = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
@@ -673,9 +673,9 @@ public final class AHKBALPHAABOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021AHKBALPHAAB.proto\"1\n\013AHKBALPHAAB\022\023\n\013FE" +
-      "FKMIBCKAN\030\013 \003(\r\022\r\n\005count\030\010 \001(\rB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\021AHKBALPHAAB.proto\"5\n\013AHKBALPHAAB\022\025\n\013FE" +
+      "FKMIBCKAN\030\240\234\001 \003(\r\022\017\n\005count\030\241\234\001 \001(\rB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

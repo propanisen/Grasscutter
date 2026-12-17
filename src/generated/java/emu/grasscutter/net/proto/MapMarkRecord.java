@@ -31,19 +31,19 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 2;</code>
+     * <code>uint32 score = 20000;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>float _distance = 15;</code>
+     * <code>float _distance = 20001;</code>
      * @return The distance.
      */
     float getDistance();
 
     /**
-     * <code>uint32 _survey_count = 12;</code>
+     * <code>uint32 _survey_count = 20002;</code>
      * @return The surveyCount.
      */
     int getSurveyCount();
@@ -90,10 +90,10 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.class, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 2;
+    public static final int SCORE_FIELD_NUMBER = 20000;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 2;</code>
+     * <code>uint32 score = 20000;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
       return score_;
     }
 
-    public static final int _DISTANCE_FIELD_NUMBER = 15;
+    public static final int _DISTANCE_FIELD_NUMBER = 20001;
     private float Distance_ = 0F;
     /**
-     * <code>float _distance = 15;</code>
+     * <code>float _distance = 20001;</code>
      * @return The distance.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
       return Distance_;
     }
 
-    public static final int _SURVEY_COUNT_FIELD_NUMBER = 12;
+    public static final int _SURVEY_COUNT_FIELD_NUMBER = 20002;
     private int SurveyCount_ = 0;
     /**
-     * <code>uint32 _survey_count = 12;</code>
+     * <code>uint32 _survey_count = 20002;</code>
      * @return The surveyCount.
      */
     @java.lang.Override
@@ -138,13 +138,13 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (score_ != 0) {
-        output.writeUInt32(2, score_);
-      }
-      if (SurveyCount_ != 0) {
-        output.writeUInt32(12, SurveyCount_);
+        output.writeUInt32(20000, score_);
       }
       if (java.lang.Float.floatToRawIntBits(Distance_) != 0) {
-        output.writeFloat(15, Distance_);
+        output.writeFloat(20001, Distance_);
+      }
+      if (SurveyCount_ != 0) {
+        output.writeUInt32(20002, SurveyCount_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, score_);
-      }
-      if (SurveyCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, SurveyCount_);
+          .computeUInt32Size(20000, score_);
       }
       if (java.lang.Float.floatToRawIntBits(Distance_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(15, Distance_);
+          .computeFloatSize(20001, Distance_);
+      }
+      if (SurveyCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(20002, SurveyCount_);
       }
       return size;
     }
@@ -434,21 +434,21 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 160000: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 96: {
-                SurveyCount_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
-              case 125: {
+              } // case 160000
+              case 160013: {
                 Distance_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 125
+              } // case 160013
+              case 160016: {
+                SurveyCount_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 20000;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
         return score_;
       }
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 20000;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 20000;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -500,7 +500,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
 
       private float Distance_ ;
       /**
-       * <code>float _distance = 15;</code>
+       * <code>float _distance = 20001;</code>
        * @return The distance.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
         return Distance_;
       }
       /**
-       * <code>float _distance = 15;</code>
+       * <code>float _distance = 20001;</code>
        * @param value The distance to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float _distance = 15;</code>
+       * <code>float _distance = 20001;</code>
        * @return This builder for chaining.
        */
       public Builder clearDistance() {
@@ -532,7 +532,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
 
       private int SurveyCount_ ;
       /**
-       * <code>uint32 _survey_count = 12;</code>
+       * <code>uint32 _survey_count = 20002;</code>
        * @return The surveyCount.
        */
       @java.lang.Override
@@ -540,7 +540,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
         return SurveyCount_;
       }
       /**
-       * <code>uint32 _survey_count = 12;</code>
+       * <code>uint32 _survey_count = 20002;</code>
        * @param value The surveyCount to set.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _survey_count = 12;</code>
+       * <code>uint32 _survey_count = 20002;</code>
        * @return This builder for chaining.
        */
       public Builder clearSurveyCount() {
@@ -627,10 +627,10 @@ public final class MapMarkRecord extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024_MapMarkRecord.proto\"I\n\016_MapMarkRecord" +
-      "\022\r\n\005score\030\002 \001(\r\022\021\n\t_distance\030\017 \001(\002\022\025\n\r_s" +
-      "urvey_count\030\014 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\024_MapMarkRecord.proto\"O\n\016_MapMarkRecord" +
+      "\022\017\n\005score\030\240\234\001 \001(\r\022\023\n\t_distance\030\241\234\001 \001(\002\022\027" +
+      "\n\r_survey_count\030\242\234\001 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

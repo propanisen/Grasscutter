@@ -31,25 +31,25 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> 
         getLevelInfoListList();
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC getLevelInfoList(int index);
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.class, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 5;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> levelInfoList_;
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> 
@@ -116,21 +116,21 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder getLevelInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(5, levelInfoList_.get(i));
+        output.writeMessage(14, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 114: {
                 emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.parser(),
@@ -469,7 +469,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC value) {
@@ -545,7 +545,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC value) {
         if (levelInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC value) {
@@ -588,7 +588,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> values) {
@@ -631,7 +631,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.getDefaultInstance());
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder addLevelInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.getDefaultInstance());
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated .MNKIILLGHDC level_info_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder> 
            getLevelInfoListBuilderList() {
@@ -788,7 +788,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_BoltbugAbyssDetailInfo.proto\032\021MNKIILL" +
       "GHDC.proto\"@\n\027_BoltbugAbyssDetailInfo\022%\n" +
-      "\017level_info_list\030\005 \003(\0132\014.MNKIILLGHDCB\033\n\031" +
+      "\017level_info_list\030\016 \003(\0132\014.MNKIILLGHDCB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

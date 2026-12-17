@@ -31,25 +31,25 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> 
         getCardResultListList();
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult getCardResultList(int index);
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     int getCardResultListCount();
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> 
         getCardResultListOrBuilderList();
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder getCardResultListOrBuilder(
         int index);
@@ -61,13 +61,13 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
     float getBlueVoteRatio();
 
     /**
-     * <code>uint32 _streaming_video_id = 1;</code>
+     * <code>uint32 _streaming_video_id = 8;</code>
      * @return The streamingVideoId.
      */
     int getStreamingVideoId();
 
     /**
-     * <code>uint32 game_id = 14;</code>
+     * <code>uint32 game_id = 10;</code>
      * @return The gameId.
      */
     int getGameId();
@@ -145,18 +145,18 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class, emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.Builder.class);
     }
 
-    public static final int CARD_RESULT_LIST_FIELD_NUMBER = 8;
+    public static final int CARD_RESULT_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> cardResultList_;
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> getCardResultListList() {
       return cardResultList_;
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> 
@@ -164,21 +164,21 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       return cardResultList_;
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public int getCardResultListCount() {
       return cardResultList_.size();
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult getCardResultList(int index) {
       return cardResultList_.get(index);
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder getCardResultListOrBuilder(
@@ -197,10 +197,10 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       return blueVoteRatio_;
     }
 
-    public static final int _STREAMING_VIDEO_ID_FIELD_NUMBER = 1;
+    public static final int _STREAMING_VIDEO_ID_FIELD_NUMBER = 8;
     private int StreamingVideoId_ = 0;
     /**
-     * <code>uint32 _streaming_video_id = 1;</code>
+     * <code>uint32 _streaming_video_id = 8;</code>
      * @return The streamingVideoId.
      */
     @java.lang.Override
@@ -208,10 +208,10 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       return StreamingVideoId_;
     }
 
-    public static final int GAME_ID_FIELD_NUMBER = 14;
+    public static final int GAME_ID_FIELD_NUMBER = 10;
     private int gameId_ = 0;
     /**
-     * <code>uint32 game_id = 14;</code>
+     * <code>uint32 game_id = 10;</code>
      * @return The gameId.
      */
     @java.lang.Override
@@ -288,14 +288,14 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (StreamingVideoId_ != 0) {
-        output.writeUInt32(1, StreamingVideoId_);
-      }
       for (int i = 0; i < cardResultList_.size(); i++) {
-        output.writeMessage(8, cardResultList_.get(i));
+        output.writeMessage(5, cardResultList_.get(i));
+      }
+      if (StreamingVideoId_ != 0) {
+        output.writeUInt32(8, StreamingVideoId_);
       }
       if (gameId_ != 0) {
-        output.writeUInt32(14, gameId_);
+        output.writeUInt32(10, gameId_);
       }
       if (java.lang.Float.floatToRawIntBits(blueVoteRatio_) != 0) {
         output.writeFloat(20000, blueVoteRatio_);
@@ -319,10 +319,6 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (StreamingVideoId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, StreamingVideoId_);
-      }
 
           {
             final int count = cardResultList_.size();
@@ -332,9 +328,13 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
             }
             size += 1 * count;
           }
+      if (StreamingVideoId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, StreamingVideoId_);
+      }
       if (gameId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, gameId_);
+          .computeUInt32Size(10, gameId_);
       }
       if (java.lang.Float.floatToRawIntBits(blueVoteRatio_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -741,12 +741,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 8: {
-                StreamingVideoId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 66: {
+              case 42: {
                 emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.parser(),
@@ -758,12 +753,17 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
                   cardResultListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 112: {
+              } // case 42
+              case 64: {
+                StreamingVideoId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 80: {
                 gameId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 112
+              } // case 80
               case 160005: {
                 blueVoteRatio_ = input.readFloat();
                 bitField0_ |= 0x00000002;
@@ -824,7 +824,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> cardResultListBuilder_;
 
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> getCardResultListList() {
         if (cardResultListBuilder_ == null) {
@@ -834,7 +834,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public int getCardResultListCount() {
         if (cardResultListBuilder_ == null) {
@@ -844,7 +844,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult getCardResultList(int index) {
         if (cardResultListBuilder_ == null) {
@@ -854,7 +854,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder setCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult value) {
@@ -869,7 +869,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder setCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder builderForValue) {
@@ -883,7 +883,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult value) {
         if (cardResultListBuilder_ == null) {
@@ -897,7 +897,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult value) {
@@ -912,7 +912,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(
           emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder builderForValue) {
@@ -926,7 +926,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder builderForValue) {
@@ -940,7 +940,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addAllCardResultList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> values) {
@@ -955,7 +955,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder clearCardResultList() {
         if (cardResultListBuilder_ == null) {
@@ -968,7 +968,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder removeCardResultList(int index) {
         if (cardResultListBuilder_ == null) {
@@ -981,14 +981,14 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder getCardResultListBuilder(
           int index) {
         return internalGetCardResultListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder getCardResultListOrBuilder(
           int index) {
@@ -998,7 +998,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> 
            getCardResultListOrBuilderList() {
@@ -1009,14 +1009,14 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder addCardResultListBuilder() {
         return internalGetCardResultListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder addCardResultListBuilder(
           int index) {
@@ -1024,7 +1024,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder> 
            getCardResultListBuilderList() {
@@ -1079,7 +1079,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
 
       private int StreamingVideoId_ ;
       /**
-       * <code>uint32 _streaming_video_id = 1;</code>
+       * <code>uint32 _streaming_video_id = 8;</code>
        * @return The streamingVideoId.
        */
       @java.lang.Override
@@ -1087,7 +1087,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return StreamingVideoId_;
       }
       /**
-       * <code>uint32 _streaming_video_id = 1;</code>
+       * <code>uint32 _streaming_video_id = 8;</code>
        * @param value The streamingVideoId to set.
        * @return This builder for chaining.
        */
@@ -1099,7 +1099,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 _streaming_video_id = 1;</code>
+       * <code>uint32 _streaming_video_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearStreamingVideoId() {
@@ -1111,7 +1111,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
 
       private int gameId_ ;
       /**
-       * <code>uint32 game_id = 14;</code>
+       * <code>uint32 game_id = 10;</code>
        * @return The gameId.
        */
       @java.lang.Override
@@ -1119,7 +1119,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return gameId_;
       }
       /**
-       * <code>uint32 game_id = 14;</code>
+       * <code>uint32 game_id = 10;</code>
        * @param value The gameId to set.
        * @return This builder for chaining.
        */
@@ -1131,7 +1131,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 game_id = 14;</code>
+       * <code>uint32 game_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameId() {
@@ -1368,10 +1368,10 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033GamblingChessGameInfo.proto\032\035GamblingC" +
       "hessCardResult.proto\"\210\002\n\025GamblingChessGa" +
-      "meInfo\0222\n\020card_result_list\030\010 \003(\0132\030.Gambl" +
+      "meInfo\0222\n\020card_result_list\030\005 \003(\0132\030.Gambl" +
       "ingChessCardResult\022\031\n\017blue_vote_ratio\030\240\234" +
-      "\001 \001(\002\022\033\n\023_streaming_video_id\030\001 \001(\r\022\017\n\007ga" +
-      "me_id\030\016 \001(\r\022\030\n\016winner_team_id\030\241\234\001 \001(\r\022\030\n" +
+      "\001 \001(\002\022\033\n\023_streaming_video_id\030\010 \001(\r\022\017\n\007ga" +
+      "me_id\030\n \001(\r\022\030\n\016winner_team_id\030\241\234\001 \001(\r\022\030\n" +
       "\016red_vote_ratio\030\242\234\001 \001(\002\022\026\n\014blue_team_id\030" +
       "\243\234\001 \001(\r\022\017\n\005state\030\244\234\001 \001(\r\022\025\n\013red_team_id\030" +
       "\245\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
